@@ -54,6 +54,16 @@ Cloudflare built the [Shell 90 preview](https://0bf4ab2e.god4-us.pages.dev/#comp
 
 ## Physical acceptance for Shell 90
 
+The project owner reported all three physical Android and TalkBack checks passed on the hosted Shell 90 preview on November 28, 2026.
+
+| Check | Result |
+| --- | --- |
+| KJV 1 John 2:23 — acknowledgeth | Pass |
+| KJV 1 John 2:23 — TalkBack and offline | Pass |
+| KJV Numbers 1:20 — and upward | Pass |
+
+### Acceptance checklist
+
 - **Touchscreen**: In KJV 1 John 2:23 select *acknowledgeth*, then select a highlighted Greek token. Confirm both sides highlight the verified group and the witness label identifies Scrivener 1894. Select *Whosoever* and verify the original first-clause mapping.
 - **Android TalkBack**: Open the same alternate clause and listen for its source label. Close Word Study and verify focus returns to the selected English word. After opening the chapter online, reload offline and check the alternate clause again.
 - **Touchscreen**: In KJV Numbers 1:20, select *upward*. Confirm both words in *and upward* highlight with the single Hebrew token and are readable in right-to-left order.
