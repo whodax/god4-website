@@ -109,4 +109,4 @@ function validate(verse, witness, records, manuscriptMatches, extended=false) {
   return groups.length ? {groups} : reject('Berean has no nonsupplied group with supported morphology');
 }
 
-module.exports = {load,validate,morphology};
+module.exports = {load,validate,morphology,form};

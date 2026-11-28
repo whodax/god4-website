@@ -169,6 +169,10 @@ function validateVerse(verseText, body, original, records) {
       !manuscriptMatches(token, record, record.language)) return fail('original position, spelling, identity or morphology differs');
   }
 
+  return positionedVerse(verseText,parsed,original);
+}
+
+function positionedVerse(verseText,parsed,original){
   // Milestone positions come from the independent ordered witness, not English order or Strong's IDs.
   const nativeOccurrences = indexOccurrences(original, plain);
   const positions = new Map();
@@ -450,5 +454,5 @@ if (require.main === module) {
     .catch(error => { console.error(error); process.exitCode = 1; });
 }
 
-module.exports = {readBook, readOriginal, readAlignment, validateVerse, projection, projectVerse, projectGroups, generate,
+module.exports = {positionedVerse,readBook, readOriginal, readAlignment, validateVerse, projection, projectVerse, projectGroups, generate,
   loadSource, manuscriptMatches, provider, books};

@@ -482,7 +482,12 @@
   var extensionBase='/data/word-study/alignment/extensions/';
   var extensionCatalog={base:extensionBase,revision:'Shell 85 extension'};
   var continuationCatalog={base:'/data/word-study/alignment/continuations/',revision:'Shell 86 continuation'};
+  var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
   var extensionMethods={
+    'priority-passage':'verified Greek and English clause evidence',
+    'crosswire-anchored':'CrossWire positions and ordered Greek witness',
+    'anchored-hebrew-consensus':'anchored Hebrew positions in Berean and unfoldingWord',
+    'independent-hebrew-tag':'edition-specific English tags and corroborated Hebrew positions',
     'exact-edition':'exact wording and original-language witness',
     'exact-clause':'exact clause and original-language witness',
     'berean-ult':'Berean and unfoldingWord positional agreement',
@@ -611,6 +616,81 @@
   function lookupContinuation(context,records,previous){
     return lookupExtension(context,records,previous,continuationCatalog);
   }
+  function lookupGrowth(context,records,previous){
+    return lookupExtension(context,records,previous,growthCatalog);
+  }
+  function passageSense(study){
+    var {displayWord,verseText,englishStart,englishEnd,bookId,chapter,verse}=study;
+    if(!Number.isInteger(englishStart)||!Number.isInteger(englishEnd)||englishEnd<=englishStart||
+      verseText.slice(englishStart,englishEnd)!==displayWord) return null;
+    var word=displayWord.toLowerCase(),before=verseText.slice(0,englishStart),after=verseText.slice(englishEnd);
+    if(bookId==='hebrews'&&chapter===3&&verse===7){
+      if(word==='today') return ['G4594',/^ADV$/,'The present day. The appeal calls for a response now.','Greek semeron','adverb'];
+      if(word==='says') return ['G3004',/^V-PAI-3S$/,'Speaks these words. The writer introduces the quotation as the Holy Spirit speaking.','Greek lego','verb'];
+    }
+    if(bookId==='mark'&&chapter===4&&verse===3&&word==='listen'){
+      return ['G191',/^V-PAM-2P$/,'Pay attention to what Jesus is about to tell the crowd.','Greek akouo','verb'];
+    }
+    if(bookId==='romans'&&chapter===12&&verse===1&&word==='brothers'){
+      return ['G80',/^N-VPM$/,'Fellow believers in Rome, whom Paul addresses as members of one family.','Greek adelphos'];
+    }
+    var hebrewNoun=/^H(?:[^/]+\/)*N/,greekName=/^N-(?:PRI|[NGDAV][SPD][MFN])$/;
+    if(word==='jesus'&&(/\b(?:Lord|Christ)\s+$/i.test(before)||/^\s+Christ\b/i.test(after))){
+      return ['G2424',greekName,'Jesus of Nazareth, identified here as the Lord or Messiah.','Greek Iesous','proper noun'];
+    }
+    if(word==='lord'&&/\bthe\s+$/i.test(before)&&bookId==='exodus'&&chapter===3&&verse===15){
+      return ['H3068',hebrewNoun,'The LORD gives Moses his name to use when speaking to the Israelites.','Hebrew YHWH'];
+    }
+    if(word==='lord'&&/\bangel of the\s+$/i.test(before)){
+      return ['H3068',hebrewNoun,'The divine name YHWH in the phrase “angel of the LORD.”','Hebrew YHWH'];
+    }
+    if(word==='angel'&&/^\s+of the LORD\b/.test(after)){
+      return ['H4397',hebrewNoun,'A messenger sent by the LORD in this event.','Hebrew malakh'];
+    }
+    if(word==='moses'&&['exodus','leviticus','numbers','deuteronomy'].includes(bookId)&&
+      !(bookId==='exodus'&&chapter===10&&verse===1)){
+      if(/\b(?:spoke|spake|said)(?:\s+unto|\s+to)\s+$/i.test(before)){
+        return ['H4872',hebrewNoun,'Moses, the Israelite leader being addressed here.','Hebrew Mosheh','proper noun'];
+      }
+      if(/^\s+(?:answered|said|spoke|spake|told|called)\b/i.test(after)){
+        return ['H4872',hebrewNoun,'Moses, the Israelite leader speaking in this passage.','Hebrew Mosheh','proper noun'];
+      }
+    }
+    if(word==='moab'&&bookId==='numbers'&&/\bplains of\s+$/i.test(before)){
+      return ['H4124',/^HNp$/,'Moab, the land east of the Jordan. Here the name identifies the plains where the Israelites camped.','Hebrew Moav','proper noun'];
+    }
+    if(word==='israel'){
+      if(/\b(?:children|sons) of\s+$/i.test(before)){
+        return ['H3478',hebrewNoun,'Jacob, also called Israel, whose descendants are named in this phrase.','Hebrew Yisrael','proper noun'];
+      }
+      if(bookId==='2-kings'&&chapter<=17&&/\bking of\s+$/i.test(before)){
+        return ['H3478',hebrewNoun,'The northern kingdom of Israel. This phrase identifies its ruler.','Hebrew Yisrael','proper noun'];
+      }
+    }
+    if(word==='egypt'&&/\bland of\s+$/i.test(before)&&['genesis','exodus','numbers','deuteronomy'].includes(bookId)){
+      return ['H4714',hebrewNoun,'The country where the Israelites lived before the exodus.','Hebrew Mitsrayim','proper noun'];
+    }
+    if(word==='king'&&bookId==='exodus'&&chapter<=14&&/^\s+of Egypt\b/i.test(after)){
+      return ['H4428',hebrewNoun,'Pharaoh, the ruler of Egypt in this account.','Hebrew melekh'];
+    }
+    if(bookId==='revelation'&&((chapter===17&&verse===14)||(chapter===19&&verse===16))){
+      if(word==='king'&&/^\s+of kings\b/i.test(after)){
+        return ['G935',/^N-[NGDAV]SM$/,'A title for Christ as ruler over every other king.','Greek basileus'];
+      }
+      if(word==='kings'&&/\bking of\s+$/i.test(before)){
+        return ['G935',/^N-[NGDAV]PM$/,'The kings over whom Christ has authority.','Greek basileus'];
+      }
+    }
+    if((word==='spirit'||word==='ghost')&&/\bholy\s+$/i.test(before)){
+      return ['G4151',/^N-[NGDAV]SN$/,"God's Spirit, identified here as the Holy Spirit.",'Greek pneuma'];
+    }
+    if(word==='faith'&&/^\s+(?:in|of)\s+(?:the Lord\s+)?(?:Christ Jesus|Jesus Christ)\b/i.test(after)){
+      // "Faith of" can refer to trust in Christ or Christ's own faithfulness.
+      if(!/^\s+in\b/i.test(after)) return null;
+      return ['G4102',/^N-[NGDAV]SF$/,'Trust in Jesus Christ, the person explicitly named here.','Greek pistis'];
+    }
+    return null;
+  }
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
     var term = study.displayWord;
@@ -735,6 +815,14 @@
         noun=/^H(?:[^/]+\/)*Nc/;
       }
     }
+    if(!sense){
+      var contextual=passageSense(study);
+      if(contextual){
+        sense=[contextual[0],contextual[2],contextual[3]];
+        noun=contextual[1];
+        partOfSpeech=contextual[4]||partOfSpeech;
+      }
+    }
     if(!sense) return null;
     var linked = new Set(matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd})
       .flatMap(function(group){ return group.original; }));
@@ -743,6 +831,6 @@
     })) return null;
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));

@@ -18,6 +18,7 @@ async function audit(osis,scrivener,notice){
   const input=sourceFiles(osis,scrivener,notice);
   const bible=loadBibleLibrary('kjv.js','kjvLibrary'), engine=runtime(), original=provider();
   const names=['kjv-tr','editions','corpus','kjv-scrivener','extensions','continuations'];
+  if(fs.existsSync(path.join(root,'growth','index.json'))) names.push('growth');
   const indexes=Object.fromEntries(names.map(folder=>[folder,read(folder,'index.json')]));
   const report={missing:[],partial:[],full:0,reasons:{},boundaryLeads:[]};
   for(const [i,bookId] of canon.order('kjv').entries()){
@@ -33,7 +34,7 @@ async function audit(osis,scrivener,notice){
         const coordinate=chapter+':'+verse, ref=[osisCodes[i],chapter,verse].join('.');
         const available=folder=>{
           const index=indexes[folder];
-          return (index.kjv||index)[bookId]?.[chapter]?.includes(verse);
+          return (index?.kjv||index)?.[bookId]?.[chapter]?.includes(verse);
         };
         let {records}=await original.lookupVerse(context);
         let result=engine.lookup(context,records);
@@ -48,7 +49,7 @@ async function audit(osis,scrivener,notice){
           const hit=await engine.lookupScrivenerWitness(context);
           if(hit){records=hit.records;result=hit.alignment;}
         }
-        for(const [folder,method] of [['extensions','lookupExtension'],['continuations','lookupContinuation']]){
+        for(const [folder,method] of [['extensions','lookupExtension'],['continuations','lookupContinuation'],['growth','lookupGrowth']]){
           if(!available(folder)) continue;
           const hit=await engine[method](context,records,result);
           if(!hit) throw Error('Published '+folder+' missing at '+bookId+' '+coordinate);

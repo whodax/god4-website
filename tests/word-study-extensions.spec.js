@@ -124,3 +124,67 @@ test('Shell 86 Matthew indirect question maps all three selected words to one lo
   await expect(verse.locator('[data-aligned="true"]')).toHaveText(['should','be','born']);
   await expect(page.locator('#wordStudyOriginalIntro')).not.toContainText('Includes corresponding');
 });
+
+test('Shell 87 anchors Greek across a manuscript difference and excludes KJV supplied words',async({page})=>{
+  await page.goto('/');
+  await navigate(page,'kjv','mark',10,14);
+  await word(page,14,'jesus').press('Enter');
+  await expect(status(page)).toContainText('CrossWire positions and ordered Greek witness');
+  await expect(aligned(page)).toHaveCount(2);
+  await expect(aligned(page).nth(0)).toHaveAttribute('data-original-language-token-index','2');
+  await expect(aligned(page).nth(1)).toHaveAttribute('data-original-language-token-index','3');
+  await page.keyboard.press('Escape');
+  await expect(word(page,14,'jesus')).toBeFocused();
+  await page.locator('#readerContent [data-verse-number="14"] i [data-word-study-term="it"]').press('Enter');
+  await expect(status(page)).toContainText('Exact word alignment is unavailable');
+  await expect(aligned(page)).toHaveCount(0);
+});
+
+test('Shell 87 Old Testament chapters load on demand and preserve contextual Moab offline',async({page,context})=>{
+  await page.setViewportSize({width:320,height:844});
+  const requests=[];
+  page.on('request',r=>{if(r.url().includes('/data/word-study/alignment/')) requests.push(new URL(r.url()).pathname);});
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>!!navigator.serviceWorker.controller)) await page.reload();
+  await page.evaluate(async()=>{
+    document.documentElement.dataset.theme='dark';
+    if(!(await BibleTranslationLoader.retain('kjv')).ok) throw Error('KJV retention failed');
+  });
+  await navigate(page,'kjv','numbers',31,12);
+  expect(requests).toEqual([]);
+  const verify=async()=>{
+    const target=word(page,12,'moab');
+    await target.press('Enter');
+    await expect(status(page)).toContainText('corroborated Hebrew positions');
+    await expect(aligned(page)).toHaveCount(1);
+    await expect(aligned(page)).toHaveAttribute('data-original-language-token-index','20');
+    await expect(page.locator('#wordStudyDefinition')).toContainText('the land east of the Jordan');
+    await expect(page.getByRole('button',{name:'Close Word Study'})).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(target).toBeFocused();
+  };
+  await verify();
+  expect(requests).toContain('/data/word-study/alignment/growth/numbers/31.json');
+  await context.setOffline(true);
+  try{await page.reload();await navigate(page,'kjv','numbers',31,12);await verify();}
+  finally{await context.setOffline(false);}
+});
+
+test('Shell 87 scopes the WEB negative command to both Greek words',async({page})=>{
+  await page.goto('/');
+  await navigate(page,'web','mark',5,36);
+  const target=word(page,36,"don't");
+  await target.press('Enter');
+  await expect(status(page)).toContainText('Greek and English clause evidence');
+  await expect(aligned(page)).toHaveCount(2);
+  await expect(page.locator('#readerContent [data-verse-number="36"] [data-aligned="true"]')).toHaveText(['Don\u2019t','be','afraid']);
+  await aligned(page).last().press('Enter');
+  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('G5399');
+  await page.keyboard.press('Escape');
+  await expect(target).toBeFocused();
+  await navigate(page,'web','hebrews',3,7);
+  await word(page,7,'today').press('Enter');
+  await expect(aligned(page)).toHaveCount(1);
+  await expect(page.locator('#wordStudyDefinition')).toContainText('a response now');
+});

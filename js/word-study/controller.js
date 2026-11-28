@@ -330,6 +330,11 @@ var WordStudyController = (function createWordStudyController(){
           if(continuation){result=continuation;verified=continuation.alignment;}
         }
         if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupGrowth){
+          var growth=await alignmentApi.lookupGrowth(study,result.records,verified);
+          if(growth){result=growth;verified=growth.alignment;}
+        }
+        if(!current()) return;
         renderOriginalLanguage(result, verified);
         var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment);
         if(definition){

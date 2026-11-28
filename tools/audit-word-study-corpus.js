@@ -82,7 +82,7 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true}={}){
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true}={}){
   const engine=runtime(), lookup=provider(), definitions=dictionary();
   const key=({translationId,bookId,chapter,verse})=>[translationId,bookId,chapter,verse].join(':');
   const inline=new Set(engine.catalog.map(key));
@@ -91,7 +91,8 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
   const corpus=includeCorpus&&engine.lookupCorpus&&fs.existsSync(repo(base+'corpus/index.json'))?read(base+'corpus/index.json'):null;
   const extensions=includeExtensions&&engine.lookupExtension&&fs.existsSync(repo(base+'extensions/index.json'))?read(base+'extensions/index.json'):null;
   const continuation=includeContinuations&&engine.lookupContinuation&&fs.existsSync(repo(base+'continuations/index.json'))?read(base+'continuations/index.json'):null;
-  const report={version:1,baseline:continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
+  const growth=includeGrowth&&engine.lookupGrowth&&fs.existsSync(repo(base+'growth/index.json'))?read(base+'growth/index.json'):null;
+  const report={version:1,baseline:growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
     editions:{},ethiopian:reportEthiopian(),priority:{},cohorts:{
       shell83:read('docs/shell-83-edition-publication.json').initialBreakdown,
       webReview:read('docs/shell-81-crosswalk-report.json').counts,
@@ -122,7 +123,8 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             !(id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse))&&
             !indexes.editions[id]?.[book]?.[chapter]?.includes(verse)&&!corpus?.[id]?.[book]?.[chapter]?.includes(verse)&&
             !(id==='kjv'&&scrivener?.[book]?.[chapter]?.includes(verse))&&
-            !extensions?.[id]?.[book]?.[chapter]?.includes(verse)&&!continuation?.[id]?.[book]?.[chapter]?.includes(verse)) continue;
+            !extensions?.[id]?.[book]?.[chapter]?.includes(verse)&&!continuation?.[id]?.[book]?.[chapter]?.includes(verse)&&
+            !growth?.[id]?.[book]?.[chapter]?.includes(verse)) continue;
           let {records}=await lookup.lookupVerse(context);
           let resolved=engine.lookup(context,records);
           if(resolved?.status!=='available'&&id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse)){
@@ -148,6 +150,12 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
           if(continuation?.[id]?.[book]?.[chapter]?.includes(verse)){
             const extra=await engine.lookupContinuation(context,records,resolved);
             if(!extra) throw Error('Published continuation unavailable for '+key(context));
+            records=extra.records;
+            resolved=extra.alignment;
+          }
+          if(growth?.[id]?.[book]?.[chapter]?.includes(verse)){
+            const extra=await engine.lookupGrowth(context,records,resolved);
+            if(!extra) throw Error('Published growth record unavailable for '+key(context));
             records=extra.records;
             resolved=extra.alignment;
           }
