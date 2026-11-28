@@ -90,7 +90,12 @@ for(const width of [1280,390,320])for(const fullscreen of [false,true]){
         await info.attach('unfocused-scroll-geometry',{body:JSON.stringify(snapshots),contentType:'application/json'});
         await expect(page.locator('#wordStudyVerse')).toHaveText(excerpt);
         await expect(page.locator('#wordStudyPanel #wordStudyContext #wordStudyVerse')).toHaveCount(1);
-        await page.locator('#wordStudyClose').focus();await page.keyboard.press('Tab');
+        await page.locator('#wordStudyClose').focus();
+        for(const phrase of await page.locator('#wordStudyVerse [role="button"]').all()){
+          await page.keyboard.press('Tab');
+          await expect(phrase).toBeFocused();
+        }
+        await page.keyboard.press('Tab');
         await expect(tokens.first()).toBeFocused();await page.keyboard.press('Enter');
         await expect(page.locator('#wordStudyOriginalDetails')).toBeVisible();
         await tokens.last().evaluate(element=>element.focus({preventScroll:true}));await page.keyboard.press('Space');

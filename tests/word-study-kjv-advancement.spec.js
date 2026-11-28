@@ -31,7 +31,8 @@ test('Shell 90 alternate clause is lazy, bidirectional and available after an of
   await expect(page.locator('#wordStudyDefinition')).toContainText('Openly acknowledges the Son');
   await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Scrivener 1894');
   await aligned.last().click();
-  await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['he','that','acknowledgeth']);
+  await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['he that','acknowledgeth']);
+  await expect(page.locator('#readerContent [data-verse-number="23"] [data-aligned="true"]')).toHaveText(['he','that','acknowledgeth']);
   expect(requests.filter(url=>url.startsWith(path))).toEqual([path+'index.json',path+'1-john/2.json']);
   const cached=await page.evaluate(async()=> (await (await caches.open('god4-word-study-data-v1')).keys()).map(request=>new URL(request.url).pathname));
   expect(cached).toContain(path+'1-john/2.json');
@@ -47,4 +48,21 @@ test('Shell 90 alternate clause is lazy, bidirectional and available after an of
   }finally{
     await context.setOffline(false);
   }
+});
+
+test('Shell 90 keeps a KJV Hebrew phrase together in a right-to-left witness',async({page})=>{
+  await page.goto('/');
+  await page.evaluate(async()=>{
+    await initializeBibleExperience();
+    await changeTranslation('kjv');
+    await navigateReaderToPassage('numbers',1,20);
+  });
+  const verse=page.locator('#readerContent [data-verse-number="20"]');
+  const word=verse.locator('[data-word-study-term="upward"]');
+  await word.press('Enter');
+  await expect(page.locator('#wordStudyOriginalTokens')).toHaveAttribute('dir','rtl');
+  await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveText('וָ/מַ֔עְלָ/ה');
+  await expect(verse.locator('[data-aligned="true"]')).toHaveText(['and','upward']);
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
 });
