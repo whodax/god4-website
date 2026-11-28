@@ -88,6 +88,13 @@ function positionedConsensus(raw,original,bible,records){
   const left=positionedVerse(first.english,first,witness);
   if(!left.alignments) return null;
   const u=forcedPositions(witness,records,(a,b)=>manuscriptMatches(a,b,b.language));
+  const right=positionedBerean(bible,records);
+  if(!right) return null;
+  return [{text:first.english,groups:anchoredGroups(left.alignments,u,witness.length,records.length)},right];
+}
+
+function positionedBerean(bible,records){
+  if(bible.rows.some((row,i)=>i&&row.englishOrder<=bible.rows[i-1].englishOrder)) return null;
   const native=bible.rows.filter(row=>row.form).sort((a,b)=>a.order-b.order);
   if(native.some((row,i)=>!Number.isSafeInteger(row.order)||row.order<1||i&&row.order<=native[i-1].order)) return null;
   const pairs=forcedPositions(native,records,(a,b)=>a.language===b.language&&
@@ -100,15 +107,12 @@ function positionedConsensus(raw,original,bible,records){
     const spans=tokens(bible.english.slice(row.start,row.end)).map(w=>[row.start+w.start,row.start+w.end]);
     return spans.length&&!/[\[\]{}<>]/.test(row.words)?[[spans,[i]]]:[];
   });
-  return [
-    {text:first.english,groups:anchoredGroups(left.alignments,u,witness.length,records.length)},
-    {text:bible.english,groups:anchoredGroups(right,pairs,native.length,records.length)}
-  ];
+  return {text:bible.english,groups:anchoredGroups(right,pairs,native.length,records.length)};
 }
 
 const normalized=text=>text.trim().replace(/\s+/g,' ').replace(/[\u2018\u2019]/g,"'").toLowerCase();
 const protectedScope=/\b(?:not|no|none|never|neither|nor|without|unless|except|if|lest|only|cannot|nothing|nobody)\b|n['\u2019]t\b|[?!\u201c\u201d"]/i;
-function independentlyTaggedHebrew(text,parsed,sources,records,project=projectExactTypography){
+function independentlyTaggedHebrew(text,parsed,sources,records,project=projectExactTypography,nativeSupport){
   if(!parsed||parsed.reason||[text,...sources.map(s=>s.text)].some(t=>protectedScope.test(t))) return [];
   const proposed=[];
   for(const tag of parsed.tags){
@@ -120,8 +124,8 @@ function independentlyTaggedHebrew(text,parsed,sources,records,project=projectEx
     const phrase=normalized(raw),parts=phrase.split(' ');
     if(parts.every(w=>/^(?:and|the|but|for|with|from|unto|upon|are|was|were|him|them|that|this|there|have|shall|will)$/.test(w))) continue;
     const candidates=new Set();
-    for(const [primary,secondary] of [[sources[0],sources[1]],[sources[1],sources[0]]]){
-      const independentlyPositioned=new Set(secondary.groups.flatMap(([,p])=>p));
+    for(const [index,primary] of sources.entries()){
+      const independentlyPositioned=nativeSupport||new Set(sources[1-index].groups.flatMap(([,p])=>p));
       for(const [spans,[position,...others]] of primary.groups){
         if(others.length||!independentlyPositioned.has(position)||records[position].strongsNumber!==ordinal) continue;
         const [start,end]=[spans[0][0],spans.at(-1)[1]];
@@ -142,4 +146,45 @@ function independentlyTaggedHebrew(text,parsed,sources,records,project=projectEx
   return wholeWordGroups(text,groups);
 }
 
-module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,independentlyTaggedHebrew};
+function corroboratedKjvHebrew(text,parsed,bible,original,records,project){
+  if(!parsed||parsed.reason||!records.length||records.some((record,i)=>record.status!=='authoritative'||record.tokenIndex!==i)) return [];
+  const right=positionedBerean(bible,records);
+  if(!right?.groups.length) return [];
+  const witness=readOriginal(original);
+  const pairs=forcedPositions(witness,records,(a,b)=>manuscriptMatches(a,b,b.language));
+  const independent=new Set(anchoredGroups(witness.map((_,i)=>[[],[i]]),pairs,witness.length,records.length).flatMap(([,positions])=>positions));
+  return independentlyTaggedHebrew(text,parsed,[right],records,project,independent);
+}
+
+function sparseGreekCrosswalk(text,parsed,records,project){
+  if(!parsed||parsed.reason||!Array.isArray(parsed.tags)||!records.length||
+    records.some((record,i)=>record.tokenIndex!==i||record.status!=='authoritative'||record.language!=='greek')) return [];
+  const candidates=[],owners=new Map(),blocked=new Set();
+  let width=0;
+  for(const tag of parsed.tags){
+    const {indexes,ids,forms,morphology,start,end}=tag;
+    const positions=indexes.map(n=>n-1);
+    if(positions.some(n=>!Number.isInteger(n)||n<0||n>160)) return [];
+    for(const p of positions) width=Math.max(width,p+1);
+    if(!positions.length||new Set(positions).size!==positions.length||
+      [ids,forms,morphology].some(values=>values.length!==positions.length)){
+      for(const p of positions) blocked.add(p);
+      continue;
+    }
+    for(const [i,p] of positions.entries()){
+      if(owners.has(p)) blocked.add(p);
+      owners.set(p,[fold(forms[i]),ids[i],morphology[i]].join('|'));
+    }
+    if(start<end) candidates.push([[[start,end]],positions]);
+  }
+  const native=Array.from({length:width},(_,i)=>blocked.has(i)?null:owners.get(i));
+  const pairs=forcedPositions(native,records,(a,b)=>a===[fold(b.surface),b.strongsNumber,b.morphology].join('|'));
+  const eligible=wholeWordGroups(parsed.text,candidates);
+  const mapped=project(parsed.text,text,eligible);
+  if(!mapped) return [];
+  // A trailing coordinate is a safe edge only when the final source token agrees.
+  if(pairs.get(width-1)!==records.length-1) pairs.delete(width-1);
+  return wholeWordGroups(text,anchoredGroups(mapped,pairs,width,records.length));
+}
+
+module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,independentlyTaggedHebrew,corroboratedKjvHebrew,sparseGreekCrosswalk};

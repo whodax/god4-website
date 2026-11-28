@@ -1,0 +1,40 @@
+{
+  "2-john:1:5": {
+    "english": "0f1b6357227e1cd71f5eab47fe09c50bc6e1e092b8b22540e95ca5be7b36d25a",
+    "witness": "8dad437c7e6f1edcf4aba3ce51eee38b44595ff23c6879816f11289ebbc9d972",
+    "groups": [
+      [
+        "though",
+        [
+          6
+        ],
+        "not as though I wrote",
+        "as"
+      ],
+      [
+        "I wrote",
+        [
+          8
+        ],
+        "not as though I wrote"
+      ]
+    ],
+    "reason": "The Greek comparison marker ὡς has the scope of 'as though'. The following nominative active participle γράφων refers to the letter writer and is rendered by the English finite clause 'I wrote'. Cambridge documents the variant γράφω, which is not the installed token."
+  },
+  "2-john:1:8": {
+    "english": "cd5accf5d3a21d888346a613cef4ab1d3166458009fd967b6730b7261f5143e2",
+    "witness": "2d13c8082abc69110a43f235b245b1ad57aeb3082c3544be882704546022248d",
+    "groups": [
+      [
+        "that",
+        [
+          2
+        ],
+        "but that we receive a full reward",
+        "that",
+        "that we lose not"
+      ]
+    ],
+    "reason": "One ἵνα governs the negative and positive clauses. The second English 'that' repeats this conjunction's clause scope before 'we receive'."
+  }
+}

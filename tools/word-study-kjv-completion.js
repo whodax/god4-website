@@ -67,20 +67,21 @@ function projectKjvEnglish(source,target,groups){
 
 const sha=value=>createHash('sha256').update(value).digest('hex');
 
-function reviewedKjvGroups(context,records,prior){
+function reviewedKjvGroups(context,records,prior,rules=evidence){
   const {translationId,bookId,chapter,verse,verseText}=context;
-  const row=evidence[[bookId,chapter,verse].join(':')];
+  const row=rules[[bookId,chapter,verse].join(':')];
   if(translationId!=='kjv'||!row||sha(verseText)!==row.english||
     records.some((r,i)=>r.status!=='authoritative'||r.language!=='greek'||r.tokenIndex!==i)||
     sha(JSON.stringify(records.map(r=>[r.tokenIndex,r.surface,r.strongsNumber,r.morphology])))!==row.witness) return [];
-  return row.groups.flatMap(([piece,positions,frame=piece,previous])=>{
+  return row.groups.flatMap(([piece,positions,frame=piece,previous,anchor=frame])=>{
     const outer=verseText.indexOf(frame), offset=frame.indexOf(piece);
     if(outer<0||outer!==verseText.lastIndexOf(frame)||offset<0||offset!==frame.lastIndexOf(piece)||
       !positions.every(position=>records[position])) return [];
     const start=outer+offset,group=[[[start,start+piece.length]],positions];
     if(!wholeWordGroups(verseText,[group]).length) return [];
-    if(previous&&!prior.some(([spans,native])=>positions.every(position=>native.includes(position))&&
-      spans.some(([a,b])=>verseText.slice(a,b)===previous&&a>=outer&&b<=outer+frame.length))) return [];
+    const anchorStart=verseText.indexOf(anchor);
+    if(previous&&(anchorStart<0||anchorStart!==verseText.lastIndexOf(anchor)||!prior.some(([spans,native])=>positions.every(position=>native.includes(position))&&
+      spans.some(([a,b])=>verseText.slice(a,b)===previous&&a>=anchorStart&&b<=anchorStart+anchor.length)))) return [];
     return [{group,method:'kjv-passage-syntax',shared:Boolean(previous)}];
   });
 }

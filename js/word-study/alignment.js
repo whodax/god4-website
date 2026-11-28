@@ -484,7 +484,10 @@
   var continuationCatalog={base:'/data/word-study/alignment/continuations/',revision:'Shell 86 continuation'};
   var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
   var completionCatalog={base:'/data/word-study/alignment/kjv-completion/',revision:'Shell 88 KJV completion'};
+  var kjvExpansionCatalog={base:'/data/word-study/alignment/kjv-expansion/',revision:'Shell 89 KJV alignment'};
   var extensionMethods={
+    'crosswire-sparse-frame':'CrossWire positions with intact English and Greek frames',
+    'crosswire-berean-hebrew':'CrossWire KJV English and Berean phrase agreement with verified native positions',
     'crosswire-kjv-frame':'CrossWire positions with verified KJV wording',
     'hebrew-kjv-frame':'KJV English tags with corroborated Hebrew and Aramaic positions',
     'kjv-passage-syntax':'verified KJV clause and grammatical correspondence',
@@ -507,7 +510,10 @@
     return catalog.indexRequest;
   }
   function prepareCompletion(context){
-    if(context.translationId==='kjv') extensionIndex(completionCatalog);
+    if(context.translationId==='kjv'){
+      extensionIndex(completionCatalog);
+      extensionIndex(kjvExpansionCatalog);
+    }
   }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
     var edition=context.translationId;
@@ -540,7 +546,7 @@
       if(!supplement) return cross?matchCrossVerse(context,records,previous,cross):null;
       var groups=previous?.status==='available'?previous.groups:[];
       var sharedGrammar=row[3].includes('greek-inflection')||
-        catalog===completionCatalog&&row[3].includes('kjv-passage-syntax');
+        (catalog===completionCatalog||catalog===kjvExpansionCatalog)&&row[3].includes('kjv-passage-syntax');
       var added=supplement.groups.filter(function(candidate,index){
         var grammatical=sharedGrammar&&row[6]?.includes(index);
         return !groups.some(function(group){
@@ -634,6 +640,10 @@
   function lookupCompletion(context,records,previous){
     if(context.translationId!=='kjv') return null;
     return lookupExtension(context,records,previous,completionCatalog);
+  }
+  function lookupKjvExpansion(context,records,previous){
+    if(context.translationId!=='kjv') return null;
+    return lookupExtension(context,records,previous,kjvExpansionCatalog);
   }
   function passageSense(study){
     var {displayWord,verseText,englishStart,englishEnd,bookId,chapter,verse}=study;
@@ -741,6 +751,52 @@
     }
     if(word==='families'&&book==='numbers'&&/\bafter their\s+$/.test(study.verseText.slice(0,study.englishStart))){
       return ['H4940',/^HR\/Ncfpc\/Sp3mp$/,'Clans or extended family groups. The census counts the Israelites by these groups.','Hebrew mishpachah'];
+    }
+    if(word==='succour'&&ref==='hebrews:2:18'){
+      return ['G997',verb,'Come to the aid of those being tempted.','Greek boetheo','verb'];
+    }
+    if(word==='wot'&&['acts:3:17','acts:7:40','romans:11:2','philippians:1:22'].includes(ref)){
+      return ['G1492',verb,'Know or understand what is happening or what is being said.','Greek oida','verb'];
+    }
+    if(word==='wist'&&['mark:9:6','mark:14:40','luke:2:49','john:5:13','acts:12:9','acts:23:5'].includes(ref)){
+      return ['G1492',verb,'Knew or realized what was happening.','Greek oida','verb'];
+    }
+    if(word==='leasing'&&['psalms:4:2','psalms:5:6'].includes(ref)){
+      return ['H3577',/^H(?:[^/]+\/)*N/,'Falsehood or lying. The psalm speaks about deceit.','Hebrew kazav'];
+    }
+    if(word==='meet'&&['matthew:3:8','acts:26:20'].includes(ref)){
+      return ['G514',/^A-/,'Fitting for repentance. The actions should show that a person has turned from wrongdoing.','Greek axios','adjective'];
+    }
+    if(word==='nephews'&&ref==='1-timothy:5:4'){
+      return ['G1549',noun,'Grandchildren. These descendants, along with the widow’s children, are to care for her.','Greek ekgonos'];
+    }
+    if(word==='let'&&ref==='romans:1:13'){
+      return ['G2967',verb,'Prevented or hindered. Paul had wanted to visit Rome and had been kept from doing so.','Greek kolyo','verb'];
+    }
+    if(word==='divers'&&['1-corinthians:12:10','hebrews:2:4','hebrews:9:10','hebrews:13:9','james:1:2','1-peter:1:6'].includes(ref)){
+      return ['G4164',/^A-/,'Of several different kinds. The phrase describes variety.','Greek poikilos','adjective'];
+    }
+    if(word==='lucre'&&['1-timothy:3:3','1-timothy:3:8','titus:1:7','titus:1:11','1-peter:5:2'].includes(ref)){
+      var gain='Money or personal gain. The passage warns against seeking gain dishonestly.';
+      if(ref==='titus:1:11') return ['G2771',noun,gain,'Greek kerdos'];
+      if(ref==='1-peter:5:2') return ['G147',/^ADV$/,gain,'Greek aischrokerdos'];
+      return ['G146',/^A-/,gain,'Greek aischrokerdes'];
+    }
+    if(['exodus','leviticus','numbers'].includes(book)){
+      var before=study.verseText.slice(0,study.englishStart),after=study.verseText.slice(study.englishEnd);
+      var hebrewNoun=/^H(?:[^/]+\/)*N/;
+      if(word==='tabernacle'&&study.chapter>=(book==='exodus'?25:1)&&!/^\s+of Korah\b/i.test(after)){
+        return ['H4908',hebrewNoun,'The portable sanctuary where the Israelites worshiped during their wilderness journey.','Hebrew mishkan'];
+      }
+      if((word==='meat'&&/^\s+offerings?\b/i.test(after))||
+        (/^offerings?$/.test(word)&&/\bmeat\s+$/i.test(before))){
+        return ['H4503',hebrewNoun,'A grain offering presented in worship. Here “meat” is the older English word for food.','Hebrew minchah'];
+      }
+      if(word==='ephah') return ['H374',hebrewNoun,'An ancient measure of volume for dry goods such as grain or flour.','Hebrew ephah'];
+      if(word==='hin') return ['H1969',hebrewNoun,'An ancient measure of liquid volume, used here for oil or wine.','Hebrew hin'];
+      if(word==='staves'&&book==='exodus'&&study.chapter>=25&&/\b(?:ark|rings|altar|table)\b/i.test(study.verseText)){
+        return ['H905',hebrewNoun,'Poles for lifting and carrying sacred furnishings.','Hebrew bad'];
+      }
     }
     if(word==='replenish'&&['genesis:1:28','genesis:9:1'].includes(ref)){
       return ['H4390',/^H(?:[^/]+\/)*V/,'Fill the earth. Here the command follows the instruction to multiply.','Hebrew male','verb'];
@@ -887,6 +943,6 @@
     })) return null;
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));

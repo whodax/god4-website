@@ -24,7 +24,7 @@ const preview67='36a83c644db7a510f634d692866968a431837a78';
 const preview68='7014c91849364dae244b89b44dd0a515fa1c98d1';
 const preview69='885831216ca3e85bf5426ec5940e1a9105a3afd4';
 const preview70='558845a0d9f12a61d8911b4db47cb363a4ad281e';
-const currentVersion=88;
+const currentVersion=89;
 const production55='90a13c28afc64526bf27b6c2bb7021dd516d6493';
 const discoveryAssets=["/js/home-discovery.js","/js/home-discovery-catalog.json"];
 const discoveryPins={"/":"0dbb79fc2df882e469eb86e752cf7953e85078aa60e615362603597b5596fd15","/js/app.js":"498e0a2f3ce4b5c735d4ba3ea43bfb6a70709181849c7627067c339d4b31eab2","/js/home-discovery.js":"d123dff0bc63e160beb2f512dcb05341931abb0241233eebd77d864cb460eee3","/js/home-discovery-catalog.json":"5bb67690dbf8e1ff44af50617d0d9f30ae30aa5e78f95bdd024952c632b4555a","/css/components.css":"401ba5d477482de2fd3647da880bd9a266fc3f7dc4d134f93f9eae95e3ccca95"};
@@ -83,7 +83,8 @@ for(const previous of [
   {version:84,commit:'748defc3fa1628dd79575ff3ca492a6a0836f8b0',assets:52},
   {version:85,commit:'170063fcbb98fb7222202194ff986527032adef4',assets:52},
   {version:86,commit:'d0092b6fffd737329bf1c95f61ca5fcac367b577',assets:52},
-  {version:87,commit:'574bf8770c413c1516dc2ea27137ede4cb641aa5',assets:52}
+  {version:87,commit:'574bf8770c413c1516dc2ea27137ede4cb641aa5',assets:52},
+  {version:88,commit:'5b5e57321e59c41f91f76b74a38dbfa6dbb41863',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache='god4-shell-compact-reader-'+currentVersion;
@@ -114,10 +115,11 @@ const saved=[{ref:'John 1:1',text:'Installed-user saved verse',location:{transla
 test.use({viewport:{width:320,height:844},hasTouch:true,serviceWorkers:'allow'});
 if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36'});
 
-test('shell 88 preserves activation, Bible caches and the exact required assets',()=>{
+test('shell 89 preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
-  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-88'","'compact-reader-"+previous.version+"'");
-  normalized=normalized.replaceAll('|kjv-completion','').replace('WORD_STUDY_LIMIT = 49','WORD_STUDY_LIMIT = 48');
+  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-89'","'compact-reader-"+previous.version+"'");
+  normalized=normalized.replaceAll('|kjv-expansion','').replace('WORD_STUDY_LIMIT = 50','WORD_STUDY_LIMIT = 49');
+  if(previous.version<88) normalized=normalized.replaceAll('|kjv-completion','').replace('WORD_STUDY_LIMIT = 49','WORD_STUDY_LIMIT = 48');
   if(previous.version<87) normalized=normalized.replaceAll('|growth','');
   if(previous.version<86) normalized=normalized.replaceAll('|continuations','');
   if(previous.version<85) normalized=normalized.replaceAll('|extensions','');
@@ -145,10 +147,10 @@ test('shell 88 preserves activation, Bible caches and the exact required assets'
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6',
     '/css/companion.css':'afe7794ac43078b655794831a0571918a0b96731ab3da5930c8204d9fdc4c986',
-    [alignmentPath]:'72b6268435128b15b49db639dd1dc3cd46b4f7102311f05e37c86ed17a2c53ac',
+    [alignmentPath]:'a9d89b99c2bd5b055aba66093745f0982a069f50b1b18e9ad6d392576d93f916',
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
-    '/js/word-study/controller.js':'3e69a4cc580699ce3e82b4471f925e0eda2d1bd730f32d684373da007e4c3aa9'
+    '/js/word-study/controller.js':'8bae526c56c95c5dc62b3039634e7d89b3aa89ddb4aaf5ede44ac4d5f2cef7c6'
   };
   for(const asset of requiredAssets){
     const body=fs.readFileSync(path.join(root,fileFor(asset)));
@@ -162,7 +164,8 @@ test('shell 88 preserves activation, Bible caches and the exact required assets'
   }
   function prior54(asset){return execFileSync('git',['show',production54+':'+fileFor(asset)],{cwd:root});}
   for(const asset of previous.version>=80?[alignmentPath,"/js/word-study/controller.js"]:previous.version>=77?[alignmentPath]:previous.version>=75?[alignmentPath,'/js/word-study/controller.js']:previous.version===74?[alignmentPath,'/css/companion.css']:previous.version>=72?[lexiconProviderPath,'/js/word-study/controller.js']:previous.version===71?[alignmentPath]:previous.version===70?['/','/js/word-study/controller.js','/css/companion.css']:previous.version===69?[alignmentPath,dictionaryPath,'/js/word-study/controller.js','/css/companion.css']:previous.version===68?[alignmentPath,dictionaryPath,'/js/word-study/controller.js']:previous.version===67?['/js/word-study/controller.js']:previous.version>=65?[alignmentPath,dictionaryPath]:previous.version===64?Object.keys(wordStudyPins):previous.version===63?['/css/layout.css']:previous.version>=59?['/']:previous.version===58?['/','/css/components.css','/js/app.js']:previous.version===56?Object.keys(narrationPins):previous.version===55?['/','/js/app.js']:previous.version===54?['/','/css/layout.css','/js/app.js']:previous.version===53?['/','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js','/js/word-study/controller.js']:['/','/css/companion.css','/js/bible/reader.js','/js/bible/speech.js','/js/bible/cloud-tts.js','/js/storage/user-data.js',...(previous.version>=44?[runtimePath]:[])]){
-    expect(normalizeSource(current[asset]),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
+    const replacement=current[asset]??fs.readFileSync(path.join(root,fileFor(asset)));
+    expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
   if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>![alignmentPath,"/js/word-study/controller.js","/js/word-study/provider.js"].includes(asset))){
     expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))))),asset)
@@ -589,7 +592,7 @@ for(const width of previous.version>=44?[1280,320,390]:[320,390])test(`installed
   }finally{await context.setOffline(false);await server.stop(context);}
 });
 
-test(`failed shell-88 installation leaves installed shell ${previous.version} usable offline and retries without data loss`,async({page,context})=>{
+test(`failed shell-89 installation leaves installed shell ${previous.version} usable offline and retries without data loss`,async({page,context})=>{
   test.setTimeout(60000);
   const server=await fixture();
   try{
@@ -629,7 +632,7 @@ test(`failed shell-88 installation leaves installed shell ${previous.version} us
   }finally{await context.setOffline(false);await server.stop(context);}
 });
 
-test(`interrupted shell-88 precache keeps shell ${previous.version} recoverable and retries offline safely`,async({page,context})=>{
+test(`interrupted shell-89 precache keeps shell ${previous.version} recoverable and retries offline safely`,async({page,context})=>{
   test.setTimeout(60000);const server=await fixture();
   try{
     await installOld(page,server.origin);const before=await retainedState(page),requests=server.state.bibleRequests.slice();

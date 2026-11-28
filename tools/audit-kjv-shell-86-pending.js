@@ -21,6 +21,8 @@ async function audit(osis,scrivener,notice,onIncomplete){
   if(fs.existsSync(path.join(root,'growth','index.json'))) names.push('growth');
   const completion=fs.existsSync(path.join(root,'kjv-completion','index.json'));
   if(completion) names.push('kjv-completion');
+  const expansion=fs.existsSync(path.join(root,'kjv-expansion','index.json'));
+  if(expansion) names.push('kjv-expansion');
   const indexes=Object.fromEntries(names.map(folder=>[folder,read(folder,'index.json')]));
   const report={missing:[],partial:[],full:0,reasons:{},boundaryLeads:[]};
   for(const [i,bookId] of canon.order('kjv').entries()){
@@ -51,7 +53,7 @@ async function audit(osis,scrivener,notice,onIncomplete){
           const hit=await engine.lookupScrivenerWitness(context);
           if(hit){records=hit.records;result=hit.alignment;}
         }
-        for(const [folder,method] of [['extensions','lookupExtension'],['continuations','lookupContinuation'],['growth','lookupGrowth'],['kjv-completion','lookupCompletion']]){
+        for(const [folder,method] of [['extensions','lookupExtension'],['continuations','lookupContinuation'],['growth','lookupGrowth'],['kjv-completion','lookupCompletion'],['kjv-expansion','lookupKjvExpansion']]){
           if(!available(folder)) continue;
           const hit=await engine[method](context,records,result);
           if(!hit) throw Error('Published '+folder+' missing at '+bookId+' '+coordinate);
@@ -68,7 +70,9 @@ async function audit(osis,scrivener,notice,onIncomplete){
           const fallback=alternateRecords(input.alternate.get(ref),context);
           const tryNative=fallback||records, trial=taggedGreek(verseText,parsed,tryNative);
           const reason=trial.reason||'no compatible nonconflicting publishable group';
-          report.missing.push({bookId,chapter,verse,eligible:unaligned.length,reason});
+          const row={bookId,chapter,verse,eligible:unaligned.length,reason};
+          if(expansion) row.unresolvedWords=unaligned.map(({start,end,displayWord})=>[start,end,displayWord]);
+          report.missing.push(row);
           count(report.reasons,reason);
         }else{
           const row={bookId,chapter,verse,remaining:unaligned.length};
@@ -94,10 +98,20 @@ async function audit(osis,scrivener,notice,onIncomplete){
     }
   }
   if(completion){
-    const accepted=require('../docs/shell-87-kjv-pending.json');
+    const accepted=expansion?require('../docs/shell-88-kjv-pending.json'):require('../docs/shell-87-kjv-pending.json');
     const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
     const partial=new Set(report.partial.map(key)),missing=new Set(report.missing.map(key));
     report.baselineCohort={};
+    if(expansion){
+      report.incompleteByBook={};
+      for(const kind of ['partial','missing']){
+        for(const row of report[kind]){
+          const book=report.incompleteByBook[row.bookId]||={partial:0,missing:0,remainingWords:0};
+          book[kind]++;
+          book.remainingWords+=row.remaining??row.eligible;
+        }
+      }
+    }
     for(const kind of ['partial','missing']){
       const counts={full:0,partial:0,missing:0};
       for(const row of accepted[kind]){
