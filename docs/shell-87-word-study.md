@@ -100,4 +100,16 @@ New runtime checks covered ordered Greek positions, exclusion of supplied wordin
 2. In **KJV Numbers 31:12**, select *Moab*. Confirm gold Hebrew and the definition about the plains where Israel camped. With KJV saved, reload offline and repeat.
 3. In **WEB Mark 5:36**, select *Don’t*. Confirm both Greek tokens highlight alongside the whole English prohibition. Activate the Greek verb and confirm reverse highlighting of the full English phrase.
 
+## Physical acceptance results
+
+The project owner reported all four checks passed on November 28, 2026, on the [Shell 87 preview](https://ec955a10.god4-us.pages.dev/#companion) at commit [574bf87](https://github.com/whodax/god4-website/commit/574bf8770c413c1516dc2ea27137ede4cb641aa5).
+
+| Check | Test mode | Result |
+| --- | --- | --- |
+| KJV Mark 10:14, *Jesus* | Android functional check | Passed |
+| KJV Numbers 31:12, *Moab* | Android functional check | Passed |
+| WEB Mark 5:36, *Don't be afraid* | Android functional check | Passed |
+| Close Word Study returns accessibility focus to the selected word | Separate Android TalkBack check | Passed |
+
+The owner also reported using the GOD4.us microphone during the initial checks. The separately reported TalkBack focus-return pass is the accessibility acceptance result. Microphone use was an observation.
 Bible-wide verified alignment remains the release blocker. Prioritize independently adjudicated evidence for entire books, exact Catholic Latin and Ge’ez spans, and clause-level rules for the remaining priority forms.
