@@ -232,6 +232,9 @@ var WordStudyController = (function createWordStudyController(){
     var adjacent = [...new Set(result.records.map(function(record){return record.adjacentReference;}).filter(Boolean))];
     if(adjacent.length) intro.querySelector('.word-study-original-note').textContent +=
       ' Includes corresponding Greek words from '+adjacent.join(', ')+'.';
+    if(result.records.some(record=>record.sameVerseAlternate))
+      intro.querySelector('.word-study-original-note').textContent +=
+        ' Includes an alternate clause from the Scrivener 1894 Textus Receptus.';
     intro.hidden = false;
     view.originalTokens.setAttribute('dir', rightToLeft ? 'rtl' : 'ltr');
     result.records.forEach(function(record){
@@ -239,7 +242,7 @@ var WordStudyController = (function createWordStudyController(){
       button.type = 'button';
       button.className = 'word-study-original-token';
       button.textContent = record.surface;
-      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + (record.tokenIndex + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : ''));
+      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + (record.tokenIndex + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : ''));
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-describedby', 'wordStudyAlignmentStatus');
       button.setAttribute('data-original-language-token-index', String(record.panelTokenIndex??record.tokenIndex));
@@ -344,6 +347,11 @@ var WordStudyController = (function createWordStudyController(){
         if(study.alignmentTextVerified && alignmentApi.lookupKjvExpansion){
           var kjvExpansion=await alignmentApi.lookupKjvExpansion(study,result.records,verified);
           if(kjvExpansion){result=kjvExpansion;verified=kjvExpansion.alignment;}
+        }
+        if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupKjvAdvancement){
+          var advancement=await alignmentApi.lookupKjvAdvancement(study,result.records,verified);
+          if(advancement){result=advancement;verified=advancement.alignment;}
         }
         if(!current()) return;
         renderOriginalLanguage(result, verified);

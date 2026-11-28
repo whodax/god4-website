@@ -65,12 +65,14 @@ The homepage audit measured 290,674 decoded startup JavaScript bytes, within the
 
 One offset replay spent 17.3 seconds in shared Reader setup before its first word selection. The focused offset fixtures now open the saved KJV passage directly and keep the same 20-second deadline, canonical text checks, alignment assertions, and focus-return checks. All five offset cases passed on the final replay.
 
-Cloudflare built the [Shell 89 preview](https://3885ef7f.god4-us.pages.dev/#companion) from runtime commit `35a45705272025da237bcbb69c4b1694e5202305`. The hosted homepage and worker returned HTTP 200. The worker identified Shell 89, and the served 2 John chapter matched the published SHA-256. Hosted Chromium navigation timed out even when waiting only for the initial response. Interactive browser checks passed against the local candidate. Hosted interaction remains part of physical acceptance.
+Cloudflare built the [Shell 89 preview](https://3885ef7f.god4-us.pages.dev/#companion) from runtime commit `35a45705272025da237bcbb69c4b1694e5202305`. The hosted homepage and worker returned HTTP 200. The worker identified Shell 89, and the served 2 John chapter matched the published SHA-256. Hosted Chromium navigation timed out even when waiting only for the initial response. Interactive browser checks passed against the local candidate. The three reported hosted Android and TalkBack checks passed.
 
 ## Physical acceptance
 
-- Touchscreen: Open KJV Genesis 1:4 and select *darkness*. Check the Hebrew group and verify the same selection after a full offline reload with KJV retained.
-- Touchscreen and TalkBack: In KJV 2 John 1:8, select the second *that*. Check the shared Greek conjunction, then close Word Study and verify that focus returns to the second *that*. In verse 5, check that *wrote* highlights γράφων.
-- Touchscreen: In KJV Leviticus 8:10, select *tabernacle* and verify the definition describes the portable sanctuary. Switch translations on the same passage and verify edition isolation.
+The owner confirmed all three hosted Android and TalkBack checks in [draft PR #131](https://github.com/whodax/god4-website/pull/131). Recorded November 28, 2026 for runtime `35a45705272025da237bcbb69c4b1694e5202305`.
 
-These checks exercise touchscreen and TalkBack accessibility. GOD4.us microphone voice-command testing is separate. This release contains no microphone changes. Bible-wide KJV verification is incomplete. PR #131 remains a draft.
+| KJV passage | Selection | Android and TalkBack |
+| --- | --- | --- |
+| Genesis 1:4 | darkness | Pass |
+| 2 John 1:8 | second “that” | Pass |
+| Leviticus 8:10 | tabernacle | Pass |

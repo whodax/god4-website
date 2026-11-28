@@ -485,7 +485,10 @@
   var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
   var completionCatalog={base:'/data/word-study/alignment/kjv-completion/',revision:'Shell 88 KJV completion'};
   var kjvExpansionCatalog={base:'/data/word-study/alignment/kjv-expansion/',revision:'Shell 89 KJV alignment'};
+  var kjvAdvancementCatalog={base:'/data/word-study/alignment/kjv-advancement/',revision:'Shell 90 KJV alignment'};
   var extensionMethods={
+    'crosswire-ult-hebrew':'CrossWire KJV English corroborated by unfoldingWord Hebrew positions',
+    'crosswire-grammar-label':'CrossWire positions with reconciled Greek grammar labels',
     'crosswire-sparse-frame':'CrossWire positions with intact English and Greek frames',
     'crosswire-berean-hebrew':'CrossWire KJV English and Berean phrase agreement with verified native positions',
     'crosswire-kjv-frame':'CrossWire positions with verified KJV wording',
@@ -513,6 +516,7 @@
     if(context.translationId==='kjv'){
       extensionIndex(completionCatalog);
       extensionIndex(kjvExpansionCatalog);
+      extensionIndex(kjvAdvancementCatalog);
     }
   }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
@@ -523,6 +527,8 @@
     var data=extensionIndex(catalog).then(async function(index){
       if(!index?.[edition]?.[context.bookId]?.[context.chapter]?.includes(context.verse)) return null;
       var chapter=await loadChapter(catalog.base+context.bookId+'/'+context.chapter+'.json');
+      var alternateClause=catalog===kjvAdvancementCatalog&&edition==='kjv'&&chapter?.sameVerse?.[context.verse];
+      if(alternateClause) return matchSameVerse(context,records,previous,alternateClause);
       var cross=catalog===continuationCatalog&&edition==='kjv'&&chapter?.crossVerse?.[context.verse];
       var row=chapter?.editions?.[edition]?.[context.verse];
       if(!Array.isArray(row)||row[0]!==context.verseText||!Array.isArray(row[3])||
@@ -546,7 +552,7 @@
       if(!supplement) return cross?matchCrossVerse(context,records,previous,cross):null;
       var groups=previous?.status==='available'?previous.groups:[];
       var sharedGrammar=row[3].includes('greek-inflection')||
-        (catalog===completionCatalog||catalog===kjvExpansionCatalog)&&row[3].includes('kjv-passage-syntax');
+        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog)&&row[3].includes('kjv-passage-syntax');
       var added=supplement.groups.filter(function(candidate,index){
         var grammatical=sharedGrammar&&row[6]?.includes(index);
         return !groups.some(function(group){
@@ -645,6 +651,41 @@
     if(context.translationId!=='kjv') return null;
     return lookupExtension(context,records,previous,kjvExpansionCatalog);
   }
+  function lookupKjvAdvancement(context,records,previous){
+    if(context.translationId!=='kjv') return null;
+    return lookupExtension(context,records,previous,kjvAdvancementCatalog);
+  }
+  function matchSameVerse(context,records,previous,row){
+    if(previous?.status!=='available'||row.revision!==scrivenerWitness.revision||
+      row.text!==context.verseText||!sameWitness(context,records,row.local)||
+      records.some(record=>record.status!=='authoritative'||record.language!=='greek')||
+      !Array.isArray(row.tail)||!row.tail.length||!Array.isArray(row.groups)||!row.groups.length) return null;
+    if(row.tail.some(token=>!Array.isArray(token)||token.length!==4||token[3]!=='greek'||
+      !scrivenerWitness.token.test(token[0])||!/^G[1-9]\d{0,4}$/.test(token[1])||
+      !/^[A-Z][A-Z0-9-]+$/.test(token[2]))) return null;
+    var appended=row.tail.map(function([surface,strongsNumber,morphology,language],i){
+      return {status:'authoritative',bookId:context.bookId,chapter:context.chapter,verse:context.verse,
+        tokenIndex:records.length+i,surface:surface,strongsNumber:strongsNumber,morphology:morphology,language:language,
+        source:scrivenerWitness.label,sameVerseAlternate:true};
+    });
+    var all=records.concat(appended);
+    var positions=row.groups.flatMap(group=>group[1]);
+    if(positions.length!==appended.length||new Set(positions).size!==positions.length||
+      positions.some(position=>!Number.isInteger(position)||position<records.length||position>=all.length)) return null;
+    var source=Object.assign({},scrivenerWitness.source,{title:'Scrivener 1894 Textus Receptus / same verse alternate clause'});
+    var added=matchChapterRow(context,all,[row.text,row.local.concat(row.tail),row.groups],source);
+    if(!added) return null;
+    var used=previous.groups.flatMap(group=>group.english);
+    for(var mark of context.verseText.matchAll(/\[[^\[\]]*\]/g)) used.push({start:mark.index,end:mark.index+mark[0].length});
+    for(var span of added.groups.flatMap(group=>group.english)){
+      var word=/[\p{L}\p{N}]/u;
+      if(word.test(context.verseText[span.start-1]||'')||word.test(context.verseText[span.end]||'')||
+        used.some(prior=>prior.start<span.end&&prior.end>span.start)) return null;
+      used.push(span);
+    }
+    added.groups.forEach(group=>{group.source=source;});
+    return {status:'available',records:all,alignment:{status:'available',groups:previous.groups.concat(added.groups),source:previous.source}};
+  }
   function passageSense(study){
     var {displayWord,verseText,englishStart,englishEnd,bookId,chapter,verse}=study;
     if(!Number.isInteger(englishStart)||!Number.isInteger(englishEnd)||englishEnd<=englishStart||
@@ -708,7 +749,7 @@
       }
     }
     if((word==='spirit'||word==='ghost')&&/\bholy\s+$/i.test(before)){
-      return ['G4151',/^N-[NGDAV]SN$/,"God's Spirit, identified here as the Holy Spirit.",'Greek pneuma'];
+      return ['G4151',/^N-[NGDAV]SN$/,"God\'s Spirit, identified here as the Holy Spirit.",'Greek pneuma'];
     }
     if(word==='faith'&&/^\s+(?:in|of)\s+(?:the Lord\s+)?(?:Christ Jesus|Jesus Christ)\b/i.test(after)){
       // "Faith of" can refer to trust in Christ or Christ's own faithfulness.
@@ -800,6 +841,27 @@
     }
     if(word==='replenish'&&['genesis:1:28','genesis:9:1'].includes(ref)){
       return ['H4390',/^H(?:[^/]+\/)*V/,'Fill the earth. Here the command follows the instruction to multiply.','Hebrew male','verb'];
+    }
+    var hebrewNoun=/^H(?:[^/]+\/)*N/;
+    if(book==='psalms'&&study.chapter===119){
+      if(word==='law') return ['H8451',hebrewNoun,'God’s instruction for how to live. The psalmist asks to understand and follow it.','Hebrew torah'];
+      if(/^commandments?$/.test(word)) return ['H4687',hebrewNoun,'Directions God gives his people to obey. This psalm speaks of learning and keeping them.','Hebrew mitsvah'];
+      if(/^statutes?$/.test(word)) return ['H2706',hebrewNoun,'Rules God has established. The psalmist asks to be taught to follow them.','Hebrew choq'];
+    }
+    if(word==='mercy'&&book==='psalms'&&study.chapter===136&&/\bhis mercy endureth for ever\b/i.test(study.verseText)){
+      return ['H2617',hebrewNoun,'God’s faithful love. Each verse repeats that this love lasts forever.','Hebrew chesed'];
+    }
+    if(word==='covenant'&&book==='genesis'&&[6,9].includes(study.chapter)&&/\b(?:my covenant|the covenant)\b/i.test(study.verseText)){
+      return ['H1285',hebrewNoun,'The binding promise God makes to Noah. In chapter 9, God promises never again to destroy all life with a flood.','Hebrew berit'];
+    }
+    if(word==='acknowledgeth'&&ref==='1-john:2:23'){
+      return ['G3670',/^V-PAP-NSM$/,'Openly acknowledges the Son, the response contrasted with denying him earlier in this verse.','Greek homologeo','verb'];
+    }
+    if(word==='church'&&book==='3-john'&&[6,9,10].includes(study.verse)){
+      return ['G1577',noun,'The local community of believers. The letter speaks of testimony before the community and of people being put out of it.','Greek ekklesia'];
+    }
+    if(word==='witness'&&/^3-john:1:(6|12)$/.test(ref)){
+      return ['G3140',verb,'Gives testimony about what someone knows.','Greek martureo','verb'];
     }
     return null;
   }
@@ -943,6 +1005,6 @@
     })) return null;
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));

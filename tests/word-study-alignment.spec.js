@@ -121,6 +121,12 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
         await expect(alignment).toContainText('CrossWire positions with verified KJV wording');
         await expect(tokens).toHaveCount(1);
         await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['Whosoever']);
+      }else if(bookId==='1-john'&&chapter===2&&verse===23&&index===picks.length-1){
+        await expect(alignment).toContainText('Scrivener 1894 Textus Receptus');
+        await expect(tokens).toHaveText('καὶ');
+        await expect(tokens).toHaveAttribute('aria-label',/Scrivener 1894 alternate clause/);
+        await tokens.click();
+        await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['also']);
       }else{
         await expect(alignment).toContainText('Exact word alignment is unavailable');
         await expect(tokens).toHaveCount(0);

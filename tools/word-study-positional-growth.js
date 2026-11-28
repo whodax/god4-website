@@ -156,6 +156,34 @@ function corroboratedKjvHebrew(text,parsed,bible,original,records,project){
   return independentlyTaggedHebrew(text,parsed,[right],records,project,independent);
 }
 
+function corroboratedKjvUlt(text,parsed,raw,original,records,project){
+  if(!parsed||parsed.reason) return [];
+  const alignment=readAlignment(raw), witness=readOriginal(original);
+  if(alignment.reason) return [];
+  const positioned=positionedVerse(alignment.english,alignment,witness);
+  if(!positioned.alignments) return [];
+  const pairs=forcedPositions(witness,records,(a,b)=>manuscriptMatches(a,b,b.language));
+  const groups=anchoredGroups(positioned.alignments,pairs,witness.length,records.length);
+  const supported=new Set(groups.flatMap(([,positions])=>positions));
+  const singles=independentlyTaggedHebrew(text,parsed,[{text:alignment.english,groups}],records,project,supported);
+  if([text,alignment.english].some(t=>protectedScope.test(t))) return singles;
+  const englishWords=tokens(alignment.english), kjvWords=tokens(parsed.text);
+  const unique=(words,terms)=>words.filter((word,i)=>word.term===terms[0]&&terms.every((term,j)=>words[i+j]?.term===term)).length===1;
+  const compound=parsed.tags.flatMap(tag=>{
+    if(tag.hebrewIds.length<2||new Set(tag.hebrewIds).size!==tag.hebrewIds.length) return [];
+    const phrase=normalized(parsed.text.slice(tag.start,tag.end));
+    const terms=phrase.split(' ');
+    if(!/^[a-z]+(?: [a-z]+)+$/.test(phrase)||!unique(kjvWords,terms)||!unique(englishWords,terms)) return [];
+    const matches=groups.filter(([spans,positions])=>
+      positions.length===tag.hebrewIds.length&&
+      positions.every((position,i)=>records[position].strongsNumber===tag.hebrewIds[i])&&
+      spans.map(([a,b])=>normalized(alignment.english.slice(a,b))).join(' ')===phrase&&
+      normalized(alignment.english.slice(spans[0][0],spans.at(-1)[1]))===phrase);
+    return matches.length===1?[[[[tag.start,tag.end]],matches[0][1]]]:[];
+  });
+  return singles.concat(wholeWordGroups(text,project(parsed.text,text,compound)||[]));
+}
+
 function sparseGreekCrosswalk(text,parsed,records,project){
   if(!parsed||parsed.reason||!Array.isArray(parsed.tags)||!records.length||
     records.some((record,i)=>record.tokenIndex!==i||record.status!=='authoritative'||record.language!=='greek')) return [];
@@ -187,4 +215,4 @@ function sparseGreekCrosswalk(text,parsed,records,project){
   return wholeWordGroups(text,anchoredGroups(mapped,pairs,width,records.length));
 }
 
-module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,independentlyTaggedHebrew,corroboratedKjvHebrew,sparseGreekCrosswalk};
+module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk};

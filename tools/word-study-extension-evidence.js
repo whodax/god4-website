@@ -118,8 +118,9 @@ const grammarReadings={
   'ephesians:5:12':{1:['G3588','τα','T-NPN','T-APN']}
 };
 
-function grammarMatches(record,expected){
+function grammarMatches(record,expected,additional){
   if(record.morphology===expected) return true;
+  if(additional&&additional(record,expected)) return true;
   const form=fold(record.surface);
   if(expected==='ADV'&&record.morphology==='PREP'&&
     ((record.strongsNumber==='G5484'&&form==='χαριν')||(record.strongsNumber==='G2714'&&form==='κατενωπιον'))) return true;
@@ -135,7 +136,7 @@ function lexicalMatches(record,expected,tagForm){
     record.morphology==='A-ASN';
 }
 
-function taggedGreek(text,parsed,records,project=projectExactTypography){
+function taggedGreek(text,parsed,records,project=projectExactTypography,additionalGrammar){
   if(parsed?.reason||typeof parsed?.text!=='string') return {reason:parsed?.reason||'missing English tags'};
   if(!records.length||records.some((record,i)=>record.tokenIndex!==i||record.language!=='greek'||record.status!=='authoritative'))
     return {reason:'missing Greek witness'};
@@ -153,7 +154,7 @@ function taggedGreek(text,parsed,records,project=projectExactTypography){
       if(owners.has(position)&&(owners.get(position)!==groupKey||entry.split!==split||!/^x-split-\d+$/.test(split)))
         return {reason:'ambiguous native ownership'};
       owners.set(position,groupKey);
-      if(!grammarMatches(token,morphology[j])) entry.safe=false;
+      if(!grammarMatches(token,morphology[j],additionalGrammar)) entry.safe=false;
     }
     if(tag.start<tag.end) entry.spans.push([tag.start,tag.end]);
     tags.set(groupKey,entry);
