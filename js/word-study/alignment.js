@@ -483,7 +483,11 @@
   var extensionCatalog={base:extensionBase,revision:'Shell 85 extension'};
   var continuationCatalog={base:'/data/word-study/alignment/continuations/',revision:'Shell 86 continuation'};
   var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
+  var completionCatalog={base:'/data/word-study/alignment/kjv-completion/',revision:'Shell 88 KJV completion'};
   var extensionMethods={
+    'crosswire-kjv-frame':'CrossWire positions with verified KJV wording',
+    'hebrew-kjv-frame':'KJV English tags with corroborated Hebrew and Aramaic positions',
+    'kjv-passage-syntax':'verified KJV clause and grammatical correspondence',
     'priority-passage':'verified Greek and English clause evidence',
     'crosswire-anchored':'CrossWire positions and ordered Greek witness',
     'anchored-hebrew-consensus':'anchored Hebrew positions in Berean and unfoldingWord',
@@ -496,15 +500,21 @@
     'terminal-punctuation':'exact verse wording with a different terminal punctuation mark',
     'berean-ult-morphology':'Berean and unfoldingWord positions with compatible morphology'
   };
+  function extensionIndex(catalog){
+    if(!catalog.indexRequest){
+      catalog.indexRequest=requestJson(catalog.base+'index.json').catch(function(){catalog.indexRequest=null;return null;});
+    }
+    return catalog.indexRequest;
+  }
+  function prepareCompletion(context){
+    if(context.translationId==='kjv') extensionIndex(completionCatalog);
+  }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
     var edition=context.translationId;
     if(!Object.hasOwn(editionNames,edition)||!/^[a-z0-9-]+$/.test(context.bookId)||
       !Number.isInteger(context.chapter)||context.chapter<1||!Number.isInteger(context.verse)||context.verse<1) return null;
-    if(!catalog.indexRequest){
-      catalog.indexRequest=requestJson(catalog.base+'index.json').catch(function(){catalog.indexRequest=null;return null;});
-    }
     var timer;
-    var data=catalog.indexRequest.then(async function(index){
+    var data=extensionIndex(catalog).then(async function(index){
       if(!index?.[edition]?.[context.bookId]?.[context.chapter]?.includes(context.verse)) return null;
       var chapter=await loadChapter(catalog.base+context.bookId+'/'+context.chapter+'.json');
       var cross=catalog===continuationCatalog&&edition==='kjv'&&chapter?.crossVerse?.[context.verse];
@@ -529,8 +539,10 @@
       }
       if(!supplement) return cross?matchCrossVerse(context,records,previous,cross):null;
       var groups=previous?.status==='available'?previous.groups:[];
+      var sharedGrammar=row[3].includes('greek-inflection')||
+        catalog===completionCatalog&&row[3].includes('kjv-passage-syntax');
       var added=supplement.groups.filter(function(candidate,index){
-        var grammatical=row[3].includes('greek-inflection')&&row[6]?.includes(index);
+        var grammatical=sharedGrammar&&row[6]?.includes(index);
         return !groups.some(function(group){
           return (!grammatical&&candidate.original.some(function(position){return group.original.includes(position);}))||
             candidate.english.some(function(span){return group.english.some(function(other){
@@ -541,7 +553,7 @@
       if(!added.length) return cross?matchCrossVerse(context,records,previous,cross):null;
       added.forEach(function(group){
         group.source=source;
-        if(row[3].includes('greek-inflection')&&row[6]?.includes(supplement.groups.indexOf(group))) group.grammatical=true;
+        if(sharedGrammar&&row[6]?.includes(supplement.groups.indexOf(group))) group.grammatical=true;
       });
       var alignment={status:'available',groups:groups.concat(added),source:groups.length?previous.source:source};
       return (cross&&matchCrossVerse(context,records,alignment,cross))||{status:'available',records:records,alignment:alignment};
@@ -619,6 +631,10 @@
   function lookupGrowth(context,records,previous){
     return lookupExtension(context,records,previous,growthCatalog);
   }
+  function lookupCompletion(context,records,previous){
+    if(context.translationId!=='kjv') return null;
+    return lookupExtension(context,records,previous,completionCatalog);
+  }
   function passageSense(study){
     var {displayWord,verseText,englishStart,englishEnd,bookId,chapter,verse}=study;
     if(!Number.isInteger(englishStart)||!Number.isInteger(englishEnd)||englishEnd<=englishStart||
@@ -688,6 +704,46 @@
       // "Faith of" can refer to trust in Christ or Christ's own faithfulness.
       if(!/^\s+in\b/i.test(after)) return null;
       return ['G4102',/^N-[NGDAV]SF$/,'Trust in Jesus Christ, the person explicitly named here.','Greek pistis'];
+    }
+    return null;
+  }
+  function kjvSense(study){
+    if(study.translationId!=='kjv'||!Number.isInteger(study.englishStart)||
+      study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord) return null;
+    var word=study.displayWord.toLowerCase(), book=study.bookId;
+    var ref=[book,study.chapter,study.verse].join(':'), noun=/^N-/, verb=/^V-/;
+    if(word==='charity'&&['1-corinthians','colossians','1-timothy','2-timothy','titus','1-peter','2-peter','3-john','jude','revelation'].includes(book)){
+      return ['G26',noun,book==='1-corinthians'&&study.chapter===13?
+        'Love shown through patience, kindness and care for others. This chapter describes how that love acts.':
+        'Love that seeks the good of others.','Greek agape'];
+    }
+    if(word==='conversation'){
+      if(ref==='philippians:3:20') return ['G4175',noun,'Citizenship. Paul says that believers belong to heaven.','Greek politeuma'];
+      return ['G391',noun,'Conduct or way of life. The passage speaks about how a person lives.','Greek anastrophe'];
+    }
+    if(word==='prevent'&&ref==='1-thessalonians:4:15'){
+      return ['G5348',verb,'Go before or precede. Paul says believers still alive will not go ahead of those who have died.','Greek phthano','verb'];
+    }
+    if(word==='letteth'&&ref==='2-thessalonians:2:7'){
+      return ['G2722',verb,'Holds back or restrains what is described in the passage.','Greek katecho','verb'];
+    }
+    if(word==='quick'&&['acts:10:42','2-timothy:4:1','1-peter:4:5'].includes(ref)){
+      return ['G2198',verb,'Living people, contrasted here with those who have died.','Greek zao','adjective'];
+    }
+    if(word==='scrip'&&['matthew:10:10','mark:6:8','luke:9:3','luke:10:4','luke:22:35','luke:22:36'].includes(ref)){
+      return ['G4082',noun,'A bag carried on a journey for provisions or other belongings.','Greek pera'];
+    }
+    if(word==='concupiscence'&&['romans:7:8','colossians:3:5','1-thessalonians:4:5'].includes(ref)){
+      return ['G1939',noun,'A strong desire that the passage presents as wrong.','Greek epithymia'];
+    }
+    if(word==='hosts'&&/\bLORD of\s+$/.test(study.verseText.slice(0,study.englishStart))){
+      return ['H6635',/^HNcbpa$/,'Armies. Here the phrase is a title for the LORD as commander.','Hebrew tsava'];
+    }
+    if(word==='families'&&book==='numbers'&&/\bafter their\s+$/.test(study.verseText.slice(0,study.englishStart))){
+      return ['H4940',/^HR\/Ncfpc\/Sp3mp$/,'Clans or extended family groups. The census counts the Israelites by these groups.','Hebrew mishpachah'];
+    }
+    if(word==='replenish'&&['genesis:1:28','genesis:9:1'].includes(ref)){
+      return ['H4390',/^H(?:[^/]+\/)*V/,'Fill the earth. Here the command follows the instruction to multiply.','Hebrew male','verb'];
     }
     return null;
   }
@@ -816,7 +872,7 @@
       }
     }
     if(!sense){
-      var contextual=passageSense(study);
+      var contextual=passageSense(study)||kjvSense(study);
       if(contextual){
         sense=[contextual[0],contextual[2],contextual[3]];
         noun=contextual[1];
@@ -831,6 +887,6 @@
     })) return null;
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));

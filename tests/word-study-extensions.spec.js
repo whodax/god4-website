@@ -188,3 +188,81 @@ test('Shell 87 scopes the WEB negative command to both Greek words',async({page}
   await expect(aligned(page)).toHaveCount(1);
   await expect(page.locator('#wordStudyDefinition')).toContainText('a response now');
 });
+
+test('Shell 88 keeps the Jude article attached to its verified Greek phrase after offline reload',async({page,context})=>{
+  await page.setViewportSize({width:320,height:844});
+  const requests=[];
+  page.on('request',r=>{if(r.url().includes('/data/word-study/alignment/')) requests.push(new URL(r.url()).pathname);});
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>!!navigator.serviceWorker.controller)) await page.reload();
+  await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('kjv')).ok) throw Error('KJV retention failed');});
+  await navigate(page,'kjv','jude',1,13);
+  expect(requests).toEqual([]);
+  const verify=async()=>{
+    const verse=page.locator('#readerContent [data-verse-number="13"]');
+    const article=verse.locator('[data-word-study-term="the"]').last();
+    await article.press('Enter');
+    await expect(status(page)).toContainText('verified KJV clause');
+    await expect(aligned(page)).toHaveCount(1);
+    await expect(aligned(page)).toHaveAttribute('data-original-language-token-index','10');
+    await aligned(page).press('Enter');
+    await expect(verse.locator('[data-aligned="true"]')).toHaveText(['the','blackness']);
+    await page.getByRole('button',{name:'Close Word Study'}).press('Enter');
+    await expect(article).toBeFocused();
+  };
+  await verify();
+  expect(requests).toContain('/data/word-study/alignment/kjv-completion/jude/1.json');
+  await context.setOffline(true);
+  try{await page.reload();await navigate(page,'kjv','jude',1,13);await verify();}
+  finally{await context.setOffline(false);}
+});
+
+test('Shell 88 keeps both Greek prohibitions separate in James and does not fetch KJV data for WEB',async({page})=>{
+  const completionRequests=[];
+  page.on('request',r=>{if(r.url().includes('/alignment/kjv-completion/')) completionRequests.push(r.url());});
+  await page.goto('/');
+  await navigate(page,'web','james',2,11);
+  await word(page,11,'commit').press('Enter');
+  await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
+  expect(completionRequests).toEqual([]);
+  await page.keyboard.press('Escape');
+  await navigate(page,'kjv','james',2,11);
+  await word(page,11,'commit').press('Enter');
+  await expect(aligned(page)).toHaveCount(2);
+  await expect(aligned(page).nth(0)).toHaveAttribute('data-original-language-token-index','3');
+  await expect(aligned(page).nth(1)).toHaveAttribute('data-original-language-token-index','4');
+  await page.keyboard.press('Escape');
+  const kill=page.locator('#readerContent [data-verse-number="11"] [data-word-study-term="kill"]').first();
+  await kill.press('Enter');
+  await expect(aligned(page)).toHaveCount(2);
+  await expect(aligned(page).nth(0)).toHaveAttribute('data-original-language-token-index','7');
+  await expect(aligned(page).nth(1)).toHaveAttribute('data-original-language-token-index','8');
+});
+
+test('Shell 88 explains KJV prevent and conversation as passage meanings',async({page})=>{
+  await page.goto('/');
+  await navigate(page,'kjv','1-thessalonians',4,15);
+  await word(page,15,'prevent').press('Enter');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('Go before or precede');
+  await expect(page.locator('#wordStudySource')).toContainText('Scripture context');
+  await page.keyboard.press('Escape');
+  await navigate(page,'kjv','philippians',3,20);
+  await word(page,20,'conversation').press('Enter');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('Citizenship');
+});
+
+test('Shell 88 verifies distinct Hebrew noun phrases for hosts and families',async({page})=>{
+  await page.goto('/');
+  await navigate(page,'kjv','isaiah',6,3);
+  await word(page,3,'hosts').press('Enter');
+  await expect(aligned(page)).toHaveCount(1);
+  await expect(aligned(page)).toHaveAttribute('data-original-language-token-index','9');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('Armies');
+  await page.keyboard.press('Escape');
+  await navigate(page,'kjv','numbers',1,2);
+  await word(page,2,'families').press('Enter');
+  await expect(aligned(page)).toHaveCount(1);
+  await expect(aligned(page)).toHaveAttribute('data-original-language-token-index','7');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('Clans or extended family groups');
+});

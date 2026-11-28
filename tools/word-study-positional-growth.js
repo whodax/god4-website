@@ -53,7 +53,7 @@ function anchoredGroups(groups,pairs,m,n){
 }
 
 const fold=word=>word.normalize('NFD').replace(/\p{Mark}/gu,'').toLowerCase().replace(/\u03c2/g,'\u03c3');
-function greekCrosswalk(text,parsed,records){
+function greekCrosswalk(text,parsed,records,project=projectExactTypography){
   if(!parsed||parsed.reason||!Array.isArray(parsed.tags)||!records.length||
     records.some((record,i)=>record.tokenIndex!==i||record.status!=='authoritative'||record.language!=='greek')) return [];
   const native=[],owners=new Map(),groups=new Map();
@@ -77,7 +77,7 @@ function greekCrosswalk(text,parsed,records){
   if(native.length!==owners.size) return [];
   const pairs=forcedPositions(native,records,(a,b)=>a===[fold(b.surface),b.strongsNumber,b.morphology].join('|'));
   const eligible=wholeWordGroups(parsed.text,[...groups.values()].filter(g=>g.spans.length).map(g=>[g.spans,g.positions]));
-  const mapped=projectExactTypography(parsed.text,text,eligible);
+  const mapped=project(parsed.text,text,eligible);
   if(!mapped) return [];
   return wholeWordGroups(text,anchoredGroups(mapped,pairs,native.length,records.length));
 }
@@ -108,7 +108,7 @@ function positionedConsensus(raw,original,bible,records){
 
 const normalized=text=>text.trim().replace(/\s+/g,' ').replace(/[\u2018\u2019]/g,"'").toLowerCase();
 const protectedScope=/\b(?:not|no|none|never|neither|nor|without|unless|except|if|lest|only|cannot|nothing|nobody)\b|n['\u2019]t\b|[?!\u201c\u201d"]/i;
-function independentlyTaggedHebrew(text,parsed,sources,records){
+function independentlyTaggedHebrew(text,parsed,sources,records,project=projectExactTypography){
   if(!parsed||parsed.reason||[text,...sources.map(s=>s.text)].some(t=>protectedScope.test(t))) return [];
   const proposed=[];
   for(const tag of parsed.tags){
@@ -138,7 +138,7 @@ function independentlyTaggedHebrew(text,parsed,sources,records){
       parts.every((part,j)=>array[i+j]?.term===part)).length!==1) continue;
     proposed.push([[[tag.start,tag.end]],[...candidates]]);
   }
-  const groups=projectExactTypography(parsed.text,text,proposed)||[];
+  const groups=project(parsed.text,text,proposed)||[];
   return wholeWordGroups(text,groups);
 }
 

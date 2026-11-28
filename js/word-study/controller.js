@@ -290,6 +290,7 @@ var WordStudyController = (function createWordStudyController(){
         if(!current()) return;
         if(alignmentApi !== readyAlignmentApi) activeContext = contextWithAlignment(word, activeContext);
         var study = activeContext;
+        if(study.alignmentTextVerified) alignmentApi.prepareCompletion?.(study);
         var verified = study.alignmentTextVerified && alignmentApi.lookup(study, result.records);
         if(study.alignmentTextVerified && verified?.status !== 'available' && alignmentApi.lookupChapter){
           var primary = alignmentApi.lookupChapter(study, result.records);
@@ -333,6 +334,11 @@ var WordStudyController = (function createWordStudyController(){
         if(study.alignmentTextVerified && alignmentApi.lookupGrowth){
           var growth=await alignmentApi.lookupGrowth(study,result.records,verified);
           if(growth){result=growth;verified=growth.alignment;}
+        }
+        if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupCompletion){
+          var completion=await alignmentApi.lookupCompletion(study,result.records,verified);
+          if(completion){result=completion;verified=completion.alignment;}
         }
         if(!current()) return;
         renderOriginalLanguage(result, verified);

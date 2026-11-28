@@ -135,7 +135,7 @@ function lexicalMatches(record,expected,tagForm){
     record.morphology==='A-ASN';
 }
 
-function taggedGreek(text,parsed,records){
+function taggedGreek(text,parsed,records,project=projectExactTypography){
   if(parsed?.reason||typeof parsed?.text!=='string') return {reason:parsed?.reason||'missing English tags'};
   if(!records.length||records.some((record,i)=>record.tokenIndex!==i||record.language!=='greek'||record.status!=='authoritative'))
     return {reason:'missing Greek witness'};
@@ -161,7 +161,7 @@ function taggedGreek(text,parsed,records){
   if(owners.size!==records.length) return {reason:'incomplete Greek witness'};
   const groups=[...tags.values()].filter(row=>row.safe&&row.spans.length).map(row=>[row.spans,row.positions]);
   const eligible=wholeWordGroups(parsed.text,groups);
-  const mapped=projectExactTypography(parsed.text,text,eligible);
+  const mapped=project(parsed.text,text,eligible);
   if(!mapped) return {reason:'KJV English or supplied-word boundaries differ'};
   return {groups:wholeWordGroups(text,mapped),morphologyWithheld:[...tags.values()].filter(row=>!row.safe).length};
 }

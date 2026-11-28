@@ -82,7 +82,7 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true}={}){
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true}={}){
   const engine=runtime(), lookup=provider(), definitions=dictionary();
   const key=({translationId,bookId,chapter,verse})=>[translationId,bookId,chapter,verse].join(':');
   const inline=new Set(engine.catalog.map(key));
@@ -92,7 +92,8 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
   const extensions=includeExtensions&&engine.lookupExtension&&fs.existsSync(repo(base+'extensions/index.json'))?read(base+'extensions/index.json'):null;
   const continuation=includeContinuations&&engine.lookupContinuation&&fs.existsSync(repo(base+'continuations/index.json'))?read(base+'continuations/index.json'):null;
   const growth=includeGrowth&&engine.lookupGrowth&&fs.existsSync(repo(base+'growth/index.json'))?read(base+'growth/index.json'):null;
-  const report={version:1,baseline:growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
+  const completion=includeCompletion&&engine.lookupCompletion&&fs.existsSync(repo(base+'kjv-completion/index.json'))?read(base+'kjv-completion/index.json'):null;
+  const report={version:1,baseline:completion?'574bf8770c413c1516dc2ea27137ede4cb641aa5':growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
     editions:{},ethiopian:reportEthiopian(),priority:{},cohorts:{
       shell83:read('docs/shell-83-edition-publication.json').initialBreakdown,
       webReview:read('docs/shell-81-crosswalk-report.json').counts,
@@ -102,6 +103,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
     const text=loadBibleLibrary(file,variable), result={...counts(),books:{}};
     const wordForms=Object.fromEntries(Object.keys(priority).map(form=>[form,{eligible:0,verified:0,linkedContext:0,definition:null}]));
     const examples=new Map();
+    const kjvForms=completion&&id==='kjv'?new Map():null;
     for(const book of canon.order(id)){
       const metrics=counts(),chapters={};
       for(const [label,data] of Object.entries(text[book]||{})){
@@ -119,12 +121,17 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             wordForms[word.term].eligible++;
             if(!examples.has(word.term)) examples.set(word.term,{...context,displayWord:word.displayWord,lookupTerm:word.displayWord});
           }
+          if(kjvForms) for(const word of eligible){
+            const row=kjvForms.get(word.term)||{eligible:0,verified:0,linkedContext:0};
+            row.eligible++;
+            kjvForms.set(word.term,row);
+          }
           if(!inline.has(key(context))&&!primary[verse]&&!(id==='web'&&indexes.web[book]?.includes(chapter))&&
             !(id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse))&&
             !indexes.editions[id]?.[book]?.[chapter]?.includes(verse)&&!corpus?.[id]?.[book]?.[chapter]?.includes(verse)&&
             !(id==='kjv'&&scrivener?.[book]?.[chapter]?.includes(verse))&&
             !extensions?.[id]?.[book]?.[chapter]?.includes(verse)&&!continuation?.[id]?.[book]?.[chapter]?.includes(verse)&&
-            !growth?.[id]?.[book]?.[chapter]?.includes(verse)) continue;
+            !growth?.[id]?.[book]?.[chapter]?.includes(verse)&&!completion?.[id]?.[book]?.[chapter]?.includes(verse)) continue;
           let {records}=await lookup.lookupVerse(context);
           let resolved=engine.lookup(context,records);
           if(resolved?.status!=='available'&&id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse)){
@@ -159,10 +166,17 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             records=extra.records;
             resolved=extra.alignment;
           }
+          if(completion?.[id]?.[book]?.[chapter]?.includes(verse)){
+            const extra=await engine.lookupCompletion(context,records,resolved);
+            if(!extra) throw Error('Published KJV completion record unavailable for '+key(context));
+            records=extra.records;
+            resolved=extra.alignment;
+          }
           if(resolved?.status!=='available') continue;
           let matched=0;
           for(const word of eligible){
-            if(continuation&&id==='kjv'&&(['philemon','titus','matthew'].includes(book))){
+            if(continuation&&id==='kjv'&&(['philemon','titus','matthew'].includes(book)||
+              completion&&resolved.groups.some(group=>group.grammatical))){
               const classification=studyClass(context,word,resolved);
               if(classification.category==='verified-grammatical') report.grammar.verifiedOccurrences++;
               if(classification.proposed) report.grammar.proposed.push({book,chapter,verse,word:word.displayWord,...classification});
@@ -172,6 +186,11 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             const linked=engine.contextualDefinition({...context,displayWord:word.displayWord,
               englishStart:word.start,englishEnd:word.end},records,resolved);
             if(linked) summary.linkedContextDefinitions++;
+            if(kjvForms){
+              const form=kjvForms.get(word.term);
+              form.verified++;
+              if(linked) form.linkedContext++;
+            }
             if(Object.hasOwn(wordForms,word.term)){
               wordForms[word.term].verified++;
               if(linked) wordForms[word.term].linkedContext++;
@@ -196,6 +215,8 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
     }
     report.editions[id]=result;
     report.priority[id]=wordForms;
+    if(kjvForms) report.kjvTop500=Object.fromEntries([...kjvForms]
+      .sort(([a,x],[b,y])=>y.eligible-x.eligible||(a<b?-1:a>b?1:0)).slice(0,500));
   }
   return report;
 }
