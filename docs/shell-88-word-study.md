@@ -91,4 +91,14 @@ Cloudflare built the [Shell 88 review preview](https://79be671e.god4-us.pages.de
 
 The first taps are touchscreen tests. Use TalkBack to check Close focus return. The GOD4.us microphone is a separate voice-command feature.
 
+## Hosted acceptance results
+
+The owner confirmed all three Android and TalkBack checks on November 28, 2026. The accepted [Cloudflare runtime preview](https://79be671e.god4-us.pages.dev/#companion) corresponds to [5b5e57321e59c41f91f76b74a38dbfa6dbb41863](https://github.com/whodax/god4-website/commit/5b5e57321e59c41f91f76b74a38dbfa6dbb41863). The subsequent engineering documentation commit was `ec19fe84ebd8f723c65482fef7dfe0ef82816767`.
+
+| Passage and selection | Android and TalkBack result |
+| --- | --- |
+| KJV James 2:11, *commit* and *kill* | Passed |
+| KJV Jude 1:13, *the blackness* | Passed |
+| KJV Numbers 1:2, *families* | Passed |
+
 KJV completion remains open. The next working set starts with the unresolved New Testament references and presses forward on position-aware KJV Old Testament chapter groups where source evidence is available.
