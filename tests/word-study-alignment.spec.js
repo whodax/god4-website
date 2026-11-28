@@ -85,7 +85,15 @@ for(const [translationId,bookId,chapter,verse] of [['kjv','isaiah',53,5],['web',
 
 for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',35,18],['1-john',2,23],['genesis',14,8]]){
   test(`KJV canonical offsets preserve supplied wording and punctuation in ${bookId} ${chapter}:${verse}`,async({page})=>{
-    await open(page,'kjv',bookId,chapter,verse);
+    await page.addInitScript(position=>{
+      localStorage.setItem('god4.translation','kjv');
+      localStorage.setItem('god4.reader.position',JSON.stringify(position));
+    },{bookId,chapter,verse});
+    await page.goto('/');
+    expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
+    await page.evaluate(()=>WordStudyLoader.ensure());
+    await page.waitForFunction(()=>Boolean(window.WordStudyAlignment));
+    await expect(page.locator('#readerTranslation')).toHaveValue('kjv');
     const row=page.locator(`#readerContent [data-verse-number="${verse}"]`);
     const source=await row.getAttribute('data-verse-text');
     const offsets=await row.evaluate(node=>{
@@ -97,12 +105,26 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
     expect(offsets.count).toBeGreaterThan(0);expect(offsets.invalid).toBe(0);expect(offsets.ordered).toBe(true);
     expect(await page.evaluate(({bookId,chapter,verse})=>BibleData.getVerse('kjv',bookId,chapter,verse).text,{bookId,chapter,verse})).toBe(source);
     const words=row.locator('[data-word-study-term]'),supplied=row.locator('i [data-word-study-term]');
-    for(const word of [words.first(),...(await supplied.count()?[supplied.first()]:[]),words.last()]){
+    const picks=[words.first(),...(await supplied.count()?[supplied.first()]:[]),words.last()];
+    for(const [index,word] of picks.entries()){
       const text=await word.textContent();await word.press('Enter');
       await expect(page.locator('#wordStudyVerse [data-selected="true"]')).toHaveText(text);
       await expect(page.locator('#wordStudyVerse')).toHaveText(source);
-      await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable');
-      await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(0);
+      const alignment=page.locator('#wordStudyAlignmentStatus');
+      await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
+      const tokens=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
+      if(bookId==='genesis'&&chapter===14&&verse===8&&index===picks.length-1){
+        await expect(alignment).toContainText('CrossWire KJV English and Berean phrase agreement');
+        await expect(tokens).toHaveCount(1);
+        await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['of','Siddim']);
+      }else if(bookId==='1-john'&&chapter===2&&verse===23&&index===0){
+        await expect(alignment).toContainText('CrossWire positions with verified KJV wording');
+        await expect(tokens).toHaveCount(1);
+        await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['Whosoever']);
+      }else{
+        await expect(alignment).toContainText('Exact word alignment is unavailable');
+        await expect(tokens).toHaveCount(0);
+      }
       await page.keyboard.press('Escape');await expect(word).toBeFocused();
     }
   });
@@ -512,13 +534,13 @@ test('overlapping phrases preserve whitespace without empty keyboard controls',a
 
 
 test('unavailable or mismatched Textus Receptus data keeps the original verse without alternate highlighting',async({page})=>{
-  await page.route('**/alignment/kjv-tr/revelation/17.json',async route=>{
-    const response=await route.fetch(),body=await response.json();
-    body.verses[2][0]+=' Wrong edition.';
-    await route.fulfill({response,json:body});
-  });
+  const body=structuredClone(require('../data/word-study/alignment/kjv-tr/revelation/17.json'));
+  body.verses[2][0]+=' Wrong edition.';
+  await page.route('**/alignment/kjv-tr/revelation/17.json',route=>route.fulfill({json:body}));
   await open(page,'kjv','revelation',17,2);
+  const rejectedWitness=page.waitForResponse(response=>response.url().endsWith('/alignment/kjv-tr/revelation/17.json'));
   await page.locator('#readerContent [data-verse-number="2"] [data-word-study-term="inhabitants"]').press('Enter');
+  expect((await rejectedWitness).ok()).toBe(true);
   await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
   await expect(page.locator('#wordStudyOriginalIntro')).not.toContainText('Textus Receptus');
   await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable');

@@ -17,24 +17,41 @@ async function selectKjv(page,book,chapter,verse){
 test('Shell 89 KJV uses a lazy Hebrew chapter, preserves dark-mode focus and works offline',async({page,context})=>{
   const requests=[];
   page.on('request',request=>requests.push(new URL(request.url()).pathname));
+  await page.addInitScript(()=>{
+    if(sessionStorage.getItem('shell89-reader-fixture')) return;
+    sessionStorage.setItem('shell89-reader-fixture','ready');
+    localStorage.setItem('god4.translation','kjv');
+    localStorage.setItem('god4.theme','dark');
+    localStorage.setItem('god4.reader.position',JSON.stringify({bookId:'genesis',chapter:1,verse:4}));
+  });
   await page.goto('/');
   await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
   if(!await page.evaluate(()=>!!navigator.serviceWorker.controller)) await page.reload();
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('kjv')).ok) throw Error('KJV could not be retained');});
-  await selectKjv(page,'genesis',1,4);
+  expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
+  await expect(page.locator('#readerTranslation')).toHaveValue('kjv');
   expect(requests.filter(url=>url.startsWith(base))).toEqual([]);
-  if(await page.locator('html').getAttribute('data-theme')!=='dark') await page.locator('[data-theme-toggle]').click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   const word=page.locator('#readerContent [data-verse-number="4"] [data-word-study-term="darkness"]');
   await word.press('Enter');
   const aligned=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
   await expect(aligned).toHaveText(/חֹ/);
   expect(requests.filter(url=>url.startsWith(base))).toEqual([base+'index.json',base+'genesis/1.json']);
+  const required=[base+'index.json',base+'genesis/1.json','/data/word-study/original-language/genesis/1.json'];
+  const cached=await page.evaluate(async()=>{
+    const cache=await caches.open('god4-word-study-data-v1');
+    return (await cache.keys()).map(key=>new URL(key.url).pathname);
+  });
+  expect(cached).toEqual(expect.arrayContaining(required));
   await page.keyboard.press('Escape');
   await expect(word).toBeFocused();
   await context.setOffline(true);
   try{
     await page.reload();
-    await selectKjv(page,'genesis',1,4);
+    await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+    expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
+    await expect(page.locator('#readerTranslation')).toHaveValue('kjv');
     await word.press('Enter');
     await expect(aligned).toHaveText(/חֹ/);
   }finally{

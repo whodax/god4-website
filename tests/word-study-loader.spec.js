@@ -269,7 +269,7 @@ test.describe('installed offline runtime',()=>{
       const paths=entries.map(item=>new URL(item.url).pathname);
       return {count:paths.length,index:paths.includes(base+'index.json'),evicted:!paths.includes(urls[0])};
     });
-    expect(cache).toEqual({count:48,index:true,evicted:true});
+    expect(cache).toEqual({count:50,index:true,evicted:true});
     const study=()=>word(page,'kindness').press('Enter');
     const definition=page.locator('#wordStudyDefinition');
     await page.evaluate(()=>navigateReaderToPassage('galatians',5,22));
