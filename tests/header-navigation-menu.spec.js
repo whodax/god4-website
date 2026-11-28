@@ -213,7 +213,7 @@ for(const width of [320,390,430,1280])for(const dark of [false,true])for(const m
       await page.unroute('**/css/components.css');
       await page.evaluate(()=>{document.querySelector('link[href="css/components.css"]').href='/css/components.css?retry=1';});
       await expect(page.locator('#headerMenuTrigger')).toBeVisible();await expect(fallback).toBeHidden();await expect(page.locator('#headerMenuTrigger')).toBeFocused();
-      await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(16);
+      await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(17);
       await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
     }
   });
@@ -230,7 +230,7 @@ for(const followReference of [false,true])test(`delayed app, native reference fo
   release();await expect(page.locator('#headerMenuTrigger')).toBeVisible();
   if(!followReference)await expect(page.locator('#headerMenuTrigger')).toBeFocused();
   else await expect(page).toHaveURL(/#companion$/);
-  await page.locator('#headerMenuTrigger').click();await expect(menu(page)).toHaveCount(1);await expect(menu(page).locator('[data-destination]')).toHaveCount(16);
+  await page.locator('#headerMenuTrigger').click();await expect(menu(page)).toHaveCount(1);await expect(menu(page).locator('[data-destination]')).toHaveCount(17);
   await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
 });
 
@@ -286,7 +286,7 @@ for(const width of [320,390,430])for(const dark of [false,true]){
     await page.locator('#brandMark').focus();
     for(const selector of ['body>nav .theme-toggle','.saved-pill','#accountTrigger','#headerMenuTrigger']){await page.keyboard.press('Tab');await expect(page.locator(selector)).toBeFocused();}
     await page.screenshot({path:info.outputPath(`header-${width}-${dark}.png`)});
-    await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(16);await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
+    await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(17);await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
   });
 }
 

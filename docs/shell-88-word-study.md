@@ -75,10 +75,13 @@ The KJV index loads on the first eligible KJV selection. There are zero alignmen
 | Static validation | Assets, translation metadata, Ethiopian education and Reading Plan checks passed |
 | Reproducible import | All 421 files and the publication report reproduced byte for byte |
 | Runtime coverage and scope | All 1,111 baseline incomplete New Testament verses reconciled. Each other edition and the standalone Ethiopian inventory matched Shell 87 |
-| Targeted Chromium | All four new interactions passed locally across the initial and isolated runs, including the Jude offline reload, reverse highlighting, edition isolation and KJV definitions |
-| Shell 87 upgrade | The worker structure, activation contract, exact pinned files and cache invariants passed |
+| Targeted Chromium | All seven cases passed in the final targeted run. It covered all four new interactions, Catholic isolation, supplied wording and cache capacity |
+| Reader and Ethiopian preservation | 34 distinct browser cases passed across the preservation run and isolated rechecks |
+| Shell 87 upgrade | All 11 Shell 87-to-88 checks passed, including desktop and mobile widths, retry and recovery, and warm Word Study data after offline reload |
 
-The initial Jude fixture queried an offset before Word Study decorated the verse. Using the actual Reader word selector restored the test and it passed online and offline. A subsequent single-worker replay recorded timeouts during service worker installation, initial translation navigation, or first Word Study rendering. The broader focused run was interrupted. Those executions do not count as complete regression passes. The tests kept their existing deadlines.
+The initial Jude fixture queried an offset before Word Study decorated the verse. Using the actual Reader word selector restored the test and it passed online and offline. A subsequent single-worker replay recorded timeouts during service worker installation, initial translation navigation, or first Word Study rendering. The broader focused run was interrupted. The seven targeted checks then passed with one worker and a lower Chrome renderer-process limit. The checks kept their existing deadlines. The preservation run passed 28 of 32 cases. Two menu checks expected 16 destinations even though accepted Shell 87 markup includes all 17, including Ethiopian Bible. The stale counts were corrected in the test fixtures. All four failed cases passed in isolation, including 320px ASV to Catholic selection and the online and offline Scrivener lookup. Two further delayed-app fallback checks passed, giving 34 distinct preservation checks.
+
+Cloudflare built the [Shell 88 review preview](https://79be671e.god4-us.pages.dev/#companion) for commit `5b5e573`. The hosted request timed out from the test environment. Local browser checks and owner device acceptance are recorded separately.
 
 ## Android and TalkBack acceptance for Shell 88
 
