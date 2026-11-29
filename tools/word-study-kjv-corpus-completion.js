@@ -16,7 +16,7 @@ const spellings=new Map([
 ]);
 const typography=/\b(?:Cæsarea|Cæsar|Caesarea|Caesar|Judæa|Judaea|Galilæans|Galilaeans|Zacchæus|Zacchaeus|Arimathæa|Arimathaea|instructers|Maran-atha|can not|Can not)\b|[\u00e6\u00c6\u2013\u2018\u2019]|\bLORD(?= said unto my Lord)/g;
 
-function spellingFrame(text){
+function spellingFrame(text,editorial=false){
   let value='',start=0;
   const boundaries=new Map([[0,0]]);
   const append=(from,to)=>{
@@ -25,10 +25,12 @@ function spellingFrame(text){
       boundaries.set(value.length,i+1);
     }
   };
-  for(const match of text.matchAll(typography)){
+  const equivalents=new Map([['what soever','whatsoever'],['What soever','Whatsoever'],['Where unto','Whereunto'],['Where in','Wherein'],['evil doer','evildoer'],['Hymenaeus','Hymeneus']]);
+  const pattern=editorial?new RegExp(typography.source+'|\\b(?:what soever|What soever|Where unto|Where in|evil doer|Hymenaeus)\\b','g'):typography;
+  for(const match of text.matchAll(pattern)){
     const [word]=match;
     append(start,match.index);
-    value+=spellings.get(word)||({'æ':'ae','Æ':'Ae','–':'-','‘':"'",'’':"'",'LORD':'Lord'})[word];
+    value+=spellings.get(word)||(editorial&&equivalents.get(word))||({'æ':'ae','Æ':'Ae','–':'-','‘':"'",'’':"'",'LORD':'Lord'})[word];
     start=match.index+word.length;
     boundaries.set(value.length,start);
   }
@@ -44,6 +46,21 @@ function projectKjvHistoricalSpelling(source,target,groups){
     const mapped=spans.map(([start,end])=>[b.boundaries.get(offsets.get(start)),b.boundaries.get(offsets.get(end))]);
     return mapped.every(([left,right])=>Number.isInteger(left)&&Number.isInteger(right)&&left<right)?[[mapped,positions]]:[];
   }));
+}
+
+function projectKjvMixedEditorial(source,target,groups){
+  const previous=projectKjvHistoricalSpelling(source,target,groups);
+  const a=spellingFrame(source,true), b=spellingFrame(target,true);
+  if(a.value===source&&b.value===target) return previous;
+  const offsets=new Map([...a.boundaries].map(([normalized,original])=>[original,normalized]));
+  const remap=(rows,get)=>rows.flatMap(([spans,positions])=>{
+    const mapped=spans.map(([start,end])=>[get(start),get(end)]);
+    return mapped.every(([left,right])=>Number.isInteger(left)&&Number.isInteger(right)&&left<right)?[[mapped,positions]]:[];
+  });
+  const normalized=remap(wholeWordGroups(source,groups),offset=>offsets.get(offset));
+  const projected=a.value===b.value?normalized:projectKjvClauses(a.value,b.value,normalized);
+  const extra=wholeWordGroups(target,remap(projected,offset=>b.boundaries.get(offset)));
+  return previous.concat(extra.filter(group=>!previous.some(older=>conflict(older,group))));
 }
 
 // Compare the lexical phrase separately from grammatical English added around
@@ -168,4 +185,4 @@ function greekIndependentScopes(text,parsed,aligned,records){
   return projectKjvHistoricalSpelling(parsed.text,text,verified);
 }
 
-module.exports={projectKjvHistoricalSpelling,hebrewLexicalCores,descendantVerseRepair,greekIndependentScopes};
+module.exports={projectKjvHistoricalSpelling,projectKjvMixedEditorial,hebrewLexicalCores,descendantVerseRepair,greekIndependentScopes};

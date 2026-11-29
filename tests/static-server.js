@@ -12,7 +12,8 @@ const types = {
   '.svg':'image/svg+xml', '.woff':'font/woff', '.woff2':'font/woff2', '.txt':'text/plain; charset=utf-8'
 };
 
-http.createServer(function(request, response){
+function createStaticServer(){
+  return http.createServer(function(request, response){
   var pathname;
   try { pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname); }
   catch(error){ response.writeHead(400).end(); return; }
@@ -33,4 +34,9 @@ http.createServer(function(request, response){
   } catch(error){
     response.writeHead(404, {'content-type':'text/plain; charset=utf-8'}).end('Not found');
   }
-}).listen(4173, '127.0.0.1');
+  });
+}
+
+if(require.main === module) createStaticServer().listen(4173, '127.0.0.1');
+
+module.exports = {createStaticServer};
