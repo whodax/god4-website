@@ -51,10 +51,14 @@ The second import reproduced all 531 published artifacts byte for byte. The publ
 
 All 561 unit tests passed, and asset validation passed for all nine Reader editions. The first focused browser run recorded 40 passes and one failure. The Word Study runtime changed on disk during that run, so the old-tab upgrade check compared two different alignment asset hashes. The rerun against the fixed runtime recorded passes for all 11 Shell 91-to-92 upgrade cases, including the old-tab case and all three viewport sizes. Both runs recorded every case result before the Windows runner stalled during server teardown and was interrupted. The focused cases covered corrected Greek ownership and offline reload, exact historical English display, Close and Reader recovery, translation isolation and Ethiopian reading.
 
-Cloudflare deployed runtime commit `83230d405f9600209d065a6a28beb2b6fca98cdd` to the [Shell 92 preview](https://cfc52d25.god4-us.pages.dev/#companion). Hosted HTTP checks returned 200 and verified the service worker, alignment runtime, catalog index and both completion-book chapter payloads against the local build. Hosted Chromium timed out on initial navigation from this environment. Physical acceptance for the three cases below is pending.
+Cloudflare deployed runtime commit `83230d405f9600209d065a6a28beb2b6fca98cdd` to the [Shell 92 preview](https://cfc52d25.god4-us.pages.dev/#companion). Hosted HTTP checks returned 200 and verified the service worker, alignment runtime, catalog index and both completion-book chapter payloads against the local build. Hosted Chromium timed out on initial navigation from this environment. All three hosted Android acceptance checks passed on the runtime named above.
 
-## Physical acceptance for Shell 92 changes
+## Hosted Android and TalkBack acceptance
 
-- **Touchscreen**. In KJV 1 John 2:5, select the first and then the final *him*. Confirm each highlights a different Greek word. Select *hereby* and confirm two Greek words highlight.
-- **Android TalkBack and offline**. Load that verse online, open Word Study on the final *him*, close and verify focus returns, then reload offline and check the same word.
-- **Touchscreen**. In KJV Matthew 16:13, select *Caesarea*. Confirm the original-language highlight appears and the displayed spelling remains *Caesarea*.
+The project owner confirmed these checks passed on hosted runtime `83230d405f9600209d065a6a28beb2b6fca98cdd`.
+
+| Check | Result |
+| --- | --- |
+| KJV 1 John 2:5 — corrected Greek highlights | Pass |
+| KJV 1 John 2:5 — TalkBack and offline reload | Pass |
+| KJV Matthew 16:13 — Caesarea spelling and highlight | Pass |
