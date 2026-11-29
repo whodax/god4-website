@@ -16,7 +16,7 @@ const spellings=new Map([
 ]);
 const typography=/\b(?:Cæsarea|Cæsar|Caesarea|Caesar|Judæa|Judaea|Galilæans|Galilaeans|Zacchæus|Zacchaeus|Arimathæa|Arimathaea|instructers|Maran-atha|can not|Can not)\b|[\u00e6\u00c6\u2013\u2018\u2019]|\bLORD(?= said unto my Lord)/g;
 
-function spellingFrame(text,editorial=false){
+function spellingFrame(text,editorial=false,morphological=false){
   let value='',start=0;
   const boundaries=new Map([[0,0]]);
   const append=(from,to)=>{
@@ -26,7 +26,9 @@ function spellingFrame(text,editorial=false){
     }
   };
   const equivalents=new Map([['what soever','whatsoever'],['What soever','Whatsoever'],['Where unto','Whereunto'],['Where in','Wherein'],['evil doer','evildoer'],['Hymenaeus','Hymeneus']]);
-  const pattern=editorial?new RegExp(typography.source+'|\\b(?:what soever|What soever|Where unto|Where in|evil doer|Hymenaeus)\\b','g'):typography;
+  const extra=morphological?[['where unto','whereunto'],['where in','wherein'],['where of','whereof'],['where by','whereby'],['here in','herein'],['cloke','cloak'],['shew','show'],['shewed','showed'],['sheweth','showeth'],['throughly','thoroughly']]:[];
+  for(const [from,to] of extra)equivalents.set(from,to);
+  const pattern=editorial?new RegExp(typography.source+'|\\b(?:what soever|What soever|Where unto|Where in|evil doer|Hymenaeus'+(extra.length?'|'+extra.map(([word])=>word).join('|'):'')+')\\b','g'):typography;
   for(const match of text.matchAll(pattern)){
     const [word]=match;
     append(start,match.index);
@@ -48,9 +50,9 @@ function projectKjvHistoricalSpelling(source,target,groups){
   }));
 }
 
-function projectKjvMixedEditorial(source,target,groups){
+function projectKjvMixedEditorial(source,target,groups,morphological=false){
   const previous=projectKjvHistoricalSpelling(source,target,groups);
-  const a=spellingFrame(source,true), b=spellingFrame(target,true);
+  const a=spellingFrame(source,true,morphological), b=spellingFrame(target,true,morphological);
   if(a.value===source&&b.value===target) return previous;
   const offsets=new Map([...a.boundaries].map(([normalized,original])=>[original,normalized]));
   const remap=(rows,get)=>rows.flatMap(([spans,positions])=>{

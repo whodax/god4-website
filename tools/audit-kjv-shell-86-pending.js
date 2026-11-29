@@ -31,6 +31,8 @@ async function audit(osis,scrivener,notice,onIncomplete){
   if(corpusCompletion) names.push('kjv-corpus-completion');
   const anchored=fs.existsSync(path.join(root,'kjv-anchored','index.json'));
   if(anchored) names.push('kjv-anchored');
+  const morphological=fs.existsSync(path.join(root,'kjv-morphology','index.json'));
+  if(morphological) names.push('kjv-morphology');
   const indexes=Object.fromEntries(names.map(folder=>[folder,read(folder,'index.json')]));
   const report={missing:[],partial:[],full:0,reasons:{},boundaryLeads:[]};
   for(const [i,bookId] of canon.order('kjv').entries()){
@@ -61,7 +63,7 @@ async function audit(osis,scrivener,notice,onIncomplete){
           const hit=await engine.lookupScrivenerWitness(context);
           if(hit){records=hit.records;result=hit.alignment;}
         }
-        for(const [folder,method] of [['extensions','lookupExtension'],['continuations','lookupContinuation'],['growth','lookupGrowth'],['kjv-completion','lookupCompletion'],['kjv-expansion','lookupKjvExpansion'],['kjv-advancement','lookupKjvAdvancement'],['kjv-convergence','lookupKjvConvergence'],['kjv-corpus-completion','lookupKjvCorpusCompletion'],['kjv-anchored','lookupKjvAnchored']]){
+        for(const [folder,method] of [['extensions','lookupExtension'],['continuations','lookupContinuation'],['growth','lookupGrowth'],['kjv-completion','lookupCompletion'],['kjv-expansion','lookupKjvExpansion'],['kjv-advancement','lookupKjvAdvancement'],['kjv-convergence','lookupKjvConvergence'],['kjv-corpus-completion','lookupKjvCorpusCompletion'],['kjv-anchored','lookupKjvAnchored'],['kjv-morphology','lookupKjvMorphology']]){
           if(!available(folder)) continue;
           const hit=await engine[method](context,records,result);
           if(!hit) throw Error('Published '+folder+' missing at '+bookId+' '+coordinate);
@@ -106,7 +108,7 @@ async function audit(osis,scrivener,notice,onIncomplete){
     }
   }
   if(completion){
-    const accepted=anchored?require('../docs/shell-92-kjv-pending.json'):corpusCompletion?require('../docs/shell-91-kjv-pending.json'):convergence?require('../docs/shell-90-kjv-pending.json'):advancement?require('../docs/shell-89-kjv-pending.json'):expansion?require('../docs/shell-88-kjv-pending.json'):require('../docs/shell-87-kjv-pending.json');
+    const accepted=morphological?require('../docs/shell-93-kjv-pending.json'):anchored?require('../docs/shell-92-kjv-pending.json'):corpusCompletion?require('../docs/shell-91-kjv-pending.json'):convergence?require('../docs/shell-90-kjv-pending.json'):advancement?require('../docs/shell-89-kjv-pending.json'):expansion?require('../docs/shell-88-kjv-pending.json'):require('../docs/shell-87-kjv-pending.json');
     const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
     const partial=new Set(report.partial.map(key)),missing=new Set(report.missing.map(key));
     report.baselineCohort={};

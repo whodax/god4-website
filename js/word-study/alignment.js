@@ -485,11 +485,18 @@
   var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
   var completionCatalog={base:'/data/word-study/alignment/kjv-completion/',revision:'Shell 88 KJV completion'};
   var kjvExpansionCatalog={base:'/data/word-study/alignment/kjv-expansion/',revision:'Shell 89 KJV alignment'};
+  var kjvMorphologyCatalog={base:'/data/word-study/alignment/kjv-morphology/',revision:'Shell 94 KJV alignment'};
   var kjvAnchoredCatalog={base:'/data/word-study/alignment/kjv-anchored/',revision:'Shell 93 KJV alignment'};
   var kjvCorpusCompletionCatalog={base:'/data/word-study/alignment/kjv-corpus-completion/',revision:'Shell 92 KJV alignment'};
   var kjvConvergenceCatalog={base:'/data/word-study/alignment/kjv-convergence/',revision:'Shell 91 KJV alignment'};
   var kjvAdvancementCatalog={base:'/data/word-study/alignment/kjv-advancement/',revision:'Shell 90 KJV alignment'};
   var extensionMethods={
+    'hebrew-morphological-scope-ult':'KJV lexical scope and unfoldingWord native morphology',
+    'hebrew-morphological-scope-berean':'KJV lexical scope and independently positioned Berean morphology',
+    'hebrew-morpheme-ult':'Verified Hebrew grammatical expression with unfoldingWord scope',
+    'hebrew-morpheme-berean':'Verified Hebrew grammatical expression with Berean scope',
+    'hebrew-reviewed-phrase':'KJV phrase and independently reviewed Hebrew position',
+    'scrivener-positioned-scope':'KJV English and ordered Scrivener 1894 Greek positions',
     'hebrew-local-scope':'KJV wording and independently positioned Hebrew or Aramaic phrase',
     'hebrew-anchored-phrase':'KJV phrase with matching independent Hebrew or Aramaic positions',
     'greek-ult-exact-scope':'CrossWire KJV and independently positioned Greek scope',
@@ -531,6 +538,7 @@
       extensionIndex(kjvConvergenceCatalog);
       extensionIndex(kjvCorpusCompletionCatalog);
       extensionIndex(kjvAnchoredCatalog);
+      extensionIndex(kjvMorphologyCatalog);
     }
   }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
@@ -541,13 +549,13 @@
     var data=extensionIndex(catalog).then(async function(index){
       if(!index?.[edition]?.[context.bookId]?.[context.chapter]?.includes(context.verse)) return null;
       var chapter=await loadChapter(catalog.base+context.bookId+'/'+context.chapter+'.json');
-      var alternateClause=(catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog)&&edition==='kjv'&&chapter?.sameVerse?.[context.verse];
-      if(alternateClause) return matchSameVerse(context,records,previous,alternateClause);
+      var alternateClause=(catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog||catalog===kjvMorphologyCatalog)&&edition==='kjv'&&chapter?.sameVerse?.[context.verse];
+      if(alternateClause&&catalog!==kjvMorphologyCatalog) return matchSameVerse(context,records,previous,alternateClause);
       var cross=catalog===continuationCatalog&&edition==='kjv'&&chapter?.crossVerse?.[context.verse];
       var row=chapter?.editions?.[edition]?.[context.verse];
       if(!Array.isArray(row)||row[0]!==context.verseText||!Array.isArray(row[3])||
         !row[3].length||row[3].some(function(method){return !Object.hasOwn(extensionMethods,method);})||
-        !['reader','scrivener'].includes(row[4])) return cross?matchCrossVerse(context,records,previous,cross):null;
+        !['reader','scrivener'].includes(row[4])) return alternateClause?matchSameVerse(context,records,previous,alternateClause):cross?matchCrossVerse(context,records,previous,cross):null;
       var witness=chapter.witnesses?.[row[1]];
       var source={title:editionNames[edition]+' / '+row[3].map(function(method){return extensionMethods[method];}).join(', '),
         reference:catalog.base+'NOTICE.md',revision:catalog.revision,reviewedBy:'GOD4.us exact spans and positional validation'};
@@ -567,7 +575,7 @@
       var groups=previous?.status==='available'?previous.groups:[];
       var removed=[];
       if(row[7]!==undefined){
-        if((catalog!==kjvCorpusCompletionCatalog&&catalog!==kjvAnchoredCatalog)||edition!=='kjv'||!row[3].includes('kjv-clause-repair')||
+        if((catalog!==kjvCorpusCompletionCatalog&&catalog!==kjvAnchoredCatalog&&catalog!==kjvMorphologyCatalog)||edition!=='kjv'||!row[3].includes('kjv-clause-repair')||
           !Array.isArray(row[7])||!row[7].length) return null;
         var signatures=new Set(row[7].map(item=>JSON.stringify(item)));
         for(var group of groups){
@@ -576,8 +584,8 @@
         if(signatures.size||removed.length!==row[7].length) return null;
         groups=groups.filter(group=>!removed.includes(group));
       }
-      var sharedGrammar=row[3].includes('greek-inflection')||
-        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog||catalog===kjvCorpusCompletionCatalog||catalog===kjvAnchoredCatalog)&&row[3].includes('kjv-passage-syntax');
+      var sharedGrammar=row[3].includes('greek-inflection')||catalog===kjvMorphologyCatalog&&(row[3].includes('hebrew-morpheme-ult')||row[3].includes('hebrew-morpheme-berean'))||
+        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog||catalog===kjvCorpusCompletionCatalog||catalog===kjvAnchoredCatalog||catalog===kjvMorphologyCatalog)&&row[3].includes('kjv-passage-syntax');
       var added=supplement.groups.filter(function(candidate,index){
         var grammatical=sharedGrammar&&row[6]?.includes(index);
         return !groups.some(function(group){
@@ -587,7 +595,7 @@
             });});
         });
       });
-      if(!added.length) return cross?matchCrossVerse(context,records,previous,cross):null;
+      if(!added.length) return alternateClause?matchSameVerse(context,records,previous,alternateClause):cross?matchCrossVerse(context,records,previous,cross):null;
       if(removed.length&&(added.length!==supplement.groups.length||removed.some(group=>
         group.english.some(span=>!added.some(next=>next.english.some(newSpan=>
           newSpan.start<=span.start&&span.end<=newSpan.end)))))) return null;
@@ -596,6 +604,10 @@
         if(sharedGrammar&&row[6]?.includes(supplement.groups.indexOf(group))) group.grammatical=true;
       });
       var alignment={status:'available',groups:groups.concat(added),source:groups.length?previous.source:source};
+      if(alternateClause){
+        var combined=matchSameVerse(context,records,alignment,alternateClause);
+        return combined?Object.assign(combined,removed.length?{removed:removed}:{}):null;
+      }
       return (cross&&matchCrossVerse(context,records,alignment,cross))||{status:'available',records:records,alignment:alignment,...(removed.length?{removed:removed}:{})};
     }).catch(function(){return null;});
     return Promise.race([data,new Promise(function(resolve){timer=setTimeout(function(){resolve(null);},3000);})])
@@ -685,6 +697,9 @@
   }
   function lookupKjvConvergence(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvConvergenceCatalog):null;
+  }
+  function lookupKjvMorphology(context,records,previous){
+    return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvMorphologyCatalog):null;
   }
   function lookupKjvAnchored(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvAnchoredCatalog):null;
@@ -1081,6 +1096,74 @@
     return null;
   }
 
+  function kjvExpandedDefinition(study,records,alignment){
+    if(study.translationId!=='kjv'||alignment?.status!=='available'||!Number.isInteger(study.englishStart)||
+      study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord) return null;
+    var word=study.displayWord.toLowerCase(),book=study.bookId,text=study.verseText;
+    var before=text.slice(0,study.englishStart),after=text.slice(study.englishEnd);
+    var owners=new Set(matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd}).flatMap(function(g){return g.original;}));
+    var native=records.filter(function(r){return r.status==='authoritative'&&owners.has(r.panelTokenIndex??r.tokenIndex);});
+    var noun=/^N-/,verb=/^V-/,hn=/^H(?:[^/]+\/)*N/,hv=/^H(?:[^/]+\/)*V/;
+    var narrative=['matthew','mark','luke','john','acts'].includes(book);
+    var letters=['romans','1-corinthians','2-corinthians','galatians','ephesians','philippians','colossians','1-thessalonians','2-thessalonians','1-timothy','2-timothy','titus','philemon','hebrews','james','1-peter','2-peter','1-john','2-john','3-john','jude'].includes(book);
+    var history=['genesis','exodus','leviticus','numbers','deuteronomy','joshua','judges','ruth','1-samuel','2-samuel','1-kings','2-kings','1-chronicles','2-chronicles','ezra','nehemiah','esther'].includes(book);
+    function sense(ids,morph,definition,label,pos){
+      var r=native.find(function(r){return ids.includes(r.strongsNumber)&&morph.test(r.morphology);});
+      return r?{partOfSpeech:pos||'noun',definition:definition,source:'Scripture context · '+label+' ('+r.strongsNumber+')'}:null;
+    }
+    if(word==='jesus'&&study.displayWord==='Jesus'){
+      if((book==='acts'&&study.chapter===7&&study.verse===45)||(book==='hebrews'&&study.chapter===4&&study.verse===8)) return null;
+      if(/^\s+Christ\b/.test(after)||/\bChrist\s*$/.test(before)) return sense(['G2424'],noun,'Jesus, identified here as the Messiah by the adjoining title Christ.','Greek Iesous','proper noun');
+      if(narrative&&/^\s+(?:said|answered|spake|cried|went|came|entered|called|took|sent|healed|rebuked|turned|departed)\b/i.test(after)) return sense(['G2424'],noun,'Jesus of Nazareth, whose speech or action the account describes next.','Greek Iesous','proper noun');
+      if(letters&&/\bLord\s*$/.test(before)) return sense(['G2424'],noun,'Jesus, named here as the Lord whom the believing community serves.','Greek Iesous','proper noun');
+    }
+    if(word==='lord'&&/^\s+Jesus(?:\s+Christ)?\b/.test(after)) return sense(['G2962'],noun,'The title identifying Jesus as master and the one to whom the community owes allegiance.','Greek kyrios');
+    if(word==='god'&&study.displayWord==='God'){
+      if(/\bLORD\s*$/.test(before)) return sense(['H430'],hn,'God, identified by the adjoining personal name LORD, the name YHWH used for Israel’s God.','Hebrew elohim','proper noun');
+      if(/\bSon of\s*$/.test(before)) return sense(['G2316'],noun,'God, named here in the title Son of God that describes Jesus’ relationship to him.','Greek theos','proper noun');
+      if(/^\s+(?:our\s+|the\s+|and\s+(?:our\s+)?)?Father\b/i.test(after)) return sense(['G2316'],noun,'God, addressed or described here as Father.','Greek theos','proper noun');
+    }
+    if(word==='lord'&&study.displayWord==='LORD'){
+      if(/\b(?:Thus saith the|saith the)\s*$/.test(before)) return sense(['H3068'],hn,'YHWH, Israel’s God, identified as the source of the prophetic message being spoken.','Hebrew YHWH','proper noun');
+      if(/\b(?:praise|bless|worship|thank|sing unto|give thanks unto)(?: ye)? (?:the )?$/i.test(before)) return sense(['H3068'],hn,'YHWH, Israel’s God, whom this passage calls people to praise or worship.','Hebrew YHWH','proper noun');
+    }
+    if(word==='israel'&&/\b(?:children|sons|tribes) of(?: the children of)?\s*$/i.test(before)) return sense(['H3478'],hn,'The Israelite people, described here as descendants or tribes of Israel.','Hebrew Yisrael','proper noun');
+    if(word==='moses'&&history&&/\b(?:LORD|God)\b/.test(text)&&/\b(?:commanded|spake|said|law)\b/i.test(text)) return sense(['H4872'],hn,'Moses, Israel’s leader, who receives or communicates God’s directions in this passage.','Hebrew Mosheh','proper noun');
+    if(word==='aaron'&&['exodus','leviticus','numbers'].includes(book)&&/\b(?:priest|anoint|incense|garments|altar)\b/i.test(text)) return sense(['H175'],hn,'Aaron, identified here in connection with the priesthood and Israel’s worship.','Hebrew Aharon','proper noun');
+    if(word==='judah'&&/\b(?:tribe|house) of\s*$/i.test(before)) return sense(['H3063'],hn,'The tribe or people of Judah, rather than the individual ancestor who bore the name.','Hebrew Yehudah','proper noun');
+    if(word==='jerusalem'&&(history||narrative)&&/\b(?:to|unto|in|at|from)\s*$/i.test(before)) return sense(['H3389','G2414','G2419'],/^(?:H(?:[^/]+\/)*N|N-)/,'Jerusalem, the city named as a destination or location in this account.','Hebrew Yerushalayim / Greek Hierosolyma','proper noun');
+    if(/^brethren$/.test(word)&&letters&&/^\s*[,;:]/.test(after)&&/(?:^|[,;:])\s*(?:(?:my|dearly beloved|beloved|holy)\s+)?$/i.test(before)) return sense(['G80'],noun,'Fellow believers addressed as members of the same spiritual family.','Greek adelphos');
+    if(/^church(?:es)?$/.test(word)&&letters) return sense(['G1577'],noun,'A community of believers in Jesus. This letter addresses or refers to such a gathered community.','Greek ekklesia');
+    if(word==='saints'&&letters&&!(book==='jude'&&study.verse===14)&&!(book==='1-thessalonians'&&study.chapter===3&&study.verse===13)) return sense(['G40'],/^A-[NGDAV]P/,'People set apart for God, named here as members of the believing community.','Greek hagios');
+    if((word==='spirit'||word==='ghost')&&/\bHoly\s*$/.test(before)) return sense(['G4151'],noun,'God’s Holy Spirit, distinguished here by the word Holy from other uses of spirit.','Greek pneuma');
+    if(word==='spirit'&&/\b(?:unclean|evil|foul)\s*$/i.test(before)) return sense(['G4151'],noun,'An evil or unclean spirit, distinguished here from God’s Spirit.','Greek pneuma');
+    if(word==='spirit'&&/\b(?:my|his|her|thy|your|our)\s*$/i.test(before)&&/\b(?:rejoic|griev|troubl|refresh|rest|sigh|fervent)\w*\b/i.test(text)) return sense(['G4151'],noun,'The person’s inner life or disposition, described here through an emotion or response.','Greek pneuma');
+    if(/^hearts?$/.test(word)&&/\b(?:my|his|her|thy|your|our|their|thine|mine)\s*$/i.test(before)&&/\b(?:believ|think|thought|purpose|understand|love|harden|sorrow|rejoic|imagin|wisdom)\w*\b/i.test(text)) return sense(['G2588','H3820','H3824'],/^(?:N-|H(?:[^/]+\/)*N)/,'The person’s inner life of thought, intention and feeling. The passage describes a belief, decision or response there.','Greek kardia / Hebrew lev');
+    if(word==='hand'&&/\b(?:deliver|delivered|delivereth|saved|rescue|rescued)\b/i.test(before)&&/\b(?:into|from|out of) (?:the |thine? |his |their |my |your )?$/i.test(before)) return sense(['H3027','G5495'],/^(?:N-|H(?:[^/]+\/)*N)/,'Power or control. Being delivered into or out of a hand means coming under or escaping someone’s control.','Hebrew yad / Greek cheir');
+    if(word==='walk'&&letters&&/^\s+(?:in\s+(?:love|the Spirit|truth|wisdom)|by faith|worthy)\b/i.test(after)) return sense(['G4043'],verb,'To conduct your life in the way named next. Walking is an image for everyday behavior here.','Greek peripateo','verb');
+    if(word==='flesh'&&book==='galatians'&&study.chapter===5&&[16,17,19,24].includes(study.verse)) return sense(['G4561'],noun,'Human desires that resist God’s Spirit. Paul contrasts their influence with life guided by the Spirit.','Greek sarx');
+    if(/^lusts?$/.test(word)&&/\b(?:flesh|evil|worldly|war against|deceitful|ungodly)\b/i.test(text)) return sense(['G1939'],noun,'Harmful desires or cravings, identified here with conduct opposed to God’s way.','Greek epithymia');
+    if(word==='fear'&&book==='proverbs'&&/^\s+of the LORD\b/.test(after)) return sense(['H3374'],hn,'Reverent respect for the LORD, presented here as the foundation of wisdom and right conduct.','Hebrew yirah');
+    if(/^sins?$/.test(word)&&!/^\s+offerings?\b/i.test(after)&&/\b(?:forgiv|forgav|remission|confess|repent)\w*\b/i.test(text)) return sense(['G266','H2403'],/^(?:N-|H(?:[^/]+\/)*N)/,'Wrongdoing against God, considered here in connection with confession, repentance or forgiveness.','Greek hamartia / Hebrew chattath');
+    if(word==='grace'&&letters&&/\bpeace\b/i.test(text)&&study.chapter===1&&study.verse<=7) return sense(['G5485'],noun,'God’s freely given favor and kindness, wished for the readers in this letter’s greeting.','Greek charis');
+    if(word==='peace'&&letters&&/\bgrace\b/i.test(text)&&study.chapter===1&&study.verse<=7) return sense(['G1515'],noun,'Well-being and wholeness from God, wished for the readers alongside grace in the greeting.','Greek eirene');
+    if(word==='faith'&&narrative&&/\b(?:made thee whole|saved thee|healed|healing)\b/i.test(text)) return sense(['G4102'],noun,'Trust in Jesus, described here in connection with a person’s healing or rescue.','Greek pistis');
+    if(word==='blood'&&/^\s+of (?:Jesus|Christ|the Lamb)\b/.test(after)) return sense(['G129'],noun,'Jesus’ life given in death, expressed through the image of his blood in this passage.','Greek haima');
+    if(word==='lamb'&&study.displayWord==='Lamb'&&book==='revelation') return sense(['G721'],noun,'The title used for Jesus in this vision, portraying him as the sacrificial Lamb.','Greek arnion');
+    if(word==='sealed'&&book==='revelation'&&study.chapter===7&&study.verse<=8) return sense(['G4972'],verb,'Marked with a seal identifying them as God’s servants.','Greek sphragizo','verb');
+    if(word==='suburbs'&&/^(?:numbers|joshua|1-chronicles)$/.test(book)&&/\b(?:cities|city|cattle|fields)\b/i.test(text)) return sense(['H4054'],hn,'Open land around the town, set aside for pasture and livestock.','Hebrew migrash');
+    if(word==='cloke'&&book==='2-timothy'&&study.chapter===4&&study.verse===13) return sense(['G5341'],noun,'An outer garment. Paul asks Timothy to bring the one he left at Troas.','Greek phailones');
+    if(word==='listen'&&book==='isaiah'&&study.chapter===49&&study.verse===1) return sense(['H8085'],hv,'Pay attention to what the speaker is about to say. The command addresses people in the distant coastlands.','Hebrew shama','verb');
+    if(word==='loving'&&book==='isaiah'&&study.chapter===56&&study.verse===10) return sense(['H157'],hv,'Fond of sleeping. The passage uses this to describe Israel’s inattentive watchmen.','Hebrew ahav','verb');
+    if(word==='loving'&&book==='proverbs'&&study.chapter===5&&study.verse===19) return sense(['H158'],hn,'Lovely or dear. The doe is an image for the wife whose love the reader is urged to cherish.','Hebrew ahavim','adjective');
+    if(word==='loving'&&book==='proverbs'&&study.chapter===22&&study.verse===1) return sense(['H2896'],/^HA/,'Good or kind. The proverb says that enjoying others’ goodwill is worth more than riches.','Hebrew tov','adjective');
+    if(word==='news'&&book==='proverbs'&&study.chapter===25&&study.verse===25) return sense(['H8052'],hn,'A report from far away. The proverb compares the welcome report to refreshing water.','Hebrew shemuah');
+    if(word==='brothers'&&book==='numbers'&&study.chapter===36&&study.verse===11) return sense(['H1730'],hn,'The women’s paternal uncles, whose sons they married.','Hebrew dod');
+    if(/^words?$/.test(word)&&/^\s+of (?:God|the Lord)\b/.test(after)) return sense(['G3056','G4487','H1697'],/^(?:N-|H(?:[^/]+\/)*N)/,'A message or utterance attributed to God. The phrase identifies the source of what is spoken.','Greek logos / rhema; Hebrew dabar');
+    if(word==='seed'&&book==='genesis'&&[12,13,15,17,22,24,26,28].includes(study.chapter)&&/\b(?:covenant|multiply|stars|nations|number)\b/i.test(text)) return sense(['H2233'],hn,'Descendants. God’s promise concerns the family and people who will come from the person addressed.','Hebrew zera');
+    return null;
+  }
+
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
     var term = study.displayWord;
@@ -1213,14 +1296,14 @@
         partOfSpeech=contextual[4]||partOfSpeech;
       }
     }
-    if(!sense) return null;
+    if(!sense) return kjvExpandedDefinition(study,records,alignment);
     var linked = new Set(matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd})
       .flatMap(function(group){ return group.original; }));
     if(!records.some(function(record){
       return linked.has(record.panelTokenIndex??record.tokenIndex) && record.strongsNumber === sense[0] && noun.test(record.morphology);
-    })) return null;
+    })) return kjvExpandedDefinition(study,records,alignment);
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));

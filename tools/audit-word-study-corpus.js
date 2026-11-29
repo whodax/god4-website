@@ -31,15 +31,15 @@ function supplied(text,id){
   return id==='kjv'?[...text.matchAll(/\[[^\]]*\]/g)].map(word=>[word.index,word.index+word[0].length]):[];
 }
 
-function runtime(){
+function runtime(inputCode){
   const realm=vm.createContext({BibleCanon:canon,AbortController,setTimeout,clearTimeout,async fetch(file){
     const filename=repo(file.replace(/^\//,''));
     return {ok:fs.existsSync(filename),json:async()=>JSON.parse(fs.readFileSync(filename,'utf8'))};
   }});
-  const code=fs.readFileSync(repo('js/word-study/alignment.js'),'utf8');
+  const code=inputCode||fs.readFileSync(repo('js/word-study/alignment.js'),'utf8');
   // Collect coordinate gates from the actual production catalog without exporting them to the Reader.
   vm.runInContext(code.replace('lookup:createProvider(reviewedCatalog).lookup};',
-    'catalog:reviewedCatalog,lookup:createProvider(reviewedCatalog).lookup};'),realm);
+    'catalog:reviewedCatalog,sourceIdentities:{trSource,webSource,webExpanded,webBerean,webConsensus,webClearHebrew,webClearGreek},lookup:createProvider(reviewedCatalog).lookup};'),realm);
   return realm.WordStudyAlignment;
 }
 
@@ -82,8 +82,12 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true}={}){
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,definitionBaseline=null}={}){
   const engine=runtime(), lookup=provider(), definitions=dictionary();
+  const baselineDefinitions=definitionBaseline?runtime(definitionBaseline):null;
+  const baselineSources=new Map(baselineDefinitions?Object.entries(engine.sourceIdentities)
+    .map(([name,source])=>[source,baselineDefinitions.sourceIdentities[name]]):[]);
+  const preservedDefinitions={};
   const key=({translationId,bookId,chapter,verse})=>[translationId,bookId,chapter,verse].join(':');
   const inline=new Set(engine.catalog.map(key));
   const indexes=Object.fromEntries(['web','kjv-tr','editions'].map(id=>[id,read(base+id+'/index.json')]));
@@ -98,7 +102,8 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
   const convergence=includeKjvConvergence&&engine.lookupKjvConvergence&&fs.existsSync(repo(base+'kjv-convergence/index.json'))?read(base+'kjv-convergence/index.json'):null;
   const corpusCompletion=includeKjvCorpusCompletion&&engine.lookupKjvCorpusCompletion&&fs.existsSync(repo(base+'kjv-corpus-completion/index.json'))?read(base+'kjv-corpus-completion/index.json'):null;
   const anchored=includeKjvAnchored&&engine.lookupKjvAnchored&&fs.existsSync(repo(base+'kjv-anchored/index.json'))?read(base+'kjv-anchored/index.json'):null;
-  const report={version:1,baseline:anchored?'83230d405f9600209d065a6a28beb2b6fca98cdd':corpusCompletion?'e250fcebe670abc8a3cfb548ae95785e78bade77':convergence?'b938c105a2f7a8c0225a72a3c4542e019db138df':advancement?'35a45705272025da237bcbb69c4b1694e5202305':kjvExpansion?'5b5e57321e59c41f91f76b74a38dbfa6dbb41863':completion?'574bf8770c413c1516dc2ea27137ede4cb641aa5':growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
+  const morphological=includeKjvMorphology&&engine.lookupKjvMorphology&&fs.existsSync(repo(base+'kjv-morphology/index.json'))?read(base+'kjv-morphology/index.json'):null;
+  const report={version:1,baseline:morphological?'093b792a78c4e84da8c476a3cb26f28ab8707138':anchored?'83230d405f9600209d065a6a28beb2b6fca98cdd':corpusCompletion?'e250fcebe670abc8a3cfb548ae95785e78bade77':convergence?'b938c105a2f7a8c0225a72a3c4542e019db138df':advancement?'35a45705272025da237bcbb69c4b1694e5202305':kjvExpansion?'5b5e57321e59c41f91f76b74a38dbfa6dbb41863':completion?'574bf8770c413c1516dc2ea27137ede4cb641aa5':growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
     editions:{},ethiopian:reportEthiopian(),priority:{},cohorts:{
       shell83:read('docs/shell-83-edition-publication.json').initialBreakdown,
       webReview:read('docs/shell-81-crosswalk-report.json').counts,
@@ -136,7 +141,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             !indexes.editions[id]?.[book]?.[chapter]?.includes(verse)&&!corpus?.[id]?.[book]?.[chapter]?.includes(verse)&&
             !(id==='kjv'&&scrivener?.[book]?.[chapter]?.includes(verse))&&
             !extensions?.[id]?.[book]?.[chapter]?.includes(verse)&&!continuation?.[id]?.[book]?.[chapter]?.includes(verse)&&
-            !growth?.[id]?.[book]?.[chapter]?.includes(verse)&&!completion?.[id]?.[book]?.[chapter]?.includes(verse)&&!kjvExpansion?.[id]?.[book]?.[chapter]?.includes(verse)&&!advancement?.[id]?.[book]?.[chapter]?.includes(verse)&&!convergence?.[id]?.[book]?.[chapter]?.includes(verse)&&!corpusCompletion?.[id]?.[book]?.[chapter]?.includes(verse)&&!anchored?.[id]?.[book]?.[chapter]?.includes(verse)) continue;
+            !growth?.[id]?.[book]?.[chapter]?.includes(verse)&&!completion?.[id]?.[book]?.[chapter]?.includes(verse)&&!kjvExpansion?.[id]?.[book]?.[chapter]?.includes(verse)&&!advancement?.[id]?.[book]?.[chapter]?.includes(verse)&&!convergence?.[id]?.[book]?.[chapter]?.includes(verse)&&!corpusCompletion?.[id]?.[book]?.[chapter]?.includes(verse)&&!anchored?.[id]?.[book]?.[chapter]?.includes(verse)&&!morphological?.[id]?.[book]?.[chapter]?.includes(verse)) continue;
           let {records}=await lookup.lookupVerse(context);
           let resolved=engine.lookup(context,records);
           if(resolved?.status!=='available'&&id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse)){
@@ -211,6 +216,22 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             if(resolved?.status==='available'&&(!records.every((record,i)=>extra.records[i]===record)||!resolved.groups.filter(group=>!extra.removed?.includes(group)).every((group,i)=>extra.alignment.groups[i]===group))) throw Error('Accepted KJV witness or alignment changed at '+key(context));
             records=extra.records;resolved=extra.alignment;
           }
+          const baselineSource=baselineSources.get(resolved?.source);
+          const beforeDefinitions=baselineDefinitions?{records,alignment:baselineSource?{...resolved,source:baselineSource}:resolved}:null;
+          if(morphological?.[id]?.[book]?.[chapter]?.includes(verse)){
+            const extra=await engine.lookupKjvMorphology(context,records,resolved);
+            if(!extra) throw Error('Published KJV morphological unavailable for '+key(context));
+            if(resolved?.status==='available'&&(!records.every((record,i)=>extra.records[i]===record)||!resolved.groups.filter(group=>!extra.removed?.includes(group)).every((group,i)=>extra.alignment.groups[i]===group))) throw Error('Accepted KJV witness or alignment changed at '+key(context));
+            if(extra.removed?.length){
+              const allowed=require('./word-study-kjv-morphology-evidence.json').syntax[[book,chapter,verse].join(':')]?.remove;
+              const actual=extra.removed.map(group=>[group.english.map(({start,end})=>[start,end]),group.original]);
+              if(JSON.stringify(actual)!==JSON.stringify(allowed)) throw Error('Unreviewed ownership correction at '+key(context));
+              const covers=(group,word)=>group.english.some(span=>span.start<=word.start&&span.end>=word.end);
+              if(eligible.some(word=>extra.removed.some(group=>covers(group,word))&&!extra.alignment.groups.some(group=>covers(group,word))))
+                throw Error('Previously verified English word lost at '+key(context));
+            }
+            records=extra.records;resolved=extra.alignment;
+          }
           if(resolved?.status!=='available') continue;
           let matched=0;
           for(const word of eligible){
@@ -224,6 +245,14 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             matched++;
             const linked=engine.contextualDefinition({...context,displayWord:word.displayWord,
               englishStart:word.start,englishEnd:word.end},records,resolved);
+            if(beforeDefinitions?.alignment?.status==='available'){
+              const earlier=baselineDefinitions.contextualDefinition({...context,displayWord:word.displayWord,
+                englishStart:word.start,englishEnd:word.end},beforeDefinitions.records,beforeDefinitions.alignment);
+              if(earlier){
+                if(JSON.stringify(earlier)!==JSON.stringify(linked))throw Error('Accepted definition changed at '+key(context)+' '+word.displayWord);
+                preservedDefinitions[id]=(preservedDefinitions[id]||0)+1;
+              }
+            }
             if(linked) summary.linkedContextDefinitions++;
             if(kjvForms){
               const form=kjvForms.get(word.term);
@@ -257,6 +286,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
     if(kjvForms) report.kjvTop500=Object.fromEntries([...kjvForms]
       .sort(([a,x],[b,y])=>y.eligible-x.eligible||(a<b?-1:a>b?1:0)).slice(0,500));
   }
+  if(baselineDefinitions)report.definitionPreservation=preservedDefinitions;
   return report;
 }
 

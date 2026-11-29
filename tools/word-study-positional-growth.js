@@ -53,7 +53,7 @@ function anchoredGroups(groups,pairs,m,n){
 }
 
 const fold=word=>word.normalize('NFD').replace(/\p{Mark}/gu,'').toLowerCase().replace(/\u03c2/g,'\u03c3');
-function greekCrosswalk(text,parsed,records,project=projectExactTypography){
+function greekCrosswalk(text,parsed,records,project=projectExactTypography,morphologyKey=value=>value){
   if(!parsed||parsed.reason||!Array.isArray(parsed.tags)||!records.length||
     records.some((record,i)=>record.tokenIndex!==i||record.status!=='authoritative'||record.language!=='greek')) return [];
   const native=[],owners=new Map(),groups=new Map();
@@ -65,7 +65,7 @@ function greekCrosswalk(text,parsed,records,project=projectExactTypography){
     if(positions.some(n=>!Number.isInteger(n)||n<0||n>160)) return [];
     const entry=groups.get(key)||{spans:[],positions,split};
     for(const [offset,position] of positions.entries()){
-      const tuple=[fold(forms[offset]),ids[offset],morphology[offset]].join('|');
+      const tuple=[fold(forms[offset]),ids[offset],morphologyKey(morphology[offset],ids[offset])].join('|');
       if(owners.has(position)&&(owners.get(position)!==key||native[position]!==tuple||
         entry.split!==split||!/^x-split-\d+$/.test(split))) return [];
       native[position]=tuple;
@@ -75,7 +75,7 @@ function greekCrosswalk(text,parsed,records,project=projectExactTypography){
     groups.set(key,entry);
   }
   if(native.length!==owners.size) return [];
-  const pairs=forcedPositions(native,records,(a,b)=>a===[fold(b.surface),b.strongsNumber,b.morphology].join('|'));
+  const pairs=forcedPositions(native,records,(a,b)=>a===[fold(b.surface),b.strongsNumber,morphologyKey(b.morphology,b.strongsNumber)].join('|'));
   const eligible=wholeWordGroups(parsed.text,[...groups.values()].filter(g=>g.spans.length).map(g=>[g.spans,g.positions]));
   const mapped=project(parsed.text,text,eligible);
   if(!mapped) return [];
@@ -93,7 +93,7 @@ function positionedConsensus(raw,original,bible,records){
   return [{text:first.english,groups:anchoredGroups(left.alignments,u,witness.length,records.length)},right];
 }
 
-function positionedBerean(bible,records){
+function positionedBerean(bible,records,morphologyCheck=morphology){
   if(bible.rows.some((row,i)=>i&&row.englishOrder<=bible.rows[i-1].englishOrder)) return null;
   const native=bible.rows.filter(row=>row.form).sort((a,b)=>a.order-b.order);
   if(native.some((row,i)=>!Number.isSafeInteger(row.order)||row.order<1||i&&row.order<=native[i-1].order)) return null;
@@ -103,7 +103,7 @@ function positionedBerean(bible,records){
   if(!pairs.size) return null;
   const right=native.flatMap((row,i)=>{
     const actual=records[pairs.get(i)];
-    if(!actual||!morphology(row,actual,true)) return [];
+    if(!actual||!morphologyCheck(row,actual,true)) return [];
     const spans=tokens(bible.english.slice(row.start,row.end)).map(w=>[row.start+w.start,row.start+w.end]);
     return spans.length&&!/[\[\]{}<>]/.test(row.words)?[[spans,[i]]]:[];
   });
@@ -191,7 +191,7 @@ function corroboratedKjvUlt(text,parsed,raw,original,records,project){
   return singles.concat(wholeWordGroups(text,project(parsed.text,text,compound)||[]));
 }
 
-function sparseGreekCrosswalk(text,parsed,records,project){
+function sparseGreekCrosswalk(text,parsed,records,project,morphologyKey=value=>value){
   if(!parsed||parsed.reason||!Array.isArray(parsed.tags)||!records.length||
     records.some((record,i)=>record.tokenIndex!==i||record.status!=='authoritative'||record.language!=='greek')) return [];
   const candidates=[],owners=new Map(),blocked=new Set();
@@ -208,12 +208,12 @@ function sparseGreekCrosswalk(text,parsed,records,project){
     }
     for(const [i,p] of positions.entries()){
       if(owners.has(p)) blocked.add(p);
-      owners.set(p,[fold(forms[i]),ids[i],morphology[i]].join('|'));
+      owners.set(p,[fold(forms[i]),ids[i],morphologyKey(morphology[i],ids[i])].join('|'));
     }
     if(start<end) candidates.push([[[start,end]],positions]);
   }
   const native=Array.from({length:width},(_,i)=>blocked.has(i)?null:owners.get(i));
-  const pairs=forcedPositions(native,records,(a,b)=>a===[fold(b.surface),b.strongsNumber,b.morphology].join('|'));
+  const pairs=forcedPositions(native,records,(a,b)=>a===[fold(b.surface),b.strongsNumber,morphologyKey(b.morphology,b.strongsNumber)].join('|'));
   const eligible=wholeWordGroups(parsed.text,candidates);
   const mapped=project(parsed.text,text,eligible);
   if(!mapped) return [];
@@ -222,4 +222,4 @@ function sparseGreekCrosswalk(text,parsed,records,project){
   return wholeWordGroups(text,anchoredGroups(mapped,pairs,width,records.length));
 }
 
-module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,positionedUlt,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk};
+module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,positionedUlt,positionedBerean,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk};

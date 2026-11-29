@@ -84,13 +84,19 @@ Cloudflare successfully built runtime commit `093b792a78c4e84da8c476a3cb26f28ab8
 
 Hosted Chromium passed all three changed interactions at 320px in dark mode: 1 Thessalonians 5:3's woman/subject distinction, Acts 8:37's dedicated variant and grammatical *that*, and Revelation 7:6's numeral plus withheld participle. A hosted screenshot was inspected. These automated results do not substitute for physical TalkBack acceptance. PR #131 remains a draft; production is untouched.
 
-Only these changed behaviors need physical Android/TalkBack acceptance:
+The project owner confirmed these changed behaviors passed physical Android and TalkBack acceptance on November 29, 2026, using hosted runtime `093b792a78c4e84da8c476a3cb26f28ab8707138`:
 
 1. **KJV 1 Thessalonians 5:3:** select *woman*, then the final *they*. The woman belongs to the participle; *they* belongs to the final escape verb. Tap that Greek verb and confirm *they shall escape* is highlighted. Check TalkBack, Close focus return and the same interaction after an offline reload.
 2. **KJV Acts 8:37:** select the final *and* and then *that*. Both have grammatical correspondence, using the dedicated Textus Receptus verse. The Scripture wording must remain exact.
 3. **KJV Revelation 7:6:** select *Aser* and the first *twelve*, then *sealed*. The name and numeral have gold native highlights. *Sealed* has no invented gold correspondence, and each supplied *were* retains its formatting and exclusion.
 
-These physical checks are pending and are not represented as passes. The accepted Shell 92 physical checks are not part of this checklist.
+| Hosted acceptance check | Android touchscreen | Android TalkBack |
+| --- | --- | --- |
+| KJV 1 Thessalonians 5:3 — corrected Greek ownership | Pass | Pass |
+| KJV Acts 8:37 — completed manuscript variant | Pass | Pass |
+| KJV Revelation 7:6 — supported and unsupported correspondence | Pass | Pass |
+
+These results were supplied by the project owner and were recorded at the start of Shell 94. The accepted physical tests were not repeated. No GOD4.us microphone test result is claimed.
 
 ## Remaining work
 

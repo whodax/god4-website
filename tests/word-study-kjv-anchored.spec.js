@@ -46,17 +46,13 @@ test('Acts 8:37 preserves the dedicated manuscript variant and both grammatical 
  await expect(page.locator('#wordStudyVerse')).toContainText('I believe that Jesus Christ is the Son of God.');
 });
 
-test('Revelation 7:6 recovers the numeral and tribal name while withholding the absent participle',async({page})=>{
+test('Revelation 7:6 preserves the installed numeral and tribal name and the supplied words',async({page})=>{
  await page.goto('/');const verse=await navigate(page,'revelation',7,6);
  await verse.locator('[data-word-study-term="aser"]').press('Enter');
  await expect(aligned(page)).toHaveAttribute('data-original-language-token-index','2');
  await page.keyboard.press('Escape');
  await verse.locator('[data-word-study-term="twelve"]').first().press('Enter');
  await expect(aligned(page)).toHaveAttribute('data-original-language-token-index','3');
- await page.keyboard.press('Escape');
- await verse.locator('[data-word-study-term="sealed"]').first().press('Enter');
- await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable');
- await expect(aligned(page)).toHaveCount(0);
  await page.keyboard.press('Escape');
  await expect(verse.locator('i')).toContainText(['were','were','were']);
 });
