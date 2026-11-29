@@ -47,7 +47,7 @@ async function openResult(page, state){
   return word;
 }
 
-for(const [width, fullscreen] of [[1280,false],[390,false],[390,true]]){
+for(const [width, fullscreen] of [[1280,false],[430,false],[390,false],[390,true],[320,false],[320,true]]){
   test('floating Word Study Close works after scrolling at '+width+' fullscreen='+fullscreen,async({page})=>{
     await page.setViewportSize({width,height:844});
     await page.goto('/');

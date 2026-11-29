@@ -156,18 +156,25 @@ function corroboratedKjvHebrew(text,parsed,bible,original,records,project){
   return independentlyTaggedHebrew(text,parsed,[right],records,project,independent);
 }
 
-function corroboratedKjvUlt(text,parsed,raw,original,records,project){
-  if(!parsed||parsed.reason) return [];
+function positionedUlt(raw,original,records){
   const alignment=readAlignment(raw), witness=readOriginal(original);
-  if(alignment.reason) return [];
+  if(alignment.reason) return null;
   const positioned=positionedVerse(alignment.english,alignment,witness);
-  if(!positioned.alignments) return [];
+  if(!positioned.alignments) return null;
   const pairs=forcedPositions(witness,records,(a,b)=>manuscriptMatches(a,b,b.language));
   const groups=anchoredGroups(positioned.alignments,pairs,witness.length,records.length);
+  return {text:alignment.english,groups};
+}
+
+function corroboratedKjvUlt(text,parsed,raw,original,records,project){
+  if(!parsed||parsed.reason) return [];
+  const aligned=positionedUlt(raw,original,records);
+  if(!aligned) return [];
+  const {text:english,groups}=aligned;
   const supported=new Set(groups.flatMap(([,positions])=>positions));
-  const singles=independentlyTaggedHebrew(text,parsed,[{text:alignment.english,groups}],records,project,supported);
-  if([text,alignment.english].some(t=>protectedScope.test(t))) return singles;
-  const englishWords=tokens(alignment.english), kjvWords=tokens(parsed.text);
+  const singles=independentlyTaggedHebrew(text,parsed,[aligned],records,project,supported);
+  if([text,english].some(t=>protectedScope.test(t))) return singles;
+  const englishWords=tokens(english), kjvWords=tokens(parsed.text);
   const unique=(words,terms)=>words.filter((word,i)=>word.term===terms[0]&&terms.every((term,j)=>words[i+j]?.term===term)).length===1;
   const compound=parsed.tags.flatMap(tag=>{
     if(tag.hebrewIds.length<2||new Set(tag.hebrewIds).size!==tag.hebrewIds.length) return [];
@@ -177,8 +184,8 @@ function corroboratedKjvUlt(text,parsed,raw,original,records,project){
     const matches=groups.filter(([spans,positions])=>
       positions.length===tag.hebrewIds.length&&
       positions.every((position,i)=>records[position].strongsNumber===tag.hebrewIds[i])&&
-      spans.map(([a,b])=>normalized(alignment.english.slice(a,b))).join(' ')===phrase&&
-      normalized(alignment.english.slice(spans[0][0],spans.at(-1)[1]))===phrase);
+      spans.map(([a,b])=>normalized(english.slice(a,b))).join(' ')===phrase&&
+      normalized(english.slice(spans[0][0],spans.at(-1)[1]))===phrase);
     return matches.length===1?[[[[tag.start,tag.end]],matches[0][1]]]:[];
   });
   return singles.concat(wholeWordGroups(text,project(parsed.text,text,compound)||[]));
@@ -215,4 +222,4 @@ function sparseGreekCrosswalk(text,parsed,records,project){
   return wholeWordGroups(text,anchoredGroups(mapped,pairs,width,records.length));
 }
 
-module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk};
+module.exports={forcedPositions,anchoredGroups,greekCrosswalk,positionedConsensus,positionedUlt,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk};

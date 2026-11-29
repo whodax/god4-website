@@ -20,13 +20,16 @@ var WordStudyController = (function createWordStudyController(){
       return;
     }
     var bounds = view.close.getBoundingClientRect();
+    var panel = view.panel.getBoundingClientRect();
     var top = readerVisibleTop();
     floatingClose.hidden = document.activeElement !== floatingClose &&
-      bounds.top >= top && bounds.bottom <= window.innerHeight;
+      (panel.bottom <= top || panel.top >= window.innerHeight ||
+       bounds.top >= top && bounds.bottom <= window.innerHeight);
     if(!floatingClose.hidden && floatingClosePosition){
-      var right = document.documentElement.clientWidth - view.panel.getBoundingClientRect().right;
+      var right = document.documentElement.clientWidth - panel.right;
       var width = floatingClose.offsetWidth;
-      floatingClosePosition.setProperty('top', Math.max(8, Math.min(top + 8, window.innerHeight - floatingClose.offsetHeight - 8)) + 'px');
+      var floatingTop = Math.min(top + 8, panel.bottom - floatingClose.offsetHeight);
+      floatingClosePosition.setProperty('top', Math.max(8, Math.min(floatingTop, window.innerHeight - floatingClose.offsetHeight - 8)) + 'px');
       floatingClosePosition.setProperty('right', Math.max(12, right >= width + 24 ? right - width - 12 :
         document.documentElement.clientWidth - bounds.right) + 'px');
     }
@@ -242,7 +245,7 @@ var WordStudyController = (function createWordStudyController(){
       button.type = 'button';
       button.className = 'word-study-original-token';
       button.textContent = record.surface;
-      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + (record.tokenIndex + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : ''));
+      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : ''));
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-describedby', 'wordStudyAlignmentStatus');
       button.setAttribute('data-original-language-token-index', String(record.panelTokenIndex??record.tokenIndex));
@@ -352,6 +355,11 @@ var WordStudyController = (function createWordStudyController(){
         if(study.alignmentTextVerified && alignmentApi.lookupKjvAdvancement){
           var advancement=await alignmentApi.lookupKjvAdvancement(study,result.records,verified);
           if(advancement){result=advancement;verified=advancement.alignment;}
+        }
+        if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupKjvConvergence){
+          var convergence=await alignmentApi.lookupKjvConvergence(study,result.records,verified);
+          if(convergence){result=convergence;verified=convergence.alignment;}
         }
         if(!current()) return;
         renderOriginalLanguage(result, verified);

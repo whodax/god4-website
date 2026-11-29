@@ -485,8 +485,12 @@
   var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
   var completionCatalog={base:'/data/word-study/alignment/kjv-completion/',revision:'Shell 88 KJV completion'};
   var kjvExpansionCatalog={base:'/data/word-study/alignment/kjv-expansion/',revision:'Shell 89 KJV alignment'};
+  var kjvConvergenceCatalog={base:'/data/word-study/alignment/kjv-convergence/',revision:'Shell 91 KJV alignment'};
   var kjvAdvancementCatalog={base:'/data/word-study/alignment/kjv-advancement/',revision:'Shell 90 KJV alignment'};
   var extensionMethods={
+    'crosswire-exact-clause':'CrossWire KJV exact clause and positioned Greek',
+    'hebrew-ult-scope':'CrossWire KJV and unfoldingWord positioned scope',
+    'hebrew-dual-scope':'CrossWire KJV and independent positioned Hebrew or Aramaic scopes',
     'crosswire-ult-hebrew':'CrossWire KJV English corroborated by unfoldingWord Hebrew positions',
     'crosswire-grammar-label':'CrossWire positions with reconciled Greek grammar labels',
     'crosswire-sparse-frame':'CrossWire positions with intact English and Greek frames',
@@ -517,6 +521,7 @@
       extensionIndex(completionCatalog);
       extensionIndex(kjvExpansionCatalog);
       extensionIndex(kjvAdvancementCatalog);
+      extensionIndex(kjvConvergenceCatalog);
     }
   }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
@@ -527,7 +532,7 @@
     var data=extensionIndex(catalog).then(async function(index){
       if(!index?.[edition]?.[context.bookId]?.[context.chapter]?.includes(context.verse)) return null;
       var chapter=await loadChapter(catalog.base+context.bookId+'/'+context.chapter+'.json');
-      var alternateClause=catalog===kjvAdvancementCatalog&&edition==='kjv'&&chapter?.sameVerse?.[context.verse];
+      var alternateClause=(catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog)&&edition==='kjv'&&chapter?.sameVerse?.[context.verse];
       if(alternateClause) return matchSameVerse(context,records,previous,alternateClause);
       var cross=catalog===continuationCatalog&&edition==='kjv'&&chapter?.crossVerse?.[context.verse];
       var row=chapter?.editions?.[edition]?.[context.verse];
@@ -552,7 +557,7 @@
       if(!supplement) return cross?matchCrossVerse(context,records,previous,cross):null;
       var groups=previous?.status==='available'?previous.groups:[];
       var sharedGrammar=row[3].includes('greek-inflection')||
-        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog)&&row[3].includes('kjv-passage-syntax');
+        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog)&&row[3].includes('kjv-passage-syntax');
       var added=supplement.groups.filter(function(candidate,index){
         var grammatical=sharedGrammar&&row[6]?.includes(index);
         return !groups.some(function(group){
@@ -655,6 +660,9 @@
     if(context.translationId!=='kjv') return null;
     return lookupExtension(context,records,previous,kjvAdvancementCatalog);
   }
+  function lookupKjvConvergence(context,records,previous){
+    return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvConvergenceCatalog):null;
+  }
   function matchSameVerse(context,records,previous,row){
     if(previous?.status!=='available'||row.revision!==scrivenerWitness.revision||
       row.text!==context.verseText||!sameWitness(context,records,row.local)||
@@ -663,15 +671,21 @@
     if(row.tail.some(token=>!Array.isArray(token)||token.length!==4||token[3]!=='greek'||
       !scrivenerWitness.token.test(token[0])||!/^G[1-9]\d{0,4}$/.test(token[1])||
       !/^[A-Z][A-Z0-9-]+$/.test(token[2]))) return null;
+    if(row.sourcePositions&&(!Array.isArray(row.sourcePositions)||row.sourcePositions.length!==row.tail.length||
+      new Set(row.sourcePositions).size!==row.tail.length||
+      row.sourcePositions.some(position=>!Number.isInteger(position)||position<0||position>=160))) return null;
     var appended=row.tail.map(function([surface,strongsNumber,morphology,language],i){
       return {status:'authoritative',bookId:context.bookId,chapter:context.chapter,verse:context.verse,
         tokenIndex:records.length+i,surface:surface,strongsNumber:strongsNumber,morphology:morphology,language:language,
-        source:scrivenerWitness.label,sameVerseAlternate:true};
+        source:scrivenerWitness.label,sameVerseAlternate:true,sourceTokenIndex:row.sourcePositions?.[i]};
     });
     var all=records.concat(appended);
     var positions=row.groups.flatMap(group=>group[1]);
-    if(positions.length!==appended.length||new Set(positions).size!==positions.length||
-      positions.some(position=>!Number.isInteger(position)||position<records.length||position>=all.length)) return null;
+    var existing=new Set(previous.groups.flatMap(group=>group.original));
+    var additions=positions.filter(position=>position>=records.length);
+    if(additions.length!==appended.length||new Set(positions).size!==positions.length||
+      positions.some(position=>!Number.isInteger(position)||position<0||position>=all.length||
+        existing.has(position)||position<records.length&&!row.sourcePositions)) return null;
     var source=Object.assign({},scrivenerWitness.source,{title:'Scrivener 1894 Textus Receptus / same verse alternate clause'});
     var added=matchChapterRow(context,all,[row.text,row.local.concat(row.tail),row.groups],source);
     if(!added) return null;
@@ -865,6 +879,69 @@
     }
     return null;
   }
+
+  function kjvUsage(study){
+    if(study.translationId!=='kjv'||!Number.isInteger(study.englishStart)||
+      study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord) return null;
+    var word=study.displayWord.toLowerCase(), book=study.bookId, text=study.verseText;
+    var noun=/^N-/, verb=/^V-/, hebrewNoun=/^H(?:[^/]+\/)*N/, hebrewVerb=/^H(?:[^/]+\/)*V/;
+    var narrative=['matthew','mark','luke','john','acts'].includes(book);
+    if(narrative){
+      if(/^publicans?$/.test(word)){
+        return ['G5057',noun,book==='luke'&&study.chapter===18?
+          'A tax collector. Jesus contrasts the collector’s humble prayer with the Pharisee’s prayer.':
+          'A tax collector in the Roman system. The Gospels often mention them alongside people who were looked down on.','Greek telones'];
+      }
+      if(/^pharisees?$/.test(word)) return ['G5330',noun,'A member of the Jewish movement known for careful observance of the law and its traditions.','Greek Pharisaios','proper noun'];
+      if(/^sadducees?$/.test(word)) return ['G4523',noun,'A member of a Jewish group associated with the priestly leadership. The New Testament records that they rejected resurrection.','Greek Saddoukaios','proper noun'];
+      if(/^scribes?$/.test(word)&&/\b(?:Pharisees|priests|elders|law)\b/i.test(text)){
+        return ['G1122',noun,'A scholar who copied or interpreted Scripture and the Jewish law. These scribes appear alongside other religious leaders or teachers.','Greek grammateus'];
+      }
+      if(/^sabbaths?$/.test(word)&&/\b(?:day| synagogue|healed|rest|lawful|keep|on the sabbath|on the sabbaths)\b/i.test(text)){
+        return ['G4521',noun,'The weekly Jewish day of rest. The passage refers to keeping it or to something that happened on that day.','Greek sabbaton'];
+      }
+      if(/^synagogues?$/.test(word)&&/\b(?:teach\w*|read|preach\w*|entered?|ruler|went|councils|cast)\b/i.test(text)){
+        return ['G4864',noun,'A local Jewish meeting place for prayer and the reading and teaching of Scripture.','Greek synagoge'];
+      }
+    }
+    if(/^gentiles?$/.test(word)&&/\b(?:Jews?|Israel|circumcision|uncircumcision|law|apostle|preach\w*|gospel|faith)\b/i.test(text)){
+      return ['G1484',noun,'People from nations other than Israel. The verse speaks about them in relation to Israel or the message about Jesus.','Greek ethnos'];
+    }
+    if(/^remission$/.test(word)&&/\b(?:sin|sins)\b/i.test(text)){
+      return ['G859',noun,'Forgiveness of sins. The person is released from the guilt or debt of wrongdoing.','Greek aphesis'];
+    }
+    if(/^perish(?:eth|ed)?$/.test(word)&&/\b(?:life|live|death|die|destroy|sword|hunger)\b/i.test(text)){
+      return ['G622',verb,'To die or be destroyed. The passage places perishing alongside life, death or a threat to life.','Greek apollymi','verb'];
+    }
+    if(word==='lord'&&study.displayWord==='LORD'&&/\b(?:said|spake|commanded)\b/i.test(text)){
+      return ['H3068',hebrewNoun,'The personal name of Israel’s God, YHWH. In this verse it identifies God as the one speaking or giving a command.','Hebrew YHWH','proper noun'];
+    }
+    if(word==='pharaoh'&&['genesis','exodus','deuteronomy'].includes(book)){
+      return ['H6547',hebrewNoun,'The title of the ruler of Egypt. Here the title identifies the ruler involved in this account.','Hebrew paroh','proper noun'];
+    }
+    if(word==='begat'&&['genesis','1-chronicles','ruth'].includes(book)&&/\bbegat\s+[A-Z]/.test(text)){
+      return ['H3205',hebrewVerb,'Became the father of the next person named in this family line.','Hebrew yalad','verb'];
+    }
+    if(word==='spake'&&/\b(?:unto|saying)\b/i.test(text)){
+      if(['genesis','exodus','leviticus','numbers','deuteronomy','joshua','judges','1-samuel','2-samuel'].includes(book)){
+        return ['H1696',hebrewVerb,'Spoke. The words that follow name who was addressed or tell what was said.','Hebrew dabar','verb'];
+      }
+      if(narrative) return ['G2980',verb,'Spoke. The words that follow name who was addressed or tell what was said.','Greek laleo','verb'];
+    }
+    if(/^smote$/.test(word)&&/\b(?:sword|battle|slew|war|slay)\b/i.test(text)){
+      return ['H5221',hebrewVerb,'Struck in a fight or attack. The surrounding account indicates whether the blow killed the person.','Hebrew nakah','verb'];
+    }
+    if(/^incense$/.test(word)&&/\b(?:altar|priest|tabernacle|sanctuary)\b/i.test(text)){
+      return ['H7004',hebrewNoun,'A fragrant material burned in worship. The verse connects the incense with the priests, altar or sanctuary.','Hebrew qetoreth'];
+    }
+    if(word==='hallow'&&/\b(?:sabbath|altar|priest|temple)\b/i.test(text)){
+      return ['H6942',hebrewVerb,'Set apart as holy, for God’s use or worship.','Hebrew qadash','verb'];
+    }
+    if(word==='mercy'&&book==='psalms'&&study.chapter===136&&/\bhis mercy (?:\[endureth\]|endureth) for ever\b/i.test(text)){
+      return ['H2617',hebrewNoun,'God’s faithful love for his people. This psalm repeats that the love lasts forever.','Hebrew chesed'];
+    }
+    return null;
+  }
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
     var term = study.displayWord;
@@ -990,7 +1067,7 @@
       }
     }
     if(!sense){
-      var contextual=passageSense(study)||kjvSense(study);
+      var contextual=passageSense(study)||kjvSense(study)||kjvUsage(study);
       if(contextual){
         sense=[contextual[0],contextual[2],contextual[3]];
         noun=contextual[1];
@@ -1005,6 +1082,6 @@
     })) return null;
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));

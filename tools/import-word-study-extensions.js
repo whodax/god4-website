@@ -12,9 +12,11 @@ const {load:loadBerean,validate:validateBerean}=require('./word-study-berean');
 const {readTaggedVerse,checksum,osisCodes}=require('./import-crosswire-kjv-alignment');
 const {ignoreTransparentMarkup}=require('./audit-kjv-residual');
 const {sharedText,terminalPunctuationProjection,nativeTuple,wholeWordGroups,selectGroups,taggedGreek,finiteSecondPerson}=require('./word-study-extension-evidence');
-const {greekCrosswalk,positionedConsensus,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk}=require('./word-study-positional-growth');
+const {greekCrosswalk,positionedConsensus,positionedUlt,independentlyTaggedHebrew,corroboratedKjvHebrew,corroboratedKjvUlt,sparseGreekCrosswalk}=require('./word-study-positional-growth');
 const {projectKjvEnglish,reviewedKjvGroups,familiesInCensus,hostsInDivineTitle,normalizeDivineName,evidence:kjvSyntax}=require('./word-study-kjv-completion');
 const {greekLabels,reviewedSupplement}=require('./word-study-kjv-advancement');
+const {projectKjvClauses,hebrewScopes,convergenceGreekLabels,reviewedVariant}=require('./word-study-kjv-convergence');
+const convergenceEvidence=require('./word-study-kjv-convergence-evidence.json');
 const advancementSyntax=require('./word-study-kjv-advancement-syntax.json');
 const expansionSyntax=require('./word-study-kjv-expansion-syntax.json');
 const {scope:priorityEvidence,priorityGroups}=require('./word-study-priority-evidence');
@@ -40,12 +42,13 @@ const ultPin=require('./web-alignment-v92-source.json');
 const count=(record,label,delta=1)=>{record[label]=(record[label]||0)+delta;};
 const includes=(group,word)=>group[0].some(([a,b])=>a<=word.start&&b>=word.end);
 
-function loadAccepted(includeExtensions=false,growth=false,completion=false,expansion=false,advancement=false){
+function loadAccepted(includeExtensions=false,growth=false,completion=false,expansion=false,advancement=false,convergence=false){
   const inputs=growth?{...witnesses,extensions:'85-alignment-publication',continuations:'86-alignment-publication'}:includeExtensions?{...witnesses,extensions:'85-alignment-publication'}:witnesses;
   const files={};
   if(completion) inputs.growth='87-alignment-publication';
   if(expansion) inputs['kjv-completion']='88-alignment-publication';
   if(advancement) inputs['kjv-expansion']='89-alignment-publication';
+  if(convergence) inputs['kjv-advancement']='90-alignment-publication';
   for(const [folder,name] of Object.entries(inputs)){
     const manifest=require('../docs/shell-'+name+'.json');
     files[folder]={};
@@ -89,17 +92,17 @@ function compact(alignment){
     group.english.map(span=>[span.start,span.end]),group.original
   ]):[];
 }
-function testPriority({bookId}){return ['philemon','titus','ephesians'].includes(bookId);}
+function testPriority({bookId},convergence){return (convergence?['philemon','titus','ephesians','1-john','3-john','2-thessalonians']:['philemon','titus','ephesians']).includes(bookId);}
 function authoritative(records,context){
   return records.length&&records.every((record,i)=>record.status==='authoritative'&&
     record.tokenIndex===i&&coordinate(record)===coordinate(context));
 }
 
 async function build(args){
-  const {osis,scrivener,notice,ult,uhb,ugnt,berean,output,continuation=false,growth=false,completion=false,expansion=false,advancement=false}=args;
+  const {osis,scrivener,notice,ult,uhb,ugnt,berean,output,continuation=false,growth=false,completion=false,expansion=false,advancement=false,convergence=false}=args;
   if(fs.existsSync(output)) throw Error('Use a fresh directory for extension output');
   const scope=completion?ids.filter(row=>row.id==='kjv'):ids;
-  const previous=loadAccepted(continuation,growth,completion,expansion,advancement), engine=runtime(), original=provider();
+  const previous=loadAccepted(continuation,growth,completion,expansion,advancement,convergence), engine=runtime(), original=provider();
   const {rows,alternate}=sourceFiles(osis,scrivener,notice);
   const [hebrew,greek]=[loadSource(uhb,originalPins[0]),loadSource(ugnt,originalPins[1])];
   const literal=loadSource(ult,ultPin), publisher=loadBerean(berean);
@@ -108,7 +111,8 @@ async function build(args){
   const inline=new Set(engine.catalog.map(row=>row.translationId+':'+coordinate(row)));
   const sourcePins={crossWire:checksum,scrivener:scrivenerPin,ult:ultPin,original:originalPins,
     berean:{sha256:sha(fs.readFileSync(berean)),license:'CC0 1.0',source:'https://bereanbible.com/downloads.htm'}};
-  const report={baseline:advancement?'35a45705272025da237bcbb69c4b1694e5202305':expansion?'5b5e57321e59c41f91f76b74a38dbfa6dbb41863':completion?'574bf8770c413c1516dc2ea27137ede4cb641aa5':growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':baseline,sourcePins,protectedPassages:heldout.length,screening:{},editions:{},files:{},priorityBooks:{}};
+  const report={baseline:convergence?'b938c105a2f7a8c0225a72a3c4542e019db138df':advancement?'35a45705272025da237bcbb69c4b1694e5202305':expansion?'5b5e57321e59c41f91f76b74a38dbfa6dbb41863':completion?'574bf8770c413c1516dc2ea27137ede4cb641aa5':growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':baseline,sourcePins,protectedPassages:heldout.length,screening:{},editions:{},files:{},priorityBooks:{}};
+  if(convergence) report.kjvConvergence=convergenceEvidence;
   if(completion) report.kjvSyntax=advancement?advancementSyntax:expansion?expansionSyntax:kjvSyntax;
   else if(growth) report.priorityEvidence=priorityEvidence;
   const index={}, chapters=new Map();
@@ -162,6 +166,12 @@ async function build(args){
     if(advancement&&previous['kjv-expansion'][file]?.editions?.[id]?.[verse]){
       const hit=await engine.lookupKjvExpansion(context,records,resolved);
       if(!hit) throw Error('Accepted Shell 89 row missing '+id+':'+coordinate(context));
+      records=hit.records;resolved=hit.alignment;
+    }
+    if(convergence&&(previous['kjv-advancement'][file]?.editions?.[id]?.[verse]||
+      id==='kjv'&&previous['kjv-advancement'][file]?.sameVerse?.[verse])){
+      const hit=await engine.lookupKjvAdvancement(context,records,resolved);
+      if(!hit) throw Error('Accepted Shell 90 row missing '+id+':'+coordinate(context));
       records=hit.records;resolved=hit.alignment;
     }
     return {records,groups:compact(resolved),alternate:/^(?:Scrivener 1894|Textus Receptus,)/.test(records[0]?.source||'')};
@@ -244,6 +254,15 @@ async function build(args){
           }
           count(report.screening,result.reason||'CrossWire positional groups passed');
           if(result.morphologyWithheld) count(report.screening,'CrossWire groups withheld for morphology',result.morphologyWithheld);
+          if(convergence){
+            kjv.candidates.push(...reviewedKjvGroups(kjv.context,kjv.records,kjv.groups,convergenceEvidence.syntax));
+            const variant=reviewedVariant(kjv.context,kjv.records,alternateRecords(alternate.get(full),location),kjv.groups);
+            if(variant) kjv.supplement=variant;
+            const clause=taggedGreek(kjvText,parsed,kjv.records,projectKjvClauses,(record,morphology)=>
+              greekLabels(record,morphology)||convergenceGreekLabels(record,morphology));
+            const clauseGroups=clause.groups||sparseGreekCrosswalk(kjvText,parsed,kjv.records,projectKjvClauses);
+            kjv.candidates.push(...clauseGroups.map(group=>({group,method:'crosswire-exact-clause'})));
+          }
           if(advancement){
             kjv.candidates.push(...reviewedKjvGroups(kjv.context,kjv.records,kjv.groups,advancementSyntax));
             const labels=taggedGreek(kjvText,parsed,kjv.records,projectKjvEnglish,greekLabels);
@@ -266,6 +285,11 @@ async function build(args){
           const parsed=body?normalizeDivineName(readTaggedVerse(ignoreTransparentMarkup(body))):null;
           const groups=corroboratedKjvUlt(kjvText,parsed,raw,rawWitness,native,projectKjvEnglish);
           kjv.candidates.push(...groups.map(group=>({group,method:'crosswire-ult-hebrew'})));
+          if(convergence){
+            const source=positionedUlt(raw,rawWitness,native);
+            if(source) kjv.candidates.push(...hebrewScopes(kjvText,parsed,[source],native)
+              .map(group=>({group,method:'hebrew-ult-scope'})));
+          }
         }
         if(expansion&&bookIndex<39&&kjv&&br&&rawWitness&&!variant){
           const body=rows.get(full);
@@ -297,6 +321,8 @@ async function build(args){
                   const tagged=readTaggedVerse(ignoreTransparentMarkup(body));
                   const parsed=completion?normalizeDivineName(tagged):tagged;
                   groups.push(...nativeKjvAgreement(text,parsed,left,right,native));
+                  if(convergence) row.candidates.push(...hebrewScopes(text,parsed,[left,right],native)
+                    .map(group=>({group,method:'hebrew-dual-scope'})));
                   row.candidates.push(...independentlyTaggedHebrew(text,parsed,[left,right],native,completion?projectKjvEnglish:undefined)
                     .map(group=>({group,method:completion?'hebrew-kjv-frame':'independent-hebrew-tag'})));
                   if(completion&&!parsed.reason&&bookId==='numbers') row.candidates.push(
@@ -356,7 +382,7 @@ async function build(args){
           for(const [category,n] of Object.entries(counts)) if(n) count(editionMetrics.screening,category,n);
           if(accepted.length) save(target.context,file,target.records,target.mode,accepted,target.groups);
           if(target.supplement){
-            if(accepted.length) throw Error('Alternate witness overlaps ordinary supplement');
+            if(accepted.length) throw Error('Alternate witness overlaps ordinary supplement at '+bookId+' '+chapter+':'+verse);
             const candidate=target.supplement;
             const shard=chapters.get(file)||{witnesses:[],editions:{}};
             (shard.sameVerse||={})[verse]=candidate;
@@ -373,8 +399,8 @@ async function build(args){
               }
             }
           }
-          if(target===kjv&&testPriority(location)){
-            const selected=target.groups.concat(accepted.map(row=>row.group));
+          if(target===kjv&&testPriority(location,convergence)){
+            const selected=target.groups.concat(accepted.map(row=>row.group),target.supplement?.groups||[]);
             const remaining=tokens(target.context.verseText).filter(word=>!selected.some(group=>includes(group,word))&&
               ![...target.context.verseText.matchAll(/\[[^\]]*\]/g)].some(mark=>mark.index<=word.start&&mark.index+mark[0].length>=word.end));
             const book=report.priorityBooks[bookId]||={verses:0,fullyAligned:0,remaining:{}};
@@ -402,7 +428,7 @@ async function build(args){
 if(require.main===module){
   const [osis,scrivener,notice,ult,uhb,ugnt,berean,output,report,mode]=process.argv.slice(2);
   if(!report) throw Error('Expected CrossWire OSIS, Scrivener JSON and README, ULT, UHB, UGNT, Berean TSV, fresh output and report');
-  build({osis,scrivener,notice,ult,uhb,ugnt,berean,output,continuation:['continuation','growth','completion','expansion','advancement'].includes(mode),growth:['growth','completion','expansion','advancement'].includes(mode),completion:['completion','expansion','advancement'].includes(mode),expansion:['expansion','advancement'].includes(mode),advancement:mode==='advancement'}).then(value=>fs.writeFileSync(report,JSON.stringify(value,null,2)+'\n'))
+  build({osis,scrivener,notice,ult,uhb,ugnt,berean,output,continuation:['continuation','growth','completion','expansion','advancement','convergence'].includes(mode),growth:['growth','completion','expansion','advancement','convergence'].includes(mode),completion:['completion','expansion','advancement','convergence'].includes(mode),expansion:['expansion','advancement','convergence'].includes(mode),advancement:['advancement','convergence'].includes(mode),convergence:mode==='convergence'}).then(value=>fs.writeFileSync(report,JSON.stringify(value,null,2)+'\n'))
     .catch(error=>{console.error(error);process.exitCode=1;});
 }
 
