@@ -101,7 +101,17 @@ Run these checks on the Shell 94 preview after opening Reader in KJV.
 2. **Android touchscreen.** Open Colossians 2:14. The first *was* pairs with the attributive article, while the second *was* selects the relative pronoun and its verb. In Numbers 35:2, verify that *suburbs* selects the pastureland noun, with the modern meaning and right-to-left Hebrew reading order.
 3. **Android TalkBack.** In Revelation 7:6 confirm that each gold alternate token announces its own coordinate and the Scrivener 1894 alternate clause. In Numbers 35:2 check that the floating Close Word Study control is discoverable and that closing returns focus to *suburbs*. Check that reading resumes normally.
 
-GOD4.us microphone testing is outside these acceptance cases because Shell 94 does not change microphone behavior. The owner’s physical results remain pending for the cases above.
+## Physical acceptance results
+
+The project owner confirmed all three hosted checks passed on November 29, 2026, on runtime `9beefb50827f5c66c2125284bf65d5e63f6eae42`.
+
+| Check | Input | Result |
+| --- | --- | --- |
+| KJV Revelation 7:6 alternate manuscript alignment | Android touchscreen | Pass |
+| KJV Colossians 2:14 and Numbers 35:2 | Android touchscreen | Pass |
+| KJV Revelation 7:6 and Numbers 35:2 | Android TalkBack | Pass |
+
+GOD4.us microphone testing was outside these acceptance cases.
 
 ## Remaining evidence
 

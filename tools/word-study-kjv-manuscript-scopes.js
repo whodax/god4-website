@@ -31,18 +31,20 @@ function reviewedManuscriptScope(context,local,alternate,prior,rules){
  return compileSupplement(context,local,alternate,groups);
 }
 
-function positionedManuscriptScope(context,local,alternate,prior,parsed,project=projectKjvMixedEditorial){
+function positionedManuscriptScope(context,local,alternate,prior,parsed,project=projectKjvMixedEditorial,sparse,comparable){
  if(context.translationId!=='kjv'||!alternate||local.some((r,i)=>r.status!=='authoritative'||r.language!=='greek'||r.tokenIndex!==i))return null;
  const validated=taggedGreek(context.verseText,parsed,alternate,project,(r,m)=>greekFormsCompatible(r,m)||greekLabels(r,m)||convergenceGreekLabels(r,m));
- if(!validated.groups?.length)return null;
- const sameForm=(a,b)=>fold(a.surface)===fold(b.surface)&&a.strongsNumber===b.strongsNumber&&
-  greekFormKey(a.morphology,a.strongsNumber)===greekFormKey(b.morphology,b.strongsNumber);
+ const sourceGroups=validated.groups?.length?validated.groups:sparse?.(context.verseText,parsed,alternate,project);
+ if(!sourceGroups?.length)return null;
+ const sameForm=comparable||((a,b)=>fold(a.surface)===fold(b.surface)&&a.strongsNumber===b.strongsNumber&&
+  greekFormKey(a.morphology,a.strongsNumber)===greekFormKey(b.morphology,b.strongsNumber));
  const pairs=forcedPositions(alternate,local,sameForm);
  if(!pairs.size)return null;
  // An unmatched but ambiguous repeat within the nearest forced anchors is
  // insufficient evidence of a distinct alternate reading.
  const differs=p=>{
   if(pairs.has(p))return false;
+  if(comparable&&local.some(record=>sameForm(alternate[p],record)))return false;
   let left=p-1,right=p+1;
   while(left>=0&&!pairs.has(left))left--;
   while(right<alternate.length&&!pairs.has(right))right++;
@@ -50,7 +52,7 @@ function positionedManuscriptScope(context,local,alternate,prior,parsed,project=
  };
  const owned=new Set(prior.flatMap(([,positions])=>positions));
  const ordinary=[],foreign=[];
- for(const group of validated.groups){
+ for(const group of sourceGroups){
   if(overlap(group,prior))continue;
   if(group[1].every(p=>pairs.has(p)&&!owned.has(pairs.get(p))))ordinary.push([group[0],group[1].map(p=>pairs.get(p))]);
   else if(group[1].every(differs))foreign.push(group);

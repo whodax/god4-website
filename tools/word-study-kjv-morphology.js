@@ -41,7 +41,7 @@ function lexicalKind(record){
  if(/^[HA](?:[^/]+\/)*V[^/]*[ca](?:\/|$)/.test(record.morphology))return 'verb';
  return null;
 }
-function frame(text,spans,record){
+function frame(text,spans,record,compare=canonical){
  if(!spans.length)return null;
  const start=spans[0][0],end=spans.at(-1)[1],phrase=normalize(text.slice(start,end));
  if(unsafe.test(phrase)||!/^\p{L}+(?:[ '\-]\p{L}+)*$/u.test(phrase)||phrase!==spans.map(([a,b])=>normalize(text.slice(a,b))).join(' '))return null;
@@ -55,7 +55,7 @@ function frame(text,spans,record){
  if(left>=right)return null;
  const core=words.slice(left,right).map(w=>w.plain).join(' ');
  if(!/[a-z]{3}/.test(core)||unsafe.test(core))return null;
- return {words,kind,left,right,core:canonical(core,record),whole:canonical(phrase,record),span:[words[left].start,words[right-1].end]};
+ return {words,kind,left,right,core:compare(core,record),whole:compare(phrase,record),span:[words[left].start,words[right-1].end]};
 }
 function unique(text,phrase){
  const terms=tokens(phrase).map(w=>w.term),words=tokens(text);
@@ -74,7 +74,7 @@ function grammarSupported(word,record,kind){
  return /^(?:shall|will|has|have|had|was|were|is|are|am|be|been|did|do|does)$/.test(w);
 }
 
-function hebrewMorphologicalScopes(text,parsed,source,records,prior=[]){
+function hebrewMorphologicalScopes(text,parsed,source,records,prior=[],compare=canonical){
  if(!parsed||parsed.reason||!source)return [];
  const candidates=[];
  for(const tag of parsed.tags){
@@ -86,7 +86,7 @@ function hebrewMorphologicalScopes(text,parsed,source,records,prior=[]){
    if(positions.length!==1)continue;
    const position=positions[0],record=records[position];
    if(record?.status!=='authoritative'||record.tokenIndex!==position||record.strongsNumber!==tag.hebrewIds[0])continue;
-   const a=frame(parsed.text,[[tag.start,tag.end]],record),b=frame(source.text,spans,record);
+   const a=frame(parsed.text,[[tag.start,tag.end]],record,compare),b=frame(source.text,spans,record,compare);
    if(!a||!b||(a.core!==b.core&&a.whole!==b.whole)||!unique(source.text,source.text.slice(spans[0][0],spans.at(-1)[1])))continue;
    // A contextual gloss family must retain its enclosing construction.
    if(record.strongsNumber==='H4150'&&!/\btabernacle\b/i.test(text))continue;
@@ -108,7 +108,7 @@ function hebrewMorphologicalScopes(text,parsed,source,records,prior=[]){
    const signature=f=>[f.words.slice(0,f.left).map(w=>w.plain).join(' '),f.core,f.words.slice(f.right).map(w=>w.plain).join(' ')].join('|');
    const extended=[];
    for(let i=Math.max(0,first-6);i<=first;i++)for(let j=last;j<Math.min(all.length,last+3);j++){
-    const f=frame(parsed.text,[[all[i].start,all[j].end]],record);
+    const f=frame(parsed.text,[[all[i].start,all[j].end]],record,compare);
     if(!f||f.span[0]!==a.span[0]||f.span[1]!==a.span[1]||signature(f)!==signature(b))continue;
     const extras=f.words.filter((_,n)=>n<f.left||n>=f.right);
     if(extras.some(w=>w.start<tag.start||w.end>tag.end?!(grammarSupported(w,record,a.kind)||

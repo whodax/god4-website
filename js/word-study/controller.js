@@ -377,6 +377,11 @@ var WordStudyController = (function createWordStudyController(){
           if(morphological){result=morphological;verified=morphological.alignment;}
         }
         if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupKjvPhrases){
+          var phrase=await alignmentApi.lookupKjvPhrases(study,result.records,verified);
+          if(phrase){result=phrase;verified=phrase.alignment;}
+        }
+        if(!current()) return;
         renderOriginalLanguage(result, verified);
         var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment);
         if(definition){
