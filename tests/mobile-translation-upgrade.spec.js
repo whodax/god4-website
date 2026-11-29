@@ -24,7 +24,7 @@ const preview67='36a83c644db7a510f634d692866968a431837a78';
 const preview68='7014c91849364dae244b89b44dd0a515fa1c98d1';
 const preview69='885831216ca3e85bf5426ec5940e1a9105a3afd4';
 const preview70='558845a0d9f12a61d8911b4db47cb363a4ad281e';
-const currentVersion=91;
+const currentVersion=92;
 const production55='90a13c28afc64526bf27b6c2bb7021dd516d6493';
 const discoveryAssets=["/js/home-discovery.js","/js/home-discovery-catalog.json"];
 const discoveryPins={"/":"0dbb79fc2df882e469eb86e752cf7953e85078aa60e615362603597b5596fd15","/js/app.js":"498e0a2f3ce4b5c735d4ba3ea43bfb6a70709181849c7627067c339d4b31eab2","/js/home-discovery.js":"d123dff0bc63e160beb2f512dcb05341931abb0241233eebd77d864cb460eee3","/js/home-discovery-catalog.json":"5bb67690dbf8e1ff44af50617d0d9f30ae30aa5e78f95bdd024952c632b4555a","/css/components.css":"401ba5d477482de2fd3647da880bd9a266fc3f7dc4d134f93f9eae95e3ccca95"};
@@ -86,7 +86,8 @@ for(const previous of [
   {version:87,commit:'574bf8770c413c1516dc2ea27137ede4cb641aa5',assets:52},
   {version:88,commit:'5b5e57321e59c41f91f76b74a38dbfa6dbb41863',assets:52},
   {version:89,commit:'35a45705272025da237bcbb69c4b1694e5202305',assets:52},
-  {version:90,commit:'b938c105a2f7a8c0225a72a3c4542e019db138df',assets:52}
+  {version:90,commit:'b938c105a2f7a8c0225a72a3c4542e019db138df',assets:52},
+  {version:91,commit:'e250fcebe670abc8a3cfb548ae95785e78bade77',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache='god4-shell-compact-reader-'+currentVersion;
@@ -117,10 +118,11 @@ const saved=[{ref:'John 1:1',text:'Installed-user saved verse',location:{transla
 test.use({viewport:{width:320,height:844},hasTouch:true,serviceWorkers:'allow'});
 if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36'});
 
-test('shell 91 preserves activation, Bible caches and the exact required assets',()=>{
+test('shell 92 preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
-  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-91'","'compact-reader-"+previous.version+"'");
-  normalized=normalized.replaceAll('|kjv-convergence','').replace('WORD_STUDY_LIMIT = 52','WORD_STUDY_LIMIT = 51');
+  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-92'","'compact-reader-"+previous.version+"'");
+  normalized=normalized.replaceAll('|kjv-corpus-completion','').replace('WORD_STUDY_LIMIT = 53','WORD_STUDY_LIMIT = 52');
+  if(previous.version<91) normalized=normalized.replaceAll('|kjv-convergence','').replace('WORD_STUDY_LIMIT = 52','WORD_STUDY_LIMIT = 51');
   if(previous.version<90) normalized=normalized.replaceAll('|kjv-advancement','').replace('WORD_STUDY_LIMIT = 51','WORD_STUDY_LIMIT = 50');
   if(previous.version<89) normalized=normalized.replaceAll('|kjv-expansion','').replace('WORD_STUDY_LIMIT = 50','WORD_STUDY_LIMIT = 49');
   if(previous.version<88) normalized=normalized.replaceAll('|kjv-completion','').replace('WORD_STUDY_LIMIT = 49','WORD_STUDY_LIMIT = 48');
@@ -151,10 +153,10 @@ test('shell 91 preserves activation, Bible caches and the exact required assets'
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6',
     '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
-    [alignmentPath]:'3ce04c2f52b9d4662d9fe2c3290f875d7844d54761b95988b6fd43ba11e0dfd0',
+    [alignmentPath]:'e651a4f877b4483916de09951c43920ce58c345c844f222a56e621081539edf7',
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
-    '/js/word-study/controller.js':'41cd00fb436336db4cd3281e58e564fd012d922f62da1c6090df90c7e4859449'
+    '/js/word-study/controller.js':'2b692f411c1755a0e7a86e6bfe0f97df5f2e62cfce9d06ed66811ef85941b920'
   };
   for(const asset of requiredAssets){
     const body=fs.readFileSync(path.join(root,fileFor(asset)));
@@ -167,7 +169,7 @@ test('shell 91 preserves activation, Bible caches and the exact required assets'
       .toBe(digest(/\.(?:png|woff2)$/.test(fileFor(asset))?prior54(asset):Buffer.from(normalizeSource(prior54(asset)))));
   }
   function prior54(asset){return execFileSync('git',['show',production54+':'+fileFor(asset)],{cwd:root});}
-  for(const asset of previous.version>=80?[alignmentPath,"/js/word-study/controller.js","/css/companion.css"]:previous.version>=77?[alignmentPath]:previous.version>=75?[alignmentPath,'/js/word-study/controller.js']:previous.version===74?[alignmentPath,'/css/companion.css']:previous.version>=72?[lexiconProviderPath,'/js/word-study/controller.js']:previous.version===71?[alignmentPath]:previous.version===70?['/','/js/word-study/controller.js','/css/companion.css']:previous.version===69?[alignmentPath,dictionaryPath,'/js/word-study/controller.js','/css/companion.css']:previous.version===68?[alignmentPath,dictionaryPath,'/js/word-study/controller.js']:previous.version===67?['/js/word-study/controller.js']:previous.version>=65?[alignmentPath,dictionaryPath]:previous.version===64?Object.keys(wordStudyPins):previous.version===63?['/css/layout.css']:previous.version>=59?['/']:previous.version===58?['/','/css/components.css','/js/app.js']:previous.version===56?Object.keys(narrationPins):previous.version===55?['/','/js/app.js']:previous.version===54?['/','/css/layout.css','/js/app.js']:previous.version===53?['/','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js','/js/word-study/controller.js']:['/','/css/companion.css','/js/bible/reader.js','/js/bible/speech.js','/js/bible/cloud-tts.js','/js/storage/user-data.js',...(previous.version>=44?[runtimePath]:[])]){
+  for(const asset of previous.version>=91?[alignmentPath,"/js/word-study/controller.js"]:previous.version>=80?[alignmentPath,"/js/word-study/controller.js","/css/companion.css"]:previous.version>=77?[alignmentPath]:previous.version>=75?[alignmentPath,'/js/word-study/controller.js']:previous.version===74?[alignmentPath,'/css/companion.css']:previous.version>=72?[lexiconProviderPath,'/js/word-study/controller.js']:previous.version===71?[alignmentPath]:previous.version===70?['/','/js/word-study/controller.js','/css/companion.css']:previous.version===69?[alignmentPath,dictionaryPath,'/js/word-study/controller.js','/css/companion.css']:previous.version===68?[alignmentPath,dictionaryPath,'/js/word-study/controller.js']:previous.version===67?['/js/word-study/controller.js']:previous.version>=65?[alignmentPath,dictionaryPath]:previous.version===64?Object.keys(wordStudyPins):previous.version===63?['/css/layout.css']:previous.version>=59?['/']:previous.version===58?['/','/css/components.css','/js/app.js']:previous.version===56?Object.keys(narrationPins):previous.version===55?['/','/js/app.js']:previous.version===54?['/','/css/layout.css','/js/app.js']:previous.version===53?['/','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js','/js/word-study/controller.js']:['/','/css/companion.css','/js/bible/reader.js','/js/bible/speech.js','/js/bible/cloud-tts.js','/js/storage/user-data.js',...(previous.version>=44?[runtimePath]:[])]){
     const replacement=current[asset]??fs.readFileSync(path.join(root,fileFor(asset)));
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }

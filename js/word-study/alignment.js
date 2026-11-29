@@ -485,9 +485,13 @@
   var growthCatalog={base:'/data/word-study/alignment/growth/',revision:'Shell 87 verified expansion'};
   var completionCatalog={base:'/data/word-study/alignment/kjv-completion/',revision:'Shell 88 KJV completion'};
   var kjvExpansionCatalog={base:'/data/word-study/alignment/kjv-expansion/',revision:'Shell 89 KJV alignment'};
+  var kjvCorpusCompletionCatalog={base:'/data/word-study/alignment/kjv-corpus-completion/',revision:'Shell 92 KJV alignment'};
   var kjvConvergenceCatalog={base:'/data/word-study/alignment/kjv-convergence/',revision:'Shell 91 KJV alignment'};
   var kjvAdvancementCatalog={base:'/data/word-study/alignment/kjv-advancement/',revision:'Shell 90 KJV alignment'};
   var extensionMethods={
+    'greek-ult-exact-scope':'CrossWire KJV and independently positioned Greek scope',
+    'hebrew-lexical-core':'Independently positioned Hebrew or Aramaic lexical phrase',
+    'kjv-clause-repair':'Reviewed clause and original Greek positions',
     'crosswire-exact-clause':'CrossWire KJV exact clause and positioned Greek',
     'hebrew-ult-scope':'CrossWire KJV and unfoldingWord positioned scope',
     'hebrew-dual-scope':'CrossWire KJV and independent positioned Hebrew or Aramaic scopes',
@@ -522,6 +526,7 @@
       extensionIndex(kjvExpansionCatalog);
       extensionIndex(kjvAdvancementCatalog);
       extensionIndex(kjvConvergenceCatalog);
+      extensionIndex(kjvCorpusCompletionCatalog);
     }
   }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
@@ -556,8 +561,19 @@
       }
       if(!supplement) return cross?matchCrossVerse(context,records,previous,cross):null;
       var groups=previous?.status==='available'?previous.groups:[];
+      var removed=[];
+      if(row[7]!==undefined){
+        if(catalog!==kjvCorpusCompletionCatalog||edition!=='kjv'||!row[3].includes('kjv-clause-repair')||
+          !Array.isArray(row[7])||!row[7].length) return null;
+        var signatures=new Set(row[7].map(item=>JSON.stringify(item)));
+        for(var group of groups){
+          if(signatures.delete(JSON.stringify([group.english.map(span=>[span.start,span.end]),group.original]))) removed.push(group);
+        }
+        if(signatures.size||removed.length!==row[7].length) return null;
+        groups=groups.filter(group=>!removed.includes(group));
+      }
       var sharedGrammar=row[3].includes('greek-inflection')||
-        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog)&&row[3].includes('kjv-passage-syntax');
+        (catalog===completionCatalog||catalog===kjvExpansionCatalog||catalog===kjvAdvancementCatalog||catalog===kjvConvergenceCatalog||catalog===kjvCorpusCompletionCatalog)&&row[3].includes('kjv-passage-syntax');
       var added=supplement.groups.filter(function(candidate,index){
         var grammatical=sharedGrammar&&row[6]?.includes(index);
         return !groups.some(function(group){
@@ -568,12 +584,15 @@
         });
       });
       if(!added.length) return cross?matchCrossVerse(context,records,previous,cross):null;
+      if(removed.length&&(added.length!==supplement.groups.length||removed.some(group=>
+        group.english.some(span=>!added.some(next=>next.english.some(newSpan=>
+          newSpan.start<=span.start&&span.end<=newSpan.end)))))) return null;
       added.forEach(function(group){
         group.source=source;
         if(sharedGrammar&&row[6]?.includes(supplement.groups.indexOf(group))) group.grammatical=true;
       });
       var alignment={status:'available',groups:groups.concat(added),source:groups.length?previous.source:source};
-      return (cross&&matchCrossVerse(context,records,alignment,cross))||{status:'available',records:records,alignment:alignment};
+      return (cross&&matchCrossVerse(context,records,alignment,cross))||{status:'available',records:records,alignment:alignment,...(removed.length?{removed:removed}:{})};
     }).catch(function(){return null;});
     return Promise.race([data,new Promise(function(resolve){timer=setTimeout(function(){resolve(null);},3000);})])
       .finally(function(){clearTimeout(timer);});
@@ -662,6 +681,9 @@
   }
   function lookupKjvConvergence(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvConvergenceCatalog):null;
+  }
+  function lookupKjvCorpusCompletion(context,records,previous){
+    return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvCorpusCompletionCatalog):null;
   }
   function matchSameVerse(context,records,previous,row){
     if(previous?.status!=='available'||row.revision!==scrivenerWitness.revision||
@@ -942,6 +964,57 @@
     }
     return null;
   }
+
+  function kjvContext(study){
+    if(study.translationId!=='kjv'||!Number.isInteger(study.englishStart)||
+      study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord) return null;
+    var word=study.displayWord.toLowerCase(), book=study.bookId, text=study.verseText;
+    var after=text.slice(study.englishEnd);
+    var noun=/^N-/, verb=/^V-/, hebrewNoun=/^H(?:[^/]+\/)*N/;
+    if(word==='gospel'){
+      if(['matthew','mark','luke'].includes(book)&&/^\s+of the kingdom\b/i.test(after)){
+        return ['G2098',noun,'The good news that God’s kingdom is drawing near. Jesus or his disciples announce it here.','Greek euangelion'];
+      }
+      if(/\b(?:preach\w*|believ\w*|Christ|Jesus)\b/i.test(text)){
+        return ['G2098',noun,'The good news about Jesus Christ. The verse describes the message people announce, hear or believe.','Greek euangelion'];
+      }
+    }
+    if(word==='faith'&&['romans','galatians','ephesians','philippians','colossians'].includes(book)&&
+      /\b(?:trust\w*|believ\w*|justifi\w*|righteousness)\b/i.test(text)&&!/^\s+of (?:Jesus|Christ)\b/i.test(after)){
+      return ['G4102',noun,'Trust placed in God or in Christ. The verse connects that trust with believing or being put right with God.','Greek pistis'];
+    }
+    if(/^justifi(?:ed|eth)$/.test(word)&&['romans','galatians'].includes(book)&&/\b(?:faith|law|righteousness)\b/i.test(text)){
+      return ['G1344',verb,'Declared to be in the right before God. The verse discusses how this standing is received.','Greek dikaioo','verb'];
+    }
+    if(word==='redemption'&&/\b(?:blood|Christ|forgiveness)\b/i.test(text)){
+      return ['G629',noun,'Release secured through Christ. The verse connects that release with what he has done for people.','Greek apolytrosis'];
+    }
+    if(/^bapti[sz](?:e|ed|eth)$/.test(word)&&/^\s+(?:(?:you|him|them|thee)\s+)?(?:with|in)\s+water\b/i.test(after)&&['matthew','mark','luke','john','acts'].includes(book)){
+      return ['G907',verb,'To baptize in water. The verse describes the act or distinguishes it from another kind of baptism.','Greek baptizo','verb'];
+    }
+    if(/^repent(?:ed|eth)?$/.test(word)&&/\b(?:sins?|wickedness|kingdom|forgive\w*)\b/i.test(text)){
+      return ['G3340',verb,'To turn from wrongdoing or change one’s mind about it. The verse calls for or describes that change.','Greek metanoeo','verb'];
+    }
+    if(/^prophets?$/.test(word)&&/\b(?:spake|spoken|prophes\w*|sent|fulfilled)\b/i.test(text)){
+      return ['G4396',noun,'A person who speaks a message from God. The verse refers to someone sent to speak or to a message already spoken.','Greek prophetes'];
+    }
+    if(/^sacrifices?$/.test(word)&&/\b(?:altar|offering|burnt|peace)\b/i.test(text)){
+      return ['H2077',hebrewNoun,'An offering presented to God in worship. In these passages the word is linked to an offering or altar.','Hebrew zevach'];
+    }
+    if(/^offerings?$/.test(word)&&/\bburnt\s+offerings?\b/i.test(text.slice(Math.max(0,study.englishStart-8),study.englishEnd))){
+      return ['H5930',hebrewNoun,'An offering burned on the altar as an act of worship.','Hebrew olah'];
+    }
+    if(word==='temple'&&['matthew','mark','luke','john','acts'].includes(book)&&
+      /\b(?:entered|sat|went|courts?|daily|teaching)\b/i.test(text)){
+      return ['G2411',noun,'The temple grounds in Jerusalem, where people gathered and teachers spoke.','Greek hieron'];
+    }
+    if(word==='jesus'&&study.displayWord==='Jesus'&&((book==='acts'&&study.chapter===7&&study.verse===45)||
+      (book==='hebrews'&&study.chapter===4&&study.verse===8))){
+      return ['G2424',noun,'Joshua, the Israelite leader who followed Moses. The KJV uses the Greek form of his name here.','Greek Iesous','proper noun'];
+    }
+    return null;
+  }
+
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
     var term = study.displayWord;
@@ -1067,7 +1140,7 @@
       }
     }
     if(!sense){
-      var contextual=passageSense(study)||kjvSense(study)||kjvUsage(study);
+      var contextual=passageSense(study)||kjvSense(study)||kjvUsage(study)||kjvContext(study);
       if(contextual){
         sense=[contextual[0],contextual[2],contextual[3]];
         noun=contextual[1];
@@ -1082,6 +1155,6 @@
     })) return null;
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
-  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     contextualDefinition:contextualDefinition, lookup:createProvider(reviewedCatalog).lookup};
 }));
