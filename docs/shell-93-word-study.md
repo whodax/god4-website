@@ -80,7 +80,9 @@ The four final browser invocations reported 6, 11, 26 and 1 passing cases respec
 
 ## Preview and targeted physical acceptance
 
-Preview verification is pending the tested branch commit. PR #131 remains a draft; production is untouched.
+Cloudflare successfully built runtime commit `093b792a78c4e84da8c476a3cb26f28ab8707138` at the [verified Shell 93 preview](https://ae00c2e9.god4-us.pages.dev/#companion). Read-only hosted HTTP verification returned 200 and byte-for-byte Git-blob matches for the homepage, service worker, both changed Word Study scripts and all 399 catalog/chapter files: 403 files matched. The preview homepage carries `X-Robots-Tag: noindex`. The [hosted verification record](shell-93-hosted-verification.json) records the exact checksums.
+
+Hosted Chromium passed all three changed interactions at 320px in dark mode: 1 Thessalonians 5:3's woman/subject distinction, Acts 8:37's dedicated variant and grammatical *that*, and Revelation 7:6's numeral plus withheld participle. A hosted screenshot was inspected. These automated results do not substitute for physical TalkBack acceptance. PR #131 remains a draft; production is untouched.
 
 Only these changed behaviors need physical Android/TalkBack acceptance:
 
