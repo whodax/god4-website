@@ -54,7 +54,17 @@ The homepage measured 290,674 decoded startup JavaScript bytes against the 290,9
 
 Cloudflare built the [Shell 91 preview](https://13b9beb7.god4-us.pages.dev/#companion) from runtime commit `e250fcebe670abc8a3cfb548ae95785e78bade77`. The hosted homepage, worker, companion stylesheet, index and 3 John chapter returned HTTP 200. The worker and CSS matched the local runtime after normalizing line endings, and the two JSON checksums matched exactly. Hosted Chromium timed out before the initial navigation response. Interactive checks passed against the same local runtime.
 
-## Physical acceptance for new behavior
+## Hosted Android and TalkBack acceptance
+
+The project owner reported all three checks passed on November 28, 2026, on [the hosted Shell 91 runtime](https://13b9beb7.god4-us.pages.dev/#companion) at commit `e250fcebe670abc8a3cfb548ae95785e78bade77`.
+
+| Check | Result |
+| --- | --- |
+| Floating Close button in KJV Isaiah 1 | Pass |
+| Normal Reader Show Controls | Pass |
+| Second *but* in KJV 3 John 1:11 | Pass |
+
+### Checklist used for acceptance
 
 - **Touchscreen**: At a narrow phone width, open KJV Word Study in Isaiah 1. Scroll until Close floats. Select a Hebrew word near the right of a row and confirm its definition or details open. Use Close and confirm it returns to the passage.
 - **Touchscreen**: In the normal Reader, open and close Options. Swipe within the passage, tap **Show Controls**, and confirm the controls return without losing the reading position.
