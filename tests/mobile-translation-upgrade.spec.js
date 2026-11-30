@@ -168,7 +168,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     [alignmentPath]:'49b4fb734509a8dca3028a757d78088f9108450927feee55e981c2ded96ce584',
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
-    '/js/word-study/controller.js':'e7a1a3c747da70eeee2e50fc7611cd945ea7cd93e22804583938a88e5f7acf6c'
+    '/js/word-study/controller.js':'9a86b95110bd86c082ee6ee9e3cdd15023b5d56aa6c4826a9cee9c30d32961e2'
   };
   for(const asset of requiredAssets){
     const body=fs.readFileSync(path.join(root,fileFor(asset)));

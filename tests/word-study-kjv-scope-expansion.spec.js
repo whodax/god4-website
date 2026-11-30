@@ -113,3 +113,37 @@ test('Corinthians direct address keeps supplied ye outside the Greek group',asyn
   await greek.tap();
   await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['O','Corinthians']);
 });
+
+test.describe('delayed alignment script',()=>{
+  test.use({serviceWorkers:'block'});
+
+  test('a cold Aramaic selection still aligns when the native chapter arrives first',async({page})=>{
+    let releaseAlignment;
+    const alignmentGate=new Promise(resolve=>{releaseAlignment=resolve;});
+    await page.route('**/js/word-study/alignment.js',async route=>{
+      await alignmentGate;
+      await route.continue();
+    });
+    try{
+      await page.goto('/');
+      const row=await verse(page,2,8,'daniel');
+      const native=page.waitForResponse('**/data/word-study/original-language/daniel/2.json');
+      await row.locator('[data-word-study-term="know"]').press('Enter');
+      const response=await native;
+      expect(response.ok()).toBe(true);
+      await response.finished();
+      await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+      await expect(page.locator('#wordStudyWord')).toHaveText('know');
+      expect(await page.evaluate(()=>typeof window.WordStudyAlignment)).toBe('undefined');
+    }finally{
+      releaseAlignment();
+    }
+    const gold=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
+    await expect(gold).toHaveAttribute('aria-label',/Aramaic, token 6$/);
+    await expect(page.locator('#wordStudyOriginalTokens')).toHaveAttribute('dir','rtl');
+    await gold.tap();
+    await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toContainText('know');
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#readerContent [data-verse-number="8"] [data-word-study-term="know"]')).toBeFocused();
+  });
+});

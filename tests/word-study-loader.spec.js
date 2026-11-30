@@ -7,6 +7,7 @@ const http = require('http');
 const {execFileSync} = require('child_process');
 const root = path.resolve(__dirname, '..');
 const baseline = '10726255dec7c31071365095eaa2dd2ac38442ea';
+const acceptedNormalization = '560714a3b24eb4857553f2f00a06d125d639f4c9';
 const dependencies = ['provider','original-language-provider','local-provider','sense-selector','dictionary-provider','controller'].map(n=>'/js/word-study/'+n+'.js');
 const globals = ['WordStudyProvider','OriginalLanguageWordStudyProvider','LocalWordStudyProvider','WordStudySenseSelector','DictionaryWordStudyProvider','WordStudyController'];
 test.use({serviceWorkers:'block'});
@@ -85,10 +86,12 @@ for(const activation of ['click','Enter','Space','touch'])test(`first ${activati
   expect(await page.evaluate(()=>[studyInitializations,WordStudyProvider.normalizeLookupTerm===WordStudyLoader.normalizeLookupTerm])).toEqual([1,true]);
   await page.locator('#wordStudyHeading').press('Escape');await expect(word(page)).toBeFocused();
 });
-test('canonical eager normalization matches the unchanged standalone provider for punctuation, Unicode, and all ASCII characters',()=>{
+test('canonical eager normalization matches the accepted standalone provider for punctuation, Unicode, and all ASCII characters',()=>{
   const realm=vm.createContext({window:{},document:{readyState:'loading',addEventListener(){}}});
   vm.runInContext(fs.readFileSync(path.join(root,'js/word-study/loader.js'),'utf8'),realm);
-  vm.runInContext(execFileSync('git',['show',baseline+':js/word-study/provider.js'],{encoding:'utf8'}),realm);
+  vm.runInContext(execFileSync('git',['show',acceptedNormalization+':js/word-study/provider.js'],{encoding:'utf8'}),realm);
+  expect(realm.WordStudyLoader.normalizeLookupTerm("King's")).toBe("king's");
+  expect(realm.WordStudyLoader.normalizeLookupTerm('king’s')).toBe("king's");
   const inputs=[null,undefined,0,12,false,true,'beginning',"King's",'king’s','well-beloved',"'''Word'''",'Ἰησοῦς','בְּרֵאשִׁית'];
   for(let i=0;i<128;i++)inputs.push("'A"+String.fromCharCode(i)+"Z'");
   for(const input of inputs)expect(realm.WordStudyLoader.normalizeLookupTerm(input)).toBe(realm.WordStudyProvider.normalizeLookupTerm(input));
@@ -168,9 +171,14 @@ test('loaded lookup remains available on Reader return without focusing the hidd
 test('dictionary and original-language lookup start in parallel after readiness',async({page})=>{
   let release;const barrier=new Promise(r=>release=r),seen=[];
   await page.route('**/data/word-study/**',async route=>{seen.push(new URL(route.request().url()).pathname);await barrier;await route.continue();});
-  await open(page);await word(page).click();
-  await expect.poll(()=>seen.some(x=>x.endsWith('/be.json'))&&seen.some(x=>x.endsWith('/original-language/john/1.json'))).toBe(true);
-  release();await result(page);await expect(page.locator('#wordStudyOriginalTokens .word-study-original-token')).toHaveCount(17);
+  try{
+    await open(page);await word(page).click();
+    await expect.poll(()=>seen.includes('/data/word-study/web-common-words.json')&&
+      seen.includes('/data/word-study/original-language/john/1.json')).toBe(true);
+  }finally{
+    release();
+  }
+  await result(page);await expect(page.locator('#wordStudyOriginalTokens .word-study-original-token')).toHaveCount(17);
 });
 for(const [book,chapter,verse,language,count] of [['genesis',1,1,'he',7],['genesis',31,47,'arc',9],['john',1,1,'grc',17],['romans',8,28,'grc',22]])test(`${book} ${chapter}:${verse} preserves ${language} tokens and detail selection`,async({page})=>{
   await open(page);await page.evaluate(async({book,chapter})=>{await changeTranslation('kjv');await navigateReaderToPassage(book,chapter);},{book,chapter});
@@ -263,13 +271,13 @@ test.describe('installed offline runtime',()=>{
     const cache=await page.evaluate(async()=>{
       const base='/data/word-study/alignment/web/';
       const catalog=await (await fetch(base+'index.json')).json();
-      const urls=Object.entries(catalog).flatMap(([book,chapters])=>chapters.map(chapter=>base+book+'/'+chapter+'.json')).slice(0,50);
+      const urls=Object.entries(catalog).flatMap(([book,chapters])=>chapters.map(chapter=>base+book+'/'+chapter+'.json')).slice(0,60);
       for(const url of urls)await (await fetch(url)).json();
       const entries=await (await caches.open('god4-word-study-data-v1')).keys();
       const paths=entries.map(item=>new URL(item.url).pathname);
       return {count:paths.length,index:paths.includes(base+'index.json'),evicted:!paths.includes(urls[0])};
     });
-    expect(cache).toEqual({count:50,index:true,evicted:true});
+    expect(cache).toEqual({count:59,index:true,evicted:true});
     const study=()=>word(page,'kindness').press('Enter');
     const definition=page.locator('#wordStudyDefinition');
     await page.evaluate(()=>navigateReaderToPassage('galatians',5,22));

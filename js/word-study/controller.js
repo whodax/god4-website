@@ -3,7 +3,7 @@ var WordStudyController = (function createWordStudyController(){
   var activatingWord = null;
   var requestId = 0;
   var initialized = false;
-  var alignmentAttempted = false;
+  var alignmentReady;
   var fallbackAlignmentApi = {lookup:function(){ return {status:'unavailable',groups:[]}; }, matchingGroups:function(){ return []; }, wordSpans:function(){ return []; }};
   var readyAlignmentApi = fallbackAlignmentApi;
   var alignmentApi = fallbackAlignmentApi;
@@ -253,9 +253,6 @@ var WordStudyController = (function createWordStudyController(){
       button.__originalLanguageRecord = record;
       view.originalTokens.appendChild(button);
     });
-    // A cold open can load alignment while the verse's Hebrew or Greek data is in flight.
-    // Use it for the first rendering of these tokens, without revisiting a rendered panel.
-    if(alignmentApi !== readyAlignmentApi) activeContext = contextWithAlignment(activatingWord, activeContext);
     activeAlignment = activeContext.alignmentTextVerified ?
       (verifiedAlignment || alignmentApi.lookup(activeContext, result.records)) : {status:'unavailable',groups:[]};
     renderEnglishVerse();
@@ -292,7 +289,9 @@ var WordStudyController = (function createWordStudyController(){
       setPanelState('unavailable', context, { message: 'Definition not available yet.' });
     });
     if(typeof OriginalLanguageWordStudyProvider !== 'undefined' && typeof OriginalLanguageWordStudyProvider.lookupVerse === 'function'){
-      OriginalLanguageWordStudyProvider.lookupVerse(context).then(async function(result){
+      // Both requests start independently. Check the selected word with the
+      // settled alignment API before deciding whether to load its catalogs.
+      Promise.all([OriginalLanguageWordStudyProvider.lookupVerse(context),loadAlignment()]).then(async function([result]){
         if(!current()) return;
         if(alignmentApi !== readyAlignmentApi) activeContext = contextWithAlignment(word, activeContext);
         var study = activeContext;
@@ -430,27 +429,34 @@ var WordStudyController = (function createWordStudyController(){
   }
 
   function loadAlignment(){
-    if(alignmentAttempted) return;
-    alignmentAttempted = true;
+    if(alignmentReady) return alignmentReady;
     function available(){
       return window.WordStudyAlignment && ['lookup','matchingGroups','wordSpans'].every(function(name){ return typeof window.WordStudyAlignment[name] === 'function'; });
     }
-    if(available()){ readyAlignmentApi = window.WordStudyAlignment; return; }
-    var script = document.createElement('script');
-    var settled = false;
-    var timeout = setTimeout(function(){ finish(false); }, 3000);
-    function finish(loaded){
-      if(settled) return;
-      settled = true;
-      clearTimeout(timeout);
-      script.onload = script.onerror = null;
-      if(loaded && available()) readyAlignmentApi = window.WordStudyAlignment;
-      else script.remove();
-    }
-    script.src = '/js/word-study/alignment.js';
-    script.onerror = function(){ finish(false); };
-    script.onload = function(){ finish(true); };
-    try { document.head.appendChild(script); } catch(error){ finish(false); }
+    alignmentReady = new Promise(function(resolve){
+      if(available()){
+        readyAlignmentApi = window.WordStudyAlignment;
+        resolve();
+        return;
+      }
+      var script = document.createElement('script');
+      var settled = false;
+      var timeout = setTimeout(function(){ finish(false); }, 3000);
+      function finish(loaded){
+        if(settled) return;
+        settled = true;
+        clearTimeout(timeout);
+        script.onload = script.onerror = null;
+        if(loaded && available()) readyAlignmentApi = window.WordStudyAlignment;
+        else script.remove();
+        resolve();
+      }
+      script.src = '/js/word-study/alignment.js';
+      script.onerror = function(){ finish(false); };
+      script.onload = function(){ finish(true); };
+      try { document.head.appendChild(script); } catch(error){ finish(false); }
+    });
+    return alignmentReady;
   }
 
   function initialize(){
