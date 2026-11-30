@@ -110,7 +110,7 @@ function positionedStepGreek(rows,records,screen){
   return {text,groups:anchoredGroups(groups,pairs,rows.length,records.length)};
 }
 
-function positionedStep(rows,records,screen,extended=false){
+function positionedStep(rows,records,screen,extended=false,contextualParticles=false){
   if(!rows?.length||rows.some((row,i)=>row.position!==i+1)||records.some((r,i)=>
     r.status!=='authoritative'||r.tokenIndex!==i))return null;
   const pairs=forcedPositions(rows,records,(a,b)=>a.identity&&'H'+Number(a.identity)===b.strongsNumber&&
@@ -131,7 +131,7 @@ function positionedStep(rows,records,screen,extended=false){
     if(!record)continue;
     const morph=row.morphology.replace(/^([HA])c\//,'$1C/');
     if(morph!==record.morphology){
-      const compatible=extended&&stepFeatures(morph,record);
+      const compatible=extended&&stepFeatures(morph,record,contextualParticles,gloss);
       if(!compatible){
         screen('STEP Bible native surface agrees but morphology differs');
         continue;

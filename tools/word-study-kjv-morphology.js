@@ -74,7 +74,7 @@ function grammarSupported(word,record,kind){
  return /^(?:shall|will|has|have|had|was|were|is|are|am|be|been|did|do|does)$/.test(w);
 }
 
-function hebrewMorphologicalScopes(text,parsed,source,records,prior=[],compare=canonical){
+function hebrewMorphologicalScopes(text,parsed,source,records,prior=[],compare=canonical,comparedAgainst){
  if(!parsed||parsed.reason||!source)return [];
  const candidates=[];
  for(const tag of parsed.tags){
@@ -88,6 +88,14 @@ function hebrewMorphologicalScopes(text,parsed,source,records,prior=[],compare=c
    if(record?.status!=='authoritative'||record.tokenIndex!==position||record.strongsNumber!==tag.hebrewIds[0])continue;
    const a=frame(parsed.text,[[tag.start,tag.end]],record,compare),b=frame(source.text,spans,record,compare);
    if(!a||!b||(a.core!==b.core&&a.whole!==b.whole)||!unique(source.text,source.text.slice(spans[0][0],spans.at(-1)[1])))continue;
+   if(comparedAgainst){
+    const oldEnglish=frame(parsed.text,[[tag.start,tag.end]],record,comparedAgainst);
+    const oldSource=frame(source.text,spans,record,comparedAgainst);
+    if(oldEnglish.core===oldSource.core||oldEnglish.whole===oldSource.whole)continue;
+    // Collective descendants are supported only inside a named family frame.
+    if(record.strongsNumber==='H1121'&&!/\b(?:children|sons) of (?:Israel|Ammon|Edom|Judah|Benjamin|Levi|Gad|Reuben|Manasseh|Ephraim|Asher|Naphtali|Zebulun|Dan|Issachar|Simeon)\b/.test(
+      parsed.text.slice(a.span[0],a.span[1]+26)))continue;
+   }
    // A contextual gloss family must retain its enclosing construction.
    if(record.strongsNumber==='H4150'&&!/\btabernacle\b/i.test(text))continue;
    if(record.strongsNumber==='H5869'&&(!/\bsight\b/i.test(phrase)||!preposition.test(record.morphology)))continue;

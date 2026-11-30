@@ -2,7 +2,7 @@
 
 const {test,expect}=require('@playwright/test');
 
-test('Word Study keeps all eighteen catalog indexes while evicting chapters under the shared limit',async({page})=>{
+test('Word Study keeps all nineteen catalog indexes and forty chapter or witness entries',async({page})=>{
   await page.goto('/');
   await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
   if(!await page.evaluate(()=>!!navigator.serviceWorker.controller)) await page.reload();
@@ -41,16 +41,18 @@ test('Word Study keeps all eighteen catalog indexes while evicting chapters unde
     await load(residual+'index.json');
     const scopes='/data/word-study/alignment/kjv-scopes/';
     await load(scopes+'index.json');
+    const scopeExpansion='/data/word-study/alignment/kjv-scope-expansion/';
+    await load(scopeExpansion+'index.json');
     const catalog=await load(web+'index.json');
     const urls=Object.entries(catalog).flatMap(([book,chapters])=>chapters.map(chapter=>web+book+'/'+chapter+'.json')).slice(0,50);
     for(const url of urls) await load(url);
     const cache=await caches.open('god4-word-study-data-v1');
     const paths=(await cache.keys()).map(request=>new URL(request.url).pathname);
-    return {count:paths.length,scopes:paths.includes(scopes+'index.json'),residual:paths.includes(residual+'index.json'),phrases:paths.includes(phrases+'index.json'),morphology:paths.includes(morphology+'index.json'),anchored:paths.includes(anchored+'index.json'),web:paths.includes(web+'index.json'),tr:paths.includes(tr+'index.json'),
+    return {count:paths.length,scopeExpansion:paths.includes(scopeExpansion+'index.json'),scopes:paths.includes(scopes+'index.json'),residual:paths.includes(residual+'index.json'),phrases:paths.includes(phrases+'index.json'),morphology:paths.includes(morphology+'index.json'),anchored:paths.includes(anchored+'index.json'),web:paths.includes(web+'index.json'),tr:paths.includes(tr+'index.json'),
       editions:paths.includes(editions+'index.json'),corpus:paths.includes(corpus+'index.json'),
       scrivener:paths.includes(scrivener+'index.json'),extensions:paths.includes(extensions+'index.json'),continuations:paths.includes(continuations+'index.json'),growth:paths.includes(growth+'index.json'),completion:paths.includes(completion+'index.json'),expansion:paths.includes(expansion+'index.json'),advancement:paths.includes(advancement+'index.json'),convergence:paths.includes(convergence+'index.json'),completion92:paths.includes(completion92+'index.json'),evicted:!paths.includes(urls[0])};
   });
-  expect(state).toEqual({count:58,scopes:true,residual:true,phrases:true,morphology:true,anchored:true,web:true,tr:true,editions:true,corpus:true,scrivener:true,extensions:true,continuations:true,growth:true,completion:true,expansion:true,advancement:true,convergence:true,completion92:true,evicted:true});
+  expect(state).toEqual({count:59,scopeExpansion:true,scopes:true,residual:true,phrases:true,morphology:true,anchored:true,web:true,tr:true,editions:true,corpus:true,scrivener:true,extensions:true,continuations:true,growth:true,completion:true,expansion:true,advancement:true,convergence:true,completion92:true,evicted:true});
 });
 
 test.use({serviceWorkers:'allow'});

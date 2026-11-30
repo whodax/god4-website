@@ -8,7 +8,7 @@ function stepCode(code){
     .replace(/(^[HA]|\/)((?:Pp|Sp)1)b([sp])(?=\/|$)/g,'$1$2c$3');
 }
 
-function stepFeatures(morph,record){
+function stepFeatures(morph,record,contextualParticles=false,gloss=''){
   const normalized=stepCode(morph);
   if(normalized===record.morphology)return 'STEP Bible notation';
   // Ki is the same positioned conjunction. TAHOT labels its subordinating
@@ -21,6 +21,20 @@ function stepFeatures(morph,record){
     return 'STEP Bible notation';
   if(record.strongsNumber==='H6547'&&normalized.replace(/(^H|\/)Ntmsa(?=\/|$)/,'$1Np')===record.morphology)
     return 'STEP Bible notation';
+  if(contextualParticles){
+    // The STEP conditional subtype of im remains a conjunction in OSHB.
+    if(record.strongsNumber==='H518'&&/^(?:and )?if$/.test(gloss)&&
+      normalized.replace(/(^H|\/)Tc$/,'$1C')===record.morphology)
+      return 'STEP Bible conditional conjunction notation';
+    // These two uses have exact adverbial English glosses. Leave other
+    // source analyses for the same lemma in the rejected set.
+    if(record.strongsNumber==='H1571'&&/^(?:and )?also$/.test(gloss)&&
+      normalized.replace(/(^H|\/)D$/,'$1Ta')===record.morphology)
+      return 'STEP Bible additive particle notation';
+    if(record.strongsNumber==='H3966'&&/^(?:very|exceedingly|greatly)$/.test(gloss)&&
+      normalized.replace(/(^H|\/)Acmsa$/,'$1D')===record.morphology)
+      return 'STEP Bible adverbial degree notation';
+  }
   return null;
 }
 

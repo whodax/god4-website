@@ -391,6 +391,10 @@ var WordStudyController = (function createWordStudyController(){
           var scopes=await alignmentApi.lookupKjvScopes(study,result.records,verified);
           if(scopes){result=scopes;verified=scopes.alignment;}
         }
+        if(study.alignmentTextVerified && alignmentApi.lookupKjvScopeExpansion){
+          var scopeExpansion=await alignmentApi.lookupKjvScopeExpansion(study,result.records,verified);
+          if(scopeExpansion){result=scopeExpansion;verified=scopeExpansion.alignment;}
+        }
         if(!current()) return;
         renderOriginalLanguage(result, verified);
         var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment)||

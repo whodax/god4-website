@@ -8,6 +8,7 @@ const {anchorHebrewGrammar}=require('./word-study-kjv-residual-grammar');
 const {morphology}=require('./word-study-berean');
 const {hebrewMorphologicalScopes}=require('./word-study-kjv-morphology');
 const {hebrewGloss,anchoredHebrewAffixes}=require('./word-study-kjv-hebrew-grammar');
+const {expansionGloss,positionedDivineName}=require('./word-study-kjv-expansion-glosses');
 const {key,wholeWordGroups}=require('./word-study-extension-evidence');
 const evidence=require('./word-study-kjv-residual-evidence.json');
 
@@ -35,7 +36,7 @@ function finiteGreekSubjects(text,records,prior,sources){
   });
 }
 
-function residualCandidates({context,records,groups},parsed,raw,witness,table,greek,screen,step,corpusEvidence=false){
+function residualCandidates({context,records,groups},parsed,raw,witness,table,greek,screen,step,corpusEvidence=false,nextCorpusEvidence=false){
   const text=context.verseText;
   const local=records.findIndex((r,i)=>r.chapter!==context.chapter||r.verse!==context.verse||r.tokenIndex!==i||r.sameVerseAlternate);
   const installed=local<0?records:records.slice(0,local);
@@ -72,7 +73,14 @@ function residualCandidates({context,records,groups},parsed,raw,witness,table,gr
     const affixes=anchoredHebrewAffixes(text,[['step',step]],installed,groups,screen)
       .filter(({group})=>group[1].some(p=>step.recovered.has(p)))
       .map(c=>({...c,method:'kjv-step-segmented-gloss'}));
-    return scoped.concat(agreeing,affixes);
+    const repeated=nextCorpusEvidence?positionedHebrewFrames(text,normalized,independent,installed,groups,screen,
+      {repeated:true,repeatedConsensus:true}):[];
+    const glosses=nextCorpusEvidence?hebrewMorphologicalScopes(text,normalized,step,installed,groups,expansionGloss,hebrewGloss)
+      .map(c=>({...c,method:'kjv-step-historical-gloss'})):[];
+    const anchoredAffixes=nextCorpusEvidence?anchoredHebrewAffixes(text,independent,installed,groups,screen)
+      .map(c=>({...c,method:'kjv-confirmed-affix-after-anchor'})):[];
+    const divineNames=nextCorpusEvidence?positionedDivineName(text,normalized,step,installed,groups,screen):[];
+    return scoped.concat(agreeing,affixes,repeated,glosses,anchoredAffixes,divineNames);
   }
   const decodedScopes=berean?hebrewMorphologicalScopes(text,normalizeDivineName(parsed),berean,installed,groups,hebrewGloss)
     .concat(exactHebrewScopes(text,parsed,[['berean',berean]],installed,screen))

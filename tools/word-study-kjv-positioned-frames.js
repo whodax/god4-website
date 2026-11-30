@@ -110,6 +110,7 @@ function positionedHebrewFrames(text,parsed,sources,records,prior,screen,options
       return [];
     }
     if(options.greek)return origins.size>1||exactTag&&hasNativeAnchor?[{group,method:'kjv-positioned-greek-frame'}]:[];
+    if(options.repeatedConsensus)return origins.size>1?[{group,method:'kjv-bracketed-hebrew-consensus'}]:[];
     if(options.repeated)return origins.size>1||exactTag?[{group,method:'kjv-bracketed-hebrew-frame'}]:[];
     if(origins.size>1)return [{group,method:'kjv-independent-phrase-agreement'}];
     if(exactTag||hasNativeAnchor)return [{group,method:'kjv-positioned-phrase-'+[...origins][0]}];
