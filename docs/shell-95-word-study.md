@@ -114,4 +114,14 @@ A compatible verse-level position still leaves individual English grammar and sc
 2. **Android touchscreen.** In KJV Leviticus 25:5, tap *its* and verify that the full phrase about growth of its own accord corresponds to one Hebrew noun. In Daniel 2:8, tap *I* and *know*, and verify that each selects a different Aramaic token in the right-to-left panel.
 3. **Android TalkBack.** In KJV 1 Peter 1:2, confirm that the gold token announces token 5 at 1 Peter 1:1. In 1 Peter 3:18, confirm that *us* announces its own Scrivener 1894 position. Check the floating Close Word Study control, focus return, and Reader recovery.
 
-GOD4.us microphone testing is outside this checklist because Shell 95 leaves the microphone interaction as accepted. Shell 95 device acceptance awaits the project owner’s physical results.
+## Physical acceptance results
+
+The project owner confirmed all three hosted checks passed on November 29, 2026, on runtime `0ef2842bf05f22d2f9da90c68d3e183f23c9e3a9`.
+
+| Check | Input | Result |
+| --- | --- | --- |
+| KJV 1 Peter 1:2 adjacent verse correspondence | Android touchscreen | Pass |
+| KJV Leviticus 25:5 and Daniel 2:8 | Android touchscreen | Pass |
+| KJV 1 Peter and Reader controls | Android TalkBack | Pass |
+
+GOD4.us microphone testing was outside these acceptance cases.

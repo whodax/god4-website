@@ -14,15 +14,20 @@ const affixes={
 const stems={Qal:'q',QalPass:'Q',Nifal:'N',Piel:'p',Pual:'P',Hifil:'h',Hofal:'H',Hitpael:'t'};
 const forms={Perf:'p',Imperf:'i',ConsecImperf:'w',ConjPerf:'q',ConjImperf:'i',Imp:'v',Prtcpl:'r',QalPassPrtcpl:'s',Inf:'c',InfAbs:'a'};
 
-function phraseBereanMorphology(source,record){
+function phraseBereanMorphology(source,record,compound=false){
   if(expandedBereanMorphology(source,record))return true;
   if(!['hebrew','aramaic'].includes(source.language)||source.language!==record.language)return false;
   const fields=source.morph.split(' | ');
   let suffix=/^[123][mfc][sp]$/.test(fields.at(-1))?'/Sp'+fields.pop():'';
   const lexical=fields.pop();
-  if(fields.some(f=>!Object.hasOwn(affixes,f)))return false;
+  const prefixCodes=field=>{
+    if(Object.hasOwn(affixes,field))return affixes[field];
+    if(compound&&/^Conj-w, Prep-[blk], Art$/.test(field))return ['C','Rd'];
+    return [];
+  };
+  if(fields.some(f=>!prefixCodes(f).length))return false;
   const language=source.language==='hebrew'?'H':'A';
-  const prefixes=fields.flatMap(f=>affixes[f]);
+  const prefixes=fields.flatMap(prefixCodes);
   const codes=[];
   const push=code=>codes.push(code);
   if(Object.hasOwn(particles,lexical))push(particles[lexical]);

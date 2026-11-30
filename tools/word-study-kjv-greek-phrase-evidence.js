@@ -17,6 +17,52 @@ const sourceComparable=(a,b)=>a&&a[1]===b[1]&&a[2]===b[2]&&(a[0]===b[0]||
     /(?:ε|σι)ν?$/.test(a[0])&&a[0].replace(/ν$/,'')===b[0].replace(/ν$/,''));
 const exactProject=(a,b,groups)=>projectKjvMixedEditorial(a,b,groups,true);
 
+function corroboratedGreekTuples(text,parsed,records,alternate,prior,screen){
+  if(!parsed||parsed.reason||!alternate?.length)return [];
+  const tags=parsed.tags.filter(({indexes,ids,forms,morphology})=>indexes.length&&
+    new Set(indexes).size===indexes.length&&indexes.every(n=>Number.isSafeInteger(n)&&n>0)&&
+    [ids,forms,morphology].every(values=>values.length===indexes.length)&&forms.every(Boolean));
+  const installed=records.map(r=>form(r.surface,r.strongsNumber,r.morphology));
+  const scrivener=alternate.map(r=>form(r.surface,r.strongsNumber,r.morphology));
+  const at=(tokens,start,need)=>need.every((tuple,j)=>sourceComparable(tokens[start+j],tuple));
+  const find=(tokens,need)=>tokens.flatMap((_,i)=>at(tokens,i,need)?[i]:[]);
+  const witnessed=new Map(),disputed=new Set();
+  for(const tag of tags){
+    const offsets=tag.indexes.map((position,i)=>({position,tuple:form(tag.forms[i],tag.ids[i],tag.morphology[i])}))
+      .sort((a,b)=>a.position-b.position);
+    if(offsets.some(({position},i)=>i&&position!==offsets[i-1].position+1))continue;
+    const tuples=offsets.map(row=>row.tuple);
+    const left=find(installed,tuples),right=find(scrivener,tuples);
+    if(left.length!==1||right.length!==1)continue;
+    const positions=offsets.map((_,i)=>left[0]+i);
+    const group=tag.start<tag.end?exactProject(parsed.text,text,[[[[tag.start,tag.end]],positions]])[0]:null;
+    if(!group)continue;
+    const owned=prior.some(old=>positions.every(p=>old[1].includes(p))&&
+      group[0].every(([a,b])=>old[0].some(([x,y])=>x<=a&&b<=y)));
+    const item={group,owned,left:left[0],right:right[0],length:tuples.length,start:offsets[0].position,tag};
+    const previous=witnessed.get(item.start);
+    if(previous){
+      disputed.add(item.start);
+      continue;
+    }
+    witnessed.set(item.start,item);
+  }
+  const candidates=[];
+  for(const item of witnessed.values()){
+    if(item.owned||disputed.has(item.start)||item.tag.split)continue;
+    const anchors=[...witnessed.values()].filter(anchor=>anchor.owned&&!disputed.has(anchor.start));
+    // Distances from a separately confirmed Greek neighbor must agree in
+    // both witnesses. Reordered English groups can still be in that island.
+    const anchored=anchors.some(anchor=>{
+      const distance=item.start-anchor.start;
+      return distance!==0&&Math.abs(distance)<=5&&item.left-anchor.left===distance&&item.right-anchor.right===distance;
+    });
+    if(!anchored){screen('Greek tuple island lacks a native neighbor');continue;}
+    if(wholeWordGroups(text,[item.group]).length)candidates.push({group:item.group,method:'kjv-greek-tuple-island'});
+  }
+  return candidates;
+}
+
 function sparseOrderedGreek(text,parsed,records,project=exactProject){
   if(!parsed||parsed.reason||!records?.length||records.some((r,i)=>
     r.status!=='authoritative'||r.language!=='greek'||r.tokenIndex!==i))return [];
@@ -61,16 +107,18 @@ function sparseOrderedGreek(text,parsed,records,project=exactProject){
   return wholeWordGroups(text,project(parsed.text,text,wholeWordGroups(parsed.text,candidates)));
 }
 
-async function adjacentPhrase(context,records,prior,original,bible){
-  const rule=evidence.adjacent[[context.bookId,context.chapter,context.verse].join(':')];
+async function adjacentPhrase(context,records,prior,original,bible,rules=evidence.adjacent){
+  const rule=rules[[context.bookId,context.chapter,context.verse].join(':')];
   if(!rule||hash(context.verseText)!==rule.english||signature(records)!==rule.witness||
     !records[0].source.includes(revision)||Math.abs(rule.verse-context.verse)!==1)return null;
   const verseText=bible[context.bookId][context.chapter].verses[rule.verse-1];
   const {records:target}=await original.lookupVerse({...context,verse:rule.verse,verseText});
   if(signature(target)!==rule.target||target.some(r=>r.source!==records[0].source||r.status!=='authoritative'))return null;
-  const compiled=rule.groups.map(([phrase,positions])=>{
-    const start=context.verseText.indexOf(phrase);
-    if(start<0||start!==context.verseText.lastIndexOf(phrase)||positions.some(p=>!target[p]))return null;
+  const compiled=rule.groups.map(([phrase,positions,frame=phrase])=>{
+    const outer=context.verseText.indexOf(frame),offset=frame.indexOf(phrase);
+    if(outer<0||outer!==context.verseText.lastIndexOf(frame)||offset<0||offset!==frame.lastIndexOf(phrase)||
+      positions.some(p=>!target[p]))return null;
+    const start=outer+offset;
     return [[[start,start+phrase.length]],positions];
   });
   if(compiled.some(group=>!group)||compiled.some(group=>prior.some(([spans])=>conflict(group,[spans,[]])))||
@@ -100,4 +148,4 @@ async function addGreekPhraseEvidence(kjv,parsed,alternate,original,bible,screen
   if(!kjv.candidates.length&&!kjv.supplement&&!kjv.cross)screen('no compatible Greek phrase');
 }
 
-module.exports={addGreekPhraseEvidence,sparseOrderedGreek,adjacentPhrase};
+module.exports={addGreekPhraseEvidence,sparseOrderedGreek,adjacentPhrase,corroboratedGreekTuples};

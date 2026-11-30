@@ -17,3 +17,4 @@ data/word-study/alignment/kjv-corpus-completion/**/*.json -text
 data/word-study/alignment/kjv-anchored/**/*.json -text
 data/word-study/alignment/kjv-morphology/**/*.json -text
 data/word-study/alignment/kjv-phrases/**/*.json -text
+data/word-study/alignment/kjv-residual/**/*.json -text

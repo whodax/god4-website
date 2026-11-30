@@ -19,7 +19,7 @@ function englishWords(text){
     blocked:barred.some(([a,b])=>a<word.end&&word.start<b)}));
 }
 
-function positionedRuns(from,to,sourceText,targetText){
+function positionedRuns(from,to,sourceText,targetText,includeRepeated=false){
   const positions=new Map();
   for(const [i,word] of to.entries()){
     if(!positions.has(word.plain))positions.set(word.plain,[]);
@@ -40,20 +40,23 @@ function positionedRuns(from,to,sourceText,targetText){
   }
   const count=(words,text,terms)=>words.filter((word,i)=>
     !word.blocked&&terms.every((term,j)=>words[i+j]?.plain===term&&(!j||spanOK(words,text,i+j-1,i+j)))).length;
-  return runs.filter(({a,size})=>{
+  return runs.flatMap(run=>{
+    const {a,size}=run;
     const terms=from.slice(a,a+size).map(w=>w.plain);
-    return count(from,sourceText,terms)===1&&count(to,targetText,terms)===1;
+    const unique=count(from,sourceText,terms)===1&&count(to,targetText,terms)===1;
+    return unique||includeRepeated?[includeRepeated?{...run,unique}:run]:[];
   });
 }
 
-function positionedHebrewFrames(text,parsed,sources,records,prior,screen){
+function positionedHebrewFrames(text,parsed,sources,records,prior,screen,options={}){
   if(!parsed||parsed.reason||!parsed.tags.length||!sources.length)return [];
+  const identifiers=options.greek?'ids':'hebrewIds';
   const english=englishWords(parsed.text);
-  const tags=parsed.tags.filter(t=>t.start<t.end&&t.hebrewIds.length);
+  const tags=parsed.tags.filter(t=>t.start<t.end&&t[identifiers].length);
   const candidates=new Map(),owners=new Map();
   for(const [origin,source] of sources){
     if(!source?.groups.length)continue;
-    const other=englishWords(source.text),runs=positionedRuns(other,english,source.text,parsed.text);
+    const other=englishWords(source.text),runs=positionedRuns(other,english,source.text,parsed.text,options.repeated);
     const supported=source.groups.filter(([,positions])=>positions.length&&new Set(positions).size===positions.length&&
       positions.every(p=>records[p]?.status==='authoritative'&&records[p].tokenIndex===p));
     for(const run of runs){
@@ -68,10 +71,14 @@ function positionedHebrewFrames(text,parsed,sources,records,prior,screen){
         const installed=projectKjvHistoricalSpelling(parsed.text,text,[[mapped,positions]])[0];
         return installed&&wholeWordGroups(text,[installed]).length?[{group:installed,spans:mapped,positions}]:[];
       });
-      const hasNativeAnchor=projected.some(({group,positions})=>prior.some(([spans,owned])=>
+      const anchors=projected.filter(({group,positions})=>prior.some(([spans,owned])=>
         same(ordered(owned),ordered(positions))&&spans.every(span=>covers(group,span))&&
         spans.some(([start,end])=>englishWords(text.slice(start,end)).some(w=>!minor.test(w.plain)))));
       for(const {group,spans,positions} of projected){
+        const bracketed=anchors.some(left=>left.group[0].at(-1)[1]<=group[0][0][0])&&
+          anchors.some(right=>group[0].at(-1)[1]<=right.group[0][0][0]);
+        if(run.unique===false&&!bracketed)continue;
+        if(options.repeated&&!options.greek&&run.unique)continue;
         const ownerIds=ordered(positions.map(p=>records[p].strongsNumber));
         const lexicalTags=tags.filter(t=>spans.some(([x,y])=>x<t.end&&t.start<y));
         const start=spans[0][0],end=spans.at(-1)[1];
@@ -81,18 +88,18 @@ function positionedHebrewFrames(text,parsed,sources,records,prior,screen){
         // Exact aligned lexical tags may corroborate a complete group. A
         // larger overlapping tag is evidence for that owner, not permission
         // to give an unrelated native token part of its English phrase.
-        if(lexicalTags.some(t=>!t.hebrewIds.every(id=>ownerIds.includes(id)))){
+        if(lexicalTags.some(t=>!t[identifiers].every(id=>ownerIds.includes(id)))){
           screen?.('positioned frame lexical conflict');
           continue;
         }
-        const tagOwners=ordered(lexicalTags.flatMap(t=>t.hebrewIds));
+        const tagOwners=ordered(lexicalTags.flatMap(t=>t[identifiers]));
         const exactTag=same(ownerIds,tagOwners)&&lexicalTags.every(t=>start<=t.start&&t.end<=end)&&
           spans.every(([x,y])=>interval(english,x,y).every(w=>lexicalTags.some(t=>t.start<=w.start&&w.end<=t.end)));
         const signature=key(group);
         const current=candidates.get(signature)||{group,origins:new Set(),exactTag:false,hasNativeAnchor:false};
         current.origins.add(origin);
         current.exactTag||=exactTag;
-        current.hasNativeAnchor||=hasNativeAnchor;
+        current.hasNativeAnchor||=Boolean(anchors.length);
         candidates.set(signature,current);
       }
     }
@@ -102,6 +109,8 @@ function positionedHebrewFrames(text,parsed,sources,records,prior,screen){
       screen?.('positioned frame has conflicting native positions');
       return [];
     }
+    if(options.greek)return origins.size>1||exactTag&&hasNativeAnchor?[{group,method:'kjv-positioned-greek-frame'}]:[];
+    if(options.repeated)return origins.size>1||exactTag?[{group,method:'kjv-bracketed-hebrew-frame'}]:[];
     if(origins.size>1)return [{group,method:'kjv-independent-phrase-agreement'}];
     if(exactTag||hasNativeAnchor)return [{group,method:'kjv-positioned-phrase-'+[...origins][0]}];
     screen?.('positioned frame lacks second evidence');
@@ -109,13 +118,14 @@ function positionedHebrewFrames(text,parsed,sources,records,prior,screen){
   });
 }
 
-function exactHebrewScopes(text,parsed,sources,records,screen){
+function exactHebrewScopes(text,parsed,sources,records,screen,options={}){
   if(!parsed||parsed.reason||!sources.length)return [];
   const target=englishWords(parsed.text);
   const prepared=sources.map(([origin,source])=>[origin,source,englishWords(source.text)]);
-  return parsed.tags.flatMap(({start,end,hebrewIds})=>{
+  return parsed.tags.flatMap(({start,end,hebrewIds,ids})=>{
+    const lexicalIds=options.greek?ids:hebrewIds;
     const phrase=joined(interval(target,start,end));
-    if(!hebrewIds.length||!phrase||!/^[\p{L}\d]+(?:[ '\-][\p{L}\d]+)*$/u.test(parsed.text.slice(start,end)))return [];
+    if(!lexicalIds.length||!phrase||!/^[\p{L}\d]+(?:[ '\-][\p{L}\d]+)*$/u.test(parsed.text.slice(start,end)))return [];
     const terms=phrase.split(' ');
     const occurrences=words=>words.flatMap((w,i)=>{
       if(w.blocked||!terms.every((p,j)=>words[i+j]?.plain===p&&!words[i+j].blocked))return [];
@@ -133,7 +143,7 @@ function exactHebrewScopes(text,parsed,sources,records,screen){
         interval(words,a,b).some(w=>!enclosed.some(group=>covers(group,[w.start,w.end]))))return [];
       const positions=enclosed.flatMap(([,p])=>p).sort((x,y)=>x-y);
       if(new Set(positions).size!==positions.length||positions.some((p,i)=>!records[p]||records[p].tokenIndex!==p||
-        records[p].status!=='authoritative'||i&&p!==positions[i-1]+1))return [];
+        records[p].status!=='authoritative'||!options.reordered&&i&&p!==positions[i-1]+1))return [];
       return [{origin,positions}];
     });
     if(!owners.length)return [];
@@ -142,11 +152,14 @@ function exactHebrewScopes(text,parsed,sources,records,screen){
       screen?.('complete scope has conflicting native positions');
       return [];
     }
-    if(!same(ordered(hebrewIds),ordered(positions.map(p=>records[p].strongsNumber)))){
+    if(!same(ordered(lexicalIds),ordered(positions.map(p=>records[p].strongsNumber)))){
       screen?.('complete scope lexical conflict');
       return [];
     }
+    if(options.reordered&&(owners.length<2||positions.every((p,i)=>!i||p===positions[i-1]+1)))return [];
     const groups=projectKjvHistoricalSpelling(parsed.text,text,[[[[start,end]],positions]]);
+    if(options.greek)return groups.map(group=>({group,method:'kjv-positioned-greek-frame'}));
+    if(options.reordered)return groups.map(group=>({group,method:'kjv-reordered-hebrew-scope'}));
     return groups.map(group=>({group,method:owners.length>1?'kjv-independent-phrase-agreement':'kjv-complete-scope-'+origin}));
   });
 }

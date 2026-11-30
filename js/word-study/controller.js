@@ -382,6 +382,11 @@ var WordStudyController = (function createWordStudyController(){
           if(phrase){result=phrase;verified=phrase.alignment;}
         }
         if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupKjvResidual){
+          var residual=await alignmentApi.lookupKjvResidual(study,result.records,verified);
+          if(residual){result=residual;verified=residual.alignment;}
+        }
+        if(!current()) return;
         renderOriginalLanguage(result, verified);
         var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment);
         if(definition){

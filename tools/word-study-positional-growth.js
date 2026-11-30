@@ -93,12 +93,12 @@ function positionedConsensus(raw,original,bible,records){
   return [{text:first.english,groups:anchoredGroups(left.alignments,u,witness.length,records.length)},right];
 }
 
-function positionedBerean(bible,records,morphologyCheck=morphology){
+function positionedBerean(bible,records,morphologyCheck=morphology,greek=false){
   if(bible.rows.some((row,i)=>i&&row.englishOrder<=bible.rows[i-1].englishOrder)) return null;
   const native=bible.rows.filter(row=>row.form).sort((a,b)=>a.order-b.order);
   if(native.some((row,i)=>!Number.isSafeInteger(row.order)||row.order<1||i&&row.order<=native[i-1].order)) return null;
   const pairs=forcedPositions(native,records,(a,b)=>a.language===b.language&&
-    /^\d+$/.test(a.id)&&a.language!=='greek'&&'H'+Number(a.id)===b.strongsNumber&&
+    /^\d+$/.test(a.id)&&(greek?a.language==='greek'&&'G'+Number(a.id):a.language!=='greek'&&'H'+Number(a.id))===b.strongsNumber&&
     form(a.form,a.language)===form(b.surface,b.language));
   if(!pairs.size) return null;
   const right=native.flatMap((row,i)=>{
