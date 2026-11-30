@@ -387,8 +387,14 @@ var WordStudyController = (function createWordStudyController(){
           if(residual){result=residual;verified=residual.alignment;}
         }
         if(!current()) return;
+        if(study.alignmentTextVerified && alignmentApi.lookupKjvScopes){
+          var scopes=await alignmentApi.lookupKjvScopes(study,result.records,verified);
+          if(scopes){result=scopes;verified=scopes.alignment;}
+        }
+        if(!current()) return;
         renderOriginalLanguage(result, verified);
-        var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment);
+        var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment)||
+          alignmentApi.contextualGrammar?.(study,result.records,activeAlignment);
         if(definition){
           contextualDefinition = true;
           setPanelState('available',study,definition);

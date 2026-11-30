@@ -103,4 +103,14 @@ Hosted Chromium verified the adjacent Romans token and warmed offline highlighti
 2. **Android touchscreen.** In KJV Genesis 1:5, tap *darkness*. Tap its Hebrew token and confirm that the complete phrase *and the darkness* highlights. In Daniel 2:27, tap *magicians* and confirm Aramaic token 13 in the right-to-left panel.
 3. **Android TalkBack.** In KJV Acts 4:7, compare *they* and *them*. The first announces Greek token 2 and the second Greek token 3. In Revelation 11:13, *hour* announces token 5 with the Scrivener 1894 alternate-clause label. Verify the floating Close Word Study control and focus return.
 
-The three Shell 96 device checks are pending. GOD4.us microphone testing is outside this checklist.
+## Physical acceptance results
+
+The project owner confirmed all three hosted checks passed on November 29, 2026, on runtime `adb932eebf867bebf672861b13d72f5fd782c705`.
+
+| Check | Input | Result |
+| --- | --- | --- |
+| KJV Romans 3:25 adjacent verse correspondence | Android touchscreen | Pass |
+| KJV Genesis 1:5 and Daniel 2:27 | Android touchscreen | Pass |
+| KJV Acts 4:7 and Revelation 11:13 | Android TalkBack | Pass |
+
+The checklist used touchscreen and TalkBack. GOD4.us microphone testing was outside its scope.

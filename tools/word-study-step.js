@@ -6,6 +6,7 @@ const {createHash}=require('node:crypto');
 const {form}=require('./word-study-berean');
 const {forcedPositions,anchoredGroups}=require('./word-study-positional-growth');
 const {greekFormsCompatible}=require('./word-study-kjv-greek-forms');
+const {stepFeatures,stepScope}=require('./word-study-kjv-step-scopes');
 
 const files={
   'Gen-Deu':'7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70',
@@ -109,7 +110,7 @@ function positionedStepGreek(rows,records,screen){
   return {text,groups:anchoredGroups(groups,pairs,rows.length,records.length)};
 }
 
-function positionedStep(rows,records,screen){
+function positionedStep(rows,records,screen,extended=false){
   if(!rows?.length||rows.some((row,i)=>row.position!==i+1)||records.some((r,i)=>
     r.status!=='authoritative'||r.tokenIndex!==i))return null;
   const pairs=forcedPositions(rows,records,(a,b)=>a.identity&&'H'+Number(a.identity)===b.strongsNumber&&
@@ -117,24 +118,34 @@ function positionedStep(rows,records,screen){
   if(!pairs.size)return null;
   let text='';
   const groups=[];
+  const recovered=new Map();
   for(const [i,row] of rows.entries()){
     if(text)text+=' ';
-    const start=text.length,gloss=row.gloss;
+    const position=pairs.get(i),record=records[position];
+    const start=text.length,gloss=extended&&record?stepScope(row,record):row.gloss;
     if(!gloss||!/^[\p{L}\d]+(?:[ '\u2019-][\p{L}\d]+)*$/u.test(gloss)){
       text+='[unavailable]';
       continue;
     }
     text+=gloss;
-    const position=pairs.get(i);
-    if(position===undefined)continue;
+    if(!record)continue;
     const morph=row.morphology.replace(/^([HA])c\//,'$1C/');
-    if(morph!==records[position].morphology){
-      screen('STEP Bible native surface agrees but morphology differs');
-      continue;
+    if(morph!==record.morphology){
+      const compatible=extended&&stepFeatures(morph,record);
+      if(!compatible){
+        screen('STEP Bible native surface agrees but morphology differs');
+        continue;
+      }
+      recovered.set(position,compatible);
+      screen(compatible+' decoded');
+    }
+    if(extended&&gloss!==row.gloss){
+      recovered.set(position,recovered.get(position)||'STEP Bible segmented gloss');
+      screen('STEP Bible segmented gloss normalized');
     }
     groups.push([[[start,text.length]],[i]]);
   }
-  return {text,groups:anchoredGroups(groups,pairs,rows.length,records.length)};
+  return {text,groups:anchoredGroups(groups,pairs,rows.length,records.length),...(extended?{recovered}:{})};
 }
 
 module.exports={load,loadGreek,pin,positionedStep,positionedStepGreek};

@@ -7,7 +7,7 @@ const {normalizeDivineName}=require('./word-study-kjv-completion');
 const {anchorHebrewGrammar}=require('./word-study-kjv-residual-grammar');
 const {morphology}=require('./word-study-berean');
 const {hebrewMorphologicalScopes}=require('./word-study-kjv-morphology');
-const {hebrewGloss}=require('./word-study-kjv-hebrew-grammar');
+const {hebrewGloss,anchoredHebrewAffixes}=require('./word-study-kjv-hebrew-grammar');
 const {key,wholeWordGroups}=require('./word-study-extension-evidence');
 const evidence=require('./word-study-kjv-residual-evidence.json');
 
@@ -35,7 +35,7 @@ function finiteGreekSubjects(text,records,prior,sources){
   });
 }
 
-function residualCandidates({context,records,groups},parsed,raw,witness,table,greek,screen,step){
+function residualCandidates({context,records,groups},parsed,raw,witness,table,greek,screen,step,corpusEvidence=false){
   const text=context.verseText;
   const local=records.findIndex((r,i)=>r.chapter!==context.chapter||r.verse!==context.verse||r.tokenIndex!==i||r.sameVerseAlternate);
   const installed=local<0?records:records.slice(0,local);
@@ -57,6 +57,23 @@ function residualCandidates({context,records,groups},parsed,raw,witness,table,gr
     return true;
   });
   const sources=[['ult',ult],['berean',berean]].filter(([,source])=>source?.groups.length);
+  if(corpusEvidence){
+    if(!step?.groups.length)return [];
+    const normalized=normalizeDivineName(parsed);
+    const independent=[...sources,['step',step]];
+    const scoped=exactHebrewScopes(text,normalized,[['step',step]],installed,screen)
+      .concat(hebrewMorphologicalScopes(text,normalized,step,installed,groups,hebrewGloss))
+      .filter(({group})=>group[1].some(p=>step.recovered.has(p)))
+      .map(c=>({...c,method:c.group[1].some(p=>step.recovered.get(p)?.includes('notation')||
+        step.recovered.get(p)?.includes('conjunction'))?'kjv-step-normalized-morphology':'kjv-step-segmented-gloss'}));
+    const agreeing=positionedHebrewFrames(text,normalized,independent,installed,groups,screen)
+      .filter(c=>c.method==='kjv-independent-phrase-agreement')
+      .map(c=>({...c,method:'kjv-step-phrase-consensus'}));
+    const affixes=anchoredHebrewAffixes(text,[['step',step]],installed,groups,screen)
+      .filter(({group})=>group[1].some(p=>step.recovered.has(p)))
+      .map(c=>({...c,method:'kjv-step-segmented-gloss'}));
+    return scoped.concat(agreeing,affixes);
+  }
   const decodedScopes=berean?hebrewMorphologicalScopes(text,normalizeDivineName(parsed),berean,installed,groups,hebrewGloss)
     .concat(exactHebrewScopes(text,parsed,[['berean',berean]],installed,screen))
     .filter(({group})=>group[1].some(p=>decoded.has(p)))
