@@ -144,4 +144,12 @@ After warming the resources, the Reader retained the adjacent Greek token, bidir
 2. **Android touchscreen.** In KJV Genesis 4:2, tap *brother* and confirm that selecting the Hebrew token highlights *his brother*. In Daniel 2:23, tap *wisdom* and confirm Aramaic token 8 in the right-to-left panel.
 3. **Android TalkBack.** In KJV 1 Corinthians 14:28, use the second *let* and confirm that the explanation identifies a third-person command and announces Scripture grammar. In John 4:42, select *world* and confirm the Scripture-context definition about people. Check the floating Close Word Study control and focus return.
 
-All three Shell 97 checks are pending confirmation by the project owner.
+## Physical acceptance results
+
+The project owner confirmed all three Shell 97 hosted checks passed on November 30, 2026.
+
+| Device check | Result |
+| --- | --- |
+| Android touchscreen, KJV 2 Corinthians 8:14 adjacent-verse correspondence | Passed |
+| Android touchscreen, KJV Genesis 4:2 Hebrew possessive and Daniel 2:23 Aramaic alignment | Passed |
+| Android TalkBack, KJV grammatical and contextual definitions | Passed |
