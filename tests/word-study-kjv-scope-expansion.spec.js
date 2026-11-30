@@ -132,8 +132,8 @@ test.describe('delayed alignment script',()=>{
       const response=await native;
       expect(response.ok()).toBe(true);
       await response.finished();
-      await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
       await expect(page.locator('#wordStudyWord')).toHaveText('know');
+      await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
       expect(await page.evaluate(()=>typeof window.WordStudyAlignment)).toBe('undefined');
     }finally{
       releaseAlignment();

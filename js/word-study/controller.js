@@ -269,6 +269,11 @@ var WordStudyController = (function createWordStudyController(){
     });
   }
 
+  function inspectingOriginalLanguage(){
+    var view = elements();
+    return !view.originalDetails.hidden || view.originalTokens.contains(document.activeElement);
+  }
+
   function openFromWord(word, context, isCurrent){
     if(!word || !word.isConnected || !context || (isCurrent && !isCurrent())) return;
     context = contextWithAlignment(word, context);
@@ -277,6 +282,7 @@ var WordStudyController = (function createWordStudyController(){
     activeAlignment = {status:'unavailable', groups:[]};
     var activeRequest = ++requestId;
     var contextualDefinition = false;
+    var originalRenderedProvisionally = false;
     function current(){ return activeRequest === requestId && word.isConnected && (!isCurrent || isCurrent()); }
     clearOriginalLanguage();
     setPanelState('loading', context, {});
@@ -289,10 +295,16 @@ var WordStudyController = (function createWordStudyController(){
       setPanelState('unavailable', context, { message: 'Definition not available yet.' });
     });
     if(typeof OriginalLanguageWordStudyProvider !== 'undefined' && typeof OriginalLanguageWordStudyProvider.lookupVerse === 'function'){
-      // Both requests start independently. Check the selected word with the
-      // settled alignment API before deciding whether to load its catalogs.
-      Promise.all([OriginalLanguageWordStudyProvider.lookupVerse(context),loadAlignment()]).then(async function([result]){
+      OriginalLanguageWordStudyProvider.lookupVerse(context).then(async function(result){
         if(!current()) return;
+        if(readyAlignmentApi===fallbackAlignmentApi){
+          // Native entries remain usable while optional alignment loads.
+          renderOriginalLanguage(result);
+          originalRenderedProvisionally = true;
+          await loadAlignment();
+          // Leave a native entry that the reader is inspecting in place.
+          if(!current() || readyAlignmentApi===fallbackAlignmentApi || inspectingOriginalLanguage()) return;
+        }
         if(alignmentApi !== readyAlignmentApi) activeContext = contextWithAlignment(word, activeContext);
         var study = activeContext;
         if(study.alignmentTextVerified) alignmentApi.prepareCompletion?.(study);
@@ -394,7 +406,7 @@ var WordStudyController = (function createWordStudyController(){
           var scopeExpansion=await alignmentApi.lookupKjvScopeExpansion(study,result.records,verified);
           if(scopeExpansion){result=scopeExpansion;verified=scopeExpansion.alignment;}
         }
-        if(!current()) return;
+        if(!current() || originalRenderedProvisionally && inspectingOriginalLanguage()) return;
         renderOriginalLanguage(result, verified);
         var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment)||
           alignmentApi.contextualGrammar?.(study,result.records,activeAlignment);
@@ -403,7 +415,7 @@ var WordStudyController = (function createWordStudyController(){
           setPanelState('available',study,definition);
         }
       }).catch(function(){
-        if(current()) clearOriginalLanguage();
+        if(current() && !originalRenderedProvisionally) clearOriginalLanguage();
       });
     }
   }
