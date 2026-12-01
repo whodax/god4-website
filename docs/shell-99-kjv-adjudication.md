@@ -40,11 +40,13 @@ Run `node tools/verify-shell-99-preview.js <preview> <runtime-commit> <report-ou
 
 The project owner confirmed the three accepted Shell 98 interactions. The record covers the Exodus 7:1 touchscreen, the warmed 1 Corinthians 7:7 touchscreen and offline case, and the 2 Corinthians 6:11 TalkBack case. [Shell 98 physical acceptance record](shell-98-word-study.md#targeted-physical-acceptance)
 
-Shell 99 acceptance is pending. Complete these checks on its verified development preview. [Shell 99 development preview](https://e781a0d6.god4-us.pages.dev/#companion)
+The project owner confirmed that all three Shell 99 device checks passed on December 1, 2026. [Verified Shell 99 development preview](https://e781a0d6.god4-us.pages.dev/#companion)
 
-1. **Android touchscreen and offline.** In KJV Genesis 2:24, open *man*. Confirm Hebrew token 4 is gold and the definition describes forming a new household. Tap that token and confirm *a man* highlights in the Reader. Close Word Study, then reopen the warmed passage offline and confirm the same result.
-2. **Android TalkBack.** In KJV Matthew 5:47, open *brethren*. Confirm TalkBack identifies Greek token 5 as the Scrivener alternate clause. Select the token, activate **Close Word Study**, and confirm that focus returns to *brethren*.
-3. **Android TalkBack.** In KJV Revelation 21:1, open *there*. Confirm the implicit-rendering explanation announces the understood English subject, with the Greek entries available and no gold highlighting for *there*. Close and confirm focus returns to *there*.
+| Device check | Passage and interaction | Result |
+| --- | --- | --- |
+| Android touchscreen and offline | KJV Genesis 2:24, *man*. Hebrew token 4, the contextual definition, reverse highlighting of *a man*, and offline replay. | Passed |
+| Android TalkBack | KJV Matthew 5:47, *brethren*. Scrivener alternate-clause token 5, selection, and focus return after closing. | Passed |
+| Android TalkBack | KJV Revelation 21:1, *there*. Implicit-rendering explanation, available Greek entries, and focus return. The English selection produced no gold highlight. | Passed |
 
 ## Earlier consolidated checkpoint
 
