@@ -8,7 +8,8 @@ const {execFileSync}=require('node:child_process');
 const {chromium}=require('playwright');
 const {createStaticServer}=require('../tests/static-server');
 const root=path.resolve(__dirname,'..');
-const baseline='d36479292499e08c58141fd6a94d0cdf18da4643';
+const [output,baseline='d36479292499e08c58141fd6a94d0cdf18da4643',baselineName='shell99',currentName='shell100']=process.argv.slice(2);
+if(!output||!/^[a-f0-9]{40}$/.test(baseline))throw Error('Expected a benchmark report path and optional full baseline commit');
 const files=['/js/word-study/controller.js','/js/word-study/alignment.js',
   '/data/word-study/alignment/kjv-catalog-route/index.json','/data/word-study/alignment/kjv-reviewed/exodus/7.json'];
 const old=new Map(files.map(url=>{
@@ -71,14 +72,12 @@ async function sample(browser,server,{book,chapter,verse,word,expected,throttle}
 }
 
 async function main(){
-  const [output]=process.argv.slice(2);
-  if(!output)throw Error('Expected a benchmark report path');
   const servers=await Promise.all([listen(old),listen()]);
   const browser=await chromium.launch({executablePath:process.env.GOD4_BENCH_CHROME,headless:true});
   try{
     const profiles=[{book:'2-corinthians',chapter:8,verse:14,word:'now',expected:'token 14 at 2 Corinthians 8:13'},
       {book:'exodus',chapter:7,verse:1,word:'lord',expected:'Hebrew, token 2',throttle:true}];
-    const labels=['shell99','shell100'];
+    const labels=[baselineName,currentName];
     const results=[];
     for(const profile of profiles)for(let repeat=0;repeat<3;repeat++){
       for(let offset=0;offset<servers.length;offset++){

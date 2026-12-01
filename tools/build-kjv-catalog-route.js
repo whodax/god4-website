@@ -8,11 +8,11 @@ const folders=['kjv-completion','kjv-expansion','kjv-advancement','kjv-convergen
   'kjv-anchored','kjv-morphology','kjv-phrases','kjv-residual','kjv-scopes','kjv-scope-expansion','kjv-reviewed'];
 const digits='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
 
-function build(){
+function build(reviewIndex){
   if(folders.length>12) throw Error('KJV route masks have 12 bits');
   const books={};
   for(const [ordinal,folder] of folders.entries()){
-    const index=JSON.parse(fs.readFileSync(path.join(root,folder,'index.json'),'utf8'));
+    const index=folder==='kjv-reviewed'&&reviewIndex||JSON.parse(fs.readFileSync(path.join(root,folder,'index.json'),'utf8'));
     for(const [book,chapters] of Object.entries(index.kjv)){
       for(const [chapter,verses] of Object.entries(chapters)){
         const masks=((books[book]??={})[chapter]??=[]);

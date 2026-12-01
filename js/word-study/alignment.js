@@ -837,7 +837,8 @@
           var owners=matching({tokenIndex:tokenIndex}).flatMap(owner=>owner.english.map(span=>[span.start,span.end]));
           return JSON.stringify(owners)===JSON.stringify(expected);
         })) return null;
-        group.source=part==='ot-scope'||part==='ot-scope-ult'?kjvHebrewPhraseSource:source;
+        group.source=part==='ot-sequence'||part==='ot-sequence-ult'?kjvHebrewSequenceSource:
+          part==='ot-scope'||part==='ot-scope-ult'?kjvHebrewPhraseSource:source;
         if(grammar) group.grammatical=true;
         if(part&&definition) group.adjudicated={partOfSpeech:part,definition:definition,source:grammar?'Scripture grammar · Greek':'Scripture context · '+part};
         groups.push(group);
@@ -2606,7 +2607,319 @@
     ]
   };
 
-  for(var category of [kjvAdditionalDefinitionFrames,kjvContextualConstructions,kjvPassageActions]){
+  var kjvCorpusClassifications={
+    LORD:[
+      [/^\|\s+(?:appeared|revealed himself) (?:unto|to)\b/,'H3068','hp','YHWH','YHWH, Israel’s God, who makes himself known to the person named next.','proper noun'],
+      [/^\|\s+(?:commanded|charged) (?:him|them|thee|Moses|Aaron|Joshua|David|his servants)\b/,'H3068','hp','YHWH','YHWH, Israel’s God, who gives the command being carried out or reported.','proper noun'],
+      [/^\|\s+(?:heard|answered) (?:him|her|them|me|thee|their prayer|my prayer)\b/,'H3068','hp','YHWH','YHWH, Israel’s God, who hears or responds to the person calling on him.','proper noun'],
+      [/^\|\s+(?:delivered|saved|redeemed) (?:Israel|them|him|thee|you|us)\b/,'H3068','hp','YHWH','YHWH, Israel’s God, identified as the one who rescues the people or person named.','proper noun'],
+      [/^(?:prayed|cried|pray|cry|called|call) (?:unto|to|upon) the \|/i,'H3068','hp','YHWH','YHWH, Israel’s God, to whom the prayer or appeal is directed.','proper noun'],
+      [/^(?:the eyes|the sight|the presence) of the \|/i,'H3068','hp','YHWH','YHWH, Israel’s God. The expression places the action under his observation or judgment.','proper noun'],
+      [/^\|\s+(?:shall|will) (?:judge|punish|smite|destroy|cut off)\b/,'H3068','hp','YHWH','YHWH, Israel’s God, named as the one who will carry out the judgment described.','proper noun']
+    ],
+    God:[
+      [/^\|\s+(?:blessed|remembered|heard|answered|delivered|saved) (?:him|her|them|Israel|Noah|Rachel|thee|us|you)\b/,'H430','hn','elohim','God, named as the one who acts on behalf of the person or people next identified.','proper noun'],
+      [/^(?:prayed|cried|pray|cry|called|call) (?:unto|to|upon) \|/,'H430','hn','elohim','God, the one to whom the speaker directs the prayer or appeal.','proper noun'],
+      [/^\|\s+(?:raised|hath raised) (?:him|Jesus|Christ)\b/,'G2316','gn','theos','God, identified as the one who raised Jesus from death.','proper noun',/\b(?:dead|rose|resurrection|crucified|slew|killed|grave)\b/i]
+    ],
+    israel:[
+      [/^\|\s+(?:out of|from) (?:the land of )?Egypt\b/,'H3478','hp','Yisrael','The Israelite people being described in connection with their departure from Egypt.','proper noun',/\b(?:brought|bring|came|come|led|lead|went|called)\b/i],
+      [/^(?:the elders|the princes|the congregation|the assembly) of \|/i,'H3478','hp','Yisrael','The people of Israel as a community. The words before the name specify the group drawn from that community.','proper noun'],
+      [/^(?:the king|the kings) of \|/i,'H3478','hp','Yisrael','The kingdom of Israel identified by its ruler or rulers.','proper noun',null,/^(?:[12]-kings|[12]-chronicles|hos(?:ea)?|amos|micah)$/],
+      [/^(?:all )?\|\s+(?:gathered|assembled|came together|went up together)\b/i,'H3478','hp','Yisrael','The Israelites as a group taking part in the gathering described.','proper noun']
+    ],
+    people:[
+      [/^(?:the )?\|\s+(?:were numbered|that were numbered)\b/i,'H5971','hn','am','The population being counted for the purpose described in the passage.'],
+      [/^(?:the )?\|\s+(?:answered|said unto|said to)\b/i,'H5971','hn','am','The group speaking collectively in the exchange described.'],
+      [/^(?:the )?\|\s+(?:of the land|of the country|of the city)\b/i,'H5971','hn','am','The inhabitants of the place named next.'],
+      [/^(?:my|thy|your|his|our) \|\s+(?:from|out of|into)\b/i,'H5971','hn','am','The speaker’s community, described in relation to the place the people leave or enter.','noun',/\b(?:bring\w*|gather\w*|led|lead\w*|carri\w*|deliver\w*)\b/i],
+      [/^(?:all the|the) \|\s+(?:that were with|which were with|with)\b/i,'H5971','hn','am','The group accompanying the leader or person identified next.']
+    ],
+    king:[
+      [/^\|\s+(?:commanded|decreed|sent|appointed|called for)\b/i,'H4428','hn','melek','The ruler exercising royal authority by giving an order or commissioning an action.'],
+      [/^(?:before|unto|to) the \|/i,'H4428','hn','melek','The ruler approached or addressed in the account. The action takes place in relation to the royal court.','noun',/\b(?:brought|came|come|went|stood|sent|spake|answered|said|told)\b/i,/^(?:[12]-samuel|[12]-kings|[12]-chronicles|esther|nehemiah)$/],
+      [/^(?:the )?\|\s+(?:of Assyria|of Syria|of Egypt|of Moab|of Edom|of Babylon|of Persia|of Israel|of Judah)\b/i,'H4428','hn','melek','The ruler of the political kingdom named in the title.','noun',/\b(?:reigned|slew|besieged|army|war|battle|kingdom|servants)\b/i],
+      [/^\|\s+(?:sat|sitteth) (?:upon|on) (?:his|the) throne\b/i,'H4428','hn','melek','The ruler sitting in the royal seat. The throne marks the person’s authority in this account.']
+    ],
+    kings:[
+      [/^\|\s+(?:of the earth|of the nations)\b/i,'H4428','hn','melek','The governing rulers of the countries in view. The phrase treats their actions together.'],
+      [/^\|\s+(?:of Israel|of Judah|of Edom|of the Amorites)\b/i,'H4428','hn','melek','A series or group of royal rulers identified by the people or territory they govern.']
+    ],
+    son:[
+      [/^\|\s+of (?:his|her|thy|my) (?:father|mother|wife|handmaid)\b/i,'H1121','hn','ben','A male child described through the family relationship stated in the passage.'],
+      [/^(?:his|her|thy|my) (?:only|firstborn|youngest|eldest|beloved) \|/i,'H1121','hn','ben','A male child whose place in the family is specified by the preceding description.'],
+      [/^(?:his|her|thy|my) (?:only|firstborn|beloved) \|/i,'G5207','gn','huios','A son distinguished by the family relationship or affection named just before the word.'],
+      [/^(?:bare|bore|begat|beget) (?:him |her |unto him |unto her )?(?:a )?\|/i,'H1121','hn','ben','The male child brought into the family through the birth or parentage reported here.']
+    ],
+    daughter:[
+      [/^(?:his|her|my|thy|their|your) (?:youngest|eldest|only|little|firstborn) \|/i,'H1323','hn','bat','A daughter whose place or age in the family is specified by the preceding description.'],
+      [/^(?:gave|give|take|took) (?:him |her |me |thee |you )?(?:his|her|my|thy|their|your) \|\s+(?:to wife|for a wife)\b/i,'H1323','hn','bat','The woman identified as someone’s daughter in the account of her marriage.']
+    ],
+    sons:[
+      [/^(?:and|all|these are|the names of) (?:the )?\|\s+of [A-Z][a-z]+\b/,'H1121','hn','ben','The male children or descendants of the person named. The passage identifies this family group in a list or record.','noun',null,/^(?:genesis|exodus|numbers|joshua|[12]-samuel|[12]-kings|[12]-chronicles|ezra|nehemiah)$/],
+      [/^(?:his|her|thy|my) (?:three|two|four|five|seven|ten) \|/i,'H1121','hn','ben','The male children of the person identified by the possessive. The number specifies the family group in view.']
+    ],
+    wife:[
+      [/^(?:took|take|given|give|gave) (?:him|her|me|thee|you) (?:a |to )?\|/i,'H802','hn','ishshah','A woman entering the marriage described here. The wording identifies the person to whom she is married.'],
+      [/^(?:his|her|thy|my|your|their) \|\s+(?:conceived|bare|bore)\b/i,'H802','hn','ishshah','The spouse who becomes pregnant or gives birth in this account.']
+    ],
+    father:[
+      [/^(?:house|household) of (?:his|her|my|thy|your|their) \|/i,'H1','hn','av','The parent or family head whose household is named in the phrase.'],
+      [/^(?:buried (?:him|her|me|thee) with|went down unto) (?:his|her|my|thy|your|their) \|/i,'H1','hn','av','The parent referred to in describing the family burial or visit.'],
+      [/^(?:honour|honor|obey) (?:thy|your) \|\s+and (?:thy |your )?mother\b/i,'G3962','gn','pater','One’s male parent. The command pairs honoring him with honoring one’s mother.']
+    ],
+    house:[
+      [/^\|\s+of (?:my|thy|his|her|their|your) father\b/i,'H1004','hn','bayith','The parent’s household, including family and the people belonging to it.','noun',/\b(?:family|kindred|tribe|inheritance|kinsman|household)\b/i],
+      [/^(?:went|go|come|came|entered) (?:up |down |in )?(?:into|unto|to) (?:the|his|her|my|thy|their|your) \|/i,'H1004','hn','bayith','The building entered or approached. The surrounding account locates the next action there.','noun',/\b(?:door|shut|sit|sat|sleep|eat|drink|lodg\w*|servant|window)\b/i],
+      [/^(?:went|go|came|come|entered) (?:in )?(?:into|to|unto) (?:the|his|her|my|thy|their|your) \|/i,'G3624','gn','oikos','The dwelling entered or approached. The account takes place in or at this building.','noun',null,/^(?:matthew|mark|luke|john|acts)$/],
+      [/^(?:in|into|within|out of|from) (?:the|his|her|my|thy|their|your) \|/i,'H1004','hn','bayith','An inhabited building. The account locates the action in or near the dwelling.','noun',/\b(?:door|chamber|bed|window|roof|wall|threshold)\b/i],
+      [/^(?:the )?\|\s+of David\b/,'H1004','hn','bayith','The royal family descended from David, whose line or rule is in view.','noun',/\b(?:kingdom|throne|judah|king|reign\w*|covenant)\b/i]
+    ],
+    day:[
+      [/^(?:the|this|that|same|next|first|second|third|seventh) \|\s+(?:of|after|before)\b/i,'H3117','hn','yom','A day dated by reference to the event or period that follows.','noun',/\b(?:month|year|sabbath|feast|passover|festival|began|finished)\b/i],
+      [/^(?:the|this|that) \|\s+(?:wherein|when|in which)\b/i,'H3117','hn','yom','The particular day on which the following event happened.','noun',/\b(?:came|died|slew|rose|built|entered|departed|delivered|finished)\b/i],
+      [/^\|\s+of (?:the month|this month|the first month|the seventh month)\b/i,'G2250','gn','hemera','A date within the month identified here.'],
+      [/^(?:from|until|unto) (?:this|that) \|/i,'H3117','hn','yom','The day used as the starting point or endpoint for the time period being described.']
+    ],
+    days:[
+      [/^\|\s+of (?:the life|his life|her life|thy life|their life|our life)\b/i,'H3117','hn','yom','The span of someone’s life. The passage locates the event or condition within that lifetime.'],
+      [/^(?:two|three|four|five|six|seven|eight|nine|ten|twelve|fourteen|thirty|forty|fifty|seventy) \|/i,'H3117','hn','yom','Days counted as a duration. The number states how long the action, condition or interval lasts.','noun',/\b(?:tarried|abode|remained|waited|fasted|journey|past|after|within|until|kept|finished|fulfilled|unclean)\b/i],
+      [/^(?:two|three|four|five|six|seven|eight|nine|ten|twelve|fourteen|thirty|forty|fifty|seventy) \|/i,'G2250','gn','hemera','A span measured in days. The number gives the length of the interval described.','noun',/\b(?:tarried|abode|remained|waited|fasted|journey|after|until|fulfilled)\b/i]
+    ],
+    year:[
+      [/^(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth|twentieth) \|\s+of\b/i,'H8141','hn','shanah','A year counted from the beginning of the rule or other period named next.'],
+      [/^(?:the )?\|\s+of (?:jubile|release)\b/i,'H8141','hn','shanah','The year appointed for the release or return named in the law.','noun',null,/^(?:leviticus|deuteronomy|ezekiel)$/],
+      [/^\|\s+(?:by year|after year)\b/i,'H8141','hn','shanah','A yearly interval. The repetition means the action happens again in successive years.']
+    ],
+    years:[
+      [/^\|\s+old\b/i,'H8141','hn','shanah','Years of age. The number gives how long the person had lived at the event being described.'],
+      [/^\|\s+old\b/i,'G2094','gn','etos','Years of age as measured at the point in the account specified here.'],
+      [/^(?:reigned|served|lived|dwelt|continued|abode) (?:\w+\s+){1,5}\|/i,'H8141','hn','shanah','Years counted as the duration of the reign, residence, life or service stated before the number.','noun',/\b(?:reigned|served|lived|dwelt|continued|abode) (?:\w+\s+){1,5}years\b/i],
+      [/^(?:after|within|for|until) (?:\w+\s+){1,4}\|/i,'G2094','gn','etos','Years of elapsed time or duration. The phrase places the event in relation to that interval.','noun',/\b(?:after|within|for|until) (?:\w+\s+){1,4}years\b/i]
+    ],
+    city:[
+      [/^\|\s+of [A-Z][a-z]+(?:['’]s)?\b/,'H5892','hn','ir','The inhabited town identified by the name or association following the word.','noun',/\b(?:gate|walls?|round about|besieg\w*|dwelt|inhabitant\w*|returned|came|went)\b/i],
+      [/^(?:out of|into|unto|to) (?:the|this|his|their) \|/i,'H5892','hn','ir','The town that the people or person are leaving or entering in this account.','noun',/\b(?:came|went|fled|go|come|return\w*|brought|led|entered)\b/i],
+      [/^(?:out of|into|unto|to) (?:the|this|his|their) \|/i,'G4172','gn','polis','The town that the people named are entering, leaving or approaching.','noun',/\b(?:came|went|fled|go|come|return\w*|brought|led|entered)\b/i]
+    ],
+    cities:[
+      [/^\|\s+(?:of the land|of the plain|of the valley|of Judah|of Israel)\b/i,'H5892','hn','ir','The towns located in the territory named next.'],
+      [/^\|\s+(?:with their villages|and their villages|and the villages)\b/i,'H5892','hn','ir','The main towns in the list, distinguished from the smaller settlements associated with them.']
+    ],
+    hand:[
+      [/^(?:stretched out|put forth|put out|lifted up|raised|laid) (?:his|her|my|thy|their|your) \|/i,'H3027','hn','yad','The physical hand used in the gesture or action described.'],
+      [/^(?:stretched out|put forth|put out|lifted up|raised|laid) (?:his|her|my|thy|their|your) \|/i,'G5495','gn','cheir','The physical hand used to reach, touch or make the gesture in the account.'],
+      [/^\|\s+of (?:the enemy|their enemies|the Philistines|the Midianites|Pharaoh)\b/i,'H3027','hn','yad','Power or control. The phrase describes coming under or escaping the authority of the group or ruler named.','noun',/\b(?:deliver\w*|sav\w*|resc\w*|escape\w*)\b/i]
+    ],
+    priest:[
+      [/^\|\s+(?:shall|will) (?:look|see|pronounce|declare|examine)\b/i,'H3548','hn','kohen','The priest responsible for examining the case and deciding ritual status.','noun',null,/^leviticus$/],
+      [/^\|\s+(?:shall|will) (?:offer|burn|sprinkle|make an atonement|put)\b/i,'H3548','hn','kohen','The priest responsible for carrying out the ritual action that follows.','noun',null,/^(?:exodus|leviticus|numbers|ezekiel)$/],
+      [/^(?:chief|high|great) \|/i,'H3548','hn','kohen','The chief priest who holds oversight of the worship or priestly work described.']
+    ],
+    altar:[
+      [/^\|\s+(?:of incense|of burnt offering)\b/i,'H4196','hn','mizbeach','The place set apart for the particular act of worship specified in the phrase.'],
+      [/^(?:upon|on) (?:the|his|this) \|/i,'H4196','hn','mizbeach','The structure on which the offering is placed or burned.','noun',/\b(?:offer\w*|burn\w*|sacrifice\w*|incense)\b/i]
+    ],
+    commanded:[
+      [/^(?:the LORD|God) \|\s+(?:Moses|Aaron|Joshua|him|them|Israel)\b/,'H6680','hv','tsavah','Gave an instruction requiring obedience. The passage identifies the recipient as accountable for carrying it out.','verb'],
+      [/^(?:the king|David|Solomon|Moses) \|\s+(?:him|her|them|the people|the priests|his servants)\b/i,'H6680','hv','tsavah','Issued an instruction to the named people. Their response or the task itself belongs to the surrounding account.','verb']
+    ],
+    saw:[
+      [/^\|\s+(?:a vision|in a vision|a dream|in a dream)\b/i,'H7200','hv','raah','Perceived the scene that appeared in a vision or dream. The following account describes what was shown.','verb'],
+      [/^\|\s+(?:him|her|them|Jesus|a man) (?:coming|standing|sitting|walking|afar off)\b/i,'G3708','gv','horao','Caught sight of the person in the place or posture described.','verb']
+    ],
+    heard:[
+      [/^\|\s+(?:the |his |her |their )?voice\b/i,'H8085','hv','shama','Perceived the sound of the voice. The account reports what the listener heard or did next.','verb'],
+      [/^\|\s+(?:the |his |her |their )?voice\b/i,'G191','gv','akouo','Heard the voice described in the account. The surrounding words identify the speaker or the message.','verb'],
+      [/^\|\s+of (?:all|what|the things|these things)\b/i,'G191','gv','akouo','Learned of the events through a report. The following words identify what was reported.','verb']
+    ],
+    said:[
+      [/^(?:he|she|they|Moses|David|Samuel|Elijah),? \|\s+(?:unto|to) (?:the king|the people|their brethren|his servants|his disciples)\b/i,'H559','hv','amar','Addressed the group or leader named next. The following speech supplies the words spoken.','verb'],
+      [/^(?:he|she|they|Jesus|Peter|Paul),? \|\s+(?:unto|to) (?:the people|the multitude|the disciples|his disciples|the Pharisees|him|her|them),/i,'G3004','gv','lego','Spoke to the listener or group identified in the line. The words after the address give what was said.','verb']
+    ],
+    saying:[
+      [/^(?:answered|answering) (?:him |her |them )?[, ]*\|/i,'G3004','gv','lego','Gave the spoken reply. The surrounding exchange identifies the question or statement being answered.','verb'],
+      [/^(?:asked|asking|inquired|enquired) (?:him |her |them )?[, ]*\|/i,'H559','hv','amar','Spoke to ask a question. The words that follow give the question itself.','verb'],
+      [/^(?:cried|prayed) (?:unto the LORD|unto God|unto him|to him),? \|/i,'H559','hv','amar','Spoke the prayer or appeal directed to the person named.','verb']
+    ],
+    sword:[
+      [/^(?:with|by) (?:the )?edge of the \|/i,'H2719','hn','cherev','The blade used in the deadly act. The expression “edge of the sword” names the means of killing.'],
+      [/^(?:draw|drew|drawn|whet) (?:his|her|my|thy|their|your|the) \|/i,'H2719','hn','cherev','The weapon readied for use by drawing it or sharpening its blade.'],
+      [/^(?:by|with) the \|/i,'H2719','hn','cherev','Death by armed attack. The passage identifies the sword as the means of killing.','noun',/\b(?:slain|slew|smote|die|died|kill\w*|fall\w*|fell|perish\w*)\b/i]
+    ],
+    land:[
+      [/^\|\s+of (?:Egypt|Canaan|Goshen|Moab|Edom|Judah|Israel|Syria|the Philistines)\b/i,'H776','hn','erets','The territory identified by the following place or people name.','noun',/\b(?:journey\w*|came|went|come|go|brought|bring\w*|fled|dwell\w*|dwelt|depart\w*|inherit\w*)\b/i],
+      [/^\|\s+(?:to possess|for a possession|for an inheritance)\b/i,'H776','hn','erets','Territory to be held as property. The accompanying expression describes how the people are to receive or possess it.']
+    ]
+  };
+  kjvCorpusClassifications.all=[
+    [/^\|\s+(?:the )?(?:people|congregation|assembly|multitude|household)\b/i,'H3605','hn','kol','The whole group in view is included in the statement. The next word identifies that group.','quantifier'],
+    [/^\|\s+(?:the )?(?:men|women|children|servants|priests|elders|inhabitants|nations)\b/i,'H3605','hn','kol','Every member of the group named after this word is included.','quantifier'],
+    [/^\|\s+(?:the )?(?:land|earth|country|coast|borders|cities|villages)\b/i,'H3605','hn','kol','The full extent of the territory or set of places identified next.','quantifier'],
+    [/^\|\s+(?:the )?(?:days|nights|years)\b/i,'H3605','hn','kol','The entire period named after this word, with every part of the time included.','quantifier'],
+    [/^(?:with|in) \|\s+(?:thy|his|their|your|my|our) heart\b/i,'H3605','hn','kol','With the whole heart. The expression describes wholehearted commitment or intention.','quantifier'],
+    [/^\|\s+(?:the )?(?:people|congregation|assembly|multitude|household)\b/i,'G3956','ga','pas','The whole group named in the phrase is included in what the passage describes.','quantifier'],
+    [/^\|\s+(?:the )?(?:men|women|children|servants|priests|elders|inhabitants|nations)\b/i,'G3956','ga','pas','Every member of the named group is included. The words that follow identify the group.','quantifier'],
+    [/^\|\s+(?:the )?(?:earth|world|country|cities|villages)\b/i,'G3956','ga','pas','The full geographical extent named in the passage.','quantifier']
+  ];
+
+  // These classifiers resolve explicit roles in the selected passage. The
+  // capitalized capture is literal Reader wording, with a single lexical
+  // relationship or direction required before it can appear in a definition.
+  var kjvSpeechAddress=/^\|\s+(?:unto|to) ([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)(?=,|:|\s+and\s+said\b)/;
+  var kjvNamedParent=/^\|\s+of ([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)(?=,|:|;|\.|\s+(?:who|which|the son of|his father)\b)/;
+  var kjvNamedPlace=/^\|\s+of ([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)(?=,|:|;|\.|\s+(?:which|wherein|that|and)\b)/;
+  var kjvNamedClassifications={
+    said:[
+      [kjvSpeechAddress,'H559','hv','amar',(_match,person)=>'Spoke to '+person+'. The account identifies this person as the listener.','verb'],
+      [kjvSpeechAddress,'G3004','gv','lego',(_match,person)=>'Spoke to '+person+'. The account names this person as the listener.','verb'],
+      [kjvSpeechAddress,'G2036','gv','epo',(_match,person)=>'Spoke to '+person+'. The words after the address give the message spoken to this listener.','verb'],
+      [/^\|\s*[,;:]\s*(?:Why|How|What|Who|When|Where|Whether)\b/,'H559','hv','amar','Asked the question that follows. The account gives the speaker’s words.','verb',/\?/],
+      [/^\|\s*[,;:]\s*(?:Why|How|What|Who|When|Where|Whether)\b/,'G3004','gv','lego','Asked the question whose words follow.','verb',/\?/]
+    ],
+    saying:[
+      [/^\|\s*[,;:]\s*(?:Why|How|What|Who|When|Where|Whether)\b/,'H559','hv','amar','Put the matter as a question. The words after the marker are the question being asked.','verb',/\?/],
+      [/^\|\s*[,;:]\s*(?:Why|How|What|Who|When|Where|Whether)\b/,'G3004','gv','lego','Spoke the question that follows. The account quotes the speaker’s actual words.','verb',/\?/],
+      [/^\|\s*[,;:]\s*(?:Go|Take|Give|Bring|Let|Come|Send|Speak|Hear|Tell|Say|Beware|Make|Put|Gather|Depart|Remember|Write)\b/,'H559','hv','amar','Spoke the instruction or request introduced by the command form that follows.','verb'],
+      [/^\|\s*[,;:]\s*(?:Go|Take|Give|Bring|Let|Come|Send|Speak|Hear|Tell|Say|Beware|Make|Put|Gather|Depart|Remember|Write)\b/,'G3004','gv','lego','Spoke an instruction or request. The words quoted after this phrase give the instruction.','verb'],
+      [/^\|\s*[,;:]\s*(?:Thus saith|The LORD hath spoken)\b/,'H559','hv','amar','Spoke a message explicitly attributed in the quotation to the LORD.','verb']
+    ],
+    son:[
+      [kjvNamedParent,'H1121','hn','ben',(_match,person)=>'A son or male descendant identified by his relationship to '+person+'.'],
+      [kjvNamedParent,'G5207','gn','huios',(_match,person)=>'A son or male descendant identified by his relationship to '+person+'.','noun',null,/^(?:matthew|mark|luke|john|acts)$/]
+    ],
+    sons:[
+      [kjvNamedParent,'H1121','hn','ben',(_match,person)=>'The sons or male descendants of '+person+', identified here as a family group.']
+    ],
+    daughter:[
+      [kjvNamedParent,'H1323','hn','bat',(_match,person)=>'A daughter identified by her relationship to '+person+'.','noun',/\b(?:wife|wed|marri\w*|mother|father|born|bare|bore|women|woman)\b/i,/^(?:genesis|exodus|leviticus|numbers|deuteronomy|joshua|judges|ruth|[12]-samuel|[12]-kings|[12]-chronicles|ezra|nehemiah|esther)$/]
+    ],
+    land:[
+      [kjvNamedPlace,'H776','hn','erets',(_match,place)=>'The territory called '+place+' or identified with that name in this passage.']
+    ],
+    city:[
+      [kjvNamedPlace,'H5892','hn','ir',(_match,place)=>'The town identified in relation to '+place+' in this passage.']
+    ],
+    name:[
+      [/^(?:called|call|shall call) (?:his|her|thy|their|my|your) \|\s+([A-Z][a-z]+(?:-[a-z]+)?)(?=[,.;:]|\s+and\b)/,'H8034','hn','shem',
+        (_match,person)=>'The identifying name given here, '+person+'. The phrase reports what the person or place is called.'],
+      [/^(?:called|call|shall call) (?:his|her|thy|their|my|your) \|\s+([A-Z][a-z]+(?:-[a-z]+)?)(?=[,.;:]|\s+and\b)/,'G3686','gn','onoma',
+        (_match,person)=>'The name assigned in this account, '+person+'.'],
+      [/^(?:in|for|by) (?:the|my|thy|his) \|\s+(?:of the LORD|of God|of the Lord)\b/,'H8034','hn','shem','The authority or standing of the LORD invoked in the act described.','noun',/\b(?:speak\w*|prophes\w*|bless\w*|swear\w*|sent|come)\b/i]
+    ],
+    came:[
+      [/^\|\s+(?:into|to|unto) ([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)(?=,|:|;|\.)/,
+        'H935','hv','bo',(_match,place)=>'Arrived at '+place+', the destination named in the account.','verb',
+        /\b(?:land|city|country|went|journey\w*|depart\w*|encamp\w*|returned|village)\b/i],
+      [/^\|\s+(?:to|unto) (?:him|her|them|Jesus|Peter|Paul)\s+(?:and|to)\s+(?:ask|say|said|saying|beseech|besought|pray|prayed)\b/i,
+        'G2064','gv','erchomai','Approached the person in order to speak or make the request that follows.','verb'],
+      [/^\|\s+(?:out of|forth from) (?:the |his |their )?(?:house|city|camp|land|country|tent)\b/i,
+        'H3318','hv','yatsa','Came out of the place specified in the phrase. The movement is departure from that place.','verb']
+    ],
+    egypt:[
+      [/^(?:out of|from) (?:the land of )?\|/i,'H4714','hp','Mitsrayim','Egypt, named as the country the person or people leave in this passage.','proper noun',/\b(?:came|went|bring\w*|brought|depart\w*|deliver\w*|led|come|fled)\b/i],
+      [/^(?:down to|down into|down unto) (?:the land of )?\|/i,'H4714','hp','Mitsrayim','Egypt, the country named as the destination of the journey.','proper noun'],
+      [/^(?:out of|from) (?:the land of )?\|/i,'G125','gn','Aigyptos','Egypt, the country identified as the place the people or person left.','proper noun',/\b(?:came|went|bring\w*|brought|depart\w*|deliver\w*|led|come|fled)\b/i]
+    ],
+    david:[
+      [/^(?:king|the king) \|/i,'H1732','hp','Dawid','David, identified by his title as king in the events described.','proper noun'],
+      [/^(?:the seed|the house|the throne) of \|/i,'G1138','gn','Dauid','David, the king whose descendants or throne are named in the surrounding expression.','proper noun'],
+      [/^(?:the seed|the house|the throne) of \|/i,'H1732','hp','Dawid','David, the king whose royal line or throne is identified by the expression.','proper noun']
+    ],
+    gold:[
+      [/^(?:of|with) \|/i,'H2091','hn','zahav','Gold used as material or covering for the object named in the passage.','noun',/\b(?:overlay\w*|overlaid|plate\w*|crown|ring\w*|ark|vessel\w*|lamp\w*|candlestick\w*|chain\w*)\b/i],
+      [/^(?:shekels|talents) of \|/i,'H2091','hn','zahav','Gold weighed by the stated measure. The phrase gives the amount of the metal.']
+    ],
+    silver:[
+      [/^(?:shekels|talents|pieces|price) of \|/i,'H3701','hn','keseph','Silver counted or weighed in the stated amount. The passage uses it as material value or payment.'],
+      [/^(?:paid|pay|bought|sold) (?:it |him |her |them )?(?:for|with) \|/i,'H3701','hn','keseph','Silver used as the means of payment in the transaction described.']
+    ],
+    covenant:[
+      [/^(?:made|make|maketh|establish|established) (?:an? |the |his |my |thy |their )?\|\s+(?:with|between)\b/i,'H1285','hn','berith','A binding agreement entered into by the parties identified in the passage.'],
+      [/^(?:keep|kept|remember|remembered|break|brake|broken) (?:a |the |his |my |thy |their )?\|/i,'H1285','hn','berith','The binding commitment being kept in view or acted on. The surrounding verb says how the people treat it.']
+    ]
+  };
+
+  // Direct quotations and recurring noun phrases can classify the meaning
+  // without relying on the size of a nearby verse-wide keyword match.
+  var kjvQuotedMessage=/^\|\s*[:,]\s*((?:I|Thou|Ye|We|He|She|They|If|Behold|Verily|Go|Take|Bring|Why|What|Who|How|When|Where|This|The|Thus|Let)\s+[\p{L}’'-]+(?:\s+[\p{L}’'-]+){0,2})(?=[\s.,;:!?]|$)/u;
+  var kjvSpokenMessage=(_whole,words)=>'Spoke the message that begins “'+words+'…” The passage gives the message as direct speech.';
+  var kjvConstructionClassifications={
+    said:[
+      [kjvQuotedMessage,'H559','hv','amar',kjvSpokenMessage,'verb'],
+      [kjvQuotedMessage,'G3004','gv','lego',kjvSpokenMessage,'verb'],
+      [kjvQuotedMessage,'G2036','gv','epo',kjvSpokenMessage,'verb'],
+      [/^\|\s+(?:the LORD|the Lord GOD)\b/,'H5002','hn','neum','Delivered a declaration attributed to the LORD. The KJV uses a speech verb to render the Hebrew prophetic formula.','verb']
+    ],
+    saying:[
+      [kjvQuotedMessage,'H559','hv','amar',kjvSpokenMessage,'verb'],
+      [kjvQuotedMessage,'G3004','gv','lego',kjvSpokenMessage,'verb']
+    ],
+    speak:[
+      [kjvSpeechAddress,'H1696','hv','dabar',(_match,person)=>'Addressed '+person+'. The quotation gives the words spoken to that listener.','verb'],
+      [kjvQuotedMessage,'H1696','hv','dabar',kjvSpokenMessage,'verb'],
+      [kjvQuotedMessage,'G2980','gv','laleo',kjvSpokenMessage,'verb']
+    ],
+    children:[
+      [/^\|\s+of (?:Ammon|Edom|Moab|Judah|Benjamin|Levi|Gad|Reuben|Manasseh|Ephraim|Asher|Naphtali|Dan|Issachar|Simeon)\b/,'H1121','hn','ben','The descendants of the person named. The phrase identifies a tribe or related people by that ancestor.'],
+      [/^(?:your|their|our|his|her|my|thy) (?:little|young) \|/i,'H1121','hn','ben','The younger members of the family or group in view. The modifier identifies them by their age.'],
+      [/^\|\s+and (?:wives|daughters|sons|women)\b/i,'H1121','hn','ben','The offspring named alongside other members of the household. The list treats them as a family group.','noun',/\b(?:took|take|left|leave|brought|bring|fled|went|with|came|spoil)\b/i]
+    ],
+    fathers:[
+      [/^\|\s+(?:which|who|that) (?:came|went|dwelt|lived|served|sinned|walked)\b/i,'H1','hn','av','Earlier generations of the people in view. The clause identifies the ancestors by what they did.'],
+      [/^(?:the God|the covenant|the land|the house) of (?:our|your|their|thy) \|/i,'H1','hn','av','Ancestors. The preceding phrase identifies worship, a commitment, land or a household by its connection to earlier generations.'],
+      [/^(?:our|your|their) \|\s+(?:which|who|that) (?:came|went|dwelt|lived|served|sinned|walked)\b/i,'G3962','gn','pater','Ancestors whose actions are recalled in the clause that follows.']
+    ],
+    hand:[
+      [/^(?:from|out of|into) (?:the|his|her|my|thy|their|your) \|/i,'H3027','hn','yad','The power or custody of the named person or group. The transfer determines who has control.','noun',/\b(?:deliver\w*|delivered|cast|give\w*|given|gav\w*|deliverance|took|taken|rescu\w*)\b/i],
+      [/^(?:the|his|her|my|thy|their|your) (?:right|left) \|/i,'G5495','gn','cheir','The person’s hand on the side named. The passage describes a physical action or location.','noun',/\b(?:took|touched|put|thrust|cut|fell|reached|stretched)\b/i]
+    ],
+    way:[
+      [/^(?:on|in|by|from|out of) (?:the |his |their |my )?\|\s+(?:to|of|toward)\b/i,'H1870','hn','derek','The route taken or indicated. The following place or point of reference helps identify the route.','noun',/\b(?:journey\w*|road|went|fled|trav\w*|returned|came|depart\w*)\b/i],
+      [/^\|\s+of (?:the wicked|wickedness|the righteous|righteousness|truth)\b/i,'H1870','hn','derek','The course of conduct identified in the phrase. The path is an image for a way of living.'],
+      [/^\|\s+of (?:the wicked|wickedness|the righteous|righteousness|truth|peace)\b/i,'G3598','gn','hodos','A way of living or acting. The expression describes the conduct named in the phrase.']
+    ],
+    heart:[
+      [/^(?:in|within) (?:his|her|my|thy|their|your|our) \|/i,'H3820','hn','leb','The inner place of thought or intention. The surrounding words concern thinking, choosing or understanding.','noun',/\b(?:said|say|think\w*|thought|understand\w*|purpos\w*|imagina\w*)\b/i],
+      [/^(?:in|within) (?:his|her|my|thy|their|your|our) \|/i,'G2588','gn','kardia','The inner life of thought or intention. The passage describes a thought, belief or purpose there.','noun',/\b(?:thought|think\w*|believ\w*|purpos\w*|reason\w*|imagina\w*)\b/i],
+      [/^(?:all|whole) (?:his|her|my|thy|their|your|our) \|/i,'H3824','hn','lebab','The person’s whole inward commitment, called for by the action described.','noun',/\b(?:turn\w*|serv\w*|seek\w*|lov\w*|trust\w*|follow\w*)\b/i]
+    ],
+    water:[
+      [/^(?:drank|drink|drunk|drew|draw|fetched) (?:the |some |of the )?\|/i,'H4325','hn','mayim','Water taken from a source for drinking or carrying. The account specifies the action involving it.'],
+      [/^(?:drank|drink|drunk|drew|draw) (?:the |some |of the )?\|/i,'G5204','gn','hydor','Water drawn or taken as a drink. The account identifies who draws or receives it.','noun',null,/^(?:matthew|mark|luke|john|acts)$/],
+      [/^\|\s+of (?:the well|the spring|the river|the brook)\b/i,'H4325','hn','mayim','Water from the particular source identified next.']
+    ],
+    sea:[
+      [/^\|\s+of (?:Galilee|Tiberias)\b/,'G2281','gn','thalassa','The freshwater lake identified in this account by the name that follows.'],
+      [/^\|\s+of (?:Chinnereth|Chinneroth|the plain)\b/,'H3220','hn','yam','The body of water identified by the local name that follows.'],
+      [/^(?:cast|casteth|threw|let) (?:it |them |him |her )?(?:into|in) the \|/i,'H3220','hn','yam','The body of water into which the object or person is thrown or sent.']
+    ],
+    fire:[
+      [/^(?:burn|burnt|burned|burning) (?:with|in) \|/i,'H784','hn','esh','Flame that consumes the object or offering. The passage gives the item being burned.'],
+      [/^(?:cast|throw|thrown) (?:it |them |him )?(?:into|in) (?:the )?\|/i,'G4442','gn','pyr','Fire into which the person or object is cast. The following context gives the purpose or consequence.'],
+      [/^\|\s+upon (?:the altar|the sacrifice)\b/i,'H784','hn','esh','The flame at the altar or offering. This passage locates the burning at the place of worship.']
+    ],
+    offering:[
+      [/^(?:burnt|meat|meal|drink|peace|trespass|sin|wave|heave) \|/i,'H4503','hn','minchah','A gift presented in worship. The preceding expression identifies the kind of offering.'],
+      [/^(?:burnt|meat|meal|drink|peace|trespass|sin|wave|heave) \|/i,'H5930','hn','olah','A sacrifice presented as a burnt offering. The ritual action concerns what is taken up and burned.','noun',/\bburnt offering\b/i],
+      [/^(?:sin|trespass) \|/i,'H2403','hn','chattath','A sacrifice addressing wrongdoing or purification. The ritual instructions give what must be presented.'],
+      [/^(?:meat|meal|drink|peace|sin|wave|heave) \|/i,'H8641','hn','terumah','A contribution set apart from what the people bring. The surrounding instructions state what is reserved for worship.']
+    ],
+    behold:[
+      [/^\|\s+(?:a man|a woman|a voice|an angel|there came|I saw)\b/i,'G3708','gv','horao','Look. The speaker directs attention to the person or event described next.','verb'],
+      [/^\|\s+(?:the man|the city|the people|the land)\b/i,'H7200','hv','raah','Look at the person, group or place specified next. The verb directs attention to that sight.','verb']
+    ],
+    servant:[
+      [/^(?:bought|sold|buy|sell) (?:his|her|thy|my|their|a) \|/i,'H5650','hn','ebed','A person in bondage, described in the context of purchase or sale.'],
+      [/^(?:chief|eldest) \|/i,'H5650','hn','ebed','The senior member of a household’s servants. The title distinguishes the person by rank.']
+    ],
+    word:[
+      [/^\|\s+of (?:the king|the prophet)\b/i,'H1697','hn','dabar','What the named ruler or prophet said. The speaker’s role identifies the message in the account.'],
+      [/^\|\s+of (?:promise|exhortation|reconciliation)\b/i,'G3056','gn','logos','The message identified by the kind of promise, encouragement or reconciliation it concerns.']
+    ]
+  };
+
+  for(var category of [kjvAdditionalDefinitionFrames,kjvContextualConstructions,kjvPassageActions,kjvCorpusClassifications,kjvNamedClassifications,kjvConstructionClassifications]){
     for(var [term,additionalRules] of Object.entries(category)){
       if(Object.hasOwn(kjvDefinitionFrames,term))kjvDefinitionFrames[term].push(...additionalRules);
       else kjvDefinitionFrames[term]=additionalRules;
@@ -2631,9 +2944,10 @@
     var owners=new Set(groups.flatMap(group=>group.original));
     var native=records.filter(record=>record.status==='authoritative'&&owners.has(record.panelTokenIndex??record.tokenIndex));
     for(var [frame,id,grammar,label,definition,partOfSpeech,passage,books] of rules){
-      if((!books||books.test(study.bookId))&&(!passage||passage.test(text))&&locations.some(location=>frame.test(location))&&
-        native.some(record=>record.strongsNumber===id&&(kjvDefinitionParts[grammar]||grammar).test(record.morphology))){
-        return {partOfSpeech:partOfSpeech||'noun',definition:definition,
+      if((books&&!books.test(study.bookId))||(passage&&!passage.test(text)))continue;
+      var matched=locations.find(location=>frame.test(location));
+      if(matched!==undefined&&native.some(record=>record.strongsNumber===id&&(kjvDefinitionParts[grammar]||grammar).test(record.morphology))){
+        return {partOfSpeech:partOfSpeech||'noun',definition:typeof definition==='function'?definition(...frame.exec(matched)):definition,
           source:'Scripture context · '+(id[0]==='G'?'Greek ':grammar[0]==='a'?'Aramaic ':'Hebrew ')+label+' ('+id+')'};
       }
     }
@@ -2954,6 +3268,9 @@
   var kjvHebrewPhraseSource={title:'KJV with independently positioned Hebrew or Aramaic evidence',
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 100 KJV scope review',reviewedBy:'GOD4.us exact English and native span review'};
 
+  var kjvHebrewSequenceSource={title:'KJV with verified Hebrew or Aramaic sequence and morphology',
+    reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 101 KJV sequence review',reviewedBy:'GOD4.us positioned scope and morphology review'};
+
   function adjudicationEntry(study,records,notes){
     if(study.translationId!=='kjv') return null;
     var entry=notes[study.bookId+':'+study.chapter+':'+study.verse];
@@ -3063,6 +3380,35 @@
       });
     })?.adjudicated;
   }
+
+  var kjvQuantifiedHead=/^\s+((?:of )?(?:the|these|those|my|thy|his|her|our|your|their) )([A-Za-z]+(?:['’][A-Za-z]+)?)(?![A-Za-z'’-])/i;
+  var kjvQuantifierMeanings={
+    H3605:[/^H(?:[^/]+\/)*N/,'Hebrew kol'],
+    G3956:[/^A-/,'Greek pas']
+  };
+
+  function kjvQuantifiedDefinition(study,records,alignment){
+    if(study.translationId!=='kjv'||!/^all$/i.test(study.displayWord)||!Number.isInteger(study.englishStart)||
+      study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord)return null;
+    var clause=kjvQuantifiedHead.exec(study.verseText.slice(study.englishEnd));
+    if(!clause||!clause[2])return null;
+    var start=study.englishEnd+clause[0].length-clause[2].length;
+    var head=matchingGroups(alignment,{start:start,end:start+clause[2].length});
+    var selected=matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd});
+    if(head.length!==1||head[0].original.length!==1||selected.length!==1||selected[0].original.length!==1||
+      selected[0].original[0]===head[0].original[0])return null;
+    var nominal=/^(?:N-|[HA](?:[^/]+\/)*N)/;
+    var headRecord=records.find(record=>(record.panelTokenIndex??record.tokenIndex)===head[0].original[0]);
+    var modifier=records.find(record=>(record.panelTokenIndex??record.tokenIndex)===selected[0].original[0]);
+    if(headRecord?.status!=='authoritative'||modifier?.status!=='authoritative'||!nominal.test(headRecord.morphology)||
+      !Object.hasOwn(kjvQuantifierMeanings,modifier.strongsNumber))return null;
+    var [morphology,label]=kjvQuantifierMeanings[modifier.strongsNumber];
+    if(!morphology.test(modifier.morphology))return null;
+    var named=clause[1].trim().replace(/^of /i,'')+' '+clause[2];
+    return {partOfSpeech:'quantifier',definition:'The whole of what is specified here as “'+named+'” is included.',
+      source:'Scripture context · '+label+' ('+modifier.strongsNumber+')'};
+  }
+
 
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
@@ -3200,12 +3546,12 @@
         partOfSpeech=contextual[4]||partOfSpeech;
       }
     }
-    if(!sense) return kjvExpandedDefinition(study,records,alignment)||kjvPassageDefinition(study,records,alignment)||kjvFrameDefinition(study,records,alignment);
+    if(!sense) return kjvExpandedDefinition(study,records,alignment)||kjvPassageDefinition(study,records,alignment)||kjvFrameDefinition(study,records,alignment)||kjvQuantifiedDefinition(study,records,alignment);
     var linked = new Set(matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd})
       .flatMap(function(group){ return group.original; }));
     if(!records.some(function(record){
       return linked.has(record.panelTokenIndex??record.tokenIndex) && record.strongsNumber === sense[0] && noun.test(record.morphology);
-    })) return kjvExpandedDefinition(study,records,alignment)||kjvPassageDefinition(study,records,alignment)||kjvFrameDefinition(study,records,alignment);
+    })) return kjvExpandedDefinition(study,records,alignment)||kjvPassageDefinition(study,records,alignment)||kjvFrameDefinition(study,records,alignment)||kjvQuantifiedDefinition(study,records,alignment);
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
   return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,

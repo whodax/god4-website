@@ -1,0 +1,39 @@
+{
+  "psalms:105:1": [
+    {
+      "start": 0,
+      "end": 1,
+      "word": "O",
+      "explanation": "“O” adds emphasis to the summons to give thanks. The Hebrew opens with the plural command itself, without a separate word of address.",
+      "morphology": [
+        [
+          0,
+          "הוֹד֣וּ",
+          "HVhv2mp"
+        ]
+      ],
+      "evidence": "https://www.mechon-mamre.org/p/pt/pt26a5.htm"
+    }
+  ],
+  "numbers:20:16": [
+    {
+      "start": 4,
+      "end": 8,
+      "word": "when",
+      "explanation": "“When” makes the people’s crying out the occasion for God to hear them. The Hebrew links the actions in sequence with its narrative verb forms.",
+      "morphology": [
+        [
+          0,
+          "וַ/נִּצְעַ֤ק",
+          "HC/Vqw1cp"
+        ],
+        [
+          3,
+          "וַ/יִּשְׁמַ֣ע",
+          "HC/Vqw3ms"
+        ]
+      ],
+      "evidence": "https://www.mechon-mamre.org/p/pt/pt0420.htm"
+    }
+  ]
+}

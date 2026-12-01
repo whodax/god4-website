@@ -1,0 +1,535 @@
+{
+  "method": "Separately check the KJV phrase, the installed native form and grammar, and the corresponding expression in the positioned witness. Reader indexes are zero-based.",
+  "positiveFields": [
+    "book",
+    "chapter",
+    "verse",
+    "english",
+    "native positions",
+    "method",
+    "linguistic decision"
+  ],
+  "negativeFields": [
+    "book",
+    "chapter",
+    "verse",
+    "word",
+    "withheld native position or null for all",
+    "linguistic decision"
+  ],
+  "positives": [
+    [
+      "exodus",
+      20,
+      15,
+      "steal",
+      [
+        1
+      ],
+      "sequence-scope",
+      "The Qal second-person imperfect names the prohibited act. The separate negative particle is native position 0."
+    ],
+    [
+      "joshua",
+      18,
+      21,
+      "the cities",
+      [
+        1
+      ],
+      "sequence-scope",
+      "The definite plural noun is the head of the English place list. The Hebrew article is part of the same host."
+    ],
+    [
+      "2-kings",
+      19,
+      32,
+      "saith",
+      [
+        2
+      ],
+      "sequence-scope",
+      "The qatal of amar is in the prophetic speech formula before the name YHWH."
+    ],
+    [
+      "psalms",
+      141,
+      2,
+      "before thee",
+      [
+        3
+      ],
+      "sequence-scope",
+      "The locative phrase with panim and the second-person suffix means in the addressee’s presence."
+    ],
+    [
+      "ezekiel",
+      7,
+      27,
+      "after their way",
+      [
+        9
+      ],
+      "sequence-scope",
+      "The prefixed min and possessed derek express the standard according to which they are judged."
+    ],
+    [
+      "exodus",
+      4,
+      7,
+      "thy bosom",
+      [
+        4
+      ],
+      "sequence-repeated",
+      "The speaker’s second-person address selects the first of the repeated bosom expressions. The later expressions use his."
+    ],
+    [
+      "deuteronomy",
+      16,
+      1,
+      "thy God",
+      [
+        13
+      ],
+      "sequence-repeated",
+      "This elohim is next to the verb for bringing the addressee from Egypt. The earlier matching surface occurs next to the command about the passover."
+    ],
+    [
+      "1-kings",
+      2,
+      4,
+      "saying",
+      [
+        8
+      ],
+      "sequence-repeated",
+      "The infinitive of amar introduces the conditional quotation after the words about God’s message. The reported verb and later parenthetical expression are different occurrences."
+    ],
+    [
+      "2-chronicles",
+      16,
+      7,
+      "king",
+      [
+        7
+      ],
+      "sequence-repeated",
+      "The first king follows Asa’s name and is linked to Judah. The two later occurrences belong to the king of Syria."
+    ],
+    [
+      "jeremiah",
+      32,
+      8,
+      "Buy",
+      [
+        12
+      ],
+      "sequence-repeated",
+      "The first buy is the imperative at the opening of Hanameel’s request, before my field and the inheritance explanation."
+    ],
+    [
+      "leviticus",
+      9,
+      20,
+      "altar",
+      [
+        7
+      ],
+      "sequence-tagged",
+      "The final noun is the destination of the burning action. The earlier repeated fat has separate native ownership."
+    ],
+    [
+      "ruth",
+      1,
+      8,
+      "Naomi",
+      [
+        1
+      ],
+      "sequence-tagged",
+      "The proper name identifies the speaker addressing her daughters-in-law."
+    ],
+    [
+      "esther",
+      9,
+      3,
+      "king",
+      [
+        8
+      ],
+      "sequence-tagged",
+      "The king belongs to the title for royal officers. The word does not identify Mordecai."
+    ],
+    [
+      "ecclesiastes",
+      7,
+      17,
+      "wicked",
+      [
+        1
+      ],
+      "sequence-tagged",
+      "The second-person jussive of rasha describes acting wickedly in the prohibition. The later warning about foolishness belongs to another verb."
+    ],
+    [
+      "ezekiel",
+      30,
+      22,
+      "GOD",
+      [
+        4
+      ],
+      "sequence-tagged",
+      "The divine-name spelling is the H3069 tradition in the formula “Lord GOD,” distinct from the preceding title."
+    ],
+    [
+      "leviticus",
+      3,
+      6,
+      "of",
+      [
+        4
+      ],
+      "sequence-affix",
+      "The English of between sacrifice and peace offering renders the construct relationship on the noun for sacrifice."
+    ],
+    [
+      "deuteronomy",
+      30,
+      2,
+      "and",
+      [
+        4
+      ],
+      "sequence-affix",
+      "The second-person form of shama has a prefixed waw at the start of the next clause about obedience."
+    ],
+    [
+      "2-kings",
+      25,
+      30,
+      "the",
+      [
+        6
+      ],
+      "sequence-affix",
+      "The Hebrew definite article is attached to the noun for king in the allowance phrase."
+    ],
+    [
+      "proverbs",
+      6,
+      24,
+      "To",
+      [
+        0
+      ],
+      "sequence-affix",
+      "The prefixed lamed introduces the purpose expressed by the infinitive of shamar."
+    ],
+    [
+      "ezekiel",
+      22,
+      22,
+      "ye",
+      [
+        5
+      ],
+      "sequence-affix",
+      "The passive second-person plural form supplies the subject of the clause about being melted."
+    ],
+    [
+      "leviticus",
+      4,
+      11,
+      "his",
+      [
+        9
+      ],
+      "sequence-bound-morpheme",
+      "The ending on the noun for legs is third-person masculine singular. This occurrence of his belongs to legs, not his head or his dung."
+    ],
+    [
+      "1-samuel",
+      4,
+      9,
+      "unto",
+      [
+        6
+      ],
+      "sequence-bound-morpheme",
+      "The lamed on Hebrews supplies the relationship expressed by unto in the warning about serving them."
+    ],
+    [
+      "psalms",
+      113,
+      6,
+      "in",
+      [
+        3
+      ],
+      "sequence-bound-morpheme",
+      "The bet on the noun for earth gives the location. The preceding heavens have another native position."
+    ],
+    [
+      "ezekiel",
+      37,
+      13,
+      "my",
+      [
+        10
+      ],
+      "sequence-bound-morpheme",
+      "The speaker’s first-person suffix on the noun for people supplies my, in the direct address to the community."
+    ],
+    [
+      "deuteronomy",
+      21,
+      22,
+      "of",
+      [
+        4
+      ],
+      "sequence-construct",
+      "The construct noun for judgment is followed directly by the noun for death."
+    ],
+    [
+      "ezra",
+      7,
+      12,
+      "of",
+      [
+        1
+      ],
+      "sequence-construct",
+      "The Aramaic construct state of king links it to the following plural kings."
+    ],
+    [
+      "psalms",
+      136,
+      2,
+      "of",
+      [
+        1
+      ],
+      "sequence-construct",
+      "The construct form of God heads the immediately following genitive gods in the summons."
+    ],
+    [
+      "1-kings",
+      15,
+      31,
+      "chronicles",
+      [
+        11,
+        12
+      ],
+      "sequence-compound",
+      "The historical-record expression combines the construct words and definite days. The preceding book has its own native owner."
+    ],
+    [
+      "2-kings",
+      21,
+      25,
+      "chronicles",
+      [
+        10,
+        11
+      ],
+      "sequence-compound",
+      "The expression for records is literally words of the days. It is distinguishable from the neighboring book and the kings."
+    ],
+    [
+      "1-chronicles",
+      24,
+      14,
+      "sixteenth",
+      [
+        4,
+        5
+      ],
+      "sequence-compound",
+      "The Hebrew numeral is six plus ten. The two words are required for the English ordinal."
+    ],
+    [
+      "jeremiah",
+      1,
+      2,
+      "thirteenth",
+      [
+        11,
+        12
+      ],
+      "sequence-compound",
+      "Three and ten together supply the numbered year. The separate Hebrew bet is attached to three."
+    ],
+    [
+      "jeremiah",
+      27,
+      11,
+      "saith",
+      [
+        12
+      ],
+      "sequence-historical",
+      "The construct ne’um introduces a declaration attributed to the LORD. The KJV renders the prophetic formula with a speech verb."
+    ],
+    [
+      "2-chronicles",
+      31,
+      5,
+      "corn",
+      [
+        6
+      ],
+      "sequence-historical",
+      "The firstfruits listing uses dagan for cereal grain. It is distinct from the wine and oil that follow."
+    ],
+    [
+      "1-kings",
+      6,
+      29,
+      "cherubims",
+      [
+        8
+      ],
+      "sequence-historical",
+      "The plural cherubim are figures carved into the Temple walls. The KJV has an additional English plural ending."
+    ],
+    [
+      "psalms",
+      80,
+      8,
+      "heathen",
+      [
+        4
+      ],
+      "sequence-historical",
+      "The plural noun denotes the nations driven out in the vine image."
+    ],
+    [
+      "leviticus",
+      4,
+      32,
+      "without blemish",
+      [
+        6
+      ],
+      "sequence-historical",
+      "Both English words together render the single feminine adjective meaning unblemished."
+    ],
+    [
+      "exodus",
+      35,
+      12,
+      "vail",
+      [
+        7
+      ],
+      "sequence-historical",
+      "The cloth is the sanctuary curtain, associated in the phrase with the covering of the ark."
+    ],
+    [
+      "daniel",
+      9,
+      19,
+      "not",
+      [
+        7
+      ],
+      "sequence-particle",
+      "The separate Hebrew particle al negates the following plea to delay. It is not the preceding imperative to listen."
+    ],
+    [
+      "2-samuel",
+      12,
+      24,
+      "comforted",
+      [
+        0
+      ],
+      "sequence-untagged",
+      "The opening Piel verb describes David comforting Bathsheba following the death of the child. The two positioned witnesses agree across the missing English tag."
+    ],
+    [
+      "2-samuel",
+      12,
+      24,
+      "his wife",
+      [
+        5
+      ],
+      "sequence-untagged",
+      "The possessive suffix on the noun identifies Bathsheba as David’s wife. The wife phrase is separate from the preceding proper name."
+    ],
+    [
+      "ecclesiastes",
+      12,
+      14,
+      "or whether",
+      [
+        12
+      ],
+      "sequence-untagged",
+      "The prefixed waw and conditional im express the second of two alternatives in the closing statement about judgment."
+    ]
+  ],
+  "negatives": [
+    [
+      "genesis",
+      5,
+      5,
+      "years",
+      10,
+      "The repeated Hebrew year has more than one plausible projection. The earlier accepted owner must retain its established scope."
+    ],
+    [
+      "exodus",
+      20,
+      15,
+      "not",
+      1,
+      "The negative is a separate Hebrew token and never belongs to the verb for stealing."
+    ],
+    [
+      "numbers",
+      20,
+      16,
+      "when",
+      null,
+      "The KJV temporal construction has no separately corresponding native word."
+    ],
+    [
+      "psalms",
+      105,
+      1,
+      "O",
+      null,
+      "The Hebrew begins with a plural imperative and has no independent vocative word."
+    ],
+    [
+      "job",
+      23,
+      10,
+      "when",
+      null,
+      "The published Reader marks it as supplied."
+    ],
+    [
+      "obadiah",
+      1,
+      15,
+      "is",
+      null,
+      "The published Reader marks the copula as supplied."
+    ],
+    [
+      "1-chronicles",
+      24,
+      14,
+      "the",
+      4,
+      "The ordinal first word is a bare numeral. This article may not be joined to its native number position."
+    ]
+  ]
+}

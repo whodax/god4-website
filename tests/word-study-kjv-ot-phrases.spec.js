@@ -68,8 +68,13 @@ test('new Aramaic position reads right to left and reverses to its exact English
   await expect(panel.locator('#wordStudyOriginalTokens')).toHaveAttribute('dir','rtl');
   await expect(panel.locator('#wordStudyAlignmentStatus')).toContainText('KJV with independently positioned Hebrew or Aramaic evidence');
   await gold.tap();
-  await expect(row.locator('[data-aligned="true"]')).toHaveText('went');
+  await expect(row.locator('[data-aligned="true"]')).toHaveText(['we','went']);
   await panel.locator('#wordStudyClose').tap();
   await expect(panel).toBeHidden();
   await expect(went).toBeFocused();
+  const subject=row.locator('[data-word-study-term="we"]');
+  await subject.press('Enter');
+  await expect(gold).toHaveAttribute('aria-label',/Aramaic, token 5$/);
+  await panel.locator('#wordStudyClose').tap();
+  await expect(subject).toBeFocused();
 });

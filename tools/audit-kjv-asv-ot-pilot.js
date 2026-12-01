@@ -262,4 +262,4 @@ if(require.main===module){
       bereanGroups:report.candidates.filter(row=>row.bereanScope).length}));
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }
-module.exports={readSource,morphemePositions,positionedAsvScopes};
+module.exports={readSource,morphemePositions,positionedAsvScopes,asvTargets};

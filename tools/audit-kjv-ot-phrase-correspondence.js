@@ -232,4 +232,4 @@ if(require.main===module){
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }
 
-module.exports={audit,lexicalSupport,projectedTags,sharedSupport};
+module.exports={audit,lexicalSupport,projectedTags,sharedSupport,groundedBoundaries,lexicalBounds,anchor};
