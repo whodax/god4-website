@@ -30,13 +30,17 @@ Cold 2 Corinthians 8:14 retains **10 alignment requests and 185,068 decoded alig
 
 The frozen runtime passed 218 serial browser cases across two runs, including all 63 original failures. The 191 core cases and 27 compact keyboard and reflow cases each exited 0. The Node suite passed 590 cases with exit 0. The corpus, asset, routing and publication checks also exited 0. All 14,525 frozen runtime hashes matched. Automated evidence covers the received-text alternate clause, exact adjacent verse, Hebrew and Aramaic ownership, an implicit rendering without gold, the three-source Hebrew addition, slow-route recovery, focus, the offline cache and the installed Shell 98 upgrade. [Browser reconciliation](shell-99-browser-reconciliation.json)
 
-The hosted verifier accepts only an immutable GOD4.us development preview. It compares the deployed homepage, service worker, Word Study scripts, route and 859 review outputs to the runtime commit’s exact Git blob bytes. It also checks the preview homepage for `noindex`. Run `node tools/verify-shell-99-preview.js <preview> <runtime-commit> <report-output>`. The hosted browser cases use the same Reader assertions against that URL. Hosted and physical status are recorded independently of the local suite.
+## Hosted verification
+
+The immutable Cloudflare development preview serves runtime `d36479292499e08c58141fd6a94d0cdf18da4643`. The hosted checksum process matched all **867** Git blob responses and confirmed the homepage’s `noindex` header. The serial hosted browser run passed all **six** cases, including the new Hebrew correspondence, the implicit case, the alternate and adjacent Greek sources, warm offline replay, and recovery when the native Aramaic chapter arrives before the optional alignment script. Both processes exited 0. [Verified Cloudflare preview](https://e781a0d6.god4-us.pages.dev/#companion), [runtime commit](https://github.com/whodax/god4-website/commit/d36479292499e08c58141fd6a94d0cdf18da4643), [hosted verification record](shell-99-hosted-verification.json)
+
+Run `node tools/verify-shell-99-preview.js <preview> <runtime-commit> <report-output>` to repeat the Git blob and preview header comparison. The verifier checks the homepage, service worker, Word Study scripts, route, source notice and all 859 review outputs.
 
 ## Physical acceptance
 
 The project owner confirmed the three accepted Shell 98 interactions. The record covers the Exodus 7:1 touchscreen, the warmed 1 Corinthians 7:7 touchscreen and offline case, and the 2 Corinthians 6:11 TalkBack case. [Shell 98 physical acceptance record](shell-98-word-study.md#targeted-physical-acceptance)
 
-Shell 99 acceptance is pending. Complete these checks on its verified development preview.
+Shell 99 acceptance is pending. Complete these checks on its verified development preview. [Shell 99 development preview](https://e781a0d6.god4-us.pages.dev/#companion)
 
 1. **Android touchscreen and offline.** In KJV Genesis 2:24, open *man*. Confirm Hebrew token 4 is gold and the definition describes forming a new household. Tap that token and confirm *a man* highlights in the Reader. Close Word Study, then reopen the warmed passage offline and confirm the same result.
 2. **Android TalkBack.** In KJV Matthew 5:47, open *brethren*. Confirm TalkBack identifies Greek token 5 as the Scrivener alternate clause. Select the token, activate **Close Word Study**, and confirm that focus returns to *brethren*.
