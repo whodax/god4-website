@@ -60,7 +60,7 @@ node tools/build-kjv-catalog-route.js --check
 node tools/record-shell-100-corpus.js <full audit JSON> <phrase evidence JSON> --check
 ~~~
 
-For the full audit, call the exported `run` from `tools/audit-word-study-corpus.js` with `definitionBaseline` set to the accepted `alignment.js` source, `definitionBaselineStage` set to 100, and `definitionBaselineCatalog` pointing to the same baseline directory with its `kjv-reviewed` and `kjv-catalog-route` subdirectories. The audit uses the actual Reader tokenization and alignment engines. [Shell 99 reproducibility and input pins](shell-99-kjv-adjudication.md#reproducibility), [ASV per-book pins](../tools/kjv-asv-source-sha256.json), [ULT v92 content pin](../tools/web-alignment-v92-source.json)
+For the full audit, call the exported `run` from `tools/audit-word-study-corpus.js` with `definitionBaseline` set to the accepted `alignment.js` source, `definitionBaselineStage` set to 100, and `definitionBaselineCatalog` pointing to the same baseline directory with its `kjv-reviewed` and `kjv-catalog-route` subdirectories. The audit uses the actual Reader tokenization and alignment engines. The pinned four-source comparison reproduced evidence SHA-256 `2c2397aa5f85a992e6ac27076a1c946c3080136936713d6f93fc6c59e6ddbd3d`. [Shell 99 reproducibility and input pins](shell-99-kjv-adjudication.md#reproducibility), [ASV per-book pins](../tools/kjv-asv-source-sha256.json), [ULT v92 content pin](../tools/web-alignment-v92-source.json)
 
 ## Local verification
 
@@ -68,29 +68,40 @@ For the full audit, call the exported `run` from `tools/audit-word-study-corpus.
 | --- | --- | ---: |
 | Full corpus, priorities, prior definitions and edition preservation | Passed | 0 |
 | New Testament occurrence and evidence audit | All 508 dispositions match with zero pending | 0 |
+| Pinned source replay | The same 11,974 groups and evidence SHA-256 | 0 |
 | Scope publication reproduction | All 997 outputs and their SHA-256 checksums match | 0 |
 | Routing, asset validation and inventory reproduction | Passed | 0 |
 | Node unit suite | 590 passed | 0 |
-| Cold Chrome benchmark | All 12 measurements completed | 0 |
+| Cold Chrome benchmark | All 12 isolated measurements completed | 0 |
+| Serial Word Study and installed-cache browser regression | 466 of 467 passed | 1 |
+| Exact isolated replay of the remaining browser case | Two of two passed | 0 |
 
 The focused browser run verified both new Reader interactions and the warmed Shell 99 upgrade. Its exact-assets test failed because it assumed the controller must change after Shell 99. The fixture now requires the accepted controller bytes to match and the changed alignment implementation to match its new pinned checksum. The original run exited 1 with three passing and one failing. The corrected Shell 99 asset fixture passed in the consolidated run.
 
-The consolidated run’s first Shell 78 offline fixture reached the selection with the expected cache hashes, then reported exact alignment unavailable. A three-case replay recorded two passes and a failure at a different step, where the update button remained hidden past its existing five-second assertion. That replay exited 1. Three further traced runs with additional diagnostics passed the original cache, update, alignment source and gold assertions with exit 0. The original alignment failure did not recur in the traced runs, so its cause remains unconfirmed.
+The consolidated run’s first Shell 78 offline fixture reached the selection with the expected cache hashes, then reported exact alignment unavailable. A three-case replay recorded two passes and a failure at a different step, where the update button remained hidden past its existing five-second assertion. That replay exited 1. Three further traced runs with additional diagnostics passed the original cache, update, alignment source and gold assertions with exit 0. Two exact, traced replays after the serial suite also passed with exit 0. The original alignment failure did not recur in either traced series. Its cause remains unconfirmed. The browser test deadlines and runtime assets stayed fixed through those replays. The runtime freeze rechecked all 14,663 retained asset hashes without a mismatch.
 
-## Loading, hosted verification and physical acceptance
+## Loading and offline behavior
 
 The existing packed catalog route grew by 94 decoded bytes, to 67,801 bytes. Shell 100 uses the Shell 100 service-worker cache name and keeps the existing 52 precache assets and 59-entry Word Study policy. The two route and review indexes remain separate from those 59 entries.
 
-The homepage loaded 22 startup scripts totaling **290,674 decoded bytes**, under the 290,914-byte limit. Both benchmark profiles made zero alignment requests before selection. Three interleaved cold samples per build used the same Chrome viewport and the same five-second gold assertion. For Exodus, Chrome used 120 ms latency and 800,000 bytes per second download throughput. [Benchmark samples](shell-100-kjv-benchmark.json), [benchmark runner](../tools/benchmark-shell-100-word-study.js), [Chrome DevTools network reference](https://developer.chrome.com/docs/devtools/network/reference/)
+The homepage loaded 22 startup scripts totaling **290,674 decoded bytes**, under the 290,914-byte limit. Both benchmark profiles made zero alignment requests before selection. The isolated benchmark used three interleaved cold samples per build, the same Chrome viewport and the same five-second gold assertion. Its record also preserves the initial screening samples. For Exodus, Chrome used 120 ms latency and 800,000 bytes per second download throughput. [Benchmark samples](shell-100-kjv-benchmark.json), [benchmark runner](../tools/benchmark-shell-100-word-study.js), [Chrome DevTools network reference](https://developer.chrome.com/docs/devtools/network/reference/)
 
 | Cold profile | Shell 99 requests and decoded alignment bytes | Shell 100 requests and decoded alignment bytes | Shell 99 / 100 median to gold |
 | --- | ---: | ---: | ---: |
-| 2 Corinthians 8:14, *now* | 10 / 185,068 | 10 / 185,162 | 206.0 / 254.8 ms |
-| Exodus 7:1, *LORD*, constrained | 9 / 226,581 | 10 / 240,356 | 2,859.4 / 2,903.0 ms |
+| 2 Corinthians 8:14, *now* | 10 / 185,068 | 10 / 185,162 | 189.6 / 189.5 ms |
+| Exodus 7:1, *LORD*, constrained | 9 / 226,581 | 10 / 240,356 | 2,845.2 / 2,873.4 ms |
 
 The additional Exodus request loads the reviewed chapter that now contributes OT correspondence at that location. The KJV route and data policy otherwise follow the accepted loading design. These observations are local Chrome timings from the stated profiles.
 
-Consolidated browser verification and hosted byte verification are in progress. Physical acceptance remains pending project owner confirmation.
+## Hosted verification
+
+Cloudflare Pages built runtime [566244ff](https://github.com/whodax/god4-website/commit/566244ff4aebbca153157b6f3d6f0efd8e2a4cbb) from the existing feature branch. All 1,005 checked hosted files matched the Git blobs, including the route, review shards, Word Study scripts and worker. The preview homepage returned a noindex header. The checksum process exited 0. [Verified Cloudflare preview](https://f10572ec.god4-us.pages.dev/#companion), [Cloudflare Pages build check](https://github.com/whodax/god4-website/runs/142970962377), [hosted verification record](shell-100-hosted-verification.json)
+
+Hosted Chromium passed all seven cases with one worker and exit 0. The cases covered the new Psalm 105:1 Hebrew scope, thanksgiving definition and offline reload, the new Ezra 5:8 Aramaic position and focus return, and retained behavior for implicit English, manuscript variants, adjacent-verse gold and the combined route.
+
+## Targeted physical acceptance
+
+The following two device checks await project owner confirmation. The Shell 99 device passes are recorded in their original milestone record.
 
 1. **Android touchscreen, Psalm 105:1.** On KJV, tap *give*. Verify one gold Hebrew token and the thanksgiving definition. Tap the Hebrew token and verify that *give* and *thanks* both highlight. Close Word Study, then reload offline with KJV retained and repeat using *thanks*.
 2. **Android TalkBack, Ezra 5:8.** On KJV, activate *went*. Verify the gold token is announced as Aramaic token 5. Activate the original token to highlight *went*, then use Close Word Study and verify focus returns to *went*.
