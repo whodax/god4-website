@@ -101,7 +101,7 @@ Hosted Chromium passed all seven cases with one worker and exit 0. The cases cov
 
 ## Targeted physical acceptance
 
-The following two device checks await project owner confirmation. The Shell 99 device passes are recorded in their original milestone record.
+The project owner confirmed both Shell 100 checks passed on December 1, 2026, on runtime 566244ff4aebbca153157b6f3d6f0efd8e2a4cbb. Psalm 105:1 passed on Android touchscreen, including the offline reload. Ezra 5:8 passed with Android TalkBack.
 
 1. **Android touchscreen, Psalm 105:1.** On KJV, tap *give*. Verify one gold Hebrew token and the thanksgiving definition. Tap the Hebrew token and verify that *give* and *thanks* both highlight. Close Word Study, then reload offline with KJV retained and repeat using *thanks*.
 2. **Android TalkBack, Ezra 5:8.** On KJV, activate *went*. Verify the gold token is announced as Aramaic token 5. Activate the original token to highlight *went*, then use Close Word Study and verify focus returns to *went*.
