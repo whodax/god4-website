@@ -2,7 +2,7 @@
 importScripts('/js/bible/translation-manifest.js', '/js/pwa/translation-cache-protocol.js');
 
 const CACHE_PREFIX = 'god4-shell-';
-const SHELL_CACHE = CACHE_PREFIX + 'compact-reader-98';
+const SHELL_CACHE = CACHE_PREFIX + 'compact-reader-99';
 const PREVIOUS_SHELL_CACHE = CACHE_PREFIX + 'compact-reader-24';
 const VENDOR_PATH = '/js/vendor/supabase-js-2.117.0.min.js';
 const VENDOR_CACHE_PREFIX = 'god4-auth-vendor-';
@@ -252,6 +252,9 @@ self.addEventListener('message', function(event){
 // Word Study runtime cache begins
 const WORD_STUDY_CACHE = 'god4-word-study-data-v1';
 const WORD_STUDY_LIMIT = 59;
+const KJV_CATALOG_ROUTE = '/data/word-study/alignment/kjv-catalog-route/index.json';
+const KJV_REVIEW_RESOURCE = /^\/data\/word-study\/alignment\/kjv-reviewed\/(?:index|[a-z0-9-]+\/[1-9]\d*)\.json$/;
+const KJV_REVIEW_INDEX = '/data/word-study/alignment/kjv-reviewed/index.json';
 var wordStudyWrites = Promise.resolve();
 
 async function wordStudyData(request){
@@ -269,8 +272,9 @@ async function wordStudyData(request){
     var cache = await caches.open(WORD_STUDY_CACHE);
     await cache.put(request,copy);
     var keys = await cache.keys();
-    var removable = keys.filter(function(key){ return !/\/alignment\/(?:web|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/index\.json$/.test(key.url); });
-    await Promise.all(removable.slice(0,Math.max(0,keys.length-WORD_STUDY_LIMIT)).map(function(key){ return cache.delete(key); }));
+    var extraIndexes = keys.filter(function(key){return [KJV_CATALOG_ROUTE,KJV_REVIEW_INDEX].includes(new URL(key.url).pathname);});
+    var removable = keys.filter(function(key){ return !extraIndexes.includes(key)&&!/\/alignment\/(?:web|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/index\.json$/.test(key.url); });
+    await Promise.all(removable.slice(0,Math.max(0,keys.length-WORD_STUDY_LIMIT-extraIndexes.length)).map(function(key){ return cache.delete(key); }));
   }).catch(function(){});
   await wordStudyWrites;
   return response;
@@ -286,8 +290,8 @@ self.addEventListener('fetch', function(event){
   if(url.origin === self.location.origin && url.pathname === '/api/tts') return;
   if(isPrivateOrCloudflareRequest(request, url)) return;
   // Word Study runtime route begins
-  if(url.origin === self.location.origin && !url.search &&
-    /^\/data\/word-study\/(?:alignment\/(?:(?:web|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/index|(?:web|kjv|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/[a-z0-9-]+\/[1-9]\d*)|original-language\/[a-z0-9-]+\/[1-9]\d*|original-language-variants\/[a-z0-9-]+-\d+-\d+)\.json$/.test(url.pathname)){
+  if(url.origin === self.location.origin && !url.search && (url.pathname===KJV_CATALOG_ROUTE||KJV_REVIEW_RESOURCE.test(url.pathname)||
+    /^\/data\/word-study\/(?:alignment\/(?:(?:web|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/index|(?:web|kjv|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/[a-z0-9-]+\/[1-9]\d*)|original-language\/[a-z0-9-]+\/[1-9]\d*|original-language-variants\/[a-z0-9-]+-\d+-\d+)\.json$/.test(url.pathname))){
     event.respondWith(wordStudyData(request));
     return;
   }

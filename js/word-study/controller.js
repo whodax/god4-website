@@ -284,6 +284,11 @@ var WordStudyController = (function createWordStudyController(){
     var contextualDefinition = false;
     var originalRenderedProvisionally = false;
     function current(){ return activeRequest === requestId && word.isConnected && (!isCurrent || isCurrent()); }
+    if(context.translationId==='kjv') loadAlignment().then(function(){
+      if(!current()||readyAlignmentApi===fallbackAlignmentApi) return;
+      if(alignmentApi!==readyAlignmentApi) activeContext=contextWithAlignment(word,activeContext);
+      if(activeContext.alignmentTextVerified) alignmentApi.prepareCompletion?.(activeContext);
+    });
     clearOriginalLanguage();
     setPanelState('loading', context, {});
     renderEnglishVerse();
@@ -307,7 +312,7 @@ var WordStudyController = (function createWordStudyController(){
         }
         if(alignmentApi !== readyAlignmentApi) activeContext = contextWithAlignment(word, activeContext);
         var study = activeContext;
-        if(study.alignmentTextVerified) alignmentApi.prepareCompletion?.(study);
+        if(study.alignmentTextVerified) alignmentApi.prefetchRoutedChapters?.(study);
         var verified = study.alignmentTextVerified && alignmentApi.lookup(study, result.records);
         if(study.alignmentTextVerified && verified?.status !== 'available' && alignmentApi.lookupChapter){
           var primary = alignmentApi.lookupChapter(study, result.records);
@@ -407,9 +412,16 @@ var WordStudyController = (function createWordStudyController(){
           if(scopeExpansion){result=scopeExpansion;verified=scopeExpansion.alignment;}
         }
         if(!current() || originalRenderedProvisionally && inspectingOriginalLanguage()) return;
+        if(study.alignmentTextVerified) verified=alignmentApi.refineKjv?.(study,result.records,verified)||verified;
+        if(study.alignmentTextVerified&&alignmentApi.lookupKjvReview){
+          var review=await alignmentApi.lookupKjvReview(study,result.records,verified);
+          if(review){result=review;verified=review.alignment;}
+        }
+        if(!current() || originalRenderedProvisionally && inspectingOriginalLanguage()) return;
         renderOriginalLanguage(result, verified);
         var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment)||
-          alignmentApi.contextualGrammar?.(study,result.records,activeAlignment);
+          alignmentApi.contextualGrammar?.(study,result.records,activeAlignment)||
+          alignmentApi.contextualImplicit?.(study,result.records,activeAlignment);
         if(definition){
           contextualDefinition = true;
           setPanelState('available',study,definition);

@@ -24,7 +24,7 @@ const preview67='36a83c644db7a510f634d692866968a431837a78';
 const preview68='7014c91849364dae244b89b44dd0a515fa1c98d1';
 const preview69='885831216ca3e85bf5426ec5940e1a9105a3afd4';
 const preview70='558845a0d9f12a61d8911b4db47cb363a4ad281e';
-const currentVersion=98;
+const currentVersion=99;
 const production55='90a13c28afc64526bf27b6c2bb7021dd516d6493';
 const discoveryAssets=["/js/home-discovery.js","/js/home-discovery-catalog.json"];
 const discoveryPins={"/":"0dbb79fc2df882e469eb86e752cf7953e85078aa60e615362603597b5596fd15","/js/app.js":"498e0a2f3ce4b5c735d4ba3ea43bfb6a70709181849c7627067c339d4b31eab2","/js/home-discovery.js":"d123dff0bc63e160beb2f512dcb05341931abb0241233eebd77d864cb460eee3","/js/home-discovery-catalog.json":"5bb67690dbf8e1ff44af50617d0d9f30ae30aa5e78f95bdd024952c632b4555a","/css/components.css":"401ba5d477482de2fd3647da880bd9a266fc3f7dc4d134f93f9eae95e3ccca95"};
@@ -93,7 +93,8 @@ for(const previous of [
   {version:97,commit:'560714a3b24eb4857553f2f00a06d125d639f4c9',assets:52},
   {version:93,commit:'093b792a78c4e84da8c476a3cb26f28ab8707138',assets:52},
   {version:92,commit:'83230d405f9600209d065a6a28beb2b6fca98cdd',assets:52},
-  {version:91,commit:'e250fcebe670abc8a3cfb548ae95785e78bade77',assets:52}
+  {version:91,commit:'e250fcebe670abc8a3cfb548ae95785e78bade77',assets:52},
+  {version:98,commit:'5413e9aa01f80d93dc0cbd109abeba79159d5dd1',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache='god4-shell-compact-reader-'+currentVersion;
@@ -126,7 +127,14 @@ if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pix
 
 test('the new shell preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
-  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-98'","'compact-reader-"+previous.version+"'");
+  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-99'","'compact-reader-"+previous.version+"'")
+    .replace(/^const KJV_(?:CATALOG_ROUTE|REVIEW_RESOURCE|REVIEW_INDEX) = .*\n/gm,'')
+    .replace(/^    var extraIndexes = .*\n/m,'')
+    .replace('!extraIndexes.includes(key)&&','')
+    .replace('WORD_STUDY_LIMIT-extraIndexes.length','WORD_STUDY_LIMIT')
+    .replace(' (url.pathname===KJV_CATALOG_ROUTE||KJV_REVIEW_RESOURCE.test(url.pathname)||\n','\n')
+    .replace('.test(url.pathname))){\n    event.respondWith(wordStudyData(request));',
+      '.test(url.pathname)){\n    event.respondWith(wordStudyData(request));');
   if(previous.version<98) normalized=normalized.replaceAll('|kjv-scope-expansion','').replace('WORD_STUDY_LIMIT = 59','WORD_STUDY_LIMIT = 58');
   if(previous.version<97) normalized=normalized.replaceAll('|kjv-scopes','').replace('WORD_STUDY_LIMIT = 58','WORD_STUDY_LIMIT = 57');
   if(previous.version<96) normalized=normalized.replaceAll('|kjv-residual','').replace('WORD_STUDY_LIMIT = 57','WORD_STUDY_LIMIT = 56');
@@ -165,10 +173,10 @@ test('the new shell preserves activation, Bible caches and the exact required as
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6',
     '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
-    [alignmentPath]:'49b4fb734509a8dca3028a757d78088f9108450927feee55e981c2ded96ce584',
+    [alignmentPath]:'ec11fc55e2e13cdd44751cb3981edeb454c9f6d4fca1d4d73667b8893a4ba0a1',
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
-    '/js/word-study/controller.js':'c172bc66a668e0bf27740a68a8197a4e1691cc9d316c13af4ce1782891f6f8f3'
+    '/js/word-study/controller.js':'64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526'
   };
   for(const asset of requiredAssets){
     const body=fs.readFileSync(path.join(root,fileFor(asset)));

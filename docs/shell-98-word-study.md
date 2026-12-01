@@ -122,4 +122,4 @@ The final local performance run used the same KJV 2 Corinthians 8:14 interaction
 2. **Android touchscreen and offline.** In KJV 1 Corinthians 7:7, tap *proper*. Confirm Greek token 11, the sense “one’s own” and reverse highlighting of *his proper*. Reopen the warmed passage offline and confirm the same result.
 3. **Android TalkBack.** In KJV 2 Corinthians 6:11, select *O*. Confirm Scripture grammar announces direct address and *[ye]* stays outside the linked Greek group. Activate Close Word Study and confirm focus returns to *O*.
 
-All three Shell 98 physical checks await project-owner confirmation.
+The project owner confirmed acceptance of all three listed Shell 98 checks in the Shell 99 closeout directive. This records the accepted Exodus touchscreen, 1 Corinthians touchscreen and offline, and 2 Corinthians TalkBack results on the verified Shell 98 preview. [Shell 99 acceptance record](shell-99-kjv-adjudication.md#physical-acceptance)

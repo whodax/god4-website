@@ -6,6 +6,7 @@ test.use({viewport:{width:320,height:844},hasTouch:true,serviceWorkers:'allow'})
 
 test('3 John uses the alternate Scrivener conjunction and retains its Greek highlight offline',async({page,context})=>{
   const catalog='/data/word-study/alignment/kjv-convergence/';
+  const routeIndex='/data/word-study/alignment/kjv-catalog-route/index.json';
   const requests=[];
   page.on('request',request=>requests.push(new URL(request.url()).pathname));
   await page.addInitScript(()=>{
@@ -21,7 +22,7 @@ test('3 John uses the alternate Scrivener conjunction and retains its Greek high
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('kjv')).ok) throw Error('KJV could not be retained');});
   expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
-  expect(requests.filter(url=>url.startsWith(catalog))).toEqual([]);
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(catalog))).toEqual([]);
   const english=page.locator('#readerContent [data-verse-number="11"] [data-word-study-term="but"]').last();
   const greek=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
   await english.press('Enter');
@@ -30,7 +31,7 @@ test('3 John uses the alternate Scrivener conjunction and retains its Greek high
   await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Scrivener 1894');
   await greek.tap();
   await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText('but');
-  expect(requests.filter(url=>url.startsWith(catalog))).toEqual([catalog+'index.json',catalog+'3-john/1.json']);
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(catalog))).toEqual([routeIndex,catalog+'3-john/1.json']);
   await page.keyboard.press('Escape');
   await expect(english).toBeFocused();
   await context.setOffline(true);

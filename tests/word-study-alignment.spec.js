@@ -113,7 +113,12 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
       const alignment=page.locator('#wordStudyAlignmentStatus');
       await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
       const tokens=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
-      if(bookId==='genesis'&&chapter===14&&verse===8&&index===picks.length-1){
+      if(bookId==='genesis'&&chapter===1&&verse===2&&index===picks.length-1){
+        await expect(alignment).toContainText('KJV lexical scope and independently positioned Berean morphology');
+        await expect(tokens).toHaveAttribute('aria-label',/Hebrew, token 14$/);
+        await tokens.press('Enter');
+        await expect(row.locator('[data-aligned="true"]')).toHaveText(['of','the','waters']);
+      }else if(bookId==='genesis'&&chapter===14&&verse===8&&index===picks.length-1){
         await expect(alignment).toContainText('CrossWire KJV English and Berean phrase agreement');
         await expect(tokens).toHaveCount(1);
         await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['of','Siddim']);

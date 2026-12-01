@@ -32,7 +32,14 @@ for(const [translation,book,chapter,verse,lang,strongs] of [
     expect(index).toBeGreaterThanOrEqual(0);
     await tokens.nth(index).press('Enter');
     await expect(page.locator('#wordStudyOriginalDetails')).toContainText(strongs);
-    await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable');
+    const status=page.locator('#wordStudyAlignmentStatus');
+    if(translation==='kjv'){
+      await expect(status).toContainText('KJV CrossWire and Scrivener 1894 Textus Receptus');
+      await expect(tokens.nth(index)).toHaveAttribute('aria-label',/Greek, token 2$/);
+      await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['The','grace']);
+    }else{
+      await expect(status).toContainText('Exact word alignment is unavailable');
+    }
     await page.keyboard.press('Escape');
     await expect(word).toBeFocused();
   });

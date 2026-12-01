@@ -7,6 +7,7 @@ test('1 John 2:5 preserves both pronoun distinctions and the repair after offlin
   const requests=[];
   page.on('request',request=>requests.push(new URL(request.url()).pathname));
   const base='/data/word-study/alignment/kjv-corpus-completion/';
+  const routeIndex='/data/word-study/alignment/kjv-catalog-route/index.json';
   await page.addInitScript(()=>{
     if(sessionStorage.getItem('shell92-fixture')) return;
     sessionStorage.setItem('shell92-fixture','1');
@@ -20,7 +21,7 @@ test('1 John 2:5 preserves both pronoun distinctions and the repair after offlin
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('kjv')).ok) throw Error('KJV download failed');});
   expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
-  expect(requests.filter(path=>path.startsWith(base))).toEqual([]);
+  expect(requests.filter(path=>path===routeIndex||path.startsWith(base))).toEqual([]);
   const verse=page.locator('#readerContent [data-verse-number="5"]');
   const english=term=>verse.locator('[data-word-study-term="'+term+'"]');
   const greek=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
@@ -41,7 +42,7 @@ test('1 John 2:5 preserves both pronoun distinctions and the repair after offlin
   await page.keyboard.press('Escape');
   await english('we').last().press('Enter');
   await expect(greek).toHaveText('εσμεν');
-  expect(requests.filter(path=>path.startsWith(base))).toEqual([base+'index.json',base+'1-john/2.json']);
+  expect(requests.filter(path=>path===routeIndex||path.startsWith(base))).toEqual([routeIndex,base+'1-john/2.json']);
   await context.setOffline(true);
   try{
     await page.reload();

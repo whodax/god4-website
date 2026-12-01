@@ -3,6 +3,7 @@
 const {test,expect}=require('@playwright/test');
 
 const base='/data/word-study/alignment/kjv-expansion/';
+const routeIndex='/data/word-study/alignment/kjv-catalog-route/index.json';
 const options={viewport:{width:320,height:844},hasTouch:true,serviceWorkers:'allow'};
 test.use(options);
 
@@ -31,14 +32,14 @@ test('Shell 89 KJV uses a lazy Hebrew chapter, preserves dark-mode focus and wor
   await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('kjv')).ok) throw Error('KJV could not be retained');});
   expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
   await expect(page.locator('#readerTranslation')).toHaveValue('kjv');
-  expect(requests.filter(url=>url.startsWith(base))).toEqual([]);
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(base))).toEqual([]);
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   const word=page.locator('#readerContent [data-verse-number="4"] [data-word-study-term="darkness"]');
   await word.press('Enter');
   const aligned=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
   await expect(aligned).toHaveText(/חֹ/);
-  expect(requests.filter(url=>url.startsWith(base))).toEqual([base+'index.json',base+'genesis/1.json']);
-  const required=[base+'index.json',base+'genesis/1.json','/data/word-study/original-language/genesis/1.json'];
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(base))).toEqual([routeIndex,base+'genesis/1.json']);
+  const required=[routeIndex,base+'genesis/1.json','/data/word-study/original-language/genesis/1.json'];
   const cached=await page.evaluate(async()=>{
     const cache=await caches.open('god4-word-study-data-v1');
     return (await cache.keys()).map(key=>new URL(key.url).pathname);
@@ -82,8 +83,8 @@ test('Shell 89 links tabernacle to its KJV passage definition without leaking ev
   await expect(definition).toContainText('The portable sanctuary');
   await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('CrossWire KJV English and Berean phrase agreement');
   await page.keyboard.press('Escape');
-  const kjvRequests=requests.filter(url=>url.startsWith(base));
-  expect(kjvRequests).toEqual([base+'index.json',base+'leviticus/8.json']);
+  const kjvRequests=requests.filter(url=>url===routeIndex||url.startsWith(base));
+  expect(kjvRequests).toEqual([routeIndex,base+'leviticus/8.json']);
   await page.evaluate(async()=>{
     await changeTranslation('web');
     await navigateReaderToPassage('leviticus',8,10);
@@ -92,5 +93,5 @@ test('Shell 89 links tabernacle to its KJV passage definition without leaking ev
   await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
   await expect(page.locator('#wordStudyAlignmentStatus')).not.toContainText('CrossWire KJV English');
   await expect(definition).not.toContainText('The portable sanctuary');
-  expect(requests.filter(url=>url.startsWith(base))).toEqual(kjvRequests);
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(base))).toEqual(kjvRequests);
 });

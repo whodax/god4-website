@@ -295,9 +295,9 @@
     })
   };
   var webBase = '/data/word-study/alignment/web/';
-  function requestJson(url){
+  function requestJson(url, deadline=3000){
     var abort = new AbortController();
-    var timer = setTimeout(function(){ abort.abort(); }, 3000);
+    var timer = setTimeout(function(){ abort.abort(); }, deadline);
     return fetch(url,{signal:abort.signal}).then(function(response){
       if(!response.ok) throw new Error('Alignment data unavailable');
       return response.json();
@@ -490,6 +490,7 @@
   var kjvResidualCatalog={base:'/data/word-study/alignment/kjv-residual/',revision:'Shell 96 KJV alignment'};
   var kjvScopesCatalog={base:'/data/word-study/alignment/kjv-scopes/',revision:'Shell 97 KJV alignment'};
   var kjvScopeExpansionCatalog={base:'/data/word-study/alignment/kjv-scope-expansion/',revision:'Shell 98 KJV alignment'};
+  var kjvReviewCatalog={base:'/data/word-study/alignment/kjv-reviewed/',revision:'Shell 99 scoped KJV review'};
   var installedGreekRevision='27a45ff1b7be6c17ccbfeac414f3f55732ae8e28';
   var kjvAnchoredCatalog={base:'/data/word-study/alignment/kjv-anchored/',revision:'Shell 93 KJV alignment'};
   var kjvCorpusCompletionCatalog={base:'/data/word-study/alignment/kjv-corpus-completion/',revision:'Shell 92 KJV alignment'};
@@ -564,28 +565,65 @@
     }
     return catalog.indexRequest;
   }
-  function prepareCompletion(context){
-    if(context.translationId==='kjv'){
-      extensionIndex(completionCatalog);
-      extensionIndex(kjvExpansionCatalog);
-      extensionIndex(kjvAdvancementCatalog);
-      extensionIndex(kjvConvergenceCatalog);
-      extensionIndex(kjvCorpusCompletionCatalog);
-      extensionIndex(kjvAnchoredCatalog);
-      extensionIndex(kjvMorphologyCatalog);
-      extensionIndex(kjvPhraseCatalog);
-      extensionIndex(kjvResidualCatalog);
-      extensionIndex(kjvScopesCatalog);
-      extensionIndex(kjvScopeExpansionCatalog);
+  var kjvRouteCatalogs=[completionCatalog,kjvExpansionCatalog,kjvAdvancementCatalog,kjvConvergenceCatalog,
+    kjvCorpusCompletionCatalog,kjvAnchoredCatalog,kjvMorphologyCatalog,kjvPhraseCatalog,kjvResidualCatalog,kjvScopesCatalog,kjvScopeExpansionCatalog,kjvReviewCatalog];
+  var kjvRouteDigits='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
+  var kjvRouteRequest, kjvRouteFailed;
+  function kjvCatalogRoute(){
+    if(!kjvRouteRequest){
+      kjvRouteRequest=requestJson('/data/word-study/alignment/kjv-catalog-route/index.json').then(function(route){
+        var folders=typeof route?.folders==='string'?route.folders.split(','):route?.folders;
+        if(route?.version!==2||!route.books||!Array.isArray(folders)||folders.length!==kjvRouteCatalogs.length||
+          !kjvRouteCatalogs.every(function(catalog,i){return catalog.base.endsWith('/'+folders[i]+'/');})) throw Error('Invalid KJV catalog route');
+        return route.books;
+      }).catch(function(){kjvRouteFailed=true;return null;});
     }
+    return kjvRouteRequest;
+  }
+  function kjvRouteMask(route,context){
+    var chapter=route[context.bookId]?.[context.chapter];
+    if(chapter===undefined) return 0;
+    if(typeof chapter!=='string'||chapter.length%2!==0) return null;
+    var offset=(context.verse-1)*2;
+    if(offset>=chapter.length) return 0;
+    var high=kjvRouteDigits.indexOf(chapter[offset]),low=kjvRouteDigits.indexOf(chapter[offset+1]);
+    return high<0||low<0?null:high*64+low;
+  }
+  function prepareCompletion(context){
+    if(context.translationId!=='kjv') return;
+    if(kjvRouteFailed){
+      kjvRouteRequest=null;
+      kjvRouteFailed=false;
+    }
+    // Each lookup requests its legacy index if the route is unavailable.
+    kjvCatalogRoute();
+  }
+  function prefetchRoutedChapters(context){
+    if(context.translationId!=='kjv') return;
+    kjvCatalogRoute().then(function(route){
+      var mask=route&&kjvRouteMask(route,context);
+      kjvRouteCatalogs.forEach(function(catalog,ordinal){
+        if(mask&(1<<ordinal)) loadChapter(catalog.base+context.bookId+'/'+context.chapter+'.json');
+      });
+    });
+  }
+  async function extensionContains(catalog,context){
+    var ordinal=context.translationId==='kjv'?kjvRouteCatalogs.indexOf(catalog):-1;
+    if(ordinal>=0){
+      var route=await kjvCatalogRoute();
+      var mask=route&&kjvRouteMask(route,context);
+      if(mask!==null) return Boolean(mask&(1<<ordinal));
+    }
+    var index=await extensionIndex(catalog);
+    return index?.[context.translationId]?.[context.bookId]?.[context.chapter]?.includes(context.verse);
   }
   function lookupExtension(context,records,previous,catalog=extensionCatalog){
     var edition=context.translationId;
     if(!Object.hasOwn(editionNames,edition)||!/^[a-z0-9-]+$/.test(context.bookId)||
       !Number.isInteger(context.chapter)||context.chapter<1||!Number.isInteger(context.verse)||context.verse<1) return null;
     var timer;
-    var data=extensionIndex(catalog).then(async function(index){
-      if(!index?.[edition]?.[context.bookId]?.[context.chapter]?.includes(context.verse)) return null;
+    var data=extensionContains(catalog,context).then(async function(contains){
+      if(!contains) return null;
       var chapter=await loadChapter(catalog.base+context.bookId+'/'+context.chapter+'.json');
       var residualCatalog=catalog===kjvResidualCatalog||catalog===kjvScopesCatalog||catalog===kjvScopeExpansionCatalog;
       var phraseCatalog=catalog===kjvPhraseCatalog||residualCatalog;
@@ -664,11 +702,13 @@
   }
   function matchCrossVerse(context,records,previous,row,installed,residual){
     var witnessLabel=installed?row.source:scrivenerWitness.label;
-    var revision=installed?installedGreekRevision:scrivenerWitness.revision;
+    var alternateAdjacent=residual===kjvReviewCatalog&&row.adjacentSource===scrivenerWitness.label;
+    var revision=installed&&!alternateAdjacent?installedGreekRevision:scrivenerWitness.revision;
     var local=residual&&Array.isArray(row.local)&&records.slice(row.local.length).every(r=>r.sameVerseAlternate)
       ?records.slice(0,row.local.length):records;
     if(context.translationId!=='kjv'||row.revision!==revision||
-      installed&&!(typeof witnessLabel==='string'&&witnessLabel.startsWith('Robinson-Pierpont Byzantine Textform RP2018,')&&witnessLabel.includes('('+revision+')'))||
+      installed&&!(typeof witnessLabel==='string'&&(witnessLabel.startsWith('Robinson-Pierpont Byzantine Textform RP2018,')&&witnessLabel.includes('('+installedGreekRevision+')')||
+        alternateAdjacent&&witnessLabel===trWitness.label))||
       records[0]?.source!==witnessLabel||previous?.status!=='available'||
       row.text!==context.verseText||!sameWitness(context,local,row.local)||
       !local.every(function(record){return record.status==='authoritative'&&record.source===witnessLabel;})||
@@ -687,7 +727,7 @@
           !/^[A-Z][A-Z0-9-]+$/.test(morphology)){positions.set(key,null);return;}
         var record={status:'authoritative',language:language,surface:surface,strongsNumber:identity,morphology:morphology,
           bookId:context.bookId,chapter:target.chapter,verse:target.verse,tokenIndex:position,
-          panelTokenIndex:records.length+foreign.length,source:witnessLabel,
+          panelTokenIndex:records.length+foreign.length,source:alternateAdjacent?scrivenerWitness.label:witnessLabel,
           adjacentReference:(context.bookName||BibleCanon.book(context.bookId)?.name||context.bookId)+' '+target.chapter+':'+target.verse};
         positions.set(key,record);
         foreign.push(record);
@@ -721,7 +761,7 @@
       var labels=[...new Set(foreign.filter(function(record){return linked.includes(record.panelTokenIndex);})
         .map(function(record){return record.adjacentReference;}))];
       if(!labels.length) return null;
-      var source=installed
+      var source=installed&&!alternateAdjacent
         ?{title:'Robinson-Pierpont RP2018 / Greek at '+labels.join(', '),revision:revision,reference:(residual||kjvPhraseCatalog).base+'NOTICE.md'}
         :Object.assign({},scrivenerWitness.source,{title:'Scrivener 1894 Textus Receptus / Greek at '+labels.join(', ')});
       groups.push({english:spans,original:linked,source:source});
@@ -766,6 +806,68 @@
   }
   function lookupKjvScopeExpansion(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvScopeExpansionCatalog):null;
+  }
+  async function lookupKjvReview(context,records,previous){
+    if(context.translationId!=='kjv'||!records.length||!/^[a-z0-9-]+$/.test(context.bookId)||
+      !Number.isInteger(context.chapter)||context.chapter<1||!Number.isInteger(context.verse)||context.verse<1||
+      !await extensionContains(kjvReviewCatalog,context)) return null;
+    var chapter=await loadChapter(kjvReviewCatalog.base+context.bookId+'/'+context.chapter+'.json');
+    var row=chapter?.[context.verse];
+    if(!Array.isArray(row)||row[0]!==context.verseText||!Array.isArray(row[1])||!Array.isArray(row[2])||!Array.isArray(row[3])) return null;
+    var local=records.slice(0,row[1].length);
+    if(!sameWitness(context,local,row[1])||!local.every(function(record){return record.status==='authoritative'&&!record.sameVerseAlternate&&!record.adjacentReference;})||
+      !records.slice(local.length).every(function(record){return record.sameVerseAlternate||record.adjacentReference;})) return null;
+    var source=records[0].language==='greek'?kjvAdjudicationSource:kjvHebrewReviewSource;
+    var groups=previous?.status==='available'?previous.groups.slice():[];
+    var replaced=[];
+    for(var [spans,before,after] of row[6]||[]){
+      var target=groups.findIndex(group=>JSON.stringify([group.english.map(span=>[span.start,span.end]),group.original])===JSON.stringify([spans,before]));
+      if(target<0||!after.length||after.some(position=>!local[position])) return null;
+      replaced.push(groups[target]);
+      groups[target]=Object.assign({},groups[target],{original:after});
+    }
+    var matching=function(selection){return matchingGroups({status:'available',groups:groups},selection);};
+    if(row[2].length){
+      var supplement=matchChapterRow(context,local,row,source);
+      if(!supplement) return null;
+      for(var [index,group] of supplement.groups.entries()){
+        var [, ,part,definition,grammar,priorSpans]=row[2][index];
+        if(group.english.some(span=>matching(span).length)||!group.original.every(function(tokenIndex){
+          var expected=priorSpans?.[tokenIndex]||[];
+          var owners=matching({tokenIndex:tokenIndex}).flatMap(owner=>owner.english.map(span=>[span.start,span.end]));
+          return JSON.stringify(owners)===JSON.stringify(expected);
+        })) return null;
+        group.source=source;
+        if(grammar) group.grammatical=true;
+        if(part&&definition) group.adjudicated={partOfSpeech:part,definition:definition,source:grammar?'Scripture grammar · Greek':'Scripture context · '+part};
+        groups.push(group);
+      }
+    }
+    if(!groups.length) return null;
+    var alignment={status:'available',groups:groups,source:previous?.source||source,reviewNotes:row[3]};
+    if(row[4]){
+      var alternate=matchSameVerse(context,records,alignment,row[4],true);
+      if(!alternate) return null;
+      alternate.alignment.groups.slice(groups.length).forEach(function(group,index){
+        var [, ,partOfSpeech,definition]=row[4].groups[index];
+        if(partOfSpeech&&definition) group.adjudicated={partOfSpeech,definition,source:'Scripture context · Scrivener 1894 Greek'};
+      });
+      alternate.alignment.reviewNotes=row[3];
+      alternate.replacedGroups=replaced;
+      return alternate;
+    }
+    if(row[5]){
+      var adjacent=matchCrossVerse(context,records,alignment,row[5],true,kjvReviewCatalog);
+      if(!adjacent) return null;
+      adjacent.alignment.groups.slice(groups.length).forEach(function(group,index){
+        var {partOfSpeech,definition}=row[5].groups[index];
+        group.adjudicated={partOfSpeech,definition,source:'Scripture context · Scrivener 1894 adjacent Greek'};
+      });
+      adjacent.alignment.reviewNotes=row[3];
+      adjacent.replacedGroups=replaced;
+      return adjacent;
+    }
+    return {status:'available',records:records,alignment:alignment,replacedGroups:replaced};
   }
   function lookupKjvAnchored(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvAnchoredCatalog):null;
@@ -2144,13 +2246,239 @@
       [/^(?:the )?\|\s+and the dead\b/i,'G2198','gv','zao','People who are alive, contrasted in this expression with those who have died.','adjective']
     ],
     conversation:[
-      [/^(?:holy|honest|good|vain|former) \|/i,'G391','gn','anastrophe','A manner of life or daily conduct, described by the preceding adjective.']
+      [/^(?:holy|honest|good|vain|former) \|/i,'G391','gn','anastrophe','A manner of life or daily conduct, described by the preceding adjective.'],
+      [/^\|\s+is in heaven\b/i,'G4175','gn','politeuma','Citizenship or belonging to a commonwealth. Paul speaks here of belonging to heaven.']
     ]
   };
 
-  for(var [term,additionalRules] of Object.entries(kjvAdditionalDefinitionFrames)){
-    if(Object.hasOwn(kjvDefinitionFrames,term))kjvDefinitionFrames[term].push(...additionalRules);
-    else kjvDefinitionFrames[term]=additionalRules;
+  var kjvContextualConstructions={
+    came:[
+      [/^\|\s+to pass\b/i,'H1961','hv','hayah','Happened or took place. The expression introduces the event or circumstance described next.','verb'],
+      [/^\|\s+to pass\b/i,'G1096','gv','ginomai','Happened or took place. The expression introduces the next event in the account.','verb']
+    ],
+    pass:[
+      [/^(?:came|come|cometh) to \|/i,'H1961','hv','hayah','To happen. The older expression puts the following event into the story or describes it happening.','verb'],
+      [/^(?:came|come|cometh) to \|/i,'G1096','gv','ginomai','To happen. The expression introduces the event the passage goes on to describe.','verb']
+    ],
+    voice:[
+      [/^(?:obey(?:ed|eth)?|hearken(?:ed|eth)?) (?:unto |to )?(?:the |their |his |her |my |thy |your )?\|/i,'H6963','hn','qol','The spoken direction or command to which the people are called to listen or respond.'],
+      [/^\|\s+of (?:the trump(?:et)?|the thunder|thunderings?)\b/i,'H6963','hn','qol','The sound made by what is named next. The expression describes what could be heard.'],
+      [/^(?:with|in) (?:a |the )?loud \|/i,'G5456','gn','phone','The sound of speaking or crying out. The passage calls attention to how loudly it was heard.']
+    ],
+    sight:[
+      [/^(?:evil|right|good|upright|abomination) in the \|\s+of\b/i,'H5869','hn','ayin','The judgment of the one named next. The expression says how that person regards the action.'],
+      [/^(?:grace|favour|favor) in (?:the |his |her |thy |your |my )\|/i,'H5869','hn','ayin','The way a person regards someone. Finding favor in that person’s sight means receiving their goodwill.']
+    ],
+    eyes:[
+      [/^(?:evil|right|good|upright) in (?:the |his |her |thy |your |my )\|/i,'H5869','hn','ayin','What the one described considers right or wrong. The eyes are a figure for personal judgment here.'],
+      [/^(?:lifted|lift) up (?:his|her|their|mine|my|thine|your) \|\s*[,;]?\s*(?:and (?:saw|looked|beheld)|unto)\b/i,'H5869','hn','ayin','The eyes used for looking. Lifting them describes turning to look at what is mentioned next.'],
+      [/^(?:lifted|lift) up (?:his|her|their|mine|my|thine|your) \|\s*[,;]?\s*(?:and (?:saw|looked|beheld)|unto)\b/i,'G3788','gn','ophthalmos','The eyes used for looking. The expression describes someone raising their gaze.']
+    ],
+    said:[
+      [/^(?:answered|answereth) and \|/i,'H559','hv','amar','Spoke in reply. The two verbs introduce a response to the preceding words or events.','verb'],
+      [/^(?:answered|answereth) and \|/i,'G2036','gv','epo','Spoke in reply. The words that follow give the response.','verb'],
+      [/^(?:answered|answereth) and \|/i,'G3004','gv','lego','Spoke in reply. The words that follow give the response.','verb'],
+      [/^\|\s+(?:in (?:his|her|their|my|thy|your) heart|within (?:himself|herself|themselves|myself))\b/i,'H559','hv','amar','Thought or said to oneself. The expression introduces the person’s private words.','verb']
+    ],
+    hand:[
+      [/^(?:deliver(?:ed|eth)?|gave|given|giveth) (?:him |them |thee |us |me |you )?into (?:the |his |her |their |thy |mine |my |your )\|/i,'H3027','hn','yad','The power or control of the person or group described. The expression pictures someone being placed within that control.','noun',/\b(?:enemy|enemies|delivered|delivereth|captiv\w*|slay|slew|destroy\w*)\b/i],
+      [/^(?:by|through) the \|\s+of (?:Moses|Aaron|Samuel|David|Jeremiah|Elijah|Elisha|Ezra|the prophets?|his servants?)\b/i,'H3027','hn','yad','Through the person or people named next. The hand represents the human agent carrying out or conveying what is described.']
+    ],
+    cut:[
+      [/^\|\s+off from (?:his|her|their|thy|my|your) people\b/i,'H3772','hv','karath','Removed from the community of the people. The expression states the consequence of the offense described.','verb']
+    ],
+    court:[
+      [/^\|\s+of the (?:tabernacle|house of the LORD|temple)\b/i,'H2691','hn','chatser','The enclosed open area around the place of worship identified in this passage.'],
+      [/^(?:the |an? )?(?:inner|outer|outward) \|/i,'H2691','hn','chatser','An enclosed area of the sanctuary, identified by its position relative to the other courts.','noun',/\b(?:temple|sanctuary|altar|priests?|house of the LORD)\b/]
+    ],
+    peace:[
+      [/^(?:hold|held|holding) (?:his|her|their|my|thy|your|our) \|/i,'H2790','hv','charash','Kept silent. The older expression describes refraining from speaking.','verb'],
+      [/^(?:hold|held|holding) (?:his|her|their|my|thy|your|our) \|/i,'G4623','gv','siopao','Kept silent. The people described refrained from speaking.','verb'],
+      [/^(?:hold|held|holding) (?:his|her|their|my|thy|your|our) \|/i,'G2270','gv','hesychazo','Kept quiet. The passage describes the person or people becoming silent.','verb']
+    ],
+    high:[
+      [/^\|\s+places?\b/i,'H1116','hn','bamah','A local place of worship, often an elevated site. This verse names it in connection with offerings or their removal.','noun',/\b(?:sacrific\w*|incense|offer\w*|brake|destroy\w*|removed|took away)\b/i]
+    ],
+    places:[
+      [/^high \|/i,'H1116','hn','bamah','Local sites used for worship. The passage describes sacrifices or incense there, or the removal of the sites.','noun',/\b(?:sacrific\w*|incense|offer\w*|brake|destroy\w*|removed|took away)\b/i]
+    ],
+    stranger:[
+      [/^\|\s+that (?:sojourneth|dwelleth|dwells)\s+(?:among|with)\b/i,'H1616','hn','ger','A resident outsider. The passage includes a person from elsewhere who lives among the people.'],
+      [/^\|\s+in (?:the land of Egypt|a strange land)\b/i,'H1616','hn','ger','A resident living away from their people’s homeland. The passage names the place of residence.']
+    ],
+    day:[
+      [/^(?:unto|until|to) this \|/i,'H3117','hn','yom','The time of the person speaking or recounting the event. The expression says that something lasted up to that point.'],
+      [/^\|\s+of the LORD\b/,'H3117','hn','yom','The time when the LORD intervenes in judgment. The surrounding words describe what that judgment brings.','noun',/\b(?:darkness|wrath|vengeance|destruction|howl|terrible|cruel|judgment|desolation)\b/i],
+      [/^\|\s+of the Lord\b/,'G2250','gn','hemera','The time when the Lord comes and brings the events described in this passage to their outcome.','noun',/\b(?:cometh|come|reveal\w*|judg\w*|thief|destruction)\b/i]
+    ],
+    fathers:[
+      [/^(?:slept|sleep|sleepeth) with (?:his|thy|their) \|/i,'H1','hn','av','The person’s ancestors. Sleeping with them is the customary expression here for dying and joining those who died before.'],
+      [/^God of (?:our|your|their|thy) \|/i,'H1','hn','av','The earlier generations of the people. This expression identifies God through his relationship with those ancestors.'],
+      [/^God of (?:our|your|their|thy) \|/i,'G3962','gn','pater','The people’s ancestors. The phrase refers to the God known and worshipped by earlier generations.']
+    ],
+    slept:[
+      [/^\|\s+with (?:his|thy|their) fathers\b/i,'H7901','hv','shakab','Died and joined his ancestors in death. The passage expresses dying with the familiar image of sleep.','verb']
+    ],
+    sin:[
+      [/^\|\s+offerings?\b/i,'H2403','hn','chattath','In “sin offering,” this word identifies a sacrifice presented in response to sin or to restore ritual purity.','noun']
+    ],
+    drink:[
+      [/^\|\s+offerings?\b/i,'H5262','hn','nesek','In “drink offering,” this word identifies a liquid offering that is poured out in worship.','noun']
+    ],
+    altar:[
+      [/^\|\s+of (?:the )?incense\b/i,'H4196','hn','mizbeach','The altar on which incense is burned as part of worship.']
+    ],
+    blood:[
+      [/^\|\s+of (?:the |thy )?(?:new )?(?:testament|covenant)\b/i,'G129','gn','haima','Blood associated with putting a covenant into effect. The passage identifies the covenant by reference to the shedding of blood.'],
+      [/^\|\s+of (?:the |thy )?(?:new )?covenant\b/i,'H1818','hn','dam','The sacrificial blood used in connection with establishing the covenant.'],
+      [/^(?:shed|sheddeth|shedding|shedder of) (?:the )?innocent \|/i,'H1818','hn','dam','An innocent person’s life, represented by the blood shed in taking that life.'],
+      [/^(?:innocent|guiltless) \|/i,'H1818','hn','dam','The life of an innocent person, represented by the blood shed in taking that life.','noun',/\b(?:shed|slay|slew|avenge\w*|kill\w*|guilt)\b/i],
+      [/^\|\s+shall be upon (?:him|them|his|their)\b/i,'H1818','hn','dam','Responsibility for a death. The expression assigns that responsibility to the person or people named.']
+    ],
+    flesh:[
+      [/^one \|/i,'H1320','hn','basar','The shared bodily and family life of the two people joined in marriage.'],
+      [/^one \|/i,'G4561','gn','sarx','The bodily union of two people, expressed in the Scriptural wording about becoming one flesh.'],
+      [/^all \|/i,'H1320','hn','basar','People of every group described here. The expression speaks of those on whom God says he will pour out his Spirit.','noun',/\bpour out (?:my|of my) spirit upon all flesh\b/i],
+      [/^all \|/i,'G4561','gn','sarx','People of every group described here. The expression speaks of those on whom God says he will pour out his Spirit.','noun',/\bpour out (?:my|of my) spirit upon all flesh\b/i]
+    ],
+    ear:[
+      [/^(?:give|gavest|giveth|incline|inclined) (?:thine |thy |his |her |their |an )?\|/i,'H241','hn','ozen','Attention given to the words being spoken. Turning the ear is a way of expressing willingness to listen.'],
+      [/^(?:the |his |her |their |our |your )?\|(?:s)?\s+(?:are|were) open (?:unto|to)\b/i,'H241','hn','ozen','Readiness to hear what is said, especially the prayer or cry indicated in the passage.']
+    ],
+    mouth:[
+      [/^(?:by|according to) the \|\s+of the LORD\b/,'H6310','hn','peh','The command or spoken instruction of the LORD. The expression identifies whose direction is being followed.'],
+      [/^(?:by|from|out of|at) the \|\s+of (?:two|three) witnesses\b/i,'H6310','hn','peh','The spoken testimony of the witnesses named in the passage.'],
+      [/^(?:by|from|out of|at) the \|\s+of (?:two|three) witnesses\b/i,'G4750','gn','stoma','The testimony given by the stated number of witnesses.']
+    ],
+    way:[
+      [/^(?:keep|walk in|departed from|forsaken) (?:the )?\|\s+of the LORD\b/,'H1870','hn','derek','The course of conduct the LORD teaches. Keeping or walking in it means living according to his direction.'],
+      [/^a \|\s+in the wilderness\b/i,'H1870','hn','derek','A route through the wilderness, pictured as a path that can be prepared or opened.','noun',/\b(?:prepare|make|maketh|made|new)\b/i]
+    ],
+    sword:[
+      [/^(?:with|by) the edge of the \|/i,'H2719','hn','chereb','A sword used as a weapon. The expression refers to attacking with its cutting edge.','noun',/\b(?:smote|slay|slew|kill\w*|destroy\w*|perish\w*|fall|fallen)\b/i],
+      [/^(?:with|by) the edge of the \|/i,'G3162','gn','machaira','A sword used in battle or killing. The expression refers to its cutting edge.','noun',/\b(?:smote|slay|slew|kill\w*|destroy\w*|perish\w*|fall|fallen)\b/i]
+    ],
+    dry:[
+      [/^on \|\s+(?:land|ground)\b/i,'H3004','hn','yabbashah','Land without water underfoot. The passage identifies the ground on which the people could cross or stand.','noun',/\b(?:sea|Jordan|waters|river)\b/i]
+    ],
+    bread:[
+      [/^\|\s+of the presence\b/i,'H3899','hn','lechem','Bread set out in the sanctuary in the LORD’s presence.'],
+      [/^(?:eat|ate|eaten) unleavened \|/i,'H4682','hn','matstsah','Flat bread made without leaven. The passage identifies it as the bread being eaten.']
+    ],
+    even:[
+      [/^(?:at|unto|until|till|in the) \|(?=[\s,:;.!?]|$)/i,'H6153','hn','erev','Evening, the latter part of the day. The expression locates the action at that time.'],
+      [/^(?:at|unto|until|till|in the) \|(?=[\s,:;.!?]|$)/i,'G3798','ga','opsios','Evening, when the day was drawing to a close. The phrase gives the time of the action.','adjective']
+    ],
+    written:[
+      [/^(?:as |for )?it is \|/i,'G1125','gv','grapho','Recorded in Scripture. The wording introduces or appeals to the authority of what the passage quotes.','verb'],
+      [/^(?:as |for )?it is \|\s+in the book\b/i,'H3789','hv','katab','Set down in the book named in this passage. The wording points the reader to a written record.','verb'],
+      [/^\|\s+in (?:the |this )book\b/i,'H3789','hv','katab','Recorded in the book identified in the passage. This is a reference to a written record.','verb']
+    ],
+    sent:[
+      [/^\|\s+(?:forth |out )?(?:their |his |her |the |some )?messengers?\b/i,'H7971','hv','shalach','Dispatched messengers to carry out the task or deliver the communication described.','verb'],
+      [/^\|\s+(?:forth |out )?(?:their |his |her |the |some )?(?:servants?|disciples?)\b/i,'G649','gv','apostello','Dispatched the people named to carry out the task or take the message given to them.','verb']
+    ],
+    give:[
+      [/^\|\s+(?:him |her |them |me |thee |us |you )?charge\b/i,'H6680','hv','tsavah','Commanded or entrusted someone with the obligation described in the passage.','verb'],
+      [/^\|\s+them (?:into|up unto) the hand\b/i,'H5414','hv','nathan','Handed people over to the power of the one named next. The passage describes a transfer of control.','verb'],
+      [/^\|\s+(?:him |her |them |me |thee |us |you )?thanks\b/i,'G2168','gv','eucharisteo','Expressed thanks. In this passage the action acknowledges what was received or provided.','verb'],
+      [/^\|\s+up (?:the )?ghost\b/i,'G1634','gv','ekpsycho','Breathed the last breath and died. The older English expression describes the person’s death.','verb']
+    ],
+    made:[
+      [/^\|\s+(?:him |her |them |me |thee |us |you )?(?:a |an )?covenant\b/i,'H3772','hv','karath','Entered into or established the covenant. The Hebrew expression literally uses the verb for cutting.','verb'],
+      [/^\|\s+(?:him |her |them |me |thee |us |you )?to sit\b/i,'H3427','hv','yashab','Caused someone to sit or placed them in a seated position. The construction describes what another person brings about.','verb'],
+      [/^\|\s+(?:him |her |them |me |thee |us |you )?whole\b/i,'G4982','gv','sozo','Restored to health. The passage uses the verb in the setting of healing or recovery.','verb',/\b(?:heal\w*|sick\w*|disease\w*|blind|lame|leper|infirmity|faith)\b/i]
+    ],
+    whole:[
+      [/^(?:made|maketh|make) (?:him |her |them |me |thee |us |you )?\|/i,'G4982','gv','sozo','Restored to health or soundness. This is the result of the healing described in the passage.','adjective',/\b(?:heal\w*|sick\w*|disease\w*|blind|lame|leper|infirmity|faith)\b/i]
+    ],
+    shot:[
+      [/^\|\s+(?:an? |the )?arrows?\b/i,'H3384','hv','yarah','Released an arrow with a bow. The passage describes the actual act of shooting.','verb']
+    ],
+    commandment:[
+      [/^(?:keep|kept|keepeth|keeping) (?:the |his |my |thy |their |your )\|/i,'H4687','hn','mitsvah','An instruction that the person or people are expected to obey. Keeping it means carrying it out.'],
+      [/^(?:keep|kept|keepeth|keeping) (?:the |his |my |thy |their |your )\|/i,'G1785','gn','entole','An instruction to be obeyed. The passage speaks of observing the command rather than merely knowing it.']
+    ],
+    statute:[
+      [/^(?:keep|kept|keepeth|keeping|walk in) (?:the |his |my |thy |their |your )\|/i,'H2706','hn','choq','A prescribed requirement or standing rule. The passage speaks of observing it in practice.'],
+      [/^(?:keep|kept|keepeth|keeping|walk in) (?:the |his |my |thy |their |your )\|/i,'H2708','hn','chuqqah','An established ordinance to be observed. The wording identifies it as a continuing obligation.']
+    ],
+    holy:[
+      [/^\|\s+place\b/i,'H6944','hn','qodesh','Set apart for worship. The phrase identifies a sacred area rather than describing the appearance of the place.','adjective',/\b(?:tabernacle|sanctuary|altar|temple|priest\w*|vail|veil)\b/i],
+      [/^\|\s+place\b/i,'G40','ga','hagios','Set apart for sacred use. The term identifies the place by its relation to worship.','adjective',/\b(?:tabernacle|sanctuary|altar|temple|priest\w*|vail|veil)\b/i]
+    ],
+    offerings:[
+      [/^burnt \|/i,'H5930','hn','olah','Sacrifices placed on the altar and burned. The phrase names this particular kind of offering.'],
+      [/^peace \|/i,'H8002','hn','shelamim','Sacrificial offerings of well-being or fellowship. The phrase names a particular kind of offering in Israel’s worship.']
+    ],
+    water:[
+      [/^(?:draw|drew|draweth) \|\s+(?:out of|from|at)\b/i,'H4325','hn','mayim','Water collected from the source named in this passage. The expression describes drawing it out.'],
+      [/^\|\s+of life\b/i,'G5204','gn','hydor','Water pictured as giving life. The expression speaks of the life offered in the passage.','noun',null,/^revelation$/]
+    ],
+    light:[
+      [/^\|\s+of the world\b/i,'G5457','gn','phos','Light as a picture of truth made visible and guidance given to others.','noun',null,/^(?:matthew|john)$/],
+      [/^\|\s+of (?:the |thy |your )?countenance\b/i,'H216','hn','or','Favor or welcome pictured as the brightness of the face. The expression describes how someone is received.','noun',null,/^(?:psalms|proverbs)$/]
+    ],
+    right:[
+      [/^\|\s+hand of (?:God|the Lord|power|the Majesty)\b/i,'G1188','ga','dexios','The right side in the expression “right hand.” In this passage it identifies a place of honor and authority.','adjective'],
+      [/^\|\s+hand (?:hath|shall|will)\s+(?:save|uphold|get|bring)\b/i,'H3225','hn','yamin','The right hand as a picture of strength put into action. The passage connects it with help or deliverance.','adjective']
+    ],
+    hope:[
+      [/^\|\s+of (?:the )?(?:resurrection|eternal life|glory)\b/i,'G1680','gn','elpis','Confident expectation of what the passage says is ahead, such as resurrection or life with God.']
+    ],
+    dead:[
+      [/^(?:raised?|risen|rose|rise) (?:him |her |them |me |thee |us |you )?from the \|/i,'G3498','ga','nekros','People who have died. Rising or being raised from the dead describes a return to life.']
+    ],
+    eat:[
+      [/^\|\s+(?:of )?the (?:passover|pasch)\b/i,'G5315','gv','esthio','To share the Passover meal. The wording places the eating within the observance named here.','verb']
+    ],
+    walk:[
+      [/^\|\s+(?:according to|after) (?:the Spirit|the flesh)\b/,'G4043','gv','peripateo','To conduct one’s life. Walking describes the way a person lives under the influence named in the passage.','verb'],
+      [/^\|\s+in (?:my|thy|his|the Lord’s) (?:statutes|laws|commandments|ways)\b/i,'H1980','hv','halak','To live by the instructions named here. Walking is a picture of continuing in that course of conduct.','verb']
+    ],
+    rest:[
+      [/^\|\s+from (?:all )?(?:thy|his|their|your) (?:work|works|labour|labours)\b/i,'H7673','hv','shabath','To cease or pause from the work described. The wording identifies what the person stops doing.','verb'],
+      [/^\|\s+from (?:their|your) labours\b/i,'G373','gv','anapauo','To cease from toil and find relief. The passage speaks of rest from the labors named.','verb']
+    ],
+    come:[
+      [/^\|\s+to pass\b/i,'H1961','hv','hayah','Happened or took place. The expression brings the event that follows into the account.','verb'],
+      [/^\|\s+to pass\b/i,'G1096','gv','ginomai','Happened or took place. The expression introduces the event or circumstance described next.','verb'],
+      [/^(?:the )?word of the LORD \|\s+(?:again )?unto\b/,'H1961','hv','hayah','Was received as a message from the LORD. The expression introduces the revelation given to the person named.','verb'],
+      [/^\|\s+(?:out|up) (?:out )?of (?:the land of )?Egypt\b/i,'H3318','hv','yatsa','Left Egypt. The expression describes departure from the place where the people had been living.','verb']
+    ],
+    heard:[
+      [/^\|\s+(?:the |a )?(?:word|report|news) (?:of|from)\b/i,'H8085','hv','shama','Received or learned the message identified in the passage. The wording tells how the person learned of it.','verb'],
+      [/^\|\s+(?:the |a )?(?:word|report|news) (?:of|from)\b/i,'G191','gv','akouo','Heard or learned the message named in the passage. The action is receiving the report or teaching.','verb'],
+      [/^\|\s+(?:their |his |her |my |thy |our )?(?:cry|cries|groaning|prayer)\b/i,'H8085','hv','shama','Heard the appeal described in the passage. The wording identifies the plea to which attention was given.','verb']
+    ],
+    land:[
+      [/^(?:possess|possessed|possesseth|inherit) (?:the |this |that )\|/i,'H776','hn','erets','The territory to be occupied or inherited. The wording concerns possession of the land.'],
+      [/^\|\s+(?:that|which) (?:the LORD|the Lord|God) (?:gave|giveth|shall give)\b/,'H776','hn','erets','The territory God gives as a place for the people to settle and live.']
+    ],
+    earth:[
+      [/^(?:upon|on) the face of (?:the |all the )\|/i,'H776','hn','erets','The land surface on which people live or an event takes place. The surrounding words give its extent.'],
+      [/^(?:the )?(?:kings|nations|inhabitants) of the \|/i,'G1093','gn','ge','The inhabited earth, identified through its rulers, nations or peoples.']
+    ],
+    cities:[
+      [/^\|\s+(?:of|for) refuge\b/i,'H5892','hn','ir','Towns appointed as places of refuge. The passage describes settlements to which an accused person could flee.','noun',null,/^(?:numbers|deuteronomy|joshua|[12]-chronicles)$/],
+      [/^(?:built|fenced|fortified|took) (?:the |all the )?\|/i,'H5892','hn','ir','Inhabited settlements. The surrounding action concerns building them, securing them or taking control of them.']
+    ],
+    offer:[
+      [/^\|\s+(?:an? |the |their |his )?(?:burnt offerings?|sacrifices?)\b/i,'H5927','hv','alah','Presented a sacrifice on the altar. The verb describes bringing up what was to be offered.','verb']
+    ],
+    firmament:[
+      [/^(?:an? |the )?\|\s+(?:in the midst|of the heaven)\b/i,'H7549','hn','raqia','The expanse described in the creation account. The passage locates it among the waters or speaks of it as the heavens.','noun',null,/^genesis$/]
+    ],
+    man:[
+      [/^a \|\s+leave his father and his mother\b/i,'H376','hn','ish','The man forming a new household with his wife. The passage describes him leaving his parents and joining his wife.','noun',null,/^genesis$/]
+    ]
+  };
+
+  for(var category of [kjvAdditionalDefinitionFrames,kjvContextualConstructions]){
+    for(var [term,additionalRules] of Object.entries(category)){
+      if(Object.hasOwn(kjvDefinitionFrames,term))kjvDefinitionFrames[term].push(...additionalRules);
+      else kjvDefinitionFrames[term]=additionalRules;
+    }
   }
 
   function kjvFrameDefinition(study,records,alignment){
@@ -2180,10 +2508,372 @@
     return null;
   }
 
+  // Reviewed KJV renderings without a native owner. These are explanations, never groups.
+  var kjvImplicitNotes={
+    'john:15:4':[
+      'Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me.',
+      'μεινατε εν εμοι καγω εν υμιν καθως το κλημα ου δυναται καρπον φερειν αφ εαυτου εαν μη μεινη εν τη αμπελω ουτως ουδε υμεις εαν μη εν εμοι μεινητε',
+      [[107,110,'implied verb','“Can” repeats the idea of being able to bear fruit from the branch comparison. The Greek carries that idea over to the disciples without repeating the verb.']]
+    ],
+    'matthew:18:28':[
+      "But the same servant went out, and found one of his fellowservants, which owed him an hundred pence: and he laid hands on him, and took him by the throat, saying, Pay me that thou owest.",
+      "εξελθων δε ο δουλος εκεινος ευρεν ενα των συνδουλων αυτου ος ωφειλεν αυτω εκατον δηναρια και κρατησας αυτον επνιγεν λεγων αποδος μοι ει τι οφειλεις",
+      [[127,130,"clause connector","“And” joins grabbing the other servant with beginning to choke him. The Greek expresses the grab as a dependent action leading into the choking."]]
+    ],
+    'matthew:22:6':[
+      "And the remnant took his servants, and entreated them spitefully, and slew [them].",
+      "οι δε λοιποι κρατησαντες τους δουλους αυτου υβρισαν και απεκτειναν",
+      [[35,38,"clause connector","“And” connects taking hold of the servants with mistreating them. The Greek says “having taken hold of” before the main verb for mistreating them."]]
+    ],
+    'mark:3:23':[
+      "And he called them [unto him], and said unto them in parables, How can Satan cast out Satan?",
+      "και προσκαλεσαμενος αυτους εν παραβολαις ελεγεν αυτοις πως δυναται σατανας σαταναν εκβαλλειν",
+      [[31,34,"clause connector","“And” links Jesus calling the people over with what he said to them. The Greek makes the calling a dependent action leading into his words."]]
+    ],
+    'mark:6:35':[
+      "And when the day was now far spent, his disciples came unto him, and said, This is a desert place, and now the time [is] far passed:",
+      "και ηδη ωρας πολλης γενομενης προσελθοντες αυτω οι μαθηται αυτου λεγουσιν οτι ερημος εστιν ο τοπος και ηδη ωρα πολλη",
+      [[65,68,"clause connector","“And” connects the disciples approaching Jesus with what they say to him. The Greek makes the approach a dependent action before their speech."]]
+    ],
+    'luke:5:2':[
+      "And saw two ships standing by the lake: but the fishermen were gone out of them, and were washing [their] nets.",
+      "και ειδεν δυο πλοια εστωτα παρα την λιμνην οι δε αλιεις αποβαντες απ αυτων απεπλυναν τα δικτυα",
+      [[81,84,"clause connector","“And” joins the fishermen leaving the boats with what they were doing afterward. The Greek expresses leaving as a dependent action before the main verb for washing."]]
+    ],
+    'luke:7:2':[
+      "And a certain centurion’s servant, who was dear unto him, was sick, and ready to die.",
+      "εκατονταρχου δε τινος δουλος κακως εχων εμελλεν τελευταν ος ην αυτω εντιμος",
+      [[68,71,"clause connector","“And” joins the servant’s illness to the news that he was about to die. The Greek expresses the illness as a dependent description leading into the main verb."]]
+    ],
+    'luke:13:6':[
+      "He spake also this parable; A certain [man] had a fig tree planted in his vineyard; and he came and sought fruit thereon, and found none.",
+      "ελεγεν δε ταυτην την παραβολην συκην ειχεν τις εν τω αμπελωνι αυτου πεφυτευμενην και ηλθεν ζητων καρπον εν αυτη και ουχ ευρεν",
+      [[96,99,"clause connector","“And” links coming to the fig tree with looking for fruit. The Greek describes the man as coming to the tree while looking for fruit."]]
+    ],
+    'luke:14:9':[
+      "And he that bade thee and him come and say to thee, Give this man place; and thou begin with shame to take the lowest room.",
+      "και ελθων ο σε και αυτον καλεσας ερει σοι δος τουτω τοπον και τοτε αρξη μετ αισχυνης τον εσχατον τοπον κατεχειν",
+      [[35,38,"clause connector","“And” connects the host arriving with what he will say. The Greek expresses coming as a dependent action before the verb for speaking."]]
+    ],
+    'john:6:17':[
+      "And entered into a ship, and went over the sea toward Capernaum. And it was now dark, and Jesus was not come to them.",
+      "και εμβαντες εις το πλοιον ηρχοντο περαν της θαλασσης εις καπερναουμ και σκοτια ηδη εγεγονει και ουκ εληλυθει προς αυτους ο ιησους",
+      [[25,28,"clause connector","“And” connects getting into the boat with crossing the sea. The Greek uses the equivalent of “having boarded” before the main verb for setting out."]]
+    ],
+    'john:11:32':[
+      "Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died.",
+      "η ουν μαρια ως ηλθεν οπου ην ο ιησους ιδουσα αυτον επεσεν εις τους ποδας αυτου λεγουσα αυτω κυριε ει ης ωδε ουκ αν απεθανεν μου ο αδελφος",
+      [[41,44,"clause connector","“And” connects Mary’s arrival with her seeing Jesus. The Greek expresses seeing him as a dependent action leading into her falling at his feet."]]
+    ],
+    'john:12:24':[
+      "Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.",
+      "αμην αμην λεγω υμιν εαν μη ο κοκκος του σιτου πεσων εις την γην αποθανη αυτος μονος μενει εαν δε αποθανη πολυν καρπον φερει",
+      [[76,79,"clause connector","“And” joins the grain falling to the ground with its dying. The Greek expresses the fall as a dependent action before the verb for dying."]]
+    ],
+    'john:21:11':[
+      "Simon Peter went up, and drew the net to land full of great fishes, an hundred and fifty and three: and for all there were so many, yet was not the net broken.",
+      "ανεβη σιμων πετρος και ειλκυσεν το δικτυον επι της γης μεστον ιχθυων μεγαλων εκατον πεντηκοντα τριων και τοσουτων οντων ουκ εσχισθη το δικτυον",
+      [[79,82,"number connector","This “and” joins the hundreds to the tens in the KJV way of saying 153. The Greek number words are placed together directly."],[89,92,"number connector","This “and” joins the tens to the units in the KJV way of saying 153. The Greek gives these parts of the number together without a separate conjunction."]]
+    ],
+    'acts:4:34':[
+      "Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,",
+      "ουδε γαρ ενδεης τις υπηρχεν εν αυτοις οσοι γαρ κτητορες χωριων η οικιων υπηρχον πωλουντες εφερον τας τιμας των πιπρασκομενων",
+      [[107,110,"clause connector","“And” joins selling property with bringing the proceeds. The Greek uses a dependent form for selling before the main verb for bringing."]]
+    ],
+    'acts:5:16':[
+      "There came also a multitude [out] of the cities round about unto Jerusalem, bringing sick folks, and them which were vexed with unclean spirits: and they were healed every one.",
+      "συνηρχετο δε και το πληθος των περιξ πολεων εις ιερουσαλημ φεροντες ασθενεις και οχλουμενους υπο πνευματων ακαθαρτων οιτινες εθεραπευοντο απαντες",
+      [[145,148,"clause connector","“And” introduces the result that everyone brought for healing was healed. The Greek uses a relative clause referring directly to the people who had been brought."]]
+    ],
+    'acts:5:30':[
+      "The God of our fathers raised up Jesus, whom ye slew and hanged on a tree.",
+      "ο θεος των πατερων ημων ηγειρεν ιησουν ον υμεις διεχειρισασθε κρεμασαντες επι ξυλου",
+      [[53,56,"clause connector","“And” links the killing of Jesus with the hanging described in the same statement. The Greek expresses the hanging as a dependent phrase connected to the verb for killing."]]
+    ],
+    'acts:5:34':[
+      "Then stood there up one in the council, a Pharisee, named Gamaliel, a doctor of the law, had in reputation among all the people, and commanded to put the apostles forth a little space;",
+      "αναστας δε τις εν τω συνεδριω φαρισαιος ονοματι γαμαλιηλ νομοδιδασκαλος τιμιος παντι τω λαω εκελευσεν εξω βραχυ τι τους αποστολους ποιησαι",
+      [[129,132,"clause connector","“And” joins Gamaliel getting up with the order he gives. The Greek expresses his getting up as a dependent action before the main verb for giving the order."]]
+    ],
+    'acts:6:2':[
+      "Then the twelve called the multitude of the disciples [unto them], and said, It is not reason that we should leave the word of God, and serve tables.",
+      "προσκαλεσαμενοι δε οι δωδεκα το πληθος των μαθητων ειπον ουκ αρεστον εστιν ημας καταλειψαντας τον λογον του θεου διακονειν τραπεζαις",
+      [[132,135,"clause connector","“And” joins leaving the word of God with serving tables. The Greek expresses the leaving as a dependent action in the statement about serving."]]
+    ],
+    'acts:7:4':[
+      "Then came he out of the land of the Chaldæans, and dwelt in Charran: and from thence, when his father was dead, he removed him into this land, wherein ye now dwell.",
+      "τοτε εξελθων εκ γης χαλδαιων κατωκησεν εν χαρραν κακειθεν μετα το αποθανειν τον πατερα αυτου μετωκισεν αυτον εις την γην ταυτην εις ην υμεις νυν κατοικειτε",
+      [[47,50,"clause connector","“And” joins Abraham leaving the land of the Chaldeans with his settling in Haran. The Greek expresses the departure as a dependent action before the main verb for settling."]]
+    ],
+    'acts:7:19':[
+      "The same dealt subtilly with our kindred, and evil entreated our fathers, so that they cast out their young children, to the end they might not live.",
+      "ουτος κατασοφισαμενος το γενος ημων εκακωσεν τους πατερας ημων του ποιειν εκθετα τα βρεφη αυτων εις το μη ζωογονεισθαι",
+      [[42,45,"clause connector","“And” connects the ruler’s cunning treatment of the people with his mistreatment of their ancestors. The Greek makes the first action dependent on the main verb for mistreating them."]]
+    ],
+    'acts:7:32':[
+      "[Saying], I [am] the God of thy fathers, the God of Abraham, and the God of Isaac, and the God of Jacob. Then Moses trembled, and durst not behold.",
+      "εγω ο θεος των πατερων σου ο θεος αβρααμ και ο θεος ισαακ και ο θεος ιακωβ εντρομος δε γενομενος μωσης ουκ ετολμα κατανοησαι",
+      [[126,129,"clause connector","“And” joins Moses’s fear with his reluctance to look. The Greek expresses being afraid as a dependent description before the statement that he did not dare look."]]
+    ],
+    'acts:7:57':[
+      "Then they cried out with a loud voice, and stopped their ears, and ran upon him with one accord,",
+      "κραξαντες δε φωνη μεγαλη συνεσχον τα ωτα αυτων και ωρμησαν ομοθυμαδον επ αυτον",
+      [[39,42,"clause connector","“And” joins the crowd’s loud cry with their covering their ears. The Greek expresses crying out as a dependent action before the main verb for covering their ears."]]
+    ],
+    'acts:13:10':[
+      "And said, O full of all subtilty and all mischief, [thou] child of the devil, [thou] enemy of all righteousness, wilt thou not cease to pervert the right ways of the Lord?",
+      "ειπεν ω πληρης παντος δολου και πασης ραδιουργιας υιε διαβολου εχθρε πασης δικαιοσυνης ου παυση διαστρεφων τας οδους κυριου τας ευθειας",
+      [[0,3,"clause connector","“And” leads from Saul looking intently at Elymas to what Saul said. The Greek continues directly with the verb for speaking."]]
+    ],
+    '1-corinthians:6:5':[
+      'I speak to your shame. Is it so, that there is not a wise man among you? no, not one that shall be able to judge between his brethren?',
+      'προς εντροπην υμιν λεγω ουτως ουκ εστιν εν υμιν σοφος ουδε εις ος δυνησεται διακριναι ανα μεσον του αδελφου αυτου',
+      [[33,37,'clause connector','The KJV uses “that” to introduce the question of whether anyone among them is wise enough to judge. The Greek wording connects the thought without a separate word for “that” here.']]
+    ],
+    '1-corinthians:10:20':[
+      'But I [say], that the things which the Gentiles sacrifice, they sacrifice to devils, and not to God: and I would not that ye should have fellowship with devils.',
+      'αλλ οτι α θυει τα εθνη δαιμονιοις θυει και ου θεω ου θελω δε υμας κοινωνους των δαιμονιων γινεσθαι',
+      [[4,5,'implied speaker','“I” makes Paul the speaker of the supplied “say.” The Greek opens with the equivalent of “but that,” leaving the speaker and the act of speaking understood.']]
+    ],
+    '2-timothy:1:18':[
+      'The Lord grant unto him that he may find mercy of the Lord in that day: and in how many things he ministered unto me at Ephesus, thou knowest very well.',
+      'δωη αυτω ο κυριος ευρειν ελεος παρα κυριου εν εκεινη τη ημερα και οσα εν εφεσω διηκονησεν βελτιον συ γινωσκεις',
+      [[109,113,'implied recipient','“Unto me” makes Paul the recipient of Onesiphorus’s service. The Greek says how much Onesiphorus served at Ephesus and leaves the recipient understood.'],
+       [114,116,'implied recipient','“Me” is Paul, the person the KJV understands Onesiphorus to have served. The Greek clause about the service at Ephesus does not state the recipient separately.']]
+    ],
+    'philemon:1:9':[
+      'Yet for love’s sake I rather beseech [thee], being such an one as Paul the aged, and now also a prisoner of Jesus Christ.',
+      'δια την αγαπην μαλλον παρακαλω τοιουτος ων ως παυλος πρεσβυτης νυνι δε και δεσμιος ιησου χριστου',
+      [[0,3,'contrast marker','“Yet” makes explicit the contrast with the previous verse. Paul could give a command, but appeals to Philemon out of love. The Greek begins directly with his reason for appealing.']]
+    ],
+    'hebrews:2:3':[
+      'How shall we escape, if we neglect so great salvation; which at the first began to be spoken by the Lord, and was confirmed unto us by them that heard [him];',
+      'πως ημεις εκφευξομεθα τηλικαυτης αμελησαντες σωτηριας ητις αρχην λαβουσα λαλεισθαι δια του κυριου υπο των ακουσαντων εις ημας εβεβαιωθη',
+      [[106,109,'clause connector','“And” connects the Lord’s first announcement with its confirmation by those who heard him. The Greek expresses the first announcement as a dependent phrase and the confirmation as the main action.']]
+    ],
+    'hebrews:9:16':[
+      'For where a testament [is], there must also of necessity be the death of the testator.',
+      'οπου γαρ διαθηκη θανατον αναγκη φερεσθαι του διαθεμενου',
+      [[39,43,'inference marker','“Also” makes explicit that the maker’s death goes with the testament in the author’s reasoning. The Greek states the necessity without a separate word for “also.”']]
+    ],
+    'hebrews:9:19':[
+      'For when Moses had spoken every precept to all the people according to the law, he took the blood of calves and of goats, with water, and scarlet wool, and hyssop, and sprinkled both the book, and all the people,',
+      'λαληθεισης γαρ πασης εντολης κατα νομον υπο μωυσεως παντι τω λαω λαβων το αιμα των μοσχων και τραγων μετα υδατος και εριου κοκκινου και υσσωπου αυτο τε το βιβλιον και παντα τον λαον ερραντισεν',
+      [[164,167,'clause connector','“And” joins what Moses took with what he did next. The Greek expresses the sequence as “having taken” followed by the main action, sprinkling.']]
+    ],
+    'hebrews:10:37':[
+      'For yet a little while, and he that shall come will come, and will not tarry.',
+      'ετι γαρ μικρον οσον οσον ο ερχομενος ηξει και ου χρονιει',
+      [[24,27,'clause connector','“And” leads from the short wait to the expected arrival. The Greek places the statement about the one who is coming directly after the time expression.']]
+    ],
+    'hebrews:12:1':[
+      'Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset [us], and let us run with patience the race that is set before us,',
+      'τοιγαρουν και ημεις τοσουτον εχοντες περικειμενον ημιν νεφος μαρτυρων ογκον αποθεμενοι παντα και την ευπεριστατον αμαρτιαν δι υπομονης τρεχωμεν τον προκειμενον ημιν αγωνα',
+      [[157,160,'clause connector','“And” connects laying aside every hindrance with running the race. The Greek expresses laying things aside as preparation for the main exhortation to run.']]
+    ]
+  };
+
+  var kjvAdjudicatedGroups={
+    '1-corinthians:6:5':[
+      'I speak to your shame. Is it so, that there is not a wise man among you? no, not one that shall be able to judge between his brethren?',
+      'προς εντροπην υμιν λεγω ουτως ουκ εστιν εν υμιν σοφος ουδε εις ος δυνησεται διακριναι ανα μεσον του αδελφου αυτου',
+      [[38,46,6,'V-PAI-3S','“There is” asks whether a wise person is present among them. The same Greek verb underlies both turns of the KJV question.','existential clause',true,[23,28]]]
+    ],
+    'john:15:4':[
+      'Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me.',
+      'μεινατε εν εμοι καγω εν υμιν καθως το κλημα ου δυναται καρπον φερειν αφ εαυτου εαν μη μεινη εν τη αμπελω ουτως ουδε υμεις εαν μη εν εμοι μεινητε',
+      [[99,106,[21,22],['ADV','CONJ-N'],'“No more” here means “neither can you.” The Greek comparison applies the branch’s inability to bear fruit on its own to the disciples.','negative comparison',true]]
+    ],
+    'matthew:11:20':[
+      "Then began he to upbraid the cities wherein most of his mighty works were done, because they repented not:",
+      "τοτε ηρξατο ονειδιζειν τας πολεις εν αις εγενοντο αι πλεισται δυναμεις αυτου οτι ου μετενοησαν",
+      [[44,48,9,"A-NPF-S","The greatest number of Jesus’s miracles compared with the other cities in which he worked.","superlative"]]
+    ],
+    'matthew:12:41':[
+      "The men of Nineveh shall rise in judgment with this generation, and shall condemn it: because they repented at the preaching of Jonas; and, behold, a greater than Jonas [is] here.",
+      "ανδρες νινευιται αναστησονται εν τη κρισει μετα της γενεας ταυτης και κατακρινουσιν αυτην οτι μετενοησαν εις το κηρυγμα ιωνα και ιδου πλειον ιωνα ωδε",
+      [[150,157,21,"A-NSN-C","Someone greater than Jonah. Jesus makes the comparison after referring to Nineveh’s response to Jonah.","comparative"]]
+    ],
+    'matthew:12:42':[
+      "The queen of the south shall rise up in the judgment with this generation, and shall condemn it: for she came from the uttermost parts of the earth to hear the wisdom of Solomon; and, behold, a greater than Solomon [is] here.",
+      "βασιλισσα νοτου εγερθησεται εν τη κρισει μετα της γενεας ταυτης και κατακρινει αυτην οτι ηλθεν εκ των περατων της γης ακουσαι την σοφιαν σολομωνος και ιδου πλειον σολομωνος ωδε",
+      [[194,201,26,"A-NSN-C","Someone greater than Solomon. Jesus makes the comparison after recalling the queen who came to hear Solomon’s wisdom.","comparative"]]
+    ],
+    'luke:7:42':[
+      "And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him most?",
+      "μη εχοντων δε αυτων αποδουναι αμφοτεροις εχαρισατο τις ουν αυτων ειπε πλειον αυτον αγαπησει",
+      [[111,115,11,"A-ASN-C","To a greater degree. Jesus asks which debtor will love the creditor more after both debts are cancelled.","comparative"]]
+    ],
+    'luke:7:43':[
+      "Simon answered and said, I suppose that [he], to whom he forgave most. And he said unto him, Thou hast rightly judged.",
+      "αποκριθεις δε ο σιμων ειπεν υπολαμβανω οτι ω το πλειον εχαρισατο ο δε ειπεν αυτω ορθως εκρινας",
+      [[65,69,9,"A-ASN-C","A greater amount. Simon identifies the debtor whose larger debt was forgiven.","comparative"]]
+    ],
+    'luke:11:31':[
+      "The queen of the south shall rise up in the judgment with the men of this generation, and condemn them: for she came from the utmost parts of the earth to hear the wisdom of Solomon; and, behold, a greater than Solomon [is] here.",
+      "βασιλισσα νοτου εγερθησεται εν τη κρισει μετα των ανδρων της γενεας ταυτης και κατακρινει αυτους οτι ηλθεν εκ των περατων της γης ακουσαι την σοφιαν σολομωνος και ιδου πλειον σολομωνος ωδε",
+      [[198,205,28,"A-NSN-C","Someone greater than Solomon, whose wisdom moved the queen of the south to undertake her journey.","comparative"]]
+    ],
+    'luke:11:32':[
+      "The men of Nineve shall rise up in the judgment with this generation, and shall condemn it: for they repented at the preaching of Jonas; and, behold, a greater than Jonas [is] here.",
+      "ανδρες νινευι αναστησονται εν τη κρισει μετα της γενεας ταυτης και κατακρινουσιν αυτην οτι μετενοησαν εις το κηρυγμα ιωνα και ιδου πλειον ιωνα ωδε",
+      [[152,159,21,"A-NSN-C","Someone greater than Jonah, at whose preaching the people of Nineveh repented.","comparative"]]
+    ],
+    'john:11:54':[
+      "Jesus therefore walked no more openly among the Jews; but went thence unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples.",
+      "ιησους ουν ουκετι παρρησια περιεπατει εν τοις ιουδαιοις αλλα απηλθεν εκειθεν εις την χωραν εγγυς της ερημου εις εφραιμ λεγομενην πολιν κακει διετριβεν μετα των μαθητων αυτου",
+      [[23,30,2,"ADV-N","No longer. Jesus stopped moving openly among the Judeans and withdrew with his disciples.","negative adverb"]]
+    ],
+    'john:16:21':[
+      "A woman when she is in travail hath sorrow, because her hour is come: but as soon as she is delivered of the child, she remembereth no more the anguish, for joy that a man is born into the world.",
+      "η γυνη οταν τικτη λυπην εχει οτι ηλθεν η ωρα αυτης οταν δε γεννηση το παιδιον ουκετι μνημονευει της θλιψεως δια την χαραν οτι εγεννηθη ανθρωπος εις τον κοσμον",
+      [[132,139,16,"ADV-N","No longer. The woman’s joy after the birth takes the place of her attention to the pain of labour.","negative adverb"]]
+    ],
+    'john:16:25':[
+      "These things have I spoken unto you in proverbs: but the time cometh, when I shall no more speak unto you in proverbs, but I shall shew you plainly of the Father.",
+      "ταυτα εν παροιμιαις λελαληκα υμιν αλλ ερχεται ωρα οτε ουκετι εν παροιμιαις λαλησω υμιν αλλα παρρησια περι του πατρος αναγγελω υμιν",
+      [[83,90,9,"ADV-N","No longer. Jesus speaks of a time when he will speak plainly about the Father.","negative adverb"]]
+    ],
+    'john:17:11':[
+      "And now I am no more in the world, but these are in the world, and I come to thee. Holy Father, keep through thine own name those whom thou hast given me, that they may be one, as we [are].",
+      "και ουκετι ειμι εν τω κοσμω και ουτοι εν τω κοσμω εισιν και εγω προς σε ερχομαι πατερ αγιε τηρησον αυτους εν τω ονοματι σου ω δεδωκας μοι ινα ωσιν εν καθως ημεις",
+      [[13,20,1,"ADV-N","No longer. Jesus speaks of his departure to the Father while the disciples remain in the world.","negative adverb"]]
+    ],
+    'matthew:6:25':[
+      "Therefore I say unto you, Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on. Is not the life more than meat, and the body than raiment?",
+      "δια τουτο λεγω υμιν μη μεριμνατε τη ψυχη υμων τι φαγητε και τι πιητε μηδε τω σωματι υμων τι ενδυσησθε ουχι η ψυχη πλειον εστιν της τροφης και το σωμα του ενδυματος",
+      [[161,165,23,"A-NSN-C","Greater in value or importance. Jesus puts life above food in the comparison."]]
+    ],
+    'matthew:20:10':[
+      "But when the first came, they supposed that they should have received more; and they likewise received every man a penny.",
+      "ελθοντες δε οι πρωτοι ενομισαν οτι πλειονα ληψονται και ελαβον και αυτοι ανα δηναριον",
+      [[70,74,6,"A-APN-C","A larger amount of pay than the workers hired last had received."]]
+    ],
+    'matthew:21:36':[
+      "Again, he sent other servants more than the first: and they did unto them likewise.",
+      "παλιν απεστειλεν αλλους δουλους πλειονας των πρωτων και εποιησαν αυτοις ωσαυτως",
+      [[30,34,4,"A-APM-C","A larger number of servants than the owner sent the first time."]]
+    ],
+    'matthew:26:53':[
+      "Thinkest thou that I cannot now pray to my Father, and he shall presently give me more than twelve legions of angels?",
+      "η δοκεις οτι ου δυναμαι αρτι παρακαλεσαι τον πατερα μου και παραστησει μοι πλειους η δωδεκα λεγεωνας αγγελων",
+      [[82,86,13,"A-APF-C","A number exceeding twelve legions of angels."]]
+    ],
+    'mark:12:33':[
+      "And to love him with all the heart, and with all the understanding, and with all the soul, and with all the strength, and to love [his] neighbour as himself, is more than all whole burnt offerings and sacrifices.",
+      "και το αγαπαν αυτον εξ ολης της καρδιας και εξ ολης της συνεσεως και εξ ολης της ψυχης και εξ ολης της ισχυος και το αγαπαν τον πλησιον ως εαυτον πλειον εστιν παντων των ολοκαυτωματων και θυσιων",
+      [[161,165,30,"A-NSN-C","Greater in value than the burnt offerings and sacrifices in the comparison."],[201,211,36,"N-GPF","Offerings made to God. Here the speaker compares sacrifices and whole burnt offerings with loving God and one’s neighbour.","plural noun"]]
+    ],
+    'mark:12:43':[
+      "And he called [unto him] his disciples, and saith unto them, Verily I say unto you, That this poor widow hath cast more in, than all they which have cast into the treasury:",
+      "και προσκαλεσαμενος τους μαθητας αυτου λεγει αυτοις αμην λεγω υμιν οτι η χηρα αυτη η πτωχη πλειον παντων βεβληκεν των βαλλοντων εις το γαζοφυλακιον",
+      [[115,119,16,"A-ASN-C","A greater contribution in Jesus’s comparison. The next verse explains that the widow gave all she had to live on."]]
+    ],
+    'luke:3:13':[
+      "And he said unto them, Exact no more than that which is appointed you.",
+      "ο δε ειπεν προς αυτους μηδεν πλεον παρα το διατεταγμενον υμιν πρασσετε",
+      [[32,36,6,"A-ASN-C","An amount beyond what the tax collectors were directed to collect."]]
+    ],
+    'luke:9:13':[
+      "But he said unto them, Give ye them to eat. And they said, We have no more but five loaves and two fishes; except we should go and buy meat for all this people.",
+      "ειπεν δε προς αυτους δοτε αυτοις υμεις φαγειν οι δε ειπον ουκ εισιν ημιν πλειον η πεντε αρτοι και ιχθυες δυο ει μητι πορευθεντες ημεις αγορασωμεν εις παντα τον λαον τουτον βρωματα",
+      [[70,74,14,"A-NSN-C","A greater supply of food than the five loaves and two fish the disciples had."]]
+    ],
+    'luke:12:23':[
+      "The life is more than meat, and the body [is more] than raiment.",
+      "η ψυχη πλειον εστιν της τροφης και το σωμα του ενδυματος",
+      [[12,16,2,"A-NSN-C","Greater in value or importance. Jesus compares life with the food that sustains it."]]
+    ],
+    'luke:21:3':[
+      "And he said, Of a truth I say unto you, that this poor widow hath cast in more than they all:",
+      "και ειπεν αληθως λεγω υμιν οτι η χηρα η πτωχη αυτη πλειον παντων εβαλεν",
+      [[74,78,11,"A-ASN-C","A greater contribution in Jesus’s comparison. The following verse explains that the widow gave out of her poverty."]]
+    ],
+    'john:4:1':[
+      "When therefore the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John,",
+      "ως ουν εγνω ο κυριος οτι ηκουσαν οι φαρισαιοι οτι ιησους πλειονας μαθητας ποιει και βαπτιζει η ιωαννης",
+      [[86,90,11,"A-APM-C","A larger number of disciples than John had made and baptized."]]
+    ],
+    'john:4:41':[
+      "And many more believed because of his own word;",
+      "και πολλω πλειους επιστευσαν δια τον λογον αυτου",
+      [[9,13,2,"A-NPM-C","Additional people who came to believe because they heard Jesus himself."]]
+    ],
+    'john:7:31':[
+      "And many of the people believed on him, and said, When Christ cometh, will he do more miracles than these which this [man] hath done?",
+      "πολλοι δε εκ του οχλου επιστευσαν εις αυτον και ελεγον οτι ο χριστος οταν ελθη μητι πλειονα σημεια τουτων ποιησει ων ουτος εποιησεν",
+      [[81,85,16,"A-APN-C","A greater number of signs than the signs Jesus had already done."]]
+    ],
+    'john:15:2':[
+      "Every branch in me that beareth not fruit he taketh away: and every [branch] that beareth fruit, he purgeth it, that it may bring forth more fruit.",
+      "παν κλημα εν εμοι μη φερον καρπον αιρει αυτο και παν το καρπον φερον καθαιρει αυτο ινα πλειονα καρπον φερη",
+      [[136,140,17,"A-ASM-C","A greater yield of fruit from the branch after it is pruned."]]
+    ],
+    'john:21:15':[
+      "So when they had dined, Jesus saith to Simon Peter, Simon, [son] of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs.",
+      "οτε ουν ηριστησαν λεγει τω σιμωνι πετρω ο ιησους σιμων ιωνα αγαπας με πλειον τουτων λεγει αυτω ναι κυριε συ οιδας οτι φιλω σε λεγει αυτω βοσκε τα αρνια μου",
+      [[90,94,13,"A-ASN-C","To a greater degree. Jesus asks Peter about the extent of his love in this comparison."]]
+    ],
+  };
+  var kjvAdjudicationSource={title:'KJV and independently reviewed Greek correspondence',
+    reference:'/docs/shell-99-kjv-adjudication.md',revision:'Shell 99 KJV adjudication',reviewedBy:'GOD4.us Greek textual and syntactic review'};
+  var kjvHebrewReviewSource={title:'KJV with ASV and STEP positioned Hebrew or Aramaic correspondence',
+    reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 99 scoped KJV review',reviewedBy:'GOD4.us exact scopes and witness validation'};
+
+  function adjudicationEntry(study,records,notes){
+    if(study.translationId!=='kjv') return null;
+    var entry=notes[study.bookId+':'+study.chapter+':'+study.verse];
+    if(!entry||study.verseText!==entry[0]) return null;
+    var witness=entry[1].split(' ');
+    var local=records.filter(function(record){return !record.sameVerseAlternate&&!record.adjacentReference;});
+    if(local.length!==witness.length||!local.every(function(record,index){
+      return record.status==='authoritative'&&record.language==='greek'&&record.bookId===study.bookId&&
+        record.chapter===study.chapter&&record.verse===study.verse&&record.tokenIndex===index&&
+        records[index]===record&&(record.panelTokenIndex??record.tokenIndex)===index&&record.surface===witness[index];
+    })) return null;
+    return entry[2];
+  }
+
+  function refineKjv(study,records,alignment){
+    if(alignment?.status!=='available') return null;
+    var rows=adjudicationEntry(study,records,kjvAdjudicatedGroups);
+    if(!rows) return null;
+    var additions=[];
+    for(var [start,end,position,morphology,definition,partOfSpeech='comparative',grammatical=false,priorSpan] of rows){
+      var span={start,end};
+      var original=Array.isArray(position)?position:[position];
+      var morphologies=Array.isArray(morphology)?morphology:[morphology];
+      if(matchingGroups(alignment,span).length||!original.every(function(tokenIndex,index){
+        if(records[tokenIndex]?.morphology!==morphologies[index]) return false;
+        var owners=matchingGroups(alignment,{tokenIndex:tokenIndex});
+        if(!priorSpan) return !owners.length;
+        var previous=owners[0]?.english[0];
+        return owners.length===1&&owners[0].original.length===1&&owners[0].english.length===1&&
+          previous.start===priorSpan[0]&&previous.end===priorSpan[1];
+      })) continue;
+      additions.push({english:[span],original:original,source:kjvAdjudicationSource,grammatical:grammatical,
+        adjudicated:{partOfSpeech:partOfSpeech,definition:definition,
+          source:grammatical?'Scripture grammar · Greek':'Scripture context · Greek '+partOfSpeech}});
+    }
+    return additions.length?Object.assign({},alignment,{groups:alignment.groups.concat(additions)}):null;
+  }
+
+  function contextualImplicit(study,records,alignment){
+    if(study.translationId!=='kjv'||!study.alignmentTextVerified||alignment?.status!=='available') return null;
+    var notes=alignment.reviewNotes?.concat(adjudicationEntry(study,records,kjvImplicitNotes)||[])||adjudicationEntry(study,records,kjvImplicitNotes);
+    if(!notes) return null;
+    var selected={start:study.englishStart,end:study.englishEnd};
+    var note=notes.find(function(row){return row[0]===selected.start&&row[1]===selected.end;});
+    if(!note||study.verseText.slice(selected.start,selected.end)!==study.displayWord||matchingGroups(alignment,selected).length) return null;
+    return {partOfSpeech:note[2],definition:note[3],source:'Scripture context · KJV implicit rendering'};
+  }
+
   function contextualGrammar(study,records,alignment){
     if(study.translationId!=='kjv'||!Number.isInteger(study.englishStart)||
       study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord)return null;
     var selected={start:study.englishStart,end:study.englishEnd};
+    var reviewed=adjudicatedMeaning(alignment,selected,true);
+    if(reviewed) return reviewed;
     var word=study.displayWord.toLowerCase();
     if(!/^(?:let|him|ye|thou|thee|the|to|unto|i|we|me|us|o)$/.test(word))return null;
     var matches=matchingGroups(alignment,selected);
@@ -2232,8 +2922,20 @@
     return definition?{partOfSpeech,definition,source:'Scripture grammar · '+label}:null;
   }
 
+  function adjudicatedMeaning(alignment,selection,grammatical){
+    return matchingGroups(alignment,selection).find(function(group){
+      return group.adjudicated&&Boolean(group.grammatical)===grammatical&&group.english.some(function(span){
+        return span.start<=selection.start&&span.end>=selection.end;
+      });
+    })?.adjudicated;
+  }
+
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
+    if(study.translationId==='kjv'&&study.verseText.slice(study.englishStart,study.englishEnd)===study.displayWord){
+      var reviewed=adjudicatedMeaning(alignment,{start:study.englishStart,end:study.englishEnd},false);
+      if(reviewed) return reviewed;
+    }
     var term = study.displayWord;
     var text = study.verseText;
     var sense;
@@ -2373,5 +3075,5 @@
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
   return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
-    lookupKjvScopeExpansion:lookupKjvScopeExpansion, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, lookup:createProvider(reviewedCatalog).lookup};
+    lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, lookup:createProvider(reviewedCatalog).lookup};
 }));

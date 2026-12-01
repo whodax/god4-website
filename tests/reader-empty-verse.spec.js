@@ -13,7 +13,9 @@ async function open(page,id,book='romans',chapter=16){
     document.getElementById('chapterSelect').value=String(chapter); loadPassage();
   },{id,book,chapter});
 }
-test.beforeEach(async ({page}) => {
+test.beforeEach(async ({page,context}) => {
+  await context.route('https://fonts.googleapis.com/css2?**',route => route.fulfill({contentType:'text/css',body:''}));
+  await context.route('**/favicon.ico',route => route.fulfill({status:204}));
   page.runtimeErrors=[];
   page.on('pageerror',error => page.runtimeErrors.push(error.message));
   page.on('console',message => {if(message.type()==='error') page.runtimeErrors.push(message.text());});
@@ -137,7 +139,7 @@ test('retained WEB renders without empty placeholders using cached Reader 26 off
   await page.evaluate(() => initializeBibleExperience());
   expect(await page.evaluate(() => BibleTranslationLoader.retain('web'))).toMatchObject({ok:true,state:'current'});
   const reader=await page.evaluate(async () => {
-  const shell=await caches.open('god4-shell-compact-reader-98');
+  const shell=await caches.open('god4-shell-compact-reader-99');
     return (await shell.match('/js/bible/reader.js')).text();
   });
   expect(reader).toContain('function isRenderableVerseText(text)');

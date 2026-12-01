@@ -4,6 +4,7 @@ const {test,expect}=require('@playwright/test');
 
 test.use({viewport:{width:320,height:844},hasTouch:true,serviceWorkers:'allow'});
 const path='/data/word-study/alignment/kjv-advancement/';
+const routeIndex='/data/word-study/alignment/kjv-catalog-route/index.json';
 
 test('Shell 90 alternate clause is lazy, bidirectional and available after an offline reload',async({page,context})=>{
   const requests=[];
@@ -23,7 +24,7 @@ test('Shell 90 alternate clause is lazy, bidirectional and available after an of
   expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
   await expect(page.locator('#readerTranslation')).toHaveValue('kjv');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
-  expect(requests.filter(url=>url.startsWith(path))).toEqual([]);
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(path))).toEqual([]);
   const word=page.locator('#readerContent [data-verse-number="23"] [data-word-study-term="acknowledgeth"]');
   const aligned=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
   await word.press('Enter');
@@ -33,7 +34,7 @@ test('Shell 90 alternate clause is lazy, bidirectional and available after an of
   await aligned.last().click();
   await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['he that','acknowledgeth']);
   await expect(page.locator('#readerContent [data-verse-number="23"] [data-aligned="true"]')).toHaveText(['he','that','acknowledgeth']);
-  expect(requests.filter(url=>url.startsWith(path))).toEqual([path+'index.json',path+'1-john/2.json']);
+  expect(requests.filter(url=>url===routeIndex||url.startsWith(path))).toEqual([routeIndex,path+'1-john/2.json']);
   const cached=await page.evaluate(async()=> (await (await caches.open('god4-word-study-data-v1')).keys()).map(request=>new URL(request.url).pathname));
   expect(cached).toContain(path+'1-john/2.json');
   await page.keyboard.press('Escape');

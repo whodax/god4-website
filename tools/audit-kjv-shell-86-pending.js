@@ -14,7 +14,7 @@ const root=path.resolve(__dirname,'../data/word-study/alignment');
 const read=(folder,file)=>JSON.parse(fs.readFileSync(path.join(root,folder,file),'utf8'));
 const count=(map,key)=>map[key]=(map[key]||0)+1;
 
-async function audit(osis,scrivener,notice,onIncomplete){
+async function audit(osis,scrivener,notice,onIncomplete,{cohort}={}){
   const input=sourceFiles(osis,scrivener,notice);
   const bible=loadBibleLibrary('kjv.js','kjvLibrary'), engine=runtime(), original=provider();
   const names=['kjv-tr','editions','corpus','kjv-scrivener','extensions','continuations'];
@@ -42,6 +42,7 @@ async function audit(osis,scrivener,notice,onIncomplete){
   const nextCorpusEvidence=fs.existsSync(path.join(root,'kjv-scope-expansion','index.json'));
   if(nextCorpusEvidence) names.push('kjv-scope-expansion');
   const indexes=Object.fromEntries(names.map(folder=>[folder,read(folder,'index.json')]));
+  const coordinateKey=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
   const report={missing:[],partial:[],full:0,reasons:{},boundaryLeads:[]};
   for(const [i,bookId] of canon.order('kjv').entries()){
     if(i<39) continue;
@@ -53,6 +54,7 @@ async function audit(osis,scrivener,notice,onIncomplete){
       for(const [j,verseText] of verses.entries()){
         if(!verseText?.trim()) continue;
         const verse=j+1, context={translationId:'kjv',bookId,chapter,verse,verseText};
+        if(cohort&&!cohort.has(coordinateKey(context))) continue;
         const coordinate=chapter+':'+verse, ref=[osisCodes[i],chapter,verse].join('.');
         const available=folder=>{
           const index=indexes[folder];
@@ -83,7 +85,8 @@ async function audit(osis,scrivener,notice,onIncomplete){
           !groups.some(group=>group.english.some(span=>span.start<=word.start&&span.end>=word.end)));
         if(!unaligned.length){report.full++;continue;}
         const body=input.rows.get(ref), parsed=body&&readTaggedVerse(ignoreTransparentMarkup(body));
-        if(onIncomplete) onIncomplete({context,records,result,unaligned,parsed,ref,alternate:input.alternate.get(ref)});
+        if(onIncomplete) await onIncomplete({context,records,result,unaligned,parsed,ref,alternate:input.alternate.get(ref),
+          nextAlternate:input.alternate.get([osisCodes[i],chapter,verse+1].join('.'))});
         if(!groups.length){
           const fallback=alternateRecords(input.alternate.get(ref),context);
           const tryNative=fallback||records, trial=taggedGreek(verseText,parsed,tryNative);
@@ -115,7 +118,7 @@ async function audit(osis,scrivener,notice,onIncomplete){
       }
     }
   }
-  if(completion){
+  if(completion&&!cohort){
     const accepted=nextCorpusEvidence?require('../docs/shell-97-kjv-pending.json'):corpusEvidence?require('../docs/shell-96-kjv-pending.json'):residualEvidence?require('../docs/shell-95-kjv-pending.json'):phraseEvidence?require('../docs/shell-94-kjv-pending.json'):morphological?require('../docs/shell-93-kjv-pending.json'):anchored?require('../docs/shell-92-kjv-pending.json'):corpusCompletion?require('../docs/shell-91-kjv-pending.json'):convergence?require('../docs/shell-90-kjv-pending.json'):advancement?require('../docs/shell-89-kjv-pending.json'):expansion?require('../docs/shell-88-kjv-pending.json'):require('../docs/shell-87-kjv-pending.json');
     const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
     const partial=new Set(report.partial.map(key)),missing=new Set(report.missing.map(key));
