@@ -170,15 +170,38 @@ function compileHebrew(context,records,base,eligible,candidates){
       accepted.some(group=>group.original.includes(position)||group.english.some(other=>overlaps([start,end],other)))||
       groups.some(([[span],original])=>original.includes(position)||overlaps(span,{start,end})))
       throw Error('OT scope conflicts with verified publication at '+key(context)+' '+start);
-    groups.push([[[start,end]],[position]]);
+    groups.push([[[start,end]],[position],...(candidate.method?[candidate.sources.includes('ult')?'ot-scope-ult':'ot-scope']:[])]);
   }
   return {groups,notes:[]};
 }
 
-async function build(greek,hebrew){
+function verifyPhraseEvaluation(rows){
+  const {positives,negatives}=require('../docs/shell-100-kjv-ot-evaluation.json');
+  const byVerse=Map.groupBy(rows,key);
+  for(const [bookId,chapter,verse,english,position,morphology] of positives){
+    const address=key({bookId,chapter,verse});
+    if(!byVerse.get(address)?.some(row=>row.english===english&&row.position===position&&row.morphology===morphology))
+      throw Error('Reviewed OT scope missing at '+address+' '+english);
+  }
+  for(const [bookId,chapter,verse,english] of negatives){
+    const address=key({bookId,chapter,verse});
+    if(byVerse.get(address)?.some(row=>tokens(row.english).some(word=>word.displayWord===english)))
+      throw Error('Excluded OT scope returned at '+address+' '+english);
+  }
+  return {positive:positives.length,negative:negatives.length};
+}
+
+async function build(greek,hebrew,correspondence){
   const evidence=new Map(greek.rows.map(row=>[row.key,row]));
   const evaluated=new Map(Object.entries(hebrew.summary));
-  const byVerse=Map.groupBy(hebrew.candidates.filter(row=>row.exactScope||row.bereanScope||row.bracketed&&(row.ordered||row.localFrame)),key);
+  const older=hebrew.candidates.filter(row=>row.exactScope||row.bereanScope||row.bracketed&&(row.ordered||row.localFrame));
+  const added=correspondence?.candidates||[];
+  if(correspondence&&(correspondence.coordinates!==39||added.some(row=>!['whole-scope','lexical-core','resolved-multi-tag'].includes(row.method)||
+    !['hebrew','aramaic'].includes(row.language)||new Set(row.sources).size<2||
+    row.sources.some(source=>!['step','berean','asv','ult'].includes(source)))))
+    throw Error('Incomplete OT correspondence evidence');
+  const evaluation=correspondence?verifyPhraseEvaluation(added):null;
+  const byVerse=Map.groupBy([...older,...added],key);
   const requested=new Set([...Object.keys(editorial),...Object.keys(alternateEditorial),...byVerse.keys(),'acts:13:32']);
   const books=new Set(Array.from(requested,coordinate=>coordinate.split(':')[0]));
   const files=new Map(), index={kjv:{}}, rejected=[], stats={occurrences:{greek:0,hebrew:0,aramaic:0},notes:0,groups:0};
@@ -212,13 +235,13 @@ async function build(greek,hebrew){
   }});
   if(requested.size) throw Error('Unvisited review coordinates: '+[...requested].join(', '));
   files.set('index.json',index);
-  return {files,rejected,stats};
+  return {files,rejected,stats,evaluation};
 }
 
 if(require.main===module){
-  const [greek,hebrew,report,mode]=process.argv.slice(2);
-  if(!greek||!hebrew||!report||!['--write','--check'].includes(mode)) throw Error('Expected NT evidence, OT evidence, report path and --write or --check');
-  build(...[greek,hebrew].map(file=>JSON.parse(fs.readFileSync(file,'utf8')))).then(({files,rejected,stats})=>{
+  const [greek,hebrew,report,mode,correspondence]=process.argv.slice(2);
+  if(!greek||!hebrew||!report||!['--write','--check'].includes(mode)) throw Error('Expected NT evidence, OT evidence, report path, --write or --check, and optional OT phrase evidence');
+  build(...[greek,hebrew,correspondence].filter(Boolean).map(file=>JSON.parse(fs.readFileSync(file,'utf8')))).then(({files,rejected,stats,evaluation})=>{
     const checksums={};
     for(const [file,row] of files){
       const output=path.join(catalog,file), bytes=JSON.stringify(row)+'\n';
@@ -230,7 +253,7 @@ if(require.main===module){
       }
       checksums[file]=createHash('sha256').update(bytes).digest('hex');
     }
-    fs.writeFileSync(report,JSON.stringify({stats,rejected,checksums})+'\n');
+    fs.writeFileSync(report,JSON.stringify({stats,rejected,checksums,...(evaluation?{evaluation}:{})})+'\n');
     console.log(JSON.stringify({stats,rejected:rejected.length,files:files.size}));
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }

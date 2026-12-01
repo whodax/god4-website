@@ -4,11 +4,11 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {execFileSync}=require('node:child_process');
 const {createHash}=require('node:crypto');
-const publication=require('../docs/shell-99-kjv-review-publication.json');
+const shell99Publication=require('../docs/shell-99-kjv-review-publication.json');
 
 const root=path.resolve(__dirname,'..');
 const catalog='data/word-study/alignment/kjv-reviewed/';
-const deployedFiles=[
+const deployedFiles=publication=>[
   'index.html','sw.js','js/word-study/loader.js','js/word-study/controller.js','js/word-study/alignment.js',
   'js/word-study/original-language-provider.js','data/word-study/alignment/kjv-catalog-route/index.json',
   catalog+'NOTICE.md',
@@ -17,7 +17,8 @@ const deployedFiles=[
 const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
 const gitHash=bytes=>createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
 
-async function verify(preview,commit){
+async function verify(preview,commit,publication=shell99Publication){
+  const files=deployedFiles(publication);
   if(!/^https:\/\/[a-f\d]{8}\.god4-us\.pages\.dev$/.test(preview)||!/^[a-f\d]{40}$/.test(commit))
     throw Error('Expected an immutable development preview and full Git commit');
   const tree=execFileSync('git',['ls-tree','-r','-z',commit],{cwd:root,encoding:'utf8',maxBuffer:12*1024*1024});
@@ -25,12 +26,12 @@ async function verify(preview,commit){
     const [,oid,file]=/^[0-7]+ blob ([a-f\d]{40})\t(.+)$/.exec(row)||[];
     return file?[[file,oid]]:[];
   }));
-  for(const file of deployedFiles)if(!expected.has(file))throw Error('Runtime commit is missing '+file);
+  for(const file of files)if(!expected.has(file))throw Error('Runtime commit is missing '+file);
   const results=[];
   let next=0;
   async function compare(){
-    while(next<deployedFiles.length){
-      const file=deployedFiles[next++];
+    while(next<files.length){
+      const file=files[next++];
       const homepage=file==='index.html';
       const url=preview+'/'+(homepage?'':file);
       let response, failure;
@@ -50,13 +51,13 @@ async function verify(preview,commit){
   }
   await Promise.all(Array.from({length:8},compare));
   results.sort((a,b)=>a.file.localeCompare(b.file));
-  return {preview,commit,checked:deployedFiles.length,matched:results.length,files:results};
+  return {preview,commit,checked:files.length,matched:results.length,files:results};
 }
 
 if(require.main===module){
-  const [preview,commit,output]=process.argv.slice(2);
+  const [preview,commit,output,publication]=process.argv.slice(2);
   if(!output)throw Error('Expected a report filename');
-  verify(preview,commit).then(report=>{
+  verify(preview,commit,publication&&JSON.parse(fs.readFileSync(publication,'utf8'))).then(report=>{
     fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');
     console.log(JSON.stringify({preview,commit,checked:report.checked,matched:report.matched}));
   }).catch(error=>{console.error(error.message);process.exitCode=1;});

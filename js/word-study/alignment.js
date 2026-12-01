@@ -837,7 +837,7 @@
           var owners=matching({tokenIndex:tokenIndex}).flatMap(owner=>owner.english.map(span=>[span.start,span.end]));
           return JSON.stringify(owners)===JSON.stringify(expected);
         })) return null;
-        group.source=source;
+        group.source=part==='ot-scope'||part==='ot-scope-ult'?kjvHebrewPhraseSource:source;
         if(grammar) group.grammatical=true;
         if(part&&definition) group.adjudicated={partOfSpeech:part,definition:definition,source:grammar?'Scripture grammar · Greek':'Scripture context · '+part};
         groups.push(group);
@@ -2474,7 +2474,139 @@
     ]
   };
 
-  for(var category of [kjvAdditionalDefinitionFrames,kjvContextualConstructions]){
+  var kjvPassageActions={
+    set:[
+      [/^\|\s+(?:his|her|their|my|thy|your) face (?:toward|towards|to|against)\b/i,'H7760','hv','sum','Directed attention or intention toward the place or goal named next. Setting the face describes taking that direction.','verb'],
+      [/^\|\s+up (?:a|an|the) (?:pillar|altar|image|standard)\b/i,'H6965','hv','qum','Raised or erected the object named. It was placed upright for the purpose given in the passage.','verb',null,/^(?:genesis|exodus|numbers|deuteronomy|joshua|[12]-samuel|[12]-kings|daniel|jeremiah)$/],
+      [/^\|\s+on the throne\b/i,'H3427','hv','yashab','Sat in the ruler’s seat. The wording places the person on the throne.','verb']
+    ],
+    saw:[
+      [/^\|\s+(?:him|her|them|me|us|thee) (?:coming|standing|sitting|walking|afar off)\b/i,'H7200','hv','raah','Caught sight of the person or people. The following words describe their position or what they were doing.','verb'],
+      [/^\|\s+(?:him|her|them|me|us|thee) (?:coming|standing|sitting|walking|afar off)\b/i,'G1492','gv','eido','Saw the person or people. The passage specifies where they were or what they were doing.','verb'],
+      [/^God \|\s+that it was good\b/,'H7200','hv','raah','Observed and judged what had been made to be good. God is evaluating the result in the creation account.','verb',null,/^genesis$/]
+    ],
+    rise:[
+      [/^\|\s+(?:up )?from the dead\b/i,'G450','gv','anistemi','Return to life after death. The wording describes resurrection.','verb'],
+      [/^\|\s+(?:up )?from the dead\b/i,'G1453','gv','egeiro','Be restored to life after death. The wording describes resurrection.','verb'],
+      [/^\|\s+(?:up )?early in the morning\b/i,'H7925','hv','shakam','Get up early to begin the action that follows. The expression fixes the time at the start of the day.','verb']
+    ],
+    rose:[
+      [/^\|\s+(?:up )?early in the morning\b/i,'H7925','hv','shakam','Got up early to begin the action that follows. The expression fixes the time at the start of the day.','verb'],
+      [/^\|\s+(?:up )?from the dead\b/i,'G450','gv','anistemi','Returned to life after death. The wording describes resurrection.','verb']
+    ],
+    bring:[
+      [/^\|\s+forth (?:a |an |the )?(?:son|daughter|child|children)\b/i,'H3205','hv','yalad','Give birth to the child named or described. Bringing forth refers to childbirth.','verb'],
+      [/^\|\s+forth (?:a |an |the )?(?:son|daughter|child|children)\b/i,'G5088','gv','tikto','Give birth to the child named or described. Bringing forth refers to childbirth.','verb']
+    ],
+    brought:[
+      [/^\|\s+forth (?:a |an |the )?(?:son|daughter|child|children)\b/i,'H3205','hv','yalad','Gave birth to the child named or described. Bringing forth refers to childbirth.','verb'],
+      [/^\|\s+forth (?:a |an |the )?(?:son|daughter|child|children)\b/i,'G5088','gv','tikto','Gave birth to the child named or described. Bringing forth refers to childbirth.','verb'],
+      [/^\|\s+(?:them|you|thee|us) (?:up )?out of (?:the land of )?Egypt\b/i,'H3318','hv','yatsa','Led the people out of Egypt. The Hebrew verb presents their departure as something the named agent brought about.','verb']
+    ],
+    bear:[
+      [/^\|\s+(?:much |good |more )?fruit\b/i,'G5342','gv','phero','Produce fruit. In the vine and branch teaching this pictures what grows from remaining in Christ.','verb',null,/^john$/],
+      [/^\|\s+(?:their|his|your|thy|our) iniquit(?:y|ies)\b/i,'H5375','hv','nasa','Carry the guilt or consequences of the wrongdoing described.','verb'],
+      [/^\|\s+record\b/i,'G3140','gv','martyreo','Give testimony to what is stated in the passage. Bearing record means testifying.','verb']
+    ],
+    hold:[
+      [/^\|\s+fast\b/i,'G2722','gv','katecho','Keep hold of what the passage says to retain. The expression describes continuing to hold it firmly.','verb',/\b(?:faith|word|tradition\w*|confession|profession|good|confidence|hope)\b/i],
+      [/^\|\s+fast\b/i,'H2388','hv','chazaq','Hold firmly to the instruction or commitment described. The expression pictures keeping a firm grip on it.','verb',/\b(?:instruction|law|covenant)\b/i]
+    ],
+    visited:[
+      [/^\|\s+his people\b/i,'H6485','hv','paqad','Turned attention to his people and acted on their behalf. The surrounding event explains what that care meant.','verb',/\b(?:bread|affliction|deliver\w*|remember\w*)\b/i],
+      [/^\|\s+his people\b/i,'G1980','gv','episkeptomai','Came to the aid of his people. The passage speaks of God taking notice and acting for them.','verb',null,/^luke$/]
+    ],
+    visit:[
+      [/^\|\s+(?:the |their |your )?iniquit(?:y|ies)\b/i,'H6485','hv','paqad','Call the wrongdoing to account. The expression concerns bringing consequences for the iniquity named.','verb',/\b(?:upon|punish\w*|fathers|children)\b/i]
+    ],
+    put:[
+      [/^\|\s+(?:him|her|them|me|us|you|thee) to death\b/i,'H4191','hv','muth','Cause the person or people named to die. The expression describes a killing or a sentence of death.','verb'],
+      [/^\|\s+(?:him|her|them|me|us|you|thee) to death\b/i,'G2289','gv','thanatoo','Kill or execute the person named. Putting to death describes causing that person’s death.','verb'],
+      [/^\|\s+(?:away|off) (?:the |his |her |their |your |thy )?(?:evil|anger|wrath|malice|sin)\b/i,'G659','gv','apotithemi','Discard or leave behind the conduct named. The expression pictures setting it aside.','verb']
+    ],
+    opened:[
+      [/^\|\s+(?:his|her|their|my|thy|your|the) eyes\b/i,'H6491','hv','paqach','Enabled the people named to see or perceive what was before them. Opening the eyes describes gaining that sight or awareness.','verb'],
+      [/^\|\s+(?:his|her|their|my|thy|your|the) eyes\b/i,'G455','gv','anoigo','Enabled the person named to see. The wording concerns the gaining or recovery of sight.','verb',/\b(?:blind|blindness|see|sight)\b/i]
+    ],
+    sworn:[
+      [/^(?:had |hath |has )?\|\s+(?:unto|to) (?:Abraham|Isaac|Jacob|David|thy fathers|your fathers)\b/,'H7650','hv','shaba','Bound himself by an oath to the person or ancestors named. The passage recalls the promise made under that oath.','verb']
+    ],
+    host:[
+      [/^\|\s+of heaven\b/i,'H6635','hn','tsaba','The ordered company of the heavens. The surrounding words identify it with the heavenly bodies or the beings of heaven.','noun',/\b(?:sun|moon|stars|heaven|worship\w*)\b/i],
+      [/^(?:captain|captains) of (?:the |his |their )\|/i,'H6635','hn','tsaba','An organized army. The captain referred to is a commander of its forces.']
+    ],
+    camp:[
+      [/^(?:without|outside|out of) the \|/i,'H4264','hn','machaneh','The encampment where the people were living. The expression locates the action beyond its boundary.'],
+      [/^(?:without|outside|out of) the \|/i,'G3925','gn','parembole','The camp in the account of communal worship. The passage uses its boundary to locate what is carried outside.','noun',null,/^hebrews$/]
+    ],
+    charge:[
+      [/^(?:keep|kept|keeping) (?:the |his |my |thy |your |their )\|/i,'H4931','hn','mishmereth','A duty entrusted to the people named. Keeping the charge means carrying out that responsibility.']
+    ],
+    field:[
+      [/^(?:beast|beasts) of the \|/i,'H7704','hn','sadeh','Open country where the animals live. The expression refers to the animals associated with that land.'],
+      [/^(?:bought|buy|purchased) (?:a |the )\|/i,'H7704','hn','sadeh','A piece of land that can be bought and held. The passage treats the field as property.']
+    ],
+    fire:[
+      [/^\|\s+(?:from|out of) heaven\b/i,'H784','hn','esh','Fire described as coming down from heaven. The passage identifies its source as part of the event.'],
+      [/^(?:burn|burnt|burned) (?:them |it |him )?(?:with|in) \|/i,'H784','hn','esh','Flame or heat that burns what the passage names. The expression describes how it was consumed.']
+    ],
+    reign:[
+      [/^(?:began|begin) to \|/i,'H4427','hv','malak','Take up rule as king. The phrase marks the start of the ruler’s time on the throne.','verb'],
+      [/^\|\s+over (?:them|us|you|Israel|Judah)\b/i,'H4427','hv','malak','Exercise royal rule over those named. The passage identifies the people under the king’s authority.','verb']
+    ],
+    servant:[
+      [/^(?:my|his|the) \|\s+(?:Moses|Joshua|David|Job)\b/,'H5650','hn','ebed','A person identified by service to God. The name that follows identifies which person God entrusted with that work.'],
+      [/^\|\s+(?:of|to) (?:Jesus Christ|Christ Jesus)\b/,'G1401','gn','doulos','Someone bound to serve Jesus Christ. The writer uses this title to explain whom he serves.','noun',null,/^(?:romans|galatians|philippians|titus|james|2-peter|jude)$/],
+      [/^(?:a|the|his|thy) \|/i,'G1401','gn','doulos','An enslaved member of the household, subject to the master’s orders.','noun',/\b(?:centurion|lord of that servant|fellows?ervants?)\b/i,/^(?:matthew|luke)$/],
+      [/^(?:hired|a hired|his hired) \|/i,'H7916','hn','sakir','A laborer hired for wages. The phrase describes the worker’s status for the rule stated here.','noun',null,/^(?:exodus|leviticus|deuteronomy)$/]
+    ],
+    said:[
+      [/^\|\s+unto (?:him|her|thee|me) in a dream\b/i,'H559','hv','amar','Spoke in a dream. The words that follow are what the dreamer heard.','verb'],
+      [/^(?:cried|prayed) (?:unto|to) (?:the LORD|God),? and \|/,'H559','hv','amar','Spoke the words of a prayer addressed to God.','verb'],
+      [/^\|\s+unto (?:me|him|thee),? thus saith the LORD\b/i,'H559','hv','amar','Introduced a prophetic message that is presented as coming from the LORD.','verb'],
+      [/^(?:answered|answereth) (?:him|them|her),? and \|/i,'G2036','gv','epo','Replied to the person or people being addressed. The words that follow give the reply.','verb']
+    ],
+    day:[
+      [/^\|\s+of (?:the battle|battle)\b/i,'H3117','hn','yom','The time on which the battle took place or was expected to take place.'],
+      [/^\|\s+of (?:his|thy) wrath\b/i,'H3117','hn','yom','The time when the anger described comes to expression, including the judgment it brings.'],
+      [/^\|\s+of (?:his|her|their) birth\b/i,'H3117','hn','yom','The day when the person named was born.'],
+      [/^\|\s+and night\b/i,'G2250','gn','hemera','The daylight part of the daily cycle. Paired with night, the phrase spans the whole cycle.','noun',/\b(?:serv\w*|fast\w*|pray\w*|ceas\w*|labour\w*)\b/i]
+    ],
+    death:[
+      [/^\|\s+of (?:his|thy|my|their) (?:father|mother|husband|wife|son)\b/i,'H4194','hn','maveth','The end of the named relative’s life. The passage sets the events in relation to that loss.'],
+      [/^(?:the|a) sentence of \|/i,'G2288','gn','thanatos','A judgment or expectation that life would be taken. In this passage it describes the danger the speakers faced.','noun',null,/^2-corinthians$/]
+    ],
+    heart:[
+      [/^\|\s+was (?:heavy|sad|sore|troubled)\b/i,'H3820','hn','leb','The person’s inner feelings. The expression describes the distress they felt.'],
+      [/^(?:incline|inclined) (?:his|her|my|thy|your|their|our) \|\s+(?:unto|to)\b/i,'H3820','hn','leb','The center of a person’s willingness. Inclining the heart means becoming disposed to do what the passage names.'],
+      [/^\|\s+shall (?:rejoice|be glad)\b/i,'G2588','gn','kardia','The inner life or feelings of the person. The passage describes inward joy in response to what happens.']
+    ],
+    head:[
+      [/^\|\s+of (?:the house|the fathers|the tribe)\b/i,'H7218','hn','rosh','The leader or representative of the family or tribal group named next.'],
+      [/^(?:the )?\|\s+of the corner\b/i,'G2776','gn','kephale','The principal stone at the corner, used here as an image of the one who was rejected and then honored.','noun',/\bstone\b/i],
+      [/^\|\s+of (?:the body|the church)\b/i,'G2776','gn','kephale','The one who directs and unites the body. The passage applies this image to Christ and the church.','noun',null,/^(?:ephesians|colossians)$/]
+    ],
+    ways:[
+      [/^\|\s+of (?:the LORD|God)\b/,'H1870','hn','derek','The conduct or course associated with God in this passage. Walking in these ways means following his directions.','noun',/\b(?:walk\w*|keep\w*|commandment\w*|taught|teach\w*)\b/i],
+      [/^\|\s+of (?:the wicked|the ungodly|evil men)\b/i,'H1870','hn','derek','The course of life or habitual conduct of the people described.']
+    ],
+    men:[
+      [/^\|\s+of war\b/i,'H376','hn','ish','Men serving as fighters. The passage counts or describes them in their military role.'],
+      [/^\|\s+of war\b/i,'H582','hn','enosh','Men serving as fighters. The expression identifies them by their military role.'],
+      [/^\|\s+of valour\b/i,'H376','hn','ish','Men known for courage or fighting ability. The passage names them in that role.']
+    ],
+    keep:[
+      [/^\|\s+(?:all |these |his |my |thy |the )?(?:statutes|commandments|ordinances)\b/i,'H8104','hv','shamar','Observe the commands named next by carrying them out.','verb'],
+      [/^\|\s+(?:his|my|thy|the) (?:commandments|word)\b/i,'G5083','gv','tereo','Observe the teaching or commands identified here. The passage calls for people to hold to them in practice.','verb'],
+      [/^\|\s+(?:the |my |his |thy )?sabbath\b/i,'H8104','hv','shamar','Observe the Sabbath in the manner required by the surrounding command.','verb']
+    ],
+    give:[
+      [/^\|\s+thanks unto the LORD\b/,'H3034','hv','yadah','Express thanksgiving to the LORD. The psalm calls on the people to speak of what he has done.','verb',null,/^psalms$/],
+      [/^\|\s+(?:him|her|them) (?:a |an |the )?name\b/i,'H7121','hv','qara','Named the person. The passage describes the giving or calling of a name.','verb']
+    ]
+  };
+
+  for(var category of [kjvAdditionalDefinitionFrames,kjvContextualConstructions,kjvPassageActions]){
     for(var [term,additionalRules] of Object.entries(category)){
       if(Object.hasOwn(kjvDefinitionFrames,term))kjvDefinitionFrames[term].push(...additionalRules);
       else kjvDefinitionFrames[term]=additionalRules;
@@ -2819,6 +2951,8 @@
     reference:'/docs/shell-99-kjv-adjudication.md',revision:'Shell 99 KJV adjudication',reviewedBy:'GOD4.us Greek textual and syntactic review'};
   var kjvHebrewReviewSource={title:'KJV with ASV and STEP positioned Hebrew or Aramaic correspondence',
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 99 scoped KJV review',reviewedBy:'GOD4.us exact scopes and witness validation'};
+  var kjvHebrewPhraseSource={title:'KJV with independently positioned Hebrew or Aramaic evidence',
+    reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 100 KJV scope review',reviewedBy:'GOD4.us exact English and native span review'};
 
   function adjudicationEntry(study,records,notes){
     if(study.translationId!=='kjv') return null;

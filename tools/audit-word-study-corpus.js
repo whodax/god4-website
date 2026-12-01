@@ -84,8 +84,8 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,kjvBooks,inspectKjvVerse}={}){
-  const engine=runtime(), lookup=provider(), definitions=dictionary();
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,reviewCatalog,kjvBooks,inspectKjvVerse}={}){
+  const engine=runtime(null,reviewCatalog), lookup=provider(), definitions=dictionary();
   const baselineDefinitions=definitionBaseline?runtime(definitionBaseline,definitionBaselineCatalog):null;
   const baselineSources=new Map(baselineDefinitions?Object.entries(engine.sourceIdentities)
     .map(([name,source])=>[source,baselineDefinitions.sourceIdentities[name]]):[]);
@@ -115,7 +115,8 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
   const residual=includeKjvResidual&&engine.lookupKjvResidual&&fs.existsSync(repo(base+'kjv-residual/index.json'))?read(base+'kjv-residual/index.json'):null;
   const scopes=includeKjvScopes&&engine.lookupKjvScopes&&fs.existsSync(repo(base+'kjv-scopes/index.json'))?read(base+'kjv-scopes/index.json'):null;
   const scopeExpansion=includeKjvScopeExpansion&&engine.lookupKjvScopeExpansion&&fs.existsSync(repo(base+'kjv-scope-expansion/index.json'))?read(base+'kjv-scope-expansion/index.json'):null;
-  const reviewed=includeKjvReview&&engine.lookupKjvReview&&fs.existsSync(repo(base+'kjv-reviewed/index.json'))?read(base+'kjv-reviewed/index.json'):null;
+  const reviewIndex=reviewCatalog?path.join(reviewCatalog,'kjv-reviewed/index.json'):repo(base+'kjv-reviewed/index.json');
+  const reviewed=includeKjvReview&&engine.lookupKjvReview&&fs.existsSync(reviewIndex)?JSON.parse(fs.readFileSync(reviewIndex,'utf8')):null;
   const report={version:1,baseline:residual?'0ef2842bf05f22d2f9da90c68d3e183f23c9e3a9':phrases?'9beefb50827f5c66c2125284bf65d5e63f6eae42':morphological?'093b792a78c4e84da8c476a3cb26f28ab8707138':anchored?'83230d405f9600209d065a6a28beb2b6fca98cdd':corpusCompletion?'e250fcebe670abc8a3cfb548ae95785e78bade77':convergence?'b938c105a2f7a8c0225a72a3c4542e019db138df':advancement?'35a45705272025da237bcbb69c4b1694e5202305':kjvExpansion?'5b5e57321e59c41f91f76b74a38dbfa6dbb41863':completion?'574bf8770c413c1516dc2ea27137ede4cb641aa5':growth?'d0092b6fffd737329bf1c95f61ca5fcac367b577':continuation?'170063fcbb98fb7222202194ff986527032adef4':extensions?'748defc3fa1628dd79575ff3ca492a6a0836f8b0':baseline,coverageRule:'Aligned spans cover every eligible Reader word in a fully aligned verse. KJV supplied words counted separately.',
     editions:{},ethiopian:reportEthiopian(),priority:{},cohorts:{
       shell83:read('docs/shell-83-edition-publication.json').initialBreakdown,
@@ -371,7 +372,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
           if(reviewedVerses?.includes(verse)){
             const reviewed=await engine.lookupKjvReview(context,records,resolved);
             if(!reviewed||resolved?.groups?.some((group,i)=>reviewed.alignment.groups[i]!==group&&!reviewed.replacedGroups.includes(group))||
-              records.some((record,i)=>reviewed.records[i]!==record)) throw Error('Shell 99 review failed exact publication at '+key(context));
+              records.some((record,i)=>reviewed.records[i]!==record)) throw Error('KJV review failed exact publication at '+key(context));
             resolved=reviewed.alignment;
             records=reviewed.records;
           }
