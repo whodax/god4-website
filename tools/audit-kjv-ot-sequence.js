@@ -2,6 +2,8 @@
 
 const fs=require('node:fs');
 const path=require('node:path');
+const assert=require('node:assert/strict');
+const {createHash}=require('node:crypto');
 const canon=require('../js/bible/canon');
 const {run,tokens}=require('./audit-word-study-corpus');
 const {sourceFiles}=require('./import-word-study-extensions');
@@ -15,6 +17,7 @@ const {loadSource,readAlignment,readOriginal,positionedVerse,manuscriptMatches}=
 const {loadPackage,validatePackageVerse}=require('./clear-bible-alignment');
 const {asvSequence,positionedSequence,sequenceCandidates}=require('./word-study-kjv-ot-sequence');
 const {clauseCandidates}=require('./word-study-kjv-ot-clauses');
+const {syntaxCandidates}=require('./word-study-kjv-ot-syntax');
 const {canonical}=require('./word-study-kjv-morphology');
 
 const kjvOrder=canon.order('kjv');
@@ -69,7 +72,7 @@ function collectGlossPairs(out,context,records,alignment,tags,donors,candidates)
   }
 }
 
-async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section='all',reviewCatalog,pairFile,directAgreement=false,clauses=false,edges=false}){
+async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section='all',reviewCatalog,pairFile,directAgreement=false,clauses=false,edges=false,syntaxPath,constituents=false,finite=false,retokenized=false}){
   const selected=section==='all'?kjvOrder.slice(0,39):sections[section];
   if(!selected) throw Error('Unknown OT section '+section);
   const crosswire=sourceFiles(osis,scrivener,notice).rows;
@@ -79,9 +82,13 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
   const names=fs.readdirSync(asvPath).filter(name=>/^\d\d-[A-Z0-9]{3}\.usx$/.test(name));
   const sourceByBook=new Map(canon.sourceBooks('kjv').map(([code,id])=>[id,names.find(name=>name.endsWith('-'+code+'.usx'))]));
   const candidates=[],conflicts=[],books={},pairs={},notes=[];
-  const protectedRows=clauses?Map.groupBy(require('../docs/shell-101-kjv-comparison-disputes.json').conflicts,
-    row=>[row.bookId,row.chapter,row.verse].join(':')):new Map();
+  const disputes=clauses||syntaxPath?require('../docs/shell-101-kjv-comparison-disputes.json').conflicts:[];
+  const withheld=syntaxPath?require('../docs/shell-102-kjv-circular-anchor-withheld.json').occurrences:[];
+  const protectedRows=Map.groupBy([...disputes,...withheld],row=>[row.bookId,row.chapter,row.verse].join(':'));
+  const syntaxManifest=syntaxPath?JSON.parse(fs.readFileSync(path.join(syntaxPath,'manifest.json'),'utf8')):null;
+  if(syntaxManifest)assert.deepEqual(syntaxManifest,require('../docs/shell-103-kjv-syntax-sources.json'),'Unexpected MACULA source manifest');
   let current;
+  let syntaxRows;
   await run({reviewCatalog,kjvBooks:new Set(selected),inspectKjvVerse(context,records,alignment,eligible){
     const {bookId,chapter,verse,verseText}=context;
     const summary=books[bookId]??={groups:0,words:0,comparisons:{accepted:0,conflicting:0},sourceVerses:{}};
@@ -89,6 +96,12 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
       const filename=sourceByBook.get(bookId);
       if(!filename)throw Error('Missing pinned ASV book '+bookId);
       current=readSource(path.join(asvPath,filename));
+      if(syntaxManifest){
+        const bytes=fs.readFileSync(path.join(syntaxPath,current.code+'.json'));
+        if(createHash('sha256').update(bytes).digest('hex')!==syntaxManifest.books[current.code]?.sha256)
+          throw Error('MACULA book checksum did not match '+current.code);
+        syntaxRows=JSON.parse(bytes);
+      }
     }
     if(!records.length)return;
     const [book,osisName]=crosswalk.get(bookId),ref=chapter+':'+verse;
@@ -97,7 +110,7 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
     const starts=new Set(eligible.map(w=>w.start));
     const reader=tokens(verseText).map(word=>({...word,blocked:!starts.has(word.start)}));
     const tags=projectedTags(raw,verseText,reader);
-    if(!tags.length&&!directAgreement&&!clauses)return;
+    if(!tags.length&&!directAgreement&&!clauses&&!syntaxPath)return;
     const bsb=berean.get(bookId)?.get(ref);
     const body=uhb.get(current.code)?.get(ref),native=body?readOriginal(body):[];
     const address=[String(book).padStart(2,'0'),String(chapter).padStart(3,'0'),String(verse).padStart(3,'0')].join('');
@@ -108,7 +121,7 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
       positionedSequence('berean',bsb&&positionedBerean(bsb,records)),
       positionedSequence('clear',manual),
       positionedSequence('ult',positionedUlt(ult.get(current.code)?.get(ref),native,records)),
-      positions&&asvSequence(rows,positions,clauses?current.targetExtent.get(ref):undefined)
+      positions&&asvSequence(rows,positions,clauses||constituents?current.targetExtent.get(ref):undefined)
     ].filter(Boolean);
     for(const donor of donors)summary.sourceVerses[donor.id]=(summary.sourceVerses[donor.id]||0)+1;
     const nativeSources={};
@@ -118,15 +131,18 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
       (nativeSources[i]??=[]).push('step');
     }
     const coordinate=[bookId,chapter,verse].join(':');
-    const result=clauses?clauseCandidates(reader,records,tags,donors,alignment,nativeSources,verseText,
+    const result=syntaxPath?syntaxCandidates(reader,records,tags,donors,alignment,verseText,syntaxRows[ref],protectedRows.get(coordinate),{constituents,finite,retokenized}):
+      clauses?clauseCandidates(reader,records,tags,donors,alignment,nativeSources,verseText,
       protectedRows.get(coordinate),new Set(alignment?.reviewNotes?.map(note=>note[0])),edges):
       sequenceCandidates(reader,records,tags,donors,alignment,nativeSources,verseText,directAgreement);
+    if(!result)return;
+    if(syntaxPath)summary.sourceVerses.macula=(summary.sourceVerses.macula||0)+1;
     const pack=row=>({bookId,chapter,verse,...row,
       english:row.spans.map(([start,end])=>verseText.slice(start,end)).join(' '),
       witness:row.positions.map(i=>[records[i].surface,records[i].strongsNumber,records[i].morphology,records[i].language])});
     if(pairFile)collectGlossPairs(pairs,context,records,alignment,tags,donors,result.candidates);
     candidates.push(...result.candidates.map(pack));
-    if(clauses){
+    if(clauses||syntaxPath){
       notes.push(...result.notes.map(note=>({bookId,chapter,verse,...note})));
       summary.implicit=(summary.implicit||0)+result.notes.length;
       summary.withheld=(summary.withheld||0)+result.withheld;
@@ -138,21 +154,29 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
     summary.words+=result.candidates.reduce((n,row)=>n+row.spans.length,0);
   }});
   if(pairFile)fs.writeFileSync(pairFile,JSON.stringify(pairs)+'\n');
-  return clauses?{strategy:'clause',section,books,candidates,notes,protectedCases:[...protectedRows.values()].flat().length}:{section,books,candidates,conflicts};
+  if(syntaxPath)return {strategy:'syntax',section,books,candidates,notes,protectedCases:disputes.length,
+    protectedCircularWords:withheld.reduce((sum,row)=>sum+row.spans.length,0),syntaxRevision:syntaxManifest.revision};
+  return clauses?{strategy:'clause',section,books,candidates,notes,protectedCases:disputes.length}:{section,books,candidates,conflicts};
 }
 
 if(require.main===module){
   const directAgreement=process.argv.includes('--direct-agreement');
   const clauses=process.argv.includes('--clauses');
   const edges=process.argv.includes('--clause-edges');
-  if(clauses&&directAgreement||edges&&!clauses)throw Error('Select a compatible evidence method');
-  const [stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,output,section,reviewCatalog,pairFile]=process.argv.slice(2).filter(value=>!value.startsWith('--'));
+  const syntax=process.argv.includes('--syntax');
+  const constituents=process.argv.includes('--syntax-constituents');
+  const finite=process.argv.includes('--syntax-finite');
+  const retokenized=process.argv.includes('--syntax-retokenized');
+  if(clauses&&directAgreement||edges&&!clauses||syntax&&(clauses||directAgreement)||(constituents||finite||retokenized)&&!syntax)throw Error('Select a compatible evidence method');
+  const [stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,output,section,reviewCatalog,optional]=process.argv.slice(2).filter(value=>!value.startsWith('--'));
+  if(syntax&&!optional)throw Error('Expected a separate pinned MACULA syntax snapshot');
   if(!output)throw Error('Expected STEP, Berean, ASV, CrossWire, Scrivener, notice, Clear.Bible, ULT, UHB and output paths');
-  audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section,reviewCatalog,pairFile,directAgreement,clauses,edges}).then(report=>{
+  audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section,reviewCatalog,
+    pairFile:syntax?null:optional,syntaxPath:syntax?optional:null,directAgreement,clauses,edges,constituents,finite,retokenized}).then(report=>{
     fs.writeFileSync(output,JSON.stringify(report)+'\n');
     console.log(JSON.stringify({section:report.section,books:Object.keys(report.books).length,
       groups:report.candidates.length,words:report.candidates.reduce((n,row)=>n+row.spans.length,0),
-      ...(clauses?{implicit:report.notes.length,protectedCases:report.protectedCases}:{conflicts:report.conflicts.length})}));
+      ...(clauses||syntax?{implicit:report.notes.length,protectedCases:report.protectedCases}:{conflicts:report.conflicts.length})}));
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }
 module.exports={audit};

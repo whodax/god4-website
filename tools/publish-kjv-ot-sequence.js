@@ -16,6 +16,11 @@ const clauseAttachments=new Set(['clause-conjunction','clause-subject','clause-o
   'clause-article','clause-preposition','clause-construct']);
 const clauseMethods=new Set([...clauseAttachments,'clause-positioned','clause-historical','clause-compound',
   'clause-particle','clause-untagged']);
+const syntaxAttachments=new Set(['syntax-article','syntax-conjunction','syntax-construct','syntax-object','syntax-possession',
+  'syntax-preposition','syntax-subject','syntax-tense-auxiliary']);
+const syntaxMethods=new Set([...syntaxAttachments,'syntax-lexical','syntax-repeated','syntax-partition',
+  'syntax-positioned-subspan','syntax-untagged','syntax-particle','syntax-compound','syntax-complete-phrase',
+  'syntax-independent-constituent','syntax-cherith-exact',...clauseMethods]);
 const sourceNames=new Set(['step','clear','berean','ult','asv']);
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const json=file=>JSON.parse(fs.readFileSync(file,'utf8'));
@@ -47,27 +52,34 @@ function verifyEvaluation(byVerse,data,notes){
 function verifyProof(proof,sourceNames,positions,accepted,reader,address){
   const owns=(index,position)=>reader[index]&&accepted.some(([spans,owners])=>owners.length===1&&owners[0]===position&&
     spans.some(([a,b])=>a<=reader[index].start&&b>=reader[index].end));
-  if(!Array.isArray(proof)||!proof.length||proof.some(({source,indices,terms,anchors,anchor})=>
+  if(!Array.isArray(proof)||!proof.length||proof.some(({source,indices,terms,anchors,anchor,localOwners})=>
     !sourceNames.has(source)||!indices?.length||indices.some(i=>!Number.isInteger(i)||i<0)||
     terms?.length!==indices.length||terms.some(term=>typeof term!=='string'||!term)||
+    source==='crosswire'&&indices.some((index,i)=>reader[index]?.term!==terms[i])||
     anchors?.some(([index,donor,position])=>!Number.isInteger(donor)||!owns(index,position))||
+    localOwners?.some(([index,position])=>!owns(index,position))||
     anchor&&(!positions.includes(anchor[2])||!owns(anchor[0],anchor[2]))))
     throw Error('Position evidence check failed at '+address);
 }
 
 async function build(reviewCatalog,evidence,checkEvaluation=true){
   assert.deepEqual(Object.keys(evidence.books),oldBooks);
-  const clause=evidence.strategy==='clause';
-  const pins=(clause?require('../docs/shell-101-kjv-review-publication.json'):
+  const syntax=evidence.strategy==='syntax';
+  const clause=evidence.strategy==='clause'||syntax;
+  const pins=(syntax?require('../docs/shell-102-kjv-review-publication.json'):clause?require('../docs/shell-101-kjv-review-publication.json'):
     require('../docs/shell-100-kjv-review-publication.json')).checksums;
-  const profileMethods=clause?clauseMethods:methods;
-  const profileAttachments=clause?clauseAttachments:attachments;
+  const profileMethods=syntax?syntaxMethods:clause?clauseMethods:methods;
+  const profileAttachments=syntax?new Set([...syntaxAttachments,...clauseAttachments]):clause?clauseAttachments:attachments;
+  const sourcesAllowed=syntax?new Set([...sourceNames,'macula','crosswire']):sourceNames;
   const byVerse=Map.groupBy(evidence.candidates,key);
-  const evaluation=checkEvaluation?verifyEvaluation(byVerse,clause?require('../docs/shell-102-kjv-ot-evaluation.json'):
+  const evaluation=checkEvaluation?verifyEvaluation(byVerse,syntax?require('../docs/shell-103-kjv-ot-evaluation.json'):clause?require('../docs/shell-102-kjv-ot-evaluation.json'):
     require('../docs/shell-101-kjv-ot-evaluation.json'),clause?evidence.notes:null):null;
-  const protectedRows=clause?Map.groupBy(require('../docs/shell-101-kjv-comparison-disputes.json').conflicts,key):new Map();
+  const disputes=clause?require('../docs/shell-101-kjv-comparison-disputes.json').conflicts:[];
+  const withheld=syntax?require('../docs/shell-102-kjv-circular-anchor-withheld.json').occurrences:[];
+  const protectedRows=Map.groupBy([...disputes,...withheld],key);
   if(clause)assert.equal(evidence.protectedCases,247,'Shell 101 disputed scope count');
-  const baseline=clause?'Shell 101':'Shell 100';
+  if(syntax)assert.equal(evidence.protectedCircularWords,19,'Shell 102 withheld scope count');
+  const baseline=syntax?'Shell 102':clause?'Shell 101':'Shell 100';
   const files=new Map();
   for(const [name,expected] of Object.entries(pins)){
     const input=fs.readFileSync(path.join(reviewCatalog,catalogPath,name));
@@ -95,6 +107,8 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
     assert.equal(row[0],verseText,address);
     assert.deepEqual(row[1],witness,address);
     const accepted=(alignment?.groups||[]).map(group=>[group.english.map(span=>[span.start,span.end]),group.original]);
+    const phraseScope=new Set((alignment?.groups||[]).filter(group=>group.completePhrase).map(group=>JSON.stringify(group.original)));
+    const verifiedOwners=()=>accepted.filter(([,owners])=>!phraseScope.has(JSON.stringify(owners)));
     const available=new Map(eligible.map(w=>[w.start,w]));
     const reader=clause?tokens(verseText):[];
     const disputes=protectedRows.get(address)||[];
@@ -103,7 +117,7 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
     const covering=(start,end)=>accepted.some(([spans])=>spans.some(([a,b])=>a<end&&start<b));
     for(const candidate of candidates){
       const {spans,positions,method,sources,english,proof}=candidate;
-      if(!profileMethods.has(method)||!sources.length||new Set(sources).size!==sources.length||sources.some(source=>!sourceNames.has(source))||
+      if(!profileMethods.has(method)||!sources.length||new Set(sources).size!==sources.length||sources.some(source=>!sourcesAllowed.has(source))||
         !spans.length||!positions.length||new Set(positions).size!==positions.length||
         positions.some(i=>!Number.isInteger(i)||!witness[i])||
         spans.some(([a,b],i)=>available.get(a)?.end!==b||(i>0&&spans[i-1][1]>a)||covering(a,b))||
@@ -112,15 +126,19 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
         throw Error('Scope validation failed at '+address+' '+english);
       if(JSON.stringify(positions.map(i=>witness[i]))!==JSON.stringify(candidate.witness))
         throw Error('Native token identity changed at '+address+' '+english);
-      if(clause)verifyProof(proof,sourceNames,positions,accepted,reader,address);
+      if(clause)verifyProof(proof,sourcesAllowed,positions,verifiedOwners(),reader,address);
       const recent=Object.fromEntries(positions.map(i=>[i,accepted.flatMap(([spans,o])=>o.includes(i)?spans:[])]));
       if(profileAttachments.has(method)?
         positions.length!==1||spans.length!==1||!recent[positions[0]].length:
         positions.some(i=>recent[i].length))
         throw Error('Unverified overlap with earlier ownership at '+address+' '+english);
-      const marker=(clause?'ot-clause':'ot-sequence')+(sources.includes('ult')?'-ult':'');
+      const wholePhrase=['syntax-complete-phrase','syntax-compound'].includes(method);
+      const sourceMarker=syntax&&!method.startsWith('clause-')?(wholePhrase?'ot-syntax-phrase':
+        method==='syntax-tense-auxiliary'?'ot-syntax-tense':'ot-syntax'):clause?'ot-clause':'ot-sequence';
+      const marker=sourceMarker+(sources.includes('ult')?'-ult':'');
       row[2].push(profileAttachments.has(method)?[spans,positions,marker,null,null,recent]:[spans,positions,marker]);
       accepted.push([spans,positions]);
+      if(wholePhrase)phraseScope.add(JSON.stringify(positions));
       for(const [dict,name] of [[stats.methods,method],[stats.languages,witness[positions[0]][3]],[stats.books,bookId]]){
         const count=dict[name]??={groups:0,words:0};
         count.groups++;
@@ -134,7 +152,7 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
         clause&&(protectedScope([[start,end]],morphology.map(([i])=>i))||row[3].some(([a,b])=>a<end&&start<b)))
         throw Error('Implicit rendering no longer fits the exact Reader witness at '+address);
       if(!accepted.length)throw Error('Expected valid original-language context for '+address);
-      if(clause)verifyProof(reference,sourceNames,morphology.map(([i])=>i),accepted,reader,address);
+      if(clause)verifyProof(reference,sourcesAllowed,morphology.map(([i])=>i),verifiedOwners(),reader,address);
       row[3].push([start,end,kind,explanation]);
       stats.notes++;
     }

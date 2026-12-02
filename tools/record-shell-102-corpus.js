@@ -5,22 +5,25 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {run,runtime}=require('./audit-word-study-corpus');
 const {inventoryFor}=require('./word-study-kjv-inventory');
-const baseline=require('../docs/shell-101-kjv-inventory.json');
-const baselineRuntime='5546dd284538294d6cc13348e799351cf05542bb';
 const fields=['eligible','direct','sharedOrGrammatical','multiTokenOrCompound','alternateOrAdjacentWitness','implicit','unresolved'];
 const fresh=()=>fields.map(()=>0);
 const sum=(a,b)=>a.map((value,i)=>value+b[i]);
-const sourceBits={step:1,berean:2,asv:4,ult:8,clear:16};
 const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
 const json=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 
 async function record(snapshot,publication,evidence){
+  const syntax=evidence.strategy==='syntax';
+  const baseline=syntax?require('../docs/shell-102-kjv-inventory.json'):require('../docs/shell-101-kjv-inventory.json');
+  const baselineRuntime=syntax?'323789876263272ed75aa35d547cbf7f86161376':'5546dd284538294d6cc13348e799351cf05542bb';
+  const priorNotes=syntax?require('../docs/shell-102-kjv-ot-adjudication.json').corpus[5]:2;
+  const sourceBits={step:1,berean:2,asv:4,ult:8,clear:16,...(syntax?{macula:32,crosswire:64}:{})};
   const engine=runtime();
   const precedence=fs.readFileSync(path.join(snapshot,'alignment.js'),'utf8');
   const byBook={};
   const notesByVerse=Map.groupBy(evidence.notes,key);
+  const wholePhrases={corpus:0,books:{}};
   let verifiedNotes=0;
-  const audit=await run({definitionBaseline:precedence,definitionBaselineStage:102,definitionBaselineCatalog:snapshot,
+  const audit=await run({definitionBaseline:precedence,definitionBaselineStage:syntax?103:102,definitionBaselineCatalog:snapshot,
     inspectKjvVerse(context,records,alignment,eligible){
       const {bookId,chapter}=context;
       if(!Object.hasOwn(baseline.books,bookId)||!Object.hasOwn(evidence.books,bookId))return;
@@ -53,8 +56,14 @@ async function record(snapshot,publication,evidence){
           counts[5]++;
         }else if(!positions.length)counts[6]++;
         else if(positions.some(i=>records[i]?.sameVerseAlternate||records[i]?.adjacentReference))counts[4]++;
-        else if(positions.length>1)counts[3]++;
-        else if(groups.some(group=>group.grammatical)||byOwner.get(positions[0])>1)counts[2]++;
+        else if(positions.length>1){
+          counts[3]++;
+          if(groups.some(group=>group.completePhrase)){
+            const chapters=wholePhrases.books[bookId]??={};
+            chapters[chapter]=(chapters[chapter]||0)+1;
+            wholePhrases.corpus++;
+          }
+        }else if(groups.some(group=>group.grammatical||group.tenseAuxiliary)||byOwner.get(positions[0])>1)counts[2]++;
         else counts[1]++;
       }
     }
@@ -74,8 +83,8 @@ async function record(snapshot,publication,evidence){
   }
   assert.equal(Object.keys(byBook).length,39);
   assert.equal(corpus[0],inventory.testaments.old[0]);
-  assert.equal(corpus[5],evidence.notes.length+2);
-  const inventoryByScope={baseline:baselineRuntime,fields,corpus,books:byBook};
+  assert.equal(corpus[5],evidence.notes.length+priorNotes);
+  const inventoryByScope={baseline:baselineRuntime,fields,corpus,books:byBook,...(syntax?{wholePhrases}:{})};
   const methods=Object.keys(publication.stats.methods);
   const passNames=evidence.passes.map(row=>row.name);
   const mapped={};
@@ -90,6 +99,7 @@ async function record(snapshot,publication,evidence){
     positions:'Zero-based installed Reader English character offsets and native indexes.',
     fields:['English spans','native positions','source mask','method index','review pass index'],
     sources:sourceBits,methods,passes:evidence.passes,protectedSourceComparisons:evidence.protectedCases,
+    ...(syntax?{protectedPriorCircularOccurrences:evidence.protectedCircularWords,syntaxRevision:evidence.syntaxRevision}:{}),
     publication:publication.stats,books:mapped};
   const notes={baseline:baselineRuntime,kind:'Established English renderings without individual native owners',
     notes:Object.fromEntries(notesByVerse)};
@@ -99,10 +109,11 @@ async function record(snapshot,publication,evidence){
 if(require.main===module){
   const [baselineDirectory,publication,evidence,mode]=process.argv.slice(2);
   if(!baselineDirectory||!publication||!evidence||!['--write','--check'].includes(mode))
-    throw Error('Expected Shell 101 baseline folder, manifest, clause evidence and --write or --check');
-  record(baselineDirectory,json(publication),json(evidence)).then(({inventory,scopeEvidence,inventoryByScope,notes})=>{
+    throw Error('Expected previous-shell baseline folder, manifest, evidence and --write or --check');
+  const source=json(evidence),shell=source.strategy==='syntax'?103:102;
+  record(baselineDirectory,json(publication),source).then(({inventory,scopeEvidence,inventoryByScope,notes})=>{
     for(const [name,record] of [['inventory',inventory],['ot-evidence',scopeEvidence],['ot-adjudication',inventoryByScope],['ot-implicit',notes]]){
-      const file=path.resolve(__dirname,'../docs/shell-102-kjv-'+name+'.json');
+      const file=path.resolve(__dirname,'../docs/shell-'+shell+'-kjv-'+name+'.json');
       const bytes=JSON.stringify(record)+'\n';
       if(mode==='--check')assert.equal(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n'),bytes,name);
       else fs.writeFileSync(file,bytes);

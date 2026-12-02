@@ -1,4 +1,4 @@
-const {currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
+const {currentAlignmentDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -97,7 +97,8 @@ for(const previous of [
   {version:98,commit:'5413e9aa01f80d93dc0cbd109abeba79159d5dd1',assets:52},
   {version:99,commit:'d36479292499e08c58141fd6a94d0cdf18da4643',assets:52},
   {version:100,commit:'566244ff4aebbca153157b6f3d6f0efd8e2a4cbb',assets:52},
-  {version:101,commit:'5546dd284538294d6cc13348e799351cf05542bb',assets:52}
+  {version:101,commit:'5546dd284538294d6cc13348e799351cf05542bb',assets:52},
+  {version:102,commit:'323789876263272ed75aa35d547cbf7f86161376',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -177,7 +178,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6',
     '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
-    [alignmentPath]:'b76a09502ae5d34aa1c45fc28acb2b7b2cd44dccfff83dcde21324ac519b1cce',
+    [alignmentPath]:currentAlignmentDigest,
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
     '/js/word-study/controller.js':'64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526'

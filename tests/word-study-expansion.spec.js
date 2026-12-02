@@ -27,12 +27,19 @@ for(const [translation,book,chapter,verse,lang,strongs] of [
     const {word,tokens} = await study(page,translation,book,chapter,verse);
     const match = tokens.and(page.locator('[lang="'+lang+'"]'));
     await expect(match.first()).toBeVisible();
+    const status=page.locator('#wordStudyAlignmentStatus');
+    if(translation==='kjv'){
+      await expect(status).toContainText('KJV CrossWire and Scrivener 1894 Textus Receptus');
+      const gold=tokens.and(page.locator('[data-aligned="true"]'));
+      await expect(gold).toHaveCount(2);
+      await expect(gold.nth(0)).toHaveAttribute('aria-label',/Greek, token 1$/);
+      await expect(gold.nth(1)).toHaveAttribute('aria-label',/Greek, token 2$/);
+    }
     const index = await tokens.evaluateAll((buttons,number) =>
       buttons.findIndex(button => button.__originalLanguageRecord.strongsNumber === number),strongs);
     expect(index).toBeGreaterThanOrEqual(0);
     await tokens.nth(index).press('Enter');
     await expect(page.locator('#wordStudyOriginalDetails')).toContainText(strongs);
-    const status=page.locator('#wordStudyAlignmentStatus');
     if(translation==='kjv'){
       await expect(status).toContainText('KJV CrossWire and Scrivener 1894 Textus Receptus');
       await expect(tokens.nth(index)).toHaveAttribute('aria-label',/Greek, token 2$/);

@@ -113,7 +113,15 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
       const alignment=page.locator('#wordStudyAlignmentStatus');
       await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
       const tokens=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
-      if(bookId==='genesis'&&chapter===1&&verse===2&&index===picks.length-1){
+      if(bookId==='genesis'&&chapter===1&&verse===2&&index===0){
+        expect(text).toBe('And');
+        await expect(word).toHaveAttribute('data-word-study-start','0');
+        await expect(alignment).toContainText('KJV with verified Hebrew or Aramaic syntactic position');
+        await expect(tokens).toHaveAttribute('aria-label',/Hebrew, token 1$/);
+        await expect(tokens).toHaveText('וְ/הָ/אָ֗רֶץ');
+        await tokens.press('Enter');
+        await expect(row.locator('[data-aligned="true"]')).toHaveText(['And','the','earth']);
+      }else if(bookId==='genesis'&&chapter===1&&verse===2&&index===picks.length-1){
         await expect(alignment).toContainText('KJV lexical scope and independently positioned Berean morphology');
         await expect(tokens).toHaveAttribute('aria-label',/Hebrew, token 14$/);
         await tokens.press('Enter');

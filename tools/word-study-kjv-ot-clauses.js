@@ -509,4 +509,4 @@ function clauseCandidates(reader,records,tags,donorRows,alignment,nativeSources,
   return {candidates,notes,withheld:proposed.length-candidates.length};
 }
 
-module.exports={clauseCandidates};
+module.exports={clauseCandidates,compatibleAffix,prepareDonor,plain,safeInflection,usableScope};
