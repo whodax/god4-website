@@ -112,6 +112,8 @@ In the ordinary run, original-language buttons appeared at median 168.0 ms in Sh
 
 ## Hosted verification
 
+Cloudflare Pages reported success for runtime commit `ce01857e52ba30c4d1ac8698b35b9084402461ac`. All 1,042 hosted files match the exact Git blobs. The homepage includes the noindex X-Robots-Tag. Seven Chromium cases passed with one worker, covering Hebrew and Aramaic whole-phrase ownership, the Job implicit subject, the finite auxiliary, and preserved New Testament routing, offline behavior and witness labels. The HTTP and browser checks exited 0. [Development preview](https://24ac3126.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/143547770841), [hosted verification record](shell-103-hosted-verification.json)
+
 ## Targeted physical acceptance
 
 Both checks await project-owner confirmation on the Shell 103 development preview.
