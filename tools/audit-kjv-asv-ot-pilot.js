@@ -28,6 +28,7 @@ function readSource(file){
   const code=attributes(/<book\b([^>]+)>/.exec(source)?.[1]||'').code;
   if(createHash('sha256').update(data).digest('hex')!==samples[code]) throw Error('ASV source digest mismatch for '+file);
   const verses=new Map();
+  const targetExtent=new Map();
   for(const match of source.matchAll(/<verse\b([^>]+)\/>([\s\S]*?)(?=<verse\b|<\/usx>)/g)){
     const header=attributes(match[1]);
     const ref=new RegExp('^'+code+'\\.(\\d+)\\.(\\d+)$').exec(header['x-ref']);
@@ -41,8 +42,12 @@ function readSource(file){
     if(!rows.length||rows.some(row=>row['x-source-ref']&&row['x-source-ref']!==header['x-ref'])||
       new Set(rows.map(row=>row['x-id'])).size!==rows.length) continue;
     verses.set(key,rows);
+    const ids=[header['x-added-target-ids'],...rows.map(row=>row['x-target-ids'])].filter(Boolean)
+      .flatMap(value=>value.split(/\s+/)).filter(id=>/^t0*[1-9]\d*$/.test(id)).map(id=>Number(id.slice(1)));
+    const ordered=[...new Set(ids)].sort((a,b)=>a-b);
+    if(ordered.length&&ordered.every((number,index)=>number===index+1))targetExtent.set(key,ordered.length);
   }
-  return {code,book:codeToBook.get(code),verses};
+  return {code,book:codeToBook.get(code),verses,targetExtent};
 }
 
 function morphemePositions(rows,records){

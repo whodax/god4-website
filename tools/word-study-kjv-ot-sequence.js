@@ -16,7 +16,7 @@ const plain=term=>term&&anchor(historical[term]||term);
 const content=term=>term&&lexicalBounds([term])[0]===0&&lexicalBounds([term])[1]===1;
 const agreement=(a,b)=>Boolean(a&&b&&plain(a)===plain(b));
 
-function asvSequence(rows,positions){
+function asvSequence(rows,positions,targetExtent){
   const terms=[],groups=[];
   const ids=Map.groupBy(rows.map((row,i)=>({row,position:positions[i]})),entry=>entry.row['x-align']);
   for(const [id,parts] of ids){
@@ -30,7 +30,7 @@ function asvSequence(rows,positions){
     for(const [i,word] of targets)terms[i]=word;
     groups.push({indices:sorted(targets.map(([i])=>i)),positions:sorted(unique(parts.map(({position})=>position)))});
   }
-  return {id:'asv',terms,groups};
+  return {id:'asv',terms,groups,targetExtent};
 }
 
 function positionedSequence(id,source){

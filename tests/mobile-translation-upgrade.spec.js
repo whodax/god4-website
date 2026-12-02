@@ -1,3 +1,4 @@
+const {currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -24,7 +25,6 @@ const preview67='36a83c644db7a510f634d692866968a431837a78';
 const preview68='7014c91849364dae244b89b44dd0a515fa1c98d1';
 const preview69='885831216ca3e85bf5426ec5940e1a9105a3afd4';
 const preview70='558845a0d9f12a61d8911b4db47cb363a4ad281e';
-const currentVersion=101;
 const production55='90a13c28afc64526bf27b6c2bb7021dd516d6493';
 const discoveryAssets=["/js/home-discovery.js","/js/home-discovery-catalog.json"];
 const discoveryPins={"/":"0dbb79fc2df882e469eb86e752cf7953e85078aa60e615362603597b5596fd15","/js/app.js":"498e0a2f3ce4b5c735d4ba3ea43bfb6a70709181849c7627067c339d4b31eab2","/js/home-discovery.js":"d123dff0bc63e160beb2f512dcb05341931abb0241233eebd77d864cb460eee3","/js/home-discovery-catalog.json":"5bb67690dbf8e1ff44af50617d0d9f30ae30aa5e78f95bdd024952c632b4555a","/css/components.css":"401ba5d477482de2fd3647da880bd9a266fc3f7dc4d134f93f9eae95e3ccca95"};
@@ -96,10 +96,11 @@ for(const previous of [
   {version:91,commit:'e250fcebe670abc8a3cfb548ae95785e78bade77',assets:52},
   {version:98,commit:'5413e9aa01f80d93dc0cbd109abeba79159d5dd1',assets:52},
   {version:99,commit:'d36479292499e08c58141fd6a94d0cdf18da4643',assets:52},
-  {version:100,commit:'566244ff4aebbca153157b6f3d6f0efd8e2a4cbb',assets:52}
+  {version:100,commit:'566244ff4aebbca153157b6f3d6f0efd8e2a4cbb',assets:52},
+  {version:101,commit:'5546dd284538294d6cc13348e799351cf05542bb',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
-const oldCache='god4-shell-compact-reader-'+previous.version,newCache='god4-shell-compact-reader-'+currentVersion;
+const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
 const runtimePath='/js/bible/translation-picker.js';
 const alignmentPath='/js/word-study/alignment.js';
 const dictionaryPath='/js/word-study/dictionary-provider.js';
@@ -129,7 +130,7 @@ if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pix
 
 test('the new shell preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
-  let normalized=worker.replace(/\r\n/g,'\n').replace("'compact-reader-101'","'compact-reader-"+previous.version+"'")
+  let normalized=worker.replace(/\r\n/g,'\n').replace("'"+currentShellRevision+"'","'compact-reader-"+previous.version+"'")
   if(previous.version<99) normalized=normalized
     .replace(/^const KJV_(?:CATALOG_ROUTE|REVIEW_RESOURCE|REVIEW_INDEX) = .*\n/gm,'')
     .replace(/^    var extraIndexes = .*\n/m,'')
@@ -176,7 +177,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6',
     '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
-    [alignmentPath]:'91bb0a8149351a08a7d40bbfcfda1148791b0be629460a42364257fdff63e805',
+    [alignmentPath]:'b76a09502ae5d34aa1c45fc28acb2b7b2cd44dccfff83dcde21324ac519b1cce',
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
     '/js/word-study/controller.js':'64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526'

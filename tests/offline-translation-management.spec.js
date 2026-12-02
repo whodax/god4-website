@@ -1,3 +1,4 @@
+const {currentShellCache}=require('./current-shell-cache.cjs');
 const {test, expect} = require('@playwright/test');
 const fs = require('fs');
 const path = require('path');
@@ -141,7 +142,7 @@ test('dialog lists fresh translations without downloading and provides modal key
   await expect(page.locator('#offlineBiblesStorage')).toHaveText('Offline Bibles: 0.0 MiB');
   expect(requested).toEqual([]);
   expect(await page.evaluate(() => window.__managementMessages)).toEqual(['BIBLE_TRANSLATION_LIST']);
-  expect(await page.evaluate(() => caches.keys())).toEqual(['god4-shell-compact-reader-101']);
+  expect(await page.evaluate(() => caches.keys())).toEqual([currentShellCache]);
 
   await page.keyboard.press('Shift+Tab');
   await expect(page.getByRole('button', {name:'Download Catholic Bible (Douay-Rheims) for offline reading'})).toBeFocused();

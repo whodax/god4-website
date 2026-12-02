@@ -1,3 +1,4 @@
+const {currentShellCache}=require('./current-shell-cache.cjs');
 const {test, expect} = require('@playwright/test');
 const fs = require('fs');
 const vm = require('vm');
@@ -11,7 +12,7 @@ const vendorBytes = fs.readFileSync(require.resolve('../js/vendor/supabase-js-2.
 const origin = 'http://127.0.0.1:4173';
 const vendorPath = '/js/vendor/supabase-js-2.117.0.min.js';
 const vendorCache = 'god4-auth-vendor-supabase-js-2.117.0';
-const shell = 'god4-shell-compact-reader-101';
+const shell = currentShellCache;
 const previousShell = 'god4-shell-compact-reader-24';
 
 function copy(response) {
@@ -243,10 +244,10 @@ async function vendorPresent(page) {
 }
 
 async function enableFixture(page) {
-  await page.evaluate(async () => {
+  await page.evaluate(async (cacheName) => {
     const config = `var God4AuthConfig={enabled:true,authStorageKey:'sb-runtime-cache-test',supabaseUrl:'https://example.supabase.co',publishableKey:'test-public',allowedHosts:['127.0.0.1'],allowedOrigins:['http://127.0.0.1:4173'],callbackPath:'/auth/callback/'};`;
-    await (await caches.open('god4-shell-compact-reader-101')).put('/js/auth/config.js', new Response(config, {headers:{'content-type':'application/javascript'}}));
-  });
+    await (await caches.open(cacheName)).put('/js/auth/config.js', new Response(config, {headers:{'content-type':'application/javascript'}}));
+  }, shell);
   await page.reload();
 }
 
@@ -289,11 +290,11 @@ test('real worker caches first Account vendor use and warm offline reload reuses
 
 test('returning-session hint warms the vendor cache and an unexpired SDK fixture identity renders offline with one client/listener', async ({page, context}) => {
   await install(page);
-  await page.evaluate(async () => {
+  await page.evaluate(async (cacheName) => {
     const config = `var God4AuthConfig={enabled:true,authStorageKey:'sb-runtime-cache-test',supabaseUrl:'https://example.supabase.co',publishableKey:'test-public',allowedHosts:['127.0.0.1'],allowedOrigins:['http://127.0.0.1:4173'],callbackPath:'/auth/callback/'};`;
-      await (await caches.open('god4-shell-compact-reader-101')).put('/js/auth/config.js', new Response(config, {headers:{'content-type':'application/javascript'}}));
+      await (await caches.open(cacheName)).put('/js/auth/config.js', new Response(config, {headers:{'content-type':'application/javascript'}}));
     localStorage.setItem('sb-runtime-cache-test', 'null');
-  });
+  }, shell);
   await page.addInitScript(() => {
     window.clientCount = 0; window.subscriptionCount = 0;
     document.addEventListener('load', event => {

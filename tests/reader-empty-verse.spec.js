@@ -1,3 +1,4 @@
+const {currentShellCache}=require('./current-shell-cache.cjs');
 const {selectReaderOption}=require('./reader-navigation-test-helper');
 const {test,expect} = require('@playwright/test');
 const fs = require('node:fs');
@@ -138,10 +139,10 @@ test('retained WEB renders without empty placeholders using cached Reader 26 off
   if(!await page.evaluate(() => Boolean(navigator.serviceWorker.controller))) await page.reload();
   await page.evaluate(() => initializeBibleExperience());
   expect(await page.evaluate(() => BibleTranslationLoader.retain('web'))).toMatchObject({ok:true,state:'current'});
-  const reader=await page.evaluate(async () => {
-  const shell=await caches.open('god4-shell-compact-reader-101');
+  const reader=await page.evaluate(async (cacheName) => {
+  const shell=await caches.open(cacheName);
     return (await shell.match('/js/bible/reader.js')).text();
-  });
+  }, currentShellCache);
   expect(reader).toContain('function isRenderableVerseText(text)');
   expect(reader).toContain('function scrollReaderStartIntoView()');
   await context.setOffline(true); await page.reload();

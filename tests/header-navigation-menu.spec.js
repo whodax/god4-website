@@ -1,3 +1,4 @@
+const {currentShellCache,currentShellRevision}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('fs');
 const {execFileSync}=require('child_process');
@@ -185,12 +186,12 @@ test.describe('cached menu',()=>{
     await choose(page,'reader');await expect(page.locator('#readerContent')).toContainText('John 1');
     await choose(page,'saved');await expect(page.locator('#tray')).toHaveAttribute('aria-hidden','false');await expect(page.locator('#savedCount')).toHaveText('1');
     expect(await state(page)).toEqual(before);
-    expect(await page.evaluate(async()=>[...(await(await caches.open('god4-shell-compact-reader-101')).keys())].length)).toBe(52);
+    expect(await page.evaluate(async cacheName=>[...(await(await caches.open(cacheName)).keys())].length,currentShellCache)).toBe(52);
   });
 });
 
 test('Shell 64 preserves the shell asset count and startup budget',async()=>{
-  const sw=fs.readFileSync('sw.js','utf8');expect(sw).toContain("'compact-reader-101'");
+  const sw=fs.readFileSync('sw.js','utf8');expect(sw).toContain("'"+currentShellRevision+"'");
   expect((sw.split('const SHELL_ASSETS = [')[1].split('];')[0].match(/(?:HOME_URL|OFFLINE_URL|'[^']+')/g)||[]).length).toBe(52);
   const scripts=[...fs.readFileSync('index.html','utf8').matchAll(/<script[^>]+src="([^"]+)/g)].map(m=>m[1].split('?')[0].replace(/^\//,''));
   const bytes=scripts.reduce((n,file)=>n+Buffer.byteLength(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')),0);

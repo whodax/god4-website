@@ -1,0 +1,115 @@
+'use strict';
+
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {run,runtime}=require('./audit-word-study-corpus');
+const {inventoryFor}=require('./word-study-kjv-inventory');
+const baseline=require('../docs/shell-101-kjv-inventory.json');
+const baselineRuntime='5546dd284538294d6cc13348e799351cf05542bb';
+const fields=['eligible','direct','sharedOrGrammatical','multiTokenOrCompound','alternateOrAdjacentWitness','implicit','unresolved'];
+const fresh=()=>fields.map(()=>0);
+const sum=(a,b)=>a.map((value,i)=>value+b[i]);
+const sourceBits={step:1,berean:2,asv:4,ult:8,clear:16};
+const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
+const json=file=>JSON.parse(fs.readFileSync(file,'utf8'));
+
+async function record(snapshot,publication,evidence){
+  const engine=runtime();
+  const precedence=fs.readFileSync(path.join(snapshot,'alignment.js'),'utf8');
+  const byBook={};
+  const notesByVerse=Map.groupBy(evidence.notes,key);
+  let verifiedNotes=0;
+  const audit=await run({definitionBaseline:precedence,definitionBaselineStage:102,definitionBaselineCatalog:snapshot,
+    inspectKjvVerse(context,records,alignment,eligible){
+      const {bookId,chapter}=context;
+      if(!Object.hasOwn(baseline.books,bookId)||!Object.hasOwn(evidence.books,bookId))return;
+      const book=byBook[bookId]??={totals:fresh(),chapters:{}};
+      const counts=book.chapters[chapter]??=fresh();
+      counts[0]+=eligible.length;
+      const byOwner=new Map(), matched=new Map();
+      for(const word of eligible){
+        const groups=engine.matchingGroups(alignment,{start:word.start,end:word.end});
+        const positions=[...new Set(groups.flatMap(group=>group.original))];
+        matched.set(word.start,{positions,groups});
+        for(const position of positions)byOwner.set(position,1+(byOwner.get(position)||0));
+      }
+      const notes=notesByVerse.get(key(context))||[];
+      for(const word of eligible){
+        const {positions,groups}=matched.get(word.start);
+        const note=notes.find(entry=>entry.start===word.start&&entry.end===word.end);
+        const lockedNote=alignment?.reviewNotes?.some(([a,b])=>a===word.start&&b===word.end);
+        if(note||lockedNote){
+          assert.equal(positions.length,0,key(context)+' implicit rendering gained native ownership');
+          assert.equal(context.verseText.slice(word.start,word.end),word.displayWord,key(context)+' implicit English offset differs');
+          const study={...context,displayWord:word.displayWord,englishStart:word.start,englishEnd:word.end,alignmentTextVerified:true};
+          const result=engine.contextualImplicit(study,records,alignment);
+          assert.ok(result,key(context)+' implicit rendering is missing');
+          if(note){
+            assert.equal(result.definition,note.explanation,key(context)+' implicit rendering differs');
+            assert.equal(result.partOfSpeech,note.kind,key(context)+' implicit label differs');
+            verifiedNotes++;
+          }
+          counts[5]++;
+        }else if(!positions.length)counts[6]++;
+        else if(positions.some(i=>records[i]?.sameVerseAlternate||records[i]?.adjacentReference))counts[4]++;
+        else if(positions.length>1)counts[3]++;
+        else if(groups.some(group=>group.grammatical)||byOwner.get(positions[0])>1)counts[2]++;
+        else counts[1]++;
+      }
+    }
+  });
+  assert.equal(verifiedNotes,evidence.notes.length);
+  assert.equal(publication.stats.notes,evidence.notes.length);
+  const inventory=inventoryFor(audit,publication,baseline,baselineRuntime);
+  let corpus=fresh();
+  for(const [name,row] of Object.entries(byBook)){
+    for(const [chapter,counts] of Object.entries(row.chapters)){
+      assert.equal(counts.slice(1).reduce((n,value)=>n+value,0),counts[0],name+' '+chapter);
+      assert.equal(counts[0],inventory.books[name].chapters[chapter][0],name+' '+chapter);
+      assert.equal(counts.slice(1,5).reduce((n,value)=>n+value,0),inventory.books[name].chapters[chapter][1],name+' '+chapter);
+      row.totals=sum(row.totals,counts);
+    }
+    corpus=sum(corpus,row.totals);
+  }
+  assert.equal(Object.keys(byBook).length,39);
+  assert.equal(corpus[0],inventory.testaments.old[0]);
+  assert.equal(corpus[5],evidence.notes.length+2);
+  const inventoryByScope={baseline:baselineRuntime,fields,corpus,books:byBook};
+  const methods=Object.keys(publication.stats.methods);
+  const passNames=evidence.passes.map(row=>row.name);
+  const mapped={};
+  for(const row of evidence.candidates){
+    const bits=row.sources.reduce((mask,source)=>mask|sourceBits[source],0);
+    const method=methods.indexOf(row.method),pass=passNames.indexOf(row.pass);
+    assert.ok(bits&&method>=0&&pass>=0);
+    const chapter=(mapped[row.bookId]??={})[row.chapter]??={};
+    (chapter[row.verse]??=[]).push([row.spans,row.positions,bits,method,pass]);
+  }
+  const scopeEvidence={baseline:baselineRuntime,
+    positions:'Zero-based installed Reader English character offsets and native indexes.',
+    fields:['English spans','native positions','source mask','method index','review pass index'],
+    sources:sourceBits,methods,passes:evidence.passes,protectedSourceComparisons:evidence.protectedCases,
+    publication:publication.stats,books:mapped};
+  const notes={baseline:baselineRuntime,kind:'Established English renderings without individual native owners',
+    notes:Object.fromEntries(notesByVerse)};
+  return {inventory,scopeEvidence,inventoryByScope,notes};
+}
+
+if(require.main===module){
+  const [baselineDirectory,publication,evidence,mode]=process.argv.slice(2);
+  if(!baselineDirectory||!publication||!evidence||!['--write','--check'].includes(mode))
+    throw Error('Expected Shell 101 baseline folder, manifest, clause evidence and --write or --check');
+  record(baselineDirectory,json(publication),json(evidence)).then(({inventory,scopeEvidence,inventoryByScope,notes})=>{
+    for(const [name,record] of [['inventory',inventory],['ot-evidence',scopeEvidence],['ot-adjudication',inventoryByScope],['ot-implicit',notes]]){
+      const file=path.resolve(__dirname,'../docs/shell-102-kjv-'+name+'.json');
+      const bytes=JSON.stringify(record)+'\n';
+      if(mode==='--check')assert.equal(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n'),bytes,name);
+      else fs.writeFileSync(file,bytes);
+    }
+    console.log(JSON.stringify({corpus:inventory.corpus,old:inventory.testaments.old,otAdjudication:inventoryByScope.corpus,
+      definitions:inventory.definitionBaseline,completeBooks:inventory.fullyAlignedBooks.length,completeChapters:inventory.fullyAlignedChapterCount,
+      passes:scopeEvidence.passes}));
+  }).catch(error=>{console.error(error);process.exitCode=1;});
+}
+module.exports={record};

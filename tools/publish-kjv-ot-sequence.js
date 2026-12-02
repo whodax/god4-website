@@ -4,23 +4,24 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const {createHash}=require('node:crypto');
-const {run}=require('./audit-word-study-corpus');
+const {run,tokens}=require('./audit-word-study-corpus');
 const canon=require('../js/bible/canon');
-const pins=require('../docs/shell-100-kjv-review-publication.json').checksums;
-
 const destination=path.resolve(__dirname,'../data/word-study/alignment/kjv-reviewed');
 const catalogPath='kjv-reviewed';
 const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
 const oldBooks=canon.order('kjv').filter(bookId=>canon.book(bookId).testament==='old');
 const attachments=new Set(['sequence-affix','sequence-construct','sequence-bound-morpheme']);
 const methods=new Set([...attachments,'sequence-scope','sequence-tagged','sequence-repeated','sequence-compound','sequence-particle','sequence-historical','sequence-untagged']);
+const clauseAttachments=new Set(['clause-conjunction','clause-subject','clause-object','clause-possession',
+  'clause-article','clause-preposition','clause-construct']);
+const clauseMethods=new Set([...clauseAttachments,'clause-positioned','clause-historical','clause-compound',
+  'clause-particle','clause-untagged']);
 const sourceNames=new Set(['step','clear','berean','ult','asv']);
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const json=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const tuple=row=>[row.surface,row.strongsNumber,row.morphology,row.language];
 
-function verifyEvaluation(byVerse){
-  const data=require('../docs/shell-101-kjv-ot-evaluation.json');
+function verifyEvaluation(byVerse,data,notes){
   for(const [bookId,chapter,verse,english,positions,method] of data.positives){
     const address=key({bookId,chapter,verse});
     if(!byVerse.get(address)?.some(row=>row.english===english&&row.method===method&&JSON.stringify(row.positions)===JSON.stringify(positions)))
@@ -32,24 +33,52 @@ function verifyEvaluation(byVerse){
       (position===null||row.positions.includes(position))))
       throw Error('Editorial exclusion returned at '+address+' '+english);
   }
-  return {positives:data.positives.length,negatives:data.negatives.length};
+  const summary={positives:data.positives.length,negatives:data.negatives.length};
+  if(notes){
+    const noteAt=(bookId,chapter,verse,start)=>notes.some(row=>row.bookId===bookId&&row.chapter===chapter&&row.verse===verse&&row.start===start);
+    for(const [b,c,v,start] of data.implicitPositives)assert.ok(noteAt(b,c,v,start),[b,c,v,start].join(':'));
+    for(const [b,c,v,start] of data.implicitNegatives)assert.ok(!noteAt(b,c,v,start),[b,c,v,start].join(':'));
+    summary.implicitPositives=data.implicitPositives.length;
+    summary.implicitNegatives=data.implicitNegatives.length;
+  }
+  return summary;
+}
+
+function verifyProof(proof,sourceNames,positions,accepted,reader,address){
+  const owns=(index,position)=>reader[index]&&accepted.some(([spans,owners])=>owners.length===1&&owners[0]===position&&
+    spans.some(([a,b])=>a<=reader[index].start&&b>=reader[index].end));
+  if(!Array.isArray(proof)||!proof.length||proof.some(({source,indices,terms,anchors,anchor})=>
+    !sourceNames.has(source)||!indices?.length||indices.some(i=>!Number.isInteger(i)||i<0)||
+    terms?.length!==indices.length||terms.some(term=>typeof term!=='string'||!term)||
+    anchors?.some(([index,donor,position])=>!Number.isInteger(donor)||!owns(index,position))||
+    anchor&&(!positions.includes(anchor[2])||!owns(anchor[0],anchor[2]))))
+    throw Error('Position evidence check failed at '+address);
 }
 
 async function build(reviewCatalog,evidence,checkEvaluation=true){
   assert.deepEqual(Object.keys(evidence.books),oldBooks);
+  const clause=evidence.strategy==='clause';
+  const pins=(clause?require('../docs/shell-101-kjv-review-publication.json'):
+    require('../docs/shell-100-kjv-review-publication.json')).checksums;
+  const profileMethods=clause?clauseMethods:methods;
+  const profileAttachments=clause?clauseAttachments:attachments;
   const byVerse=Map.groupBy(evidence.candidates,key);
-  const evaluation=checkEvaluation?verifyEvaluation(byVerse):null;
+  const evaluation=checkEvaluation?verifyEvaluation(byVerse,clause?require('../docs/shell-102-kjv-ot-evaluation.json'):
+    require('../docs/shell-101-kjv-ot-evaluation.json'),clause?evidence.notes:null):null;
+  const protectedRows=clause?Map.groupBy(require('../docs/shell-101-kjv-comparison-disputes.json').conflicts,key):new Map();
+  if(clause)assert.equal(evidence.protectedCases,247,'Shell 101 disputed scope count');
+  const baseline=clause?'Shell 101':'Shell 100';
   const files=new Map();
   for(const [name,expected] of Object.entries(pins)){
     const input=fs.readFileSync(path.join(reviewCatalog,catalogPath,name));
     const canonical=input.toString('utf8').replace(/\r\n/g,'\n');
-    if(hash(canonical)!==expected)throw Error('Accepted Shell 100 shard differs at '+name);
+    if(hash(canonical)!==expected)throw Error('Accepted '+baseline+' shard differs at '+name);
     files.set(name,JSON.parse(canonical));
   }
   const index=files.get('index.json').kjv;
   const stats={methods:{},languages:{},books:{},notes:0};
   for(const {bookId} of evidence.candidates)if(!oldBooks.includes(bookId))throw Error('Unexpected Old Testament address '+bookId);
-  const notes=require('../docs/shell-101-kjv-ot-implicit.json');
+  const notes=clause?Object.fromEntries(Map.groupBy(evidence.notes,key)):require('../docs/shell-101-kjv-ot-implicit.json');
   for(const address of Object.keys(notes))if(!byVerse.has(address))byVerse.set(address,[]);
   await run({reviewCatalog,kjvBooks:new Set(oldBooks),inspectKjvVerse(context,records,alignment,eligible){
     const address=key(context);
@@ -67,24 +96,30 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
     assert.deepEqual(row[1],witness,address);
     const accepted=(alignment?.groups||[]).map(group=>[group.english.map(span=>[span.start,span.end]),group.original]);
     const available=new Map(eligible.map(w=>[w.start,w]));
+    const reader=clause?tokens(verseText):[];
+    const disputes=protectedRows.get(address)||[];
+    const protectedScope=(spans,positions)=>disputes.some(dispute=>positions.some(i=>dispute.positions.includes(i))||
+      spans.some(([a,b])=>dispute.spans.some(([x,y])=>a<y&&x<b)));
     const covering=(start,end)=>accepted.some(([spans])=>spans.some(([a,b])=>a<end&&start<b));
     for(const candidate of candidates){
-      const {spans,positions,method,sources,english}=candidate;
-      if(!methods.has(method)||!sources.length||new Set(sources).size!==sources.length||sources.some(source=>!sourceNames.has(source))||
+      const {spans,positions,method,sources,english,proof}=candidate;
+      if(!profileMethods.has(method)||!sources.length||new Set(sources).size!==sources.length||sources.some(source=>!sourceNames.has(source))||
         !spans.length||!positions.length||new Set(positions).size!==positions.length||
         positions.some(i=>!Number.isInteger(i)||!witness[i])||
         spans.some(([a,b],i)=>available.get(a)?.end!==b||(i>0&&spans[i-1][1]>a)||covering(a,b))||
-        spans.map(([a,b])=>verseText.slice(a,b)).join(' ')!==english)
+        spans.map(([a,b])=>verseText.slice(a,b)).join(' ')!==english||
+        clause&&(protectedScope(spans,positions)||spans.some(([a,b])=>row[3].some(([x,y])=>a<y&&x<b))))
         throw Error('Scope validation failed at '+address+' '+english);
       if(JSON.stringify(positions.map(i=>witness[i]))!==JSON.stringify(candidate.witness))
         throw Error('Native token identity changed at '+address+' '+english);
+      if(clause)verifyProof(proof,sourceNames,positions,accepted,reader,address);
       const recent=Object.fromEntries(positions.map(i=>[i,accepted.flatMap(([spans,o])=>o.includes(i)?spans:[])]));
-      if(attachments.has(method)?
+      if(profileAttachments.has(method)?
         positions.length!==1||spans.length!==1||!recent[positions[0]].length:
         positions.some(i=>recent[i].length))
         throw Error('Unverified overlap with earlier ownership at '+address+' '+english);
-      const marker=sources.includes('ult')?'ot-sequence-ult':'ot-sequence';
-      row[2].push(attachments.has(method)?[spans,positions,marker,null,null,recent]:[spans,positions,marker]);
+      const marker=(clause?'ot-clause':'ot-sequence')+(sources.includes('ult')?'-ult':'');
+      row[2].push(profileAttachments.has(method)?[spans,positions,marker,null,null,recent]:[spans,positions,marker]);
       accepted.push([spans,positions]);
       for(const [dict,name] of [[stats.methods,method],[stats.languages,witness[positions[0]][3]],[stats.books,bookId]]){
         const count=dict[name]??={groups:0,words:0};
@@ -93,12 +128,14 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
       }
     }
     for(const entry of notes[address]||[]){
-      const {start,end,word,explanation,morphology,evidence:reference}=entry;
+      const {start,end,word,explanation,morphology,evidence:reference,kind='implicit rendering'}=entry;
       if(!reference||!explanation||available.get(start)?.end!==end||verseText.slice(start,end)!==word||
-        covering(start,end)||morphology.some(([i,form,code])=>witness[i]?.[0]!==form||witness[i]?.[2]!==code))
+        covering(start,end)||morphology.some(([i,form,code])=>witness[i]?.[0]!==form||witness[i]?.[2]!==code)||
+        clause&&(protectedScope([[start,end]],morphology.map(([i])=>i))||row[3].some(([a,b])=>a<end&&start<b)))
         throw Error('Implicit rendering no longer fits the exact Reader witness at '+address);
       if(!accepted.length)throw Error('Expected valid original-language context for '+address);
-      row[3].push([start,end,'implicit rendering',explanation]);
+      if(clause)verifyProof(reference,sourceNames,morphology.map(([i])=>i),accepted,reader,address);
+      row[3].push([start,end,kind,explanation]);
       stats.notes++;
     }
     chapterRows[verse]=row;

@@ -132,6 +132,16 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
         await expect(tokens).toHaveAttribute('aria-label',/Scrivener 1894 alternate clause/);
         await tokens.click();
         await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['also']);
+      }else if(index===picks.length-1&&((bookId==='isaiah'&&chapter===53&&verse===5)||
+        (bookId==='genesis'&&chapter===35&&verse===18))){
+        const [label,form,english]=bookId==='isaiah'?[/Hebrew, token 10$/,'נִרְפָּא','healed']:
+          [/Hebrew, token 13$/,'בִנְיָמִֽין','Benjamin'];
+        expect(text).toBe(english);
+        await expect(alignment).toContainText('KJV with verified Hebrew or Aramaic clause scope and morphology');
+        await expect(tokens).toHaveAttribute('aria-label',label);
+        await expect(tokens).toHaveText(form);
+        await tokens.press('Enter');
+        await expect(row.locator('[data-aligned="true"]')).toHaveText([english]);
       }else{
         await expect(alignment).toContainText('Exact word alignment is unavailable');
         await expect(tokens).toHaveCount(0);
