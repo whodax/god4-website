@@ -118,6 +118,10 @@ Startup Chromium loaded 22 scripts totaling 290,674 decoded bytes, within the 29
 
 The ordinary profile’s measured median increased by 32.9 ms, with overlapping ranges across three samples per build. The constrained median differed by 0.7 ms with the larger Exodus review chapter. These are local observations at that sample size. The browser suite passed nonblocking native-language loading, focus protection, translation isolation, offline first use and reload, historic cache upgrades, and the 52-asset precache and 59-entry Word Study cache policy.
 
+## Hosted verification
+
+Cloudflare Pages reported success for runtime commit 323789876263272ed75aa35d547cbf7f86161376. All 1,042 hosted files matched that commit, and the homepage returned a noindex X-Robots-Tag. The checksum verifier and the eight-case one-worker Chromium replay both exited 0. The replay included repeat resolution and offline reload, the complete jussive phrase, Aramaic reverse scope and focus return, an English article without gold highlighting, a passage-specific numeral definition, and retained New Testament witness and offline behavior. [Development preview](https://51dc04f4.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/143481623405), [complete hosted verification record](shell-102-hosted-verification.json)
+
 ## Targeted physical acceptance
 
 Both Shell 102 checks await project owner confirmation.
