@@ -50,7 +50,7 @@ The Webster senses for *without*, *vail*, *corn*, *morrow*, *host*, *sword* and 
 
 ## Reproduction and preservation
 
-The compiler reads the accepted Shell 100 checksums and writes 1,034 publication outputs for Shell 101. Preserve the accepted alignment source and catalog folders from Shell 100 in a separate baseline directory. Use the pinned STEP directory, Berean TSV, ASV per-book USX, CrossWire OSIS, Scrivener JSON and notice, Clear.Bible files, ULT v92 and UHB v3.0.0. The four canonical Old Testament sections can be selected with pentateuch, history, wisdom or prophets. Use all for release evidence.
+The compiler reads the accepted Shell 100 checksums and writes 1,034 publication outputs for Shell 101. Preserve the accepted alignment source and catalog folders from Shell 100 in a separate baseline directory. Use the pinned STEP directory, Berean TSV, ASV per-book USX, CrossWire OSIS, Scrivener JSON and notice, Clear.Bible files, ULT v92 and UHB v3.0.0. The audit takes those inputs in that order. The four canonical Old Testament sections can be selected with pentateuch, history, wisdom or prophets. Use all for release evidence.
 
 ~~~text
 node tools/audit-kjv-ot-sequence.js <pinned inputs> <initial evidence> all <Shell 100 catalog snapshot>
@@ -62,6 +62,15 @@ node tools/publish-kjv-ot-sequence.js <Shell 100 snapshot> <consolidated evidenc
 node tools/build-kjv-catalog-route.js --check
 node tools/record-shell-101-corpus.js <live audit> <manifest> <consolidated evidence> --check
 ~~~
+
+The three source passes and final manifest reproduced these SHA-256 values.
+
+| Evidence | SHA-256 |
+| --- | --- |
+| Initial comparison | `1a372aa94a8767cbd7ed80ba97cb8c1cf30499e86407182736f08b559414e206` |
+| Anchored recheck | `ee91109fbd9dc483c408424536d73755a4b6f03e0663f25032b26b46645f9302` |
+| Independent phrase comparison | `a839f7cafa6d07d5457eb8c58a04236709cc73543e846fbf2ff0c55d85d51ff0` |
+| Final publication manifest | `a88efb57ba3daec550377d19057f640177638edb2016b70c695ff70c0618d707` |
 
 For the full corpus preservation audit, use the exported run function in the corpus auditor with the accepted Shell 100 alignment source as definitionBaseline, definitionBaselineStage 101, and definitionBaselineCatalog referring to the accepted catalog snapshot. The intermediate compiler snapshot writes to a separate directory. The frozen regression checkout uses check-only commands against runtime assets. [Shell 100 reproduction and input pins](shell-100-word-study.md#reproduction), [review compiler](../tools/publish-kjv-ot-sequence.js)
 
@@ -83,6 +92,8 @@ Exodus downloads more data for the enlarged review chapter. The local samples de
 | Full corpus and earlier definition comparison | All 66 KJV books, eight other translations and the Ethiopian inventory checked | 0 |
 | New Testament disposition replay | All 508 occurrence outcomes reproduced | 0 |
 | Editorial scope and exclusion cases | 48 passed | 0 |
+| Independent source, anchored recheck and final publication replay | All three evidence runs and 1,034 publication outputs reproduced exactly | 0 |
+| Runtime freeze check | All 14,700 pinned assets match | 0 |
 | Unit regression | 590 passed | 0 |
 | Asset and service worker validation | Passed | 0 |
 | Cold Chromium benchmark | 12 measurements completed | 0 |
@@ -93,6 +104,12 @@ Exodus downloads more data for the enlarged review chapter. The local samples de
 The serial run exposed an outdated reverse-highlight assertion at Ezra 5:8. The Shell 100 fixture expected *went* alone. Shell 101 verifies that the first-person plural Aramaic perfect at token 5 also renders *we*. The pre-existing English span and Aramaic owner are preserved. The corrected test requires the exact reverse scope *we went*, then selects *we* independently and verifies token 5 and focus return. The corrected case and all five related scope cases passed on the same frozen runtime and at their original deadlines.
 
 The oldest-cache replays used the historical worker and warmed WEB Numbers 32:3 data, accepted the Shell 101 worker, switched offline, and verified the cached payload, alignment source and gold assertion. They retained the original assertion deadlines. The Shell 100 symptom did not recur in those traced runs. Its original cause remains unconfirmed. The same oldest-cache case also passed in the 636-case serial run.
+
+## Hosted verification
+
+Cloudflare Pages reported success for runtime commit `5546dd284538294d6cc13348e799351cf05542bb`. All 1,042 checked hosted files matched their Git blobs, including the 1,034 publication outputs and eight runtime and catalog support files. The preview homepage returned the `X-Robots-Tag` directive `noindex`. The checksum verifier exited 0. [Development preview](https://4ed965b5.god4-us.pages.dev/#companion), [Cloudflare preview check](https://github.com/whodax/god4-website/runs/143128028923), [complete hosted verification record](shell-101-hosted-verification.json)
+
+The one-worker hosted Chromium run passed all eight cases and exited 0. It covered shared Hebrew highlighting and offline reload, exact Aramaic construct scope and reverse highlighting, right-to-left presentation, an Old Testament implicit rendering, a new definition on an existing alignment, and preservation of the New Testament implicit, offline and manuscript-witness behaviors.
 
 ## Targeted physical acceptance
 
