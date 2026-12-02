@@ -8,7 +8,7 @@ const folders=['kjv-completion','kjv-expansion','kjv-advancement','kjv-convergen
   'kjv-anchored','kjv-morphology','kjv-phrases','kjv-residual','kjv-scopes','kjv-scope-expansion','kjv-reviewed'];
 const digits='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
 
-function build(reviewIndex){
+function build(reviewIndex,contextFilter){
   if(folders.length>12) throw Error('KJV route masks have 12 bits');
   const books={};
   for(const [ordinal,folder] of folders.entries()){
@@ -28,11 +28,12 @@ function build(reviewIndex){
       chapters[chapter]=Array.from(masks,mask=>digits[mask>>6]+digits[mask&63]).join('');
     }
   }
-  return {version:2,folders:folders.join(','),books};
+  return {version:2,folders:folders.join(','),books,...(contextFilter&&{context:contextFilter})};
 }
 
 const output=path.join(root,'kjv-catalog-route/index.json');
-const payload=()=>JSON.stringify(build())+'\n';
+const contextIndex=path.join(root,'kjv-context/index.json');
+const payload=()=>JSON.stringify(build(null,fs.existsSync(contextIndex)?JSON.parse(fs.readFileSync(contextIndex,'utf8')).filter:null))+'\n';
 if(require.main===module){
   if(process.argv[2]==='--check'){
     if(fs.readFileSync(output,'utf8').replace(/\r\n/g,'\n')!==payload()) throw Error('KJV catalog route differs from its source indexes');

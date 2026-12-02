@@ -568,13 +568,14 @@
   var kjvRouteCatalogs=[completionCatalog,kjvExpansionCatalog,kjvAdvancementCatalog,kjvConvergenceCatalog,
     kjvCorpusCompletionCatalog,kjvAnchoredCatalog,kjvMorphologyCatalog,kjvPhraseCatalog,kjvResidualCatalog,kjvScopesCatalog,kjvScopeExpansionCatalog,kjvReviewCatalog];
   var kjvRouteDigits='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
-  var kjvRouteRequest, kjvRouteFailed;
+  var kjvRouteRequest, kjvRouteFailed, kjvContextFilterPayload;
   function kjvCatalogRoute(){
     if(!kjvRouteRequest){
       kjvRouteRequest=requestJson('/data/word-study/alignment/kjv-catalog-route/index.json').then(function(route){
         var folders=typeof route?.folders==='string'?route.folders.split(','):route?.folders;
         if(route?.version!==2||!route.books||!Array.isArray(folders)||folders.length!==kjvRouteCatalogs.length||
           !kjvRouteCatalogs.every(function(catalog,i){return catalog.base.endsWith('/'+folders[i]+'/');})) throw Error('Invalid KJV catalog route');
+        kjvContextFilterPayload=typeof route.context==='string'?route.context:null;
         return route.books;
       }).catch(function(){kjvRouteFailed=true;return null;});
     }
@@ -840,6 +841,8 @@
         if(part==='ot-syntax-phrase'||part==='ot-syntax-phrase-ult')group.completePhrase=true;
         if(part==='ot-syntax-tense'||part==='ot-syntax-tense-ult')group.tenseAuxiliary=true;
         group.source=group.completePhrase?kjvCompletePhraseSource:
+          part==='ot-tipnr'?kjvNamedEntitySource:
+          part==='ot-ubs-scope'||part==='ot-ubs-scope-ult'?kjvUbsScopeSource:
           group.tenseAuxiliary||part==='ot-syntax'||part==='ot-syntax-ult'?kjvHebrewSyntaxSource:
           part==='ot-clause'||part==='ot-clause-ult'?kjvHebrewClauseSource:
           part==='ot-sequence'||part==='ot-sequence-ult'?kjvHebrewSequenceSource:
@@ -4440,6 +4443,8 @@
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 101 KJV sequence review',reviewedBy:'GOD4.us positioned scope and morphology review'};
   var kjvHebrewClauseSource={title:'KJV with verified Hebrew or Aramaic clause scope and morphology',
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 102 KJV clause review',reviewedBy:'GOD4.us positioned clause and morphology review'};
+  var kjvNamedEntitySource={title:'KJV with exact STEP Bible proper-name evidence',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
+  var kjvUbsScopeSource={title:'KJV with exact Hebrew or Aramaic scope and a positioned UBS sense',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
   var kjvHebrewSyntaxSource={title:'KJV with verified Hebrew or Aramaic syntactic position',
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 103 KJV syntax review',reviewedBy:'GOD4.us verse and constituent review'};
   var kjvCompletePhraseSource={title:'KJV with verified correspondence for the whole phrase',
@@ -4772,6 +4777,60 @@
         kjvRelationDefinition(study,records,alignment)))||null;
   }
 
+  function contextualOwner(study,records,alignment){
+    if(study.translationId!=='kjv'||!study.alignmentTextVerified||alignment?.status!=='available'||
+      !Number.isInteger(study.englishStart)||!Number.isInteger(study.englishEnd)||
+      !Number.isInteger(study.chapter)||study.chapter<1||!Number.isInteger(study.verse)||study.verse<1||
+      !BibleCanon.book(study.bookId)||study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord||
+      !/^[a-z][a-z'-]{2,}$/i.test(study.displayWord)||
+      /^(?:the|and|but|for|nor|not|all|any|each|none|more|again|with|from|unto|that|this|these|those|what|which|whom|there|then|thou|thee|they|them|their|thy|thine|shall|shalt|will|wilt|have|hath|had|does|doth|were|wast|art|been)$/i.test(study.displayWord))return null;
+    var groups=matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd});
+    if(groups.length!==1||groups[0].completePhrase||groups[0].grammatical||groups[0].original.length!==1||
+      !groups[0].english.some(span=>span.start===study.englishStart&&span.end===study.englishEnd))return null;
+    var position=groups[0].original[0];
+    var record=records.find(item=>(item.panelTokenIndex??item.tokenIndex)===position);
+    if(record?.status!=='authoritative'||record.sameVerseAlternate||record.adjacentReference||
+      !(record.language==='greek'?/^[NVAD]-|^ADV/:/^[HA](?:[^/]+\/)*[NVAD]/).test(record.morphology))return null;
+    return {position,record};
+  }
+
+  var contextualFilter;
+  function kjvContextFilterPositions(key,mask){
+    var hash=2166136261,stride=5381;
+    for(var i=0;i<key.length;i++){
+      var unit=key.charCodeAt(i);
+      hash=Math.imul(hash^unit,16777619);
+      stride=Math.imul(stride,33)^unit;
+    }
+    stride|=1;
+    return [hash&mask,(hash+stride)&mask,(hash+Math.imul(stride,2))&mask];
+  }
+
+  function contextMayExist(study){
+    if(!kjvContextFilterPayload)return false;
+    if(!contextualFilter){
+      try{contextualFilter=atob(kjvContextFilterPayload);}catch{return false;}
+    }
+    var size=contextualFilter.length*8;
+    if(size<1024||(size&(size-1)))return false;
+    var key=[study.bookId,study.chapter,study.verse,study.englishStart].join(':');
+    return kjvContextFilterPositions(key,size-1).every(position=>Boolean(contextualFilter.charCodeAt(position>>3)&(1<<(position&7))));
+  }
+
+  function lookupKjvContext(study,records,alignment){
+    var owner=contextualOwner(study,records,alignment);
+    if(!owner)return null;
+    var {position,record}=owner;
+    return kjvCatalogRoute().then(route=>route&&contextMayExist(study)?
+      loadChapter('/data/word-study/alignment/kjv-context/'+study.bookId+'/'+study.chapter+'.json'):null).then(function(chapter){
+      var occurrence=chapter?.verses?.[study.verse]?.find(([start,length,native])=>start===study.englishStart&&
+        start+length===study.englishEnd&&native===position);
+      var sense=occurrence&&chapter.senses?.[occurrence[3]];
+      if(!sense||sense[3]!==record.strongsNumber||sense[4]!==record.language||sense[5]!==record.morphology||!sense[2])return null;
+      return {partOfSpeech:sense[1],definition:sense[2],source:'Scripture context · '+(sense[0].startsWith('step-')?'STEP Bible':'UBS semantic dictionary')};
+    });
+  }
+
   function contextualDefinition(study, records, alignment){
     if(alignment?.status !== 'available') return null;
     if(study.translationId==='kjv'&&matchingGroups(alignment,{start:study.englishStart,end:study.englishEnd}).some(group=>group.completePhrase))return null;
@@ -4918,5 +4977,5 @@
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
   return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
-    lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, lookup:createProvider(reviewedCatalog).lookup};
+    lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, contextualOwner:contextualOwner, lookupKjvContext:lookupKjvContext, lookup:createProvider(reviewedCatalog).lookup};
 }));

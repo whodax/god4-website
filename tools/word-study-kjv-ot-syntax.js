@@ -4,6 +4,7 @@ const {lexicalBounds}=require('./audit-kjv-ot-phrase-correspondence');
 const {canonical}=require('./word-study-kjv-morphology');
 const {sameHistoricalSense}=require('./word-study-kjv-ot-glosses');
 const {verifiedAnchors}=require('./word-study-kjv-ot-sequence');
+const {forcedPositions}=require('./word-study-positional-growth');
 const {compatibleAffix,prepareDonor,plain,safeInflection,usableScope}=require('./word-study-kjv-ot-clauses');
 const {tokens}=require('./audit-word-study-corpus');
 
@@ -28,8 +29,9 @@ function verifiedSyntax(input,records,retokenized=false){
   const nativeForms=records.map(record=>form(record.surface));
   const sourceForms=words.map(([,parts])=>form(parts.map(part=>part[0]).join('')));
   const strict=equal(nativeForms,sourceForms);
-  if(retokenized?strict:!strict)return null;
-  if(retokenized&&(nativeForms.some(value=>!value)||sourceForms.some(value=>!value)||
+  const scoped=retokenized==='scoped';
+  if(!scoped&&(retokenized?strict:!strict))return null;
+  if(retokenized&&!scoped&&(nativeForms.some(value=>!value)||sourceForms.some(value=>!value)||
     nativeForms.join('')!==sourceForms.join('')))return null;
   const offsets=forms=>{
     let base=0;
@@ -39,8 +41,14 @@ function verifiedSyntax(input,records,retokenized=false){
       return [start,base].join(':');
     });
   };
-  const sourceByExtent=retokenized?new Map(offsets(sourceForms).map((extent,i)=>[extent,i])):null;
-  const toSource=retokenized?offsets(nativeForms).map(extent=>sourceByExtent.get(extent)):nativeForms.map((_,i)=>i);
+  const sourceByExtent=retokenized&&!scoped?new Map(offsets(sourceForms).map((extent,i)=>[extent,i])):null;
+  const forced=scoped&&!strict?forcedPositions(records,words,(record,entry)=>{
+    const parts=entry[1];
+    return form(record.surface)===form(parts.map(part=>part[0]).join(''))&&
+      parts.every(part=>part[1]===record.morphology[0])&&equal(stem(record),parts.map(part=>part[2].replace(/^c$/,'C')));
+  }):null;
+  const toSource=forced?nativeForms.map((_,i)=>forced.get(i)):
+    sourceByExtent?offsets(nativeForms).map(extent=>sourceByExtent.get(extent)):nativeForms.map((_,i)=>i);
   const toNative=new Map(toSource.flatMap((s,i)=>s===undefined?[]:[[s+1,i]]));
   if(!retokenized&&words.some(([,parts],i)=>parts.some(part=>part[1]!==records[i].morphology[0])))return null;
   const trusted=toSource.map((source,i)=>{
@@ -56,11 +64,13 @@ function verifiedSyntax(input,records,retokenized=false){
   const clauses=nodes.flatMap(([type,rule,positions,parts])=>{
     if(positions.some(position=>!toNative.has(position))||parts.some(([,entries])=>entries.some(position=>!toNative.has(position))))return [];
     const remapped=positions.map(position=>toNative.get(position));
+    if(forced&&(!remapped.length||remapped.some((p,i)=>i&&p-remapped[i-1]!==positions[i]-positions[i-1])))return [];
     return [{type,rule,positions:remapped,parts:parts.map(([role,entries])=>[role,entries.map(position=>toNative.get(position))])}];
   }).sort((a,b)=>a.positions.length-b.positions.length);
   const byPosition=Array.from({length:records.length},()=>[]);
   for(const node of clauses)for(const p of node.positions)byPosition[p]?.push(node);
-  return {trusted,nodes:clauses,byPosition};
+  if(forced&&!clauses.some(node=>node.positions.length>=3&&node.positions.every((p,i)=>!i||p===node.positions[i-1]+1)))return null;
+  return {trusted,nodes:clauses,byPosition,toSource,completeWitness:strict};
 }
 
 function bareWords(words){

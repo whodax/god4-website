@@ -1,4 +1,4 @@
-const {currentAlignmentDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
+const {currentAlignmentDigest,currentControllerDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -98,7 +98,8 @@ for(const previous of [
   {version:99,commit:'d36479292499e08c58141fd6a94d0cdf18da4643',assets:52},
   {version:100,commit:'566244ff4aebbca153157b6f3d6f0efd8e2a4cbb',assets:52},
   {version:101,commit:'5546dd284538294d6cc13348e799351cf05542bb',assets:52},
-  {version:102,commit:'323789876263272ed75aa35d547cbf7f86161376',assets:52}
+  {version:102,commit:'323789876263272ed75aa35d547cbf7f86161376',assets:52},
+  {version:103,commit:'ce01857e52ba30c4d1ac8698b35b9084402461ac',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -132,6 +133,9 @@ if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pix
 test('the new shell preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
   let normalized=worker.replace(/\r\n/g,'\n').replace("'"+currentShellRevision+"'","'compact-reader-"+previous.version+"'")
+  if(previous.version<104) normalized=normalized
+    .replace(/^const KJV_CONTEXT_RESOURCE = .*\n/m,'')
+    .replace('KJV_CONTEXT_RESOURCE.test(url.pathname)||','');
   if(previous.version<99) normalized=normalized
     .replace(/^const KJV_(?:CATALOG_ROUTE|REVIEW_RESOURCE|REVIEW_INDEX) = .*\n/gm,'')
     .replace(/^    var extraIndexes = .*\n/m,'')
@@ -181,7 +185,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     [alignmentPath]:currentAlignmentDigest,
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
-    '/js/word-study/controller.js':'64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526'
+    '/js/word-study/controller.js':currentControllerDigest
   };
   for(const asset of requiredAssets){
     const body=fs.readFileSync(path.join(root,fileFor(asset)));
@@ -198,7 +202,11 @@ test('the new shell preserves activation, Bible caches and the exact required as
     const replacement=current[asset]??fs.readFileSync(path.join(root,fileFor(asset)));
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
-  if(previous.version>=99)expect(normalizeSource(current['/js/word-study/controller.js'])).toBe(normalizeSource(prior['/js/word-study/controller.js']));
+  if(previous.version>=99){
+    const controller='/js/word-study/controller.js';
+    expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe('64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526');
+    expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);
+  }
   if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>![alignmentPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
     expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))))),asset)
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));

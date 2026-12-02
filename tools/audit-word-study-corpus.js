@@ -31,11 +31,13 @@ function supplied(text,id){
   return id==='kjv'?[...text.matchAll(/\[[^\]]*\]/g)].map(word=>[word.index,word.index+word[0].length]):[];
 }
 
-function runtime(inputCode,researchBase){
-  const realm=vm.createContext({BibleCanon:canon,AbortController,setTimeout,clearTimeout,async fetch(file){
+function runtime(inputCode,researchBase,contextCatalog){
+  const realm=vm.createContext({BibleCanon:canon,AbortController,setTimeout,clearTimeout,atob:value=>Buffer.from(value,'base64').toString('latin1'),async fetch(file){
     const relative=file.replace(/^\//,'');
     const reviewed=researchBase&&relative.startsWith(base)&&/^kjv-(?:reviewed|catalog-route)\//.test(relative.slice(base.length));
-    const filename=reviewed?path.join(researchBase,relative.slice(base.length)):repo(relative);
+    const contextPrefix=base+'kjv-context/';
+    const filename=contextCatalog&&relative.startsWith(contextPrefix)?path.join(contextCatalog,relative.slice(contextPrefix.length)):
+      reviewed?path.join(researchBase,relative.slice(base.length)):repo(relative);
     return {ok:fs.existsSync(filename),json:async()=>JSON.parse(fs.readFileSync(filename,'utf8'))};
   }});
   const code=inputCode||fs.readFileSync(repo('js/word-study/alignment.js'),'utf8');
@@ -84,8 +86,8 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,reviewCatalog,kjvBooks,inspectKjvVerse}={}){
-  const engine=runtime(null,reviewCatalog), lookup=provider(), definitions=dictionary();
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,reviewCatalog,contextCatalog,kjvBooks,inspectKjvVerse}={}){
+  const engine=runtime(null,reviewCatalog,contextCatalog), lookup=provider(), definitions=dictionary();
   const baselineDefinitions=definitionBaseline?runtime(definitionBaseline,definitionBaselineCatalog):null;
   const baselineSources=new Map(baselineDefinitions?Object.entries(engine.sourceIdentities)
     .map(([name,source])=>[source,baselineDefinitions.sourceIdentities[name]]):[]);
@@ -389,9 +391,12 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             if(!resolved.groups.some(group=>group.english.some(span=>span.start<=word.start&&span.end>=word.end))) continue;
             matched++;
             const study={...context,displayWord:word.displayWord,englishStart:word.start,englishEnd:word.end};
-            const linked=engine.contextualDefinition(study,records,resolved);
+            let linked=engine.contextualDefinition(study,records,resolved);
             const grammar=!linked&&id==='kjv'&&report.kjvGrammaticalExplanations?
               engine.contextualGrammar(study,records,resolved):null;
+            if(contextCatalog&&!linked&&!grammar&&id==='kjv'){
+              linked=await engine.lookupKjvContext?.({...study,alignmentTextVerified:true},records,resolved);
+            }
             if(beforeDefinitions?.alignment?.status==='available'){
               const earlier=baselineDefinitions.contextualDefinition(study,beforeDefinitions.records,beforeDefinitions.alignment);
               if(earlier){

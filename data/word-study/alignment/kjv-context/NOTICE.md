@@ -1,0 +1,7 @@
+# KJV contextual definitions
+
+This catalog links adapted definitions to exact English and native positions in the KJV Reader. United Bible Societies' MARBLE, Semantic Dictionary of Biblical Hebrew and UBS Greek New Testament Dictionary supply the positional semantic evidence. Definitions labeled UBS have been selected, normalized and in some instances rephrased or narrowed for the passage. The UBS-derived material is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Pinned UBS data and attribution](https://github.com/ubsicap/ubs-open-license/tree/b5ec693622d2a116eb3b0442e37b7e078275e16d)
+
+Definitions labeled STEP Bible adapt the Tyndale Individualised Proper Nouns in the Bible data. That source is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its attribution and license apply to reused STEP material. The combined catalog is distributed under CC BY-SA 4.0. [Pinned STEP Bible data](https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Proper%20Nouns)
+
+Independent morphological checks use MACULA Hebrew and MACULA Greek. An English definition here belongs to the recorded Reader occurrence and its verified correspondence. The native text and morphology continue to come from the Reader's documented original-language sources. [MACULA Hebrew](https://github.com/Clear-Bible/macula-hebrew), [MACULA Greek](https://github.com/Clear-Bible/macula-greek), [Reader original-language attribution](../kjv-reviewed/NOTICE.md)

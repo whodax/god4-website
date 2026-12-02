@@ -1,0 +1,2888 @@
+{
+  "method": "Minimum SHA-256 rank per native-method/English-disposition and Old Testament division.",
+  "earlierSample": {
+    "literalCount": 31,
+    "implicitCount": 5,
+    "observedError": {
+      "ref": [
+        "haggai",
+        1,
+        2
+      ],
+      "english": "say",
+      "spans": [
+        [
+          53,
+          56
+        ]
+      ],
+      "rejectedPositions": [
+        1
+      ],
+      "explanation": "The local plural subject belongs to the later original verb. The earlier verb reports the LORD’s speech."
+    }
+  },
+  "finalLiteral": [
+    {
+      "stratum": "History:residual-dual-gloss-attachment",
+      "rank": "113ace9563b39ac64edaf76cb4a25ab06dc3fad208e5d9e6d201a4cf8ab5d150",
+      "ref": [
+        "nehemiah",
+        2,
+        1
+      ],
+      "english": "and",
+      "spans": [
+        [
+          116,
+          119
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "morphology": [
+        [
+          "וָ/אֶשָּׂ֤א",
+          "H5375",
+          "HC/Vqw1cs",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            22,
+            23,
+            24
+          ],
+          "terms": [
+            "and",
+            "i",
+            "took"
+          ],
+          "localOwners": [
+            [
+              24,
+              9
+            ]
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            16,
+            17,
+            18
+          ],
+          "terms": [
+            "and",
+            "i",
+            "took"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            9
+          ],
+          "terms": [
+            "and i took"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "And it came to pass in the month Nisan, in the twentieth year of Artaxerxes the king, [that] wine [was] before him: and I took up the wine, and gave [it] unto the king. Now I had not been [beforetime] sad in his presence."
+    },
+    {
+      "stratum": "History:residual-dual-gloss-unit",
+      "rank": "08949c2a721b02ec334b41525b016144ce0be6afa566121eb692260689de6cd2",
+      "ref": [
+        "2-kings",
+        15,
+        5
+      ],
+      "english": "the house",
+      "spans": [
+        [
+          146,
+          149
+        ],
+        [
+          150,
+          155
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "morphology": [
+        [
+          "הַ/בַּ֔יִת",
+          "H1004",
+          "HTd/Ncmsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            31,
+            32
+          ],
+          "terms": [
+            "the",
+            "house"
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            33,
+            34
+          ],
+          "terms": [
+            "the",
+            "house"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            16
+          ],
+          "terms": [
+            "the house"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "And the LORD smote the king, so that he was a leper unto the day of his death, and dwelt in a several house. And Jotham the king’s son [was] over the house, judging the people of the land."
+    },
+    {
+      "stratum": "History:residual-named-entity",
+      "rank": "00d75f3c1fa1e2a4d3b393b58339c8c7c8d1c807e30f1cfacaaa253f16005abe",
+      "ref": [
+        "nehemiah",
+        11,
+        15
+      ],
+      "english": "Hashub",
+      "spans": [
+        [
+          41,
+          47
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "morphology": [
+        [
+          "חַשּׁ֛וּב",
+          "H2815",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            8
+          ],
+          "terms": [
+            "hashub"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "tipnr",
+          "indices": [
+            4
+          ],
+          "terms": [
+            "Hashub"
+          ],
+          "kind": "independently disambiguated proper name at the exact verse and native form",
+          "entity": "Hasshub@1Ch.9.14-Neh"
+        }
+      ],
+      "verseText": "Also of the Levites: Shemaiah the son of Hashub, the son of Azrikam, the son of Hashabiah, the son of Bunni;"
+    },
+    {
+      "stratum": "History:residual-semantic-lexical",
+      "rank": "0025dbd47bc44925500cddc790071d4b77d872d67ef427a6e3c5ae74b7ceeb56",
+      "ref": [
+        "2-samuel",
+        22,
+        35
+      ],
+      "english": "war",
+      "spans": [
+        [
+          24,
+          27
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "morphology": [
+        [
+          "לַ/מִּלְחָמָ֑ה",
+          "H4421",
+          "HRd/Ncfsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            5
+          ],
+          "terms": [
+            "war"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "clear",
+          "indices": [
+            5
+          ],
+          "terms": [
+            "battle"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense"
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            2
+          ],
+          "terms": [
+            "war"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "004042001001000",
+          "ordinal": 5,
+          "morpheme": 2
+        }
+      ],
+      "verseText": "He teacheth my hands to war; so that a bow of steel is broken by mine arms."
+    },
+    {
+      "stratum": "History:residual-semantic-repeat",
+      "rank": "430f8ebddc3b0a9cca2fac34ef9aa5ad66b8c18001b4fb1e7b2a6a24cbd2517e",
+      "ref": [
+        "2-samuel",
+        4,
+        11
+      ],
+      "english": "person",
+      "spans": [
+        [
+          54,
+          60
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "morphology": [
+        [
+          "אִישׁ",
+          "H376",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            10
+          ],
+          "terms": [
+            "person"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "berean",
+          "indices": [
+            9
+          ],
+          "terms": [
+            "man"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense",
+          "anchors": [
+            [
+              8,
+              7,
+              7
+            ],
+            [
+              9,
+              8,
+              7
+            ],
+            [
+              11,
+              10,
+              8
+            ]
+          ]
+        },
+        {
+          "source": "clear",
+          "indices": [
+            9
+          ],
+          "terms": [
+            "man"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense",
+          "anchors": [
+            [
+              8,
+              7,
+              7
+            ],
+            [
+              9,
+              8,
+              7
+            ],
+            [
+              11,
+              10,
+              8
+            ]
+          ]
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            6
+          ],
+          "terms": [
+            "person"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "000354001001000",
+          "ordinal": 7,
+          "morpheme": 1
+        }
+      ],
+      "verseText": "How much more, when wicked men have slain a righteous person in his own house upon his bed? shall I not therefore now require his blood of your hand, and take you away from the earth?"
+    },
+    {
+      "stratum": "History:residual-shared-construction",
+      "rank": "0e8785faa33898829b84608f09234c7448eada14377a0e6f053ca539835e2d34",
+      "ref": [
+        "nehemiah",
+        9,
+        8
+      ],
+      "english": "to",
+      "spans": [
+        [
+          200,
+          202
+        ]
+      ],
+      "positions": [
+        17
+      ],
+      "morphology": [
+        [
+          "לָ/תֵ֣ת",
+          "H5414",
+          "HR/Vqc",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "clear",
+          "indices": [
+            31,
+            32,
+            33
+          ],
+          "terms": [
+            "girgashites",
+            "to",
+            "give"
+          ],
+          "anchors": [
+            [
+              32,
+              31,
+              16
+            ],
+            [
+              34,
+              33,
+              17
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            17
+          ],
+          "terms": [
+            "לָ/תֵ֣ת"
+          ],
+          "kind": "preposition",
+          "rule": "PpPp"
+        }
+      ],
+      "verseText": "And foundest his heart faithful before thee, and madest a covenant with him to give the land of the Canaanites, the Hittites, the Amorites, and the Perizzites, and the Jebusites, and the Girgashites, to give [it, I say], to his seed, and hast performed thy words; for thou [art] righteous:"
+    },
+    {
+      "stratum": "History:residual-standalone-construction",
+      "rank": "014b55a7f78c9276d19311056d6692d8cb3616a91194e8e8b3995b6fa3bed3ce",
+      "ref": [
+        "judges",
+        13,
+        22
+      ],
+      "english": "unto",
+      "spans": [
+        [
+          16,
+          20
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "morphology": [
+        [
+          "אֶל",
+          "H413",
+          "HR",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "clear",
+          "indices": [
+            6,
+            7,
+            9
+          ],
+          "terms": [
+            "said",
+            "to",
+            "wife"
+          ],
+          "anchors": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              5,
+              9,
+              3
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "asv",
+          "indices": [
+            2,
+            3,
+            5
+          ],
+          "terms": [
+            "said",
+            "unto",
+            "wife"
+          ],
+          "anchors": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              5,
+              5,
+              3
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            2
+          ],
+          "terms": [
+            "אֶל"
+          ],
+          "kind": "preposition",
+          "rule": "V-S-PP"
+        }
+      ],
+      "verseText": "And Manoah said unto his wife, We shall surely die, because we have seen God."
+    },
+    {
+      "stratum": "History:residual-typed-attachment",
+      "rank": "00566b7f7f528354b36b24ce4a5d0a55c12b98dd2b5b10aa57bde6b34878ea19",
+      "ref": [
+        "2-samuel",
+        11,
+        25
+      ],
+      "english": "and",
+      "spans": [
+        [
+          196,
+          199
+        ]
+      ],
+      "positions": [
+        23
+      ],
+      "morphology": [
+        [
+          "וְ/הָרְסָ֖/הּ",
+          "H2040",
+          "HC/Vqv2ms/Sp3fs",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            35,
+            36
+          ],
+          "terms": [
+            "and",
+            "overthrow"
+          ],
+          "localOwners": [
+            [
+              36,
+              23
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            23
+          ],
+          "terms": [
+            "וְ/הָרְסָ֖/הּ"
+          ],
+          "rule": "V-O",
+          "kind": "independently glossed conjunction on the typed host"
+        }
+      ],
+      "verseText": "Then David said unto the messenger, Thus shalt thou say unto Joab, Let not this thing displease thee, for the sword devoureth one as well as another: make thy battle more strong against the city, and overthrow it: and encourage thou him."
+    },
+    {
+      "stratum": "Poetry:residual-dual-gloss-unit",
+      "rank": "0a70740003a30fc70817af5850001e9477321be75c19dcf2770832098e6118d6",
+      "ref": [
+        "psalms",
+        14,
+        4
+      ],
+      "english": "eat",
+      "spans": [
+        [
+          78,
+          81
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "morphology": [
+        [
+          "אָ֣כְלוּ",
+          "H398",
+          "HVqp3cp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            14,
+            15
+          ],
+          "terms": [
+            "they",
+            "eat"
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            10,
+            11
+          ],
+          "terms": [
+            "they",
+            "eat"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            7
+          ],
+          "terms": [
+            "they eat"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "Have all the workers of iniquity no knowledge? who eat up my people [as] they eat bread, and call not upon the LORD."
+    },
+    {
+      "stratum": "Poetry:residual-named-entity",
+      "rank": "0bcd69965af0eacd06cd420cbe0c00c5eb3987964d6f1fc78fcfaa63d30a98ba",
+      "ref": [
+        "psalms",
+        83,
+        8
+      ],
+      "english": "Assur",
+      "spans": [
+        [
+          0,
+          5
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "morphology": [
+        [
+          "אַ֭שּׁוּר",
+          "H804",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "assur"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "tipnr",
+          "indices": [
+            1
+          ],
+          "terms": [
+            "Assur"
+          ],
+          "kind": "independently disambiguated proper name at the exact verse and native form",
+          "entity": "Assyria@Gen.2.14-Zec"
+        }
+      ],
+      "verseText": "Assur also is joined with them: they have holpen the children of Lot. Selah."
+    },
+    {
+      "stratum": "Poetry:residual-semantic-lexical",
+      "rank": "00151aee31a50f454b52ae43fbc681c43b2b1d41e540cb4083ff1a328f599326",
+      "ref": [
+        "psalms",
+        119,
+        134
+      ],
+      "english": "Deliver",
+      "spans": [
+        [
+          0,
+          7
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "morphology": [
+        [
+          "פְּ֭דֵ/נִי",
+          "H6299",
+          "HVqv2ms/Sp1cs",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "deliver"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "clear",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "redeem"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense"
+        },
+        {
+          "source": "ult",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "redeem"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense"
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "to redeem"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "005788001003000",
+          "ordinal": 1,
+          "morpheme": 1
+        }
+      ],
+      "verseText": "Deliver me from the oppression of man: so will I keep thy precepts."
+    },
+    {
+      "stratum": "Poetry:residual-shared-construction",
+      "rank": "2a455ed55f9c072bf9149c9fc97868616d668bdd061d74f73ec341695b276331",
+      "ref": [
+        "psalms",
+        106,
+        10
+      ],
+      "english": "them",
+      "spans": [
+        [
+          71,
+          75
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "morphology": [
+        [
+          "וַ֝/יִּגְאָלֵ֗/ם",
+          "H1350",
+          "HC/Vqw3ms/Sp3mp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "clear",
+          "indices": [
+            10,
+            11,
+            17
+          ],
+          "terms": [
+            "redeemed",
+            "them",
+            "enemy"
+          ],
+          "anchors": [
+            [
+              13,
+              10,
+              3
+            ],
+            [
+              20,
+              17,
+              5
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "asv",
+          "indices": [
+            13,
+            14,
+            20
+          ],
+          "terms": [
+            "redeemed",
+            "them",
+            "enemy"
+          ],
+          "anchors": [
+            [
+              13,
+              13,
+              3
+            ],
+            [
+              20,
+              20,
+              5
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            3
+          ],
+          "terms": [
+            "וַ֝/יִּגְאָלֵ֗/ם"
+          ],
+          "kind": "pronominal object",
+          "rule": "V-O-PP"
+        }
+      ],
+      "verseText": "And he saved them from the hand of him that hated [them], and redeemed them from the hand of the enemy."
+    },
+    {
+      "stratum": "Poetry:residual-standalone-construction",
+      "rank": "02b718aecc65477b2aafc82a97f21206d845eccbb07404a9367e72898e2a9ad9",
+      "ref": [
+        "psalms",
+        106,
+        37
+      ],
+      "english": "and",
+      "spans": [
+        [
+          32,
+          35
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "morphology": [
+        [
+          "וְ/אֶת",
+          "H853",
+          "HC/To",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "clear",
+          "indices": [
+            3,
+            4,
+            6
+          ],
+          "terms": [
+            "sons",
+            "and",
+            "daughters"
+          ],
+          "anchors": [
+            [
+              4,
+              3,
+              2
+            ],
+            [
+              7,
+              6,
+              4
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "ult",
+          "indices": [
+            2,
+            5,
+            7
+          ],
+          "terms": [
+            "sacrificed",
+            "and",
+            "daughters"
+          ],
+          "anchors": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              7,
+              7,
+              4
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "asv",
+          "indices": [
+            4,
+            5,
+            7
+          ],
+          "terms": [
+            "sons",
+            "and",
+            "daughters"
+          ],
+          "anchors": [
+            [
+              4,
+              4,
+              2
+            ],
+            [
+              7,
+              7,
+              4
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            3
+          ],
+          "terms": [
+            "וְ/אֶת"
+          ],
+          "kind": "connector",
+          "rule": "V-O-PP"
+        }
+      ],
+      "verseText": "Yea, they sacrificed their sons and their daughters unto devils,"
+    },
+    {
+      "stratum": "Poetry:residual-typed-attachment",
+      "rank": "030d59ebdea4c8dbb88c7c75066b178a3fc389e35081494c532a8c042bac6dd4",
+      "ref": [
+        "job",
+        3,
+        14
+      ],
+      "english": "and",
+      "spans": [
+        [
+          11,
+          14
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "morphology": [
+        [
+          "וְ/יֹ֣עֲצֵי",
+          "H3289",
+          "HC/Vqrmpc",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            2,
+            3
+          ],
+          "terms": [
+            "and",
+            "counsellors"
+          ],
+          "localOwners": [
+            [
+              3,
+              2
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            2
+          ],
+          "terms": [
+            "וְ/יֹ֣עֲצֵי"
+          ],
+          "rule": "NPofNP",
+          "kind": "independently glossed conjunction on the typed host"
+        }
+      ],
+      "verseText": "With kings and counsellors of the earth, which built desolate places for themselves;"
+    },
+    {
+      "stratum": "Prophets:residual-dual-gloss-attachment",
+      "rank": "1c1382146bcf5d91c84b0b68fb4caf5a769ac8aaebf2c1dd13cb51cebd264ea0",
+      "ref": [
+        "ezekiel",
+        28,
+        2
+      ],
+      "english": "thou",
+      "spans": [
+        [
+          107,
+          111
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "morphology": [
+        [
+          "וַ/תֹּ֨אמֶר֙",
+          "H559",
+          "HC/Vqw2ms",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "terms": [
+            "and",
+            "thou",
+            "hast",
+            "said"
+          ],
+          "localOwners": [
+            [
+              23,
+              12
+            ]
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            21,
+            22,
+            23,
+            24
+          ],
+          "terms": [
+            "and",
+            "you",
+            "have",
+            "said"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            12
+          ],
+          "terms": [
+            "and you have said"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "Son of man, say unto the prince of Tyrus, Thus saith the Lord GOD; Because thine heart [is] lifted up, and thou hast said, I [am] a God, I sit [in] the seat of God, in the midst of the seas; yet thou [art] a man, and not God, though thou set thine heart as the heart of God:"
+    },
+    {
+      "stratum": "Prophets:residual-dual-gloss-unit",
+      "rank": "098135fd9a1bbd67d188fbd139848b7b817a9797a1ed8b0914cc84553eec8569",
+      "ref": [
+        "jeremiah",
+        51,
+        33
+      ],
+      "english": "little",
+      "spans": [
+        [
+          139,
+          145
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "morphology": [
+        [
+          "מְעַ֔ט",
+          "H4592",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            26,
+            27
+          ],
+          "terms": [
+            "a",
+            "little"
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            18,
+            19
+          ],
+          "terms": [
+            "a",
+            "little"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            13
+          ],
+          "terms": [
+            "a little"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "For thus saith the LORD of hosts, the God of Israel; The daughter of Babylon [is] like a threshingfloor, [it is] time to thresh her: yet a little while, and the time of her harvest shall come."
+    },
+    {
+      "stratum": "Prophets:residual-named-entity",
+      "rank": "02e82040ae24c31a3168a5e736361ec481449f6522298664b071d1837fc97c94",
+      "ref": [
+        "jeremiah",
+        27,
+        3
+      ],
+      "english": "Zidon",
+      "spans": [
+        [
+          139,
+          144
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "morphology": [
+        [
+          "צִיד֑וֹן",
+          "H6721",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            32
+          ],
+          "terms": [
+            "zidon"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "tipnr",
+          "indices": [
+            16
+          ],
+          "terms": [
+            "Zidon"
+          ],
+          "kind": "independently disambiguated proper name at the exact verse and native form",
+          "entity": "Sidon@Gen.10.19-Act"
+        }
+      ],
+      "verseText": "And send them to the king of Edom, and to the king of Moab, and to the king of the Ammonites, and to the king of Tyrus, and to the king of Zidon, by the hand of the messengers which come to Jerusalem unto Zedekiah king of Judah;"
+    },
+    {
+      "stratum": "Prophets:residual-semantic-lexical",
+      "rank": "012fdbcce72af30853a78f0a615551be54388aef9473843aa95432c2d26d57c5",
+      "ref": [
+        "isaiah",
+        24,
+        13
+      ],
+      "english": "land",
+      "spans": [
+        [
+          42,
+          46
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "morphology": [
+        [
+          "הָ/אָ֖רֶץ",
+          "H776",
+          "HTd/Ncbsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            10
+          ],
+          "terms": [
+            "land"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "clear",
+          "indices": [
+            6
+          ],
+          "terms": [
+            "earth"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense"
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            4
+          ],
+          "terms": [
+            "earth"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "000714001001000",
+          "ordinal": 7,
+          "morpheme": 2
+        }
+      ],
+      "verseText": "When thus it shall be in the midst of the land among the people, [there shall be] as the shaking of an olive tree, [and] as the gleaning grapes when the vintage is done."
+    },
+    {
+      "stratum": "Prophets:residual-semantic-repeat",
+      "rank": "47d7882c964ea61c81d77456177603ecb120be82962cd2e33f09c46d505a35ff",
+      "ref": [
+        "zechariah",
+        7,
+        3
+      ],
+      "english": "speak",
+      "spans": [
+        [
+          9,
+          14
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "morphology": [
+        [
+          "לֵ/אמֹ֗ר",
+          "H559",
+          "HR/Vqc",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            2
+          ],
+          "terms": [
+            "speak"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "ult",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "saying"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense",
+          "anchors": [
+            [
+              5,
+              3,
+              2
+            ],
+            [
+              4,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "to say"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "000511001001000",
+          "ordinal": 2,
+          "morpheme": 2
+        }
+      ],
+      "verseText": "[And] to speak unto the priests which [were] in the house of the LORD of hosts, and to the prophets, saying, Should I weep in the fifth month, separating myself, as I have done these so many years?"
+    },
+    {
+      "stratum": "Prophets:residual-shared-construction",
+      "rank": "24f18b83c05e60f02e109465c798f215af6b2cc1353c2eaeb2250617a5dc24d8",
+      "ref": [
+        "hosea",
+        13,
+        8
+      ],
+      "english": "them",
+      "spans": [
+        [
+          126,
+          130
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "morphology": [
+        [
+          "וְ/אֹכְלֵ֥/ם",
+          "H398",
+          "HC/Vqi1cs/Sp3mp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "clear",
+          "indices": [
+            21,
+            22,
+            25
+          ],
+          "terms": [
+            "devour",
+            "them",
+            "lion"
+          ],
+          "anchors": [
+            [
+              25,
+              21,
+              6
+            ],
+            [
+              29,
+              25,
+              8
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "asv",
+          "indices": [
+            25,
+            26,
+            27
+          ],
+          "terms": [
+            "devour",
+            "them",
+            "like"
+          ],
+          "anchors": [
+            [
+              25,
+              25,
+              6
+            ],
+            [
+              27,
+              27,
+              8
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            6
+          ],
+          "terms": [
+            "וְ/אֹכְלֵ֥/ם"
+          ],
+          "kind": "pronominal object",
+          "rule": "V-O-ADV-PP"
+        }
+      ],
+      "verseText": "I will meet them as a bear [that is] bereaved [of her whelps], and will rend the caul of their heart, and there will I devour them like a lion: the wild beast shall tear them."
+    },
+    {
+      "stratum": "Prophets:residual-standalone-construction",
+      "rank": "0355f927b05376ca55440e271a3450e4a7b387730fa7160a47c68401a9798842",
+      "ref": [
+        "jeremiah",
+        15,
+        3
+      ],
+      "english": "over",
+      "spans": [
+        [
+          19,
+          23
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "morphology": [
+        [
+          "עֲלֵי/הֶ֜ם",
+          "H5921",
+          "HR/Sp3mp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "clear",
+          "indices": [
+            2,
+            3,
+            6
+          ],
+          "terms": [
+            "appoint",
+            "over",
+            "kinds"
+          ],
+          "anchors": [
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              7,
+              6,
+              3
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "asv",
+          "indices": [
+            3,
+            4,
+            7
+          ],
+          "terms": [
+            "appoint",
+            "over",
+            "kinds"
+          ],
+          "anchors": [
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              7,
+              7,
+              3
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            1
+          ],
+          "terms": [
+            "עֲלֵי/הֶ֜ם"
+          ],
+          "kind": "preposition",
+          "rule": "V-PP-O"
+        }
+      ],
+      "verseText": "And I will appoint over them four kinds, saith the LORD: the sword to slay, and the dogs to tear, and the fowls of the heaven, and the beasts of the earth, to devour and destroy."
+    },
+    {
+      "stratum": "Prophets:residual-typed-attachment",
+      "rank": "0010ba71d080759e4dd018b4caf7b94e96e0a95cc15d95a1db7fe42438081e76",
+      "ref": [
+        "jeremiah",
+        23,
+        39
+      ],
+      "english": "I",
+      "spans": [
+        [
+          97,
+          98
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "morphology": [
+        [
+          "נָתַ֧תִּי",
+          "H5414",
+          "HVqp1cs",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            18,
+            19
+          ],
+          "terms": [
+            "i",
+            "gave"
+          ],
+          "localOwners": [
+            [
+              19,
+              10
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            10
+          ],
+          "terms": [
+            "נָתַ֧תִּי"
+          ],
+          "rule": "V-PP",
+          "kind": "independently glossed subject on the typed host"
+        }
+      ],
+      "verseText": "Therefore, behold, I, even I, will utterly forget you, and I will forsake you, and the city that I gave you and your fathers, [and cast you] out of my presence:"
+    },
+    {
+      "stratum": "Torah:residual-dual-gloss-attachment",
+      "rank": "1ed4731b0c3743d9aacab8e1a1e2f7ba3c183a1558e733bd10c311805855d3d4",
+      "ref": [
+        "genesis",
+        19,
+        34
+      ],
+      "english": "the",
+      "spans": [
+        [
+          40,
+          43
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "morphology": [
+        [
+          "הַ/בְּכִירָה֙",
+          "H1067",
+          "HTd/Ncfsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            9,
+            10
+          ],
+          "terms": [
+            "the",
+            "firstborn"
+          ],
+          "localOwners": [
+            [
+              10,
+              3
+            ]
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            9,
+            10
+          ],
+          "terms": [
+            "the",
+            "firstborn"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            3
+          ],
+          "terms": [
+            "the firstborn"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "And it came to pass on the morrow, that the firstborn said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, [and] lie with him, that we may preserve seed of our father."
+    },
+    {
+      "stratum": "Torah:residual-dual-gloss-unit",
+      "rank": "03a112eebda080bf9cf13bfc5b95844d649172222276170d58304399d98b8d08",
+      "ref": [
+        "genesis",
+        41,
+        25
+      ],
+      "english": "unto Pharaoh",
+      "spans": [
+        [
+          16,
+          20
+        ],
+        [
+          21,
+          28
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "morphology": [
+        [
+          "לְ/פַרְעֹֽה",
+          "H6547",
+          "HR/Np",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            3,
+            4
+          ],
+          "terms": [
+            "unto",
+            "pharaoh"
+          ],
+          "kind": "exact complete English sequence on the installed word"
+        },
+        {
+          "source": "step",
+          "indices": [
+            20,
+            21
+          ],
+          "terms": [
+            "to",
+            "pharaoh"
+          ],
+          "kind": "complete independently authored TAHOT English sequence"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            13
+          ],
+          "terms": [
+            "to pharaoh"
+          ],
+          "kind": "the same complete Cherith English sequence, with verified morphology"
+        }
+      ],
+      "verseText": "And Joseph said unto Pharaoh, The dream of Pharaoh [is] one: God hath shewed Pharaoh what he [is] about to do."
+    },
+    {
+      "stratum": "Torah:residual-named-entity",
+      "rank": "04f1b81900d1607c7c07183105e6affcdf0c120ed776c47caed4d6ec8923bbe6",
+      "ref": [
+        "numbers",
+        10,
+        29
+      ],
+      "english": "Raguel",
+      "spans": [
+        [
+          38,
+          44
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "morphology": [
+        [
+          "רְעוּאֵ֣ל",
+          "H7467",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            8
+          ],
+          "terms": [
+            "raguel"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "tipnr",
+          "indices": [
+            4
+          ],
+          "terms": [
+            "Raguel"
+          ],
+          "kind": "independently disambiguated proper name at the exact verse and native form",
+          "entity": "Jethro@Exo.2.18-Num"
+        }
+      ],
+      "verseText": "And Moses said unto Hobab, the son of Raguel the Midianite, Moses’ father in law, We are journeying unto the place of which the LORD said, I will give it you: come thou with us, and we will do thee good: for the LORD hath spoken good concerning Israel."
+    },
+    {
+      "stratum": "Torah:residual-semantic-lexical",
+      "rank": "01f50b0ddd0cfe42d15e788822d6beff44f1bdd27a6f6342d9d4412365d96ac9",
+      "ref": [
+        "genesis",
+        29,
+        12
+      ],
+      "english": "brother",
+      "spans": [
+        [
+          49,
+          56
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "morphology": [
+        [
+          "אֲחִ֤י",
+          "H251",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            9
+          ],
+          "terms": [
+            "brother"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "berean",
+          "indices": [
+            9
+          ],
+          "terms": [
+            "relative"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense"
+        },
+        {
+          "source": "clear",
+          "indices": [
+            9
+          ],
+          "terms": [
+            "relative"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense"
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            4
+          ],
+          "terms": [
+            "brother"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "000237001002000",
+          "ordinal": 7,
+          "morpheme": 1
+        }
+      ],
+      "verseText": "And Jacob told Rachel that he [was] her father’s brother, and that he [was] Rebekah’s son: and she ran and told her father."
+    },
+    {
+      "stratum": "Torah:residual-semantic-repeat",
+      "rank": "859ad09c224542dbb6eb83abfe63e120255cfee02cd03587cedea82658454439",
+      "ref": [
+        "deuteronomy",
+        1,
+        42
+      ],
+      "english": "said",
+      "spans": [
+        [
+          13,
+          17
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "morphology": [
+        [
+          "וַ/יֹּ֨אמֶר",
+          "H559",
+          "HC/Vqw3ms",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "crosswire",
+          "indices": [
+            3
+          ],
+          "terms": [
+            "said"
+          ],
+          "kind": "exact single KJV lexical boundary"
+        },
+        {
+          "source": "berean",
+          "indices": [
+            3
+          ],
+          "terms": [
+            "said"
+          ],
+          "kind": "independently positioned lexical rendering of the same sense",
+          "anchors": [
+            [
+              2,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "source": "ubs",
+          "indices": [
+            0
+          ],
+          "terms": [
+            "to say"
+          ],
+          "kind": "exact positioned UBS semantic sense",
+          "sense": "000511001001000",
+          "ordinal": 2,
+          "morpheme": 2
+        }
+      ],
+      "verseText": "And the LORD said unto me, Say unto them, Go not up, neither fight; for I [am] not among you; lest ye be smitten before your enemies."
+    },
+    {
+      "stratum": "Torah:residual-shared-construction",
+      "rank": "058fae9dbed7a2068eb23802caebb06604f1b3da99a387d19e2a5f0ba818b3e3",
+      "ref": [
+        "deuteronomy",
+        27,
+        9
+      ],
+      "english": "of",
+      "spans": [
+        [
+          139,
+          141
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "morphology": [
+        [
+          "לַ/יהוָ֖ה",
+          "H3068",
+          "HR/Np",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "berean",
+          "indices": [
+            22,
+            23,
+            27
+          ],
+          "terms": [
+            "people",
+            "of",
+            "god"
+          ],
+          "anchors": [
+            [
+              24,
+              22,
+              14
+            ],
+            [
+              29,
+              27,
+              16
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "clear",
+          "indices": [
+            22,
+            23,
+            27
+          ],
+          "terms": [
+            "people",
+            "of",
+            "god"
+          ],
+          "anchors": [
+            [
+              24,
+              22,
+              14
+            ],
+            [
+              29,
+              27,
+              16
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            15
+          ],
+          "terms": [
+            "לַ/יהוָ֖ה"
+          ],
+          "kind": "preposition",
+          "rule": "ADV-V-PP-PP"
+        }
+      ],
+      "verseText": "And Moses and the priests the Levites spake unto all Israel, saying, Take heed, and hearken, O Israel; this day thou art become the people of the LORD thy God."
+    },
+    {
+      "stratum": "Torah:residual-standalone-construction",
+      "rank": "013793d4e416c2a9fb323629ca868c5ce4e2290352f1d66393b4837b6a4cbb97",
+      "ref": [
+        "genesis",
+        10,
+        28
+      ],
+      "english": "and",
+      "spans": [
+        [
+          23,
+          26
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "morphology": [
+        [
+          "וְ/אֶת",
+          "H853",
+          "HC/To",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "ult",
+          "indices": [
+            3,
+            4,
+            5
+          ],
+          "terms": [
+            "abimael",
+            "and",
+            "sheba"
+          ],
+          "anchors": [
+            [
+              3,
+              3,
+              3
+            ],
+            [
+              5,
+              5,
+              5
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "asv",
+          "indices": [
+            3,
+            4,
+            5
+          ],
+          "terms": [
+            "abimael",
+            "and",
+            "sheba"
+          ],
+          "anchors": [
+            [
+              3,
+              3,
+              3
+            ],
+            [
+              5,
+              5,
+              5
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            4
+          ],
+          "terms": [
+            "וְ/אֶת"
+          ],
+          "kind": "connector",
+          "rule": "O2CL"
+        }
+      ],
+      "verseText": "And Obal, and Abimael, and Sheba,"
+    },
+    {
+      "stratum": "Torah:residual-typed-attachment",
+      "rank": "0008f7f7cd4f3788d68951f4f0070477a535c1e5e6fc2499b9908358b5ae2462",
+      "ref": [
+        "deuteronomy",
+        28,
+        36
+      ],
+      "english": "thou",
+      "spans": [
+        [
+          149,
+          153
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "morphology": [
+        [
+          "וְ/עָבַ֥דְתָּ",
+          "H5647",
+          "HC/Vqq2ms",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            28,
+            29
+          ],
+          "terms": [
+            "thou",
+            "serve"
+          ],
+          "localOwners": [
+            [
+              29,
+              15
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            15
+          ],
+          "terms": [
+            "וְ/עָבַ֥דְתָּ"
+          ],
+          "rule": "V-ADV-O",
+          "kind": "independently glossed subject on the typed host"
+        }
+      ],
+      "verseText": "The LORD shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone."
+    }
+  ],
+  "finalImplicit": [
+    {
+      "stratum": "History:English article",
+      "rank": "01e33fc4192977cc29e0b13e8dfb81f40c75f9478b457eeb639301c25d5f3d83",
+      "ref": [
+        "2-kings",
+        2,
+        3
+      ],
+      "english": "the",
+      "spans": [
+        [
+          111,
+          114
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "morphology": [
+        [
+          "יְהוָ֛ה",
+          "H3068",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            21,
+            22
+          ],
+          "terms": [
+            "the",
+            "lord"
+          ],
+          "localOwners": [
+            [
+              22,
+              13
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            13
+          ],
+          "terms": [
+            "יְהוָ֛ה"
+          ],
+          "rule": "ADV-S-V-O-PP",
+          "kind": "divine name with no native article"
+        }
+      ],
+      "verseText": "And the sons of the prophets that [were] at Beth-el came forth to Elisha, and said unto him, Knowest thou that the LORD will take away thy master from thy head to day? And he said, Yea, I know [it;] hold ye your peace."
+    },
+    {
+      "stratum": "Poetry:English article",
+      "rank": "16a215be3cf271b2c62d936f282a49e272959d3d17b1569a6277c2be5983a9b7",
+      "ref": [
+        "psalms",
+        78,
+        39
+      ],
+      "english": "a",
+      "spans": [
+        [
+          46,
+          47
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "morphology": [
+        [
+          "ר֥וּחַ",
+          "H7307",
+          "HNcbsa",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            8,
+            9
+          ],
+          "terms": [
+            "a",
+            "wind"
+          ],
+          "localOwners": [
+            [
+              9,
+              4
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            4
+          ],
+          "terms": [
+            "ר֥וּחַ"
+          ],
+          "rule": "NpAdjp",
+          "kind": "singular indefinite nominal phrase"
+        }
+      ],
+      "verseText": "For he remembered that they [were but] flesh; a wind that passeth away, and cometh not again."
+    },
+    {
+      "stratum": "Poetry:English infinitive marker",
+      "rank": "13956a5117f9cc081b61eda792130dc0986743a554f664b9c6cacf7d360afbd8",
+      "ref": [
+        "job",
+        33,
+        32
+      ],
+      "english": "to",
+      "spans": [
+        [
+          62,
+          64
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "morphology": [
+        [
+          "צַדְּקֶֽ/ךָּ",
+          "H6663",
+          "HVpc/Sp2ms",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "ult",
+          "indices": [
+            9,
+            10,
+            11
+          ],
+          "terms": [
+            "desire",
+            "to",
+            "justify"
+          ],
+          "anchors": [
+            [
+              12,
+              9,
+              6
+            ],
+            [
+              14,
+              11,
+              7
+            ]
+          ],
+          "kind": "exact complete English extent between verified independent owners"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            7
+          ],
+          "terms": [
+            "צַדְּקֶֽ/ךָּ"
+          ],
+          "kind": "bare native infinitive",
+          "rule": "ClCl"
+        }
+      ],
+      "verseText": "If thou hast any thing to say, answer me: speak, for I desire to justify thee."
+    },
+    {
+      "stratum": "Prophets:English article",
+      "rank": "0c758fe90d56baa121a08f6945c6ce4bf2be7b87e348020b5cb8a1b6129871f4",
+      "ref": [
+        "jeremiah",
+        8,
+        12
+      ],
+      "english": "the",
+      "spans": [
+        [
+          227,
+          230
+        ]
+      ],
+      "positions": [
+        18
+      ],
+      "morphology": [
+        [
+          "יְהוָֽה",
+          "H3068",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            39,
+            40
+          ],
+          "terms": [
+            "the",
+            "lord"
+          ],
+          "localOwners": [
+            [
+              40,
+              18
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            18
+          ],
+          "terms": [
+            "יְהוָֽה"
+          ],
+          "rule": "V-S",
+          "kind": "divine name with no native article"
+        }
+      ],
+      "verseText": "Were they ashamed when they had committed abomination? nay, they were not at all ashamed, neither could they blush: therefore shall they fall among them that fall: in the time of their visitation they shall be cast down, saith the LORD."
+    },
+    {
+      "stratum": "Torah:English article",
+      "rank": "0573b82d3b8043b7c7d5d715a184bb2cc051dd65f3d17f357c6363167db60fe6",
+      "ref": [
+        "numbers",
+        6,
+        26
+      ],
+      "english": "The",
+      "spans": [
+        [
+          0,
+          3
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "morphology": [
+        [
+          "יְהוָ֤ה",
+          "H3068",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "proof": [
+        {
+          "source": "reader",
+          "indices": [
+            0,
+            1
+          ],
+          "terms": [
+            "the",
+            "lord"
+          ],
+          "localOwners": [
+            [
+              1,
+              1
+            ]
+          ],
+          "kind": "exact eligible KJV extent with verified neighboring ownership"
+        },
+        {
+          "source": "macula",
+          "indices": [
+            1
+          ],
+          "terms": [
+            "יְהוָ֤ה"
+          ],
+          "rule": "V-S-O-PP",
+          "kind": "divine name with no native article"
+        }
+      ],
+      "verseText": "The LORD lift up his countenance upon thee, and give thee peace."
+    }
+  ],
+  "narrowed": [
+    {
+      "ref": [
+        "genesis",
+        19,
+        28
+      ],
+      "english": "country",
+      "spans": [
+        [
+          117,
+          124
+        ]
+      ],
+      "rejectedPositions": [
+        14
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "exodus",
+        25,
+        40
+      ],
+      "english": "look",
+      "spans": [
+        [
+          4,
+          8
+        ]
+      ],
+      "rejectedPositions": [
+        0
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "exodus",
+        31,
+        5
+      ],
+      "english": "carving",
+      "spans": [
+        [
+          48,
+          55
+        ]
+      ],
+      "rejectedPositions": [
+        3
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "leviticus",
+        8,
+        34
+      ],
+      "english": "done",
+      "spans": [
+        [
+          11,
+          15
+        ]
+      ],
+      "rejectedPositions": [
+        1
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "deuteronomy",
+        2,
+        2
+      ],
+      "english": "saying",
+      "spans": [
+        [
+          28,
+          34
+        ]
+      ],
+      "rejectedPositions": [
+        0
+      ],
+      "explanation": "The printed participle belongs to the later infinitive of speech."
+    },
+    {
+      "ref": [
+        "deuteronomy",
+        9,
+        4
+      ],
+      "english": "Speak",
+      "spans": [
+        [
+          0,
+          5
+        ]
+      ],
+      "rejectedPositions": [
+        1
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "judges",
+        15,
+        16
+      ],
+      "english": "jaw",
+      "spans": [
+        [
+          72,
+          75
+        ]
+      ],
+      "rejectedPositions": [
+        6
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "judges",
+        20,
+        33
+      ],
+      "english": "place",
+      "spans": [
+        [
+          47,
+          52
+        ]
+      ],
+      "rejectedPositions": [
+        4
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "1-kings",
+        22,
+        25
+      ],
+      "english": "chamber",
+      "spans": [
+        [
+          87,
+          94
+        ]
+      ],
+      "rejectedPositions": [
+        9
+      ],
+      "explanation": "The two adjacent room forms support an inner-room phrase. The sources do not support its internal English partition."
+    },
+    {
+      "ref": [
+        "2-kings",
+        23,
+        26
+      ],
+      "english": "wrath",
+      "spans": [
+        [
+          69,
+          74
+        ]
+      ],
+      "rejectedPositions": [
+        5
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "2-chronicles",
+        18,
+        24
+      ],
+      "english": "chamber",
+      "spans": [
+        [
+          86,
+          93
+        ]
+      ],
+      "rejectedPositions": [
+        9
+      ],
+      "explanation": "The parallel inner-room phrase needs separate exact internal scope evidence."
+    },
+    {
+      "ref": [
+        "proverbs",
+        27,
+        23
+      ],
+      "english": "know",
+      "spans": [
+        [
+          20,
+          24
+        ]
+      ],
+      "rejectedPositions": [
+        1
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "isaiah",
+        62,
+        5
+      ],
+      "english": "marry",
+      "spans": [
+        [
+          60,
+          65
+        ]
+      ],
+      "rejectedPositions": [
+        4
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "jeremiah",
+        2,
+        32
+      ],
+      "english": "forget",
+      "spans": [
+        [
+          11,
+          17
+        ]
+      ],
+      "rejectedPositions": [
+        0
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "jeremiah",
+        6,
+        22
+      ],
+      "english": "country",
+      "spans": [
+        [
+          60,
+          67
+        ]
+      ],
+      "rejectedPositions": [
+        6
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "jeremiah",
+        23,
+        8
+      ],
+      "english": "country",
+      "spans": [
+        [
+          102,
+          109
+        ]
+      ],
+      "rejectedPositions": [
+        12
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "ezekiel",
+        39,
+        17
+      ],
+      "english": "Speak",
+      "spans": [
+        [
+          47,
+          52
+        ]
+      ],
+      "rejectedPositions": [
+        4
+      ],
+      "explanation": "The command to speak follows the preceding reporting formula and uses a different original verb position."
+    },
+    {
+      "ref": [
+        "hosea",
+        6,
+        2
+      ],
+      "english": "revive",
+      "spans": [
+        [
+          23,
+          29
+        ]
+      ],
+      "rejectedPositions": [
+        0
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "micah",
+        2,
+        12
+      ],
+      "english": "assemble",
+      "spans": [
+        [
+          14,
+          22
+        ]
+      ],
+      "rejectedPositions": [
+        1
+      ],
+      "explanation": "The new procedure did not establish an exact anchor in the same English clause."
+    },
+    {
+      "ref": [
+        "haggai",
+        1,
+        2
+      ],
+      "english": "say",
+      "spans": [
+        [
+          53,
+          56
+        ]
+      ],
+      "rejectedPositions": [
+        1
+      ],
+      "explanation": "The local plural subject belongs to the later original verb. The earlier verb reports the LORD’s speech."
+    }
+  ]
+}

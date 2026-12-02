@@ -17,7 +17,12 @@ const {loadSource,readAlignment,readOriginal,positionedVerse,manuscriptMatches}=
 const {loadPackage,validatePackageVerse}=require('./clear-bible-alignment');
 const {asvSequence,positionedSequence,sequenceCandidates}=require('./word-study-kjv-ot-sequence');
 const {clauseCandidates}=require('./word-study-kjv-ot-clauses');
-const {syntaxCandidates}=require('./word-study-kjv-ot-syntax');
+const {syntaxCandidates,verifiedSyntax}=require('./word-study-kjv-ot-syntax');
+const {classify,inventory}=require('./word-study-kjv-ot-residual-inventory');
+const {boundedGrammar,structuredHosts,dualGloss,consolidateResidual}=require('./word-study-kjv-ot-residual-grammar');
+const {lexicalResidual}=require('./word-study-kjv-ot-residual-lexical');
+const {loadEvidence}=require('./word-study-kjv-ubs-senses');
+const {loadEntities}=require('./word-study-kjv-step-entities');
 const {canonical}=require('./word-study-kjv-morphology');
 
 const kjvOrder=canon.order('kjv');
@@ -72,7 +77,7 @@ function collectGlossPairs(out,context,records,alignment,tags,donors,candidates)
   }
 }
 
-async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section='all',reviewCatalog,pairFile,directAgreement=false,clauses=false,edges=false,syntaxPath,constituents=false,finite=false,retokenized=false}){
+async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section='all',reviewCatalog,pairFile,directAgreement=false,clauses=false,edges=false,syntaxPath,constituents=false,finite=false,retokenized=false,residual=false,residualGrammar=false,ubsPath,tipnrPath}){
   const selected=section==='all'?kjvOrder.slice(0,39):sections[section];
   if(!selected) throw Error('Unknown OT section '+section);
   const crosswire=sourceFiles(osis,scrivener,notice).rows;
@@ -82,6 +87,9 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
   const names=fs.readdirSync(asvPath).filter(name=>/^\d\d-[A-Z0-9]{3}\.usx$/.test(name));
   const sourceByBook=new Map(canon.sourceBooks('kjv').map(([code,id])=>[id,names.find(name=>name.endsWith('-'+code+'.usx'))]));
   const candidates=[],conflicts=[],books={},pairs={},notes=[];
+  const residualInventory=residual?inventory():null;
+  const semantic=ubsPath?loadEvidence(ubsPath,syntaxPath,null,{glossOnly:true}):null;
+  const entities=tipnrPath?loadEntities(tipnrPath):null;
   const disputes=clauses||syntaxPath?require('../docs/shell-101-kjv-comparison-disputes.json').conflicts:[];
   const withheld=syntaxPath?require('../docs/shell-102-kjv-circular-anchor-withheld.json').occurrences:[];
   const protectedRows=Map.groupBy([...disputes,...withheld],row=>[row.bookId,row.chapter,row.verse].join(':'));
@@ -103,7 +111,7 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
         syntaxRows=JSON.parse(bytes);
       }
     }
-    if(!records.length)return;
+    if(!records.length&&!residual)return;
     const [book,osisName]=crosswalk.get(bookId),ref=chapter+':'+verse;
     const osisReference=[osisName,chapter,verse].join('.');
     const raw=crosswire.get(osisReference);
@@ -131,7 +139,19 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
       (nativeSources[i]??=[]).push('step');
     }
     const coordinate=[bookId,chapter,verse].join(':');
-    const result=syntaxPath?syntaxCandidates(reader,records,tags,donors,alignment,verseText,syntaxRows[ref],protectedRows.get(coordinate),{constituents,finite,retokenized}):
+    if(residualInventory){
+      residualInventory.add(context,classify({context,records,alignment,reader,tags,donors,
+        input:syntaxRows[ref],protectedRows:protectedRows.get(coordinate)||[]}));
+      return;
+    }
+    const residualSyntax=residualGrammar?verifiedSyntax(syntaxRows[ref],records,'scoped'):null;
+    const locked=protectedRows.get(coordinate)||[];
+    const result=residualGrammar?consolidateResidual([
+      boundedGrammar(reader,records,donors,alignment,residualSyntax,verseText,locked),
+      structuredHosts(reader,records,tags,alignment,residualSyntax,verseText,locked),
+      dualGloss(reader,records,tags,donors,alignment,residualSyntax,verseText,locked),
+      lexicalResidual(context,reader,records,tags,donors,alignment,residualSyntax,semantic,entities,locked)],alignment):
+      syntaxPath?syntaxCandidates(reader,records,tags,donors,alignment,verseText,syntaxRows[ref],protectedRows.get(coordinate),{constituents,finite,retokenized}):
       clauses?clauseCandidates(reader,records,tags,donors,alignment,nativeSources,verseText,
       protectedRows.get(coordinate),new Set(alignment?.reviewNotes?.map(note=>note[0])),edges):
       sequenceCandidates(reader,records,tags,donors,alignment,nativeSources,verseText,directAgreement);
@@ -153,9 +173,12 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
     summary.groups+=result.candidates.length;
     summary.words+=result.candidates.reduce((n,row)=>n+row.spans.length,0);
   }});
+  if(residualInventory)return residualInventory.close();
   if(pairFile)fs.writeFileSync(pairFile,JSON.stringify(pairs)+'\n');
-  if(syntaxPath)return {strategy:'syntax',section,books,candidates,notes,protectedCases:disputes.length,
-    protectedCircularWords:withheld.reduce((sum,row)=>sum+row.spans.length,0),syntaxRevision:syntaxManifest.revision};
+  if(syntaxPath)return {strategy:residualGrammar?'residual':'syntax',section,books,candidates,notes,protectedCases:disputes.length,
+    protectedCircularWords:withheld.reduce((sum,row)=>sum+row.spans.length,0),syntaxRevision:syntaxManifest.revision,
+    ...(semantic&&{semanticRevision:semantic.manifest.revision,semanticStats:semantic.stats}),
+    ...(entities&&{tipnr:{revision:entities.revision,sha256:entities.sha256}})};
   return clauses?{strategy:'clause',section,books,candidates,notes,protectedCases:disputes.length}:{section,books,candidates,conflicts};
 }
 
@@ -167,13 +190,19 @@ if(require.main===module){
   const constituents=process.argv.includes('--syntax-constituents');
   const finite=process.argv.includes('--syntax-finite');
   const retokenized=process.argv.includes('--syntax-retokenized');
-  if(clauses&&directAgreement||edges&&!clauses||syntax&&(clauses||directAgreement)||(constituents||finite||retokenized)&&!syntax)throw Error('Select a compatible evidence method');
-  const [stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,output,section,reviewCatalog,optional]=process.argv.slice(2).filter(value=>!value.startsWith('--'));
+  const residual=process.argv.includes('--residual-inventory');
+  const residualGrammar=process.argv.includes('--residual-grammar');
+  if(clauses&&directAgreement||edges&&!clauses||syntax&&(clauses||directAgreement)||(constituents||finite||retokenized||residual||residualGrammar)&&!syntax)throw Error('Select a compatible evidence method');
+  const [stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,output,section,reviewCatalog,optional,ubsPath,tipnrPath]=process.argv.slice(2).filter(value=>!value.startsWith('--'));
   if(syntax&&!optional)throw Error('Expected a separate pinned MACULA syntax snapshot');
   if(!output)throw Error('Expected STEP, Berean, ASV, CrossWire, Scrivener, notice, Clear.Bible, ULT, UHB and output paths');
   audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section,reviewCatalog,
-    pairFile:syntax?null:optional,syntaxPath:syntax?optional:null,directAgreement,clauses,edges,constituents,finite,retokenized}).then(report=>{
+    pairFile:syntax?null:optional,syntaxPath:syntax?optional:null,directAgreement,clauses,edges,constituents,finite,retokenized,residual,residualGrammar,ubsPath,tipnrPath}).then(report=>{
     fs.writeFileSync(output,JSON.stringify(report)+'\n');
+    if(residual){
+      console.log(JSON.stringify({total:report.count,categories:report.categories,wordTotals:report.wordTotals}));
+      return;
+    }
     console.log(JSON.stringify({section:report.section,books:Object.keys(report.books).length,
       groups:report.candidates.length,words:report.candidates.reduce((n,row)=>n+row.spans.length,0),
       ...(clauses||syntax?{implicit:report.notes.length,protectedCases:report.protectedCases}:{conflicts:report.conflicts.length})}));

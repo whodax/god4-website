@@ -425,6 +425,12 @@ var WordStudyController = (function createWordStudyController(){
         if(definition){
           contextualDefinition = true;
           setPanelState('available',study,definition);
+        }else{
+          alignmentApi.lookupKjvContext?.(study,result.records,activeAlignment)?.then(function(contextual){
+            if(!current()||!contextual)return;
+            contextualDefinition = true;
+            setPanelState('available',study,contextual);
+          }).catch(function(){});
         }
       }).catch(function(){
         if(current() && !originalRenderedProvisionally) clearOriginalLanguage();

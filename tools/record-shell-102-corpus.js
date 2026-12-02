@@ -3,6 +3,7 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
+const {createHash}=require('node:crypto');
 const {run,runtime}=require('./audit-word-study-corpus');
 const {inventoryFor}=require('./word-study-kjv-inventory');
 const fields=['eligible','direct','sharedOrGrammatical','multiTokenOrCompound','alternateOrAdjacentWitness','implicit','unresolved'];
@@ -11,19 +12,21 @@ const sum=(a,b)=>a.map((value,i)=>value+b[i]);
 const key=({bookId,chapter,verse})=>[bookId,chapter,verse].join(':');
 const json=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 
-async function record(snapshot,publication,evidence){
-  const syntax=evidence.strategy==='syntax';
-  const baseline=syntax?require('../docs/shell-102-kjv-inventory.json'):require('../docs/shell-101-kjv-inventory.json');
-  const baselineRuntime=syntax?'323789876263272ed75aa35d547cbf7f86161376':'5546dd284538294d6cc13348e799351cf05542bb';
-  const priorNotes=syntax?require('../docs/shell-102-kjv-ot-adjudication.json').corpus[5]:2;
-  const sourceBits={step:1,berean:2,asv:4,ult:8,clear:16,...(syntax?{macula:32,crosswire:64}:{})};
+async function record(snapshot,publication,evidence,contextCatalog){
+  const residual=evidence.strategy==='residual';
+  const syntax=evidence.strategy==='syntax'||residual;
+  const baseline=residual?require('../docs/shell-103-kjv-inventory.json'):syntax?require('../docs/shell-102-kjv-inventory.json'):require('../docs/shell-101-kjv-inventory.json');
+  const baselineRuntime=residual?'ce01857e52ba30c4d1ac8698b35b9084402461ac':
+    syntax?'323789876263272ed75aa35d547cbf7f86161376':'5546dd284538294d6cc13348e799351cf05542bb';
+  const priorNotes=residual?require('../docs/shell-103-kjv-ot-adjudication.json').corpus[5]:syntax?require('../docs/shell-102-kjv-ot-adjudication.json').corpus[5]:2;
+  const sourceBits={step:1,berean:2,asv:4,ult:8,clear:16,...(syntax?{macula:32,crosswire:64}:{}),...(residual?{reader:128,tipnr:256,ubs:512}:{})};
   const engine=runtime();
   const precedence=fs.readFileSync(path.join(snapshot,'alignment.js'),'utf8');
   const byBook={};
   const notesByVerse=Map.groupBy(evidence.notes,key);
   const wholePhrases={corpus:0,books:{}};
   let verifiedNotes=0;
-  const audit=await run({definitionBaseline:precedence,definitionBaselineStage:syntax?103:102,definitionBaselineCatalog:snapshot,
+  const audit=await run({definitionBaseline:precedence,definitionBaselineStage:residual?104:syntax?103:102,definitionBaselineCatalog:snapshot,contextCatalog,
     inspectKjvVerse(context,records,alignment,eligible){
       const {bookId,chapter}=context;
       if(!Object.hasOwn(baseline.books,bookId)||!Object.hasOwn(evidence.books,bookId))return;
@@ -90,7 +93,7 @@ async function record(snapshot,publication,evidence){
   const mapped={};
   for(const row of evidence.candidates){
     const bits=row.sources.reduce((mask,source)=>mask|sourceBits[source],0);
-    const method=methods.indexOf(row.method),pass=passNames.indexOf(row.pass);
+    const method=methods.indexOf(row.method),pass=residual?0:passNames.indexOf(row.pass);
     assert.ok(bits&&method>=0&&pass>=0);
     const chapter=(mapped[row.bookId]??={})[row.chapter]??={};
     (chapter[row.verse]??=[]).push([row.spans,row.positions,bits,method,pass]);
@@ -101,17 +104,38 @@ async function record(snapshot,publication,evidence){
     sources:sourceBits,methods,passes:evidence.passes,protectedSourceComparisons:evidence.protectedCases,
     ...(syntax?{protectedPriorCircularOccurrences:evidence.protectedCircularWords,syntaxRevision:evidence.syntaxRevision}:{}),
     publication:publication.stats,books:mapped};
+  if(residual){
+    const inventory=require('../docs/shell-104-kjv-ot-residual.json');
+    const populations=Object.fromEntries(Object.keys(inventory.categories).map(name=>[name,{aligned:0,implicit:0}]));
+    function compare(row,span,kind){
+      const unresolved=inventory.books[row.bookId]?.chapters[row.chapter]?.[row.verse]||[];
+      let point=-1;
+      for(let i=0;i<unresolved.length;i+=3)if(unresolved[i]===span[0]&&unresolved[i]+unresolved[i+1]===span[1]){point=i;break;}
+      assert.ok(point>=0,key(row)+' did not belong to the exact accepted residual');
+      for(const [name,flag] of Object.entries(inventory.flags))if(unresolved[point+2]&flag)populations[name][kind]++;
+    }
+    for(const row of evidence.candidates)for(const span of row.spans)compare(row,span,'aligned');
+    for(const row of evidence.notes)compare(row,[row.start,row.end],'implicit');
+    scopeEvidence.categories=populations;
+    scopeEvidence.semanticRevision=evidence.semanticRevision;
+    scopeEvidence.tipnr=evidence.tipnr;
+  }
   const notes={baseline:baselineRuntime,kind:'Established English renderings without individual native owners',
     notes:Object.fromEntries(notesByVerse)};
   return {inventory,scopeEvidence,inventoryByScope,notes};
 }
 
 if(require.main===module){
-  const [baselineDirectory,publication,evidence,mode]=process.argv.slice(2);
+  const [baselineDirectory,publication,evidence,mode,contextCatalog]=process.argv.slice(2);
   if(!baselineDirectory||!publication||!evidence||!['--write','--check'].includes(mode))
     throw Error('Expected previous-shell baseline folder, manifest, evidence and --write or --check');
-  const source=json(evidence),shell=source.strategy==='syntax'?103:102;
-  record(baselineDirectory,json(publication),source).then(({inventory,scopeEvidence,inventoryByScope,notes})=>{
+  const source=json(evidence),shell=source.strategy==='residual'?104:source.strategy==='syntax'?103:102;
+  if(shell===104){
+    assert.ok(contextCatalog,'Expected the generated KJV contextual catalog');
+    source.passes=[{name:'Shell 103 frozen baseline',checksum:createHash('sha256').update(fs.readFileSync(evidence)).digest('hex'),
+      groups:source.candidates.length,words:source.candidates.reduce((n,row)=>n+row.spans.length,0),implicit:source.notes.length}];
+  }
+  record(baselineDirectory,json(publication),source,contextCatalog).then(({inventory,scopeEvidence,inventoryByScope,notes})=>{
     for(const [name,record] of [['inventory',inventory],['ot-evidence',scopeEvidence],['ot-adjudication',inventoryByScope],['ot-implicit',notes]]){
       const file=path.resolve(__dirname,'../docs/shell-'+shell+'-kjv-'+name+'.json');
       const bytes=JSON.stringify(record)+'\n';
