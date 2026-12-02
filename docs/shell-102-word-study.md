@@ -124,7 +124,7 @@ Cloudflare Pages reported success for runtime commit 323789876263272ed75aa35d547
 
 ## Targeted physical acceptance
 
-Both Shell 102 checks await project owner confirmation.
+The project owner confirmed both Shell 102 device checks passed on December 2, 2026.
 
-1. **Android touchscreen, KJV Genesis 1:6.** Tap the first and last *waters*. Verify Hebrew token 6 and token 11 respectively. Tap token 11 to highlight only the last occurrence of *waters*. Close Word Study, reload offline with KJV retained, and repeat.
-2. **Android TalkBack, KJV Ezra 4:13 and Genesis 4:16.** In Ezra, activate the *and* before *the walls*. Verify Aramaic token 10 is announced, activating it highlights *and the walls*, and closing returns focus to *and*. In Genesis, activate *the* in *the land of Nod*. Verify the definiteness explanation is available and no original token turns gold.
+1. **Passed · Android touchscreen, KJV Genesis 1:6.** Tap the first and last *waters*. Verify Hebrew token 6 and token 11 respectively. Tap token 11 to highlight only the last occurrence of *waters*. Close Word Study, reload offline with KJV retained, and repeat.
+2. **Passed · Android TalkBack, KJV Ezra 4:13 and Genesis 4:16.** In Ezra, activate the *and* before *the walls*. Verify Aramaic token 10 is announced, activating it highlights *and the walls*, and closing returns focus to *and*. In Genesis, activate *the* in *the land of Nod*. Verify the definiteness explanation is available and no original token turns gold.
