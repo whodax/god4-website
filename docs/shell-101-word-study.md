@@ -113,7 +113,7 @@ The one-worker hosted Chromium run passed all eight cases and exited 0. It cover
 
 ## Targeted physical acceptance
 
-The device checks below await project owner confirmation.
+The project owner confirmed both device checks passed on December 1, 2026.
 
-1. **Android touchscreen, KJV 1 Chronicles 24:14.** Select *sixteenth*. Verify that two Hebrew tokens turn gold and selecting either returns to *sixteenth*. Close Word Study and repeat after an offline reload with KJV retained.
-2. **Android TalkBack, KJV Ezra 7:12.** Activate the first *of* in *king of kings*. Verify Aramaic token 2 is announced. Activate it and verify reverse highlighting of *king of*, then close Word Study and verify focus returns to *of*. In Numbers 20:16, activate *when* and verify that it explains the temporal relationship without a gold token.
+1. **Passed · Android touchscreen, KJV 1 Chronicles 24:14.** Select *sixteenth*. Verify that two Hebrew tokens turn gold and selecting either returns to *sixteenth*. Close Word Study and repeat after an offline reload with KJV retained.
+2. **Passed · Android TalkBack, KJV Ezra 7:12 and Numbers 20:16.** Activate the first *of* in *king of kings*. Verify Aramaic token 2 is announced. Activate it and verify reverse highlighting of *king of*, then close Word Study and verify focus returns to *of*. In Numbers 20:16, activate *when* and verify that it explains the temporal relationship without a gold token.
