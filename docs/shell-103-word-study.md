@@ -116,7 +116,7 @@ Cloudflare Pages reported success for runtime commit `ce01857e52ba30c4d1ac8698b3
 
 ## Targeted physical acceptance
 
-Both checks await project-owner confirmation on the Shell 103 development preview.
+The project owner confirmed both checks passed on the Shell 103 development preview on December 2, 2026.
 
-1. **Android touchscreen, KJV Psalm 24:10.** Tap the first *glory*. Confirm Hebrew tokens 4 and 5 turn gold. Tap either token and confirm the first *King of glory* highlights as one phrase. Close Word Study and check focus returns to *glory*.
-2. **Android TalkBack, KJV Job 1:14.** Activate *there*. Confirm the explanation says it introduces the subject after the verb and provides no gold owner. Close Word Study and confirm TalkBack returns to *there*.
+1. **Passed · Android touchscreen, KJV Psalm 24:10.** The first *glory* highlighted Hebrew tokens 4 and 5. Activating either native token highlighted the first *King of glory* as one phrase. Closing Word Study returned focus to *glory*.
+2. **Passed · Android TalkBack, KJV Job 1:14.** Activating *there* explained its presentational role without a gold owner. Closing Word Study returned TalkBack focus to *there*.
