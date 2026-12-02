@@ -136,6 +136,10 @@ The ordinary read-aloud fixture expected the chapter transition message to remai
 
 Shell 103's cache 94 update prompt stayed hidden through one original 5,000 ms assertion. The failure happened before offline Word Study. Three serial isolated replays passed at the original deadline, with no specific cause established for the first delay. [Shell 103 local verification](shell-103-word-study.md#local-verification)
 
+## Hosted verification
+
+Cloudflare Pages reported success for runtime commit `f800e7eb6af117c33d6619a2566fdb03700956bf`. All 2,147 hosted files matched the exact Git blobs, including the review shards, combined route and all contextual chapter files. The homepage returned the `noindex` X-Robots-Tag. Seven hosted Chromium cases passed on one worker. They cover the delayed definition and close race, exact Hebrew, Greek and Aramaic ownership, the new implicit infinitive, and preserved adjacent and alternate Greek evidence and offline Word Study. The checksum and browser checks both exited 0. [Development preview](https://595f3e68.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/143732467895), [Hosted verification record](shell-104-hosted-verification.json)
+
 ## Targeted physical acceptance
 
 Both checks are pending project owner confirmation on the Shell 104 development preview.
