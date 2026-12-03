@@ -51,6 +51,10 @@ node tools/build-kjv-catalog-route.js --check
 
 Chromium measured 22 startup scripts and 290,674 decoded JavaScript bytes, 240 bytes below the 290,914-byte limit. The combined catalog route is 111,608 decoded bytes. The alignment and alternate-reading code load with Word Study. The Malachi test confirms the reviewed definition and exact Hebrew owner after retained KJV data is loaded offline.
 
+## Hosted verification
+
+Cloudflare Pages published runtime commit `c6ad4bb7eb50a17c7b058d5be74b595952f6affe` on the development branch. All 2,223 hosted files matched their exact Git blobs. The homepage returned the `noindex` X-Robots-Tag. All 15 hosted Chromium cases passed on one worker, including the new whole-book interactions, retained offline use, delayed definition and focus checks, exact Greek witness labels, Aramaic gold ownership, and the constrained Exodus 7:1 selection. The checksum and browser checks both exited 0. [Development preview](https://cbd6cd48.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/144606914894), [Hosted verification record](shell-107-hosted-verification.json)
+
 ## Targeted Android acceptance
 
 Both Shell 106 checks are recorded as owner-confirmed passes. These are the two new Shell 107 checks, pending owner confirmation. [Shell 106 acceptance record](shell-106-word-study.md#targeted-android-acceptance)
