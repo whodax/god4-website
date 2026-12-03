@@ -26,7 +26,7 @@
     "source": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
     "license": "Public domain",
     "responseEndpoint": "https://www.sefaria.org/api/texts/{book}.{chapter}",
-    "checksumPolicy": "SHA-256 of the response bytes reviewed. Sefaria response metadata can change; the edition and passage are recorded separately.",
+    "checksumPolicy": "SHA-256 of the response bytes reviewed. Sefaria response metadata can change. The edition and passage are recorded separately.",
     "responses": {
       "Obadiah.1": "cd41db881c7b00b24ba672d093a6cb92a9abf850ffdcbb789fdc67d839141899",
       "Haggai.1": "32c7d57d1e3aedbc2a018d5789cb5dc6f11706106d4386ee7d44fb4384950c59",
@@ -35,15 +35,15 @@
       "Nahum.2": "11add5b807e97f9096d0fbb51de165a90e222daebfb0140dddb1a84f203b58e0",
       "Nahum.3": "d6712cc6441d65503d9b06cb2f1ee7edc3edd2e62fc342a1153349c3c3edada1"
     },
-    "versification": "The JPS and Hebrew Nahum 2:1 correspond to KJV Nahum 1:15; JPS and Hebrew Nahum 2:2–14 correspond to KJV Nahum 2:1–13. Chapter 3 uses the same verse numbers."
+    "versification": "JPS and Hebrew Nahum 2:1 correspond to KJV Nahum 1:15. JPS and Hebrew Nahum 2:2–14 correspond to KJV Nahum 2:1–13. Chapter 3 uses the same verse numbers."
   },
   "referenceNotes": [
     {"passage": "Obadiah 1:11", "url": "https://classic.net.bible.org/verse.php?book=Oba&chapter=1&verse=11"},
     {"passage": "Obadiah 1:12", "url": "https://classic.net.bible.org/verse.php?book=Oba&chapter=1&verse=12"},
     {"passage": "Obadiah 1:20", "url": "https://classic.net.bible.org/verse.php?book=Oba&chapter=1&verse=20"},
     {"passage": "Haggai 1:1", "url": "https://www.sefaria.org/Haggai.1.1"},
-    {"passage": "Haggai 2", "url": "https://classic.net.bible.org/passage.php?mode=print&passage=Haggai+2"},
+    {"passage": "Haggai 2", "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/hag.pdf#page=3"},
     {"passage": "Haggai dates and Hebrew number constructions", "url": "https://www.sbl-site.org/wp-content/uploads/2025/01/BiblicalHebrew_PutnamHB_SPP.pdf#page=261"},
-    {"passage": "Nahum 1–3 textual and translation notes", "url": "https://classic.net.bible.org/passage.php?mode=print&passage=Nahum+1-3"}
+    {"passage": "Nahum textual and translation notes", "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/nah.pdf#page=11"}
   ]
 }

@@ -288,11 +288,37 @@ test('WEB Exodus 10 identifies Moses as a person and aligns his name in verse 1'
 });
 
 test('KJV Moses receives the biblical name definition without an exact alignment',async({page})=>{
-  await open(page,'kjv','exodus',3,4);
-  const moses=page.locator('#readerContent [data-verse-number="4"] [data-word-study-term="moses"]').first();
+  await open(page,'kjv','exodus',2,15);
+  const verse=page.locator('#readerContent [data-translation-id="kjv"][data-book-id="exodus"][data-chapter="2"][data-verse-number="15"]');
+  const moses=verse.locator('[data-word-study-term="moses"]').first();
   await moses.press('Enter');
+  await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
+  await expect(moses).toHaveAttribute('data-word-study-start','53');
   await expect(page.locator('#wordStudyDefinition')).toHaveText('The man God called to lead the Israelites out of Egypt.');
-  await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable');
+  await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable for this selection');
+  await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(0);
+});
+
+test('KJV Exodus 3:4 waits for exact Hebrew ownership of both mentions of Moses',async({page})=>{
+  await open(page,'kjv','exodus',3,4);
+  const verse=page.locator('#readerContent [data-translation-id="kjv"][data-book-id="exodus"][data-chapter="3"][data-verse-number="4"]');
+  const words=verse.locator('[data-word-study-term="moses"]');
+  const gold=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
+  await expect(words).toHaveCount(2);
+  for(const [i,[offset,position]] of [[111,11],[118,12]].entries()){
+    const selected=words.nth(i);
+    await selected.press('Enter');
+    await expect(page.locator('#wordStudyReference')).toHaveText('Exodus 3:4');
+    await expect(selected).toHaveAttribute('data-word-study-start',String(offset));
+    await expect(gold).toHaveCount(1);
+    await expect(gold).toHaveAttribute('data-original-language-token-index',String(position));
+    await expect(page.locator('#wordStudyDefinition')).toHaveText('Moses, Israel’s leader, who receives or communicates God’s directions in this passage.');
+    await gold.press('Enter');
+    await expect(verse.locator('[data-aligned="true"]')).toHaveCount(1);
+    await expect(selected).toHaveAttribute('data-aligned','true');
+    await page.keyboard.press('Escape');
+    await expect(selected).toBeFocused();
+  }
 });
 
 test('WEB John 1:1 highlights beginning and each occurrence of Word and God in Greek',async({page})=>{

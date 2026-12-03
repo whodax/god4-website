@@ -51,8 +51,24 @@ The frozen-asset comparison checks the Reader Scripture files, supplied-word for
 | Prior runtime comparison | 313 explanations preserved verbatim, one corrected after native ownership changed, 19 documented group corrections and no loss of literal coverage | 0 |
 | Complete corpus validation | Nine Reader editions and the 86-book Ethiopian inventory loaded. Every KJV chapter matched its expected word counts and alignment coverage. | 0 |
 | Focused Chromium | Six passed on one worker, including retained KJV offline and installed Shell 105 asset compatibility | 0 |
+| Consolidated Chromium, initial group | 266 passed. The run was stopped after two historical cache-upgrade timeouts. | 1 |
+| Consolidated Chromium, exact remaining group | 532 passed, including both cache-upgrade replays and all 11 Shell 105 upgrade cases. One stale fixture and six timeouts were investigated. | 1 |
+| Isolated Chromium replays | 18 of 18 passed on one worker, three per timed-out case, at the original deadlines | 0 |
+| Corrected Exodus fixture and new repeated-name case | Both passed on each of the Shell 105 and 106 development previews | 0 |
 
 Chromium measured 22 startup scripts and 290,674 decoded JavaScript bytes, 240 bytes below the 290,914-byte budget. The combined route remains 111,608 decoded bytes. New book explanations are delivered in the reviewed chapter shard, and the Haggai case verifies both exact owners and both explanations after an offline reload.
+
+The initial focused run failed four new checks because the fixtures looked for verified offsets before opening Word Study. A fifth check used an incorrectly normalized asset digest. The fixtures now verify offsets after activation and use the normalized digest, with the same runtime assertions and deadlines.
+
+The first consolidated run of the frozen runtime stopped after 266 cases passed and two historical Shell 45 cache-upgrade scenarios timed out at 60 seconds. The 1280 px case reached the post-upgrade offline reload. The 320 px case stopped at the speech verification. Those exact cases passed on one worker in 17.9 seconds and 16.4 seconds with the original deadlines. The serial run covered the exact complement of the 266 recorded passes from the same 805-case test list.
+
+The serial run exposed a stale fallback fixture in Exodus 3:4. Both runtimes already give the two occurrences of “Moses” contextual definitions and Hebrew owners 12 and 13. The old assertion could pass while the generic dictionary result was still visible. The fallback case now selects the first “Moses” in Exodus 2:15 and checks for the generic definition, visible native entries and zero gold owners. A separate case verifies both Exodus 3:4 owners, reverse scopes and focus return. Both cases passed on the immutable Shell 105 and Shell 106 previews with the original deadlines. [Browser cases](../tests/word-study-alignment.spec.js), [Hosted verification record](shell-106-hosted-verification.json)
+
+The six other serial failures concerned the delayed combined catalog route, the first online Haggai selection before its offline check, the Revelation 7:6 alternate clause, the Ephesians 3:21 duration definition, Clear.Bible offline retention, and the startup comparison. The captured traces show pending requests at the delayed-route and Haggai assertion deadlines. The Clear.Bible and startup cases reached the 30-second test deadline. The source of that host timing variation remains unconfirmed. All six passed three fresh, serial replays. The reconciled inventory covers 806 distinct browser cases, including the corrected fallback and the additional Exodus 3:4 regression.
+
+## Hosted verification
+
+Cloudflare Pages published runtime commit `be2169cb1b402f1d685119e337b60f4f368d86ca` on the development branch. All 2,223 hosted files matched their exact Git blobs. The homepage returned the `noindex` X-Robots-Tag. All 11 hosted Chromium cases passed on one worker, including the new whole-book interactions, retained offline use, delayed definition and focus checks, exact Greek witness labels, Aramaic gold ownership, and the constrained Exodus 7:1 selection. The checksum and browser checks both exited 0. [Development preview](https://f4206e66.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/144444785860), [Hosted verification record](shell-106-hosted-verification.json)
 
 ## Targeted Android acceptance
 
