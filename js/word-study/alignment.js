@@ -838,9 +838,11 @@
           var owners=matching({tokenIndex:tokenIndex}).flatMap(owner=>owner.english.map(span=>[span.start,span.end]));
           return JSON.stringify(owners)===JSON.stringify(expected);
         })) return null;
-        if(part==='ot-syntax-phrase'||part==='ot-syntax-phrase-ult')group.completePhrase=true;
-        if(part==='ot-syntax-tense'||part==='ot-syntax-tense-ult')group.tenseAuxiliary=true;
-        group.source=group.completePhrase?kjvCompletePhraseSource:
+        var oet=part?.startsWith('ot-oet');
+        if(part==='ot-syntax-phrase'||part==='ot-syntax-phrase-ult'||part==='ot-oet-phrase'||part==='ot-oet-phrase-ult')group.completePhrase=true;
+        if(part==='ot-syntax-tense'||part==='ot-syntax-tense-ult'||part==='ot-oet-tense'||part==='ot-oet-tense-ult')group.tenseAuxiliary=true;
+        group.source=oet?(group.completePhrase?kjvOetPhraseSource:kjvOetSource):group.completePhrase?kjvCompletePhraseSource:
+          part==='ot-cpb'||part==='ot-cpb-ult'?kjvCpbSource:
           part==='ot-tipnr'?kjvNamedEntitySource:
           part==='ot-ubs-scope'||part==='ot-ubs-scope-ult'?kjvUbsScopeSource:
           group.tenseAuxiliary||part==='ot-syntax'||part==='ot-syntax-ult'?kjvHebrewSyntaxSource:
@@ -4445,6 +4447,9 @@
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 102 KJV clause review',reviewedBy:'GOD4.us positioned clause and morphology review'};
   var kjvNamedEntitySource={title:'KJV with exact STEP Bible proper-name evidence',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
   var kjvUbsScopeSource={title:'KJV with exact Hebrew or Aramaic scope and a positioned UBS sense',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
+  var kjvOetSource={title:'KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
+  var kjvOetPhraseSource={title:'KJV with verified correspondence for the whole phrase and Open English Translation evidence',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
+  var kjvCpbSource={title:'KJV Cambridge Paragraph Bible spans checked against independent Hebrew or Aramaic evidence',reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md'};
   var kjvHebrewSyntaxSource={title:'KJV with verified Hebrew or Aramaic syntactic position',
     reference:'/data/word-study/alignment/kjv-reviewed/NOTICE.md',revision:'Shell 103 KJV syntax review',reviewedBy:'GOD4.us verse and constituent review'};
   var kjvCompletePhraseSource={title:'KJV with verified correspondence for the whole phrase',
@@ -4827,7 +4832,9 @@
         start+length===study.englishEnd&&native===position);
       var sense=occurrence&&chapter.senses?.[occurrence[3]];
       if(!sense||sense[3]!==record.strongsNumber||sense[4]!==record.language||sense[5]!==record.morphology||!sense[2])return null;
-      return {partOfSpeech:sense[1],definition:sense[2],source:'Scripture context · '+(sense[0].startsWith('step-')?'STEP Bible':'UBS semantic dictionary')};
+      var source=sense[0].startsWith('step-')?'STEP Bible':sense[0].startsWith('oet-ubs-')?'UBS semantic dictionary · OET evidence':
+        sense[0].startsWith('oet-')?'Open English Translation evidence':'UBS semantic dictionary';
+      return {partOfSpeech:sense[1],definition:sense[2],source:'Scripture context · '+source};
     });
   }
 

@@ -24,15 +24,19 @@ const syntaxMethods=new Set([...syntaxAttachments,'syntax-lexical','syntax-repea
 const residualAttachments=['residual-typed-attachment','residual-shared-construction','residual-dual-gloss-attachment'];
 const residualMethods=new Set([...residualAttachments,'residual-standalone-construction','residual-named-entity',
   'residual-semantic-lexical','residual-semantic-repeat','residual-whole-constituent','residual-dual-gloss-unit']);
+const oetAttachments=new Set(['oet-typed-attachment','oet-finite-auxiliary','oet-clause-attachment','oet-construct-attachment','oet-unit-attachment']);
+const oetMethods=new Set([...oetAttachments,'oet-positioned-lexical','oet-historical-lexical','oet-repeated-lexical',
+  'oet-closed-constituent','oet-closed-unit','oet-clause-standalone','cpb-positioned-lexical']);
 const sourceNames=new Set(['step','clear','berean','ult','asv']);
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const json=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const tuple=row=>[row.surface,row.strongsNumber,row.morphology,row.language];
 
 function verifyEvaluation(byVerse,data,notes){
-  for(const [bookId,chapter,verse,english,positions,method] of data.positives){
+  for(const [bookId,chapter,verse,english,positions,method,offsets] of data.positives){
     const address=key({bookId,chapter,verse});
-    if(!byVerse.get(address)?.some(row=>row.english===english&&row.method===method&&JSON.stringify(row.positions)===JSON.stringify(positions)))
+    if(!byVerse.get(address)?.some(row=>row.english===english&&row.method===method&&JSON.stringify(row.positions)===JSON.stringify(positions)&&
+      (!offsets||JSON.stringify(row.spans)===JSON.stringify(offsets))))
       throw Error('Editorial positive missing at '+address+' '+english);
   }
   for(const [bookId,chapter,verse,english,position] of data.negatives){
@@ -67,23 +71,25 @@ function verifyProof(proof,sourceNames,positions,accepted,reader,address){
 
 async function build(reviewCatalog,evidence,checkEvaluation=true){
   assert.deepEqual(Object.keys(evidence.books),oldBooks);
+  const scalable=evidence.strategy==='scalable';
   const residual=evidence.strategy==='residual';
-  const syntax=evidence.strategy==='syntax'||residual;
+  const syntax=evidence.strategy==='syntax'||residual||scalable;
   const clause=evidence.strategy==='clause'||syntax;
-  const pins=(residual?require('../docs/shell-103-kjv-review-publication.json'):syntax?require('../docs/shell-102-kjv-review-publication.json'):clause?require('../docs/shell-101-kjv-review-publication.json'):
+  const pins=(scalable?require('../docs/shell-104-kjv-review-publication.json'):residual?require('../docs/shell-103-kjv-review-publication.json'):syntax?require('../docs/shell-102-kjv-review-publication.json'):clause?require('../docs/shell-101-kjv-review-publication.json'):
     require('../docs/shell-100-kjv-review-publication.json')).checksums;
-  const profileMethods=residual?residualMethods:syntax?syntaxMethods:clause?clauseMethods:methods;
-  const profileAttachments=residual?new Set(residualAttachments):syntax?new Set([...syntaxAttachments,...clauseAttachments]):clause?clauseAttachments:attachments;
-  const sourcesAllowed=syntax?new Set([...sourceNames,'macula','crosswire',...(residual?['reader','tipnr','ubs']:[])]):sourceNames;
+  const profileMethods=scalable?oetMethods:residual?residualMethods:syntax?syntaxMethods:clause?clauseMethods:methods;
+  const profileAttachments=scalable?oetAttachments:residual?new Set(residualAttachments):syntax?new Set([...syntaxAttachments,...clauseAttachments]):clause?clauseAttachments:attachments;
+  const sourcesAllowed=syntax?new Set([...sourceNames,'macula','crosswire',...(residual?['reader','tipnr','ubs']:[]),
+    ...(scalable?['reader','oet','ubs','cpb']:[])]):sourceNames;
   const byVerse=Map.groupBy(evidence.candidates,key);
-  const evaluation=checkEvaluation?verifyEvaluation(byVerse,residual?require('../docs/shell-104-kjv-ot-evaluation.json'):syntax?require('../docs/shell-103-kjv-ot-evaluation.json'):clause?require('../docs/shell-102-kjv-ot-evaluation.json'):
+  const evaluation=checkEvaluation?verifyEvaluation(byVerse,scalable?require('../docs/shell-105-kjv-ot-evaluation.json'):residual?require('../docs/shell-104-kjv-ot-evaluation.json'):syntax?require('../docs/shell-103-kjv-ot-evaluation.json'):clause?require('../docs/shell-102-kjv-ot-evaluation.json'):
     require('../docs/shell-101-kjv-ot-evaluation.json'),clause?evidence.notes:null):null;
   const disputes=clause?require('../docs/shell-101-kjv-comparison-disputes.json').conflicts:[];
   const withheld=syntax?require('../docs/shell-102-kjv-circular-anchor-withheld.json').occurrences:[];
   const protectedRows=Map.groupBy([...disputes,...withheld],key);
   if(clause)assert.equal(evidence.protectedCases,247,'Shell 101 disputed scope count');
   if(syntax)assert.equal(evidence.protectedCircularWords,19,'Shell 102 withheld scope count');
-  const baseline=residual?'Shell 103':syntax?'Shell 102':clause?'Shell 101':'Shell 100';
+  const baseline=scalable?'Shell 104':residual?'Shell 103':syntax?'Shell 102':clause?'Shell 101':'Shell 100';
   const files=new Map();
   for(const [name,expected] of Object.entries(pins)){
     const input=fs.readFileSync(path.join(reviewCatalog,catalogPath,name));
@@ -136,8 +142,9 @@ async function build(reviewCatalog,evidence,checkEvaluation=true){
         positions.length!==1||spans.length!==1||!recent[positions[0]].length:
         positions.some(i=>recent[i].length))
         throw Error('Unverified overlap with earlier ownership at '+address+' '+english);
-      const wholePhrase=['syntax-complete-phrase','syntax-compound','residual-whole-constituent'].includes(method);
-      const sourceMarker=syntax&&!method.startsWith('clause-')?(wholePhrase?'ot-syntax-phrase':
+      const wholePhrase=['syntax-complete-phrase','syntax-compound','residual-whole-constituent','oet-closed-constituent'].includes(method);
+      const sourceMarker=scalable?(method==='cpb-positioned-lexical'?'ot-cpb':wholePhrase?'ot-oet-phrase':method==='oet-finite-auxiliary'?'ot-oet-tense':'ot-oet'):
+        syntax&&!method.startsWith('clause-')?(wholePhrase?'ot-syntax-phrase':
         method==='syntax-tense-auxiliary'?'ot-syntax-tense':method==='residual-named-entity'?'ot-tipnr':
           method.startsWith('residual-semantic-')?'ot-ubs-scope':'ot-syntax'):clause?'ot-clause':'ot-sequence';
       const marker=sourceMarker+(sources.includes('ult')?'-ult':'');

@@ -1,0 +1,24 @@
+{
+  "positives": [
+    ["exodus", 9, 24, "and fire", [2], "oet-closed-unit"],
+    ["exodus", 40, 29, "put", [3], "oet-historical-lexical"],
+    ["leviticus", 7, 4, "with", [14], "oet-clause-standalone"],
+    ["numbers", 10, 31, "thou knowest", [8], "oet-closed-unit"],
+    ["judges", 6, 22, "face to face", [17, 18, 19], "oet-closed-constituent", [[138, 142], [143, 145], [146, 150]]],
+    ["1-kings", 21, 19, "dogs", [18], "cpb-positioned-lexical", [[184, 188]]],
+    ["psalms", 96, 13, "cometh", [5], "cpb-positioned-lexical", [[39, 45]]],
+    ["jeremiah", 17, 14, "and", [2], "oet-clause-attachment", [[17, 20]]],
+    ["jeremiah", 17, 14, "and", [4], "oet-clause-attachment", [[49, 52]]],
+    ["ezekiel", 20, 35, "face to face", [8, 9, 10], "oet-closed-constituent", [[88, 92], [93, 95], [96, 100]]],
+    ["daniel", 2, 44, "destroyed", [11], "cpb-positioned-lexical"]
+  ],
+  "negatives": [
+    ["daniel", 3, 6, "down", null],
+    ["daniel", 2, 44, "destroyed", 16],
+    ["judges", 6, 22, "face", 16],
+    ["ezekiel", 20, 35, "face", 7],
+    ["genesis", 26, 30, "a", 2]
+  ],
+  "implicitPositives": [["genesis", 26, 30, 17], ["ezekiel", 35, 5, 191]],
+  "implicitNegatives": [["genesis", 26, 30, 19], ["daniel", 3, 6, 22]]
+}

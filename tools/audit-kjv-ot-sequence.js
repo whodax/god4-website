@@ -24,6 +24,9 @@ const {lexicalResidual}=require('./word-study-kjv-ot-residual-lexical');
 const {loadEvidence}=require('./word-study-kjv-ubs-senses');
 const {loadEntities}=require('./word-study-kjv-step-entities');
 const {canonical}=require('./word-study-kjv-morphology');
+const {readSource:readOet}=require('./word-study-kjv-ot-oet');
+const {readSource:readCpb}=require('./word-study-kjv-ot-cpb');
+const {project}=require('./word-study-kjv-ot-projection');
 
 const kjvOrder=canon.order('kjv');
 const sections={pentateuch:kjvOrder.slice(0,5),history:kjvOrder.slice(5,17),wisdom:kjvOrder.slice(17,22),prophets:kjvOrder.slice(22,39)};
@@ -77,7 +80,7 @@ function collectGlossPairs(out,context,records,alignment,tags,donors,candidates)
   }
 }
 
-async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section='all',reviewCatalog,pairFile,directAgreement=false,clauses=false,edges=false,syntaxPath,constituents=false,finite=false,retokenized=false,residual=false,residualGrammar=false,ubsPath,tipnrPath}){
+async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section='all',reviewCatalog,pairFile,directAgreement=false,clauses=false,edges=false,syntaxPath,constituents=false,finite=false,retokenized=false,residual=false,residualGrammar=false,ubsPath,tipnrPath,oetPath,cpbPath,cpbEditionPath}){
   const selected=section==='all'?kjvOrder.slice(0,39):sections[section];
   if(!selected) throw Error('Unknown OT section '+section);
   const crosswire=sourceFiles(osis,scrivener,notice).rows;
@@ -86,10 +89,12 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
   const clear=loadPackage(clearPath,'WLCM',clearPin.sha256);
   const names=fs.readdirSync(asvPath).filter(name=>/^\d\d-[A-Z0-9]{3}\.usx$/.test(name));
   const sourceByBook=new Map(canon.sourceBooks('kjv').map(([code,id])=>[id,names.find(name=>name.endsWith('-'+code+'.usx'))]));
-  const candidates=[],conflicts=[],books={},pairs={},notes=[];
+  const candidates=[],conflicts=[],books={},pairs={},notes=[],ambiguous=[];
   const residualInventory=residual?inventory():null;
-  const semantic=ubsPath?loadEvidence(ubsPath,syntaxPath,null,{glossOnly:true}):null;
+  const semantic=ubsPath?loadEvidence(ubsPath,syntaxPath,null,{glossOnly:true,positionedDomains:Boolean(oetPath)}):null;
   const entities=tipnrPath?loadEntities(tipnrPath):null;
+  const oet=oetPath?readOet(oetPath):null;
+  const cpb=cpbPath?readCpb(cpbPath,cpbEditionPath):null;
   const disputes=clauses||syntaxPath?require('../docs/shell-101-kjv-comparison-disputes.json').conflicts:[];
   const withheld=syntaxPath?require('../docs/shell-102-kjv-circular-anchor-withheld.json').occurrences:[];
   const protectedRows=Map.groupBy([...disputes,...withheld],row=>[row.bookId,row.chapter,row.verse].join(':'));
@@ -144,9 +149,15 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
         input:syntaxRows[ref],protectedRows:protectedRows.get(coordinate)||[]}));
       return;
     }
-    const residualSyntax=residualGrammar?verifiedSyntax(syntaxRows[ref],records,'scoped'):null;
+    const residualSyntax=residualGrammar||oet?verifiedSyntax(syntaxRows[ref],records,'scoped'):null;
     const locked=protectedRows.get(coordinate)||[];
-    const result=residualGrammar?consolidateResidual([
+    const positioned=oet?.forVerse(context,records);
+    const cambridge=cpb?.forVerse(context,reader,records,residualSyntax);
+    if(positioned)summary.sourceVerses.oet=(summary.sourceVerses.oet||0)+1;
+    if(cambridge?.length)summary.sourceVerses.cpb=(summary.sourceVerses.cpb||0)+1;
+    const result=oet?project({reader,records,tags,alignment,structure:residualSyntax,text:verseText,protectedRows:locked,positioned,others:donors,
+      semantic:(positioned||cambridge?.length)&&semantic?.forVerse(context,records),cambridge}):
+      residualGrammar?consolidateResidual([
       boundedGrammar(reader,records,donors,alignment,residualSyntax,verseText,locked),
       structuredHosts(reader,records,tags,alignment,residualSyntax,verseText,locked),
       dualGloss(reader,records,tags,donors,alignment,residualSyntax,verseText,locked),
@@ -162,6 +173,7 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
       witness:row.positions.map(i=>[records[i].surface,records[i].strongsNumber,records[i].morphology,records[i].language])});
     if(pairFile)collectGlossPairs(pairs,context,records,alignment,tags,donors,result.candidates);
     candidates.push(...result.candidates.map(pack));
+    if(oet)ambiguous.push(...result.ambiguous.map(row=>({bookId,chapter,verse,...row})));
     if(clauses||syntaxPath){
       notes.push(...result.notes.map(note=>({bookId,chapter,verse,...note})));
       summary.implicit=(summary.implicit||0)+result.notes.length;
@@ -175,8 +187,10 @@ async function audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPat
   }});
   if(residualInventory)return residualInventory.close();
   if(pairFile)fs.writeFileSync(pairFile,JSON.stringify(pairs)+'\n');
-  if(syntaxPath)return {strategy:residualGrammar?'residual':'syntax',section,books,candidates,notes,protectedCases:disputes.length,
+  if(syntaxPath)return {strategy:oet?'scalable':residualGrammar?'residual':'syntax',section,books,candidates,notes,protectedCases:disputes.length,
     protectedCircularWords:withheld.reduce((sum,row)=>sum+row.spans.length,0),syntaxRevision:syntaxManifest.revision,
+    ...(oet&&{oet:{revision:oet.revision,version:oet.version,stats:oet.stats},ambiguous}),
+    ...(cpb&&{cambridge:{revision:cpb.revision,stats:cpb.stats}}),
     ...(semantic&&{semanticRevision:semantic.manifest.revision,semanticStats:semantic.stats}),
     ...(entities&&{tipnr:{revision:entities.revision,sha256:entities.sha256}})};
   return clauses?{strategy:'clause',section,books,candidates,notes,protectedCases:disputes.length}:{section,books,candidates,conflicts};
@@ -192,12 +206,16 @@ if(require.main===module){
   const retokenized=process.argv.includes('--syntax-retokenized');
   const residual=process.argv.includes('--residual-inventory');
   const residualGrammar=process.argv.includes('--residual-grammar');
-  if(clauses&&directAgreement||edges&&!clauses||syntax&&(clauses||directAgreement)||(constituents||finite||retokenized||residual||residualGrammar)&&!syntax)throw Error('Select a compatible evidence method');
-  const [stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,output,section,reviewCatalog,optional,ubsPath,tipnrPath]=process.argv.slice(2).filter(value=>!value.startsWith('--'));
+  const scalable=process.argv.includes('--scalable');
+  if(clauses&&directAgreement||edges&&!clauses||syntax&&(clauses||directAgreement)||(constituents||finite||retokenized||residual||residualGrammar||scalable)&&!syntax||
+    scalable&&(residual||residualGrammar))throw Error('Select a compatible evidence method');
+  const [stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,output,section,reviewCatalog,optional,input1,input2,cpbPath,cpbEditionPath]=process.argv.slice(2).filter(value=>!value.startsWith('--'));
   if(syntax&&!optional)throw Error('Expected a separate pinned MACULA syntax snapshot');
   if(!output)throw Error('Expected STEP, Berean, ASV, CrossWire, Scrivener, notice, Clear.Bible, ULT, UHB and output paths');
+  if((cpbPath||cpbEditionPath)&&(!scalable||!cpbPath||!cpbEditionPath))throw Error('Cambridge candidate and text directories require the scalable method');
   audit({stepPath,bereanPath,asvPath,osis,scrivener,notice,clearPath,ultPath,uhbPath,section,reviewCatalog,
-    pairFile:syntax?null:optional,syntaxPath:syntax?optional:null,directAgreement,clauses,edges,constituents,finite,retokenized,residual,residualGrammar,ubsPath,tipnrPath}).then(report=>{
+    pairFile:syntax?null:optional,syntaxPath:syntax?optional:null,directAgreement,clauses,edges,constituents,finite,retokenized,residual,residualGrammar,
+    ubsPath:scalable?input2:input1,tipnrPath:scalable?null:input2,oetPath:scalable?input1:null,cpbPath,cpbEditionPath}).then(report=>{
     fs.writeFileSync(output,JSON.stringify(report)+'\n');
     if(residual){
       console.log(JSON.stringify({total:report.count,categories:report.categories,wordTotals:report.wordTotals}));

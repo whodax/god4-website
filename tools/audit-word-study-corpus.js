@@ -86,9 +86,9 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,reviewCatalog,contextCatalog,kjvBooks,inspectKjvVerse}={}){
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,definitionBaselineContext,reviewCatalog,contextCatalog,kjvBooks,inspectKjvVerse}={}){
   const engine=runtime(null,reviewCatalog,contextCatalog), lookup=provider(), definitions=dictionary();
-  const baselineDefinitions=definitionBaseline?runtime(definitionBaseline,definitionBaselineCatalog):null;
+  const baselineDefinitions=definitionBaseline?runtime(definitionBaseline,definitionBaselineCatalog,definitionBaselineContext):null;
   const baselineSources=new Map(baselineDefinitions?Object.entries(engine.sourceIdentities)
     .map(([name,source])=>[source,baselineDefinitions.sourceIdentities[name]]):[]);
   const definitionSnapshot=(records,alignment)=>{
@@ -378,7 +378,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             resolved=reviewed.alignment;
             records=reviewed.records;
           }
-          if(inspect) inspect(context,records,resolved,eligible);
+          if(inspect) inspect(context,records,resolved,eligible,beforeDefinitions);
           if(resolved?.status!=='available') continue;
           let matched=0;
           for(const word of eligible){
@@ -398,7 +398,11 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
               linked=await engine.lookupKjvContext?.({...study,alignmentTextVerified:true},records,resolved);
             }
             if(beforeDefinitions?.alignment?.status==='available'){
-              const earlier=baselineDefinitions.contextualDefinition(study,beforeDefinitions.records,beforeDefinitions.alignment);
+              let earlier=baselineDefinitions.contextualDefinition(study,beforeDefinitions.records,beforeDefinitions.alignment);
+              const priorGrammar=id==='kjv'&&!earlier&&definitionBaselineStage>=97?
+                baselineDefinitions.contextualGrammar(study,beforeDefinitions.records,beforeDefinitions.alignment):null;
+              if(id==='kjv'&&definitionBaselineContext&&!earlier&&!priorGrammar)
+                earlier=await baselineDefinitions.lookupKjvContext({...study,alignmentTextVerified:true},beforeDefinitions.records,beforeDefinitions.alignment);
               if(earlier){
                 if(JSON.stringify(earlier)!==JSON.stringify(linked))throw Error('Accepted definition changed at '+key(context)+' '+word.displayWord);
                 preservedDefinitions[id]=(preservedDefinitions[id]||0)+1;
@@ -407,13 +411,10 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
                   group.english.some(span=>span.start<=word.start&&span.end>=word.end));
                 report.kjvDefinitionGains[previous?'previouslyAligned':'newlyAligned']++;
               }
-              if(id==='kjv'&&!earlier&&definitionBaselineStage>=97){
-                const priorGrammar=baselineDefinitions.contextualGrammar(study,beforeDefinitions.records,beforeDefinitions.alignment);
-                if(priorGrammar){
-                  if(JSON.stringify(priorGrammar)!==JSON.stringify(grammar))
-                    throw Error('Accepted grammar explanation changed at '+key(context)+' '+word.displayWord);
-                  preservedGrammar++;
-                }
+              if(priorGrammar){
+                if(JSON.stringify(priorGrammar)!==JSON.stringify(grammar))
+                  throw Error('Accepted grammar explanation changed at '+key(context)+' '+word.displayWord);
+                preservedGrammar++;
               }
             }else if(id==='kjv'&&linked&&report.kjvDefinitionGains)report.kjvDefinitionGains.newlyAligned++;
             if(linked) summary.linkedContextDefinitions++;

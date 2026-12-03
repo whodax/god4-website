@@ -93,24 +93,25 @@ function mostSpecific(values){
   return unique.size===1?[...unique.values()][0]:null;
 }
 
-function greekWords(file){
+function greekWords(file,keepEnglish){
   const bytes=fs.readFileSync(file);
   if(hash(bytes)!==greekDigest)throw Error('Unverified MACULA Greek input');
   const lines=bytes.toString('utf8').split(/\r?\n/), names=lines.shift().split('\t');
-  const headers=['ref','text','morph','strong','ln'].map(name=>names.indexOf(name));
+  const headers=['ref','text','morph','strong','ln',...(keepEnglish?['english','gloss']:[])].map(name=>names.indexOf(name));
   assert.ok(headers.every(index=>index>=0));
   const byCode=new Map([...codes].map(([book,code])=>[code,book]));
   const result=new Map();
   for(const line of lines){
     if(!line)continue;
     const cells=line.split('\t');
-    const [ref,surface,morph,number,ln]=headers.map(index=>cells[index]);
+    const [ref,surface,morph,number,ln,english,gloss]=headers.map(index=>cells[index]);
     const match=/^(\w{3}) (\d+):(\d+)!(\d+)$/.exec(ref);
     if(!match||!byCode.has(match[1]))continue;
     const key=[byCode.get(match[1]),match[2],match[3]].join(':');
     const words=result.get(key)||[];
     assert.equal(words.length+1,Number(match[4]),key);
-    words.push({surface:form(surface,'greek'),morph,strong:strong('G'+number),ln:ln.split(/[ ,;|]+/).filter(Boolean)});
+    words.push({surface:form(surface,'greek'),morph,strong:strong('G'+number),ln:ln.split(/[ ,;|]+/).filter(Boolean),
+      ...(keepEnglish&&{english,gloss})});
     result.set(key,words);
   }
   return result;
@@ -136,6 +137,39 @@ function matchEnglish(term,sense,record){
     if(!lexicalWord.test(head))return false;
     return selected===head||canonical(selected,record)===canonical(head,record)||safeInflection(head,selected,record);
   });
+}
+
+function positionedWording(sense,term,before,after,context){
+  const code=sense.code.replace(/^oet-ubs-/,'');
+  if(term==='young'&&code==='004855001002000'){
+    if(/\bold and\s+$/i.test(before)&&context.bookId==='genesis'&&context.chapter===19&&context.verse===4)
+      return 'The younger men of the city, mentioned together with the older men.';
+    if(!/^\s+(?:ones? of (?:the sheep|the herd|the flock)|(?:calves|lambs|kids|birds|bullocks|pigeons|lions))\b/i.test(after))return null;
+  }
+  if(term==='walk'&&code==='001824001001000')return /\bthe redeemed shall\s+$/i.test(before)?
+    'To travel on foot. Here it is the people who have been redeemed who travel that way.':null;
+  if(term==='stand'&&code==='005491001001000')return /^\s+that handleth the bow\b/i.test(after)?
+    'To hold one’s ground in battle. Here it describes the archer.':'To take or keep an upright position.';
+  if(term==='multitude'&&code==='006660001001000')return /^\s+of his children\b/i.test(after)?
+    'The large number of children he had.':'A large number of the people or things mentioned.';
+  if(term==='high'&&code==='005465001001000'&&context.verseText.includes('most High'))
+    return 'Highest in rank. Here “most High” is a title for God.';
+  if(term==='earth'&&code==='000710001001000'){
+    if(/\brule over all the\s+$/i.test(before))return 'The whole world over which the kingdom rules.';
+    if(/\bheaven and in\s+$/i.test(before))return 'The earth, mentioned alongside heaven as a place where God acts.';
+  }
+  if(term==='god'&&code==='000391001001000'&&/\bhouse of the great\s+$/i.test(before))
+    return 'The God worshiped in the house at Jerusalem that the speakers are describing.';
+  if(term==='slain'&&code==='002303001001000')return 'Killed or mortally wounded.';
+  if(term==='fornication'&&code==='004105001001000')return /\bborn of\s+$/i.test(before)?
+    'Illicit sexual relations. Here the speakers deny that they were born from such a union.':'Illicit sexual relations.';
+  if(term==='conceive'&&code==='002609001002000'&&/^\s+seed\b/i.test(after))return 'To become pregnant. Here it is said of Sarah.';
+  if(term==='give'&&/^\s+you occasion to\b/i.test(after))return 'To provide you with an opportunity to do what follows.';
+  if(term==='drink'&&/^\s+water\b/i.test(after))return 'To take water as a drink.';
+  if(term==='fasting'&&code==='002681001001000')return 'Going without food during the period described.';
+  if(term==='pray'&&/^\s+for the life of the king\b/i.test(after))return 'To ask God to preserve the king’s life.';
+  if(term==='thus'&&/\bsaid\s+$/i.test(before))return 'In these words. It introduces what was said.';
+  return undefined;
 }
 
 function contextualWording(sense,word,context){
@@ -164,20 +198,47 @@ function contextualWording(sense,word,context){
   if(sense.part==='adverb'&&term==='now'&&/^a point of time simultaneous/i.test(sense.definition))return 'At the present time in the passage.';
   if(sense.part==='verb'&&term==='speak'&&/^to speak or talk, with the possible implication/i.test(sense.definition))return 'To speak or talk.';
   if(sense.part==='verb'&&term==='die'&&/^the process of dying/i.test(sense.definition))return 'To cease living.';
+  if(sense.positionEvidence){
+    const precise=positionedWording(sense,term,before,after,context);
+    if(precise!==undefined)return precise;
+    if(term==='great'&&/^\s+feast\b/i.test(after)&&/strength or intensity/i.test(sense.definition))return 'Large in scale. Here it describes the feast.';
+    if(term==='put'&&/^\s+the same earnest care\b/i.test(after))return 'To cause someone to have the same sincere concern.';
+    if(term==='give'&&/torment and sorrow\s+$/i.test(before))return 'To inflict the suffering or sorrow described here.';
+    if(term==='sin'&&sense.part==='noun'&&/^To act contrary/i.test(sense.definition))return 'Conduct contrary to God’s will.';
+    if(term==='well'&&/\bspeak\s+$/i.test(before)&&/^pertaining to events/i.test(sense.definition))return 'Favorably or with approval, when speaking about someone.';
+    if(term==='achaia')return 'A Roman province in southern Greece.';
+    if(term==='many'&&/^a relatively large quantity/i.test(sense.definition))return 'A large number of people or things in the passage.';
+    if(term==='deceit'&&sense.part==='noun'&&/^To say or do/i.test(sense.definition))return 'Words or actions used to mislead someone.';
+    if(term==='suddenly')return 'Quickly and unexpectedly.';
+    if(term==='far'&&/\bfrom\s+$/i.test(before))return 'From a distant place.';
+    if(term==='done'&&/^action by which humans or deities/i.test(sense.definition))return null;
+  }
   if(sense.part==='adverb'&&/^(?:a marker|a degree which|an emphatic|a negative reference)\b/i.test(sense.definition))return null;
   return sense.definition;
 }
 
-function loadEvidence(ubsDirectory,syntaxDirectory,greekFile,{glossOnly=false}={}){
+function loadEvidence(ubsDirectory,syntaxDirectory,greekFile,{glossOnly=false,positionedDomains=false}={}){
   const manifest=JSON.parse(fs.readFileSync(path.join(ubsDirectory,'manifest.json'),'utf8'));
   assert.equal(manifest.revision,revision);
   const pinnedPath=path.resolve(__dirname,'../docs/shell-104-kjv-ubs-sources.json');
   if(fs.existsSync(pinnedPath))assert.deepEqual(manifest,JSON.parse(fs.readFileSync(pinnedPath,'utf8')));
   const ubs=relative=>checkedJSON(path.join(ubsDirectory,relative),manifest.files[relative]);
   const hebrew=lexicon(ubs(dictPaths.hebrew),false,glossOnly), greek=greekFile?lexicon(ubs(dictPaths.greek),true,glossOnly):null;
-  const greekByVerse=greekFile?greekWords(greekFile):null;
+  function byIdentity(lexicon){
+    const index=new Map();
+    for(const sense of lexicon?.meanings.values()||[])for(const identity of sense.strongs){
+      const previous=index.get(identity)||[];
+      previous.push(sense);
+      index.set(identity,previous);
+    }
+    return index;
+  }
+  const hebrewMeanings=positionedDomains?byIdentity(hebrew):null;
+  const greekMeanings=positionedDomains?byIdentity(greek):null;
+  const greekByVerse=greekFile?greekWords(greekFile,positionedDomains):null;
   let book, source, links;
-  const stats={hebrewWitnessVerses:0,greekWitnessVerses:0,hebrewRefs:0,greekRefs:0};
+  const stats={hebrewWitnessVerses:0,greekWitnessVerses:0,hebrewRefs:0,greekRefs:0,
+    ...(positionedDomains&&{hebrewDomainPositions:0,greekDomainPositions:0,greekGlossPositions:0})};
   function hebrewAt(context,records){
     const {bookId,chapter,verse}=context, code=codes.get(bookId);
     if(book!==bookId){
@@ -187,7 +248,7 @@ function loadEvidence(ubsDirectory,syntaxDirectory,greekFile,{glossOnly=false}={
     }
     const input=source[chapter+':'+verse], syntax=verifiedSyntax(input,records,'scoped');
     const coordinate=[bookId,chapter,verse].join(':'), lookup=hebrew.byVerse.get(coordinate);
-    if(!syntax||!lookup)return new Map();
+    if(!syntax||(!lookup&&!positionedDomains))return new Map();
     stats.hebrewWitnessVerses++;
     const prefix='o'+String(ordered.indexOf(book)+1).padStart(2,'0')+String(chapter).padStart(3,'0')+String(verse).padStart(3,'0');
     const owners=new Map(), ordinals=[];
@@ -196,32 +257,50 @@ function loadEvidence(ubsDirectory,syntaxDirectory,greekFile,{glossOnly=false}={
     for(const [index,record] of records.entries())for(const [j,part] of (input[0][syntax.toSource[index]]?.[1]||[]).entries()){
       const sourceIndex=syntax.toSource[index], flat=ordinals[sourceIndex]+j+1;
       const marbles=links.get(prefix+String(sourceIndex+1).padStart(3,'0')+(j+1));
-      const references=lookup.get(flat);
-      if(!references?.length||!syntax.trusted[index]?.exact||!marbles?.length)continue;
+      const references=lookup?.get(flat);
+      if((!references?.length&&!positionedDomains)||!syntax.trusted[index]?.exact||!marbles?.length)continue;
       if(!syntax.completeWitness&&!syntax.byPosition[index].some(node=>node.positions.length>=3&&
         node.positions.every((p,k)=>!k||p===node.positions[k-1]+1)))continue;
       const code=recordCode(record), morphologyId=/^0*(\d+)[a-z]*$/i.exec(part[4]);
       if(!morphologyId||'H'+Number(morphologyId[1])!==code)continue;
-      const choices=references.map(key=>hebrew.meanings.get(key)).filter(sense=>sense&&matchPart(record,sense)&&
+      const choices=(references||[]).map(key=>hebrew.meanings.get(key)).filter(sense=>sense&&matchPart(record,sense)&&
         (sense.strongs.includes(code)||record.language==='aramaic'&&sense.strongs.includes('A'+code.slice(1)))&&
         marbles.some(link=>{
           const [kind,lemma]=link.split(':');
           return kind==='SDBH'&&collapse(lemma||'')&&collapse(lemma)===collapse(sense.lemma);
         }));
-      const senses=choices.length<=1?choices:choices.filter(sense=>marbles.some(link=>{
+      let senses=choices.length<=1?choices:choices.filter(sense=>marbles.some(link=>{
         const [, , ,domain]=link.split(':');
         return domain?.split('|').some(value=>sense.domains.includes(value));
       }));
+      let positionEvidence;
+      if(positionedDomains&&!references?.length&&syntax.completeWitness){
+        const compatible=marbles.filter(link=>link.startsWith('SDBH:'));
+        if(compatible.length===1){
+          const [annotation]=compatible;
+          const [,lemma,,domain]=annotation.split(':');
+          const tags=(domain||'').split('|').filter(Boolean);
+          const alternatives=[...(hebrewMeanings.get(code)||[]),...(record.language==='aramaic'?hebrewMeanings.get('A'+code.slice(1))||[]:[])];
+          const found=mostSpecific(alternatives.filter(sense=>collapse(lemma||'')&&collapse(lemma)===collapse(sense.lemma)&&
+            tags.length&&tags.every(tag=>sense.domains.includes(tag))&&matchPart(record,sense)));
+          if(found){
+            senses=[found];
+            positionEvidence={kind:'marble-domain',annotation};
+            stats.hebrewDomainPositions++;
+          }
+        }
+      }
       if(senses.length){
         stats.hebrewRefs++;
-        owners.set(index,[...(owners.get(index)||[]),...senses.map(sense=>({...sense,ordinal:flat,morpheme:j+1}))]);
+        owners.set(index,[...(owners.get(index)||[]),...senses.map(sense=>({...sense,ordinal:flat,morpheme:j+1,
+          ...(positionEvidence&&{positionEvidence})}))]);
       }
     }
     return owners;
   }
   function greekAt(context,records){
     const key=[context.bookId,context.chapter,context.verse].join(':'), source=greekByVerse?.get(key), lookup=greek?.byVerse.get(key);
-    if(!source||!lookup)return new Map();
+    if(!source||(!lookup&&!positionedDomains))return new Map();
     const local=records.filter(row=>!row.sameVerseAlternate&&!row.adjacentReference&&row.status==='authoritative');
     const positions=forcedPositions(source,local,(source,record)=>source.surface===form(record.surface,'greek')&&
       source.morph===record.morphology&&source.strong===recordCode(record));
@@ -229,11 +308,36 @@ function loadEvidence(ubsDirectory,syntaxDirectory,greekFile,{glossOnly=false}={
     if(positions.size)stats.greekWitnessVerses++;
     for(const [from,to] of positions){
       const record=local[to], annotation=source[from];
-      const matches=(lookup.get(from+1)||[]).map(code=>greek.meanings.get(code)).filter(sense=>sense&&
+      const references=lookup?.get(from+1)||[];
+      let matches=references.map(code=>greek.meanings.get(code)).filter(sense=>sense&&
         annotation.ln.includes(sense.ln)&&sense.strongs.includes(recordCode(record))&&matchPart(record,sense));
+      let positionEvidence;
+      if(positionedDomains&&!references.length&&annotation.ln.length===1){
+        const [domain]=annotation.ln;
+        const found=mostSpecific((greekMeanings.get(recordCode(record))||[]).filter(sense=>sense.ln===domain&&matchPart(record,sense)));
+        if(found){
+          matches=[found];
+          positionEvidence={kind:'macula-louw-nida',annotation:domain};
+          stats.greekDomainPositions++;
+        }
+      }
+      if(positionedDomains&&!references.length&&!matches.length&&annotation.english&&annotation.gloss){
+        const english=glossPlain(annotation.english), gloss=glossPlain(annotation.gloss.replace(/\[[^\]]*]/g,'')).replace(/^(?:an? |the |to |of )/,'');
+        if(lexicalWord.test(english)&&lexicalWord.test(gloss)){
+          const found=mostSpecific((greekMeanings.get(recordCode(record))||[]).filter(sense=>
+            (!annotation.ln.length||annotation.ln.includes(sense.ln))&&matchPart(record,sense)&&
+            matchEnglish(english,sense,record)&&matchEnglish(gloss,sense,record)));
+          if(found){
+            matches=[found];
+            positionEvidence={kind:'macula-positioned-berean-gloss',annotation:annotation.gloss};
+            stats.greekGlossPositions++;
+          }
+        }
+      }
       if(matches.length){
         stats.greekRefs++;
-        owners.set(record.panelTokenIndex??record.tokenIndex,matches.map(sense=>({...sense,ordinal:from+1,morpheme:1})));
+        owners.set(record.panelTokenIndex??record.tokenIndex,matches.map(sense=>({...sense,ordinal:from+1,morpheme:1,
+          ...(positionEvidence&&{positionEvidence})})));
       }
     }
     return owners;
@@ -241,6 +345,10 @@ function loadEvidence(ubsDirectory,syntaxDirectory,greekFile,{glossOnly=false}={
   return {manifest,stats,forVerse(context,records){
     if(!records.length)return new Map();
     return records[0].language==='greek'?greekAt(context,records):hebrewAt(context,records);
+  },lexicalSenses(record){
+    const found=record.language==='greek'?(greekMeanings?.get(record.strongsNumber)||[]):
+      [...(hebrewMeanings?.get(record.strongsNumber)||[]),...(record.language==='aramaic'?hebrewMeanings?.get('A'+record.strongsNumber.slice(1))||[]:[])];
+    return found.filter(sense=>matchPart(record,sense));
   }};
 }
 
