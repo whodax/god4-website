@@ -96,6 +96,10 @@ node tools/build-kjv-catalog-route.js --check
 node tools/record-shell-102-corpus.js <Shell 104 baseline> <review manifest> <new evidence> --check data/word-study/alignment/kjv-context
 ~~~
 
+## Hosted verification
+
+Cloudflare Pages reported success for runtime commit `67ac6e4907069a02a2204a27614042b2c2cf8090`. All 2,223 hosted files matched the exact Git blobs, including the review shards, combined route and all contextual chapter files. The homepage returned the `noindex` X-Robots-Tag. Nine hosted Chromium cases passed on one worker. They cover closed Hebrew phrase ownership, Aramaic bidirectional highlighting, the implicit English article, a newly retained contextual definition, the accepted delayed-definition focus checks, exact adjacent and alternate Greek ownership, and the constrained Exodus 7:1 replay. The checksum and browser checks both exited 0. [Development preview](https://9e08d3e3.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/143973400622), [Hosted verification record](shell-105-hosted-verification.json)
+
 ## Targeted physical acceptance
 
 1. **Android touchscreen, KJV Judges 6:22.** Tap the first “face.” Confirm three Hebrew tokens turn gold. Tap the middle gold token to highlight the three English words “face to face.” Close and confirm focus returns to the first “face.”
