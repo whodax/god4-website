@@ -390,7 +390,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             }
             if(!resolved.groups.some(group=>group.english.some(span=>span.start<=word.start&&span.end>=word.end))) continue;
             matched++;
-            const study={...context,displayWord:word.displayWord,englishStart:word.start,englishEnd:word.end};
+            const study={...context,displayWord:word.displayWord,englishStart:word.start,englishEnd:word.end,alignmentTextVerified:true};
             let linked=engine.contextualDefinition(study,records,resolved);
             const grammar=!linked&&id==='kjv'&&report.kjvGrammaticalExplanations?
               engine.contextualGrammar(study,records,resolved):null;

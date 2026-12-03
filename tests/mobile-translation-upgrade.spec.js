@@ -100,7 +100,8 @@ for(const previous of [
   {version:101,commit:'5546dd284538294d6cc13348e799351cf05542bb',assets:52},
   {version:102,commit:'323789876263272ed75aa35d547cbf7f86161376',assets:52},
   {version:103,commit:'ce01857e52ba30c4d1ac8698b35b9084402461ac',assets:52},
-  {version:104,commit:'f800e7eb6af117c33d6619a2566fdb03700956bf',assets:52}
+  {version:104,commit:'f800e7eb6af117c33d6619a2566fdb03700956bf',assets:52},
+  {version:105,commit:'67ac6e4907069a02a2204a27614042b2c2cf8090',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
