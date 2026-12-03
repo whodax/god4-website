@@ -142,7 +142,7 @@ Cloudflare Pages reported success for runtime commit `f800e7eb6af117c33d6619a256
 
 ## Targeted physical acceptance
 
-Both checks are pending project owner confirmation on the Shell 104 development preview.
+The project owner confirmed both checks passed on the Shell 104 development preview and accepted Shell 104 for continued development.
 
-1. **Android touchscreen, KJV Genesis 38:12.** Tap *wife*. Confirm that the Hebrew word is gold and the panel gives the spouse definition. Tap the gold Hebrew word to highlight *wife*, then close Word Study and confirm focus returns to *wife*.
-2. **Android TalkBack, KJV Job 33:32.** Open Word Study for the second *to*, immediately before *justify*. Confirm the panel explains its infinitive role and has no aligned native token. Activate **Close Word Study** and confirm TalkBack returns to the selected *to*.
+1. **Passed · Android touchscreen, KJV Genesis 38:12.** The spouse definition appeared for *wife*. Selecting the English and Hebrew words confirmed bidirectional gold highlighting. Closing Word Study returned focus to *wife*.
+2. **Passed · Android TalkBack, KJV Job 33:32.** The second *to*, immediately before *justify*, received an infinitive explanation without a gold owner. **Close Word Study** returned TalkBack focus to the selected word.
