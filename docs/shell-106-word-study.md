@@ -75,4 +75,11 @@ Cloudflare Pages published runtime commit `be2169cb1b402f1d685119e337b60f4f368d8
 1. **Touchscreen, KJV Obadiah 1:19.** Tap each “fields” in turn. Confirm each highlights its own Hebrew token and names its region, Ephraim or Samaria. Tap the second gold token to highlight “the fields of,” then close and confirm focus returns to the second “fields.”
 2. **TalkBack, KJV Haggai 2:9.** Activate the first “saith” and confirm the Hebrew entry announces token 9 and the explanation describes the first statement about the temple’s glory. Close and confirm TalkBack returns to that occurrence. Repeat with the second “saith” and confirm it announces token 16 with the prophetic declaration explanation.
 
-Both checks await project-owner confirmation. Shell 105 physical acceptance retains its previously recorded status. [Shell 105 acceptance record](shell-105-word-study.md#targeted-physical-acceptance)
+The project owner confirmed both checks passed for the Shell 106 development preview, runtime `be2169cb1b402f1d685119e337b60f4f368d86ca`.
+
+| Physical check | Owner-confirmed result |
+|---|---|
+| Android touchscreen, KJV Obadiah 1:19 | Passed |
+| Android TalkBack, KJV Haggai 2:9 | Passed |
+
+[Shell 105 acceptance record](shell-105-word-study.md#targeted-physical-acceptance)

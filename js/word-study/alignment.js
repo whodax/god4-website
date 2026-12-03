@@ -820,6 +820,29 @@
     }
     return true;
   }
+  function matchBombergZephaniah(context,records,alignment,spans){
+    var base=records[10];
+    if(context.bookId!=='zephaniah'||context.chapter!==3||context.verse!==15||records.length!==13||
+      base.surface!=='תִֽירְאִ֥י'||base.strongsNumber!=='H3372'||base.morphology!=='HVqi2fs'||base.language!=='hebrew'||
+      JSON.stringify(spans)!=='[[134,138],[139,144],[149,152]]'||
+      spans.map(([start,end])=>context.verseText.slice(start,end)).join(' ')!=='thou shalt see'||
+      alignment.reviewNotes.some(([start,end])=>spans.some(([a,b])=>a<end&&b>start)))return null;
+    var english=spans.map(([start,end])=>({start:start,end:end}));
+    if(english.some(span=>matchingGroups(alignment,span).length))return null;
+    var source={
+      title:'Second Rabbinic Bible (Bomberg, 1524–1525)',
+      reference:'https://archive.org/details/The_Second_Rabbinic_Bible_Vol_3/page/n395/mode/1up',
+      revision:'Volume III, folio 199 recto, Zephaniah 3:15',
+      reviewedBy:'GOD4.us KJV book review'
+    };
+    var alternate={
+      status:'authoritative',bookId:context.bookId,chapter:context.chapter,verse:context.verse,
+      tokenIndex:records.length,sourceTokenIndex:base.tokenIndex,language:'hebrew',
+      surface:'תִרְאִי',strongsNumber:'H7200',morphology:'HVqi2fs',source:source.title,hebrewAlternate:true
+    };
+    alignment.groups.push({english:english,original:[alternate.tokenIndex],source:source});
+    return records.concat(alternate);
+  }
   async function lookupKjvReview(context,records,previous){
     if(context.translationId!=='kjv'||!records.length||!/^[a-z0-9-]+$/.test(context.bookId)||
       !Number.isInteger(context.chapter)||context.chapter<1||!Number.isInteger(context.verse)||context.verse<1||
@@ -890,6 +913,10 @@
       adjacent.alignment.reviewNotes=row[3];
       adjacent.replacedGroups=replaced;
       return adjacent;
+    }
+    if(row[9]){
+      records=matchBombergZephaniah(context,records,alignment,row[9]);
+      if(!records)return null;
     }
     return {status:'available',records:records,alignment:alignment,replacedGroups:replaced};
   }

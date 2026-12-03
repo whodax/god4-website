@@ -94,3 +94,68 @@ test('whole-book explanation uses the complete phrase from Nahum',async({page})=
   await verifyGold(study,term(study.row,'all'),0,0,['All'],'Includes every fortress belonging to the city.',
     'press','Scripture grammar · Hebrew book review');
 });
+
+test('Shell 107 distinguishes the three occurrences of Tarshish in Jonah',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'jonah',1,3,'Jonah 1:3');
+  const names=term(study.row,'tarshish');
+  await expect(names).toHaveCount(3);
+  await verifyGold(study,names.nth(0),31,3,['unto','Tarshish'],/Jonah chose as his destination/,'tap');
+  await verifyGold(study,names.nth(1),124,11,['to','Tarshish'],/ship’s destination/,'tap');
+  await verifyGold(study,names.nth(2),207,18,['unto','Tarshish'],/Jonah’s chosen destination/,'tap');
+});
+
+test('Shell 107 explains the implicit troops in Habakkuk without a gold owner',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'habakkuk',3,16,'Habakkuk 3:16');
+  const troops=term(study.row,'troops');
+  await troops.press('Enter');
+  await expect(study.displayedReference).toHaveText(study.reference);
+  await expect(study.definition).toHaveText(/Hebrew verb means to raid, with no separate word for troops/);
+  await expect(study.source).toHaveText('Scripture context · KJV implicit rendering');
+  await expect(study.native.locator('button').first()).toBeVisible();
+  await expect(study.native.locator('[data-aligned="true"]')).toHaveCount(0);
+  await expect(study.row.locator('[data-aligned="true"]')).toHaveCount(0);
+  await study.close.press('Enter');
+  await expect(troops).toBeFocused();
+});
+
+test('Shell 107 attributes Zephaniah’s see to the alternate Hebrew witness',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'zephaniah',3,15,'Zephaniah 3:15');
+  const see=term(study.row,'see');
+  const gold=study.native.locator('[data-aligned="true"]');
+  await see.press('Enter');
+  await expect(study.displayedReference).toHaveText(study.reference);
+  await expect(see).toHaveAttribute('data-word-study-start','149');
+  await expect(study.definition).toHaveText(/Experience or encounter the disaster.*Second Rabbinic Bible/);
+  await expect(gold).toHaveCount(1);
+  await expect(gold).toHaveText('תִרְאִי');
+  await expect(gold).toHaveAttribute('data-original-language-token-index','13');
+  await expect(gold).toHaveAttribute('aria-label',/Hebrew, token 11, alternate reading from the Second Rabbinic Bible/);
+  await expect(study.native.locator('[data-original-language-token-index="10"]')).toHaveText('תִֽירְאִ֥י');
+  await expect(page.locator('#wordStudyOriginalIntro .word-study-original-note')).toHaveText(/alternate Hebrew reading from the Second Rabbinic Bible/);
+  await expect(gold).toHaveCSS('outline-style','solid');
+  await gold.press('Enter');
+  await expect(study.row.locator('[data-aligned="true"]')).toHaveText(['thou','shalt','see']);
+  await study.close.press('Enter');
+  await expect(see).toBeFocused();
+});
+
+test('Shell 107 retains the KJV Malachi chapter 4 witness and explanation offline',async({page,context})=>{
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();
+  await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  expect(await page.evaluate(async()=>(await BibleTranslationLoader.retain('kjv')).ok)).toBe(true);
+  const compare=async()=>{
+    const study=await passage(page,'malachi',4,2,'Malachi 4:2');
+    await verifyGold(study,term(study.row,'sun'),41,4,['the','Sun'],/light arriving to bring relief/);
+  };
+  await compare();
+  await context.setOffline(true);
+  try{
+    await page.reload();
+    await compare();
+  }finally{await context.setOffline(false);}
+});

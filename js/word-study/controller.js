@@ -238,6 +238,10 @@ var WordStudyController = (function createWordStudyController(){
     if(result.records.some(record=>record.sameVerseAlternate))
       intro.querySelector('.word-study-original-note').textContent +=
         ' Includes an alternate clause from the Scrivener 1894 Textus Receptus.';
+    var hebrewAlternate = result.records.find(record=>record.hebrewAlternate);
+    if(hebrewAlternate)
+      intro.querySelector('.word-study-original-note').textContent +=
+        ' Includes an alternate Hebrew reading from the '+hebrewAlternate.source+'.';
     intro.hidden = false;
     view.originalTokens.setAttribute('dir', rightToLeft ? 'rtl' : 'ltr');
     result.records.forEach(function(record){
@@ -245,7 +249,7 @@ var WordStudyController = (function createWordStudyController(){
       button.type = 'button';
       button.className = 'word-study-original-token';
       button.textContent = record.surface;
-      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : ''));
+      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : '') + (record.hebrewAlternate ? ', alternate reading from the '+record.source : ''));
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-describedby', 'wordStudyAlignmentStatus');
       button.setAttribute('data-original-language-token-index', String(record.panelTokenIndex??record.tokenIndex));

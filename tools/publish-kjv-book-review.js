@@ -42,7 +42,7 @@ function indices(value,limit){
   return out;
 }
 
-function compileVerse({context,records,alignment,eligible,plan,corrections,fingerprint,row,priorMeanings,protectedCases=[]}){
+function compileVerse({context,records,alignment,eligible,plan,corrections,fingerprint,row,priorMeanings,alternateWitness,protectedCases=[]}){
   const {chapter,verse,verseText}=context;
   const where=[context.bookId,chapter,verse].join(':');
   const witness=records.map(tuple);
@@ -60,6 +60,7 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
   const wordsFor=value=>indices(value,slots.length).map(i=>slots[i]);
   const decisions=new Map();
   const documentedCorrections=[];
+  const alternateSpans=[];
   for(const [beforeEnglish,beforeNative,afterEnglish,afterNative,evidence] of corrections){
     const before=wordsFor(beforeEnglish),retained=wordsFor(afterEnglish),from=positionsFor(beforeNative),to=positionsFor(afterNative);
     assert.ok(evidence&&before.every(word=>known.has(word.start))&&retained.every(word=>before.includes(word)),where);
@@ -82,7 +83,8 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
     for(const word of words){
       assert.ok(known.has(word.start)&&!decisions.has(word.start),where+' invalid or repeated occurrence '+word.displayWord);
       const existing=ownerOf(groups,word), oldImplicit=oldNotes.some(([a,b])=>a===word.start&&b===word.end);
-      const owners=position==='*'?existing:['-','?'].includes(position)?[]:positionsFor(position);
+      const alternate=position==='alternate';
+      const owners=alternate?[records.length]:position==='*'?existing:['-','?'].includes(position)?[]:positionsFor(position);
       const status=position==='?'?'unresolved':oldImplicit||position==='-'?'implicit':'literal';
       if(position==='*')assert.ok(existing.length||oldImplicit,where+' missing inherited result '+word.displayWord);
       if(existing.length||oldImplicit)assert.ok(same(existing,owners)&&status!=='unresolved'&&(!oldImplicit||position==='*'||position==='-'),
@@ -93,6 +95,9 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
         if(status==='implicit'){
           supplemental[3].push([...scope(word),part,meaning]);
           newImplicit++;
+        }else if(alternate){
+          alternateSpans.push(scope(word));
+          added++;
         }else pending.push(word);
       }
       decisions.set(word.start,{word,owners,status,part,meaning});
@@ -106,12 +111,20 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
       added+=pending.length;
     }
   }
+  if(alternateWitness||alternateSpans.length){
+    assert.equal(where,'zephaniah:3:15');
+    assert.equal(alternateWitness,'bomberg-1525');
+    assert.deepEqual(witness[10],['תִֽירְאִ֥י','H3372','HVqi2fs','hebrew']);
+    assert.deepEqual(alternateSpans,[[134,138],[139,144],[149,152]]);
+    assert.equal(original[9],undefined,where);
+    supplemental[9]=alternateSpans;
+  }
   assert.deepEqual(sort(decisions.keys()),eligible.map(w=>w.start),where+' review does not cover every eligible word');
   for(const {word,owners,status,part,meaning} of decisions.values()){
     if(status==='implicit')continue;
     const prior=priorMeanings.get(word.start), former=previousOwners.get(word.start);
     if(prior&&same(owners,former))continue;
-    const identity=positions=>positions.map(p=>witness[p].slice(1));
+    const identity=positions=>positions.map(p=>witness[p]?.slice(1));
     const preserve=prior&&same(identity(owners),identity(former));
     (supplemental[7]??=[]).push(preserve?
       [...scope(word),owners,prior.partOfSpeech,prior.definition,false,prior.source]:
@@ -163,6 +176,7 @@ async function build(baseline,files){
       const chapterFile=chapters.get(book+'/'+chapter+'.json');
       const result=compileVerse({context,records,alignment,eligible,plan:spec.chapters[chapter][verse],
         corrections:spec.corrections?.[ref]||[],fingerprint:refs[ref],row:chapterFile[verse],priorMeanings:meanings,
+        alternateWitness:spec.alternateWitnesses?.[ref],
         protectedCases:protectedRows.get(book+':'+ref)||[]});
       chapterFile[verse]=result.row;
       const chapterIndex=(reviewIndex.kjv[book]??={})[chapter]??=[];
