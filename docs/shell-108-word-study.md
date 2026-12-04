@@ -49,6 +49,10 @@ node tools/build-kjv-catalog-route.js --check
 
 Chromium measured 22 startup scripts and 290,674 decoded JavaScript bytes, 240 bytes below the 290,914-byte limit. The combined catalog route is 111,612 decoded bytes. Word Study still loads the alignment module on demand. The focused Chromium suite verified that the exact as-read and alternate purchase verbs in Ruth 4:5 work after reloading retained KJV data offline.
 
+## Hosted verification
+
+Cloudflare Pages published runtime commit `be5e599ec6ba6a91713176f4ea9ca6bd23401d36` on the development branch. All 2,223 hosted files matched their exact Git blobs. The homepage returned the `noindex` X-Robots-Tag. All 20 hosted Chromium cases passed on one worker, including the new whole-book interactions, retained offline use, delayed definition and focus checks, exact Greek witness labels, Aramaic gold ownership, and the constrained Exodus 7:1 selection. The checksum and browser checks both exited 0. [Development preview](https://2c0b9870.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/144761805850), [Hosted verification record](shell-108-hosted-verification.json)
+
 ## Targeted Android acceptance
 
 Both Shell 107 owner-confirmed Android passes are recorded in the updated Shell 107 report. The two new Shell 108 checks await owner confirmation. [Shell 107 owner acceptance](shell-107-word-study.md#targeted-android-acceptance)
