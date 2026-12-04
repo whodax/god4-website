@@ -56,6 +56,10 @@ The Shell 43 test at 390px initially received current asset hashes before accept
 
 The Daniel offline case warms the reviewed chapter online, verifies the service-worker cache entry and reloads offline. It then verifies all three separate alternate selections and focus return. Chromium measured 22 startup scripts and 290,674 decoded JavaScript bytes, 240 below the 290,914-byte budget. The catalog route is 111,616 decoded bytes and the Word Study alignment module and controller load on demand.
 
+## Hosted verification
+
+Cloudflare Pages published runtime commit `209b4290e245d20ea1980323079078c56339bc14` on the development branch. All 2,223 hosted files matched their exact Git blobs. The homepage returned the `noindex` X-Robots-Tag. All 31 hosted Chromium cases passed on one worker, including the new whole-book interactions, retained offline use, delayed definitions and focus checks, exact Greek witness labels, Aramaic gold ownership and the constrained Exodus 7:1 selection. The checksum and browser checks both exited 0. [Development preview](https://1a409434.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/145325675471), [Hosted verification record](shell-110-hosted-verification.json)
+
 ## Targeted Android acceptance
 
 Shell 109 physical acceptance remains pending. The following Shell 110 checks are pending owner confirmation after the development preview is verified.
