@@ -40,3 +40,25 @@ test('book review binds repeated words to separate positions and keeps an implic
   assert.deepEqual(result.row[3],[[11,14,'conjunction','English joins the two phrases explicitly.']]);
   assert.deepEqual(result.row[7].map(([start,end,owners])=>[start,end,owners]),[[4,10,[0]],[15,21,[1]]]);
 });
+
+test('one exact evidence review resolves duplicate withholding records for the same occurrence',()=>{
+  const input=fixture();
+  const {surface,strongsNumber,morphology,language}=input.records[0];
+  const withheld={spans:[[4,10]],positions:[0],witness:[[surface,strongsNumber,morphology,language]]};
+  const duplicates=[{...withheld,pass:'edges'},{...withheld,pass:'anchors'}];
+  const verifiedDisputes=[['1','1','0','The first field is the territory named in the first clause.']];
+  assert.equal(compileVerse({...input,protectedCases:duplicates,verifiedDisputes}).resolvedDisputes.length,1);
+  assert.throws(()=>compileVerse({...input,protectedCases:[...duplicates,{...withheld,witness:[]}],verifiedDisputes}));
+});
+
+test('a retained contextual definition is copied with its original source and exact owner',()=>{
+  const input=fixture();
+  const alignment={groups:[{english:[{start:4,end:10}],original:[0]}]};
+  const prior={partOfSpeech:'noun',definition:'The fields of the earlier territory.',source:'Scripture context · earlier evidence'};
+  const retainedMeanings='1';
+  const priorMeanings=new Map([[4,prior]]);
+  const result=compileVerse({...input,alignment,priorMeanings,retainedMeanings});
+  assert.deepEqual(result.row[7][0],[4,10,[0],prior.partOfSpeech,prior.definition,false,prior.source]);
+  assert.equal(result.explanations,1);
+  assert.throws(()=>compileVerse({...input,priorMeanings,retainedMeanings}),/original accepted scope/);
+});

@@ -963,21 +963,120 @@
       installed:['ו/נשקה','H8248','HC/VNq3fs','hebrew'],alternate:['וְ/נִשְׁקְעָ֖ה','H8257','HC/VNq3fs','hebrew'],
       words:[[145,148,'and'],[149,156,'drowned']],
       source:hebrewReadingSource('Amos',2101,'Amos 8:8, Masoretic qere, MorphHB 306mC')
+    },
+    'ecclesiastes:4:8':{
+      id:'wlc-ecclesiastes-4-8-qere',position:14,length:31,
+      installed:['עיני/ו','H5869','HNcbdc/Sp3ms','hebrew'],alternate:['עֵינ֖/וֹ','H5869','HNcbsc/Sp3ms','hebrew'],
+      words:[[143,146,'his'],[147,150,'eye']],
+      source:hebrewReadingSource('Eccl',1334,'Ecclesiastes 4:8, Masoretic qere, MorphHB 21ycY')
+    },
+    'ecclesiastes:5:1':{
+      id:'wlc-ecclesiastes-4-17-qere',position:1,length:17,
+      installed:['רגלי/ך','H7272','HNcfdc/Sp2ms','hebrew'],alternate:['רַגְלְ/ךָ֗','H7272','HNcfsc/Sp2ms','hebrew'],
+      words:[[5,8,'thy'],[9,13,'foot']],
+      source:hebrewReadingSource('Eccl',1450,'Ecclesiastes 4:17, Masoretic qere, MorphHB 21to2')
+    },
+    'ecclesiastes:6:10':{
+      id:'wlc-ecclesiastes-6-10-qere',position:13,length:15,
+      installed:['ש/התקיף','H8630','HTr/Vhc','hebrew'],alternate:['שֶׁ/תַּקִּ֖יף','H8623','HTd/Aamsa','hebrew'],
+      words:[[101,104,'him'],[105,109,'that'],[110,112,'is'],[113,121,'mightier']],
+      source:hebrewReadingSource('Eccl',1893,'Ecclesiastes 6:10, Masoretic qere, MorphHB 21fTQ')
+    },
+    'ecclesiastes:9:4':{
+      id:'wlc-ecclesiastes-9-4-qere',position:3,length:17,
+      installed:['יבחר','H977','HVPi3ms','hebrew'],alternate:['יְחֻבַּ֔ר','H2266','HVPi3ms','hebrew'],
+      words:[[16,18,'is'],[19,25,'joined']],
+      source:hebrewReadingSource('Eccl',2616,'Ecclesiastes 9:4, Masoretic qere, MorphHB 21t8g')
+    },
+    'ecclesiastes:12:6':{
+      id:'wlc-ecclesiastes-12-6-qere',position:3,length:17,
+      installed:['ירחק','H7368','HVqi3ms','hebrew'],alternate:['יֵרָתֵק֙','H7576','HVNi3ms','hebrew'],
+      words:[[24,26,'be'],[27,33,'loosed']],
+      source:hebrewReadingSource('Eccl',3309,'Ecclesiastes 12:6, Masoretic qere, MorphHB 21cWZ')
+    },
+    'esther:9:27':{
+      id:'wlc-esther-9-27-qere',position:1,length:23,
+      installed:['ו/קבל','H6901','HC/Vpp3ms','hebrew'],alternate:['וְ/קִבְּל֣וּ','H6901','HC/Vpp3cp','hebrew'],
+      words:[[19,22,'and'],[23,27,'took']],
+      source:hebrewReadingSource('Esth',3181,'Esther 9:27, traditional plural reading, MorphHB 17VLE')
+    },
+    'daniel:2:43':{
+      id:'wlc-daniel-2-43-qere',position:0,length:23,
+      installed:['די','H1768','AC','aramaic'],alternate:['וְ/דִ֣י','H1768','AC/C','aramaic'],
+      words:[[0,3,'And'],[4,11,'whereas']],
+      source:hebrewReadingSource('Dan',1357,'Daniel 2:43, Masoretic qere, MorphHB 27tkv')
+    },
+    'daniel:5:8':{
+      id:'wlc-daniel-5-8-qere',position:9,length:12,
+      installed:['ו/פשר/א','H6591','AC/Ncmsd/Td','aramaic'],alternate:['וּ/פִשְׁרֵ֖/הּ','H6591','AC/Ncmsd/Sp3ms','aramaic'],
+      words:[[104,107,'the'],[108,122,'interpretation'],[123,130,'thereof']],
+      source:hebrewReadingSource('Dan',2961,'Daniel 5:8, Masoretic qere, MorphHB 27BK2')
+    },
+    'daniel:7:6':{
+      id:'wlc-daniel-7-6-qere',position:13,length:20,
+      installed:['גבי/ה','H1355','ANcmpd/Td','aramaic'],alternate:['גַּבַּ֑/הּ','H1355','ANcmsc/Sp3fs','aramaic'],
+      words:[[68,71,'the'],[72,76,'back'],[77,79,'of'],[80,82,'it']],
+      source:hebrewReadingSource('Dan',4035,'Daniel 7:6, Masoretic qere, MorphHB 278Um')
+    },
+    'daniel:7:8':{
+      id:'wlc-daniel-7-8-qere',position:15,length:25,
+      installed:['קדמי/ה','H6925','AAamsd/Td','aramaic'],alternate:['קֳדָמַ֑/הּ','H6925','AR/Sp3fs','aramaic'],
+      words:[[83,89,'before'],[90,94,'whom']],
+      source:hebrewReadingSource('Dan',4089,'Daniel 7:8, Masoretic qere, MorphHB 271kz')
+    },
+    'daniel:8:11':{
+      id:'wlc-daniel-8-11-qere',position:5,length:10,
+      installed:['הרים','H7311','HVhp3ms','hebrew'],alternate:['הוּרַ֣ם','H7311','HVHp3ms','hebrew'],
+      words:[[93,96,'was'],[97,102,'taken'],[103,107,'away']],
+      source:hebrewReadingSource('Dan',4614,'Daniel 8:11, Masoretic qere, MorphHB 272vK')
+    },
+    'daniel:9:24':{
+      id:'wlc-daniel-9-24-qere',position:10,length:23,
+      installed:['ו/ל/חתם','H2856','HC/R/Vqc','hebrew'],alternate:['וּ/לְ/הָתֵ֤ם','H8552','HC/R/Vhc','hebrew'],
+      words:[[98,101,'and'],[102,104,'to'],[105,109,'make'],[110,112,'an'],[113,116,'end']],
+      source:hebrewReadingSource('Dan',5229,'Daniel 9:24, Masoretic qere, MorphHB 27np9')
+    },
+    'daniel:11:10':[
+      {
+        id:'wlc-daniel-11-10-sons-qere',position:0,length:14,
+        installed:['ו/בנ/ו','H1121','HC/Ncmsc/Sp3ms','hebrew'],alternate:['וּ/בָנָ֣י/ו','H1121','HC/Ncmpc/Sp3ms','hebrew'],
+        words:[[0,3,'But'],[4,7,'his'],[8,12,'sons']],
+        source:hebrewReadingSource('Dan',5800,'Daniel 11:10, Masoretic plural qere, MorphHB 27q7V')
+      },
+      {
+        id:'wlc-daniel-11-10-stirred-qere',position:11,length:14,
+        installed:['ו/יתגרו','H1624','HC/Vti3mp','hebrew'],alternate:['וְ/יִתְגָּרֶ֖ה','H1624','HC/Vti3ms','hebrew'],
+        words:[[168,171,'and'],[172,174,'be'],[175,182,'stirred'],[183,185,'up']],
+        source:hebrewReadingSource('Dan',5811,'Daniel 11:10, Masoretic singular qere, MorphHB 27gS3')
+      },
+      {
+        id:'wlc-daniel-11-10-fortress-qere',position:13,length:14,
+        installed:['מעז/ה','H4581','HNcmsc/Sp3fs','hebrew'],alternate:['מָעֻזּֽ/וֹ','H4581','HNcmsc/Sp3ms','hebrew'],
+        words:[[197,200,'his'],[201,209,'fortress']],
+        source:hebrewReadingSource('Dan',5812,'Daniel 11:10, Masoretic masculine-possessor qere, MorphHB 27JA8')
+      }
+    ],
+    'daniel:11:39':{
+      id:'wlc-daniel-11-39-qere',position:7,length:15,
+      installed:['הכיר','H5234','HVhp3ms','hebrew'],alternate:['יַכִּ֖יר','H5234','HVhi3ms','hebrew'],
+      words:[[67,69,'he'],[70,75,'shall'],[76,87,'acknowledge']],
+      source:hebrewReadingSource('Dan',6218,'Daniel 11:39, Masoretic qere, MorphHB 275vz')
     }
   };
   function reviewedHebrewWitness(context,records,spans){
-    if(context.translationId!=='kjv')return null;
-    var witness=reviewedHebrewWitnesses[[context.bookId,context.chapter,context.verse].join(':')];
-    if(!witness||records.length!==witness.length||!Array.isArray(spans)||spans.length!==witness.words.length)return null;
-    var base=records[witness.position];
-    if(!base||base.tokenIndex!==witness.position||
-      JSON.stringify([base.surface,base.strongsNumber,base.morphology,base.language])!==JSON.stringify(witness.installed)||
-      !witness.words.every(([start,end,word],i)=>Array.isArray(spans[i])&&spans[i].length===2&&
-        spans[i][0]===start&&spans[i][1]===end&&context.verseText.slice(start,end)===word))return null;
-    return witness;
+    if(context.translationId!=='kjv'||!Array.isArray(spans))return null;
+    var registered=reviewedHebrewWitnesses[[context.bookId,context.chapter,context.verse].join(':')];
+    return [registered].flat().find(function(witness){
+      if(!witness||records.length!==witness.length||spans.length!==witness.words.length)return false;
+      var base=records[witness.position];
+      return base?.tokenIndex===witness.position&&
+        JSON.stringify([base.surface,base.strongsNumber,base.morphology,base.language])===JSON.stringify(witness.installed)&&
+        witness.words.every(([start,end,word],i)=>Array.isArray(spans[i])&&spans[i].length===2&&
+          spans[i][0]===start&&spans[i][1]===end&&context.verseText.slice(start,end)===word);
+    })||null;
   }
-  function matchReviewedHebrewAlternate(context,records,alignment,spans){
-    var witness=reviewedHebrewWitness(context,records,spans);
+  function matchReviewedHebrewAlternate(context,records,local,alignment,spans){
+    var witness=reviewedHebrewWitness(context,local,spans);
     if(!witness||alignment.reviewNotes.some(([start,end])=>spans.some(([a,b])=>a<end&&b>start)))return null;
     var english=spans.map(([start,end])=>({start:start,end:end}));
     if(english.some(span=>matchingGroups(alignment,span).length))return null;
@@ -1005,13 +1104,15 @@
     var replaced=[];
     if(!replaceReviewGroups(groups,replaced,row[6],local))return null;
     var bookCorrections=row[8], bookStart=bookCorrections?.[0];
+    var alternateScopes=row[9]?(Array.isArray(row[9][0]?.[0])?row[9]:[row[9]]):[];
+    var alternateSpans=alternateScopes.flat();
     if(bookCorrections&&(!Number.isInteger(bookStart)||bookStart<0||bookStart>row[2].length))return null;
     var matching=function(selection){return matchingGroups({status:'available',groups:groups},selection);};
     if(row[2].length){
       var supplement=matchChapterRow(context,local,row,source);
       if(!supplement) return null;
       for(var [index,group] of supplement.groups.entries()){
-        if(index===bookStart&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,row[9]))return null;
+        if(index===bookStart&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,alternateSpans))return null;
         var [, ,part,definition,grammar,priorSpans]=row[2][index];
         if(group.english.some(span=>matching(span).length)||!group.original.every(function(tokenIndex){
           var expected=priorSpans?.[tokenIndex]||[];
@@ -1035,7 +1136,7 @@
         groups.push(group);
       }
     }
-    if(bookStart===row[2].length&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,row[9]))return null;
+    if(bookStart===row[2].length&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,alternateSpans))return null;
     if(!groups.length) return null;
     var alignment={status:'available',groups:groups,source:previous?.source||source,reviewNotes:row[3]};
     if(row[7])alignment.bookMeanings=row[7];
@@ -1061,8 +1162,8 @@
       adjacent.replacedGroups=replaced;
       return adjacent;
     }
-    if(row[9]){
-      records=matchReviewedHebrewAlternate(context,records,alignment,row[9]);
+    for(var spans of alternateScopes){
+      records=matchReviewedHebrewAlternate(context,records,local,alignment,spans);
       if(!records)return null;
     }
     return {status:'available',records:records,alignment:alignment,replacedGroups:replaced};

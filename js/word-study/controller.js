@@ -241,7 +241,7 @@ var WordStudyController = (function createWordStudyController(){
     var hebrewAlternate = result.records.find(record=>record.hebrewAlternate);
     if(hebrewAlternate)
       intro.querySelector('.word-study-original-note').textContent +=
-        ' Includes an alternate Hebrew reading from the '+hebrewAlternate.source+'.';
+        ' Includes an alternate '+displayLanguage(hebrewAlternate.language)+' reading from the '+hebrewAlternate.source+'.';
     intro.hidden = false;
     view.originalTokens.setAttribute('dir', rightToLeft ? 'rtl' : 'ltr');
     result.records.forEach(function(record){

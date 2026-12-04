@@ -13,12 +13,13 @@ async function passage(page,book,chapter,verse,reference){
   const row=page.locator(`#readerContent [data-translation-id="kjv"][data-book-id="${book}"][data-chapter="${chapter}"][data-verse-number="${verse}"]`);
   await expect(row).toBeVisible();
   return {row,reference,displayedReference:page.locator('#wordStudyReference'),definition:page.locator('#wordStudyDefinition'),
-    source:page.locator('#wordStudySource'),native:page.locator('#wordStudyOriginalTokens'),close:page.locator('#wordStudyClose')};
+    source:page.locator('#wordStudySource'),native:page.locator('#wordStudyOriginalTokens'),close:page.locator('#wordStudyClose'),
+    originalNotice:page.locator('#wordStudyOriginalIntro .word-study-original-note')};
 }
 
 const term=(row,word)=>row.locator(`[data-word-study-term="${word}"]`);
 
-async function verifyGold(study,selected,offset,position,reverse,definition,action='press',source){
+async function verifyGold(study,selected,offset,position,reverse,definition,action='press',source,language='Hebrew'){
   const activate=locator=>action==='tap'?locator.tap():locator.press('Enter');
   const gold=study.native.locator('[data-aligned="true"]');
   await activate(selected);
@@ -28,7 +29,7 @@ async function verifyGold(study,selected,offset,position,reverse,definition,acti
   await expect(selected).toHaveAttribute('data-word-study-start',String(offset));
   await expect(gold).toHaveCount(1);
   await expect(gold).toHaveAttribute('data-original-language-token-index',String(position));
-  await expect(gold).toHaveAttribute('aria-label',new RegExp('Hebrew, token '+(position+1)+'$'));
+  await expect(gold).toHaveAttribute('aria-label',new RegExp(language+', token '+(position+1)+'$'));
   await expect(gold).toHaveCSS('outline-style','solid');
   await activate(gold);
   await expect(study.row.locator('[data-aligned="true"]')).toHaveText(reverse);
@@ -160,7 +161,7 @@ test('Shell 107 retains the KJV Malachi chapter 4 witness and explanation offlin
   }finally{await context.setOffline(false);}
 });
 
-async function verifyAlternate(study,selected,{offset,index,sourceIndex,surface,authority,definition,reverse,anchor}){
+async function verifyAlternate(study,selected,{offset,index,sourceIndex,surface,authority,definition,reverse,anchor,language='Hebrew'}){
   const gold=study.native.locator('[data-aligned="true"]');
   await selected.press('Enter');
   await expect(study.displayedReference).toHaveText(study.reference);
@@ -169,7 +170,8 @@ async function verifyAlternate(study,selected,{offset,index,sourceIndex,surface,
   await expect(gold).toHaveCount(1);
   await expect(gold).toHaveText(surface);
   await expect(gold).toHaveAttribute('data-original-language-token-index',String(index));
-  await expect(gold).toHaveAttribute('aria-label',new RegExp('Hebrew, token '+(sourceIndex+1)+', alternate reading from the '+authority));
+  await expect(gold).toHaveAttribute('aria-label',new RegExp(language+', token '+(sourceIndex+1)+', alternate reading from the '+authority));
+  if(language==='Aramaic')await expect(study.originalNotice).toHaveText(/alternate Aramaic reading/);
   await expect(study.native.locator('[data-original-language-token-index="'+sourceIndex+'"]')).toHaveText(anchor);
   await expect(gold).toHaveCSS('outline-style','solid');
   await gold.press('Enter');
@@ -310,4 +312,90 @@ test('Shell 109 keeps both Hosea Israel references and the shifted marriage titl
   const restoration=await passage(page,'hosea',2,16,'Hosea 2:16');
   await verifyGold(restoration,term(restoration.row,'ishi'),71,6,['Ishi'],/means My Husband/);
   await verifyGold(restoration,term(restoration.row,'baali'),103,11,['Baali'],/means My Lord or My Master/);
+});
+
+test('Shell 110 uses the traditional reading for joined in Ecclesiastes',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'ecclesiastes',9,4,'Ecclesiastes 9:4');
+  await verifyAlternate(study,term(study.row,'joined'),{
+    offset:19,index:17,sourceIndex:3,surface:'יְחֻבַּ֔ר',anchor:'יבחר',authority:'Westminster Leningrad Codex',
+    definition:/associated with those who are alive/,reverse:['is','joined']
+  });
+});
+
+test('Shell 110 preserves an accepted definition and leaves an implicit article without gold',async({page})=>{
+  await page.goto('/');
+  const earlier=await passage(page,'ecclesiastes',4,15,'Ecclesiastes 4:15');
+  await verifyGold(earlier,term(earlier.row,'second'),63,9,['second'],/second in a range/,'press','Scripture context · UBS semantic dictionary');
+
+  const study=await passage(page,'daniel',12,7,'Daniel 12:7');
+  const article=term(study.row,'an');
+  await article.press('Enter');
+  await expect(study.displayedReference).toHaveText(study.reference);
+  await expect(study.source).toHaveText('Scripture context · KJV implicit rendering');
+  await expect(study.definition).toHaveText('“an half” uses an indefinite article in English. The original has the singular noun without a separate word for the article.');
+  await expect(study.native.locator('button').first()).toBeVisible();
+  await expect(study.native.locator('[data-aligned="true"]')).toHaveCount(0);
+  await expect(study.row.locator('[data-aligned="true"]')).toHaveCount(0);
+  await study.close.press('Enter');
+  await expect(article).toBeFocused();
+});
+
+test('Shell 110 shows the separately sourced plural reading in Esther',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'esther',9,27,'Esther 9:27');
+  await verifyAlternate(study,term(study.row,'took'),{
+    offset:23,index:23,sourceIndex:1,surface:'וְ/קִבְּל֣וּ',anchor:'ו/קבל',authority:'Westminster Leningrad Codex',
+    definition:/accepted or assumed the responsibility as a community/,reverse:['and','took']
+  });
+});
+
+test('Shell 110 crosses from Hebrew to Aramaic within Daniel 2:4',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'daniel',2,4,'Daniel 2:4');
+  const king=term(study.row,'king');
+  await expect(king).toHaveCount(2);
+  await verifyGold(study,term(study.row,'syriack'),40,3,['in','Syriack'],/language called Syriack/,'tap');
+  await verifyGold(study,king.last(),51,4,['O','king'],/address beginning the Aramaic dialogue/,'tap',undefined,'Aramaic');
+});
+
+test('Shell 110 labels the traditional reading in Daniel 5:8 as Aramaic',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'daniel',5,8,'Daniel 5:8');
+  await verifyAlternate(study,term(study.row,'interpretation'),{
+    offset:108,index:12,sourceIndex:9,surface:'וּ/פִשְׁרֵ֖/הּ',anchor:'ו/פשר/א',authority:'Westminster Leningrad Codex',
+    language:'Aramaic',definition:/traditional reading explicitly marking/,reverse:['the','interpretation','thereof']
+  });
+});
+
+test('Shell 110 distinguishes three alternate readings in Daniel 11:10 offline',async({page,context})=>{
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();
+  await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  expect(await page.evaluate(async()=>(await BibleTranslationLoader.retain('kjv')).ok)).toBe(true);
+  const authority='Westminster Leningrad Codex';
+  const compare=async()=>{
+    const study=await passage(page,'daniel',11,10,'Daniel 11:10');
+    await verifyAlternate(study,term(study.row,'sons'),{
+      offset:8,index:14,sourceIndex:0,surface:'וּ/בָנָ֣י/ו',anchor:'ו/בנ/ו',authority,
+      definition:/plural in the traditional Hebrew reading/,reverse:['But','his','sons']
+    });
+    await verifyAlternate(study,term(study.row,'stirred').last(),{
+      offset:175,index:15,sourceIndex:11,surface:'וְ/יִתְגָּרֶ֖ה',anchor:'ו/יתגרו',authority,
+      definition:/singular in the traditional reading/,reverse:['and','be','stirred','up']
+    });
+    await verifyAlternate(study,term(study.row,'fortress'),{
+      offset:201,index:16,sourceIndex:13,surface:'מָעֻזּֽ/וֹ',anchor:'מעז/ה',authority,
+      definition:/masculine possessive in the traditional Hebrew reading/,reverse:['his','fortress']
+    });
+  };
+  await compare();
+  const chapter='/data/word-study/alignment/kjv-reviewed/daniel/11.json';
+  await expect.poll(()=>page.evaluate(async path=>Boolean(await caches.match(path)),chapter)).toBe(true);
+  await context.setOffline(true);
+  try{
+    await page.reload();
+    await compare();
+  }finally{await context.setOffline(false);}
 });

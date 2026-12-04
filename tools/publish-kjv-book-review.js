@@ -43,7 +43,7 @@ function indices(value,limit){
   return out;
 }
 
-function compileVerse({context,records,alignment,eligible,plan,corrections,fingerprint,row,priorMeanings,alternateWitness,protectedCases=[],verifiedDisputes=[]}){
+function compileVerse({context,records,alignment,eligible,plan,corrections,fingerprint,row,priorMeanings,retainedMeanings,alternateWitness,protectedCases=[],verifiedDisputes=[]}){
   const {chapter,verse,verseText}=context;
   const where=[context.bookId,chapter,verse].join(':');
   const witness=records.map(tuple);
@@ -61,15 +61,23 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
   const wordsFor=value=>indices(value,slots.length).map(i=>slots[i]);
   const decisions=new Map();
   const documentedCorrections=[];
-  const alternateSpans=[];
+  const alternateIds=[alternateWitness].flat().filter(Boolean);
+  const alternateRows=plan.filter(([,position])=>position==='alternate').map(([range])=>wordsFor(range).map(scope));
+  const alternateScopes=alternateIds.length===1&&alternateRows.length?[alternateRows.flat()]:alternateRows;
+  assert.equal(alternateScopes.length,alternateIds.length,where+' missing reviewed alternate scope');
+  const alternateOwners=new Map();
+  for(const [index,spans] of alternateScopes.entries()){
+    assert.equal(reviewedHebrewWitness(context,records,spans)?.id,alternateIds[index],
+      where+' alternate witness or English scope changed');
+    for(const [start] of spans)alternateOwners.set(start,records.length+index);
+  }
   const replacedByAlternate=[];
   const acceptedDisputes=verifiedDisputes.map(([withheldEnglish,verifiedEnglish,native,evidence])=>{
     const withheld=wordsFor(withheldEnglish).map(scope), spans=wordsFor(verifiedEnglish).map(scope), positions=positionsFor(native);
     const matches=protectedCases.filter(item=>same(item.spans,withheld)&&same(item.positions,positions));
-    assert.equal(matches.length,1,where+' verified dispute must match one exact previously withheld scope');
-    const [item]=matches;
-    assert.ok(evidence?.trim().length>=40&&same(item.witness,positions.map(position=>witness[position])),where);
-    return {item,spans,evidence,used:new Set()};
+    assert.ok(matches.length,where+' verified dispute must match an exact previously withheld scope');
+    assert.ok(evidence?.trim().length>=40&&matches.every(item=>same(item.witness,positions.map(position=>witness[position]))),where);
+    return {matches,spans,evidence,used:new Set()};
   });
   for(const [beforeEnglish,beforeNative,afterEnglish,afterNative,evidence] of corrections){
     const alternate=afterEnglish===null&&afterNative===null;
@@ -97,28 +105,26 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
   for(const [range,position,part,meaning] of plan){
     assert.ok(typeof part==='string'&&typeof meaning==='string'&&meaning.trim().length>=12,where);
     const words=wordsFor(range), pending=[];
+    const alternate=position==='alternate';
     for(const word of words){
       assert.ok(known.has(word.start)&&!decisions.has(word.start),where+' invalid or repeated occurrence '+word.displayWord);
       const existing=ownerOf(groups,word), oldImplicit=oldNotes.some(([a,b])=>a===word.start&&b===word.end);
-      const alternate=position==='alternate';
-      const owners=alternate?[records.length]:position==='*'?existing:['-','?'].includes(position)?[]:positionsFor(position);
+      const owners=alternate?[alternateOwners.get(word.start)]:position==='*'?existing:['-','?'].includes(position)?[]:positionsFor(position);
       const status=position==='?'?'unresolved':oldImplicit||position==='-'?'implicit':'literal';
       if(position==='*')assert.ok(existing.length||oldImplicit,where+' missing inherited result '+word.displayWord);
       if(existing.length||oldImplicit)assert.ok(same(existing,owners)&&status!=='unresolved'&&(!oldImplicit||position==='*'||position==='-'),
         where+' accepted owner conflict '+word.displayWord);
-      const checkedDisputes=acceptedDisputes.filter(entry=>same(owners,entry.item.positions)&&entry.spans.some(span=>same(span,scope(word))));
+      const checkedDisputes=acceptedDisputes.filter(entry=>same(owners,entry.matches[0].positions)&&entry.spans.some(span=>same(span,scope(word))));
       checkedDisputes.forEach(entry=>entry.used.add(word.start));
       if(!existing.length&&!oldImplicit&&status!=='unresolved'){
         for(const item of protectedCases.filter(row=>row.spans.some(([a,b])=>a<word.end&&b>word.start)||owners.some(p=>row.positions.includes(p)))){
-          assert.ok(checkedDisputes.some(entry=>entry.item===item),where+' protected evidence conflict '+word.displayWord);
+          assert.ok(checkedDisputes.some(entry=>entry.matches.includes(item)),where+' protected evidence conflict '+word.displayWord);
         }
         if(status==='implicit'){
           supplemental[3].push([...scope(word),part,meaning]);
           newImplicit++;
-        }else if(alternate){
-          alternateSpans.push(scope(word));
-          added++;
-        }else pending.push(word);
+        }else if(alternate)added++;
+        else pending.push(word);
       }
       decisions.set(word.start,{word,owners,status,part,meaning});
     }
@@ -131,37 +137,42 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
       added+=pending.length;
     }
   }
-  if(alternateWitness||alternateSpans.length){
-    assert.equal(reviewedHebrewWitness(context,records,alternateSpans)?.id,alternateWitness,
-      where+' alternate witness or English scope changed');
-    assert.ok(alternateWitness,where+' missing reviewed alternate');
+  if(alternateScopes.length){
     assert.equal(original[9],undefined,where);
-    supplemental[9]=alternateSpans;
+    supplemental[9]=alternateScopes.length===1?alternateScopes[0]:alternateScopes;
   }
+  const alternateSpans=alternateScopes.flat();
   assert.ok(replacedByAlternate.every(span=>alternateSpans.some(alternate=>same(span,alternate))),where+' removed group lacks an exact alternate');
   assert.ok(acceptedDisputes.every(({spans,used})=>spans.every(([start])=>used.has(start))),where+' unused disputed occurrence approval');
   assert.deepEqual(sort(decisions.keys()),eligible.map(w=>w.start),where+' review does not cover every eligible word');
+  const retainedStarts=new Set(retainedMeanings?wordsFor(retainedMeanings).map(word=>word.start):[]);
+  for(const start of retainedStarts){
+    const decision=decisions.get(start);
+    assert.ok(priorMeanings.has(start)&&decision?.status==='literal'&&same(decision.owners,previousOwners.get(start)),
+      where+' retained meaning must have its original accepted scope');
+  }
   for(const {word,owners,status,part,meaning} of decisions.values()){
     if(status==='implicit')continue;
     const prior=priorMeanings.get(word.start), former=previousOwners.get(word.start);
-    if(prior&&same(owners,former))continue;
+    const retained=retainedStarts.has(word.start);
+    if(prior&&same(owners,former)&&!retained)continue;
     const identity=positions=>positions.map(p=>witness[p]?.slice(1));
-    const preserve=prior&&same(identity(owners),identity(former));
+    const preserve=retained||prior&&same(identity(owners),identity(former));
     (supplemental[7]??=[]).push(preserve?
       [...scope(word),owners,prior.partOfSpeech,prior.definition,false,prior.source]:
       [...scope(word),owners,part,meaning,!lexical.has(part)]);
-    explanations++;
+    if(!retained)explanations++;
   }
   supplemental[7]?.sort((a,b)=>a[0]-b[0]);
   return {row:supplemental,decisions,added,newImplicit,explanations,documentedCorrections,
-    resolvedDisputes:acceptedDisputes.map(({item,spans,evidence})=>({previouslyWithheld:item.spans,spans,positions:item.positions,evidence}))};
+    resolvedDisputes:acceptedDisputes.map(({matches:[item],spans,evidence})=>({previouslyWithheld:item.spans,spans,positions:item.positions,evidence}))};
 }
 
 async function build(baseline,files){
   const specs=new Map(files.map(file=>{const spec=json(file);return [spec.book,spec];}));
   assert.ok(specs.size&&specs.size===files.length&&[...specs.keys()].every(book=>rankedBooks.includes(book)),
     'Expected distinct ranked Old Testament book reviews');
-  assert.deepEqual([...specs.keys()],rankedBooks.slice(0,specs.size),'Review files must follow the eligible-word ranking');
+  assert.deepEqual([...specs.keys()],rankedBooks.filter(book=>specs.has(book)),'Review files must follow the eligible-word ranking');
   const reviewIndex=json(path.join(baseline,'kjv-reviewed/index.json'));
   const contextDir=path.join(baseline,'kjv-context');
   const engine=runtime(null,baseline,contextDir);
@@ -198,6 +209,7 @@ async function build(baseline,files){
       const chapterFile=chapters.get(book+'/'+chapter+'.json');
       const result=compileVerse({context,records,alignment,eligible,plan:spec.chapters[chapter][verse],
         corrections:spec.corrections?.[ref]||[],fingerprint:refs[ref],row:chapterFile[verse],priorMeanings:meanings,
+        retainedMeanings:spec.retainedMeanings?.[ref],
         alternateWitness:spec.alternateWitnesses?.[ref],
         verifiedDisputes:spec.verifiedDisputes?.[ref],
         protectedCases:protectedRows.get(book+':'+ref)||[]});

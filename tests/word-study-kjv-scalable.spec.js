@@ -46,7 +46,7 @@ test('new Aramaic lexical ownership and its reverse highlight are keyboard reach
   await expect(gold(page)).toHaveAttribute('data-original-language-token-index','11');
   await expect(gold(page)).toHaveCSS('outline-style','solid');
   await gold(page).press('Enter');
-  await expect(highlighted(row)).toHaveText('destroyed');
+  await expect(highlighted(row)).toHaveText(['shall','be','destroyed']);
   await close(page).press('Enter');
   await expect(selected).toBeFocused();
 });

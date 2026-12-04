@@ -15,6 +15,15 @@ const codes=new Map(canon.sourceBooks('kjv').map(([code,id])=>[id,code]));
 const consonants=value=>value.normalize('NFKD').replace(/[^א-ת]/g,'');
 const series=forms=>JSON.stringify(forms.map(consonants));
 
+function sourcePassage(context){
+  const {bookId,chapter,verse}=context;
+  if(bookId!=='daniel')return context;
+  if(chapter===4)return verse<=3?{...context,chapter:3,verse:verse+30}:{...context,verse:verse-3};
+  if(chapter===5&&verse===31)return {...context,chapter:6,verse:1};
+  if(chapter===6)return {...context,verse:verse+1};
+  return context;
+}
+
 function readSyntax(directory,book){
   const code=codes.get(book), bytes=fs.readFileSync(path.join(directory,code+'.json'));
   assert.equal(createHash('sha256').update(bytes).digest('hex'),syntaxManifest.books[code].sha256,book+' MACULA checksum');
@@ -51,12 +60,13 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
       if(!supplied)packet.counts[owners.length?'literal':implicit?'implicit':'unresolved']++;
       return {ordinal,...word,supplied,owners,implicit};
     });
-    const positioned=oet.forVerse(context,records);
+    const source=sourcePassage(context);
+    const positioned=oet.forVerse(source,records);
     const comparison=positioned&&{ref:positioned.ref,terms:positioned.terms,groups:positioned.groups};
     const chapterRows=packet.chapters[chapter]??={};
     chapterRows[verse]={verseText,fingerprint:fingerprint(verseText,records),reader,
       native:records.map(({tokenIndex,surface,strongsNumber,morphology,language})=>({tokenIndex,surface,strongsNumber,morphology,language})),
-      oet:comparison,macula:nativeSyntax(ref,records),protected:locked.get(book+':'+ref)||[]};
+      oet:comparison,macula:nativeSyntax(source.chapter+':'+source.verse,records),protected:locked.get(book+':'+ref)||[]};
     packet.counts.verses++;
     packet.counts.eligible+=eligible.length;
   }});
