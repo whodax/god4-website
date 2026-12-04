@@ -159,3 +159,83 @@ test('Shell 107 retains the KJV Malachi chapter 4 witness and explanation offlin
     await compare();
   }finally{await context.setOffline(false);}
 });
+
+async function verifyAlternate(study,selected,{offset,index,sourceIndex,surface,authority,definition,reverse,anchor}){
+  const gold=study.native.locator('[data-aligned="true"]');
+  await selected.press('Enter');
+  await expect(study.displayedReference).toHaveText(study.reference);
+  await expect(selected).toHaveAttribute('data-word-study-start',String(offset));
+  await expect(study.definition).toHaveText(definition);
+  await expect(gold).toHaveCount(1);
+  await expect(gold).toHaveText(surface);
+  await expect(gold).toHaveAttribute('data-original-language-token-index',String(index));
+  await expect(gold).toHaveAttribute('aria-label',new RegExp('Hebrew, token '+(sourceIndex+1)+', alternate reading from the '+authority));
+  await expect(study.native.locator('[data-original-language-token-index="'+sourceIndex+'"]')).toHaveText(anchor);
+  await expect(gold).toHaveCSS('outline-style','solid');
+  await gold.press('Enter');
+  await expect(study.row.locator('[data-aligned="true"]')).toHaveText(reverse);
+  await study.close.press('Enter');
+  await expect(selected).toBeFocused();
+}
+
+test('Shell 108 attributes Joel’s restoration to the traditional causative reading',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'joel',3,1,'Joel 3:1');
+  await verifyAlternate(study,term(study.row,'bring'),{
+    offset:59,index:12,sourceIndex:7,surface:'אָשִׁ֛יב',anchor:'אשוב',authority:'Westminster Leningrad Codex',
+    definition:/restore their fortunes, following the traditional causative Hebrew reading/,
+    reverse:['I','shall','bring','again']
+  });
+});
+
+test('Shell 108 keeps all four calls to return distinct in the Song of Solomon',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'song-of-solomon',6,13,'Song of Solomon 6:13');
+  const calls=term(study.row,'return');
+  await expect(calls).toHaveCount(4);
+  await verifyGold(study,calls.nth(0),0,0,['Return'],/first call for the woman to turn back/,'tap');
+  await verifyGold(study,calls.nth(1),8,1,['return'],/Repeats the first appeal/,'tap');
+  await verifyGold(study,calls.nth(2),29,3,['return'],/Renews the call/,'tap');
+  await verifyGold(study,calls.nth(3),37,4,['return'],/a fourth time/,'tap');
+});
+
+test('Shell 108 separates the two Ruth purchase verbs in retained KJV offline',async({page,context})=>{
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();
+  await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  expect(await page.evaluate(async()=>(await BibleTranslationLoader.retain('kjv')).ok)).toBe(true);
+  const compare=async()=>{
+    const study=await passage(page,'ruth',4,5,'Ruth 4:5');
+    await verifyGold(study,term(study.row,'buyest'),30,3,['thou','buyest'],/take ownership of the property/);
+    await verifyAlternate(study,term(study.row,'buy'),{
+      offset:79,index:18,sourceIndex:12,surface:'קָנִ֔יתָה',anchor:'קניתי',authority:'Westminster Leningrad Codex',
+      definition:/obliged to acquire what the agreement provides/,reverse:['thou','must','buy']
+    });
+  };
+  await compare();
+  await context.setOffline(true);
+  try{
+    await page.reload();
+    await compare();
+  }finally{await context.setOffline(false);}
+});
+
+test('Shell 108 attributes she went in Ruth to the feminine Hebrew witness',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'ruth',3,15,'Ruth 3:15');
+  await verifyAlternate(study,term(study.row,'went'),{
+    offset:160,index:16,sourceIndex:14,surface:'וַ/תָּבֹא',anchor:'וַ/יָּבֹ֖א',authority:'Hebrew manuscripts',
+    definition:/Ruth went, following the feminine reading/,reverse:['and','she','went']
+  });
+});
+
+test('Shell 108 separates Micah’s alternate command from the dust wordplay',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'micah',1,10,'Micah 1:10');
+  await verifyAlternate(study,term(study.row,'roll'),{
+    offset:72,index:10,sourceIndex:9,surface:'הִתְפַּלָּֽשִׁי',anchor:'התפלשתי',authority:'Westminster Leningrad Codex',
+    definition:/Roll your own body on the ground as a sign of mourning/,reverse:['roll','thyself']
+  });
+  await verifyGold(study,term(study.row,'dust'),92,8,['in','the','dust'],/echoing the place name Aphrah/);
+});

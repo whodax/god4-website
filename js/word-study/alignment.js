@@ -808,10 +808,16 @@
   function lookupKjvScopeExpansion(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvScopeExpansionCatalog):null;
   }
-  function replaceReviewGroups(groups,replaced,corrections,local){
+  function replaceReviewGroups(groups,replaced,corrections,local,alternateSpans){
     for(var [spans,before,after,narrowed] of corrections||[]){
       var target=groups.findIndex(group=>JSON.stringify([group.english.map(span=>[span.start,span.end]),group.original])===JSON.stringify([spans,before]));
-      if(target<0||!after.length||after.some(position=>!local[position])) return false;
+      if(target<0||after.some(position=>!local[position])) return false;
+      if(!after.length){
+        if(narrowed?.length!==0||!alternateSpans||!spans.every(([start,end])=>alternateSpans.some(([a,b])=>a===start&&b===end)))return false;
+        replaced.push(groups[target]);
+        groups.splice(target,1);
+        continue;
+      }
       if(narrowed&&(!narrowed.length||narrowed.some(([start,end],i)=>!Number.isInteger(start)||!Number.isInteger(end)||start>=end||
         !spans.some(([a,b])=>a<=start&&end<=b)||(i>0&&narrowed[i-1][1]>start)))) return false;
       replaced.push(groups[target]);
@@ -820,27 +826,116 @@
     }
     return true;
   }
-  function matchBombergZephaniah(context,records,alignment,spans){
-    var base=records[10];
-    if(context.bookId!=='zephaniah'||context.chapter!==3||context.verse!==15||records.length!==13||
-      base.surface!=='תִֽירְאִ֥י'||base.strongsNumber!=='H3372'||base.morphology!=='HVqi2fs'||base.language!=='hebrew'||
-      JSON.stringify(spans)!=='[[134,138],[139,144],[149,152]]'||
-      spans.map(([start,end])=>context.verseText.slice(start,end)).join(' ')!=='thou shalt see'||
-      alignment.reviewNotes.some(([start,end])=>spans.some(([a,b])=>a<end&&b>start)))return null;
+  function hebrewReadingSource(file,line,revision){
+    return {
+      title:'Westminster Leningrad Codex (traditional reading)',
+      reference:'https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/'+file+'.xml#L'+line,
+      revision:revision,reviewedBy:'GOD4.us KJV book review'
+    };
+  }
+  var reviewedHebrewWitnesses={
+    'zephaniah:3:15':{
+      id:'bomberg-1525',position:10,length:13,
+      installed:['תִֽירְאִ֥י','H3372','HVqi2fs','hebrew'],
+      alternate:['תִרְאִי','H7200','HVqi2fs','hebrew'],
+      words:[[134,138,'thou'],[139,144,'shalt'],[149,152,'see']],
+      source:{
+        title:'Second Rabbinic Bible (Bomberg, 1524–1525)',
+        reference:'https://archive.org/details/The_Second_Rabbinic_Bible_Vol_3/page/n395/mode/1up',
+        revision:'Volume III, folio 199 recto, Zephaniah 3:15',
+        reviewedBy:'GOD4.us KJV book review'
+      }
+    },
+    'joel:3:1':{
+      id:'wlc-joel-4-1-qere',position:7,length:12,
+      installed:['אשוב','H7725','HVqi1cs','hebrew'],
+      alternate:['אָשִׁ֛יב','H7725','HVhi1cs','hebrew'],
+      words:[[51,52,'I'],[53,58,'shall'],[59,64,'bring'],[65,70,'again']],
+      source:hebrewReadingSource('Joel',1061,'Joel 4:1, Masoretic qere, MorphHB 29VRt')
+    },
+    'ruth:1:8':{
+      id:'wlc-ruth-1-8-qere',position:9,length:18,
+      installed:['יעשה','H6213','HVqi3ms','hebrew'],alternate:['יַ֣עַשׂ','H6213','HVqj3ms','hebrew'],
+      words:[[94,98,'deal']],source:hebrewReadingSource('Ruth',440,'Ruth 1:8, Masoretic qere, MorphHB 08nRZ')
+    },
+    'ruth:2:1':{
+      id:'wlc-ruth-2-1-qere',position:1,length:10,
+      installed:['מידע','H3045','HVPsmsa','hebrew'],alternate:['מוֹדַ֣ע','H4129','HNcmsa','hebrew'],
+      words:[[14,15,'a'],[16,23,'kinsman']],source:hebrewReadingSource('Ruth',669,'Ruth 2:1, Masoretic qere, MorphHB 08swV')
+    },
+    'ruth:3:3':{
+      id:'wlc-ruth-3-3-qere',position:5,length:14,
+      installed:['ו/ירדתי','H3381','HC/Vqq1cs','hebrew'],alternate:['וְ/יָרַ֣דְתְּ','H3381','HC/Vqq2fs','hebrew'],
+      words:[[72,75,'and'],[76,79,'get'],[80,84,'thee'],[85,89,'down']],
+      source:hebrewReadingSource('Ruth',1091,'Ruth 3:3, Masoretic qere, MorphHB 08XPV')
+    },
+    'ruth:3:4':{
+      id:'wlc-ruth-3-4-qere',position:11,length:18,
+      installed:['ו/שכבתי','H7901','HC/Vqq1cs','hebrew'],alternate:['וְ/שָׁכָ֑בְתְּ','H7901','HC/Vqq2fs','hebrew'],
+      words:[[132,135,'and'],[136,139,'lay'],[140,144,'thee'],[145,149,'down']],
+      source:hebrewReadingSource('Ruth',1110,'Ruth 3:4, Masoretic qere, MorphHB 08fE2')
+    },
+    'ruth:3:5':{
+      id:'wlc-ruth-3-5-qere',position:5,length:6,
+      installed:['אֶֽעֱשֶֽׂה','H6213','HVqi1cs','hebrew'],alternate:['אֵלַ֖/י','H413','HR/Sp1cs','hebrew'],
+      words:[[44,48,'unto'],[49,51,'me']],
+      source:hebrewReadingSource('Ruth',1124,'Ruth 3:5, Masoretic qere before the final verb, MorphHB 08k23')
+    },
+    'ruth:3:15':{
+      id:'hebrew-ruth-3-15-feminine',position:14,length:16,
+      installed:['וַ/יָּבֹ֖א','H935','HC/Vqw3ms','hebrew'],alternate:['וַ/תָּבֹא','H935','HC/Vqw3fs','hebrew'],
+      words:[[152,155,'and'],[156,159,'she'],[160,164,'went']],
+      source:{title:'Hebrew manuscripts (feminine reading)',reference:'https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rut.pdf#page=11',
+        revision:'Ruth 3:15 textual note, also supported by Syriac and Vulgate',reviewedBy:'GOD4.us KJV book review'}
+    },
+    'ruth:3:17':{
+      id:'wlc-ruth-3-17-qere',position:8,length:13,
+      installed:['אַל','H408','HTn','hebrew'],alternate:['אֵלַ֔/י','H413','HR/Sp1cs','hebrew'],
+      words:[[69,71,'to'],[72,74,'me']],
+      source:hebrewReadingSource('Ruth',1296,'Ruth 3:17, Masoretic qere before the prohibition, MorphHB 086C3')
+    },
+    'ruth:4:4':{
+      id:'hebrew-ruth-4-4-second-person',position:16,length:29,
+      installed:['יִגְאַ֜ל','H1350','HVqi3ms','hebrew'],alternate:['תִּגְאַל','H1350','HVqi2ms','hebrew'],
+      words:[[156,160,'thou'],[161,165,'wilt'],[170,176,'redeem']],
+      source:{title:'Hebrew manuscripts (second-person reading)',reference:'https://hebrewsyntax.org/rbh/Hebrew34_Bible_notes.pdf#page=121',
+        revision:'Ruth 4:4, discussion of the second-person Hebrew manuscript reading',reviewedBy:'GOD4.us KJV book review'}
+    },
+    'ruth:4:5':{
+      id:'wlc-ruth-4-5-qere',position:12,length:18,
+      installed:['קניתי','H7069','HVqp1cs','hebrew'],alternate:['קָנִ֔יתָה','H7069','HVqp2ms','hebrew'],
+      words:[[69,73,'thou'],[74,78,'must'],[79,82,'buy']],
+      source:hebrewReadingSource('Ruth',1404,'Ruth 4:5, Masoretic qere, MorphHB 08cqw')
+    },
+    'micah:1:10':{
+      id:'wlc-micah-1-10-qere',position:9,length:10,
+      installed:['התפלשתי','H6428','HVtp1cs','hebrew'],alternate:['הִתְפַּלָּֽשִׁי','H6428','HVtv2fs','hebrew'],
+      words:[[72,76,'roll'],[77,84,'thyself']],source:hebrewReadingSource('Mic',456,'Micah 1:10, Masoretic qere, MorphHB 33aMT')
+    }
+  };
+  function reviewedHebrewWitness(context,records,spans){
+    if(context.translationId!=='kjv')return null;
+    var witness=reviewedHebrewWitnesses[[context.bookId,context.chapter,context.verse].join(':')];
+    if(!witness||records.length!==witness.length||!Array.isArray(spans)||spans.length!==witness.words.length)return null;
+    var base=records[witness.position];
+    if(!base||base.tokenIndex!==witness.position||
+      JSON.stringify([base.surface,base.strongsNumber,base.morphology,base.language])!==JSON.stringify(witness.installed)||
+      !witness.words.every(([start,end,word],i)=>Array.isArray(spans[i])&&spans[i].length===2&&
+        spans[i][0]===start&&spans[i][1]===end&&context.verseText.slice(start,end)===word))return null;
+    return witness;
+  }
+  function matchReviewedHebrewAlternate(context,records,alignment,spans){
+    var witness=reviewedHebrewWitness(context,records,spans);
+    if(!witness||alignment.reviewNotes.some(([start,end])=>spans.some(([a,b])=>a<end&&b>start)))return null;
     var english=spans.map(([start,end])=>({start:start,end:end}));
     if(english.some(span=>matchingGroups(alignment,span).length))return null;
-    var source={
-      title:'Second Rabbinic Bible (Bomberg, 1524–1525)',
-      reference:'https://archive.org/details/The_Second_Rabbinic_Bible_Vol_3/page/n395/mode/1up',
-      revision:'Volume III, folio 199 recto, Zephaniah 3:15',
-      reviewedBy:'GOD4.us KJV book review'
-    };
+    var [surface,strongsNumber,morphology,language]=witness.alternate;
     var alternate={
       status:'authoritative',bookId:context.bookId,chapter:context.chapter,verse:context.verse,
-      tokenIndex:records.length,sourceTokenIndex:base.tokenIndex,language:'hebrew',
-      surface:'תִרְאִי',strongsNumber:'H7200',morphology:'HVqi2fs',source:source.title,hebrewAlternate:true
+      tokenIndex:records.length,sourceTokenIndex:witness.position,language:language,
+      surface:surface,strongsNumber:strongsNumber,morphology:morphology,source:witness.source.title,hebrewAlternate:true
     };
-    alignment.groups.push({english:english,original:[alternate.tokenIndex],source:source});
+    alignment.groups.push({english:english,original:[alternate.tokenIndex],source:witness.source});
     return records.concat(alternate);
   }
   async function lookupKjvReview(context,records,previous){
@@ -864,7 +959,7 @@
       var supplement=matchChapterRow(context,local,row,source);
       if(!supplement) return null;
       for(var [index,group] of supplement.groups.entries()){
-        if(index===bookStart&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local))return null;
+        if(index===bookStart&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,row[9]))return null;
         var [, ,part,definition,grammar,priorSpans]=row[2][index];
         if(group.english.some(span=>matching(span).length)||!group.original.every(function(tokenIndex){
           var expected=priorSpans?.[tokenIndex]||[];
@@ -888,7 +983,7 @@
         groups.push(group);
       }
     }
-    if(bookStart===row[2].length&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local))return null;
+    if(bookStart===row[2].length&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,row[9]))return null;
     if(!groups.length) return null;
     var alignment={status:'available',groups:groups,source:previous?.source||source,reviewNotes:row[3]};
     if(row[7])alignment.bookMeanings=row[7];
@@ -915,7 +1010,7 @@
       return adjacent;
     }
     if(row[9]){
-      records=matchBombergZephaniah(context,records,alignment,row[9]);
+      records=matchReviewedHebrewAlternate(context,records,alignment,row[9]);
       if(!records)return null;
     }
     return {status:'available',records:records,alignment:alignment,replacedGroups:replaced};
@@ -5043,5 +5138,5 @@
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
   return {createProvider:createProvider, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
-    lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, contextualOwner:contextualOwner, lookupKjvContext:lookupKjvContext, lookup:createProvider(reviewedCatalog).lookup};
+    lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, reviewedHebrewWitness:reviewedHebrewWitness, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, contextualOwner:contextualOwner, lookupKjvContext:lookupKjvContext, lookup:createProvider(reviewedCatalog).lookup};
 }));

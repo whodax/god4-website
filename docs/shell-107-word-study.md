@@ -57,7 +57,7 @@ Cloudflare Pages published runtime commit `c6ad4bb7eb50a17c7b058d5be74b595952f6a
 
 ## Targeted Android acceptance
 
-Both Shell 106 checks are recorded as owner-confirmed passes. These are the two new Shell 107 checks, pending owner confirmation. [Shell 106 acceptance record](shell-106-word-study.md#targeted-android-acceptance)
+The project owner confirmed both checks passed on the Shell 107 preview, runtime `c6ad4bb7eb50a17c7b058d5be74b595952f6affe`. [Shell 106 acceptance record](shell-106-word-study.md#targeted-android-acceptance)
 
-1. **Touchscreen, KJV Jonah 1:3.** Tap all three occurrences of “Tarshish” in turn. Confirm each has its own gold Hebrew token. Tap the third gold token and confirm only the final “unto Tarshish” lights up. Close Word Study and confirm focus returns to the third “Tarshish.”
-2. **TalkBack, KJV Zephaniah 3:15.** Activate “see.” Confirm TalkBack announces the distinct Hebrew entry as token 11, an alternate reading from the Second Rabbinic Bible. Activate that entry and confirm “thou,” “shalt” and “see” light up. Close Word Study and confirm focus returns to “see.”
+1. **Passed — touchscreen, KJV Jonah 1:3.** Tap all three occurrences of “Tarshish” in turn. Confirm each has its own gold Hebrew token. Tap the third gold token and confirm only the final “unto Tarshish” lights up. Close Word Study and confirm focus returns to the third “Tarshish.”
+2. **Passed — TalkBack, KJV Zephaniah 3:15.** Activate “see.” Confirm TalkBack announces the distinct Hebrew entry as token 11, an alternate reading from the Second Rabbinic Bible. Activate that entry and confirm “thou,” “shalt” and “see” light up. Close Word Study and confirm focus returns to “see.”
