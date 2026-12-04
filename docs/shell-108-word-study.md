@@ -55,7 +55,7 @@ Cloudflare Pages published runtime commit `be5e599ec6ba6a91713176f4ea9ca6bd23401
 
 ## Targeted Android acceptance
 
-Both Shell 107 owner-confirmed Android passes are recorded in the updated Shell 107 report. The two new Shell 108 checks await owner confirmation. [Shell 107 owner acceptance](shell-107-word-study.md#targeted-android-acceptance)
+The project owner confirmed both Shell 108 checks passed on the development preview for runtime `be5e599ec6ba6a91713176f4ea9ca6bd23401d36`. [Shell 107 owner acceptance](shell-107-word-study.md#targeted-android-acceptance)
 
-1. **Touchscreen, KJV Song of Solomon 6:13.** Tap the first and fourth “return.” Confirm each has its own gold Hebrew word and the fourth definition identifies the fourth call. Tap that Hebrew word and confirm only the fourth “return” lights up. Close Word Study and confirm focus returns to that word.
-2. **TalkBack, KJV Ruth 4:5.** Activate “buy” after “thou must.” Confirm TalkBack announces Hebrew token 13 as an alternate reading from the Westminster Leningrad Codex. Activate the token and confirm “thou must buy” is highlighted. Close Word Study and confirm focus returns to “buy.”
+1. **Passed. Touchscreen, KJV Song of Solomon 6:13.** Tap the first and fourth “return.” Confirm each has its own gold Hebrew word and the fourth definition identifies the fourth call. Tap that Hebrew word and confirm only the fourth “return” lights up. Close Word Study and confirm focus returns to that word.
+2. **Passed. TalkBack, KJV Ruth 4:5.** Activate “buy” after “thou must.” Confirm TalkBack announces Hebrew token 13 as an alternate reading from the Westminster Leningrad Codex. Activate the token and confirm “thou must buy” is highlighted. Close Word Study and confirm focus returns to “buy.”

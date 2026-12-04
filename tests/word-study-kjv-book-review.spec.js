@@ -239,3 +239,75 @@ test('Shell 108 separates Micah’s alternate command from the dust wordplay',as
   });
   await verifyGold(study,term(study.row,'dust'),92,8,['in','the','dust'],/echoing the place name Aphrah/);
 });
+
+test('Shell 109 attributes the Lamentations denial to the traditional Hebrew reading',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'lamentations',2,2,'Lamentations 2:2');
+  await verifyAlternate(study,term(study.row,'not'),{
+    offset:66,index:18,sourceIndex:2,surface:'וְ/לֹ֣א',anchor:'לא',authority:'Westminster Leningrad Codex',
+    definition:/denial of mercy through the traditional Hebrew reading/,reverse:['and','not']
+  });
+});
+
+test('Shell 109 distinguishes the two kinds of gold in Lamentations',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'lamentations',4,1,'Lamentations 4:1');
+  const gold=term(study.row,'gold');
+  await expect(gold).toHaveCount(2);
+  await verifyGold(study,gold.first(),11,2,['the','gold'],/loss of brightness opens the poem/,'tap');
+  await verifyGold(study,gold.last(),51,4,['the','gold'],/gold described in the second line/,'tap');
+});
+
+test('Shell 109 distinguishes the towns seeking water from their destination in Amos',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'amos',4,8,'Amos 4:8');
+  await verifyGold(study,term(study.row,'cities'),18,3,['cities'],/people who lived in them/);
+  await verifyGold(study,term(study.row,'city'),43,5,['city'],/thirsty people traveled/);
+});
+
+test('Shell 109 preserves the Amos flood readings in retained KJV offline',async({page,context})=>{
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();
+  await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  expect(await page.evaluate(async()=>(await BibleTranslationLoader.retain('kjv')).ok)).toBe(true);
+  const compare=async()=>{
+    const study=await passage(page,'amos',8,8,'Amos 8:8');
+    await verifyAlternate(study,term(study.row,'drowned'),{
+      offset:149,index:16,sourceIndex:13,surface:'וְ/נִשְׁקְעָ֖ה',anchor:'ו/נשקה',authority:'Westminster Leningrad Codex',
+      definition:/sink back like floodwater, the traditional Hebrew reading/,reverse:['and','drowned']
+    });
+    const [first,second]=await term(study.row,'flood').all();
+    await expect(first).toHaveAttribute('data-word-study-start','113');
+    await first.press('Enter');
+    await expect(study.displayedReference).toHaveText(study.reference);
+    await expect(study.source).toHaveText('Scripture context · KJV implicit rendering');
+    await expect(study.definition).toHaveText(/the installed form reads light/);
+    await expect(study.native.locator('button').first()).toBeVisible();
+    await expect(study.native.locator('[data-aligned="true"]')).toHaveCount(0);
+    await expect(study.row.locator('[data-aligned="true"]')).toHaveCount(0);
+    await study.close.press('Enter');
+    await expect(first).toBeFocused();
+    await verifyGold(study,second,170,14,['as','the','flood','of'],/Nile.s floodwater at the end of the comparison/);
+  };
+  await compare();
+  const chapter='/data/word-study/alignment/kjv-reviewed/amos/8.json';
+  await expect.poll(()=>page.evaluate(async path=>Boolean(await caches.match(path)),chapter)).toBe(true);
+  await context.setOffline(true);
+  try{
+    await page.reload();
+    await compare();
+  }finally{await context.setOffline(false);}
+});
+
+test('Shell 109 keeps both Hosea Israel references and the shifted marriage title distinct',async({page})=>{
+  await page.goto('/');
+  const judgment=await passage(page,'hosea',5,5,'Hosea 5:5');
+  const names=term(judgment.row,'israel');
+  await expect(names).toHaveCount(2);
+  await verifyGold(judgment,names.first(),17,2,['Israel'],/people whose pride bears witness/);
+  await verifyGold(judgment,names.last(),66,4,['therefore','Israel'],/people who will consequently stumble/);
+  const restoration=await passage(page,'hosea',2,16,'Hosea 2:16');
+  await verifyGold(restoration,term(restoration.row,'ishi'),71,6,['Ishi'],/means My Husband/);
+  await verifyGold(restoration,term(restoration.row,'baali'),103,11,['Baali'],/means My Lord or My Master/);
+});

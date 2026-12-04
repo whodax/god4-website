@@ -911,6 +911,58 @@
       id:'wlc-micah-1-10-qere',position:9,length:10,
       installed:['התפלשתי','H6428','HVtp1cs','hebrew'],alternate:['הִתְפַּלָּֽשִׁי','H6428','HVtv2fs','hebrew'],
       words:[[72,76,'roll'],[77,84,'thyself']],source:hebrewReadingSource('Mic',456,'Micah 1:10, Masoretic qere, MorphHB 33aMT')
+    },
+    'lamentations:2:2':{
+      id:'wlc-lamentations-2-2-qere',position:2,length:18,
+      installed:['לא','H3808','HTn','hebrew'],alternate:['וְ/לֹ֣א','H3808','HC/Tn','hebrew'],
+      words:[[57,60,'and'],[66,69,'not']],
+      source:hebrewReadingSource('Lam',749,'Lamentations 2:2, Masoretic qere, MorphHB 25rGa')
+    },
+    'lamentations:3:20':{
+      id:'wlc-lamentations-3-20-qere',position:2,length:5,
+      installed:['ו/תשיח','H7743','HC/Vhi3fs','hebrew'],alternate:['וְ/תָשׁ֥וֹחַ','H7743','HC/Vqi3fs','hebrew'],
+      words:[[42,45,'and'],[46,48,'is'],[49,56,'humbled']],
+      source:hebrewReadingSource('Lam',1285,'Lamentations 3:20, Masoretic qere, MorphHB 253MS')
+    },
+    'lamentations:3:32':{
+      id:'wlc-lamentations-3-32-qere',position:5,length:6,
+      installed:['חסד/ו','H2617','HNcmsc/Sp3ms','hebrew'],alternate:['חֲסָדָֽי/ו','H2617','HNcmpc/Sp3ms','hebrew'],
+      words:[[85,88,'his'],[89,96,'mercies']],
+      source:hebrewReadingSource('Lam',1382,'Lamentations 3:32, Masoretic qere, MorphHB 25941')
+    },
+    'lamentations:3:39':{
+      id:'wlc-lamentations-3-39-qere',position:6,length:7,
+      installed:['חטא/ו','H2399','HNcmsc/Sp3ms','hebrew'],alternate:['חֲטָאָֽי/ו','H2399','HNcmpc/Sp3ms','hebrew'],
+      words:[[66,69,'his'],[70,74,'sins']],
+      source:hebrewReadingSource('Lam',1442,'Lamentations 3:39, Masoretic qere, MorphHB 25wKF')
+    },
+    'lamentations:4:3':{
+      id:'wlc-lamentations-4-3-qere',position:10,length:12,
+      installed:['ענים','H3283','HNcmpa','hebrew'],alternate:['כַּ/יְעֵנִ֖ים','H3283','HRd/Ncmpa','hebrew'],
+      words:[[124,128,'like'],[129,132,'the'],[133,142,'ostriches']],
+      source:hebrewReadingSource('Lam',1686,'Lamentations 4:3, Masoretic qere, MorphHB 25Zzg')
+    },
+    'lamentations:4:17':{
+      id:'wlc-lamentations-4-17-qere',position:0,length:12,
+      installed:['עוד/ינה','H5750','HD/Sp3fp','hebrew'],alternate:['עוֹדֵ֨י/נוּ֙','H5750','HD/Sp1cp','hebrew'],
+      words:[[0,2,'As'],[3,6,'for'],[7,9,'us'],[20,22,'as'],[23,26,'yet']],
+      source:hebrewReadingSource('Lam',1873,'Lamentations 4:17, Masoretic qere, MorphHB 25fQG')
+    },
+    'lamentations:5:3':{
+      id:'wlc-lamentations-5-3-qere',position:2,length:6,
+      installed:['אין','H369','HTn','hebrew'],alternate:['וְ/אֵ֣ין','H369','HC/Tn','hebrew'],
+      words:[[15,18,'and']],source:hebrewReadingSource('Lam',1972,'Lamentations 5:3, Masoretic qere, MorphHB 25vD2')
+    },
+    'lamentations:5:7':{
+      id:'wlc-lamentations-5-7-qere',position:3,length:6,
+      installed:['אנחנו','H587','HPp1cp','hebrew'],alternate:['וַ/אֲנַ֖חְנוּ','H587','HC/Pp1cp','hebrew'],
+      words:[[40,43,'and'],[44,46,'we']],source:hebrewReadingSource('Lam',2009,'Lamentations 5:7, Masoretic qere, MorphHB 25DUZ')
+    },
+    'amos:8:8':{
+      id:'wlc-amos-8-8-qere',position:13,length:16,
+      installed:['ו/נשקה','H8248','HC/VNq3fs','hebrew'],alternate:['וְ/נִשְׁקְעָ֖ה','H8257','HC/VNq3fs','hebrew'],
+      words:[[145,148,'and'],[149,156,'drowned']],
+      source:hebrewReadingSource('Amos',2101,'Amos 8:8, Masoretic qere, MorphHB 306mC')
     }
   };
   function reviewedHebrewWitness(context,records,spans){
