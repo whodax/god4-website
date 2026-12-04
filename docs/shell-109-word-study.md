@@ -50,6 +50,10 @@ Retaining a Bible translation saves the Scripture payload. The service worker ca
 
 Chromium measured 22 startup scripts and 290,674 decoded JavaScript bytes, 240 bytes below the 290,914-byte limit. The combined catalog route is 111,616 decoded bytes. The Word Study alignment module loads on demand.
 
+## Hosted verification
+
+Cloudflare Pages published runtime commit `103f930ed34f8cd1433c1ff91a1cafb405c73699` on the development branch. All 2,223 hosted files matched their exact Git blobs. The homepage returned the `noindex` X-Robots-Tag. All 25 hosted Chromium cases passed on one worker, including the new whole-book interactions, retained offline use, delayed definitions and focus checks, exact Greek witness labels, Aramaic gold ownership and the constrained Exodus 7:1 selection. The checksum and browser checks both exited 0. [Development preview](https://8d132cf1.god4-us.pages.dev/#companion), [Cloudflare Pages check](https://github.com/whodax/god4-website/runs/144916204833), [Hosted verification record](shell-109-hosted-verification.json)
+
 ## Targeted Android acceptance
 
 Both Shell 108 checks already passed owner acceptance. The following two Shell 109 checks are pending owner confirmation. [Shell 108 owner acceptance](shell-108-word-study.md#targeted-android-acceptance)
