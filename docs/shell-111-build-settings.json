@@ -1,0 +1,13 @@
+{
+  "before": {
+    "command": "",
+    "destination": "",
+    "root": ""
+  },
+  "after": {
+    "command": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "destination": "",
+    "root": ""
+  },
+  "productionDeploymentUnchanged": true
+}

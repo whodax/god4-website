@@ -1,0 +1,188 @@
+{
+  "syntax": {
+    "2-thessalonians:1:10": {
+      "english": "e7fb973d0442a43a7c335caa15b5b4051a713265e42828558400be1747b33390",
+      "witness": "145b0def78d7a0b455ba021b98880fc836e5db772095200fddb5b28f19f84569",
+      "groups": [
+        [
+          "them that believe",
+          [
+            11,
+            12
+          ]
+        ],
+        [
+          "because",
+          [
+            13
+          ],
+          "(because our testimony among you was believed)"
+        ]
+      ]
+    },
+    "1-john:2:24": {
+      "english": "e2725c4f6f5cc2ec0130bbb1b9b155f36ed252365636687892fea28e99684ec6",
+      "witness": "db2e0353c52ec5942bb3b0a201ee91ca135cc36a366ac604da301a5acf2589a2",
+      "groups": [
+        [
+          "Let",
+          [
+            8
+          ],
+          "Let that therefore abide",
+          "abide"
+        ]
+      ]
+    },
+    "1-john:4:2": {
+      "english": "e912118fa7eb1116e3d2836bb08690576b4b12d641e00c7a6ba913428a010c79",
+      "witness": "0e695dfeb29f805c7ac5b5c819b1694bf1525f452e1786bbafdd25b8bb373de0",
+      "groups": [
+        [
+          "know ye",
+          [
+            2
+          ],
+          "Hereby know ye the Spirit of God"
+        ]
+      ]
+    },
+    "1-john:5:8": {
+      "english": "37647428c6fb30c2784660fab3f02355c61be1924aeaea2aac920b43b52209da",
+      "witness": "008f1f86b9ac4046310a030d63e1745f2e320e59fea4472ba6afbbdb983f9143",
+      "groups": [
+        [
+          "earth",
+          [
+            6,
+            7
+          ],
+          "in earth, the Spirit"
+        ],
+        [
+          "the Spirit",
+          [
+            8,
+            9
+          ]
+        ],
+        [
+          "and",
+          [
+            10
+          ],
+          "the Spirit, and the water"
+        ],
+        [
+          "the water",
+          [
+            11,
+            12
+          ]
+        ]
+      ]
+    },
+    "3-john:1:3": {
+      "english": "1d59e3a97bbb2e41fa6aaa32985dd3f30bc85e04b9ae57ccaa2ca547df0907e8",
+      "witness": "d2484f2d899159032f31589de8eb46891dabd9ef1913e60f86c5e6d51fe09bad",
+      "groups": [
+        [
+          "that is in",
+          [
+            7
+          ],
+          "the truth that is in thee",
+          "thee"
+        ]
+      ]
+    },
+    "3-john:1:6": {
+      "english": "d34f15cef0e899e2fd00fb9bc90cc08d87d8fbf03e30add2351ba6b8de4ede01",
+      "witness": "69b370ac4a379b8690eb3854984fe87178d4ffa21124d0a435314c9631048b88",
+      "groups": [
+        [
+          "if thou",
+          [
+            10
+          ],
+          "whom if thou bring forward on their journey",
+          "bring forward on their journey"
+        ]
+      ]
+    }
+  },
+  "variants": {
+    "2-thessalonians:1:8": {
+      "english": "b81b9212edeedb4c6e00ede36b2a222d8a1a8400d828cc674d3ca97af054a18c",
+      "witness": "976674fe6628639cf48a6a35b8f79f03f7c9ddee8e518a78bbe6f53d9613d7af",
+      "alternate": "4519b97022890431b7528af202fede84494a221f5f06c6922d5e4db8ad2f91a7",
+      "newPositions": [
+        19
+      ],
+      "groups": [
+        [
+          "Jesus",
+          [
+            18
+          ],
+          "Lord Jesus Christ"
+        ],
+        [
+          "Christ",
+          [
+            19
+          ],
+          "Lord Jesus Christ"
+        ]
+      ]
+    },
+    "2-thessalonians:3:6": {
+      "english": "33f03627bf36785716659f268bc4cabbe107fd5e195d74c6ccc21d6e565fdc99",
+      "witness": "12649ab8f77e8364fb22f8279957edd9175eb3d2452b35eefa4865e2fc829f42",
+      "alternate": "f37e1eedf2beaf0d28387b6343f7a2da6d302929c8849f19ab9019449a2a26eb",
+      "newPositions": [
+        24
+      ],
+      "groups": [
+        [
+          "he received",
+          [
+            27
+          ],
+          "which he received of us"
+        ]
+      ]
+    },
+    "3-john:1:11": {
+      "english": "13460477d9112c9634aa5481c4d36c4aac2ccfbe3623e916d7aa41c2d56831e4",
+      "witness": "6ea1dc4c182330725be450f705a07618b14210304e164e9acfddf4f0a06de392",
+      "alternate": "ee67148de1cbc545c3e98fb35c17438c366004aa54c5533fec95fdf773ab96f7",
+      "newPositions": [
+        15
+      ],
+      "groups": [
+        [
+          "but",
+          [
+            20
+          ],
+          "but he that doeth evil"
+        ],
+        [
+          "he",
+          [
+            14
+          ],
+          "but he that doeth evil"
+        ],
+        [
+          "that doeth evil",
+          [
+            15
+          ],
+          "but he that doeth evil"
+        ]
+      ]
+    }
+  }
+}

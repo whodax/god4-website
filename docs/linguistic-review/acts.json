@@ -1,0 +1,1296 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "acts",
+      "chapter": 8,
+      "verse": 37,
+      "verseText": "And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3004",
+        "language": "greek",
+        "lemma": "λέγω",
+        "transliteration": "légō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "properly, to \"lay\" forth, i.e. (figuratively) relate (in words (usually of systematic or set discourse; whereas and generally refer to an individual expression or speech respectively; while is properly to break silence merely, and means an extended or random harangue)); by implication, to mean",
+        "morphology": "V-2AAI-3S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 0,
+        "surface": "ειπεν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1161",
+        "language": "greek",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "but, and, etc.",
+        "morphology": "CONJ",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 1,
+        "surface": "δε"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-NSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 2,
+        "surface": "ο"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5376",
+        "language": "greek",
+        "lemma": "Φίλιππος",
+        "transliteration": "Phílippos",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "fond of horses; Philippus, the name of four Israelites",
+        "morphology": "N-NSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 3,
+        "surface": "φιλιππος"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1487",
+        "language": "greek",
+        "lemma": "εἰ",
+        "transliteration": "ei",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "if, whether, that, etc.",
+        "morphology": "COND",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 4,
+        "surface": "ει"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G4100",
+        "language": "greek",
+        "lemma": "πιστεύω",
+        "transliteration": "pisteúō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to have faith (in, upon, or with respect to, a person or thing), i.e. credit; by implication, to entrust (especially one's spiritual well-being to Christ)",
+        "morphology": "V-PAI-2S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 5,
+        "surface": "πιστευεις"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1537",
+        "language": "greek",
+        "lemma": "ἐκ",
+        "transliteration": "ek",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "literal or figurative; direct or remote)",
+        "morphology": "PREP",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 6,
+        "surface": "εξ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3650",
+        "language": "greek",
+        "lemma": "ὅλος",
+        "transliteration": "hólos",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "\"whole\" or \"all\", i.e. complete (in extent, amount, time or degree), especially (neuter) as noun or adverb",
+        "morphology": "A-GSF",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 7,
+        "surface": "ολης"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-GSF",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 8,
+        "surface": "της"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2588",
+        "language": "greek",
+        "lemma": "καρδία",
+        "transliteration": "kardía",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the heart, i.e. (figuratively) the thoughts or feelings (mind); also (by analogy) the middle",
+        "morphology": "N-GSF",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 9,
+        "surface": "καρδιας"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1832",
+        "language": "greek",
+        "lemma": "ἔξεστι",
+        "transliteration": "éxesti",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "so also neuter present participle of the same (with or without some form of expressed); impersonally, it is right (through the figurative idea of being out in public)",
+        "morphology": "V-PAI-3S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 10,
+        "surface": "εξεστιν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G611",
+        "language": "greek",
+        "lemma": "ἀποκρίνομαι",
+        "transliteration": "apokrínomai",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to conclude for oneself, i.e. (by implication) to respond; by Hebraism (compare ) to begin to speak (where an address is expected)",
+        "morphology": "V-AOP-NSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 11,
+        "surface": "αποκριθεις"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1161",
+        "language": "greek",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "but, and, etc.",
+        "morphology": "CONJ",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 12,
+        "surface": "δε"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3004",
+        "language": "greek",
+        "lemma": "λέγω",
+        "transliteration": "légō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "properly, to \"lay\" forth, i.e. (figuratively) relate (in words (usually of systematic or set discourse; whereas and generally refer to an individual expression or speech respectively; while is properly to break silence merely, and means an extended or random harangue)); by implication, to mean",
+        "morphology": "V-2AAI-3S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 13,
+        "surface": "ειπεν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G4100",
+        "language": "greek",
+        "lemma": "πιστεύω",
+        "transliteration": "pisteúō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to have faith (in, upon, or with respect to, a person or thing), i.e. credit; by implication, to entrust (especially one's spiritual well-being to Christ)",
+        "morphology": "V-PAI-1S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 14,
+        "surface": "πιστευω"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 15,
+        "surface": "τον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5207",
+        "language": "greek",
+        "lemma": "υἱός",
+        "transliteration": "huiós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "a \"son\" (sometimes of animals), used very widely of immediate, remote or figuratively, kinship",
+        "morphology": "N-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 16,
+        "surface": "υιον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-GSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 17,
+        "surface": "του"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2316",
+        "language": "greek",
+        "lemma": "θεός",
+        "transliteration": "theós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "figuratively, a magistrate; by Hebraism, very",
+        "morphology": "N-GSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 18,
+        "surface": "θεου"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1510",
+        "language": "greek",
+        "lemma": "εἰμί",
+        "transliteration": "eimí",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "I exist (used only when emphatic)",
+        "morphology": "V-PAN",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 19,
+        "surface": "ειναι"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 20,
+        "surface": "τον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2424",
+        "language": "greek",
+        "lemma": "Ἰησοῦς",
+        "transliteration": "Iēsoûs",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "Jesus (i.e. Jehoshua), the name of our Lord and two (three) other Israelites",
+        "morphology": "N-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 21,
+        "surface": "ιησουν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5547",
+        "language": "greek",
+        "lemma": "Χριστός",
+        "transliteration": "Christós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "anointed, i.e. the Messiah, an epithet of Jesus",
+        "morphology": "N-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 22,
+        "surface": "χριστον"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "And",
+          "definition": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+          "partOfSpeech": "conjunction",
+          "definitions": [
+            {
+              "text": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "In order to; -- used instead of the infinitival to, especially after try, come, go. At least to try and teach the erring soul. Milton.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "It is sometimes, in old songs, a mere expletive. When that I was and a little tiny boy. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "If; though. See An, conj. [Obs.] Chaucer. As they will set an house on fire, and it were but to roast their eggs. Bacon. And so forth, and others; and the rest; and similar things; and other things or ingredients. The abbreviation, etc. (et cetera), or &c., is usually read and so forth.",
+              "partOfSpeech": "conjunction"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "term": "philip",
+        "displayWord": "Philip",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "unavailable",
+          "word": "Philip",
+          "message": "Definition not available yet."
+        }
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Spoke the message that begins “If thou believest with…” The passage gives the message as direct speech.",
+          "source": "Scripture context · Greek lego (G3004)"
+        }
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "term": "if",
+        "displayWord": "If",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "If",
+          "definition": "In case that; granting, allowing, or supposing that; -- introducing a condition or supposition. Tisiphone, that oft hast heard my prayer, Assist, if OEdipus deserve thy care. Pope. If thou be the Son of God, command that these stones be made bread. Matt. iv. 3.",
+          "partOfSpeech": "conjunction",
+          "definitions": [
+            {
+              "text": "In case that; granting, allowing, or supposing that; -- introducing a condition or supposition. Tisiphone, that oft hast heard my prayer, Assist, if OEdipus deserve thy care. Pope. If thou be the Son of God, command that these stones be made bread. Matt. iv. 3.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "Whether; -- in dependent questions. Uncertain if by augury or chance. Dryden. She doubts if two and two make four. Prior. As if, But if. See under As, But.",
+              "partOfSpeech": "conjunction"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 20,
+        "end": 24,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "thou",
+          "definition": "the cardinal number that is the product of 10 and 100.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 25,
+        "end": 34,
+        "term": "believest",
+        "displayWord": "believest",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "unavailable",
+          "word": "believest",
+          "message": "Definition not available yet."
+        }
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "with",
+          "definition": "See Withe.",
+          "partOfSpeech": "noun",
+          "definitions": [
+            {
+              "text": "See Withe.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "text": "With denotes or expresses some situation or relation of nearness, proximity, association, connection, or the like. It is used especially: --",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote a close or direct relation of opposition or hostility; - - equivalent to against. Thy servant will . . . fight with this Philistine. 1 Sam. xvii. 32. in a few compounds; as, withhold; withstand; and after the verbs fight, contend, struggle, and the like.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote association in respect of situation or environment; hence, among; in the company of. I will buy with you, talk with you, walk with you, and so following; but I will not eat with you, drink with you, nor pray with you. Shak. Pity your own, or pity our estate, Nor twist our fortunes with your sinking fate. Dryden. See where on earth the flowery glories lie; With her they flourished, and with her they die. Pope. There is no living with thee nor without thee. Tatler. Such arguments had invincible force with those pagan philosophers. Addison.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote a connection of friendship, support, alliance, assistance, countenance, etc.; hence, on the side of. Fear not, for I am with thee, and will bless thee. Gen. xxvi. 24.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote the accomplishment of cause, means, instrument, etc; -- sometimes equivalent to by. That with these fowls I be all to-rent. Chaucer. Thou wilt be like a lover presently, And tire the hearer with a book of words. Shak. [He] entertained a coffeehouse with the following narrative. Addison. With receiving your friends within and amusing them without, you lead a good, pleasant, bustling life of it. Goldsmith.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote association in thought, as for comparison or contrast. Can blazing carbuncles with her compare. Sandys.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote simultaneous happening, or immediate succession or consequence. With that she told me . . . that she would hide no truth from me. Sir P. Sidney. With her they flourished, and with her they die. Pope. With this he pointed to his face. Dryden.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "To denote having as a possession or an appendage; as, the firmament with its stars; a bride with a large fortune. \"A maid with clean hands.\" Shak. not easy to lay down a rule by which to distinguish their uses. See the Note under By.",
+              "partOfSpeech": "preposition"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "all",
+          "definition": "(quantifier) used with either mass or count nouns to indicate the whole number or amount of or every one of a class. completely given to or absorbed by. to a complete degree or to the full or entire extent; Completely or entirely.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "term": "thine",
+        "displayWord": "thine",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "thine",
+          "definition": "A form of the possessive case of the pronoun thou, now superseded in common discourse by your, the possessive of you, but maintaining a place in solemn discourse, in poetry, and in the usual language of the Friends, or Quakers. when used attributively before words beginning with a consonant; now, thy is used also before vowels. Thine is often used absolutely, the thing possessed being understood.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "A form of the possessive case of the pronoun thou, now superseded in common discourse by your, the possessive of you, but maintaining a place in solemn discourse, in poetry, and in the usual language of the Friends, or Quakers. when used attributively before words beginning with a consonant; now, thy is used also before vowels. Thine is often used absolutely, the thing possessed being understood.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "context-overlap:+1.25",
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 50,
+        "end": 55,
+        "term": "heart",
+        "displayWord": "heart",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The person’s inner life of thought, intention and feeling. The passage describes a belief, decision or response there.",
+          "source": "Scripture context · Greek kardia / Hebrew lev (G2588)"
+        }
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "thou",
+          "definition": "the cardinal number that is the product of 10 and 100.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 62,
+        "end": 68,
+        "term": "mayest",
+        "displayWord": "mayest",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "unavailable",
+          "word": "mayest",
+          "message": "Definition not available yet."
+        }
+      },
+      {
+        "start": 70,
+        "end": 73,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "And",
+          "definition": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+          "partOfSpeech": "conjunction",
+          "definitions": [
+            {
+              "text": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "In order to; -- used instead of the infinitival to, especially after try, come, go. At least to try and teach the erring soul. Milton.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "It is sometimes, in old songs, a mere expletive. When that I was and a little tiny boy. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "If; though. See An, conj. [Obs.] Chaucer. As they will set an house on fire, and it were but to roast their eggs. Bacon. And so forth, and others; and the rest; and similar things; and other things or ingredients. The abbreviation, etc. (et cetera), or &c., is usually read and so forth.",
+              "partOfSpeech": "conjunction"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 74,
+        "end": 76,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "he",
+          "definition": "the 5th letter of the Hebrew alphabet.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 77,
+        "end": 85,
+        "term": "answered",
+        "displayWord": "answered",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "answered",
+          "definition": "react verbally. respond to a signal. give the correct answer or solution to.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 86,
+        "end": 89,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / verified KJV clause and grammatical correspondence"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "and",
+          "definition": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+          "partOfSpeech": "conjunction",
+          "definitions": [
+            {
+              "text": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "In order to; -- used instead of the infinitival to, especially after try, come, go. At least to try and teach the erring soul. Milton.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "It is sometimes, in old songs, a mere expletive. When that I was and a little tiny boy. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "If; though. See An, conj. [Obs.] Chaucer. As they will set an house on fire, and it were but to roast their eggs. Bacon. And so forth, and others; and the rest; and similar things; and other things or ingredients. The abbreviation, etc. (et cetera), or &c., is usually read and so forth.",
+              "partOfSpeech": "conjunction"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Replied to the speaker. The words that follow are the person’s answer.",
+          "source": "Scripture context · Greek lego (G3004)"
+        }
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "I",
+          "definition": "a nonmetallic element belonging to the halogens; used especially in medicine and photography and in dyes; occurs naturally only in combination in small quantities (as in sea water or rocks). the smallest whole number or a numeral representing this number. the 9th letter of the Roman alphabet.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "term": "believe",
+        "displayWord": "believe",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "believe",
+          "definition": "accept as true; take to be true. judge or regard; look upon; judge. be confident about something.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / verified KJV clause and grammatical correspondence"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "that",
+          "definition": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As an adjective, that has the same demonstrative force as the pronoun, but is followed by a noun. It shall be more tolerable for Sodom and Gomorrah in the day of judgment, than for that city. Matt. x. 15. The woman was made whole from that hour. Matt. ix. 22. the, especially in the phrases that one, that other, which were subsequently corrupted into th'tone, th'tother (now written t'other). Upon a day out riden knightes two . . . That one of them came home, that other not. Chaucer.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a relative pronoun, that is equivalent to who or which, serving to point out, and make definite, a person or thing spoken of, or alluded to, before, and may be either singular or plural. He that reproveth a scorner getteth to himself shame. Prov. ix. 7. A judgment that is equal and impartial must incline to the greater probabilities. Bp. Wilkins. is not properly explanatory or restrictive, who or which (rarely that) is employed; as, the king that (or who) rules well is generally popular; Victoria, who (not that) rules well, enjoys the confidence of her subjects. Ambiguity may in some cases be avoided in the use of that (which is restrictive) instead of who or which, likely to be understood in a coördinating sense. Bain. That was formerly used for that which, as what is now; but such use is now archaic. We speak that we do know, and testify that we have seen. John iii. 11. That I have done it is thyself to wite [blame]. Chaucer. That, as a relative pronoun, cannot be governed by a preposition preceding it, but may be governed by one at the end of the sentence which it commences. The ship that somebody was sailing in. Sir W. Scott. In Old English, that was often used with the demonstratives he, his, him, etc., and the two together had the force of a relative pronoun; thus, that he = who; that his = whose; that him = whom. I saw to-day a corpse yborn to church That now on Monday last I saw him wirche [work]. Chaucer. Formerly, that was used, where we now commonly use which, as a relative pronoun with the demonstrative pronoun that as its antecedent. That that dieth, let it die; and that that is to cut off, let it be cut off. Zech. xi. 9.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a conjunction, that retains much of its force as a demonstrative pronoun. It is used, specifically: -- (a) To introduce a clause employed as the object of the preceding verb, or as the subject or predicate nominative of a verb. She tells them 't is a causeless fantasy, And childish error, that they are afraid. Shak. I have shewed before, that a mere possibility to the contrary, can by no means hinder a thing from being highly credible. Bp. Wilkins. (b) To introduce, a reason or cause; -- equivalent to for that, in that, for the reason that, because. He does hear me; And that he does, I weep. Shak. (c) To introduce a purpose; -- usually followed by may, or might, and frequently preceded by so, in order, to the end, etc. These things I say, that ye might be saved. John v. 34. To the end that he may prolong his days. Deut. xvii. 20. (d) To introduce a consequence, result, or effect; -- usually preceded by so or such, sometimes by that. The birds their notes renew, and bleating herds Attest their joy, that hill and valley rings. Milton. He gazed so long That both his eyes were dazzled. Tennyson. (e) To introduce a clause denoting time; -- equivalent to in which time, at which time, when. So wept Duessa until eventide, That shining lamps in Jove's high course were lit. Spenser. Is not this the day That Hermia should give answer of her choice Shak. (f) In an elliptical sentence to introduce a dependent sentence expressing a wish, or a cause of surprise, indignation, or the like. Ha, cousin Silence, that thou hadst seen that that this knight and I have seen! Shak. O God, that right should thus overcome might! Shak. make them emphatic. To try if that our own be ours or no. Shak. That is sometimes used to connect a clause with a preceding conjunction on which it depends. When he had carried Rome and that we looked For no less spoil than glory. Shak.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As adverb: To such a degree; so; as, he was that frightened he could say nothing. [Archaic or in illiteral use.] All that, everything of that kind; all that sort. With singing, laughing, ogling, and all that. Pope. The rank is but the guinea's stamp, The man's the gowd [gold] for a'that. Burns.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 111,
+        "end": 116,
+        "term": "jesus",
+        "displayWord": "Jesus",
+        "owners": [
+          21
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Jesus of Nazareth, identified here as the Lord or Messiah.",
+          "source": "Scripture context · Greek Iesous (G2424)"
+        }
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "term": "christ",
+        "displayWord": "Christ",
+        "owners": [
+          22
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The Anointed One, the Messiah.",
+          "source": "Scripture context · Greek Christos (G5547)"
+        }
+      },
+      {
+        "start": 124,
+        "end": 126,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          19
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "is",
+          "definition": ". See Iso-.",
+          "partOfSpeech": "",
+          "definitions": [
+            {
+              "text": ". See Iso-.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "The third person singular of the substantive verb be, in the indicative mood, present tense; as, he is; he is a man. See Be. was used for all persons of the singular. For thy is I come, and eke Alain. Chaucer. Aye is thou merry. Chaucer. is a relic of Old English in which the present and future had the same form; as, this year Christmas is on Friday. To-morrow is the new moon. 1 Sam. xx. 5.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A prefix or combining form, indicating identity, or equality; the same numerical value; as in isopod, isomorphous, isochromatic. Specif.: (a) (Chem.) Applied to certain compounds having the same composition but different properties; as in isocyanic. (b) (Organic Chem.) Applied to compounds of certain isomeric series in whose structure one carbon atom, at least, is connected with three other carbon atoms; -- contrasted with neo- and normal; as in isoparaffine; isopentane.",
+              "partOfSpeech": ""
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 127,
+        "end": 130,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+          "source": "Scripture grammar · Greek"
+        }
+      },
+      {
+        "start": 131,
+        "end": 134,
+        "term": "son",
+        "displayWord": "Son",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Son. In this title the word expresses Jesus’ relationship to God.",
+          "source": "Scripture context · Greek huios (G5207)"
+        }
+      },
+      {
+        "start": 135,
+        "end": 137,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          17,
+          18
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "of",
+          "definition": "In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as:",
+          "partOfSpeech": "preposition",
+          "definitions": [
+            {
+              "text": "In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as:",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting that from which anything proceeds; indicating origin, source, descent, and the like; as, he is of a race of kings; he is of noble blood. That holy thing which shall be born of thee shall be called the Son of God. Luke i. 35. I have received of the Lord that which also I delivered unto you. 1 Cor. xi. 23.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting possession or ownership, or the relation of subject to attribute; as, the apartment of the consul: the power of the king; a man of courage; the gate of heaven. \"Poor of spirit.\" Macaulay.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting the material of which anything is composed, or that which it contains; as, a throne of gold; a sword of steel; a wreath of mist; a cup of water.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting part of an aggregate or whole; belonging to a number or quantity mentioned; out of; from amongst; as, of this little he had some to spare; some of the mines were unproductive; most of the company. It is of the Lord's mercies that we are not consumed. Lam. iii. 22. It is a duty to communicate of those blessings we have received. Franklin.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting that by which a person or thing is actuated or impelled; also, the source of a purpose or action; as, they went of their own will; no body can move of itself; he did it of necessity. For it was of the Lord to harden their hearts. Josh. xi. 20.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting reference to a thing; about; concerning; relating to; as, to boast of one's achievements. Knew you of this fair work Shak.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting nearness or distance, either in space or time; from; as, within a league of the town; within an hour of the appointed time.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting identity or equivalence; -- used with a name or appellation, and equivalent to the relation of apposition; as, the continent of America; the city of Rome; the Island of Cuba.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting the agent, or person by whom, or thing by which, anything is, or is done; by. And told to her of [by] some. Chaucer. He taught in their synagogues, being glorified of all. Luke iv. 15. [Jesus] being forty days tempted of the devil. Luke iv. 1, 2. nearly obsolete.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting relation to place or time; belonging to, or connected with; as, men of Athens; the people of the Middle Ages; in the days of Herod.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting passage from one state to another; from. [Obs.] \"O miserable of happy.\" Milton.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "During; in the course of. Not be seen to wink of all the day. Shak. My custom always of the afternoon. Shak. of God\" may mean, our love for God, or God's love for us. in off, the same word differently written for distinction. But this radical sense disappears in most of its application; as, a man of genius; a man of rare endowments; a fossil of a red color, or of an hexagonal figure; he lost all hope of relief; an affair of the cabinet; he is a man of decayed fortune; what is the price of corn In these and similar phrases, of denotes property or possession, or a relation of some sort involving connection. These applications, however all proceeded from the same primary sense. That which proceeds from, or is produced by, a person or thing, either has had, or still has, a close connection with the same; and hence the word was applied to cases of mere connection, not involving at all the idea of separation. Of consequence, of importance, value, or influence. spontaneously. Why, knows not Montague, that of itself England is safe, if true within itself Shak.",
+              "partOfSpeech": "preposition"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 138,
+        "end": 141,
+        "term": "god",
+        "displayWord": "God",
+        "owners": [
+          17,
+          18
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "God, named here in the title Son of God that describes Jesus’ relationship to him.",
+          "source": "Scripture context · Greek theos (G2316)"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-99-kjv-adjudication.md"
+  }
+]

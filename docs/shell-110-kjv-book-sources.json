@@ -1,0 +1,752 @@
+{
+  "acceptedBaseline": {
+    "runtime": "103f930ed34f8cd1433c1ff91a1cafb405c73699",
+    "documentation": "10a5553bf61fbb38ea052d783f3d77ead3d4caf0",
+    "physicalAcceptance": "Pending owner confirmation"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Hebrew text and CC BY 4.0 morphology",
+    "verification": "Each review pins the exact KJV verse and ordered tuples of surface text, lexical identifier, morphology and language.",
+    "filesSha256": {
+      "Eccl.xml": "2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb",
+      "Esth.xml": "f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019",
+      "Dan.xml": "bc69d0fa9708dacb11ea6d587509250bf1bcc1b4343eac2d6e97f8b41518fc0d"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "source": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807",
+      "books": [
+        "Esther",
+        "Daniel"
+      ]
+    },
+    "sefariaResponses": {
+      "endpoint": "https://www.sefaria.org/api/texts/{book}.{chapter}?ven=The%20Holy%20Scriptures%3A%20A%20New%20Translation%20%28JPS%201917%29",
+      "checksums": {
+        "Ecclesiastes.1": "266ba2e0164fab1325faeb13c94a67cb5bc4ce645e7a5a2a48df49a003366e95",
+        "Ecclesiastes.2": "fe2133d32a203cbca15f2ccf77f05fcfe86e9db1745fe49a7cc42c6414414bb2",
+        "Ecclesiastes.3": "3c651631679c8aa96eb6e233daf953fdf75941bc84ee99509786720a06a4417e",
+        "Ecclesiastes.4": "77ed9932d30a47733d3cb66ca5eaaa2e294e0a5be3efcacf7e6f126ee8d86638",
+        "Ecclesiastes.5": "5fd5fdb2fb93a76374d43364ba4db9b72151074895552d8cb329675fd8c17368",
+        "Ecclesiastes.6": "9a220924d1f6f0f183c9003b090c405ef716e1c666350d6fdbe1eaa2efe50389",
+        "Ecclesiastes.7": "4c8f59bb7a2a6b1c34a12b26c5e2a040a45a5202ecf78f98973ee4b9fc8a44e8",
+        "Ecclesiastes.8": "c52633c0e9aecbfe605b0e47244c2364160093cc864d7daac081b658057098b9",
+        "Ecclesiastes.9": "f0b5f572e58e6b2020b8d8152d6e7d849cee91588b07066f45e275a203cb19bb",
+        "Ecclesiastes.10": "cf15bfffb2aa2f60b737bc7bd7f084fcf90aeb365335c4efc84bec75c5c658f4",
+        "Ecclesiastes.11": "e15fc43cede1488d1b7feabaf528130d74746d283eedc519d0bac2739c64a12e",
+        "Ecclesiastes.12": "d1ec9abaa16bc9fabe95fb33121a8c596de41cca8e5b14d56903710b386f869c"
+      }
+    },
+    "versification": "Ecclesiastes KJV 5:1 uses the JPS Hebrew coordinate 4:17. Ecclesiastes KJV 5:2–20 use JPS Hebrew 5:1–19. For Daniel KJV 4:1–3 compare Masoretic 3:31–33, KJV 4:4–37 compare Masoretic 4:1–34, KJV 5:31 compares Masoretic 6:1, and KJV 6:1–28 compare Masoretic 6:2–29. The eBible export also supplies the KJV navigation coordinates."
+  },
+  "packets": {
+    "ecclesiastes": {
+      "sha256": "aeee92357f71dbfae6eb1b45be025e9498ef0609ff1d04fea705b32c374962e9",
+      "verses": 222,
+      "positionedOet": 221,
+      "positionedMacula": 210,
+      "hebrew": 222,
+      "aramaic": 0,
+      "mixed": 0
+    },
+    "esther": {
+      "sha256": "06438ba78475855dfa576e258e1476a3609a1340a5d8bca999e18d0d2bec84b9",
+      "verses": 167,
+      "positionedOet": 167,
+      "positionedMacula": 156,
+      "hebrew": 167,
+      "aramaic": 0,
+      "mixed": 0
+    },
+    "daniel": {
+      "sha256": "d7e0f1407659f12c1aa93311f51a910b9f874a702cf51d9179b076021e1e66fb",
+      "verses": 357,
+      "positionedOet": 357,
+      "positionedMacula": 266,
+      "hebrew": 157,
+      "aramaic": 199,
+      "mixed": 1
+    }
+  },
+  "alternateWitnesses": [
+    {
+      "book": "ecclesiastes",
+      "chapter": 4,
+      "verse": 8,
+      "id": "wlc-ecclesiastes-4-8-qere",
+      "english": [
+        [
+          143,
+          146,
+          "his"
+        ],
+        [
+          147,
+          150,
+          "eye"
+        ]
+      ],
+      "installedPosition": 14,
+      "installed": [
+        "עיני/ו",
+        "H5869",
+        "HNcbdc/Sp3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "עֵינ֖/וֹ",
+        "H5869",
+        "HNcbsc/Sp3ms",
+        "hebrew"
+      ],
+      "revision": "Ecclesiastes 4:8, Masoretic qere, MorphHB 21ycY",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1334"
+    },
+    {
+      "book": "ecclesiastes",
+      "chapter": 5,
+      "verse": 1,
+      "id": "wlc-ecclesiastes-4-17-qere",
+      "english": [
+        [
+          5,
+          8,
+          "thy"
+        ],
+        [
+          9,
+          13,
+          "foot"
+        ]
+      ],
+      "installedPosition": 1,
+      "installed": [
+        "רגלי/ך",
+        "H7272",
+        "HNcfdc/Sp2ms",
+        "hebrew"
+      ],
+      "reading": [
+        "רַגְלְ/ךָ֗",
+        "H7272",
+        "HNcfsc/Sp2ms",
+        "hebrew"
+      ],
+      "revision": "Ecclesiastes 4:17, Masoretic qere, MorphHB 21to2",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1450"
+    },
+    {
+      "book": "ecclesiastes",
+      "chapter": 6,
+      "verse": 10,
+      "id": "wlc-ecclesiastes-6-10-qere",
+      "english": [
+        [
+          101,
+          104,
+          "him"
+        ],
+        [
+          105,
+          109,
+          "that"
+        ],
+        [
+          110,
+          112,
+          "is"
+        ],
+        [
+          113,
+          121,
+          "mightier"
+        ]
+      ],
+      "installedPosition": 13,
+      "installed": [
+        "ש/התקיף",
+        "H8630",
+        "HTr/Vhc",
+        "hebrew"
+      ],
+      "reading": [
+        "שֶׁ/תַּקִּ֖יף",
+        "H8623",
+        "HTd/Aamsa",
+        "hebrew"
+      ],
+      "revision": "Ecclesiastes 6:10, Masoretic qere, MorphHB 21fTQ",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1893"
+    },
+    {
+      "book": "ecclesiastes",
+      "chapter": 9,
+      "verse": 4,
+      "id": "wlc-ecclesiastes-9-4-qere",
+      "english": [
+        [
+          16,
+          18,
+          "is"
+        ],
+        [
+          19,
+          25,
+          "joined"
+        ]
+      ],
+      "installedPosition": 3,
+      "installed": [
+        "יבחר",
+        "H977",
+        "HVPi3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "יְחֻבַּ֔ר",
+        "H2266",
+        "HVPi3ms",
+        "hebrew"
+      ],
+      "revision": "Ecclesiastes 9:4, Masoretic qere, MorphHB 21t8g",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L2616"
+    },
+    {
+      "book": "ecclesiastes",
+      "chapter": 12,
+      "verse": 6,
+      "id": "wlc-ecclesiastes-12-6-qere",
+      "english": [
+        [
+          24,
+          26,
+          "be"
+        ],
+        [
+          27,
+          33,
+          "loosed"
+        ]
+      ],
+      "installedPosition": 3,
+      "installed": [
+        "ירחק",
+        "H7368",
+        "HVqi3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "יֵרָתֵק֙",
+        "H7576",
+        "HVNi3ms",
+        "hebrew"
+      ],
+      "revision": "Ecclesiastes 12:6, Masoretic qere, MorphHB 21cWZ",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L3309"
+    },
+    {
+      "book": "esther",
+      "chapter": 9,
+      "verse": 27,
+      "id": "wlc-esther-9-27-qere",
+      "english": [
+        [
+          19,
+          22,
+          "and"
+        ],
+        [
+          23,
+          27,
+          "took"
+        ]
+      ],
+      "installedPosition": 1,
+      "installed": [
+        "ו/קבל",
+        "H6901",
+        "HC/Vpp3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "וְ/קִבְּל֣וּ",
+        "H6901",
+        "HC/Vpp3cp",
+        "hebrew"
+      ],
+      "revision": "Esther 9:27, traditional plural reading, MorphHB 17VLE",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Esth.xml#L3181"
+    },
+    {
+      "book": "daniel",
+      "chapter": 2,
+      "verse": 43,
+      "id": "wlc-daniel-2-43-qere",
+      "english": [
+        [
+          0,
+          3,
+          "And"
+        ],
+        [
+          4,
+          11,
+          "whereas"
+        ]
+      ],
+      "installedPosition": 0,
+      "installed": [
+        "די",
+        "H1768",
+        "AC",
+        "aramaic"
+      ],
+      "reading": [
+        "וְ/דִ֣י",
+        "H1768",
+        "AC/C",
+        "aramaic"
+      ],
+      "revision": "Daniel 2:43, Masoretic qere, MorphHB 27tkv",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L1357"
+    },
+    {
+      "book": "daniel",
+      "chapter": 5,
+      "verse": 8,
+      "id": "wlc-daniel-5-8-qere",
+      "english": [
+        [
+          104,
+          107,
+          "the"
+        ],
+        [
+          108,
+          122,
+          "interpretation"
+        ],
+        [
+          123,
+          130,
+          "thereof"
+        ]
+      ],
+      "installedPosition": 9,
+      "installed": [
+        "ו/פשר/א",
+        "H6591",
+        "AC/Ncmsd/Td",
+        "aramaic"
+      ],
+      "reading": [
+        "וּ/פִשְׁרֵ֖/הּ",
+        "H6591",
+        "AC/Ncmsd/Sp3ms",
+        "aramaic"
+      ],
+      "revision": "Daniel 5:8, Masoretic qere, MorphHB 27BK2",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L2961"
+    },
+    {
+      "book": "daniel",
+      "chapter": 8,
+      "verse": 11,
+      "id": "wlc-daniel-8-11-qere",
+      "english": [
+        [
+          93,
+          96,
+          "was"
+        ],
+        [
+          97,
+          102,
+          "taken"
+        ],
+        [
+          103,
+          107,
+          "away"
+        ]
+      ],
+      "installedPosition": 5,
+      "installed": [
+        "הרים",
+        "H7311",
+        "HVhp3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "הוּרַ֣ם",
+        "H7311",
+        "HVHp3ms",
+        "hebrew"
+      ],
+      "revision": "Daniel 8:11, Masoretic qere, MorphHB 272vK",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L4614"
+    },
+    {
+      "book": "daniel",
+      "chapter": 9,
+      "verse": 24,
+      "id": "wlc-daniel-9-24-qere",
+      "english": [
+        [
+          98,
+          101,
+          "and"
+        ],
+        [
+          102,
+          104,
+          "to"
+        ],
+        [
+          105,
+          109,
+          "make"
+        ],
+        [
+          110,
+          112,
+          "an"
+        ],
+        [
+          113,
+          116,
+          "end"
+        ]
+      ],
+      "installedPosition": 10,
+      "installed": [
+        "ו/ל/חתם",
+        "H2856",
+        "HC/R/Vqc",
+        "hebrew"
+      ],
+      "reading": [
+        "וּ/לְ/הָתֵ֤ם",
+        "H8552",
+        "HC/R/Vhc",
+        "hebrew"
+      ],
+      "revision": "Daniel 9:24, Masoretic qere, MorphHB 27np9",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L5229"
+    },
+    {
+      "book": "daniel",
+      "chapter": 7,
+      "verse": 6,
+      "id": "wlc-daniel-7-6-qere",
+      "english": [
+        [
+          68,
+          71,
+          "the"
+        ],
+        [
+          72,
+          76,
+          "back"
+        ],
+        [
+          77,
+          79,
+          "of"
+        ],
+        [
+          80,
+          82,
+          "it"
+        ]
+      ],
+      "installedPosition": 13,
+      "installed": [
+        "גבי/ה",
+        "H1355",
+        "ANcmpd/Td",
+        "aramaic"
+      ],
+      "reading": [
+        "גַּבַּ֑/הּ",
+        "H1355",
+        "ANcmsc/Sp3fs",
+        "aramaic"
+      ],
+      "revision": "Daniel 7:6, Masoretic qere, MorphHB 278Um",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L4035"
+    },
+    {
+      "book": "daniel",
+      "chapter": 7,
+      "verse": 8,
+      "id": "wlc-daniel-7-8-qere",
+      "english": [
+        [
+          83,
+          89,
+          "before"
+        ],
+        [
+          90,
+          94,
+          "whom"
+        ]
+      ],
+      "installedPosition": 15,
+      "installed": [
+        "קדמי/ה",
+        "H6925",
+        "AAamsd/Td",
+        "aramaic"
+      ],
+      "reading": [
+        "קֳדָמַ֑/הּ",
+        "H6925",
+        "AR/Sp3fs",
+        "aramaic"
+      ],
+      "revision": "Daniel 7:8, Masoretic qere, MorphHB 271kz",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L4089"
+    },
+    {
+      "book": "daniel",
+      "chapter": 11,
+      "verse": 10,
+      "id": "wlc-daniel-11-10-sons-qere",
+      "english": [
+        [
+          0,
+          3,
+          "But"
+        ],
+        [
+          4,
+          7,
+          "his"
+        ],
+        [
+          8,
+          12,
+          "sons"
+        ]
+      ],
+      "installedPosition": 0,
+      "installed": [
+        "ו/בנ/ו",
+        "H1121",
+        "HC/Ncmsc/Sp3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "וּ/בָנָ֣י/ו",
+        "H1121",
+        "HC/Ncmpc/Sp3ms",
+        "hebrew"
+      ],
+      "revision": "Daniel 11:10, Masoretic plural qere, MorphHB 27q7V",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L5800"
+    },
+    {
+      "book": "daniel",
+      "chapter": 11,
+      "verse": 10,
+      "id": "wlc-daniel-11-10-stirred-qere",
+      "english": [
+        [
+          168,
+          171,
+          "and"
+        ],
+        [
+          172,
+          174,
+          "be"
+        ],
+        [
+          175,
+          182,
+          "stirred"
+        ],
+        [
+          183,
+          185,
+          "up"
+        ]
+      ],
+      "installedPosition": 11,
+      "installed": [
+        "ו/יתגרו",
+        "H1624",
+        "HC/Vti3mp",
+        "hebrew"
+      ],
+      "reading": [
+        "וְ/יִתְגָּרֶ֖ה",
+        "H1624",
+        "HC/Vti3ms",
+        "hebrew"
+      ],
+      "revision": "Daniel 11:10, Masoretic singular qere, MorphHB 27gS3",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L5811"
+    },
+    {
+      "book": "daniel",
+      "chapter": 11,
+      "verse": 10,
+      "id": "wlc-daniel-11-10-fortress-qere",
+      "english": [
+        [
+          197,
+          200,
+          "his"
+        ],
+        [
+          201,
+          209,
+          "fortress"
+        ]
+      ],
+      "installedPosition": 13,
+      "installed": [
+        "מעז/ה",
+        "H4581",
+        "HNcmsc/Sp3fs",
+        "hebrew"
+      ],
+      "reading": [
+        "מָעֻזּֽ/וֹ",
+        "H4581",
+        "HNcmsc/Sp3ms",
+        "hebrew"
+      ],
+      "revision": "Daniel 11:10, Masoretic masculine-possessor qere, MorphHB 27JA8",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L5812"
+    },
+    {
+      "book": "daniel",
+      "chapter": 11,
+      "verse": 39,
+      "id": "wlc-daniel-11-39-qere",
+      "english": [
+        [
+          67,
+          69,
+          "he"
+        ],
+        [
+          70,
+          75,
+          "shall"
+        ],
+        [
+          76,
+          87,
+          "acknowledge"
+        ]
+      ],
+      "installedPosition": 7,
+      "installed": [
+        "הכיר",
+        "H5234",
+        "HVhp3ms",
+        "hebrew"
+      ],
+      "reading": [
+        "יַכִּ֖יר",
+        "H5234",
+        "HVhi3ms",
+        "hebrew"
+      ],
+      "revision": "Daniel 11:39, Masoretic qere, MorphHB 275vz",
+      "url": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Dan.xml#L6218"
+    }
+  ],
+  "referenceNotes": [
+    {
+      "passage": "Ecclesiastes, NET translators’ notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/ecc.pdf"
+    },
+    {
+      "passage": "Ecclesiastes 2:8, the disputed entertainment expression",
+      "url": "https://classic.net.bible.org/verse.php?book=ecc&chapter=2&verse=8"
+    },
+    {
+      "passage": "Ecclesiastes 2:25, haste and the first-person phrase",
+      "url": "https://classic.net.bible.org/verse.php?book=Ecc&chapter=2&verse=25"
+    },
+    {
+      "passage": "Ecclesiastes 6:10, the traditional descriptive reading",
+      "url": "https://classic.net.bible.org/passage.php?passage=Ecc+6%3A10"
+    },
+    {
+      "passage": "Ecclesiastes 12:6, cord and bowl imagery",
+      "url": "https://classic.net.bible.org/passage.php?passage=Ecc+12%3A6"
+    },
+    {
+      "passage": "Esther 1:6, textiles and building materials",
+      "url": "https://classic.net.bible.org/verse.php?book=est&chapter=1&verse=6"
+    },
+    {
+      "passage": "Esther 1:6, alternative stone and textile renderings",
+      "url": "https://tips.translation.bible/tip_verse/esth-16/"
+    },
+    {
+      "passage": "Esther 8:10–14, word group for the mounted couriers",
+      "url": "https://git.door43.org/unfoldingWord/en_tn/releases/download/v80/en_tn_17-EST_v80.pdf#page=170"
+    },
+    {
+      "passage": "Esther 9:27, the community’s Purim commitment",
+      "url": "https://classic.net.bible.org/verse.php?book=Est&chapter=9&theme=false&verse=27"
+    },
+    {
+      "passage": "Daniel 2:4, Hebrew to Aramaic transition",
+      "url": "https://classic.net.bible.org/verse.php/verse.php?book=Dan&chapter=2&tab=commentaries&verse=4"
+    },
+    {
+      "passage": "Daniel 5:8 and 5:24–28, interpretation, wordplay and weights",
+      "url": "https://classic.net.bible.org/passage.php?passage=Dan+5%3A8%2C15%2C24-28"
+    },
+    {
+      "passage": "Daniel 6:18, the difficult court-diversion term",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/dan.pdf#page=13"
+    },
+    {
+      "passage": "Daniel 7, possessive back and the front of the little horn",
+      "url": "https://bible.org/sites/bible.org/resources/netbible/dan7.htm"
+    },
+    {
+      "passage": "Daniel 9:21–27, flight or weariness, the readings for making an end, and the wing image",
+      "url": "https://classic.net.bible.org/passage.php?passage=dan+9%3A21-27"
+    },
+    {
+      "passage": "Daniel 11, the southern and northern courts and the successive actors",
+      "url": "https://bible.org/sites/bible.org/resources/netbible/dan11.htm"
+    }
+  ],
+  "evidencePolicy": "The Reader verse and ordered native positions are pinned and verified. OET and MACULA share some native source ancestry. Independent JPS and translator notes distinguish same-verse positions, exact phrase boundaries and plausible variant readings. Editorial labels distinguish a historical reading from a negotiated sense for difficult wording. The Esther 9:27 plural reading is recorded by MorphHB as an editorial qere adaptation; it is not presented as a marginal note in Leningrad. No Strong’s identifier alone establishes correspondence."
+}

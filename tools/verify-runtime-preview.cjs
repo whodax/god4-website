@@ -1,0 +1,37 @@
+'use strict';
+const fs=require('node:fs');
+const {createHash}=require('node:crypto');
+const [origin,output]=process.argv.slice(2);
+if(!/^https:\/\/[a-f0-9]{8}\.god4-us\.pages\.dev$/.test(origin)||!output)throw Error('Expected immutable development preview and report path');
+const manifest=JSON.parse(fs.readFileSync('.shell-111/runtime-manifest.json','utf8'));
+const files=Object.keys(manifest.sha256).filter(file=>!['_headers','_routes.json','404.html'].includes(file));
+let next=0,matched=0;const failures=[];
+async function request(file){
+  const route=file==='index.html'?'':file.endsWith('/index.html')?file.slice(0,-10):file.endsWith('.html')?file.slice(0,-5):file;
+  for(let attempt=0;attempt<3;attempt++){
+    try{
+      const response=await fetch(origin+'/'+route,{signal:AbortSignal.timeout(20000)});
+      const body=Buffer.from(await response.arrayBuffer());
+      const hash=createHash('sha256').update(body).digest('hex');
+      if(response.ok&&hash===manifest.sha256[file])return;
+      if(attempt===2)throw Error('HTTP '+response.status+' / body mismatch');
+    }catch(error){if(attempt===2)throw error;}
+  }
+}
+async function main(){
+  await Promise.all(Array.from({length:12},async()=>{
+    while(next<files.length){const file=files[next++];try{await request(file);matched++;}catch(error){failures.push({file,error:error.message});}}
+  }));
+  const exposure=[];
+  for(const route of ['/tools/build-runtime.cjs','/tools/build-kjv-catalog-route.js','/tests/word-study-alignment.unit.js','/docs/shell-110-word-study.md','/workers/tts-rate-limit/worker.js','/functions/api/tts.js','/package.json','/wrangler.toml','/.git/config','/does-not-exist','/api/tts']){
+    const response=await fetch(origin+route),body=await response.text();
+    exposure.push({route,status:response.status,bytes:Buffer.byteLength(body),custom404:body.includes('Page not found — GOD4.us'),json:response.headers.get('content-type')?.includes('application/json')});
+    if(route==='/api/tts'?response.status!==405:response.status!==404)failures.push({file:route,error:'Unexpected public route status '+response.status});
+  }
+  const response=await fetch(origin+'/');
+  const report={preview:origin,runtime:manifest.revision,checked:files.length,matched,failures,
+    manifestSha256:createHash('sha256').update(JSON.stringify(manifest.sha256)).digest('hex'),robots:response.headers.get('x-robots-tag'),exposure};
+  if(!/noindex/i.test(report.robots||''))failures.push({file:'/',error:'Preview noindex missing'});
+  fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));if(failures.length)process.exitCode=1;
+}
+main().catch(error=>{console.error(error.message);process.exitCode=1;});
