@@ -23,17 +23,14 @@ const original=page=>panel(page).locator('#wordStudyOriginalTokens');
 const gold=page=>original(page).locator('[data-aligned="true"]');
 const close=page=>panel(page).locator('#wordStudyClose');
 
-for(const [name,book,chapter,verse,term,occurrence,offset,language,positions,phrase] of [
-  ['Hebrew','psalms',24,10,'glory',0,'20','Hebrew',[4,5],['King','of','glory']],
-  ['Aramaic','ezra',6,5,'of',-1,'293','Aramaic',[24,25],['house','of','God']]
-])test(`${name} whole-phrase ownership preserves exact forward and reverse scope`,async({page})=>{
-  const row=await passage(page,book,chapter,verse), selected=word(row,term).nth(occurrence);
+test('Hebrew whole-phrase ownership preserves exact forward and reverse scope',async({page})=>{
+  const row=await passage(page,'psalms',24,10), selected=word(row,'glory').first();
   await selected.tap();
-  await expect(selected).toHaveAttribute('data-word-study-start',offset);
+  await expect(selected).toHaveAttribute('data-word-study-start','20');
   await expect(original(page)).toHaveAttribute('dir','rtl');
   await expect(gold(page)).toHaveCount(2);
-  for(const [i,token] of positions.entries()){
-    await expect(gold(page).nth(i)).toHaveAttribute('aria-label',new RegExp(`${language}, token ${token}$`));
+  for(const [i,token] of [4,5].entries()){
+    await expect(gold(page).nth(i)).toHaveAttribute('aria-label',new RegExp('Hebrew, token '+token+'$'));
     const goldColor=await gold(page).nth(i).evaluate(element=>{
       const style=getComputedStyle(element);
       return style.backgroundColor===style.outlineColor&&style.outlineStyle==='solid';
@@ -42,9 +39,32 @@ for(const [name,book,chapter,verse,term,occurrence,offset,language,positions,phr
   }
   await expect(panel(page).locator('#wordStudyAlignmentStatus')).toContainText('verified correspondence for the whole phrase');
   await gold(page).first().press('Enter');
-  await expect(row.locator('[data-aligned="true"]')).toHaveText(phrase);
+  await expect(row.locator('[data-aligned="true"]')).toHaveText(['King','of','glory']);
   await close(page).tap();
   await expect(selected).toBeFocused();
+});
+
+test('Aramaic Ezra 6:5 keeps the construct house and God distinct',async({page})=>{
+  const row=await passage(page,'ezra',6,5), selected=word(row,'of').last(), god=word(row,'god').last();
+  await selected.tap();
+  await expect(selected).toHaveAttribute('data-word-study-start','293');
+  await expect(original(page)).toHaveAttribute('dir','rtl');
+  await expect(gold(page)).toHaveCount(1);
+  await expect(gold(page)).toHaveAttribute('aria-label',/Aramaic, token 24$/);
+  await expect(gold(page)).toHaveCSS('outline-style','solid');
+  await expect(panel(page).locator('#wordStudyDefinition')).toHaveText('In the house belonging to God.');
+  await expect(panel(page).locator('#wordStudySource')).toHaveText('Scripture grammar · Aramaic book review');
+  await gold(page).press('Enter');
+  await expect(row.locator('[data-aligned="true"]')).toHaveText(['in','the','house','of']);
+  await close(page).tap();
+  await expect(selected).toBeFocused();
+  await god.tap();
+  await expect(gold(page)).toHaveCount(1);
+  await expect(gold(page)).toHaveAttribute('aria-label',/Aramaic, token 25$/);
+  await gold(page).press('Enter');
+  await expect(row.locator('[data-aligned="true"]')).toHaveText(['God']);
+  await close(page).tap();
+  await expect(god).toBeFocused();
 });
 
 test('Job’s presentational there has a contextual explanation with no gold owner',async({page})=>{

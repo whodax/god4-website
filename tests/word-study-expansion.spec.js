@@ -121,7 +121,7 @@ for(const [translation, chapter, verse, strongs] of [
   });
 }
 
-for(const [translation, book, chapter, verse] of [['kjv','nehemiah',7,68], ['dra','matthew',17,14]]){
+for(const [translation, book, chapter, verse] of [['web','nehemiah',7,68], ['dra','matthew',17,14]]){
   test(translation + ' keeps dictionary lookup for ' + book + ' ' + chapter + ':' + verse, async ({page}) => {
     await study(page, translation, book, chapter, verse);
     const result = await page.evaluate(context => OriginalLanguageWordStudyProvider.lookupVerse(context),
