@@ -312,7 +312,10 @@
       chapterRequests.set(url,request);
       if(chapterRequests.size > 16) chapterRequests.delete(chapterRequests.keys().next().value);
     }
-    return chapterRequests.get(url);
+    var cached = chapterRequests.get(url);
+    chapterRequests.delete(url);
+    chapterRequests.set(url,cached);
+    return cached;
   }
   function lookupChapter(context, records){
     var web = context.translationId === 'web';

@@ -1,0 +1,594 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "matthew",
+      "chapter": 1,
+      "verse": 6,
+      "verseText": "And Jesse begat David the king; and David the king begat Solomon of her [that had been the wife] of Urias;"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 0,
+        "surface": "ιεσσαι",
+        "strongsNumber": "G2421",
+        "morphology": "N-PRI",
+        "lemma": "Ἰεσσαί",
+        "transliteration": "Iessaí",
+        "pronunciation": null,
+        "definition": "Jessæ (i.e. Jishai), an Israelite",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 1,
+        "surface": "δε",
+        "strongsNumber": "G1161",
+        "morphology": "CONJ",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "definition": "but, and, etc.",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 2,
+        "surface": "εγεννησεν",
+        "strongsNumber": "G1080",
+        "morphology": "V-AAI-3S",
+        "lemma": "γεννάω",
+        "transliteration": "gennáō",
+        "pronunciation": null,
+        "definition": "to procreate (properly, of the father, but by extension of the mother); figuratively, to regenerate",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 3,
+        "surface": "τον",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 4,
+        "surface": "δαβιδ",
+        "strongsNumber": "G1138",
+        "morphology": "N-PRI",
+        "lemma": "Δαβίδ",
+        "transliteration": "Dabíd",
+        "pronunciation": null,
+        "definition": "Dabid (i.e. David), the Israelite king",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 5,
+        "surface": "τον",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 6,
+        "surface": "βασιλεα",
+        "strongsNumber": "G935",
+        "morphology": "N-ASM",
+        "lemma": "βασιλεύς",
+        "transliteration": "basileús",
+        "pronunciation": null,
+        "definition": "a sovereign (abstractly, relatively, or figuratively)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 7,
+        "surface": "δαβιδ",
+        "strongsNumber": "G1138",
+        "morphology": "N-PRI",
+        "lemma": "Δαβίδ",
+        "transliteration": "Dabíd",
+        "pronunciation": null,
+        "definition": "Dabid (i.e. David), the Israelite king",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 8,
+        "surface": "δε",
+        "strongsNumber": "G1161",
+        "morphology": "CONJ",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "definition": "but, and, etc.",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 9,
+        "surface": "ο",
+        "strongsNumber": "G3588",
+        "morphology": "T-NSM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 10,
+        "surface": "βασιλευς",
+        "strongsNumber": "G935",
+        "morphology": "N-NSM",
+        "lemma": "βασιλεύς",
+        "transliteration": "basileús",
+        "pronunciation": null,
+        "definition": "a sovereign (abstractly, relatively, or figuratively)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 11,
+        "surface": "εγεννησεν",
+        "strongsNumber": "G1080",
+        "morphology": "V-AAI-3S",
+        "lemma": "γεννάω",
+        "transliteration": "gennáō",
+        "pronunciation": null,
+        "definition": "to procreate (properly, of the father, but by extension of the mother); figuratively, to regenerate",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 12,
+        "surface": "τον",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 13,
+        "surface": "σολομωντα",
+        "strongsNumber": "G4672",
+        "morphology": "N-ASM",
+        "lemma": "Σολομών",
+        "transliteration": "Solomṓn",
+        "pronunciation": null,
+        "definition": "Solomon (i.e. Shelomoh), the son of David",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 14,
+        "surface": "εκ",
+        "strongsNumber": "G1537",
+        "morphology": "PREP",
+        "lemma": "ἐκ",
+        "transliteration": "ek",
+        "pronunciation": null,
+        "definition": "literal or figurative; direct or remote)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 15,
+        "surface": "της",
+        "strongsNumber": "G3588",
+        "morphology": "T-GSF",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 16,
+        "surface": "του",
+        "strongsNumber": "G3588",
+        "morphology": "T-GSM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 17,
+        "surface": "ουριου",
+        "strongsNumber": "G3774",
+        "morphology": "N-GSM",
+        "lemma": "Οὐρίας",
+        "transliteration": "Ourías",
+        "pronunciation": null,
+        "definition": "Urias (i.e. Urijah), a Hittite",
+        "partOfSpeech": null
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 4,
+        "end": 9,
+        "term": "jesse",
+        "displayWord": "Jesse",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "term": "begat",
+        "displayWord": "begat",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Became the father of the person named next in this genealogy.",
+          "source": "Scripture context · Greek gennao (G1080)"
+        }
+      },
+      {
+        "start": 16,
+        "end": 21,
+        "term": "david",
+        "displayWord": "David",
+        "owners": [
+          3,
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5,
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "term": "king",
+        "displayWord": "king",
+        "owners": [
+          5,
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 32,
+        "end": 35,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "term": "david",
+        "displayWord": "David",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "term": "king",
+        "displayWord": "king",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "term": "begat",
+        "displayWord": "begat",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Became the father of the person named next in this genealogy.",
+          "source": "Scripture context · Greek gennao (G1080)"
+        }
+      },
+      {
+        "start": 57,
+        "end": 64,
+        "term": "solomon",
+        "displayWord": "Solomon",
+        "owners": [
+          12,
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 65,
+        "end": 67,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 68,
+        "end": 71,
+        "term": "her",
+        "displayWord": "her",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 97,
+        "end": 99,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          16,
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "term": "urias",
+        "displayWord": "Urias",
+        "owners": [
+          16,
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": null
+      }
+    ],
+    "sourceLedger": "docs/shell-99-kjv-adjudication.md"
+  }
+]

@@ -1,0 +1,3401 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ruth",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Beth-lehem-judah went to sojourn in the country of Moab, he, and his wife, and his two sons."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HC/Vqw3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "וַ/יְהִ֗י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3117",
+        "language": "hebrew",
+        "lemma": "יוֹם",
+        "transliteration": "yôwm",
+        "pronunciation": "yome",
+        "partOfSpeech": null,
+        "definition": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
+        "morphology": "HR/Ncmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "בִּ/ימֵי֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8199",
+        "language": "hebrew",
+        "lemma": "שָׁפַט",
+        "transliteration": "shâphaṭ",
+        "pronunciation": "shaw-fat'",
+        "partOfSpeech": null,
+        "definition": "to judge, i.e. pronounce sentence (for or against); by implication, to vindicate or punish; by extenssion, to govern; passively, to litigate (literally or figuratively)",
+        "morphology": "HVqc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "שְׁפֹ֣ט"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8199",
+        "language": "hebrew",
+        "lemma": "שָׁפַט",
+        "transliteration": "shâphaṭ",
+        "pronunciation": "shaw-fat'",
+        "partOfSpeech": null,
+        "definition": "to judge, i.e. pronounce sentence (for or against); by implication, to vindicate or punish; by extenssion, to govern; passively, to litigate (literally or figuratively)",
+        "morphology": "HTd/Vqrmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "הַ/שֹּׁפְטִ֔ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HC/Vqw3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "וַ/יְהִ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7458",
+        "language": "hebrew",
+        "lemma": "רָעָב",
+        "transliteration": "râʻâb",
+        "pronunciation": "raw-awb'",
+        "partOfSpeech": null,
+        "definition": "hunger (more or less extensive)",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "רָעָ֖ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H776",
+        "language": "hebrew",
+        "lemma": "אֶרֶץ",
+        "transliteration": "ʼerets",
+        "pronunciation": "eh'-rets",
+        "partOfSpeech": null,
+        "definition": "the earth (at large, or partitively a land)",
+        "morphology": "HRd/Ncbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "בָּ/אָ֑רֶץ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3212",
+        "language": "hebrew",
+        "lemma": "יָלַךְ",
+        "transliteration": "yâlak",
+        "pronunciation": "yaw-lak'",
+        "partOfSpeech": null,
+        "definition": "to walk (literally or figuratively); causatively, to carry (in various senses)",
+        "morphology": "HC/Vqw3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 7,
+        "surface": "וַ/יֵּ֨לֶךְ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H376",
+        "language": "hebrew",
+        "lemma": "אִישׁ",
+        "transliteration": "ʼîysh",
+        "pronunciation": "eesh",
+        "partOfSpeech": null,
+        "definition": "a man as an individual or a male person; often used as an adjunct to a more definite term (and in such cases frequently not expressed in translation)",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 8,
+        "surface": "אִ֜ישׁ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1035",
+        "language": "hebrew",
+        "lemma": "בֵּית לֶחֶם",
+        "transliteration": "Bêyth Lechem",
+        "pronunciation": "bayth leh'-khem",
+        "partOfSpeech": null,
+        "definition": "Beth-Lechem, a place in Palestine",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 9,
+        "surface": "מִ/בֵּ֧ית"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1035",
+        "language": "hebrew",
+        "lemma": "בֵּית לֶחֶם",
+        "transliteration": "Bêyth Lechem",
+        "pronunciation": "bayth leh'-khem",
+        "partOfSpeech": null,
+        "definition": "Beth-Lechem, a place in Palestine",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 10,
+        "surface": "לֶ֣חֶם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3063",
+        "language": "hebrew",
+        "lemma": "יְהוּדָה",
+        "transliteration": "Yᵉhûwdâh",
+        "pronunciation": "yeh-hoo-daw'",
+        "partOfSpeech": null,
+        "definition": "Jehudah (or Judah), the name of five Israelites; also of the tribe descended from the first, and of its territory",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 11,
+        "surface": "יְהוּדָ֗ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1481",
+        "language": "hebrew",
+        "lemma": "גּוּר",
+        "transliteration": "gûwr",
+        "pronunciation": "goor",
+        "partOfSpeech": null,
+        "definition": "properly, to turn aside from the road (for a lodging or any other purpose), i.e. sojourn (as a guest); also to shrink, fear (as in a strange place); also to gather forhostility (as afraid)",
+        "morphology": "HR/Vqc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 12,
+        "surface": "לָ/גוּר֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7704",
+        "language": "hebrew",
+        "lemma": "שָׂדֶה",
+        "transliteration": "sâdeh",
+        "pronunciation": "saw-deh'",
+        "partOfSpeech": null,
+        "definition": "a field (as flat)",
+        "morphology": "HR/Ncmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 13,
+        "surface": "בִּ/שְׂדֵ֣י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4124",
+        "language": "hebrew",
+        "lemma": "מוֹאָב",
+        "transliteration": "Môwʼâb",
+        "pronunciation": "mo-awb",
+        "partOfSpeech": null,
+        "definition": "Moab, an incestuous son of Lot; also his territory and descendants",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 14,
+        "surface": "מוֹאָ֔ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1931",
+        "language": "hebrew",
+        "lemma": "הוּא",
+        "transliteration": "hûwʼ",
+        "pronunciation": "hoo",
+        "partOfSpeech": null,
+        "definition": "he (she or it); only expressed when emphatic or without a verb; also (intensively) self, or (especially with the article) the same; sometimes (as demonstrative) this or that; occasionally (instead of copula) as or are",
+        "morphology": "HPp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 15,
+        "surface": "ה֥וּא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H802",
+        "language": "hebrew",
+        "lemma": "אִשָּׁה",
+        "transliteration": "ʼishshâh",
+        "pronunciation": "ish-shaw'",
+        "partOfSpeech": null,
+        "definition": "a woman",
+        "morphology": "HC/Ncfsc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 16,
+        "surface": "וְ/אִשְׁתּ֖/וֹ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8147",
+        "language": "hebrew",
+        "lemma": "שְׁנַיִם",
+        "transliteration": "shᵉnayim",
+        "pronunciation": "shen-ah'-yim",
+        "partOfSpeech": null,
+        "definition": "two; also (as ordinal) twofold",
+        "morphology": "HC/Acmdc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 17,
+        "surface": "וּ/שְׁנֵ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1121",
+        "language": "hebrew",
+        "lemma": "בֵּן",
+        "transliteration": "bên",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+        "morphology": "HNcmpc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 18,
+        "surface": "בָנָֽי/ו"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "now",
+        "displayWord": "Now",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces what happened at the start of the story.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "it",
+        "displayWord": "it",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces what happened at the start of the story.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "term": "came",
+        "displayWord": "came",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces what happened at the start of the story.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces what happened at the start of the story.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "term": "pass",
+        "displayWord": "pass",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces what happened at the start of the story.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "“in the days” locates the action during the named time or period.",
+          "source": "Scripture context · Hebrew positioned expression (H3117)"
+        }
+      },
+      {
+        "start": 23,
+        "end": 26,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the period marked by the rule described next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "term": "days",
+        "displayWord": "days",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and Berean native positions"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "term": "when",
+        "displayWord": "when",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "When Israel was led by the judges.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "When Israel was led by the judges.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "term": "judges",
+        "displayWord": "judges",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "When Israel was led by the judges.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "term": "ruled",
+        "displayWord": "ruled",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Governed or exercised authority.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces the occurrence of the famine.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "term": "there",
+        "displayWord": "there",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces the occurrence of the famine.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 66,
+        "end": 69,
+        "term": "was",
+        "displayWord": "was",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces the occurrence of the famine.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "An extended shortage of food.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 78,
+        "term": "famine",
+        "displayWord": "famine",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "An extended shortage of food.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 81,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "“in the land” locates the action or situation within the place named.",
+          "source": "Scripture context · Hebrew positioned expression (H776)"
+        }
+      },
+      {
+        "start": 82,
+        "end": 85,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the country where the family lived.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 86,
+        "end": 90,
+        "term": "land",
+        "displayWord": "land",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 92,
+        "end": 95,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The man left his home for another place.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": null
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "term": "certain",
+        "displayWord": "certain",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "An individual introduced at this point in the account.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 109,
+        "term": "man",
+        "displayWord": "man",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 110,
+        "end": 112,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the place where the man lived.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 113,
+        "end": 129,
+        "term": "bethlehemjudah",
+        "displayWord": "Beth-lehem-judah",
+        "owners": [
+          9,
+          10,
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified correspondence for the whole phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Bethlehem in Judah, the family’s home.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "term": "went",
+        "displayWord": "went",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The man left his home for another place.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 135,
+        "end": 137,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and equivalent STEP Bible morphology notation"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "To live for a time as outsiders in another country.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "term": "sojourn",
+        "displayWord": "sojourn",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and equivalent STEP Bible morphology notation"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "To live for a time as outsiders in another country.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 146,
+        "end": 148,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "“in the country” locates the action or situation within the place named.",
+          "source": "Scripture context · Hebrew positioned expression (H7704)"
+        }
+      },
+      {
+        "start": 149,
+        "end": 152,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the region named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 153,
+        "end": 160,
+        "term": "country",
+        "displayWord": "country",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the region named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 161,
+        "end": 163,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Moab, the country to which they went.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "term": "moab",
+        "displayWord": "Moab",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Moab, the country to which they went.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 170,
+        "end": 172,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The man himself, named alongside those who went with him.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 174,
+        "end": 177,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the woman married to the man.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 178,
+        "end": 181,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the woman married to the man.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 182,
+        "end": 186,
+        "term": "wife",
+        "displayWord": "wife",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the woman married to the man.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 188,
+        "end": 191,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "numeral",
+          "definition": "And both of their sons.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 192,
+        "end": 195,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The sons belonging to the man and his wife.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 196,
+        "end": 199,
+        "term": "two",
+        "displayWord": "two",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "cardinal numeral",
+          "definition": "Gives the number 2 in the expression “two sons.”",
+          "source": "Scripture context · Hebrew numeral (H8147)"
+        }
+      },
+      {
+        "start": 200,
+        "end": 204,
+        "term": "sons",
+        "displayWord": "sons",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The male children of the person identified by the possessive. The number specifies the family group in view.",
+          "source": "Scripture context · Hebrew ben (H1121)"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ruth",
+      "chapter": 2,
+      "verse": 21,
+      "verseText": "And Ruth the Moabitess said, He said unto me also, Thou shalt keep fast by my young men, until they have ended all my harvest."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HC/Vqw3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 0,
+        "surface": "וַ/תֹּ֖אמֶר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7327",
+        "language": "hebrew",
+        "lemma": "רוּת",
+        "transliteration": "Rûwth",
+        "pronunciation": "rooth",
+        "partOfSpeech": null,
+        "definition": "Ruth, a Moabitess",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 1,
+        "surface": "ר֣וּת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4125",
+        "language": "hebrew",
+        "lemma": "מוֹאָבִי",
+        "transliteration": "Môwʼâbîy",
+        "pronunciation": "mo-aw-bee'",
+        "partOfSpeech": null,
+        "definition": "a Moabite or Moabitess, i.e. a descendant from Moab",
+        "morphology": "HTd/Ngfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 2,
+        "surface": "הַ/מּוֹאֲבִיָּ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1571",
+        "language": "hebrew",
+        "lemma": "גַּם",
+        "transliteration": "gam",
+        "pronunciation": "gam",
+        "partOfSpeech": null,
+        "definition": "properly, assemblage; used only adverbially also, even, yea, though; often repeated as correl. both...and",
+        "morphology": "HTa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 3,
+        "surface": "גַּ֣ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 4,
+        "surface": "כִּי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HVqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 5,
+        "surface": "אָמַ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H413",
+        "language": "hebrew",
+        "lemma": "אֵל",
+        "transliteration": "ʼêl",
+        "pronunciation": "ale",
+        "partOfSpeech": null,
+        "definition": "near, with or among; often in general, to",
+        "morphology": "HR/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 6,
+        "surface": "אֵלַ֗/י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5973",
+        "language": "hebrew",
+        "lemma": "עִם",
+        "transliteration": "ʻim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "adverb or preposition, with (i.e. in conjunction with), in varied applications; specifically, equally with; often with prepositional prefix (and then usually unrepresented in English)",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 7,
+        "surface": "עִם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5288",
+        "language": "hebrew",
+        "lemma": "נַעַר",
+        "transliteration": "naʻar",
+        "pronunciation": "nah'-ar",
+        "partOfSpeech": null,
+        "definition": "(concretely) a boy (as active), from the age of infancy to adolescence; by implication, a servant; also (by interch. of sex), a girl (of similar latitude in age)",
+        "morphology": "HTd/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 8,
+        "surface": "הַ/נְּעָרִ֤ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 9,
+        "surface": "אֲשֶׁר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "l",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 10,
+        "surface": "לִ/י֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1692",
+        "language": "hebrew",
+        "lemma": "דָּבַק",
+        "transliteration": "dâbaq",
+        "pronunciation": "daw-bak'",
+        "partOfSpeech": null,
+        "definition": "properly, to impinge, i.e. cling or adhere; figuratively, to catch by pursuit",
+        "morphology": "HVqi2fs/Sn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 11,
+        "surface": "תִּדְבָּקִ֔י/ן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5704",
+        "language": "hebrew",
+        "lemma": "עַד",
+        "transliteration": "ʻad",
+        "pronunciation": "ad",
+        "partOfSpeech": null,
+        "definition": "as far (or long, or much) as, whether of space (even unto) or time (during, while, until) or degree (equally with)",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 12,
+        "surface": "עַ֣ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H518",
+        "language": "hebrew",
+        "lemma": "אִם",
+        "transliteration": "ʼim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "used very widely as demonstrative, lo!; interrogative, whether?; or conditional, if, although; also Oh that!, when; hence, as a negative, not",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 13,
+        "surface": "אִם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3615",
+        "language": "hebrew",
+        "lemma": "כָּלָה",
+        "transliteration": "kâlâh",
+        "pronunciation": "kaw-law'",
+        "partOfSpeech": null,
+        "definition": "to end, whether intransitive (to cease, be finished, perish) or transitived (to complete, prepare, consume)",
+        "morphology": "HVpp3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 14,
+        "surface": "כִּלּ֔וּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 15,
+        "surface": "אֵ֥ת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 16,
+        "surface": "כָּל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7105",
+        "language": "hebrew",
+        "lemma": "קָצִיר",
+        "transliteration": "qâtsîyr",
+        "pronunciation": "kaw-tseer'",
+        "partOfSpeech": null,
+        "definition": "severed, i.e. harvest (as reaped), the crop, the time, the reaper, or figuratively; also a limb (of a tree, or simply foliage)",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 17,
+        "surface": "הַ/קָּצִ֖יר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 18,
+        "surface": "אֲשֶׁר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "l",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 2,
+        "verse": 21,
+        "tokenIndex": 19,
+        "surface": "לִֽ/י"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces the next words spoken by Ruth.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "ruth",
+        "displayWord": "Ruth",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and equivalent STEP Bible morphology notation"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Ruth, who reports Boaz’s additional instruction.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman from Moab, identifying Ruth’s origin.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "term": "moabitess",
+        "displayWord": "Moabitess",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman from Moab, identifying Ruth’s origin.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces the next words spoken by Ruth.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 29,
+        "end": 31,
+        "term": "he",
+        "displayWord": "He",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Boaz also gave Ruth the instruction that follows.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Boaz also gave Ruth the instruction that follows.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "term": "unto",
+        "displayWord": "unto",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To me, with Ruth as the person addressed.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "term": "me",
+        "displayWord": "me",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To me, with Ruth as the person addressed.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "term": "also",
+        "displayWord": "also",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "In addition to what Ruth has reported already.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "term": "thou",
+        "displayWord": "Thou",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are to stay close, addressed to Ruth.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "term": "shalt",
+        "displayWord": "shalt",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are to stay close, addressed to Ruth.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "term": "keep",
+        "displayWord": "keep",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are to stay close, addressed to Ruth.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "term": "fast",
+        "displayWord": "fast",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are to stay close, addressed to Ruth.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 74,
+        "term": "by",
+        "displayWord": "by",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the company of the workers named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 75,
+        "end": 77,
+        "term": "my",
+        "displayWord": "my",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "possessive",
+          "definition": "Those who belong to or work for Boaz.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "term": "young",
+        "displayWord": "young",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The young workers in Boaz’s service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 84,
+        "end": 87,
+        "term": "men",
+        "displayWord": "men",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The young workers in Boaz’s service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "term": "until",
+        "displayWord": "until",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Continuing up to the point when they finish.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "term": "they",
+        "displayWord": "they",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The workers have completed the harvest.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 100,
+        "end": 104,
+        "term": "have",
+        "displayWord": "have",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The workers have completed the harvest.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 105,
+        "end": 110,
+        "term": "ended",
+        "displayWord": "ended",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The workers have completed the harvest.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 111,
+        "end": 114,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "quantifier",
+          "definition": "The whole of what is specified here as “my harvest” is included.",
+          "source": "Scripture context · Hebrew kol (H3605)"
+        }
+      },
+      {
+        "start": 115,
+        "end": 117,
+        "term": "my",
+        "displayWord": "my",
+        "owners": [
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "possessive",
+          "definition": "Belonging to Boaz, the owner of the crop.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 118,
+        "end": 125,
+        "term": "harvest",
+        "displayWord": "harvest",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": null
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ruth",
+      "chapter": 4,
+      "verse": 5,
+      "verseText": "Then said Boaz, What day thou buyest the field of the hand of Naomi, thou must buy [it] also of Ruth the Moabitess, the wife of the dead, to raise up the name of the dead upon his inheritance."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HC/Vqw3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 0,
+        "surface": "וַ/יֹּ֣אמֶר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1162",
+        "language": "hebrew",
+        "lemma": "בֹּעַז",
+        "transliteration": "Bôʻaz",
+        "pronunciation": "bo'-az",
+        "partOfSpeech": null,
+        "definition": "Boaz, the ancestor of David; also the name of a pillar in front of the temple",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 1,
+        "surface": "בֹּ֔עַז"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3117",
+        "language": "hebrew",
+        "lemma": "יוֹם",
+        "transliteration": "yôwm",
+        "pronunciation": "yome",
+        "partOfSpeech": null,
+        "definition": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
+        "morphology": "HR/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 2,
+        "surface": "בְּ/יוֹם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7069",
+        "language": "hebrew",
+        "lemma": "קָנָה",
+        "transliteration": "qânâh",
+        "pronunciation": "kaw-naw'",
+        "partOfSpeech": null,
+        "definition": "to erect, i.e. create; by extension, to procure, especially by purchase (causatively, sell); by implication to own",
+        "morphology": "HVqc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 3,
+        "surface": "קְנוֹתְ/ךָ֥"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7704",
+        "language": "hebrew",
+        "lemma": "שָׂדֶה",
+        "transliteration": "sâdeh",
+        "pronunciation": "saw-deh'",
+        "partOfSpeech": null,
+        "definition": "a field (as flat)",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 4,
+        "surface": "הַ/שָּׂדֶ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3027",
+        "language": "hebrew",
+        "lemma": "יָד",
+        "transliteration": "yâd",
+        "pronunciation": "yawd",
+        "partOfSpeech": null,
+        "definition": "a hand (the open one (indicating power, means, direction, etc.),",
+        "morphology": "HR/Ncbsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 5,
+        "surface": "מִ/יַּ֣ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5281",
+        "language": "hebrew",
+        "lemma": "נׇעֳמִי",
+        "transliteration": "Noʻŏmîy",
+        "pronunciation": "no-om-ee'",
+        "partOfSpeech": null,
+        "definition": "Noomi, an Israelitess",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 6,
+        "surface": "נָעֳמִ֑י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HC/R/To",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 7,
+        "surface": "וּ֠/מֵ/אֵת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7327",
+        "language": "hebrew",
+        "lemma": "רוּת",
+        "transliteration": "Rûwth",
+        "pronunciation": "rooth",
+        "partOfSpeech": null,
+        "definition": "Ruth, a Moabitess",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 8,
+        "surface": "ר֣וּת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4125",
+        "language": "hebrew",
+        "lemma": "מוֹאָבִי",
+        "transliteration": "Môwʼâbîy",
+        "pronunciation": "mo-aw-bee'",
+        "partOfSpeech": null,
+        "definition": "a Moabite or Moabitess, i.e. a descendant from Moab",
+        "morphology": "HTd/Ngfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 9,
+        "surface": "הַ/מּוֹאֲבִיָּ֤ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H802",
+        "language": "hebrew",
+        "lemma": "אִשָּׁה",
+        "transliteration": "ʼishshâh",
+        "pronunciation": "ish-shaw'",
+        "partOfSpeech": null,
+        "definition": "a woman",
+        "morphology": "HNcfsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 10,
+        "surface": "אֵֽשֶׁת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4191",
+        "language": "hebrew",
+        "lemma": "מוּת",
+        "transliteration": "mûwth",
+        "pronunciation": "mooth",
+        "partOfSpeech": null,
+        "definition": "to die (literally or figuratively); causatively, to kill",
+        "morphology": "HTd/Vqrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 11,
+        "surface": "הַ/מֵּת֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7069",
+        "language": "hebrew",
+        "lemma": "קָנָה",
+        "transliteration": "qânâh",
+        "pronunciation": "kaw-naw'",
+        "partOfSpeech": null,
+        "definition": "to erect, i.e. create; by extension, to procure, especially by purchase (causatively, sell); by implication to own",
+        "morphology": "HVqp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 12,
+        "surface": "קניתי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6965",
+        "language": "hebrew",
+        "lemma": "קוּם",
+        "transliteration": "qûwm",
+        "pronunciation": "koom",
+        "partOfSpeech": null,
+        "definition": "to rise (in various applications, literal, figurative, intensive and causative)",
+        "morphology": "HR/Vhc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 13,
+        "surface": "לְ/הָקִ֥ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8034",
+        "language": "hebrew",
+        "lemma": "שֵׁם",
+        "transliteration": "shêm",
+        "pronunciation": "shame",
+        "partOfSpeech": null,
+        "definition": "an appellation, as amark or memorial of individuality; by implication honor, authority, character",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 14,
+        "surface": "שֵׁם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4191",
+        "language": "hebrew",
+        "lemma": "מוּת",
+        "transliteration": "mûwth",
+        "pronunciation": "mooth",
+        "partOfSpeech": null,
+        "definition": "to die (literally or figuratively); causatively, to kill",
+        "morphology": "HTd/Vqrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 15,
+        "surface": "הַ/מֵּ֖ת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 16,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5159",
+        "language": "hebrew",
+        "lemma": "נַחֲלָה",
+        "transliteration": "nachălâh",
+        "pronunciation": "nakh-al-aw'",
+        "partOfSpeech": null,
+        "definition": "properly, something inherited, i.e. (abstractly) occupancy, or (concretely) an heirloom; generally an estate, patrimony or portion",
+        "morphology": "HNcfsc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 17,
+        "surface": "נַחֲלָתֽ/וֹ"
+      },
+      {
+        "status": "authoritative",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 5,
+        "tokenIndex": 18,
+        "sourceTokenIndex": 12,
+        "language": "hebrew",
+        "surface": "קָנִ֔יתָה",
+        "strongsNumber": "H7069",
+        "morphology": "HVqp2ms",
+        "source": "Westminster Leningrad Codex (traditional reading)",
+        "hebrewAlternate": true
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "then",
+        "displayWord": "Then",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces Boaz’s clarification about the agreement.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces Boaz’s clarification about the agreement.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 10,
+        "end": 14,
+        "term": "boaz",
+        "displayWord": "Boaz",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "term": "what",
+        "displayWord": "What",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "When or on the day the transaction occurs.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "term": "day",
+        "displayWord": "day",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "When or on the day the transaction occurs.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You buy or take ownership of the property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "term": "buyest",
+        "displayWord": "buyest",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You buy or take ownership of the property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The cultivated land that was part of Elimelech’s property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "term": "field",
+        "displayWord": "field",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The cultivated land that was part of Elimelech’s property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 47,
+        "end": 49,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the person who controls it, literally from the hand of.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 53,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the person who controls it, literally from the hand of.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "term": "hand",
+        "displayWord": "hand",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the person who controls it, literally from the hand of.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 59,
+        "end": 61,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the person who controls it, literally from the hand of.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "term": "naomi",
+        "displayWord": "Naomi",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Naomi, from whom the field would be bought.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 69,
+        "end": 73,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ruth.xml#L1404"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are obliged to acquire what the agreement provides, in the traditional Hebrew reading.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "term": "must",
+        "displayWord": "must",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ruth.xml#L1404"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are obliged to acquire what the agreement provides, in the traditional Hebrew reading.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 82,
+        "term": "buy",
+        "displayWord": "buy",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ruth.xml#L1404"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are obliged to acquire what the agreement provides, in the traditional Hebrew reading.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "term": "also",
+        "displayWord": "also",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "And also from or in connection with the woman named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 95,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "And also from or in connection with the woman named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "term": "ruth",
+        "displayWord": "Ruth",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Ruth, the woman concerned in the same transaction.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 101,
+        "end": 104,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman from Moab, describing Ruth’s origin.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 105,
+        "end": 114,
+        "term": "moabitess",
+        "displayWord": "Moabitess",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman from Moab, describing Ruth’s origin.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 116,
+        "end": 119,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman married to the man described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 120,
+        "end": 124,
+        "term": "wife",
+        "displayWord": "wife",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman married to the man described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 125,
+        "end": 127,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman married to the man described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 128,
+        "end": 131,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The deceased man who was Ruth’s husband.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "term": "dead",
+        "displayWord": "dead",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The deceased man who was Ruth’s husband.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 138,
+        "end": 140,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "In order to keep the deceased man’s name alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "term": "raise",
+        "displayWord": "raise",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "In order to keep the deceased man’s name alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 147,
+        "end": 149,
+        "term": "up",
+        "displayWord": "up",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "In order to keep the deceased man’s name alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 150,
+        "end": 153,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The family name belonging to the man described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 154,
+        "end": 158,
+        "term": "name",
+        "displayWord": "name",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The family name belonging to the man described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 159,
+        "end": 161,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The family name belonging to the man described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 162,
+        "end": 165,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The deceased man whose name and family line are to continue.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 166,
+        "end": 170,
+        "term": "dead",
+        "displayWord": "dead",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The deceased man whose name and family line are to continue.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "term": "upon",
+        "displayWord": "upon",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In connection with the inherited property mentioned next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 176,
+        "end": 179,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The land the deceased man held as family property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 180,
+        "end": 191,
+        "term": "inheritance",
+        "displayWord": "inheritance",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The land the deceased man held as family property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ruth",
+      "chapter": 4,
+      "verse": 22,
+      "verseText": "And Obed begat Jesse, and Jesse begat David."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5744",
+        "language": "hebrew",
+        "lemma": "עוֹבֵד",
+        "transliteration": "ʻÔwbêd",
+        "pronunciation": "o-bade'",
+        "partOfSpeech": null,
+        "definition": "Obed, the name of five Israelites",
+        "morphology": "HC/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 0,
+        "surface": "וְ/עֹבֵד֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3205",
+        "language": "hebrew",
+        "lemma": "יָלַד",
+        "transliteration": "yâlad",
+        "pronunciation": "yaw-lad'",
+        "partOfSpeech": null,
+        "definition": "to bear young; causatively, to beget; medically, to act as midwife; specifically, to show lineage",
+        "morphology": "HVhp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 1,
+        "surface": "הוֹלִ֣יד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 2,
+        "surface": "אֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3448",
+        "language": "hebrew",
+        "lemma": "יִשַׁי",
+        "transliteration": "Yishay",
+        "pronunciation": "yee-shah'-ee",
+        "partOfSpeech": null,
+        "definition": "Jishai, David's father",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 3,
+        "surface": "יִשָׁ֔י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3448",
+        "language": "hebrew",
+        "lemma": "יִשַׁי",
+        "transliteration": "Yishay",
+        "pronunciation": "yee-shah'-ee",
+        "partOfSpeech": null,
+        "definition": "Jishai, David's father",
+        "morphology": "HC/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 4,
+        "surface": "וְ/יִשַׁ֖י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3205",
+        "language": "hebrew",
+        "lemma": "יָלַד",
+        "transliteration": "yâlad",
+        "pronunciation": "yaw-lad'",
+        "partOfSpeech": null,
+        "definition": "to bear young; causatively, to beget; medically, to act as midwife; specifically, to show lineage",
+        "morphology": "HVhp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 5,
+        "surface": "הוֹלִ֥יד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 6,
+        "surface": "אֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1732",
+        "language": "hebrew",
+        "lemma": "דָּוִד",
+        "transliteration": "Dâvid",
+        "pronunciation": "daw-veed'",
+        "partOfSpeech": null,
+        "definition": "David, the youngest son of Jesse",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ruth",
+        "chapter": 4,
+        "verse": 22,
+        "tokenIndex": 7,
+        "surface": "דָּוִֽד"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And Obed, son of Boaz and father of Jesse.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "obed",
+        "displayWord": "Obed",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And Obed, son of Boaz and father of Jesse.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "term": "begat",
+        "displayWord": "begat",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Became the father of the next person named in this family line.",
+          "source": "Scripture context · Hebrew yalad (H3205)"
+        }
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "term": "jesse",
+        "displayWord": "Jesse",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Jesse, named as the son of Obed.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And Jesse, now named as the father of David.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "term": "jesse",
+        "displayWord": "Jesse",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "term": "begat",
+        "displayWord": "begat",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Became the father of the next person named in this family line.",
+          "source": "Scripture context · Hebrew yalad (H3205)"
+        }
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "term": "david",
+        "displayWord": "David",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": null
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  }
+]

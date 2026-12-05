@@ -1,0 +1,44 @@
+{
+  "repeated": {
+    "fifo": {
+      "accesses": 80,
+      "fetches": 3,
+      "hits": 77,
+      "milliseconds": 0.48
+    },
+    "lru": {
+      "accesses": 80,
+      "fetches": 3,
+      "hits": 77,
+      "milliseconds": 0.31
+    }
+  },
+  "scanWithHotPassage": {
+    "fifo": {
+      "accesses": 200,
+      "fetches": 107,
+      "hits": 93,
+      "milliseconds": 1.29
+    },
+    "lru": {
+      "accesses": 200,
+      "fetches": 101,
+      "hits": 99,
+      "milliseconds": 0.85
+    }
+  },
+  "sequential": {
+    "fifo": {
+      "accesses": 80,
+      "fetches": 80,
+      "hits": 0,
+      "milliseconds": 1.05
+    },
+    "lru": {
+      "accesses": 80,
+      "fetches": 80,
+      "hits": 0,
+      "milliseconds": 0.48
+    }
+  }
+}

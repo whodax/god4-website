@@ -1,0 +1,2239 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "malachi",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The burden of the word of the LORD to Israel by Malachi."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4853",
+        "language": "hebrew",
+        "lemma": "מַשָּׂא",
+        "transliteration": "massâʼ",
+        "pronunciation": "mas-saw'",
+        "partOfSpeech": null,
+        "definition": "a burden; specifically, tribute, or (abstractly) porterage; figuratively, an utterance, chiefly adoom, especially singing; mental, desire",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "מַשָּׂ֥א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1697",
+        "language": "hebrew",
+        "lemma": "דָּבָר",
+        "transliteration": "dâbâr",
+        "pronunciation": "daw-baw'",
+        "partOfSpeech": null,
+        "definition": "a word; by implication, a matter (as spoken of) or thing; adverbially, a cause",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "דְבַר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "יְהוָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H413",
+        "language": "hebrew",
+        "lemma": "אֵל",
+        "transliteration": "ʼêl",
+        "pronunciation": "ale",
+        "partOfSpeech": null,
+        "definition": "near, with or among; often in general, to",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "אֶל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3478",
+        "language": "hebrew",
+        "lemma": "יִשְׂרָאֵל",
+        "transliteration": "Yisrâʼêl",
+        "pronunciation": "yis-raw-ale'",
+        "partOfSpeech": null,
+        "definition": "Jisrael, a symbolical name of Jacob; also (typically) of his posterity",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "יִשְׂרָאֵ֑ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3027",
+        "language": "hebrew",
+        "lemma": "יָד",
+        "transliteration": "yâd",
+        "pronunciation": "yawd",
+        "partOfSpeech": null,
+        "definition": "a hand (the open one (indicating power, means, direction, etc.),",
+        "morphology": "HR/Ncbsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "בְּ/יַ֖ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4401",
+        "language": "hebrew",
+        "lemma": "מַלְאָכִי",
+        "transliteration": "Malʼâkîy",
+        "pronunciation": "mal-aw-kee'",
+        "partOfSpeech": null,
+        "definition": "Malaki, a prophet",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "מַלְאָכִֽי"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic message of judgment Malachi carries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "term": "burden",
+        "displayWord": "burden",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic message of judgment Malachi carries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Identifies the message as the LORD’s own word.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Identifies the message as the LORD’s own word.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "term": "word",
+        "displayWord": "word",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The spoken statement or message associated with the one named in the phrase.",
+          "source": "Scripture context · Hebrew davar (H1697)"
+        }
+      },
+      {
+        "start": 23,
+        "end": 25,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Identifies the message as the LORD’s own word.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 29,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": null
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scope-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV divine name confirmed at the exact Hebrew position"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him.",
+          "source": "Scripture context · Hebrew YHWH (H3068)"
+        }
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Introduces Israel as the people who receive it.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "term": "israel",
+        "displayWord": "Israel",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The people of Israel addressed by the prophet.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 47,
+        "term": "by",
+        "displayWord": "by",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Through the agency of the named messenger.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 48,
+        "end": 55,
+        "term": "malachi",
+        "displayWord": "Malachi",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness)"
+        ],
+        "explanation": null
+      }
+    ],
+    "sourceLedger": "docs/shell-107-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "malachi",
+      "chapter": 2,
+      "verse": 14,
+      "verseText": "Yet ye say, Wherefore? Because the LORD hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet [is] she thy companion, and the wife of thy covenant."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HC/Vqq2mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 0,
+        "surface": "וַ/אֲמַרְתֶּ֖ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 1,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4100",
+        "language": "hebrew",
+        "lemma": "מָה",
+        "transliteration": "mâh",
+        "pronunciation": "maw",
+        "partOfSpeech": null,
+        "definition": "properly, interrogative what? (including how? why? when?); but also exclamation, what! (including how!), or indefinitely what (including whatever, and even relatively, that which); often used with prefixes in various adverbial or conjunctive senses",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 2,
+        "surface": "מָ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 3,
+        "surface": "עַ֡ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 4,
+        "surface": "כִּי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 5,
+        "surface": "יְהוָה֩"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5749",
+        "language": "hebrew",
+        "lemma": "עוּד",
+        "transliteration": "ʻûwd",
+        "pronunciation": "ood",
+        "partOfSpeech": null,
+        "definition": "to duplicate or repeat; by implication, to protest, testify (as by reiteration); intensively, to encompass, restore (as a sort of reduplication)",
+        "morphology": "HVhp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 6,
+        "surface": "הֵעִ֨יד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H996",
+        "language": "hebrew",
+        "lemma": "בֵּין",
+        "transliteration": "bêyn",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "between (repeated before each noun, often with other particles); also as a conjunction, either...or",
+        "morphology": "HR/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 7,
+        "surface": "בֵּינְ/ךָ֜"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H996",
+        "language": "hebrew",
+        "lemma": "בֵּין",
+        "transliteration": "bêyn",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "between (repeated before each noun, often with other particles); also as a conjunction, either...or",
+        "morphology": "HC/R",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 8,
+        "surface": "וּ/בֵ֣ין"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H802",
+        "language": "hebrew",
+        "lemma": "אִשָּׁה",
+        "transliteration": "ʼishshâh",
+        "pronunciation": "ish-shaw'",
+        "partOfSpeech": null,
+        "definition": "a woman",
+        "morphology": "HNcfsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 9,
+        "surface": "אֵ֣שֶׁת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5271",
+        "language": "hebrew",
+        "lemma": "נָעוּר",
+        "transliteration": "nâʻûwr",
+        "pronunciation": "naw-oor'",
+        "partOfSpeech": null,
+        "definition": "(only in plural collectively or emphatic form) youth, the state (juvenility) or the persons (young people)",
+        "morphology": "HNcbpc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 10,
+        "surface": "נְעוּרֶ֗י/ךָ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 11,
+        "surface": "אֲשֶׁ֤ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H859",
+        "language": "hebrew",
+        "lemma": "אַתָּה",
+        "transliteration": "ʼattâh",
+        "pronunciation": "at-taw'",
+        "partOfSpeech": null,
+        "definition": "thou and thee, or (plural) ye and you",
+        "morphology": "HPp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 12,
+        "surface": "אַתָּה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H898",
+        "language": "hebrew",
+        "lemma": "בָּגַד",
+        "transliteration": "bâgad",
+        "pronunciation": "baw-gad'",
+        "partOfSpeech": null,
+        "definition": "to cover (with a garment); figuratively, to act covertly; by implication, to pillage",
+        "morphology": "HVqp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 13,
+        "surface": "בָּגַ֣דְתָּה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "b",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 14,
+        "surface": "בָּ֔/הּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1931",
+        "language": "hebrew",
+        "lemma": "הוּא",
+        "transliteration": "hûwʼ",
+        "pronunciation": "hoo",
+        "partOfSpeech": null,
+        "definition": "he (she or it); only expressed when emphatic or without a verb; also (intensively) self, or (especially with the article) the same; sometimes (as demonstrative) this or that; occasionally (instead of copula) as or are",
+        "morphology": "HC/Pp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 15,
+        "surface": "וְ/הִ֥יא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2278",
+        "language": "hebrew",
+        "lemma": "חֲבֶרֶת",
+        "transliteration": "chăbereth",
+        "pronunciation": "khab-eh'-reth",
+        "partOfSpeech": null,
+        "definition": "a consort",
+        "morphology": "HNcfsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 16,
+        "surface": "חֲבֶרְתְּ/ךָ֖"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H802",
+        "language": "hebrew",
+        "lemma": "אִשָּׁה",
+        "transliteration": "ʼishshâh",
+        "pronunciation": "ish-shaw'",
+        "partOfSpeech": null,
+        "definition": "a woman",
+        "morphology": "HC/Ncfsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 17,
+        "surface": "וְ/אֵ֥שֶׁת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1285",
+        "language": "hebrew",
+        "lemma": "בְּרִית",
+        "transliteration": "bᵉrîyth",
+        "pronunciation": "ber-eeth'",
+        "partOfSpeech": null,
+        "definition": "a compact (because made by passing between pieces of flesh)",
+        "morphology": "HNcfsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 2,
+        "verse": 14,
+        "tokenIndex": 18,
+        "surface": "בְּרִיתֶֽ/ךָ"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "yet",
+        "displayWord": "Yet",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "The people respond to the LORD’s rejection by speaking.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "ye",
+        "displayWord": "ye",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "The people respond to the LORD’s rejection by speaking.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "term": "say",
+        "displayWord": "say",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "The people respond to the LORD’s rejection by speaking.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "term": "wherefore",
+        "displayWord": "Wherefore",
+        "owners": [
+          1,
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified correspondence for the whole phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Asks for the reason the LORD refuses their offering.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "term": "because",
+        "displayWord": "Because",
+        "owners": [
+          3,
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified correspondence for the whole phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Introduces the LORD’s reason.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": null
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scope-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV divine name confirmed at the exact Hebrew position"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "term": "hath",
+        "displayWord": "hath",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has witnessed or given testimony about the relationship.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "term": "been",
+        "displayWord": "been",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has witnessed or given testimony about the relationship.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "term": "witness",
+        "displayWord": "witness",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has witnessed or given testimony about the relationship.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 58,
+        "end": 65,
+        "term": "between",
+        "displayWord": "between",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Between the man being addressed and the woman named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 66,
+        "end": 70,
+        "term": "thee",
+        "displayWord": "thee",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Between the man being addressed and the woman named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 71,
+        "end": 74,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Introduces the other party to the marriage.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 75,
+        "end": 78,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman to whom the man was married when young.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 83,
+        "term": "wife",
+        "displayWord": "wife",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 84,
+        "end": 86,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The woman to whom the man was married when young.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 87,
+        "end": 90,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The time when that man was young.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 91,
+        "end": 96,
+        "term": "youth",
+        "displayWord": "youth",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The time when that man was young.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "term": "against",
+        "displayWord": "against",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Against her, the person wronged.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "term": "whom",
+        "displayWord": "whom",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "Introduces what the man did to his wife.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The husband being confronted.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "term": "hast",
+        "displayWord": "hast",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You acted faithlessly or broke the trust of the marriage.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "term": "dealt",
+        "displayWord": "dealt",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You acted faithlessly or broke the trust of the marriage.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 127,
+        "end": 140,
+        "term": "treacherously",
+        "displayWord": "treacherously",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You acted faithlessly or broke the trust of the marriage.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 142,
+        "end": 145,
+        "term": "yet",
+        "displayWord": "yet",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Contrasts the man’s conduct with the wife’s true relation to him.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 151,
+        "end": 154,
+        "term": "she",
+        "displayWord": "she",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Contrasts the man’s conduct with the wife’s true relation to him.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 155,
+        "end": 158,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The wife as a partner and companion.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 159,
+        "end": 168,
+        "term": "companion",
+        "displayWord": "companion",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 170,
+        "end": 173,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the woman bound to him by the agreement named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 174,
+        "end": 177,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the woman bound to him by the agreement named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 178,
+        "end": 182,
+        "term": "wife",
+        "displayWord": "wife",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 183,
+        "end": 185,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the woman bound to him by the agreement named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 186,
+        "end": 189,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The marriage agreement to which he is a party.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "term": "covenant",
+        "displayWord": "covenant",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": null
+      }
+    ],
+    "sourceLedger": "docs/shell-107-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "malachi",
+      "chapter": 4,
+      "verse": 6,
+      "verseText": "And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7725",
+        "language": "hebrew",
+        "lemma": "שׁוּב",
+        "transliteration": "shûwb",
+        "pronunciation": "shoob",
+        "partOfSpeech": null,
+        "definition": "to turn back (hence, away) transitively or intransitively, literally or figuratively (not necessarily with the idea of return to the starting point); generally to retreat; often adverbial, again",
+        "morphology": "HC/Vhq3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 0,
+        "surface": "וְ/הֵשִׁ֤יב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3820",
+        "language": "hebrew",
+        "lemma": "לֵב",
+        "transliteration": "lêb",
+        "pronunciation": "labe",
+        "partOfSpeech": null,
+        "definition": "the heart; also used (figuratively) very widely for the feelings, the will and even the intellect; likewise for the centre of anything",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 1,
+        "surface": "לֵב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1",
+        "language": "hebrew",
+        "lemma": "אָב",
+        "transliteration": "ʼâb",
+        "pronunciation": "awb",
+        "partOfSpeech": null,
+        "definition": "father, in a literal and immediate, or figurative and remote application",
+        "morphology": "HNcmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 2,
+        "surface": "אָבוֹת֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 3,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1121",
+        "language": "hebrew",
+        "lemma": "בֵּן",
+        "transliteration": "bên",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+        "morphology": "HNcmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 4,
+        "surface": "בָּנִ֔ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3820",
+        "language": "hebrew",
+        "lemma": "לֵב",
+        "transliteration": "lêb",
+        "pronunciation": "labe",
+        "partOfSpeech": null,
+        "definition": "the heart; also used (figuratively) very widely for the feelings, the will and even the intellect; likewise for the centre of anything",
+        "morphology": "HC/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 5,
+        "surface": "וְ/לֵ֥ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1121",
+        "language": "hebrew",
+        "lemma": "בֵּן",
+        "transliteration": "bên",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+        "morphology": "HNcmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 6,
+        "surface": "בָּנִ֖ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 7,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1",
+        "language": "hebrew",
+        "lemma": "אָב",
+        "transliteration": "ʼâb",
+        "pronunciation": "awb",
+        "partOfSpeech": null,
+        "definition": "father, in a literal and immediate, or figurative and remote application",
+        "morphology": "HNcmpc/Sp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 8,
+        "surface": "אֲבוֹתָ֑/ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6435",
+        "language": "hebrew",
+        "lemma": "פֵּן",
+        "transliteration": "pên",
+        "pronunciation": "pane",
+        "partOfSpeech": null,
+        "definition": "properly, removal; used only (in the construction) adverb as conjunction, lest",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 9,
+        "surface": "פֶּן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H935",
+        "language": "hebrew",
+        "lemma": "בּוֹא",
+        "transliteration": "bôwʼ",
+        "pronunciation": "bo",
+        "partOfSpeech": null,
+        "definition": "to go or come (in a wide variety of applications)",
+        "morphology": "HVqi1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 10,
+        "surface": "אָב֕וֹא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5221",
+        "language": "hebrew",
+        "lemma": "נָכָה",
+        "transliteration": "nâkâh",
+        "pronunciation": "naw-kaw'",
+        "partOfSpeech": null,
+        "definition": "to strike (lightly or severely, literally or figuratively)",
+        "morphology": "HC/Vhq1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 11,
+        "surface": "וְ/הִכֵּיתִ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 12,
+        "surface": "אֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H776",
+        "language": "hebrew",
+        "lemma": "אֶרֶץ",
+        "transliteration": "ʼerets",
+        "pronunciation": "eh'-rets",
+        "partOfSpeech": null,
+        "definition": "the earth (at large, or partitively a land)",
+        "morphology": "HTd/Ncbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 13,
+        "surface": "הָ/אָ֖רֶץ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2764",
+        "language": "hebrew",
+        "lemma": "חֵרֶם",
+        "transliteration": "chêrem",
+        "pronunciation": "khay'-rem",
+        "partOfSpeech": null,
+        "definition": "physical (as shutting in) a net (either literally or figuratively); usually a doomed object; abstractly extermination",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "malachi",
+        "chapter": 4,
+        "verse": 6,
+        "tokenIndex": 14,
+        "surface": "חֵֽרֶם"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And the prophet will bring about a change of disposition.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And the prophet will bring about a change of disposition.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 7,
+        "end": 12,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And the prophet will bring about a change of disposition.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "term": "turn",
+        "displayWord": "turn",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And the prophet will bring about a change of disposition.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feelings and attitudes belonging to those named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "term": "heart",
+        "displayWord": "heart",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feelings and attitudes belonging to those named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feelings and attitudes belonging to those named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The parents or older generation.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "term": "fathers",
+        "displayWord": "fathers",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The parents or older generation.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Toward the other generation named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 46,
+        "end": 49,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The children or younger generation.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 58,
+        "term": "children",
+        "displayWord": "children",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The children or younger generation.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 60,
+        "end": 63,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the feelings and attitudes of the other group.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 64,
+        "end": 67,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the feelings and attitudes of the other group.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "term": "heart",
+        "displayWord": "heart",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the feelings and attitudes of the other group.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 74,
+        "end": 76,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the feelings and attitudes of the other group.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The children whose attitudes toward their parents will change.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "term": "children",
+        "displayWord": "children",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The children whose attitudes toward their parents will change.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 90,
+        "end": 92,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the direction of renewed relationship with their parents.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "term": "their",
+        "displayWord": "their",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The parents of those children.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 99,
+        "end": 106,
+        "term": "fathers",
+        "displayWord": "fathers",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The parents of those children.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 108,
+        "end": 112,
+        "term": "lest",
+        "displayWord": "lest",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Introduces the threatened consequence the reconciliation may avert.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 113,
+        "end": 114,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD would otherwise come to carry out judgment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 115,
+        "end": 119,
+        "term": "come",
+        "displayWord": "come",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD would otherwise come to carry out judgment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 120,
+        "end": 123,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And the LORD would strike or bring harm upon the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 124,
+        "end": 129,
+        "term": "smite",
+        "displayWord": "smite",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And the LORD would strike or bring harm upon the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 130,
+        "end": 133,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The land and the people within it.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 134,
+        "end": 139,
+        "term": "earth",
+        "displayWord": "earth",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The land and the people within it.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 140,
+        "end": 144,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "With a sentence of destruction, the threatened curse on the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 145,
+        "end": 146,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "With a sentence of destruction, the threatened curse on the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 147,
+        "end": 152,
+        "term": "curse",
+        "displayWord": "curse",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "With a sentence of destruction, the threatened curse on the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-107-kjv-book-sources.json"
+  }
+]

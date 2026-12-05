@@ -1,0 +1,2188 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "micah",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ahaz, [and] Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1697",
+        "language": "hebrew",
+        "lemma": "דָּבָר",
+        "transliteration": "dâbâr",
+        "pronunciation": "daw-baw'",
+        "partOfSpeech": null,
+        "definition": "a word; by implication, a matter (as spoken of) or thing; adverbially, a cause",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "דְּבַר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "יְהוָ֣ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "אֲשֶׁ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HVqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "הָיָ֗ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H413",
+        "language": "hebrew",
+        "lemma": "אֵל",
+        "transliteration": "ʼêl",
+        "pronunciation": "ale",
+        "partOfSpeech": null,
+        "definition": "near, with or among; often in general, to",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "אֶל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4318",
+        "language": "hebrew",
+        "lemma": "מִיכָה",
+        "transliteration": "Mîykâh",
+        "pronunciation": "mee-kaw'",
+        "partOfSpeech": null,
+        "definition": "Micah, the name of seven Israelites",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "מִיכָה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4183",
+        "language": "hebrew",
+        "lemma": "מוֹרַשְׁתִּי",
+        "transliteration": "Môwrashtîy",
+        "pronunciation": "mo-rash-tee'",
+        "partOfSpeech": null,
+        "definition": "a Morashtite or inhabitant of Moresheth-Gath",
+        "morphology": "HTd/Ngmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "הַ/מֹּ֣רַשְׁתִּ֔י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3117",
+        "language": "hebrew",
+        "lemma": "יוֹם",
+        "transliteration": "yôwm",
+        "pronunciation": "yome",
+        "partOfSpeech": null,
+        "definition": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
+        "morphology": "HR/Ncmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 7,
+        "surface": "בִּ/ימֵ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3147",
+        "language": "hebrew",
+        "lemma": "יוֹתָם",
+        "transliteration": "Yôwthâm",
+        "pronunciation": "yo-thawm'",
+        "partOfSpeech": null,
+        "definition": "Jotham, the name of three Israelites",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 8,
+        "surface": "יוֹתָ֛ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H271",
+        "language": "hebrew",
+        "lemma": "אָחָז",
+        "transliteration": "ʼÂchâz",
+        "pronunciation": "aw-khawz'",
+        "partOfSpeech": null,
+        "definition": "Achaz, the name of a Jewish king and of an Israelite",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 9,
+        "surface": "אָחָ֥ז"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2396",
+        "language": "hebrew",
+        "lemma": "חִזְקִיָּה",
+        "transliteration": "Chizqîyâh",
+        "pronunciation": "khiz-kee-yaw'",
+        "partOfSpeech": null,
+        "definition": "Chizkijah, a king of Judah, also the name of two other Israelites",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 10,
+        "surface": "יְחִזְקִיָּ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4428",
+        "language": "hebrew",
+        "lemma": "מֶלֶךְ",
+        "transliteration": "melek",
+        "pronunciation": "meh'-lek",
+        "partOfSpeech": null,
+        "definition": "a king",
+        "morphology": "HNcmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 11,
+        "surface": "מַלְכֵ֣י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3063",
+        "language": "hebrew",
+        "lemma": "יְהוּדָה",
+        "transliteration": "Yᵉhûwdâh",
+        "pronunciation": "yeh-hoo-daw'",
+        "partOfSpeech": null,
+        "definition": "Jehudah (or Judah), the name of five Israelites; also of the tribe descended from the first, and of its territory",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 12,
+        "surface": "יְהוּדָ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 13,
+        "surface": "אֲשֶׁר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2372",
+        "language": "hebrew",
+        "lemma": "חָזָה",
+        "transliteration": "châzâh",
+        "pronunciation": "khaw-zaw'",
+        "partOfSpeech": null,
+        "definition": "to gaze at; mentally to perceive, contemplate (with pleasure); specifically, to have avision of",
+        "morphology": "HVqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 14,
+        "surface": "חָזָ֥ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 15,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8111",
+        "language": "hebrew",
+        "lemma": "שֹׁמְרוֹן",
+        "transliteration": "Shômᵉrôwn",
+        "pronunciation": "sho-mer-one'",
+        "partOfSpeech": null,
+        "definition": "Shomeron, a place in Palestine",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 16,
+        "surface": "שֹׁמְר֖וֹן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3389",
+        "language": "hebrew",
+        "lemma": "יְרוּשָׁלַ͏ִם",
+        "transliteration": "Yᵉrûwshâlaim",
+        "pronunciation": "yer-oo-shaw-lah'-im",
+        "partOfSpeech": null,
+        "definition": "Jerushalaim or Jerushalem, the capital city of Palestine",
+        "morphology": "HC/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 17,
+        "surface": "וִ/ירֽוּשָׁלִָֽם"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The divine message that Micah received.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "word",
+        "displayWord": "word",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The message spoken by YHWH. The passage describes its delivery or calls people to hear it.",
+          "source": "Scripture context · Hebrew dabar (H1697)"
+        }
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The divine message that Micah received.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": null
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scope-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV divine name confirmed at the exact Hebrew position"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him.",
+          "source": "Scripture context · Hebrew YHWH (H3068)"
+        }
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun or clause marker",
+          "definition": "Introduces what happened to the Lord’s message.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "term": "came",
+        "displayWord": "came",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Reached or was communicated to the prophet.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To the person who received the message.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "term": "micah",
+        "displayWord": "Micah",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and matching unfoldingWord and Berean native positions"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-residual/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and STEP Bible native position and gloss"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The name for someone from Moresheth, Micah’s home.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "term": "morasthite",
+        "displayWord": "Morasthite",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-residual/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and STEP Bible native position and gloss"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The name for someone from Moresheth, Micah’s home.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 55,
+        "end": 57,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "“in the days” locates the action during the named time or period.",
+          "source": "Scripture context · Hebrew positioned expression (H3117)"
+        }
+      },
+      {
+        "start": 58,
+        "end": 61,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "During the period when the named kings ruled.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "term": "days",
+        "displayWord": "days",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "During the period when the named kings ruled.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 67,
+        "end": 69,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Of Jotham, one of the kings of Judah.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 70,
+        "end": 76,
+        "term": "jotham",
+        "displayWord": "Jotham",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Of Jotham, one of the kings of Judah.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 78,
+        "end": 82,
+        "term": "ahaz",
+        "displayWord": "Ahaz",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-advancement/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 90,
+        "end": 98,
+        "term": "hezekiah",
+        "displayWord": "Hezekiah",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Hezekiah, the king of Judah who followed Ahaz.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "term": "kings",
+        "displayWord": "kings",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A series or group of royal rulers identified by the people or territory they govern.",
+          "source": "Scripture context · Hebrew melek (H4428)"
+        }
+      },
+      {
+        "start": 106,
+        "end": 108,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The rulers over the southern kingdom named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 109,
+        "end": 114,
+        "term": "judah",
+        "displayWord": "Judah",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Judah, the southern kingdom ruled by these three men.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 116,
+        "end": 121,
+        "term": "which",
+        "displayWord": "which",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun or clause marker",
+          "definition": "Refers to the prophetic message in the form of a vision.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 122,
+        "end": 124,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and matching unfoldingWord and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Micah received or perceived the message in a vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 125,
+        "end": 128,
+        "term": "saw",
+        "displayWord": "saw",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and matching unfoldingWord and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Micah received or perceived the message in a vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 129,
+        "end": 139,
+        "term": "concerning",
+        "displayWord": "concerning",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "About the two cities named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 140,
+        "end": 147,
+        "term": "samaria",
+        "displayWord": "Samaria",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and matching unfoldingWord and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Samaria, the capital of the northern kingdom of Israel.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 148,
+        "end": 151,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And Jerusalem, the capital of the kingdom of Judah.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "term": "jerusalem",
+        "displayWord": "Jerusalem",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And Jerusalem, the capital of the kingdom of Judah.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "micah",
+      "chapter": 4,
+      "verse": 12,
+      "verseText": "But they know not the thoughts of the LORD, neither understand they his counsel: for he shall gather them as the sheaves into the floor."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1992",
+        "language": "hebrew",
+        "lemma": "הֵם",
+        "transliteration": "hêm",
+        "pronunciation": "haym",
+        "partOfSpeech": null,
+        "definition": "they (only used when emphatic)",
+        "morphology": "HC/Pp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 0,
+        "surface": "וְ/הֵ֗מָּה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3808",
+        "language": "hebrew",
+        "lemma": "לֹא",
+        "transliteration": "lôʼ",
+        "pronunciation": "lo",
+        "partOfSpeech": null,
+        "definition": "not (the simple or abs. negation); by implication, no; often used with other particles",
+        "morphology": "HTn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 1,
+        "surface": "לֹ֤א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3045",
+        "language": "hebrew",
+        "lemma": "יָדַע",
+        "transliteration": "yâdaʻ",
+        "pronunciation": "yaw-dah'",
+        "partOfSpeech": null,
+        "definition": "to know (properly, to ascertain by seeing); used in a great variety of senses, figuratively, literally, euphemistically and inferentially (including observation, care, recognition; and causatively, instruction, designation, punishment, etc.)",
+        "morphology": "HVqp3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 2,
+        "surface": "יָֽדְעוּ֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4284",
+        "language": "hebrew",
+        "lemma": "מַחֲשָׁבָה",
+        "transliteration": "machăshâbâh",
+        "pronunciation": "makh-ash-aw-baw'",
+        "partOfSpeech": null,
+        "definition": "a contrivance, i.e. (concretely) a texture, machine, or (abstractly) intention, plan (whether bad, a plot; or good, advice)",
+        "morphology": "HNcfpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 3,
+        "surface": "מַחְשְׁב֣וֹת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 4,
+        "surface": "יְהוָ֔ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3808",
+        "language": "hebrew",
+        "lemma": "לֹא",
+        "transliteration": "lôʼ",
+        "pronunciation": "lo",
+        "partOfSpeech": null,
+        "definition": "not (the simple or abs. negation); by implication, no; often used with other particles",
+        "morphology": "HC/Tn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 5,
+        "surface": "וְ/לֹ֥א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H995",
+        "language": "hebrew",
+        "lemma": "בִּין",
+        "transliteration": "bîyn",
+        "pronunciation": "bene",
+        "partOfSpeech": null,
+        "definition": "to separate mentally (or distinguish), i.e.(generally) understand",
+        "morphology": "HVhp3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 6,
+        "surface": "הֵבִ֖ינוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6098",
+        "language": "hebrew",
+        "lemma": "עֵצָה",
+        "transliteration": "ʻêtsâh",
+        "pronunciation": "ay-tsaw'",
+        "partOfSpeech": null,
+        "definition": "advice; by implication, plan; also prudence",
+        "morphology": "HNcfsc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 7,
+        "surface": "עֲצָת֑/וֹ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 8,
+        "surface": "כִּ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6908",
+        "language": "hebrew",
+        "lemma": "קָבַץ",
+        "transliteration": "qâbats",
+        "pronunciation": "kaw-bats'",
+        "partOfSpeech": null,
+        "definition": "to grasp, i.e. collect",
+        "morphology": "HVpp3ms/Sp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 9,
+        "surface": "קִבְּצָ֖/ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5995",
+        "language": "hebrew",
+        "lemma": "עָמִיר",
+        "transliteration": "ʻâmîyr",
+        "pronunciation": "aw-meer'",
+        "partOfSpeech": null,
+        "definition": "a bunch of grain",
+        "morphology": "HRd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 10,
+        "surface": "כֶּ/עָמִ֥יר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1637",
+        "language": "hebrew",
+        "lemma": "גֹּרֶן",
+        "transliteration": "gôren",
+        "pronunciation": "go'-ren",
+        "partOfSpeech": null,
+        "definition": "a threshing-floor (as made even); by analogy, any open area",
+        "morphology": "HNcbsa/Sd",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 4,
+        "verse": 12,
+        "tokenIndex": 11,
+        "surface": "גֹּֽרְנָ/ה"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "but",
+        "displayWord": "But",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Turns from the enemies’ plans to what they fail to grasp.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "they",
+        "displayWord": "they",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The nations understand, which the next negative denies.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 9,
+        "end": 13,
+        "term": "know",
+        "displayWord": "know",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "term": "not",
+        "displayWord": "not",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Denies that the nations know what the Lord intends.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The plans or intentions of the Lord.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "term": "thoughts",
+        "displayWord": "thoughts",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The plans or intentions of the Lord.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The plans or intentions of the Lord.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 37,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": null
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scope-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV divine name confirmed at the exact Hebrew position"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 44,
+        "end": 51,
+        "term": "neither",
+        "displayWord": "neither",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Adds another denial about the nations’ understanding.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "term": "understand",
+        "displayWord": "understand",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "term": "they",
+        "displayWord": "they",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The nations grasp the meaning, which the negative denies.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 68,
+        "end": 71,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The Lord’s purpose or decision about what will happen.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 79,
+        "term": "counsel",
+        "displayWord": "counsel",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 81,
+        "end": 84,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Explains the purpose that the nations fail to grasp.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 85,
+        "end": 87,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "He will collect the hostile nations together.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "He will collect the hostile nations together.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 94,
+        "end": 100,
+        "term": "gather",
+        "displayWord": "gather",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "He will collect the hostile nations together.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "term": "them",
+        "displayWord": "them",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "He will collect the hostile nations together.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 108,
+        "term": "as",
+        "displayWord": "as",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the way harvested bundles of grain are brought together.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 109,
+        "end": 112,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the way harvested bundles of grain are brought together.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 113,
+        "end": 120,
+        "term": "sheaves",
+        "displayWord": "sheaves",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In the way harvested bundles of grain are brought together.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "term": "into",
+        "displayWord": "into",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Into the place where harvested grain is threshed.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 126,
+        "end": 129,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Into the place where harvested grain is threshed.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 130,
+        "end": 135,
+        "term": "floor",
+        "displayWord": "floor",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Into the place where harvested grain is threshed.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "micah",
+      "chapter": 7,
+      "verse": 20,
+      "verseText": "Thou wilt perform the truth to Jacob, [and] the mercy to Abraham, which thou hast sworn unto our fathers from the days of old."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5414",
+        "language": "hebrew",
+        "lemma": "נָתַן",
+        "transliteration": "nâthan",
+        "pronunciation": "naw-than'",
+        "partOfSpeech": null,
+        "definition": "to give, used with greatest latitude of application (put, make, etc.)",
+        "morphology": "HVqi2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 0,
+        "surface": "תִּתֵּ֤ן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H571",
+        "language": "hebrew",
+        "lemma": "אֶמֶת",
+        "transliteration": "ʼemeth",
+        "pronunciation": "eh'-meth",
+        "partOfSpeech": null,
+        "definition": "stability; (figuratively) certainty, truth, trustworthiness",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 1,
+        "surface": "אֱמֶת֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3290",
+        "language": "hebrew",
+        "lemma": "יַעֲקֹב",
+        "transliteration": "Yaʻăqôb",
+        "pronunciation": "yah-ak-obe'",
+        "partOfSpeech": null,
+        "definition": "Jaakob, the Israelitish patriarch",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 2,
+        "surface": "לְ/יַֽעֲקֹ֔ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2617",
+        "language": "hebrew",
+        "lemma": "חֵסֵד",
+        "transliteration": "chêçêd",
+        "pronunciation": "kheh'-sed",
+        "partOfSpeech": null,
+        "definition": "kindness; by implication (towards God) piety; rarely (by opposition) reproof, or (subject.) beauty",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 3,
+        "surface": "חֶ֖סֶד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H85",
+        "language": "hebrew",
+        "lemma": "אַבְרָהָם",
+        "transliteration": "ʼAbrâhâm",
+        "pronunciation": "ab-raw-hawm'",
+        "partOfSpeech": null,
+        "definition": "Abraham, the later name of Abram",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 4,
+        "surface": "לְ/אַבְרָהָ֑ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 5,
+        "surface": "אֲשֶׁר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7650",
+        "language": "hebrew",
+        "lemma": "שָׁבַע",
+        "transliteration": "shâbaʻ",
+        "pronunciation": "shaw-bah'",
+        "partOfSpeech": null,
+        "definition": "to seven oneself, i.e. swear (as if by repeating a declaration seven times)",
+        "morphology": "HVNp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 6,
+        "surface": "נִשְׁבַּ֥עְתָּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1",
+        "language": "hebrew",
+        "lemma": "אָב",
+        "transliteration": "ʼâb",
+        "pronunciation": "awb",
+        "partOfSpeech": null,
+        "definition": "father, in a literal and immediate, or figurative and remote application",
+        "morphology": "HR/Ncmpc/Sp1cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 7,
+        "surface": "לַ/אֲבֹתֵ֖י/נוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3117",
+        "language": "hebrew",
+        "lemma": "יוֹם",
+        "transliteration": "yôwm",
+        "pronunciation": "yome",
+        "partOfSpeech": null,
+        "definition": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
+        "morphology": "HR/Ncmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 8,
+        "surface": "מִ֥/ימֵי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6924",
+        "language": "hebrew",
+        "lemma": "קֶדֶם",
+        "transliteration": "qedem",
+        "pronunciation": "keh'-dem",
+        "partOfSpeech": null,
+        "definition": "the front, of place (absolutely, the fore part, relatively the East) or time (antiquity); often used adverbially (before, anciently, eastward)",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "micah",
+        "chapter": 7,
+        "verse": 20,
+        "tokenIndex": 9,
+        "surface": "קֶֽדֶם"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "thou",
+        "displayWord": "Thou",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You will give or show what the promise names.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "term": "wilt",
+        "displayWord": "wilt",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You will give or show what the promise names.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 10,
+        "end": 17,
+        "term": "perform",
+        "displayWord": "perform",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You will give or show what the promise names.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Faithfulness in keeping what God promised.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "term": "truth",
+        "displayWord": "truth",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To Jacob, representing his descendants in the promise.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "term": "jacob",
+        "displayWord": "Jacob",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 44,
+        "end": 47,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Faithful kindness grounded in God’s promise.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "term": "mercy",
+        "displayWord": "mercy",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Verified Hebrew grammatical expression with Berean scope, Verified Hebrew grammatical expression with unfoldingWord scope, KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Faithful kindness grounded in God’s promise.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 54,
+        "end": 56,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To Abraham, the ancestor to whom God made the promise.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 57,
+        "end": 64,
+        "term": "abraham",
+        "displayWord": "Abraham",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 66,
+        "end": 71,
+        "term": "which",
+        "displayWord": "which",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun or clause marker",
+          "definition": "Refers to the faithful kindness promised in earlier times.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You bound yourself by an oath, speaking directly to God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "term": "hast",
+        "displayWord": "hast",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You bound yourself by an oath, speaking directly to God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "term": "sworn",
+        "displayWord": "sworn",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You bound yourself by an oath, speaking directly to God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "term": "unto",
+        "displayWord": "unto",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Verified Hebrew grammatical expression with Berean scope, Verified Hebrew grammatical expression with unfoldingWord scope, KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To our ancestors, the people who received God’s promise.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 96,
+        "term": "our",
+        "displayWord": "our",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To our ancestors, the people who received God’s promise.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "term": "fathers",
+        "displayWord": "fathers",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "To our ancestors, the people who received God’s promise.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "term": "from",
+        "displayWord": "from",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "“from the days” identifies the time from which the action, period, or account begins.",
+          "source": "Scripture context · Hebrew positioned expression (H3117)"
+        }
+      },
+      {
+        "start": 110,
+        "end": 113,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the period identified by the next phrase.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "term": "days",
+        "displayWord": "days",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "From the period identified by the next phrase.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 119,
+        "end": 121,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "In the ancient past, when the promise was first given.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 122,
+        "end": 125,
+        "term": "old",
+        "displayWord": "old",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "In the ancient past, when the promise was first given.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  }
+]

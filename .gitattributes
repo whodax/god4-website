@@ -19,3 +19,4 @@ data/word-study/alignment/kjv-morphology/**/*.json -text
 data/word-study/alignment/kjv-phrases/**/*.json -text
 data/word-study/alignment/kjv-residual/**/*.json -text
 data/word-study/alignment/kjv-scopes/**/*.json -text
+data/word-study/alignment/kjv-scope-expansion/**/*.json -text

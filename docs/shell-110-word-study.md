@@ -62,7 +62,7 @@ Cloudflare Pages published runtime commit `209b4290e245d20ea1980323079078c56339b
 
 ## Targeted Android acceptance
 
-Shell 109 physical acceptance remains pending. The following Shell 110 checks are pending owner confirmation after the development preview is verified.
+Both Shell 110 checks below passed, as confirmed by the owner in the Shell 111 instruction on December 4, 2026, for runtime `209b4290e245d20ea1980323079078c56339bc14` and preview `https://1a409434.god4-us.pages.dev`. These are physical usability acceptance results, not independent linguistic approval. Shell 109 physical acceptance remains separately pending; no Shell 109 confirmation has been supplied.
 
 1. **Touchscreen, KJV Daniel 2:4.** Tap “Syriack” and confirm it explains the name for Aramaic and highlights the last Hebrew token of the introduction. Close Word Study and tap the second “king,” in “O king.” Confirm the first Aramaic token is gold. Tap that token to highlight only “O king,” then close and confirm focus returns to the second “king.”
 2. **TalkBack, KJV Daniel 5:8.** Activate “interpretation.” Confirm the explanation refers to the meaning of the inscription and TalkBack identifies Aramaic token 10 as an alternate reading from the Westminster Leningrad Codex. Activate that token to highlight “the interpretation thereof,” then close and confirm focus returns to “interpretation.”

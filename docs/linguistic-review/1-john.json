@@ -1,0 +1,593 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "1-john",
+      "chapter": 2,
+      "verse": 23,
+      "verseText": "Whosoever denieth the Son, the same hath not the Father: [[but] he that acknowledgeth the Son hath the Father also]."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3956",
+        "language": "greek",
+        "lemma": "πᾶς",
+        "transliteration": "pâs",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "all, any, every, the whole",
+        "morphology": "A-NSM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 0,
+        "surface": "πας"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-NSM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 1,
+        "surface": "ο"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G720",
+        "language": "greek",
+        "lemma": "ἀρνέομαι",
+        "transliteration": "arnéomai",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to contradict, i.e. disavow, reject, abnegate",
+        "morphology": "V-PNP-NSM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 2,
+        "surface": "αρνουμενος"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 3,
+        "surface": "τον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5207",
+        "language": "greek",
+        "lemma": "υἱός",
+        "transliteration": "huiós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "a \"son\" (sometimes of animals), used very widely of immediate, remote or figuratively, kinship",
+        "morphology": "N-ASM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 4,
+        "surface": "υιον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3761",
+        "language": "greek",
+        "lemma": "οὐδέ",
+        "transliteration": "oudé",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "not however, i.e. neither, nor, not even",
+        "morphology": "CONJ-N",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 5,
+        "surface": "ουδε"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 6,
+        "surface": "τον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3962",
+        "language": "greek",
+        "lemma": "πατήρ",
+        "transliteration": "patḗr",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "a \"father\" (literally or figuratively, near or more remote)",
+        "morphology": "N-ASM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 7,
+        "surface": "πατερα"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2192",
+        "language": "greek",
+        "lemma": "ἔχω",
+        "transliteration": "échō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to hold (used in very various applications, literally or figuratively, direct or remote; such as possession; ability, contiuity, relation, or condition)",
+        "morphology": "V-PAI-3S",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 8,
+        "surface": "εχει"
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 9,
+        "surface": "ὁ",
+        "strongsNumber": "G3588",
+        "morphology": "T-NSM",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 10,
+        "surface": "ὁμολογῶν",
+        "strongsNumber": "G3670",
+        "morphology": "V-PAP-NSM",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 11,
+        "surface": "τὸν",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 12,
+        "surface": "υἱὸν",
+        "strongsNumber": "G5207",
+        "morphology": "N-ASM",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 13,
+        "surface": "καὶ",
+        "strongsNumber": "G2532",
+        "morphology": "CONJ",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 14,
+        "surface": "τὸν",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 15,
+        "surface": "πατέρα",
+        "strongsNumber": "G3962",
+        "morphology": "N-ASM",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      },
+      {
+        "status": "authoritative",
+        "bookId": "1-john",
+        "chapter": 2,
+        "verse": 23,
+        "tokenIndex": 16,
+        "surface": "ἔχει",
+        "strongsNumber": "G2192",
+        "morphology": "V-PAI-3S",
+        "language": "greek",
+        "source": "Scrivener 1894 Textus Receptus, parsed transcription",
+        "sameVerseAlternate": true
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 9,
+        "term": "whosoever",
+        "displayWord": "Whosoever",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 10,
+        "end": 17,
+        "term": "denieth",
+        "displayWord": "denieth",
+        "owners": [
+          1,
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3,
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "term": "son",
+        "displayWord": "Son",
+        "owners": [
+          3,
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "term": "same",
+        "displayWord": "same",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "term": "hath",
+        "displayWord": "hath",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "term": "not",
+        "displayWord": "not",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6,
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "term": "father",
+        "displayWord": "Father",
+        "owners": [
+          6,
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 64,
+        "end": 66,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 72,
+        "end": 85,
+        "term": "acknowledgeth",
+        "displayWord": "acknowledgeth",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Openly acknowledges the Son, the response contrasted with denying him earlier in this verse.",
+          "source": "Scripture context · Greek homologeo (G3670)"
+        }
+      },
+      {
+        "start": 86,
+        "end": 89,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          11,
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 90,
+        "end": 93,
+        "term": "son",
+        "displayWord": "Son",
+        "owners": [
+          11,
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "term": "hath",
+        "displayWord": "hath",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 99,
+        "end": 102,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          14,
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 103,
+        "end": 109,
+        "term": "father",
+        "displayWord": "Father",
+        "owners": [
+          14,
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 110,
+        "end": 114,
+        "term": "also",
+        "displayWord": "also",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scrivener/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Scrivener 1894 Textus Receptus / same verse alternate clause"
+        ],
+        "explanation": null
+      }
+    ],
+    "sourceLedger": "docs/shell-99-kjv-adjudication.md"
+  }
+]

@@ -1,5 +1,7 @@
 
 node_modules/
+dist/
+.shell-111/
 test-results/
 playwright-report/
 .DS_Store

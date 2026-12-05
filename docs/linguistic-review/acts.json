@@ -1,0 +1,885 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "acts",
+      "chapter": 8,
+      "verse": 37,
+      "verseText": "And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3004",
+        "language": "greek",
+        "lemma": "λέγω",
+        "transliteration": "légō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "properly, to \"lay\" forth, i.e. (figuratively) relate (in words (usually of systematic or set discourse; whereas and generally refer to an individual expression or speech respectively; while is properly to break silence merely, and means an extended or random harangue)); by implication, to mean",
+        "morphology": "V-2AAI-3S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 0,
+        "surface": "ειπεν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1161",
+        "language": "greek",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "but, and, etc.",
+        "morphology": "CONJ",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 1,
+        "surface": "δε"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-NSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 2,
+        "surface": "ο"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5376",
+        "language": "greek",
+        "lemma": "Φίλιππος",
+        "transliteration": "Phílippos",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "fond of horses; Philippus, the name of four Israelites",
+        "morphology": "N-NSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 3,
+        "surface": "φιλιππος"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1487",
+        "language": "greek",
+        "lemma": "εἰ",
+        "transliteration": "ei",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "if, whether, that, etc.",
+        "morphology": "COND",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 4,
+        "surface": "ει"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G4100",
+        "language": "greek",
+        "lemma": "πιστεύω",
+        "transliteration": "pisteúō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to have faith (in, upon, or with respect to, a person or thing), i.e. credit; by implication, to entrust (especially one's spiritual well-being to Christ)",
+        "morphology": "V-PAI-2S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 5,
+        "surface": "πιστευεις"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1537",
+        "language": "greek",
+        "lemma": "ἐκ",
+        "transliteration": "ek",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "literal or figurative; direct or remote)",
+        "morphology": "PREP",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 6,
+        "surface": "εξ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3650",
+        "language": "greek",
+        "lemma": "ὅλος",
+        "transliteration": "hólos",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "\"whole\" or \"all\", i.e. complete (in extent, amount, time or degree), especially (neuter) as noun or adverb",
+        "morphology": "A-GSF",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 7,
+        "surface": "ολης"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-GSF",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 8,
+        "surface": "της"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2588",
+        "language": "greek",
+        "lemma": "καρδία",
+        "transliteration": "kardía",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the heart, i.e. (figuratively) the thoughts or feelings (mind); also (by analogy) the middle",
+        "morphology": "N-GSF",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 9,
+        "surface": "καρδιας"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1832",
+        "language": "greek",
+        "lemma": "ἔξεστι",
+        "transliteration": "éxesti",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "so also neuter present participle of the same (with or without some form of expressed); impersonally, it is right (through the figurative idea of being out in public)",
+        "morphology": "V-PAI-3S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 10,
+        "surface": "εξεστιν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G611",
+        "language": "greek",
+        "lemma": "ἀποκρίνομαι",
+        "transliteration": "apokrínomai",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to conclude for oneself, i.e. (by implication) to respond; by Hebraism (compare ) to begin to speak (where an address is expected)",
+        "morphology": "V-AOP-NSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 11,
+        "surface": "αποκριθεις"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1161",
+        "language": "greek",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "but, and, etc.",
+        "morphology": "CONJ",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 12,
+        "surface": "δε"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3004",
+        "language": "greek",
+        "lemma": "λέγω",
+        "transliteration": "légō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "properly, to \"lay\" forth, i.e. (figuratively) relate (in words (usually of systematic or set discourse; whereas and generally refer to an individual expression or speech respectively; while is properly to break silence merely, and means an extended or random harangue)); by implication, to mean",
+        "morphology": "V-2AAI-3S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 13,
+        "surface": "ειπεν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G4100",
+        "language": "greek",
+        "lemma": "πιστεύω",
+        "transliteration": "pisteúō",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to have faith (in, upon, or with respect to, a person or thing), i.e. credit; by implication, to entrust (especially one's spiritual well-being to Christ)",
+        "morphology": "V-PAI-1S",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 14,
+        "surface": "πιστευω"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 15,
+        "surface": "τον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5207",
+        "language": "greek",
+        "lemma": "υἱός",
+        "transliteration": "huiós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "a \"son\" (sometimes of animals), used very widely of immediate, remote or figuratively, kinship",
+        "morphology": "N-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 16,
+        "surface": "υιον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-GSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 17,
+        "surface": "του"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2316",
+        "language": "greek",
+        "lemma": "θεός",
+        "transliteration": "theós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "figuratively, a magistrate; by Hebraism, very",
+        "morphology": "N-GSM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 18,
+        "surface": "θεου"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1510",
+        "language": "greek",
+        "lemma": "εἰμί",
+        "transliteration": "eimí",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "I exist (used only when emphatic)",
+        "morphology": "V-PAN",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 19,
+        "surface": "ειναι"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 20,
+        "surface": "τον"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2424",
+        "language": "greek",
+        "lemma": "Ἰησοῦς",
+        "transliteration": "Iēsoûs",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "Jesus (i.e. Jehoshua), the name of our Lord and two (three) other Israelites",
+        "morphology": "N-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 21,
+        "surface": "ιησουν"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5547",
+        "language": "greek",
+        "lemma": "Χριστός",
+        "transliteration": "Christós",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "anointed, i.e. the Messiah, an epithet of Jesus",
+        "morphology": "N-ASM",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition, public domain. https://github.com/byztxt/greektext-textus-receptus",
+        "bookId": "acts",
+        "chapter": 8,
+        "verse": 37,
+        "tokenIndex": 22,
+        "surface": "χριστον"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "term": "philip",
+        "displayWord": "Philip",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Spoke the message that begins “If thou believest with…” The passage gives the message as direct speech.",
+          "source": "Scripture context · Greek lego (G3004)"
+        }
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "term": "if",
+        "displayWord": "If",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 20,
+        "end": 24,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 25,
+        "end": 34,
+        "term": "believest",
+        "displayWord": "believest",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "term": "thine",
+        "displayWord": "thine",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 50,
+        "end": 55,
+        "term": "heart",
+        "displayWord": "heart",
+        "owners": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The person’s inner life of thought, intention and feeling. The passage describes a belief, decision or response there.",
+          "source": "Scripture context · Greek kardia / Hebrew lev (G2588)"
+        }
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 62,
+        "end": 68,
+        "term": "mayest",
+        "displayWord": "mayest",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 70,
+        "end": 73,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 74,
+        "end": 76,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 77,
+        "end": 85,
+        "term": "answered",
+        "displayWord": "answered",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 86,
+        "end": 89,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / verified KJV clause and grammatical correspondence"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "term": "said",
+        "displayWord": "said",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Replied to the speaker. The words that follow are the person’s answer.",
+          "source": "Scripture context · Greek lego (G3004)"
+        }
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "term": "believe",
+        "displayWord": "believe",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / verified KJV clause and grammatical correspondence"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 111,
+        "end": 116,
+        "term": "jesus",
+        "displayWord": "Jesus",
+        "owners": [
+          21
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Jesus of Nazareth, identified here as the Lord or Messiah.",
+          "source": "Scripture context · Greek Iesous (G2424)"
+        }
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "term": "christ",
+        "displayWord": "Christ",
+        "owners": [
+          22
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The Anointed One, the Messiah.",
+          "source": "Scripture context · Greek Christos (G5547)"
+        }
+      },
+      {
+        "start": 124,
+        "end": 126,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          19
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 127,
+        "end": 130,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+          "source": "Scripture grammar · Greek"
+        }
+      },
+      {
+        "start": 131,
+        "end": 134,
+        "term": "son",
+        "displayWord": "Son",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Son. In this title the word expresses Jesus’ relationship to God.",
+          "source": "Scripture context · Greek huios (G5207)"
+        }
+      },
+      {
+        "start": 135,
+        "end": 137,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          17,
+          18
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": null
+      },
+      {
+        "start": 138,
+        "end": 141,
+        "term": "god",
+        "displayWord": "God",
+        "owners": [
+          17,
+          18
+        ],
+        "evidence": [
+          "https://www.textusreceptusbibles.com/Strongs/44008037/G3588"
+        ],
+        "evidenceTitles": [
+          "Acts 8:37 Textus Receptus interlinear"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "God, named here in the title Son of God that describes Jesus’ relationship to him.",
+          "source": "Scripture context · Greek theos (G2316)"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-99-kjv-adjudication.md"
+  }
+]

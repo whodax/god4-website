@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "Bible website",
   "scripts": {
+    "build": "node tools/build-runtime.cjs",
+    "prepare": "node tools/build-runtime.cjs",
     "test": "npm run test:validate && npm run test:e2e",
     "test:e2e": "playwright test",
     "test:journey-coverage": "node tests/reading-journey-coverage.test.js",
