@@ -894,7 +894,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the LORD’s particular message. Hebrew uses a construct phrase.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 99,
@@ -944,7 +948,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 111,
@@ -1000,7 +1008,11 @@
         "evidenceTitles": [
           "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet from the time of the Exile and Return.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 126,
@@ -1076,7 +1088,11 @@
         "evidenceTitles": [
           "KJV / KJV lexical scope and independently positioned Berean morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A governor identified as a child of Pedaiah from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 154,
@@ -1086,7 +1102,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Identifies the son of Shealtiel. The Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 158,
@@ -1162,7 +1182,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A regional governor within a larger kingdom, responsible for enforcing the law of the king, collecting taxes for the king, and leading regional armies.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 185,
@@ -1272,7 +1296,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Identifies Joshua as the son named in the next phrase. Hebrew uses a construct.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 213,
@@ -1328,7 +1356,11 @@
         "evidenceTitles": [
           "KJV with exact STEP Bible proper-name evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A high Priest identified as a child of Seraiah from the tribe of Levi.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 230,
@@ -2022,7 +2054,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "State in which humans experience fear.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 117,
@@ -2472,7 +2508,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The time of day that it is light, as opposed to the time that it is dark.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 13,
@@ -2502,7 +2542,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the first divine name in the English oracle formula.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 23,
@@ -2618,7 +2662,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Action by which humans or animals take hold of an inanimate object for a certain purpose.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 50,
@@ -2648,7 +2696,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "vocative marker",
+          "definition": "English introduces a direct address to Zerubbabel. The Hebrew gives the name without a separate vocative particle.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 58,
@@ -2664,7 +2716,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A governor identified as a child of Pedaiah from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 70,
@@ -2714,7 +2770,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Identifies the particular son of Shealtiel. Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 86,
@@ -2804,7 +2864,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the divine name in the second English oracle formula.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 114,
@@ -2934,7 +2998,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces a signet as the English comparison. Hebrew uses a fused preposition and article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 144,
@@ -3084,7 +3152,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the final divine name in the English oracle formula.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 186,

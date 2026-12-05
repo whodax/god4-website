@@ -362,7 +362,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The state of being apart from significant others.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 43,
@@ -578,7 +582,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "State in which deities, humans, or towns have a high status or authority.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 112,
@@ -654,7 +662,11 @@
         "evidenceTitles": [
           "KJV / KJV lexical scope and independently positioned Berean morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A woman of rank.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 146,
@@ -946,7 +958,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Causative action by which an object is deformed or pulverized by exerting heavy pressure on it.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 9,
@@ -1122,7 +1138,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       }
     ],
     "sourceLedger": "docs/shell-109-kjv-book-sources.json"
@@ -1856,7 +1876,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Area outside of living quarters. It is used as thoroughfare.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       }
     ],
     "sourceLedger": "docs/shell-109-kjv-book-sources.json"

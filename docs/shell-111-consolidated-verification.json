@@ -1,0 +1,1138 @@
+{
+  "runtime": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4",
+  "unit": {
+    "consolidated": 607,
+    "additionalQuotaTest": 1,
+    "distinctPassed": 608
+  },
+  "initial": {
+    "stats": {
+      "startTime": "2026-12-04T20:30:18.455Z",
+      "duration": 3856238.5590000004,
+      "expected": 2723,
+      "skipped": 0,
+      "unexpected": 253,
+      "flaky": 0
+    },
+    "errors": [],
+    "limitations": "Runtime files were edited during the first long assessment; this is not presented as a frozen release-certification run."
+  },
+  "followup": {
+    "word-study-final": {
+      "stats": {
+        "startTime": "2026-12-05T02:07:30.569Z",
+        "duration": 242089.575,
+        "expected": 190,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "errors": []
+    },
+    "static-final": {
+      "stats": {
+        "startTime": "2026-12-05T01:50:05.528Z",
+        "duration": 747502.0329999999,
+        "expected": 66,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "errors": []
+    },
+    "upgrade-110": {
+      "stats": {
+        "startTime": "2026-12-05T02:07:31.799Z",
+        "duration": 101411.965,
+        "expected": 11,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "errors": []
+    },
+    "lifecycle-80": {
+      "stats": {
+        "startTime": "2026-12-05T02:11:56.852Z",
+        "duration": 14275.046999999999,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "errors": []
+    }
+  },
+  "followupPassed": 268,
+  "initialFailuresClosedByFollowup": 160,
+  "remainingInitialFailures": [
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|kjv Genesis 31:54 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "kjv Genesis 31:54 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|kjv Genesis 31:55 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "kjv Genesis 31:55 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|kjv Genesis 32:1 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "kjv Genesis 32:1 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|kjv Genesis 32:31 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "kjv Genesis 32:31 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|kjv Genesis 32:32 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "kjv Genesis 32:32 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|kjv Genesis 33:1 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "kjv Genesis 33:1 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|web Genesis 31:55 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "web Genesis 31:55 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|web Genesis 32:1 displays the complete canonical Hebrew token set",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "web Genesis 32:1 displays the complete canonical Hebrew token set",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "genesis-original-language.spec.js||genesis-original-language.spec.js|Genesis 32 has no Reader or original-language coordinate 33",
+      "file": "genesis-original-language.spec.js",
+      "parents": [
+        "genesis-original-language.spec.js"
+      ],
+      "title": "Genesis 32 has no Reader or original-language coordinate 33",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "god4.spec.js||god4.spec.js|Word Study dictionary provider resolves conservative English inflections after exact lookup",
+      "file": "god4.spec.js",
+      "parents": [
+        "god4.spec.js"
+      ],
+      "title": "Word Study dictionary provider resolves conservative English inflections after exact lookup",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Walk definition\"\nReceived: undefined",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "god4.spec.js||god4.spec.js|stopped Play and Continue restart at the last spoken verse, including the visible Play button",
+      "file": "god4.spec.js",
+      "parents": [
+        "god4.spec.js"
+      ],
+      "title": "stopped Play and Continue restart at the last spoken verse, including the visible Play button",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"John chapter 1 verse 7. The same came as a witness, that he might testify about the light, that all might believe through him.\"\nReceived: \"The same came as a witness, that he might testify about the light, that all might believe through him.\"",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "god4.spec.js||god4.spec.js|read-aloud resume cursor distinguishes an interrupted verse from a completed verse",
+      "file": "god4.spec.js",
+      "parents": [
+        "god4.spec.js"
+      ],
+      "title": "read-aloud resume cursor distinguishes an interrupted verse from a completed verse",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"John chapter 1 verse 1. In the beginning was the Word, and the Word was with God, and the Word was God.\"\nReceived: \"In the beginning was the Word, and the Word was with God, and the Word was God.\"",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "god4.spec.js||god4.spec.js|Stop during Repeat resumes at the captured pre-Repeat position",
+      "file": "god4.spec.js",
+      "parents": [
+        "god4.spec.js"
+      ],
+      "title": "Stop during Repeat resumes at the captured pre-Repeat position",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"John chapter 1 verse 2. The same was in the beginning with God.\"\nReceived: \"The same was in the beginning with God.\"",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "god4.spec.js||god4.spec.js|playback skips empty verse placeholders without changing canonical verse numbers",
+      "file": "god4.spec.js",
+      "parents": [
+        "god4.spec.js"
+      ],
+      "title": "playback skips empty verse placeholders without changing canonical verse numbers",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"John chapter 1 verse 3. All things were made through him. Without him, nothing was made that has been made.\"\nReceived: \"All things were made through him. Without him, nothing was made that has been made.\"",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "god4.spec.js||god4.spec.js|stopped Play prefers the last spoken verse over an unchanged selected verse",
+      "file": "god4.spec.js",
+      "parents": [
+        "god4.spec.js"
+      ],
+      "title": "stopped Play prefers the last spoken verse over an unchanged selected verse",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"John chapter 1 verse 22. They said therefore to him, “Who are you? Give us an answer to take back to those who sent us. What do you say about yourself?”\"\nReceived: \"They said therefore to him, “Who are you? Give us an answer to take back to those who sent us. What do you say about yourself?”\"",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "header-android-destinations.spec.js||header-android-destinations.spec.js|320px dark=false: Reader, study and audio destinations reach the actual controls",
+      "file": "header-android-destinations.spec.js",
+      "parents": [
+        "header-android-destinations.spec.js"
+      ],
+      "title": "320px dark=false: Reader, study and audio destinations reach the actual controls",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    13 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "header-android-destinations.spec.js||header-android-destinations.spec.js|320px dark=true: Reader, study and audio destinations reach the actual controls",
+      "file": "header-android-destinations.spec.js",
+      "parents": [
+        "header-android-destinations.spec.js"
+      ],
+      "title": "320px dark=true: Reader, study and audio destinations reach the actual controls",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    14 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "header-android-destinations.spec.js||header-android-destinations.spec.js|390px dark=false: Reader, study and audio destinations reach the actual controls",
+      "file": "header-android-destinations.spec.js",
+      "parents": [
+        "header-android-destinations.spec.js"
+      ],
+      "title": "390px dark=false: Reader, study and audio destinations reach the actual controls",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    14 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "header-android-destinations.spec.js||header-android-destinations.spec.js|390px dark=true: Reader, study and audio destinations reach the actual controls",
+      "file": "header-android-destinations.spec.js",
+      "parents": [
+        "header-android-destinations.spec.js"
+      ],
+      "title": "390px dark=true: Reader, study and audio destinations reach the actual controls",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    14 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "header-android-destinations.spec.js||header-android-destinations.spec.js|430px dark=false: Reader, study and audio destinations reach the actual controls",
+      "file": "header-android-destinations.spec.js",
+      "parents": [
+        "header-android-destinations.spec.js"
+      ],
+      "title": "430px dark=false: Reader, study and audio destinations reach the actual controls",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    14 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "header-android-destinations.spec.js||header-android-destinations.spec.js|430px dark=true: Reader, study and audio destinations reach the actual controls",
+      "file": "header-android-destinations.spec.js",
+      "parents": [
+        "header-android-destinations.spec.js"
+      ],
+      "title": "430px dark=true: Reader, study and audio destinations reach the actual controls",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    14 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "header-menu-focus-lifecycle.spec.js||header-menu-focus-lifecycle.spec.js|menu ownership expires on reading gesture so normal auto-hide remains intact",
+      "file": "header-menu-focus-lifecycle.spec.js",
+      "parents": [
+        "header-menu-focus-lifecycle.spec.js"
+      ],
+      "title": "menu ownership expires on reading gesture so normal auto-hide remains intact",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|320px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "320px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|360px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "360px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|390px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "390px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|430px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "430px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|320px enlarged recovery control and reduced motion fullscreen=false",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "320px enlarged recovery control and reduced motion fullscreen=false",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|360px enlarged recovery control and reduced motion fullscreen=false",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "360px enlarged recovery control and reduced motion fullscreen=false",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|390px enlarged recovery control and reduced motion fullscreen=false",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "390px enlarged recovery control and reduced motion fullscreen=false",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|430px enlarged recovery control and reduced motion fullscreen=false",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "430px enlarged recovery control and reduced motion fullscreen=false",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|desktop stays unchanged; mobile state resets across resize and leaving Reader",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "desktop stays unchanged; mobile state resets across resize and leaving Reader",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|real Chromium touch scrolling and offline playback retain recovery and Saved access",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "real Chromium touch scrolling and offline playback retain recovery and Saved access",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 1492\nReceived:   1492",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|normal transition keeps geometry stable and zoom gestures do not trigger hiding",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "normal transition keeps geometry stable and zoom gestures do not trigger hiding",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|recovery focuses Options if Read Aloud is unavailable",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "recovery focuses Options if Read Aloud is unavailable",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|preparation stopped within one frame still restores a scroll-hidden toolbar",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "preparation stopped within one frame still restores a scroll-hidden toolbar",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|an unavailable speech module cannot break scrolling or control recovery",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "an unavailable speech module cannot break scrolling or control recovery",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|rapid recovery during a normal fade restores focus before the next Escape",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "rapid recovery during a normal fade restores focus before the next Escape",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|floating Play and Stop synchronize during hidden playback, fullscreen=false",
+      "file": "mobile-reader-reading-controls.spec.js",
+      "parents": [
+        "mobile-reader-reading-controls.spec.js"
+      ],
+      "title": "floating Play and Stop synchronize during hidden playback, fullscreen=false",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-translation-upgrade.spec.js||mobile-translation-upgrade.spec.js|installed cache 46|installed shell 46 waits for acceptance and preserves offline data across tabs at 320px",
+      "file": "mobile-translation-upgrade.spec.js",
+      "parents": [
+        "mobile-translation-upgrade.spec.js",
+        "installed cache 46"
+      ],
+      "title": "installed shell 46 waits for acceptance and preserves offline data across tabs at 320px",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-translation-upgrade.spec.js||mobile-translation-upgrade.spec.js|installed cache 46|installed shell 46 waits for acceptance and preserves offline data across tabs at 390px",
+      "file": "mobile-translation-upgrade.spec.js",
+      "parents": [
+        "mobile-translation-upgrade.spec.js",
+        "installed cache 46"
+      ],
+      "title": "installed shell 46 waits for acceptance and preserves offline data across tabs at 390px",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "mobile-translation-upgrade.spec.js||mobile-translation-upgrade.spec.js|installed cache 46|failed shell-89 installation leaves installed shell 46 usable offline and retries without data loss",
+      "file": "mobile-translation-upgrade.spec.js",
+      "parents": [
+        "mobile-translation-upgrade.spec.js",
+        "installed cache 46"
+      ],
+      "title": "failed shell-89 installation leaves installed shell 46 usable offline and retries without data loss",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return mouse at 1280 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "online Plan return mouse at 1280 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return touch at 1280 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "online Plan return touch at 1280 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return mouse at 1280 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "offline Plan return mouse at 1280 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return touch at 1280 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "offline Plan return touch at 1280 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return mouse at 390 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "online Plan return mouse at 390 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return touch at 390 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "online Plan return touch at 390 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return mouse at 390 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "offline Plan return mouse at 390 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return touch at 390 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "offline Plan return touch at 390 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return mouse at 320 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "online Plan return mouse at 320 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return touch at 320 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "online Plan return touch at 320 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return mouse at 320 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "offline Plan return mouse at 320 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return touch at 320 normal",
+      "file": "offline-plan-back-pointer.spec.js",
+      "parents": [
+        "offline-plan-back-pointer.spec.js"
+      ],
+      "title": "offline Plan return touch at 320 normal",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "plan-tab-scroll.spec.js||plan-tab-scroll.spec.js|1280px Plan tab navigation|repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "file": "plan-tab-scroll.spec.js",
+      "parents": [
+        "plan-tab-scroll.spec.js",
+        "1280px Plan tab navigation"
+      ],
+      "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "status": "unexpected",
+      "error": "Test timeout of 30000ms exceeded.",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "plan-tab-scroll.spec.js||plan-tab-scroll.spec.js|390px Plan tab navigation|repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "file": "plan-tab-scroll.spec.js",
+      "parents": [
+        "plan-tab-scroll.spec.js",
+        "390px Plan tab navigation"
+      ],
+      "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "status": "unexpected",
+      "error": "Test timeout of 30000ms exceeded.",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "plan-tab-scroll.spec.js||plan-tab-scroll.spec.js|320px Plan tab navigation|repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "file": "plan-tab-scroll.spec.js",
+      "parents": [
+        "plan-tab-scroll.spec.js",
+        "320px Plan tab navigation"
+      ],
+      "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "status": "unexpected",
+      "error": "Test timeout of 30000ms exceeded.",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-mobile-sticky-tabs.spec.js||reader-mobile-sticky-tabs.spec.js|mobile sticky Study Desk navigation|no selection restores the previous anchor with reachable tabs",
+      "file": "reader-mobile-sticky-tabs.spec.js",
+      "parents": [
+        "reader-mobile-sticky-tabs.spec.js",
+        "mobile sticky Study Desk navigation"
+      ],
+      "title": "no selection restores the previous anchor with reachable tabs",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 142\nReceived:    -1436.9375",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-mobile-sticky-tabs.spec.js||reader-mobile-sticky-tabs.spec.js|mobile sticky Study Desk navigation|keyboard focus, narrow reflow, zoom equivalent and fullscreen remain usable",
+      "file": "reader-mobile-sticky-tabs.spec.js",
+      "parents": [
+        "reader-mobile-sticky-tabs.spec.js",
+        "mobile sticky Study Desk navigation"
+      ],
+      "title": "keyboard focus, narrow reflow, zoom equivalent and fullscreen remain usable",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 2\nReceived:   16",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|desktop|explicit targets retain focus and positioning",
+      "file": "reader-navigation-scroll.spec.js",
+      "parents": [
+        "reader-navigation-scroll.spec.js",
+        "desktop"
+      ],
+      "title": "explicit targets retain focus and positioning",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 5\n+ Received  + 1\n\n- Array [\n-   \"instant\",\n-   \"instant\",\n-   \"instant\",\n- ]\n+ Array []",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|desktop|pending translation uses the latest chapter and normal motion Search settles at its verse",
+      "file": "reader-navigation-scroll.spec.js",
+      "parents": [
+        "reader-navigation-scroll.spec.js",
+        "desktop"
+      ],
+      "title": "pending translation uses the latest chapter and normal motion Search settles at its verse",
+      "status": "unexpected",
+      "error": "Test timeout of 30000ms exceeded.",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|mobile|explicit targets retain focus and positioning",
+      "file": "reader-navigation-scroll.spec.js",
+      "parents": [
+        "reader-navigation-scroll.spec.js",
+        "mobile"
+      ],
+      "title": "explicit targets retain focus and positioning",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 5\n+ Received  + 1\n\n- Array [\n-   \"instant\",\n-   \"instant\",\n-   \"instant\",\n- ]\n+ Array []",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|mobile|pending translation uses the latest chapter and normal motion Search settles at its verse",
+      "file": "reader-navigation-scroll.spec.js",
+      "parents": [
+        "reader-navigation-scroll.spec.js",
+        "mobile"
+      ],
+      "title": "pending translation uses the latest chapter and normal motion Search settles at its verse",
+      "status": "unexpected",
+      "error": "Test timeout of 30000ms exceeded.",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-sticky-overlap.spec.js||reader-sticky-overlap.spec.js|desktop 1024px keeps the existing toolbar and Compare reachable",
+      "file": "reader-sticky-overlap.spec.js",
+      "parents": [
+        "reader-sticky-overlap.spec.js"
+      ],
+      "title": "desktop 1024px keeps the existing toolbar and Compare reachable",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeCloseTo(expected, precision)\n\nExpected: 187\nReceived: 203.1875\n\nExpected precision:    0\nExpected difference: < 0.5\nReceived difference:   16.1875",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-sticky-overlap.spec.js||reader-sticky-overlap.spec.js|desktop 1280px keeps the existing toolbar and Compare reachable",
+      "file": "reader-sticky-overlap.spec.js",
+      "parents": [
+        "reader-sticky-overlap.spec.js"
+      ],
+      "title": "desktop 1280px keeps the existing toolbar and Compare reachable",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeCloseTo(expected, precision)\n\nExpected: 187\nReceived: 203.1875\n\nExpected precision:    0\nExpected difference: < 0.5\nReceived difference:   16.1875",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-sticky-overlap.spec.js||reader-sticky-overlap.spec.js|desktop 1440px keeps the existing toolbar and Compare reachable",
+      "file": "reader-sticky-overlap.spec.js",
+      "parents": [
+        "reader-sticky-overlap.spec.js"
+      ],
+      "title": "desktop 1440px keeps the existing toolbar and Compare reachable",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeCloseTo(expected, precision)\n\nExpected: 187\nReceived: 203.1875\n\nExpected precision:    0\nExpected difference: < 0.5\nReceived difference:   16.1875",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|unchanged genesis 24 preserves the reading location through settled Compare",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "mobile"
+      ],
+      "title": "unchanged genesis 24 preserves the reading location through settled Compare",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1836",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|unchanged john 1 preserves the reading location through settled Compare",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "mobile"
+      ],
+      "title": "unchanged john 1 preserves the reading location through settled Compare",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1665",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|unchanged selected verse is authoritative without gaining focus",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "mobile"
+      ],
+      "title": "unchanged selected verse is authoritative without gaining focus",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 844\nReceived:    1073.796875",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|keyboard tab return restores reading position while preserving tab focus",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "mobile"
+      ],
+      "title": "keyboard tab return restores reading position while preserving tab focus",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1836",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|unchanged genesis 24 preserves the reading location through settled Compare",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "desktop"
+      ],
+      "title": "unchanged genesis 24 preserves the reading location through settled Compare",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1124",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|unchanged john 1 preserves the reading location through settled Compare",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "desktop"
+      ],
+      "title": "unchanged john 1 preserves the reading location through settled Compare",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    860",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|unchanged selected verse is authoritative without gaining focus",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "desktop"
+      ],
+      "title": "unchanged selected verse is authoritative without gaining focus",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 900\nReceived:    1127.65625",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|keyboard tab return restores reading position while preserving tab focus",
+      "file": "reader-tab-position.spec.js",
+      "parents": [
+        "reader-tab-position.spec.js",
+        "desktop"
+      ],
+      "title": "keyboard tab return restores reading position while preserving tab focus",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1124",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "romans-original-language.spec.js||romans-original-language.spec.js|Word Study Romans 16:27 discovers published Greek and preserves English and keyboard behavior",
+      "file": "romans-original-language.spec.js",
+      "parents": [
+        "romans-original-language.spec.js"
+      ],
+      "title": "Word Study Romans 16:27 discovers published Greek and preserves English and keyboard behavior",
+      "status": "unexpected",
+      "error": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#wordStudyOriginalLanguage').locator('.word-study-original-token')\nTimeout: 5000ms\n- Expected  - 13\n+ Received  + 12\n\n  Array [\n-   \"μονω\",\n-   \"σοφω\",\n-   \"θεω\",\n-   \"δια\",\n-   \"ιησου\",\n-   \"χριστου\",\n-   \"ω\",\n-   \"η\",\n-   \"δοξα\",\n-   \"εις\",\n-   \"τους\",\n-   \"αιωνας\",\n-   \"αμην\",\n+   \"μόνῳ\",\n+   \"σοφῷ\",\n+   \"Θεῷ\",\n+   \"διὰ\",\n+   \"Ἰησοῦ\",\n+   \"Χριστοῦ\",\n+   \"ἡ\",\n+   \"δόξα\",\n+   \"εἰς\",\n+   \"τοὺς\",\n+   \"αἰῶνας\",\n+   \"ἀμήν\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" with timeout 5000ms\n  - waiting for locator('#wordStudyOriginalLanguage').locator('.word-study-original-token')\n    14 × locator resolved to 12 elements\n",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1280px with selection null",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 1280px with selection null",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   866.75",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1280px with selection 20",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 1280px with selection 20",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   4.75",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1440px with selection null",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 1440px with selection null",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   866.75",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1440px with selection 20",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 1440px with selection 20",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   4.75",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 390px with selection null",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 390px with selection null",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   2160.28125",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 390px with selection 20",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 390px with selection 20",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   300.734375",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 320px with selection null",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 320px with selection null",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   3229.46875",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 320px with selection 20",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "fullscreen preserves the visible anchor at 320px with selection 20",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   757.65625",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|390px Light: unchanged passage reuses the fullscreen anchor after a theme switch",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "390px Light: unchanged passage reuses the fullscreen anchor after a theme switch",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|430px Light: unchanged passage reuses the fullscreen anchor after a theme switch",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "430px Light: unchanged passage reuses the fullscreen anchor after a theme switch",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|normal Reader select invalidates the saved fullscreen anchor",
+      "file": "shared-reader-fullscreen.spec.js",
+      "parents": [
+        "shared-reader-fullscreen.spec.js"
+      ],
+      "title": "normal Reader select invalidates the saved fullscreen anchor",
+      "status": "unexpected",
+      "error": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|independent browser DOM extraction verifies every retained source verse and continuation",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "independent browser DOM extraction verifies every retained source verse and continuation",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": true
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|Reader web Psalm 22: heading, first/final verse and selectors",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "Reader web Psalm 22: heading, first/final verse and selectors",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|Reader web Psalm 23: heading, first/final verse and selectors",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "Reader web Psalm 23: heading, first/final verse and selectors",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|Reader web Psalm 24: heading, first/final verse and selectors",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "Reader web Psalm 24: heading, first/final verse and selectors",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|Reader web Psalm 150: heading, first/final verse and selectors",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "Reader web Psalm 150: heading, first/final verse and selectors",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|Reader kjv Psalm 23: heading, first/final verse and selectors",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "Reader kjv Psalm 23: heading, first/final verse and selectors",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|Reader asv Psalm 23: heading, first/final verse and selectors",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "Reader asv Psalm 23: heading, first/final verse and selectors",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    },
+    {
+      "key": "web-psalms.spec.js||web-psalms.spec.js|cache 19 upgrade uses repaired WEB integrity and replaces malformed retained WEB through explicit update",
+      "file": "web-psalms.spec.js",
+      "parents": [
+        "web-psalms.spec.js"
+      ],
+      "title": "cache 19 upgrade uses repaired WEB integrity and replaces malformed retained WEB through explicit update",
+      "status": "unexpected",
+      "error": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 6\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+   \"Failed to load resource: net::ERR_INTERNET_DISCONNECTED\",\n+ ]",
+      "reproducedOnAcceptedBaseline": false
+    }
+  ],
+  "baseline": {
+    "commit": "209b4290e245d20ea1980323079078c56339bc14",
+    "stats": {
+      "startTime": "2026-12-05T01:46:37.200Z",
+      "duration": 221002.949,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 18,
+      "flaky": 0
+    },
+    "files": 14,
+    "exactInitialIdentities": 18
+  },
+  "reproduction": {
+    "publicationFiles": 106,
+    "packets": 71,
+    "completedOtBooks": 17
+  },
+  "hosted": {
+    "preview": "https://2f0c31d0.god4-us.pages.dev",
+    "assetsVerified": 15889,
+    "startupDecodedJavaScript": 290674,
+    "ceiling": 290914
+  },
+  "conclusion": "All completed Shell 111 scoped checks pass. The full historical suite is not clean; remaining initial failures and baseline controls are retained as test-maintenance evidence. No independent human linguistic approval is claimed."
+}

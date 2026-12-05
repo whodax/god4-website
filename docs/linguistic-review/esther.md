@@ -34,8 +34,8 @@ Now it came to pass in the days of Ahasuerus, (this [is] Ahasuerus which reigned
 | to | 12–14 | 0 | Narrative formula introducing what happened during the reign. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | pass | 15–19 | 0 | Narrative formula introducing what happened during the reign. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 20–22 | 1 | “in the days” locates the action during the named time or period. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 23–26 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| days | 27–31 | 1 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| the | 23–26 | implicit / unaligned | “The” marks “days of Ahasuerus” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
+| days | 27–31 | 1 | The time of day that it is light, as opposed to the time that it is dark. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 32–34 | 1 | In the time or days belonging to the following king. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Ahasuerus | 35–44 | 2 | Ahasuerus, the Persian king in whose reign the story opens. | KJV / KJV scope and independently agreeing phrase positions /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | this | 47–51 | 3 | Identifies the particular Ahasuerus being described. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -106,7 +106,7 @@ Now when every maid’s turn was come to go in to king Ahasuerus, after that she
 | when | 4–8 | 0 | And when the designated appointment arrived. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | every | 9–14 | 2, 3 | Each young woman, expressed by repeating the noun. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | maid’s | 15–21 | 2, 3 | Each young woman, expressed by repeating the noun. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| turn | 22–26 | 1 | Review displayed dictionary fallback separately | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
+| turn | 22–26 | 1 | An opportunity or obligation to do something that comes successively to each of a number of people. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | was | 27–30 | 0 | And when the designated appointment arrived. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | come | 31–35 | 0 | And when the designated appointment arrived. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 36–38 | 4 | To go in before the king. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -133,7 +133,7 @@ Now when every maid’s turn was come to go in to king Ahasuerus, after that she
 | so | 146–148 | 17 | In this particular way. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | were | 149–153 | 18 | Were finished or completed in the prescribed way. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 154–157 | 19 | The days making up the preparation. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| days | 158–162 | 19 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| days | 158–162 | 19 | The time of day that it is light, as opposed to the time that it is dark. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 163–165 | 19 | The days making up the preparation. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | their | 166–171 | 20 | Their cosmetic applications or treatments. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | purifications | 172–185 | 20 | Their cosmetic applications or treatments. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -184,7 +184,7 @@ Then answered Esther, and said, My petition and my request [is;]
 |---|---|---|---|---|
 | Then | 0–4 | 0 | Then responded to the king's question. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | answered | 5–13 | 0 | Then responded to the king's question. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
-| Esther | 14–20 | 1 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| Esther | 14–20 | 1 | A woman identified as a child of Abihail. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | and | 22–25 | 2 | And said, introducing the words of the reply. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | said | 26–30 | 2 | And said, introducing the words of the reply. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | My | 32–34 | 3 | My petition, the favor the queen seeks. | KJV / KJV scope and equivalent STEP Bible morphology notation /data/word-study/alignment/kjv-scopes/NOTICE.md |
@@ -266,7 +266,7 @@ The Jews ordained, and took upon them, and upon their seed, and upon all such as
 | keep | 152–156 | 13 | Observe or celebrate as designated. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | these | 157–162 | 17 | These particular appointed days. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | two | 163–166 | 15 | Gives the number 2 in the expression “two days.” | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
-| days | 167–171 | 16 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| days | 167–171 | 16 | A day used as a unit when counting time in this passage. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | according | 172–181 | 18 | In accordance with the written terms for those days. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 182–184 | 18 | In accordance with the written terms for those days. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | their | 185–190 | 18 | In accordance with the written terms for those days. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |

@@ -39,7 +39,7 @@ function build(){
   const hashes={};
   for(const file of selected){
     const source=rewritten.get(file)||fs.readFileSync(path.join(root,file));
-    const body=/\.(?:js|css|html|json|md|txt|webmanifest|xml)$/.test(file)?Buffer.from(source.toString('utf8').replace(/\r\n/g,'\n')):source;
+    const body=/\.(?:js|css|html|json|md|txt|webmanifest|xml)$/.test(file)||/(?:LICENSE|NOTICE)$/.test(file)?Buffer.from(source.toString('utf8').replace(/\r\n/g,'\n')):source;
     const destination=path.join(output,file);
     fs.mkdirSync(path.dirname(destination),{recursive:true});fs.writeFileSync(destination,body);
     hashes[file]=crypto.createHash('sha256').update(body).digest('hex');

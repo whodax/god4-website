@@ -384,7 +384,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 16,
@@ -480,7 +484,11 @@
         "evidenceTitles": [
           "KJV / KJV phrase and matching unfoldingWord and Berean native positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet from the time of the Divided Monarchy.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 40,
@@ -636,7 +644,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Jotham from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 90,
@@ -1130,7 +1142,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Process by which humans or deities acquire information about other humans, deities, or certain facts, which is stored in the mind.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 14,
@@ -1220,7 +1236,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 38,
@@ -1236,7 +1256,11 @@
         "evidenceTitles": [
           "KJV / KJV divine name confirmed at the exact Hebrew position"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The personal name of the God of Israel, shown as “LORD” in this verse.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
       },
       {
         "start": 44,
@@ -1272,7 +1296,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Process by which someone gains knowledge and understanding by observing carefully in order to see through the outward appearance of things and grasp their essence.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 63,
@@ -1328,7 +1356,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Causative action by which humans or deities offer guidance and recommendations to humans to help them take the right decisions.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 81,
@@ -1828,7 +1860,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "State in which humans and deities are considered worthy of trust, because they are truthful and committed, with an unwavering disposition, which is reflected in their words and actions.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 28,
@@ -1864,7 +1900,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A man identified as a child of Isaac and Rebekah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 44,
@@ -1940,7 +1980,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A man identified as a child of Terah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 66,

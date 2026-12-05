@@ -28,12 +28,12 @@ The burden of the word of the LORD to Israel by Malachi.
 | the | 14–17 | 1 | Identifies the message as the LORD’s own word. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | word | 18–22 | 1 | The spoken statement or message associated with the one named in the phrase. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | of | 23–25 | 1 | Identifies the message as the LORD’s own word. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 26–29 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 26–29 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 30–34 | 2 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | to | 35–37 | 3 | Introduces Israel as the people who receive it. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Israel | 38–44 | 4 | The people of Israel addressed by the prophet. | KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | by | 45–47 | 5 | Through the agency of the named messenger. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Malachi | 48–55 | 6 | Review displayed dictionary fallback separately | KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| Malachi | 48–55 | 6 | A prophet from the time of the Exile and Return. | KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 
@@ -76,8 +76,8 @@ Yet ye say, Wherefore? Because the LORD hath been witness between thee and the w
 | say | 7–10 | 0 | The people respond to the LORD’s rejection by speaking. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Wherefore | 12–21 | 1, 2 | Asks for the reason the LORD refuses their offering. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Because | 23–30 | 3, 4 | Introduces the LORD’s reason. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 31–34 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| LORD | 35–39 | 5 | Review displayed dictionary fallback separately | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
+| the | 31–34 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
+| LORD | 35–39 | 5 | The personal name of the God of Israel, shown as “LORD” in this verse. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | hath | 40–44 | 6 | Has witnessed or given testimony about the relationship. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | been | 45–49 | 6 | Has witnessed or given testimony about the relationship. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | witness | 50–57 | 6 | Has witnessed or given testimony about the relationship. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -85,7 +85,7 @@ Yet ye say, Wherefore? Because the LORD hath been witness between thee and the w
 | thee | 66–70 | 7 | Between the man being addressed and the woman named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 71–74 | 8 | Introduces the other party to the marriage. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 75–78 | 9 | The woman to whom the man was married when young. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| wife | 79–83 | 9 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| wife | 79–83 | 9 | A woman identified in this passage as a spouse. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 84–86 | 9 | The woman to whom the man was married when young. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thy | 87–90 | 10 | The time when that man was young. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | youth | 91–96 | 10 | The time when that man was young. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -98,13 +98,13 @@ Yet ye say, Wherefore? Because the LORD hath been witness between thee and the w
 | yet | 142–145 | 15 | Contrasts the man’s conduct with the wife’s true relation to him. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | she | 151–154 | 15 | Contrasts the man’s conduct with the wife’s true relation to him. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thy | 155–158 | 16 | The wife as a partner and companion. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| companion | 159–168 | 16 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| companion | 159–168 | 16 | Person that belongs to a group or class of people. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 170–173 | 17 | And the woman bound to him by the agreement named next. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 174–177 | 17 | And the woman bound to him by the agreement named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| wife | 178–182 | 17 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| wife | 178–182 | 17 | A woman identified in this passage as a spouse. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 183–185 | 17 | And the woman bound to him by the agreement named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thy | 186–189 | 18 | The marriage agreement to which he is a party. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| covenant | 190–198 | 18 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| covenant | 190–198 | 18 | A solemn agreement between two or more parties (persons, groups, nations, deities) with stipulations, blessings, and curses. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 

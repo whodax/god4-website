@@ -34,7 +34,7 @@ How doth the city sit solitary, [that was] full of people! [how] is she become a
 | the | 9–12 | 3 | Jerusalem, pictured as a woman who has been left alone. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | city | 13–17 | 3 | Jerusalem, pictured as a woman who has been left alone. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | sit | 18–21 | 1 | Remains or sits in its present condition. | KJV Cambridge Paragraph Bible spans checked against independent Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| solitary | 22–30 | 2 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| solitary | 22–30 | 2 | The state of being apart from significant others. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | full | 43–47 | 4 | Once populous and prominent because of its many residents. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 48–50 | 5 | Of the residents who once filled the city. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | people | 51–57 | 5 | Of the residents who once filled the city. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
@@ -45,11 +45,11 @@ How doth the city sit solitary, [that was] full of people! [how] is she become a
 | a | 82–83 | 7 | Like a woman bereaved and left without former support. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | widow | 84–89 | 7 | Like a woman bereaved and left without former support. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | she | 91–94 | 8 | The city that formerly held an important position. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| great | 106–111 | 8 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| great | 106–111 | 8 | State in which deities, humans, or towns have a high status or authority. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | among | 112–117 | 9 | Among the foreign peoples who knew its former standing. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | the | 118–121 | 9 | Among the foreign peoples who knew its former standing. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | nations | 122–129 | 9 | Among the foreign peoples who knew its former standing. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| princess | 137–145 | 10 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| princess | 137–145 | 10 | A woman of rank. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | among | 146–151 | 11 | Among the surrounding districts that once recognized its rule. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 152–155 | 11 | The article identifies the noun or noun phrase as definite in this expression. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | provinces | 156–165 | 11 | Among the surrounding districts that once recognized its rule. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -82,7 +82,7 @@ To crush under his feet all the prisoners of the earth,
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
 | To | 0–2 | 0 | To trample or break the prisoners by force. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| crush | 3–8 | 0 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| crush | 3–8 | 0 | Causative action by which an object is deformed or pulverized by exerting heavy pressure on it. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | under | 9–14 | 1 | Beneath the part of the body named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | his | 15–18 | 2 | The feet of the person pictured trampling prisoners. | KJV / KJV phrase and unfoldingWord native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | feet | 19–23 | 2 | The feet of the person pictured trampling prisoners. | KJV / KJV phrase and unfoldingWord native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
@@ -91,7 +91,7 @@ To crush under his feet all the prisoners of the earth,
 | prisoners | 32–41 | 4 | The people held captive in the land. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 42–44 | 4 | The people held captive in the land. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 45–48 | 5 | The land where people are held or oppressed. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| earth | 49–54 | 5 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| earth | 49–54 | 5 | The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 
@@ -147,7 +147,7 @@ How is the gold become dim! [how] is the most fine gold changed! the stones of t
 | top | 115–118 | 9 | At the head or entrance of the places named next. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 119–121 | 9 | At the head or entrance of the places named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | every | 122–127 | 10 | Each one of the public ways described. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| street | 128–134 | 11 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| street | 128–134 | 11 | Area outside of living quarters. It is used as thoroughfare. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 

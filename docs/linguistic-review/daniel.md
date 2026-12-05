@@ -40,7 +40,7 @@ In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar ki
 | king | 44–48 | 4 | The ruler of the kingdom named next. | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | of | 49–51 | 4 | Ruler over the kingdom of Judah. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Judah | 52–57 | 5 | Judah as the kingdom ruled by the king named or described in this passage. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| came | 58–62 | 6 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| came | 58–62 | 6 | Action by which humans, supernatural beings, animals and forces move towards a location in focus. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | Nebuchadnezzar | 63–77 | 7 | Nebuchadnezzar, the Babylonian ruler. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | king | 78–82 | 8 | The ruler of the kingdom named next. | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | of | 83–85 | 8 | Ruler over the kingdom of Babylon. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -188,7 +188,7 @@ And this [is] the writing that was written, MENE, MENE, TEKEL, UPHARSIN.
 | And | 0–3 | 0 | And here is what was written. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | this | 4–8 | 0 | And here is what was written. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 14–17 | 1 | The inscription written on the wall. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| writing | 18–25 | 1 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| writing | 18–25 | 1 | A written document, written on an unspecified surface. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | that | 26–30 | 2 | Introduces the description of the inscription. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | was | 31–34 | 3 | Was inscribed there. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | written | 35–42 | 3 | Was inscribed there. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -282,7 +282,7 @@ But his sons shall be stirred up, and shall assemble a multitude of great forces
 | up | 30–32 | 1 | Will prepare themselves for conflict. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 34–37 | 2 | And will gather forces together. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 38–43 | 2 | And will gather forces together. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| assemble | 44–52 | 2 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| assemble | 44–52 | 2 | To bring together people, animals, plants, and/or other things from different places for a common purpose. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | a | 53–54 | 3 | A large number or crowd of troops. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | multitude | 55–64 | 3 | A large number or crowd of troops. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 65–67 | 3 | A large number or crowd of troops. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -393,11 +393,11 @@ And I heard the man clothed in linen, which [was] upon the waters of the river, 
 | ever | 175–179 | 16 | Through all future ages. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | that | 180–184 | 17 | Introduces the contents of the oath. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | for | 199–202 | 18 | For one period of time. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 203–204 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 203–204 | implicit / unaligned | “a time” uses an indefinite article in English. The original has a singular noun with no separate indefinite article. |   |
 | time | 205–209 | 18 | For one period of time. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | times | 211–216 | 19 | Further periods of time in the expression. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | and | 218–221 | 20 | And part of a further period, one half. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| an | 222–224 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| an | 222–224 | implicit / unaligned | “an half” uses an indefinite article in English. The original has the singular noun without a separate word for the article. |   |
 | half | 225–229 | 20 | And part of a further period, one half. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | and | 231–234 | 21 | And when the action has been completed. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | when | 235–239 | 21 | And when the action has been completed. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -412,7 +412,7 @@ And I heard the man clothed in linen, which [was] upon the waters of the river, 
 | of | 288–290 | 25 | Of those set apart as holy. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | the | 291–294 | 25 | Of those set apart as holy. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | holy | 295–299 | 25 | Of those set apart as holy. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| people | 300–306 | 24 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| people | 300–306 | 24 | A relatively large body of people united by a common location, descent, religion, language, activity, or fate. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | all | 308–311 | 27 | Every one of the events described. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | these | 312–317 | 28 | These particular events of the vision. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 327–332 | 26 | Will be brought to completion. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -463,7 +463,7 @@ But go thou thy way till the end [be:] for thou shalt rest, and stand in thy lot
 | lot | 77–80 | 5 | In the portion or place allotted to you. | KJV / KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | at | 81–83 | 6 | At the conclusion of the stated period. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 84–87 | 6 | At the conclusion of the stated period. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| end | 88–91 | 6 | Review displayed dictionary fallback separately | KJV / KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
+| end | 88–91 | 6 | State of having reached the terminal point of an event. | KJV / KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | of | 92–94 | 6 | At the conclusion of the stated period. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 95–98 | 7 | The article identifies the noun or noun phrase as definite in this expression. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | days | 99–103 | 7 | Days used as units for measuring the stated interval. | KJV / KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |

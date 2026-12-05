@@ -27,12 +27,12 @@ Now the word of the LORD came unto Jonah the son of Amittai, saying,
 | the | 4–7 | 1 | The message from the LORD that opens the account. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | word | 8–12 | 1 | The message spoken by YHWH. The passage describes its delivery or calls people to hear it. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 13–15 | 1 | The message from the LORD that opens the account. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 16–19 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 16–19 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 20–24 | 2 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | came | 25–29 | 0 | Was delivered to Jonah as a message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | unto | 30–34 | 3 | Marks Jonah as the recipient. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Jonah | 35–40 | 4 | Review displayed dictionary fallback separately | KJV / KJV scope and independently agreeing phrase positions /data/word-study/alignment/kjv-scopes/NOTICE.md |
-| the | 41–44 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| Jonah | 35–40 | 4 | A prophet identified as a child of Amittai. | KJV / KJV scope and independently agreeing phrase positions /data/word-study/alignment/kjv-scopes/NOTICE.md |
+| the | 41–44 | implicit / unaligned | English identifies the particular son, while Hebrew uses a construct noun. |   |
 | son | 45–48 | 5 | A son or male descendant identified by his relationship to Amittai. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | of | 49–51 | 6 | Amittai, the man named as Jonah’s father. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | Amittai | 52–59 | 6 | Amittai, the man named as Jonah’s father. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
@@ -65,9 +65,9 @@ They that observe lying vanities forsake their own mercy.
 | observe | 10–17 | 0 | People who heed or give devotion to something. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | lying | 18–23 | 2 | False or empty, describing what those people trust. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | vanities | 24–32 | 1 | Worthless things, such as idols trusted in vain. | KJV / KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| forsake | 33–40 | 4 | Review displayed dictionary fallback separately | KJV / Berean and unfoldingWord positions with compatible morphology /data/word-study/alignment/continuations/NOTICE.md |
+| forsake | 33–40 | 4 | Action by which animals, humans, or deities suspend their commitment to (other) objects, animals, humans, or deities, either temporarily or permanently. | KJV / Berean and unfoldingWord positions with compatible morphology /data/word-study/alignment/continuations/NOTICE.md |
 | their | 41–46 | 3 | Identifies the mercy or loyalty as something belonging to those who turn away. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| own | 47–50 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| own | 47–50 | implicit / unaligned | English adds own for emphasis, while Hebrew uses a possessive suffix. |   |
 | mercy | 51–56 | 3 | The faithful kindness they could receive or the loyalty they abandon. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence

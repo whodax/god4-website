@@ -38,8 +38,8 @@ The words of Amos, who was among the herdmen of Tekoa, which he saw concerning I
 
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
-| The | 0–3 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| words | 4–9 | 0 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| The | 0–3 | implicit / unaligned | “The” marks “words of Amos” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
+| words | 4–9 | 0 | Words spoken by humans and deities and, in certain cases, written down. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 10–12 | 1 | Of Amos, the prophet named as the speaker. | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
 | Amos | 13–17 | 1 | Of Amos, the prophet named as the speaker. | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
 | who | 19–22 | 2 | Introduces the description of Amos’s former work. | KJV / Clear.Bible and unfoldingWord Hebrew alignment (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
@@ -55,8 +55,8 @@ The words of Amos, who was among the herdmen of Tekoa, which he saw concerning I
 | concerning | 68–78 | 8 | About the people named next. | KJV / Clear.Bible and unfoldingWord Hebrew alignment (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | Israel | 79–85 | 9 | Israel, the people addressed by the prophecy. | KJV / KJV phrase and matching unfoldingWord and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | in | 86–88 | 10 | “in the days” locates the action during the named time or period. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 89–92 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| days | 93–97 | 10 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| the | 89–92 | implicit / unaligned | “The” marks “days of Uzziah” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
+| days | 93–97 | 10 | The time of day that it is light, as opposed to the time that it is dark. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 98–100 | 10 | During the reign identified by the next name. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Uzziah | 101–107 | 11 | Uzziah, the Judean king in Amos’s time. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
 | king | 108–112 | 12 | The ruler of the kingdom named next. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -64,14 +64,14 @@ The words of Amos, who was among the herdmen of Tekoa, which he saw concerning I
 | Judah | 116–121 | 13 | Judah as the kingdom ruled by the king named or described in this passage. | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
 | and | 123–126 | 14 | And during the reign identified next. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 127–129 | 14 | “in the days” locates the action during the named time or period. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 130–133 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| days | 134–138 | 14 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| the | 130–133 | implicit / unaligned | “The” marks “days of Jeroboam” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
+| days | 134–138 | 14 | The time of day that it is light, as opposed to the time that it is dark. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 139–141 | 14 | And during the reign identified next. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Jeroboam | 142–150 | 15 | Review displayed dictionary fallback separately | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
+| Jeroboam | 142–150 | 15 | A king identified as a child of Joash. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
 | the | 151–154 | 16 | The man whose father is named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | son | 155–158 | 16 | The man whose father is named next. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 159–161 | 16 | The man whose father is named next. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Joash | 162–167 | 17 | Review displayed dictionary fallback separately | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
+| Joash | 162–167 | 17 | A king identified as a child of Jehoahaz. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
 | king | 168–172 | 18 | The ruler of the kingdom named next. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 173–175 | 19 | Of Israel, the northern kingdom named with Jeroboam. | KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | Israel | 176–182 | 19 | Israel as the kingdom ruled by the king named or described in this passage. | KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
@@ -112,7 +112,7 @@ Hate the evil, and love the good, and establish judgment in the gate: it may be 
 
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
-| Hate | 0–4 | 0 | Review displayed dictionary fallback separately | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
+| Hate | 0–4 | 0 | State in which humans or deities experience hostility towards a person, an object, or a practice. | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
 | the | 5–8 | 1 | What is wrong or harmful to others. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | evil | 9–13 | 1 | What is wrong or harmful to others. | KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | and | 15–18 | 2 | And value or be committed to what follows. | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
@@ -129,8 +129,8 @@ Hate the evil, and love the good, and establish judgment in the gate: it may be 
 | may | 73–76 | 7 | Expresses the possibility of God showing favor after repentance. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | be | 77–79 | 7 | Expresses the possibility of God showing favor after repentance. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | that | 80–84 | 7 | Expresses the possibility of God showing favor after repentance. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 85–88 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| LORD | 89–93 | 9 | Review displayed dictionary fallback separately | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
+| the | 85–88 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
+| LORD | 89–93 | 9 | The personal name of the God of Israel, shown as “LORD” in this verse. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | God | 94–97 | 10 | God, identified by the adjoining personal name LORD, the name YHWH used for Israel’s God. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 98–100 | 10 | God, named as the ruler of the hosts. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | hosts | 101–106 | 11 | The armies or heavenly forces under God’s authority. | KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
@@ -198,8 +198,8 @@ Shall not the land tremble for this, and every one mourn that dwelleth therein? 
 | up | 98–100 | 9 | and the land heaves upward in the comparison. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | wholly | 101–107 | 11 | the entire land, without any part escaping the turmoil. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | as | 108–110 | 10 | compares the movement to a flooding river in the KJV reading. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 111–112 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| flood | 113–118 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 111–112 | implicit / unaligned | the KJV and JPS understand the image as a river in flood; the installed form reads light. |   |
+| flood | 113–118 | implicit / unaligned | the KJV and JPS understand the image as a river in flood; the installed form reads light. |   |
 | and | 120–123 | 12 | and the ground will be churned or tossed about. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | it | 124–126 | 12 | and the ground will be churned or tossed about. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 127–132 | 12 | and the ground will be churned or tossed about. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -248,7 +248,7 @@ And I will plant them upon their land, and they shall no more be pulled up out o
 | And | 0–3 | 0 | and the Lord will establish the people like a lasting planting. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | I | 4–5 | 0 | and the Lord will establish the people like a lasting planting. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | will | 6–10 | 0 | and the Lord will establish the people like a lasting planting. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| plant | 11–16 | 0 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| plant | 11–16 | 0 | Action of placing a seed or small plant in the ground so that it will grow and produce ≈ used symbolically to describe God's act of giving the people of Israel their own land, as promised to their ancestors. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | them | 17–21 | 0 | and the Lord will establish the people like a lasting planting. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | upon | 22–26 | 1 | upon the land where the Lord will establish them. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | their | 27–32 | 2 | the land belonging to the restored people. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -268,7 +268,7 @@ And I will plant them upon their land, and they shall no more be pulled up out o
 | which | 93–98 | 8 | introduces how the people received the land. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | I | 99–100 | 9 | the Lord has granted the land to his people. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | have | 101–105 | 9 | the Lord has granted the land to his people. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| given | 106–111 | 9 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| given | 106–111 | 9 | To transfer objects in their possession to other humans as a free gift or in exchange for something else. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | them | 112–116 | 10 | to the people receiving the land. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | saith | 118–123 | 11 | closes the promise by stating who speaks it. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 124–127 | 12 | the Lord who promises lasting restoration. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |

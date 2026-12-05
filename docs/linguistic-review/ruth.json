@@ -487,7 +487,11 @@
         "evidenceTitles": [
           "KJV / KJV phrase and Berean native positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The time of day that it is light, as opposed to the time that it is dark.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 32,
@@ -723,7 +727,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 92,
@@ -753,7 +761,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“a certain” uses an indefinite article in English. The original has a singular noun with no separate indefinite article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 98,
@@ -789,7 +801,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A male adult animal or human being.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 110,
@@ -2001,7 +2017,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "To gather the ripened crops from the field.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       }
     ],
     "sourceLedger": "docs/shell-108-kjv-book-sources.json"
@@ -2391,7 +2411,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A man identified as a child of Salmon and Rahab from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 16,
@@ -3357,7 +3381,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A david's father identified as a child of Obed from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 32,
@@ -3393,7 +3421,11 @@
         "evidenceTitles": [
           "KJV / edition-specific English tags and corroborated Hebrew positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Jesse and Nahash from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       }
     ],
     "sourceLedger": "docs/shell-108-kjv-book-sources.json"

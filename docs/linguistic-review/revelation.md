@@ -33,30 +33,30 @@ Of the tribe of Aser [were] sealed twelve thousand. Of the tribe of Nepthalim [w
 
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
-| Of | 0–2 | 0 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| the | 3–6 | 1 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| tribe | 7–12 | 1 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| of | 13–15 | 2 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| Of | 0–2 | 0 | In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as: | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| the | 3–6 | 1 | See Thee. [Obs.] Chaucer. Milton. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| tribe | 7–12 | 1 | a social division of (usually preliterate) people. a federation (as of American Indians). (biology) a taxonomic category between a genus and a subfamily. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| of | 13–15 | 2 | In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as: | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 | Aser | 16–20 | 2 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 | sealed | 28–34 | 15 | Marked with a seal identifying them as God’s servants. | Scrivener 1894 Textus Receptus / same verse alternate clause /data/word-study/alignment/kjv-scrivener/NOTICE.md |
-| twelve | 35–41 | 3 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| thousand | 42–50 | 4 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| Of | 52–54 | 5 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| the | 55–58 | 6 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| tribe | 59–64 | 6 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| of | 65–67 | 7 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| twelve | 35–41 | 3 | Cardinal number, where there are twelve instances of a countable entity. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| thousand | 42–50 | 4 | denoting a quantity consisting of 1,000 items or units. the cardinal number that is the product of 10 and 100. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| Of | 52–54 | 5 | In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as: | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| the | 55–58 | 6 | See Thee. [Obs.] Chaucer. Milton. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| tribe | 59–64 | 6 | a social division of (usually preliterate) people. a federation (as of American Indians). (biology) a taxonomic category between a genus and a subfamily. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| of | 65–67 | 7 | In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as: | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 | Nepthalim | 68–77 | 7 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 | sealed | 85–91 | 16 | Marked with a seal identifying them as God’s servants. | Scrivener 1894 Textus Receptus / same verse alternate clause /data/word-study/alignment/kjv-scrivener/NOTICE.md |
-| twelve | 92–98 | 8 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| thousand | 99–107 | 9 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| Of | 109–111 | 10 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| the | 112–115 | 11 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| tribe | 116–121 | 11 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| of | 122–124 | 12 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| twelve | 92–98 | 8 | Cardinal number, where there are twelve instances of a countable entity. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| thousand | 99–107 | 9 | denoting a quantity consisting of 1,000 items or units. the cardinal number that is the product of 10 and 100. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| Of | 109–111 | 10 | In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as: | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| the | 112–115 | 11 | See Thee. [Obs.] Chaucer. Milton. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| tribe | 116–121 | 11 | a social division of (usually preliterate) people. a federation (as of American Indians). (biology) a taxonomic category between a genus and a subfamily. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| of | 122–124 | 12 | In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as: | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 | Manasses | 125–133 | 12 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 | sealed | 141–147 | 17 | Marked with a seal identifying them as God’s servants. | Scrivener 1894 Textus Receptus / same verse alternate clause /data/word-study/alignment/kjv-scrivener/NOTICE.md |
-| twelve | 148–154 | 13 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
-| thousand | 155–163 | 14 | Review displayed dictionary fallback separately | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| twelve | 148–154 | 13 | Cardinal number, where there are twelve instances of a countable entity. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
+| thousand | 155–163 | 14 | denoting a quantity consisting of 1,000 items or units. the cardinal number that is the product of 10 and 100. | KJV / verified KJV clause and grammatical correspondence /data/word-study/alignment/kjv-anchored/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 

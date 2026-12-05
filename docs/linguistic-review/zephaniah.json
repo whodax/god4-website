@@ -358,7 +358,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces the particular message with an article, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 4,
@@ -408,7 +412,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 16,
@@ -518,7 +526,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the particular son, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 51,
@@ -588,7 +600,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the particular son, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 69,
@@ -738,7 +754,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the particular son, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 110,
@@ -908,7 +928,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the particular son, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 152,
@@ -1794,7 +1818,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A place in the area identified as Edom.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 79,
@@ -2024,7 +2052,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the place in the image, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 148,
@@ -2156,7 +2188,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English describes the place with an indefinite article, while Hebrew uses a bare noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 189,
@@ -2207,7 +2243,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the survivors, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 215,
@@ -2283,7 +2323,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The population or community being spoken of as a group.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
       },
       {
         "start": 236,
@@ -2373,7 +2417,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the survivors, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 262,
@@ -3354,7 +3402,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English uses an article as it introduces praise, while Hebrew uses a bare noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 108,

@@ -1,0 +1,54 @@
+{
+  "baseline": "0d69bbbc8bfb2592c5a1a41b4fcd0a076100a982",
+  "editions": {
+    "web": {
+      "eligible": 752223,
+      "verified": 4254,
+      "definitions": 24
+    },
+    "asv": {
+      "eligible": 783821,
+      "verified": 8934,
+      "definitions": 37
+    },
+    "kjv": {
+      "eligible": 763715,
+      "verified": 475665,
+      "definitions": 76575
+    },
+    "ylt": {
+      "eligible": 786940,
+      "verified": 1101,
+      "definitions": 4
+    },
+    "dby": {
+      "eligible": 774598,
+      "verified": 2862,
+      "definitions": 13
+    },
+    "webster": {
+      "eligible": 788005,
+      "verified": 33716,
+      "definitions": 255
+    },
+    "rv": {
+      "eligible": 791291,
+      "verified": 10978,
+      "definitions": 43
+    },
+    "gnv": {
+      "eligible": 783934,
+      "verified": 1207,
+      "definitions": 6
+    },
+    "dra": {
+      "eligible": 889787,
+      "verified": 2424,
+      "definitions": 22
+    }
+  },
+  "ethiopianBooks": 86,
+  "completedOtBooks": 17,
+  "newCoverage": 0,
+  "definitionCountScope": "Direct corpus-tool contextual-definition metric; external contextual-sense coverage is separately verified by the completed-book audit."
+}

@@ -1,0 +1,110 @@
+{
+  "preview": "https://2f0c31d0.god4-us.pages.dev",
+  "runtime": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4",
+  "checked": 15888,
+  "matched": 15888,
+  "failures": [],
+  "manifestSha256": "fd661e4e518cdf2930fe40e3a3857ad274bdc031c750d33b43b08233bfafb392",
+  "robots": "noindex",
+  "exposure": [
+    {
+      "route": "/tools/build-runtime.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-kjv-catalog-route.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-alignment.unit.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-110-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/workers/tts-rate-limit/worker.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/functions/api/tts.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/package.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/wrangler.toml",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/.git/config",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/does-not-exist",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/api/tts",
+      "status": 405,
+      "bytes": 21,
+      "custom404": false,
+      "json": true
+    }
+  ],
+  "initialComparison": {
+    "matched": 15887,
+    "failures": [
+      {
+        "file": "js/vendor/supabase-js-LICENSE",
+        "error": "HTTP 200 / body mismatch"
+      }
+    ]
+  },
+  "replay": {
+    "file": "js/vendor/supabase-js-LICENSE",
+    "result": "matched",
+    "reason": "Canonicalize the Windows line ending of the extensionless license; hosted bytes match the Git source."
+  },
+  "custom404Sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+  "verifiedAssets": 15889,
+  "apiPostValidation": {
+    "status": 400,
+    "error": "Text is required.",
+    "cacheControl": "no-store",
+    "synthesisRequested": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "build": {
+    "command": "",
+    "destination": "",
+    "root": ""
+  },
+  "productionBranch": "main",
+  "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+  "failedBuild": [
+    "HEAD is now at c03f2750 Shell 111: restrict runtime deployment and prepare independent linguistic review",
+    "Success: Finished cloning repository files",
+    "pages_build_output_dir: dist",
+    "No build command specified. Skipping build step.",
+    "Found Functions directory at /functions. Uploading.",
+    "Error: Output directory \"dist\" not found.",
+    "Failed: build output directory not found"
+  ],
+  "acceptedBuild": [
+    "Success: Finished cloning repository files",
+    "No build command specified. Skipping build step.",
+    "Found Functions directory at /functions. Uploading.",
+    "Found _routes.json in output directory. Uploading.",
+    "Uploading... (16399/16455)",
+    "Uploading... (16418/16455)",
+    "Uploading... (16437/16455)",
+    "Uploading... (16455/16455)",
+    "✨ Success! Uploaded 56 files (16399 already uploaded) (1.71 sec)"
+  ]
+}

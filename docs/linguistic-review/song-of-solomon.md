@@ -70,7 +70,7 @@ Spikenard and saffron; calamus and cinnamon, with all trees of frankincense; myr
 | frankincense | 63–75 | 7 | Of frankincense, a fragrant resin. | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
 | myrrh | 77–82 | 8 | A fragrant resin used as perfume. | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
 | and | 83–86 | 9 | And fragrant aloeswood, a scented wood. | KJV / Clear.Bible and unfoldingWord Hebrew alignment (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| aloes | 87–92 | 9 | Review displayed dictionary fallback separately | KJV / Clear.Bible and unfoldingWord Hebrew alignment (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| aloes | 87–92 | 9 | Chips of fragrant wood, from the aloe tree (agarwood). | KJV / Clear.Bible and unfoldingWord Hebrew alignment (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | with | 94–98 | 10 | Along with the remaining scented materials. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | all | 99–102 | 11 | Includes every kind of the quality described. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 103–106 | 12 | The finest or most prized. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |

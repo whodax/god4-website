@@ -214,7 +214,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 16,
@@ -310,7 +314,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet identified as a child of Pethuel.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 39,
@@ -320,7 +328,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “son of Pethuel” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 43,
@@ -932,7 +944,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English uses an article with the divine title.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 38,
@@ -1242,7 +1258,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "interjection",
+          "definition": "English uses a separate word of direct address in the prayer.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 120,
@@ -1258,7 +1278,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The personal name of the God of Israel, shown as “LORD” in this verse.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
       },
       {
         "start": 126,
@@ -2101,7 +2125,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English uses an article with the divine title.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 67,

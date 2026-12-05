@@ -359,7 +359,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “days of Ahasuerus” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 27,
@@ -375,7 +379,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic syntactic position"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The time of day that it is light, as opposed to the time that it is dark.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 32,
@@ -1357,7 +1365,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "An opportunity or obligation to do something that comes successively to each of a number of people.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 27,
@@ -1894,7 +1906,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The time of day that it is light, as opposed to the time that it is dark.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 163,
@@ -2549,7 +2565,11 @@
         "evidenceTitles": [
           "KJV / KJV lexical scope and independently positioned Berean morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A woman identified as a child of Abihail.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 22,
@@ -3764,7 +3784,11 @@
         "evidenceTitles": [
           "KJV / KJV lexical scope and independently positioned Berean morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A day used as a unit when counting time in this passage.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
       },
       {
         "start": 172,

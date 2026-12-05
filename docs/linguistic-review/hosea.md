@@ -39,37 +39,37 @@ The word of the LORD that came unto Hosea, the son of Beeri, in the days of Uzzi
 | The | 0–3 | 0 | the prophetic message received by Hosea. | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
 | word | 4–8 | 0 | The message spoken by YHWH. The passage describes its delivery or calls people to hear it. | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
 | of | 9–11 | 0 | the prophetic message received by Hosea. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 12–15 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 12–15 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 16–20 | 1 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | that | 21–25 | 2 | introduces what happened to the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | came | 26–30 | 3 | was delivered or made known to the prophet. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | unto | 31–35 | 4 | to Hosea as recipient. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Hosea | 36–41 | 5 | Review displayed dictionary fallback separately | KJV / KJV phrase and matching unfoldingWord and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
-| the | 43–46 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| Hosea | 36–41 | 5 | A prophet identified as a child of Beeri. | KJV / KJV phrase and matching unfoldingWord and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
+| the | 43–46 | implicit / unaligned | “The” marks “son of Beeri” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
 | son | 47–50 | 6 | A son or male descendant identified by his relationship to Beeri. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 51–53 | 7 | Beeri, Hosea's father. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Beeri | 54–59 | 7 | Beeri, Hosea's father. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | in | 61–63 | 8 | “in the days” locates the action during the named time or period. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 64–67 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| days | 68–72 | 8 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| the | 64–67 | implicit / unaligned | “The” marks “days of Uzziah” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
+| days | 68–72 | 8 | The time of day that it is light, as opposed to the time that it is dark. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 73–75 | 9 | Uzziah, the first king of Judah listed. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Uzziah | 76–82 | 9 | Uzziah, the first king of Judah listed. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
-| Jotham | 84–90 | 10 | Review displayed dictionary fallback separately | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
-| Ahaz | 92–96 | 11 | Review displayed dictionary fallback separately | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
+| Jotham | 84–90 | 10 | A king identified as a child of Uzziah and Jerusha from the tribe of Judah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
+| Ahaz | 92–96 | 11 | A king identified as a child of Jotham from the tribe of Judah. | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
 | Hezekiah | 104–112 | 12 | Hezekiah, the last ruler of Judah listed. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | kings | 114–119 | 13 | A series or group of royal rulers identified by the people or territory they govern. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 120–122 | 14 | Judah, the southern kingdom ruled by those kings. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Judah | 123–128 | 14 | Judah, the southern kingdom ruled by those kings. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | and | 130–133 | 15 | and during the reign of the other king named. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 134–136 | 15 | “in the days” locates the action during the named time or period. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 137–140 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| days | 141–145 | 15 | Review displayed dictionary fallback separately | KJV / KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
+| the | 137–140 | implicit / unaligned | “The” marks “days of Jeroboam” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
+| days | 141–145 | 15 | The time of day that it is light, as opposed to the time that it is dark. | KJV / KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | of | 146–148 | 15 | and during the reign of the other king named. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Jeroboam | 149–157 | 16 | Review displayed dictionary fallback separately | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
-| the | 158–161 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| Jeroboam | 149–157 | 16 | A king identified as a child of Joash. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
+| the | 158–161 | implicit / unaligned | “The” marks “son of Joash” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
 | son | 162–165 | 17 | A son or male descendant identified by his relationship to Joash. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 166–168 | 17 | Jeroboam as the male child of Joash. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Joash | 169–174 | 18 | Review displayed dictionary fallback separately | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
+| Joash | 169–174 | 18 | A king identified as a child of Jehoahaz. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
 | king | 176–180 | 19 | The ruler of the kingdom named next. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | of | 181–183 | 19 | the ruler of the northern kingdom named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Israel | 184–190 | 20 | Israel as the kingdom ruled by the king named or described in this passage. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -109,7 +109,7 @@ And the pride of Israel doth testify to his face: therefore shall Israel and Eph
 | of | 14–16 | 1 | the arrogance exposed by Israel's conduct. | KJV / KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | Israel | 17–23 | 2 | the first Israel, the people whose pride bears witness. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | doth | 24–28 | 0 | the pride acts like a witness confronting its owner. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| testify | 29–36 | 0 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| testify | 29–36 | 0 | To provide evidence in court. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 37–39 | 3 | directly to Israel's face where it cannot be ignored. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | his | 40–43 | 3 | directly to Israel's face where it cannot be ignored. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | face | 44–48 | 3 | directly to Israel's face where it cannot be ignored. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -202,7 +202,7 @@ Who [is] wise, and he shall understand these [things]? prudent, and he shall kno
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
 | Who | 0–3 | 0 | invites anyone who has wisdom to consider the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| wise | 9–13 | 1 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| wise | 9–13 | 1 | State in which humans, deities or animals have a certain level of wisdom, intelligence, or proficiency. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 15–18 | 2 | let that person grasp the meaning of the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | he | 19–21 | 2 | let that person grasp the meaning of the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 22–27 | 2 | let that person grasp the meaning of the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -219,8 +219,8 @@ Who [is] wise, and he shall understand these [things]? prudent, and he shall kno
 | ways | 96–100 | 8 | the Lord's paths or standards for conduct. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 101–103 | 8 | the Lord's paths or standards for conduct. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 104–107 | 9 | the Lord whose ways guide the people. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| LORD | 108–112 | 9 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| right | 119–124 | 7 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| LORD | 108–112 | 9 | The personal name of the God of Israel, shown as “LORD” in this verse. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| right | 119–124 | 7 | State in which an event is morally and ethically right. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 126–129 | 10 | and people who follow what is right. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 130–133 | 10 | and people who follow what is right. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | just | 134–138 | 10 | and people who follow what is right. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |

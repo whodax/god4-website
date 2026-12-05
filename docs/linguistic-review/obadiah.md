@@ -33,13 +33,13 @@ The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a 
 
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
-| The | 0–3 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| The | 0–3 | implicit / unaligned | “The” marks “vision of Obadiah” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
 | vision | 4–10 | 0 | A revelation that the prophet receives and reports. | KJV / KJV scope and equivalent STEP Bible morphology notation, KJV scope and independently agreeing phrase positions, KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | of | 11–13 | 0 | Links the revelation to Obadiah, the prophet who received it. | KJV / KJV scope and equivalent STEP Bible morphology notation, KJV scope and independently agreeing phrase positions, KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | Obadiah | 14–21 | 1 | The prophet named as the recipient of this vision. | KJV / KJV scope and equivalent STEP Bible morphology notation, KJV scope and independently agreeing phrase positions, KJV scope and independently positioned STEP Bible gloss components /data/word-study/alignment/kjv-scopes/NOTICE.md |
 | Thus | 23–27 | 2 | In these words. It introduces the LORD’s message about Edom. | KJV with ASV and STEP positioned Hebrew or Aramaic correspondence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | saith | 28–33 | 3 | Introduces a message from YHWH in the words that follow. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 34–37 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 34–37 | implicit / unaligned | Identifies Lord as the specific sovereign speaking. English introduces the title with an article. |   |
 | Lord | 38–42 | 4 | Lord, the title that expresses God’s authority in this address. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | GOD | 43–46 | 5 | The divine name, printed GOD after the title Lord in this verse. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | concerning | 47–57 | 6 | About or directed toward Edom, the subject of the prophecy. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -47,13 +47,13 @@ The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a 
 | We | 64–66 | 8 | The speaker and those with him who received the report. Their number is expressed in the Hebrew verb. | KJV / CrossWire KJV and independent positioned Hebrew or Aramaic scopes /data/word-study/alignment/kjv-convergence/NOTICE.md |
 | have | 67–71 | 8 | With heard, describes the report as already received. | KJV / CrossWire KJV and independent positioned Hebrew or Aramaic scopes /data/word-study/alignment/kjv-convergence/NOTICE.md |
 | heard | 72–77 | 8 | Received the report, which is traced to the LORD. | KJV / CrossWire KJV and independent positioned Hebrew or Aramaic scopes /data/word-study/alignment/kjv-convergence/NOTICE.md |
-| a | 78–79 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 78–79 | implicit / unaligned | Introduces a single report. The Hebrew report noun does not carry an article. |   |
 | rumour | 80–86 | 7 | A report or message that has reached the speakers. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | from | 87–91 | 9 | Identifies the LORD as the source of the report. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 92–95 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 92–95 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 96–100 | 10 | YHWH, Israel’s God, to whom the action or statement is directed. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | and | 102–105 | 11 | Adds the sending of an envoy to the report just received. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| an | 106–108 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| an | 106–108 | implicit / unaligned | Introduces a messenger. The Hebrew envoy noun does not carry an article. |   |
 | ambassador | 109–119 | 11 | A messenger sent to rally the nations against Edom. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | is | 120–122 | 13 | With sent, marks the passive. The envoy is the one dispatched. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | sent | 123–127 | 13 | Dispatched to carry a call to the nations. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
@@ -70,7 +70,7 @@ The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a 
 | against | 176–183 | 16 | Marks Edom as the target of the military action. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | her | 184–187 | 16 | Edom, referred to as feminine in this call to battle. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 188–190 | 17 | Indicates battle as the purpose of gathering against Edom. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| battle | 191–197 | 17 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| battle | 191–197 | 17 | Armed conflict between different countries or different groups within a country. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 
@@ -108,9 +108,9 @@ In the day that thou stoodest on the other side, in the day that the strangers c
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
 | In | 0–2 | 0 | Introduces the time when Edom stood aloof. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 3–6 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 3–6 | implicit / unaligned | Identifies the specific day described in the next words. Hebrew expresses it as a construct. |   |
 | day | 7–10 | 0 | The occasion on which Edom stood aside during Jerusalem’s fall. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| that | 11–15 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| that | 11–15 | implicit / unaligned | English opens a clause specifying the day. Hebrew expresses the occasion as the day of Edom’s standing. |   |
 | thou | 16–20 | 1 | Edom, the one who stood apart. The Hebrew expresses this subject with a suffix. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | stoodest | 21–29 | 1 | Stood or took a position, here apart from those under attack. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | on | 30–32 | 2 | Apart from the people under attack. Edom stood aside instead of helping. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -118,10 +118,10 @@ In the day that thou stoodest on the other side, in the day that the strangers c
 | other | 37–42 | 2 | Apart from the people under attack. Edom stood aside instead of helping. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | side | 43–47 | 2 | Apart from the people under attack. Edom stood aside instead of helping. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 49–51 | 3 | Introduces the second description of the day when foreigners entered Jerusalem. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 52–55 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 52–55 | implicit / unaligned | Identifies the same day, now described by the foreigners’ actions. Hebrew uses a construct. |   |
 | day | 56–59 | 3 | The occasion on which the foreigners took what belonged to Jerusalem. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| that | 60–64 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| the | 65–68 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| that | 60–64 | implicit / unaligned | English opens a clause describing the raid. Hebrew relates the day to an infinitive meaning to take captive. |   |
+| the | 65–68 | implicit / unaligned | Introduces the specific outsiders who took part in the raid. The Hebrew adjective used as a noun has no article. |   |
 | strangers | 69–78 | 5 | Foreign invaders who carried off what belonged to Jerusalem. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | carried | 79–86 | 4 | Took away as captives or spoil after the attack. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | away | 87–91 | 4 | Took away as captives or spoil after the attack. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -131,14 +131,14 @@ In the day that thou stoodest on the other side, in the day that the strangers c
 | and | 112–115 | 7 | Adds the entry of foreigners to the removal of what belonged to Jerusalem. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | foreigners | 116–126 | 7 | People from other nations who came into Jerusalem as invaders. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | entered | 127–134 | 8 | Came in, as enemies entering the city. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| into | 135–139 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| into | 135–139 | implicit / unaligned | English marks movement through the gates as entry into the city. The Hebrew uses the verb of coming followed by gates. |   |
 | his | 140–143 | 9 | Belonging to Jerusalem, the city the invaders entered. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | gates | 144–149 | 9 | The entrances of Jerusalem. The KJV uses the plural reading of the Hebrew word. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 151–154 | 10 | Joins the casting of lots to the other acts of the invaders. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | cast | 155–159 | 12 | Threw or drew lots to decide who would get a share. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | lots | 160–164 | 13 | Objects used in deciding shares by chance. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | upon | 165–169 | 10 | Identifies Jerusalem as the city over which the lots were cast. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Jerusalem | 170–179 | 11 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| Jerusalem | 170–179 | 11 | The city of Jerusalem in the hill country of Judah. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | even | 181–185 | 14 | Also or even. It singles out Edom as joining the conduct of the invaders. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thou | 186–190 | 15 | You, referring to Edom as the one compared with the invaders. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | as | 198–200 | 16 | Like. It compares Edom’s conduct to the conduct of one of the invaders. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -181,10 +181,10 @@ And saviours shall come up on mount Zion to judge the mount of Esau; and the kin
 | up | 24–26 | 0 | Go up to the elevated place named as Zion. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | on | 27–29 | 2 | Identifies the mountain as the place of the ascent. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | mount | 30–35 | 2 | The mountain or highland named next, which identifies the location in the passage. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Zion | 36–40 | 3 | Review displayed dictionary fallback separately | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
+| Zion | 36–40 | 3 | The city of Jerusalem in the hill country of Judah. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | to | 41–43 | 4 | Introduces the purpose of the deliverers’ ascent. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| judge | 44–49 | 4 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 50–53 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| judge | 44–49 | 4 | To settle disputes found among a group of people, which often is a metonym for exercising leadership over that group. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| the | 50–53 | implicit / unaligned | Introduces the particular mountain region identified with Esau. Hebrew uses a construct. |   |
 | mount | 54–59 | 6 | The hill country of Esau, the region over which judgment is exercised. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 60–62 | 7 | Identifies the hill country with Esau and his descendants. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | Esau | 63–67 | 7 | Esau, whose name identifies the region and people being judged. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
@@ -193,7 +193,7 @@ And saviours shall come up on mount Zion to judge the mount of Esau; and the kin
 | kingdom | 77–84 | 10 | Kingship or the authority to rule, declared here to belong to the LORD. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 85–90 | 8 | Promises that the kingship will belong to the LORD. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | be | 91–93 | 8 | Promises that the kingship will belong to the LORD. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 94–97 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 94–97 | implicit / unaligned | Introduces the divine name in the English possessive. Hebrew expresses ownership with a preposition on the name. |   |
 | LORD’s | 98–104 | 9 | Belonging to the LORD, who is declared to possess royal authority. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence

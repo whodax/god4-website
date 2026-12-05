@@ -84,7 +84,7 @@ Take ye the spoil of silver, take the spoil of gold: for [there is] none end of 
 | out | 102–105 | 8 | From every kind of thing in the collection of valuables. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 106–108 | 8 | From every kind of thing in the collection of valuables. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | all | 109–112 | 8 | From every kind of thing in the collection of valuables. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 113–116 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 113–116 | implicit / unaligned | Introduces the particular valuable objects in English. Hebrew uses a construct phrase. |   |
 | pleasant | 117–125 | 10 | Precious or desirable, describing the vessels available as spoil. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | furniture | 126–135 | 9 | Objects, vessels, or household goods that can be taken as spoil. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
@@ -131,17 +131,17 @@ Correction ID, exact occurrence, proposed owner/gloss, reasoning and witness: __
 | thy | 37–40 | 4 | Nineveh’s own wound, an image for the disaster that has overtaken it. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | wound | 41–46 | 4 | Nineveh’s own wound, an image for the disaster that has overtaken it. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | is | 47–49 | 3 | Severe or grievous, describing the city’s wound. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| grievous | 50–58 | 3 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| grievous | 50–58 | 3 | State in which an event is very serious in nature. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | all | 60–63 | 5 | Includes every person who hears what has happened to the city. | KJV with ASV and STEP positioned Hebrew or Aramaic correspondence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | that | 64–68 | 6 | Those who hear the news of Nineveh’s downfall. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| hear | 69–73 | 6 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 74–77 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| hear | 69–73 | 6 | Process or action by which living creatures perceive something, primarily --though not necessarily exclusively-- with their ears, either as a spontaneous incident or as the result of focusing the ears on something. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| the | 74–77 | implicit / unaligned | Introduces the particular report in English. Hebrew marks the noun with a possessive suffix. |   |
 | bruit | 78–83 | 7 | The news or report about Nineveh that reaches other peoples. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 84–86 | 7 | The news or report about Nineveh that reaches other peoples. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thee | 87–91 | 7 | The news or report about Nineveh that reaches other peoples. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 92–97 | 8 | Will strike their hands together in celebration of Nineveh’s fall. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | clap | 98–102 | 8 | Will strike their hands together in celebration of Nineveh’s fall. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 103–106 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 103–106 | implicit / unaligned | Introduces the hands used for the clapping. The Hebrew noun is bare. |   |
 | hands | 107–112 | 9 | The palm or hand struck in the gesture of clapping. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | over | 113–117 | 10 | Over you, Nineveh, the object of the celebration. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thee | 118–122 | 10 | Over you, Nineveh, the object of the celebration. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -153,7 +153,7 @@ Correction ID, exact occurrence, proposed owner/gloss, reasoning and witness: __
 | thy | 147–150 | 16 | The evil or cruelty Nineveh imposed on other peoples. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | wickedness | 151–161 | 16 | The evil or cruelty Nineveh imposed on other peoples. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | passed | 162–168 | 15 | Has passed over or reached the people affected by the city’s evil. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| continually | 169–180 | 17 | Review displayed dictionary fallback separately | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
+| continually | 169–180 | 17 | State in which an activity endures for an extended amount of time or is repeated on a regular basis. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 

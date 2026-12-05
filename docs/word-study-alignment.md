@@ -1,5 +1,7 @@
 # Word Study layout and exact alignment
 
+Current engineering status and source precedence: [Shell 111](shell-111-engineering.md). Current whole-book coverage: [Shell 110 inventory](shell-110-kjv-ranked-inventory.json). Independent human review is pending under the [linguistic review process](linguistic-review/README.md). Sections below preserve milestone history and must not be read as the current corpus-size inventory or as human linguistic sign-off.
+
 The selected English verse stays in the same Word Study panel. Its reference,
 Original Language heading and alignment status share one measured context block.
 The Close header remains above that block; original tokens and lexical definitions

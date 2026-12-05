@@ -41,7 +41,7 @@ Now it came to pass in the days when the judges ruled, that there was a famine i
 | pass | 15–19 | 0 | Introduces what happened at the start of the story. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 20–22 | 1 | “in the days” locates the action during the named time or period. | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | the | 23–26 | 1 | In the period marked by the rule described next. | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
-| days | 27–31 | 1 | Review displayed dictionary fallback separately | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
+| days | 27–31 | 1 | The time of day that it is light, as opposed to the time that it is dark. | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | when | 32–36 | 3 | When Israel was led by the judges. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | the | 37–40 | 3 | When Israel was led by the judges. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | judges | 41–47 | 3 | When Israel was led by the judges. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
@@ -53,11 +53,11 @@ Now it came to pass in the days when the judges ruled, that there was a famine i
 | famine | 72–78 | 5 | An extended shortage of food. | KJV with ASV and STEP positioned Hebrew or Aramaic correspondence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 79–81 | 6 | “in the land” locates the action or situation within the place named. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 82–85 | 6 | In the country where the family lived. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| land | 86–90 | 6 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| land | 86–90 | 6 | The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | And | 92–95 | 7 | The man left his home for another place. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 96–97 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 96–97 | implicit / unaligned | “a certain” uses an indefinite article in English. The original has a singular noun with no separate indefinite article. |   |
 | certain | 98–105 | 8 | An individual introduced at this point in the account. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| man | 106–109 | 8 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| man | 106–109 | 8 | A male adult animal or human being. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 110–112 | 9 | From the place where the man lived. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Beth-lehem-judah | 113–129 | 9, 10, 11 | Bethlehem in Judah, the family’s home. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | went | 130–134 | 7 | The man left his home for another place. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -138,7 +138,7 @@ And Ruth the Moabitess said, He said unto me also, Thou shalt keep fast by my yo
 | ended | 105–110 | 14 | The workers have completed the harvest. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | all | 111–114 | 16 | The whole of what is specified here as “my harvest” is included. | KJV with ASV and STEP positioned Hebrew or Aramaic correspondence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | my | 115–117 | 19 | Belonging to Boaz, the owner of the crop. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| harvest | 118–125 | 17 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| harvest | 118–125 | 17 | To gather the ripened crops from the field. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 
@@ -178,7 +178,7 @@ Then said Boaz, What day thou buyest the field of the hand of Naomi, thou must b
 |---|---|---|---|---|
 | Then | 0–4 | 0 | Introduces Boaz’s clarification about the agreement. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | said | 5–9 | 0 | Introduces Boaz’s clarification about the agreement. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| Boaz | 10–14 | 1 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| Boaz | 10–14 | 1 | A man identified as a child of Salmon and Rahab from the tribe of Judah. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | What | 16–20 | 2 | When or on the day the transaction occurs. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | day | 21–24 | 2 | When or on the day the transaction occurs. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thou | 25–29 | 3 | You buy or take ownership of the property. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -245,9 +245,9 @@ And Obed begat Jesse, and Jesse begat David.
 | begat | 9–14 | 1 | Became the father of the next person named in this family line. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Jesse | 15–20 | 3 | Jesse, named as the son of Obed. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 22–25 | 4 | And Jesse, now named as the father of David. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| Jesse | 26–31 | 4 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| Jesse | 26–31 | 4 | A david's father identified as a child of Obed from the tribe of Judah. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | begat | 32–37 | 5 | Became the father of the next person named in this family line. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| David | 38–43 | 7 | Review displayed dictionary fallback separately | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
+| David | 38–43 | 7 | A king identified as a child of Jesse and Nahash from the tribe of Judah. | KJV / edition-specific English tags and corroborated Hebrew positions /data/word-study/alignment/growth/NOTICE.md |
 
 Reviewer decision: [ ] Accept [ ] Correct [ ] Disputed [ ] Need evidence
 

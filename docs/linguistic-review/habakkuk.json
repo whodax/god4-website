@@ -169,7 +169,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet from the time of the Divided Monarchy.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 26,
@@ -205,7 +209,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Male person speaking on behalf of a deity.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 38,
@@ -488,7 +496,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces a settlement with a, while Hebrew uses a bare noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 27,
@@ -598,7 +610,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces a city with a, while Hebrew has a bare noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 62,
@@ -869,7 +885,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces the divine title with an article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 4,

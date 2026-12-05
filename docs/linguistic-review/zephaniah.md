@@ -35,20 +35,20 @@ The word of the LORD which came unto Zephaniah the son of Cushi, the son of Geda
 
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
-| The | 0–3 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| The | 0–3 | implicit / unaligned | English introduces the particular message with an article, while Hebrew uses a construct noun. |   |
 | word | 4–8 | 0 | The message spoken by YHWH. The passage describes its delivery or calls people to hear it. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 9–11 | 0 | The prophetic message attributed to the LORD. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 12–15 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 12–15 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 16–20 | 1 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | which | 21–26 | 2 | Introduces how the message reached the prophet. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | came | 27–31 | 3 | Was delivered or came as a message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | unto | 32–36 | 4 | Identifies Zephaniah as the recipient. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Zephaniah | 37–46 | 5 | Zephaniah, the prophet who receives the message. | KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| the | 47–50 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 47–50 | implicit / unaligned | English identifies the particular son, while Hebrew uses a construct noun. |   |
 | son | 51–54 | 6 | Son or descendant of Cushi. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 55–57 | 6 | Son or descendant of Cushi. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Cushi | 58–63 | 7 | Cushi, named as Zephaniah’s father. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
-| the | 65–68 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 65–68 | implicit / unaligned | English identifies the particular son, while Hebrew uses a construct noun. |   |
 | son | 69–72 | 8 | Son or descendant of Gedaliah. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 73–75 | 9 | Gedaliah, the ancestor named after Cushi. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Gedaliah | 76–84 | 9 | Gedaliah, the ancestor named after Cushi. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
@@ -56,7 +56,7 @@ The word of the LORD which came unto Zephaniah the son of Cushi, the son of Geda
 | son | 90–93 | 10 | A son or male descendant identified by his relationship to Amariah. | KJV / KJV phrase and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | of | 94–96 | 11 | Amariah, the ancestor named after Gedaliah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Amariah | 97–104 | 11 | Amariah, the ancestor named after Gedaliah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
-| the | 106–109 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 106–109 | implicit / unaligned | English identifies the particular son, while Hebrew uses a construct noun. |   |
 | son | 110–113 | 12 | Identifies Amariah as the son of the man named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 114–116 | 12 | Identifies Amariah as the son of the man named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Hizkiah | 117–124 | 13 | Hizkiah, also spelled Hezekiah in other renderings of this name. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -65,7 +65,7 @@ The word of the LORD which came unto Zephaniah the son of Cushi, the son of Geda
 | days | 133–137 | 14 | During the reign of the king named next. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | of | 138–140 | 15 | Josiah, king of Judah when the prophet received the message. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Josiah | 141–147 | 15 | Josiah, king of Judah when the prophet received the message. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
-| the | 148–151 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 148–151 | implicit / unaligned | English identifies the particular son, while Hebrew uses a construct noun. |   |
 | son | 152–155 | 16 | Identifies Josiah as Amon’s son. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 156–158 | 17 | Amon, the father of Josiah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Amon | 159–163 | 17 | Amon, the father of Josiah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
@@ -131,7 +131,7 @@ Therefore [as] I live, saith the LORD of hosts, the God of Israel, Surely Moab s
 | of | 56–58 | 7 | Israel, whose God pronounces judgment. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | Israel | 59–65 | 7 | Israel, whose God pronounces judgment. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | Surely | 67–73 | 8 | Marks the certainty of the judgments announced. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Moab | 74–78 | 9 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| Moab | 74–78 | 9 | A place in the area identified as Edom. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 79–84 | 11 | Will come to be in the condition described next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | be | 85–87 | 11 | Will come to be in the condition described next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | as | 88–90 | 10 | Like Sodom, a city remembered for its destruction. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -143,26 +143,26 @@ Therefore [as] I live, saith the LORD of hosts, the God of Israel, Surely Moab s
 | Ammon | 118–123 | 13 | Ammon, whose descendants are threatened with ruin. | KJV with exact STEP Bible proper-name evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | as | 124–126 | 14 | Like Gomorrah, another city remembered for its destruction. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Gomorrah | 127–135 | 14 | Like Gomorrah, another city remembered for its destruction. | KJV with exact STEP Bible proper-name evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 144–147 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 144–147 | implicit / unaligned | English identifies the place in the image, while Hebrew uses a construct noun. |   |
 | breeding | 148–156 | 15 | A place overgrown or taken over by nettles. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 157–159 | 15 | A place overgrown or taken over by nettles. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | nettles | 160–167 | 16 | Stinging plants growing where the land is deserted. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 169–172 | 17, 18 | And pits or deposits of salt in the deserted land. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | saltpits | 173–181 | 17, 18 | And pits or deposits of salt in the deserted land. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 183–186 | 19 | And a place left ruined or empty. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 187–188 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 187–188 | implicit / unaligned | English describes the place with an indefinite article, while Hebrew uses a bare noun. |   |
 | perpetual | 189–198 | 20, 21 | Lasting indefinitely, depicting the land’s desolation. | KJV with verified correspondence for the whole phrase /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | desolation | 199–209 | 19 | And a place left ruined or empty. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 211–214 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 211–214 | implicit / unaligned | English identifies the survivors, while Hebrew uses a construct noun. |   |
 | residue | 215–222 | 22 | The surviving portion of the people. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 223–225 | 22 | The surviving portion of the people. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | my | 226–228 | 23 | The people the LORD calls his own. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| people | 229–235 | 23 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| people | 229–235 | 23 | The population or community being spoken of as a group. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 236–241 | 24 | The survivors will take spoil from Moab and Ammon. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | spoil | 242–247 | 24 | The survivors will take spoil from Moab and Ammon. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | them | 248–252 | 24 | The survivors will take spoil from Moab and Ammon. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 254–257 | 25 | And the surviving part of the nation. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 258–261 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 258–261 | implicit / unaligned | English identifies the survivors, while Hebrew uses a construct noun. |   |
 | remnant | 262–269 | 25 | And the surviving part of the nation. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 270–272 | 25 | And the surviving part of the nation. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | my | 273–275 | 26 | The nation the LORD calls his own. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -232,7 +232,7 @@ At that time will I bring you [again], even in the time that I gather you: for I
 | a | 95–96 | 10 | A good name or reputation. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | name | 97–101 | 10 | A good name or reputation. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 102–105 | 11 | And praise or public honor. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 106–107 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 106–107 | implicit / unaligned | English uses an article as it introduces praise, while Hebrew uses a bare noun. |   |
 | praise | 108–114 | 11 | And praise or public honor. | KJV / KJV scope and Berean Hebrew or Aramaic morphology /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | among | 115–120 | 12 | Among all of the peoples named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | all | 121–124 | 12 | Among all of the peoples named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |

@@ -1001,7 +1001,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the particular valuable objects in English. Hebrew uses a construct phrase.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 117,
@@ -1537,7 +1541,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "State in which an event is very serious in nature.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 60,
@@ -1593,7 +1601,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic syntactic position"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Process or action by which living creatures perceive something, primarily --though not necessarily exclusively-- with their ears, either as a spontaneous incident or as the result of focusing the ears on something.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 74,
@@ -1603,7 +1615,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the particular report in English. Hebrew marks the noun with a possessive suffix.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 78,
@@ -1713,7 +1729,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the hands used for the clapping. The Hebrew noun is bare.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 107,
@@ -1949,7 +1969,11 @@
         "evidenceTitles": [
           "KJV / KJV scope and STEP Bible native position and gloss"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "State in which an activity endures for an extended amount of time or is repeated on a regular basis.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       }
     ],
     "sourceLedger": "docs/shell-106-kjv-book-sources.json"

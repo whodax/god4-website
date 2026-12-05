@@ -435,7 +435,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 16,
@@ -531,7 +535,11 @@
         "evidenceTitles": [
           "KJV / KJV phrase and matching unfoldingWord and Berean native positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet identified as a child of Beeri.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 43,
@@ -541,7 +549,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “son of Beeri” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 47,
@@ -631,7 +643,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “days of Uzziah” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 68,
@@ -647,7 +663,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The time of day that it is light, as opposed to the time that it is dark.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 73,
@@ -703,7 +723,11 @@
         "evidenceTitles": [
           "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Uzziah and Jerusha from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 92,
@@ -719,7 +743,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Jotham from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 104,
@@ -849,7 +877,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “days of Jeroboam” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 141,
@@ -865,7 +897,11 @@
         "evidenceTitles": [
           "KJV / KJV scope and independently positioned STEP Bible gloss components"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The time of day that it is light, as opposed to the time that it is dark.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 146,
@@ -901,7 +937,11 @@
         "evidenceTitles": [
           "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Joash.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 158,
@@ -911,7 +951,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “son of Joash” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 162,
@@ -967,7 +1011,11 @@
         "evidenceTitles": [
           "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Jehoahaz.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 176,
@@ -1381,7 +1429,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "To provide evidence in court.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 37,
@@ -2476,7 +2528,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "State in which humans, deities or animals have a certain level of wisdom, intelligence, or proficiency.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 15,
@@ -2812,7 +2868,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The personal name of the God of Israel, shown as “LORD” in this verse.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
       },
       {
         "start": 119,
@@ -2828,7 +2888,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic sequence and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "State in which an event is morally and ethically right.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 126,

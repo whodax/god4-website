@@ -36,12 +36,12 @@ The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ah
 | The | 0–3 | 0 | The divine message that Micah received. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | word | 4–8 | 0 | The message spoken by YHWH. The passage describes its delivery or calls people to hear it. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 9–11 | 0 | The divine message that Micah received. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 12–15 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 12–15 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 16–20 | 1 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | that | 21–25 | 2 | Introduces what happened to the Lord’s message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | came | 26–30 | 3 | Reached or was communicated to the prophet. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 31–33 | 4 | To the person who received the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Micah | 34–39 | 5 | Review displayed dictionary fallback separately | KJV / KJV phrase and matching unfoldingWord and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
+| Micah | 34–39 | 5 | A prophet from the time of the Divided Monarchy. | KJV / KJV phrase and matching unfoldingWord and Berean native positions /data/word-study/alignment/kjv-phrases/NOTICE.md |
 | the | 40–43 | 6 | The name for someone from Moresheth, Micah’s home. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | Morasthite | 44–54 | 6 | The name for someone from Moresheth, Micah’s home. | KJV / KJV scope and STEP Bible native position and gloss /data/word-study/alignment/kjv-residual/NOTICE.md |
 | in | 55–57 | 7 | “in the days” locates the action during the named time or period. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
@@ -49,7 +49,7 @@ The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ah
 | days | 62–66 | 7 | During the period when the named kings ruled. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | of | 67–69 | 8 | Of Jotham, one of the kings of Judah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Jotham | 70–76 | 8 | Of Jotham, one of the kings of Judah. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
-| Ahaz | 78–82 | 9 | Review displayed dictionary fallback separately | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
+| Ahaz | 78–82 | 9 | A king identified as a child of Jotham from the tribe of Judah. | KJV / CrossWire KJV English corroborated by unfoldingWord Hebrew positions /data/word-study/alignment/kjv-advancement/NOTICE.md |
 | Hezekiah | 90–98 | 10 | Hezekiah, the king of Judah who followed Ahaz. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | kings | 100–105 | 11 | A series or group of royal rulers identified by the people or territory they govern. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 106–108 | 11 | The rulers over the southern kingdom named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -93,18 +93,18 @@ But they know not the thoughts of the LORD, neither understand they his counsel:
 |---|---|---|---|---|
 | But | 0–3 | 0 | Turns from the enemies’ plans to what they fail to grasp. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | they | 4–8 | 2 | The nations understand, which the next negative denies. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| know | 9–13 | 2 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| know | 9–13 | 2 | Process by which humans or deities acquire information about other humans, deities, or certain facts, which is stored in the mind. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | not | 14–17 | 1 | Denies that the nations know what the Lord intends. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 18–21 | 3 | The plans or intentions of the Lord. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thoughts | 22–30 | 3 | The plans or intentions of the Lord. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 31–33 | 3 | The plans or intentions of the Lord. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 34–37 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| LORD | 38–42 | 4 | Review displayed dictionary fallback separately | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
+| the | 34–37 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
+| LORD | 38–42 | 4 | The personal name of the God of Israel, shown as “LORD” in this verse. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | neither | 44–51 | 5 | Adds another denial about the nations’ understanding. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| understand | 52–62 | 6 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| understand | 52–62 | 6 | Process by which someone gains knowledge and understanding by observing carefully in order to see through the outward appearance of things and grasp their essence. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | they | 63–67 | 6 | The nations grasp the meaning, which the negative denies. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | his | 68–71 | 7 | The Lord’s purpose or decision about what will happen. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| counsel | 72–79 | 7 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| counsel | 72–79 | 7 | Causative action by which humans or deities offer guidance and recommendations to humans to help them take the right decisions. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | for | 81–84 | 8 | Explains the purpose that the nations fail to grasp. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | he | 85–87 | 9 | He will collect the hostile nations together. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | shall | 88–93 | 9 | He will collect the hostile nations together. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -148,13 +148,13 @@ Thou wilt perform the truth to Jacob, [and] the mercy to Abraham, which thou has
 | wilt | 5–9 | 0 | You will give or show what the promise names. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | perform | 10–17 | 0 | You will give or show what the promise names. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 18–21 | 1 | Faithfulness in keeping what God promised. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| truth | 22–27 | 1 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| truth | 22–27 | 1 | State in which humans and deities are considered worthy of trust, because they are truthful and committed, with an unwavering disposition, which is reflected in their words and actions. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 28–30 | 2 | To Jacob, representing his descendants in the promise. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| Jacob | 31–36 | 2 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| Jacob | 31–36 | 2 | A man identified as a child of Isaac and Rebekah. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | the | 44–47 | 3 | Faithful kindness grounded in God’s promise. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | mercy | 48–53 | 3 | Faithful kindness grounded in God’s promise. | KJV / Verified Hebrew grammatical expression with Berean scope, Verified Hebrew grammatical expression with unfoldingWord scope, KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | to | 54–56 | 4 | To Abraham, the ancestor to whom God made the promise. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| Abraham | 57–64 | 4 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| Abraham | 57–64 | 4 | A man identified as a child of Terah. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | which | 66–71 | 5 | Refers to the faithful kindness promised in earlier times. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thou | 72–76 | 6 | You bound yourself by an oath, speaking directly to God. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | hast | 77–81 | 6 | You bound yourself by an oath, speaking directly to God. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |

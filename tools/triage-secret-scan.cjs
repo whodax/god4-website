@@ -1,7 +1,8 @@
 'use strict';
 const fs=require('node:fs');
 const {execFileSync}=require('node:child_process');
-const findings=JSON.parse(fs.readFileSync('test-results/gitleaks/history-redacted.json','utf8'));
+const [input='.shell-111/gitleaks/history-redacted.json',scannedCommits='401',scannedBytes='619318659']=process.argv.slice(2);
+const findings=JSON.parse(fs.readFileSync(input,'utf8'));
 const reviewed=findings.map(finding=>{
   const text=execFileSync('git',['show',finding.Commit+':'+finding.File],{encoding:'utf8',maxBuffer:8e6});
   const line=text.split('\n')[finding.StartLine-1];
@@ -20,7 +21,7 @@ const reviewed=findings.map(finding=>{
 });
 const report={tool:'Gitleaks 8.30.1, official release checksum verified',scope:'git log --all --full-history (all fetched refs, no shallow clone)',
   reachableCommits:Number(execFileSync('git',['rev-list','--all','--count'],{encoding:'utf8'})),scannerExit:findings.length?1:0,
-  scannedDiffCommits:399,scannedDiffBytes:612892538,findings:reviewed,unresolved:reviewed.filter(row=>row.classification==='unresolved').length,
+  scannedDiffCommits:Number(scannedCommits),scannedDiffBytes:Number(scannedBytes),findings:reviewed,unresolved:reviewed.filter(row=>row.classification==='unresolved').length,
   limitations:'Pattern-based scanning cannot prove absence of every secret. Public anon keys are intentionally client-visible; database RLS review is outside this repository audit. No live credential was tested. No history was rewritten.'};
 fs.writeFileSync('docs/shell-111-secret-audit.json',JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({findings:reviewed.length,unresolved:report.unresolved,classes:reviewed.reduce((out,row)=>(out[row.classification]=(out[row.classification]||0)+1,out),{})}));

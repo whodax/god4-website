@@ -257,7 +257,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 30,
@@ -353,7 +357,11 @@
         "evidenceTitles": [
           "KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness)"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet from the time of the Exile and Return.",
+          "source": "Scripture context · STEP Bible"
+        }
       }
     ],
     "sourceLedger": "docs/shell-107-kjv-book-sources.json"
@@ -802,7 +810,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 35,
@@ -818,7 +830,11 @@
         "evidenceTitles": [
           "KJV / KJV divine name confirmed at the exact Hebrew position"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The personal name of the God of Israel, shown as “LORD” in this verse.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
       },
       {
         "start": 40,
@@ -974,7 +990,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic syntactic position"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A woman identified in this passage as a spouse.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 84,
@@ -1230,7 +1250,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Person that belongs to a group or class of people.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 170,
@@ -1286,7 +1310,11 @@
         "evidenceTitles": [
           "KJV with verified Hebrew or Aramaic clause scope and morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A woman identified in this passage as a spouse.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       },
       {
         "start": 183,
@@ -1342,7 +1370,11 @@
         "evidenceTitles": [
           "KJV with independently positioned Hebrew or Aramaic evidence"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A solemn agreement between two or more parties (persons, groups, nations, deities) with stipulations, blessings, and curses.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
       }
     ],
     "sourceLedger": "docs/shell-107-kjv-book-sources.json"

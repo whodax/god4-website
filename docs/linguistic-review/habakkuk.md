@@ -23,9 +23,9 @@ The burden which Habakkuk the prophet did see.
 | The | 0–3 | 0 | The article identifies the noun or noun phrase as definite in this expression. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | burden | 4–10 | 0 | The prophetic message or oracle received by Habakkuk. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | which | 11–16 | 1 | Introduces how Habakkuk received the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Habakkuk | 17–25 | 3 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| Habakkuk | 17–25 | 3 | A prophet from the time of the Divided Monarchy. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | the | 26–29 | 4 | The prophet who received and reports the message. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| prophet | 30–37 | 4 | Review displayed dictionary fallback separately | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| prophet | 30–37 | 4 | Male person speaking on behalf of a deity. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
 | did | 38–41 | 2 | Received or saw the message in a vision. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | see | 42–45 | 2 | Received or saw the message in a vision. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
@@ -58,13 +58,13 @@ Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!
 | him | 7–10 | 1 | The person who constructs a settlement. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | that | 11–15 | 1 | The person who constructs a settlement. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | buildeth | 16–24 | 1 | The person who constructs a settlement. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 25–26 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 25–26 | implicit / unaligned | English introduces a settlement with a, while Hebrew uses a bare noun. |   |
 | town | 27–31 | 2 | The settlement built by a violent ruler. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | with | 32–36 | 3 | By means of killing and shedding blood. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | blood | 37–42 | 3 | By means of killing and shedding blood. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 44–47 | 4 | And sets up or founds a city. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | stablisheth | 48–59 | 4 | And sets up or founds a city. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 60–61 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 60–61 | implicit / unaligned | English introduces a city with a, while Hebrew has a bare noun. |   |
 | city | 62–66 | 5 | The city founded through wrongdoing. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | by | 67–69 | 6 | By means of injustice and harmful conduct. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | iniquity | 70–78 | 6 | By means of injustice and harmful conduct. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -97,7 +97,7 @@ The LORD God [is] my strength, and he will make my feet like hinds’ [feet], an
 
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
-| The | 0–3 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| The | 0–3 | implicit / unaligned | English introduces the divine title with an article. |   |
 | LORD | 4–8 | 0 | YHWH, the source of Habakkuk’s strength. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | God | 9–12 | 1 | God addressed by the title Lord or Sovereign. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | my | 18–20 | 2 | The strength Habakkuk receives from God. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |

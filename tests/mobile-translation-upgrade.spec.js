@@ -1,4 +1,4 @@
-const {currentAlignmentDigest,currentControllerDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
+const {currentBaseCssDigest,currentHomepageDigest,currentAlignmentDigest,currentControllerDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -105,7 +105,8 @@ for(const previous of [
   {version:106,commit:'be2169cb1b402f1d685119e337b60f4f368d86ca',assets:52},
   {version:107,commit:'c6ad4bb7eb50a17c7b058d5be74b595952f6affe',assets:52},
   {version:108,commit:'be5e599ec6ba6a91713176f4ea9ca6bd23401d36',assets:52},
-  {version:109,commit:'103f930ed34f8cd1433c1ff91a1cafb405c73699',assets:52}
+  {version:109,commit:'103f930ed34f8cd1433c1ff91a1cafb405c73699',assets:52},
+  {version:110,commit:'209b4290e245d20ea1980323079078c56339bc14',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -186,7 +187,8 @@ test('the new shell preserves activation, Bible caches and the exact required as
   const wordStudyPins={
     '/js/word-study/loader.js':'fd9c157bcd771c2787581302febd4e26eb1dfb00f4bed401e433094643ef362e',
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
-    '/':'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6',
+    '/':currentHomepageDigest,
+    '/css/base.css':currentBaseCssDigest,
     '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
     [alignmentPath]:currentAlignmentDigest,
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
@@ -210,12 +212,13 @@ test('the new shell preserves activation, Bible caches and the exact required as
   }
   if(previous.version>=99){
     const controller='/js/word-study/controller.js';
-    const priorController=previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
+    const priorController=previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
       '64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526';
     expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe(priorController);
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);
   }
-  if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>![alignmentPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
+  // Shell 111's skip navigation and attribution markup are pinned explicitly above.
+  if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
     expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))))),asset)
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));
   }

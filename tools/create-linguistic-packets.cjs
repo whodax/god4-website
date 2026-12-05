@@ -1,6 +1,7 @@
 'use strict';
 const fs=require('node:fs');
 const path=require('node:path');
+const vm=require('node:vm');
 const {createHash}=require('node:crypto');
 const {execFileSync}=require('node:child_process');
 const {run,runtime}=require('./audit-word-study-corpus');
@@ -20,20 +21,29 @@ async function main(){
     const chosen=[keys[0],keys[Math.floor(keys.length/2)],keys.at(-1),...(extra[book]||[])].filter(Boolean);
     wanted.set(book,new Set(chosen));
   }
-  const engine=runtime(),packets=[];
+  const engine=runtime(),packets=[],resolvedByPassage=new Map();
   await run({kjvBooks:books,inspectKjvVerse(context,records,alignment,eligible){
     if(!wanted.get(context.bookId).has(context.chapter+':'+context.verse))return;
     const occurrences=eligible.map(word=>{
       const study={...context,...word,englishStart:word.start,englishEnd:word.end,alignmentTextVerified:true};
       const groups=engine.matchingGroups(alignment,{start:word.start,end:word.end});
-      const meaning=engine.contextualDefinition(study,records,alignment)||engine.contextualGrammar(study,records,alignment);
+      const meaning=engine.contextualDefinition(study,records,alignment)||engine.contextualGrammar(study,records,alignment)||engine.contextualImplicit(study,records,alignment);
       const owners=[...new Set(groups.flatMap(group=>group.original))];
       return {...word,owners,evidence:[...new Set(groups.map(group=>(group.source||alignment.source)?.reference))],
         evidenceTitles:[...new Set(groups.map(group=>(group.source||alignment.source)?.title))],explanation:meaning||null};
     });
     const shell=['daniel','esther','ecclesiastes'].includes(context.bookId)?'110':['ruth','micah','joel','song-of-solomon'].includes(context.bookId)?'108':['amos','hosea','lamentations'].includes(context.bookId)?'109':['obadiah','haggai','nahum'].includes(context.bookId)?'106':'107';
+    resolvedByPassage.set([context.bookId,context.chapter,context.verse].join(':'),alignment);
     packets.push({context,records,occurrences,sourceLedger:'docs/shell-'+(publication.books[context.bookId]?shell+'-kjv-book-sources.json':'99-kjv-adjudication.md')});
   }});
+  const dictionaryRealm=vm.createContext({fetch:async url=>{const file=path.join(root,url.replace(/^\//,''));return {ok:fs.existsSync(file),json:async()=>JSON.parse(fs.readFileSync(file,'utf8'))};}});
+  for(const name of ['provider','local-provider','sense-selector','dictionary-provider'])vm.runInContext(fs.readFileSync(path.join(root,'js/word-study/'+name+'.js'),'utf8'),dictionaryRealm);
+  for(const packet of packets)for(const word of packet.occurrences){
+    if(word.explanation)continue;
+    const study={...packet.context,...word,lookupTerm:word.term,englishStart:word.start,englishEnd:word.end,alignmentTextVerified:true};
+    const alignment=resolvedByPassage.get([study.bookId,study.chapter,study.verse].join(':'));
+    word.explanation=await engine.lookupKjvContext(study,packet.records,alignment)||await dictionaryRealm.WordStudyProvider.lookup(study);
+  }
   const folder=path.join(root,'docs/linguistic-review');fs.mkdirSync(folder,{recursive:true});
   const header='# Independent linguistic review packet\n\nStatus: AWAITING QUALIFIED HUMAN REVIEW. Generated engineering evidence is not independent linguistic approval. English ranges and original positions are zero-based; displayed token numbers are position + 1. Review the whole clause and nearby chapters before accepting a gloss.\n';
   const inputs={};

@@ -281,7 +281,28 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "Whosoever",
+          "definition": "Whatsoever person; any person whatever that; whoever. Whosoever will, let him take . . . freely. Rev. xxii. 17.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "Whatsoever person; any person whatever that; whoever. Whosoever will, let him take . . . freely. Rev. xxii. 17.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 10,
@@ -298,7 +319,11 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "unavailable",
+          "word": "denieth",
+          "message": "Definition not available yet."
+        }
       },
       {
         "start": 18,
@@ -315,7 +340,40 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 22,
@@ -332,7 +390,14 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "Son",
+          "definition": "a male human offspring.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
       },
       {
         "start": 27,
@@ -348,7 +413,40 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 31,
@@ -364,7 +462,14 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "same",
+          "definition": "same in identity. closely similar or comparable in kind or quality or quantity or degree. equal in amount or value.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
       },
       {
         "start": 36,
@@ -380,7 +485,29 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "hath",
+          "definition": "Has. [Archaic.]",
+          "partOfSpeech": "",
+          "definitions": [
+            {
+              "text": "Has. [Archaic.]",
+              "partOfSpeech": ""
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 41,
@@ -396,7 +523,14 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "not",
+          "definition": "negation of a word or group of words.",
+          "partOfSpeech": "adverb",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
       },
       {
         "start": 45,
@@ -413,7 +547,40 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 49,
@@ -430,7 +597,14 @@
         "evidenceTitles": [
           "KJV / CrossWire positions with verified KJV wording"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "Father",
+          "definition": "‘Father’ is a term of address for priests in some churches (especially the Roman Catholic Church or the Orthodox Catholic Church); ‘Padre’ is frequently used in the military. (Christianity) any of about 70 theologians in the period from the 2nd to the 7th century whose writing established and confirmed official church doctrine; in the Roman Catholic Church some were later declared saints and became Doctor of the Church; the best known Latin Church Fathers are Ambrose, Augustine, Gregory the Great, and Jerome; those who wrote in Greek include Athanasius, Basil, Gregory Nazianzen, and John Chrysostom. a male parent (also used as a term of address to your father).",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
       },
       {
         "start": 64,
@@ -447,7 +621,14 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "he",
+          "definition": "the 5th letter of the Hebrew alphabet.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
       },
       {
         "start": 67,
@@ -464,7 +645,47 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "that",
+          "definition": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As an adjective, that has the same demonstrative force as the pronoun, but is followed by a noun. It shall be more tolerable for Sodom and Gomorrah in the day of judgment, than for that city. Matt. x. 15. The woman was made whole from that hour. Matt. ix. 22. the, especially in the phrases that one, that other, which were subsequently corrupted into th'tone, th'tother (now written t'other). Upon a day out riden knightes two . . . That one of them came home, that other not. Chaucer.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a relative pronoun, that is equivalent to who or which, serving to point out, and make definite, a person or thing spoken of, or alluded to, before, and may be either singular or plural. He that reproveth a scorner getteth to himself shame. Prov. ix. 7. A judgment that is equal and impartial must incline to the greater probabilities. Bp. Wilkins. is not properly explanatory or restrictive, who or which (rarely that) is employed; as, the king that (or who) rules well is generally popular; Victoria, who (not that) rules well, enjoys the confidence of her subjects. Ambiguity may in some cases be avoided in the use of that (which is restrictive) instead of who or which, likely to be understood in a coördinating sense. Bain. That was formerly used for that which, as what is now; but such use is now archaic. We speak that we do know, and testify that we have seen. John iii. 11. That I have done it is thyself to wite [blame]. Chaucer. That, as a relative pronoun, cannot be governed by a preposition preceding it, but may be governed by one at the end of the sentence which it commences. The ship that somebody was sailing in. Sir W. Scott. In Old English, that was often used with the demonstratives he, his, him, etc., and the two together had the force of a relative pronoun; thus, that he = who; that his = whose; that him = whom. I saw to-day a corpse yborn to church That now on Monday last I saw him wirche [work]. Chaucer. Formerly, that was used, where we now commonly use which, as a relative pronoun with the demonstrative pronoun that as its antecedent. That that dieth, let it die; and that that is to cut off, let it be cut off. Zech. xi. 9.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a conjunction, that retains much of its force as a demonstrative pronoun. It is used, specifically: -- (a) To introduce a clause employed as the object of the preceding verb, or as the subject or predicate nominative of a verb. She tells them 't is a causeless fantasy, And childish error, that they are afraid. Shak. I have shewed before, that a mere possibility to the contrary, can by no means hinder a thing from being highly credible. Bp. Wilkins. (b) To introduce, a reason or cause; -- equivalent to for that, in that, for the reason that, because. He does hear me; And that he does, I weep. Shak. (c) To introduce a purpose; -- usually followed by may, or might, and frequently preceded by so, in order, to the end, etc. These things I say, that ye might be saved. John v. 34. To the end that he may prolong his days. Deut. xvii. 20. (d) To introduce a consequence, result, or effect; -- usually preceded by so or such, sometimes by that. The birds their notes renew, and bleating herds Attest their joy, that hill and valley rings. Milton. He gazed so long That both his eyes were dazzled. Tennyson. (e) To introduce a clause denoting time; -- equivalent to in which time, at which time, when. So wept Duessa until eventide, That shining lamps in Jove's high course were lit. Spenser. Is not this the day That Hermia should give answer of her choice Shak. (f) In an elliptical sentence to introduce a dependent sentence expressing a wish, or a cause of surprise, indignation, or the like. Ha, cousin Silence, that thou hadst seen that that this knight and I have seen! Shak. O God, that right should thus overcome might! Shak. make them emphatic. To try if that our own be ours or no. Shak. That is sometimes used to connect a clause with a preceding conjunction on which it depends. When he had carried Rome and that we looked For no less spoil than glory. Shak.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As adverb: To such a degree; so; as, he was that frightened he could say nothing. [Archaic or in illiteral use.] All that, everything of that kind; all that sort. With singing, laughing, ogling, and all that. Pope. The rank is but the guinea's stamp, The man's the gowd [gold] for a'that. Burns.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 72,
@@ -502,7 +723,40 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 90,
@@ -519,7 +773,14 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "Son",
+          "definition": "a male human offspring.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
       },
       {
         "start": 94,
@@ -535,7 +796,29 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "hath",
+          "definition": "Has. [Archaic.]",
+          "partOfSpeech": "",
+          "definitions": [
+            {
+              "text": "Has. [Archaic.]",
+              "partOfSpeech": ""
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 99,
@@ -552,7 +835,40 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
       },
       {
         "start": 103,
@@ -569,7 +885,14 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "Father",
+          "definition": "‘Father’ is a term of address for priests in some churches (especially the Roman Catholic Church or the Orthodox Catholic Church); ‘Padre’ is frequently used in the military. (Christianity) any of about 70 theologians in the period from the 2nd to the 7th century whose writing established and confirmed official church doctrine; in the Roman Catholic Church some were later declared saints and became Doctor of the Church; the best known Latin Church Fathers are Ambrose, Augustine, Gregory the Great, and Jerome; those who wrote in Greek include Athanasius, Basil, Gregory Nazianzen, and John Chrysostom. a male parent (also used as a term of address to your father).",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
       },
       {
         "start": 110,
@@ -585,7 +908,14 @@
         "evidenceTitles": [
           "Scrivener 1894 Textus Receptus / same verse alternate clause"
         ],
-        "explanation": null
+        "explanation": {
+          "status": "available",
+          "word": "also",
+          "definition": "in addition.",
+          "partOfSpeech": "adverb",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
       }
     ],
     "sourceLedger": "docs/shell-99-kjv-adjudication.md"

@@ -234,7 +234,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 20,
@@ -310,7 +314,11 @@
         "evidenceTitles": [
           "KJV / KJV scope and independently agreeing phrase positions"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet identified as a child of Amittai.",
+          "source": "Scripture context · STEP Bible"
+        }
       },
       {
         "start": 41,
@@ -320,7 +328,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English identifies the particular son, while Hebrew uses a construct noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 45,
@@ -615,7 +627,11 @@
         "evidenceTitles": [
           "KJV / Berean and unfoldingWord positions with compatible morphology"
         ],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Action by which animals, humans, or deities suspend their commitment to (other) objects, animals, humans, or deities, either temporarily or permanently.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
       },
       {
         "start": 41,
@@ -645,7 +661,11 @@
         "owners": [],
         "evidence": [],
         "evidenceTitles": [],
-        "explanation": null
+        "explanation": {
+          "partOfSpeech": "English implicit construction",
+          "definition": "English adds own for emphasis, while Hebrew uses a possessive suffix.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
       },
       {
         "start": 51,

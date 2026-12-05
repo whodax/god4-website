@@ -26,13 +26,13 @@ The word of the LORD that came to Joel the son of Pethuel.
 | The | 0–3 | 0 | The prophetic message Joel received from God. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | word | 4–8 | 0 | The message spoken by YHWH. The passage describes its delivery or calls people to hear it. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 9–11 | 0 | The prophetic message Joel received from God. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 12–15 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 12–15 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 16–20 | 1 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | that | 21–25 | 2 | Links the message with how Joel received it. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | came | 26–30 | 3 | Was given or made known to Joel. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 31–33 | 4 | Introduces the person who received the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Joel | 34–38 | 5 | Review displayed dictionary fallback separately | KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
-| the | 39–42 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| Joel | 34–38 | 5 | A prophet identified as a child of Pethuel. | KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
+| the | 39–42 | implicit / unaligned | “The” marks “son of Pethuel” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |   |
 | son | 43–46 | 6 | A son or male descendant identified by his relationship to Pethuel. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | of | 47–49 | 7 | Pethuel, Joel’s father. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
 | Pethuel | 50–57 | 7 | Pethuel, Joel’s father. | KJV / KJV English tags with corroborated Hebrew and Aramaic positions /data/word-study/alignment/kjv-completion/NOTICE.md |
@@ -84,7 +84,7 @@ Let the priests, the ministers of the LORD, weep between the porch and the altar
 | the | 17–20 | 5 | The people in the service of the one named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | ministers | 21–30 | 5 | The people in the service of the one named next. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 31–33 | 5 | The people in the service of the one named next. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 34–37 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 34–37 | implicit / unaligned | English uses an article with the divine title. |   |
 | LORD | 38–42 | 6 | YHWH, whom the priests serve. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | weep | 44–48 | 3 | Calls on the priests to shed tears. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | between | 49–56 | 0 | Identifies two places between which the priests are to stand. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -100,8 +100,8 @@ Let the priests, the ministers of the LORD, weep between the porch and the altar
 | Spare | 100–105 | 8 | Show compassion to the people being threatened. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thy | 106–109 | 11 | The people who belong to the LORD. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | people | 110–116 | 11 | The community or group identified by the describing word before it. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| O | 118–119 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| LORD | 120–124 | 9 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| O | 118–119 | implicit / unaligned | English uses a separate word of direct address in the prayer. |   |
+| LORD | 120–124 | 9 | The personal name of the God of Israel, shown as “LORD” in this verse. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 126–129 | 12 | Adds a plea that God not do the action that follows. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | give | 130–134 | 13 | Make or hand over, an outcome the priests ask God to prevent. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | not | 135–138 | 12 | Adds a plea that God not do the action that follows. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -162,7 +162,7 @@ For I will cleanse their blood [that] I have not cleansed: for the LORD dwelleth
 | not | 45–48 | 2 | Denies that the matter had already been cleared. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | cleansed | 49–57 | 3 | The LORD had previously left the deaths undealt with, an action denied by not. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | for | 59–62 | 4 | And YHWH, whose presence explains the promise. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 63–66 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 63–66 | implicit / unaligned | English uses an article with the divine title. |   |
 | LORD | 67–71 | 4 | And YHWH, whose presence explains the promise. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | dwelleth | 72–80 | 5 | Makes his home or lives permanently. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | in | 81–83 | 6 | In Zion, the place of the LORD’s presence. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |

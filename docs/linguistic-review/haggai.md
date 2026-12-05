@@ -63,31 +63,31 @@ In the second year of Darius the king, in the sixth month, in the first day of t
 | the | 79–82 | 8 | The article identifies the noun or noun phrase as definite in this expression. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | month | 83–88 | 8 | Period of time, measured by a complete cycle in the phases of the moon. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | came | 90–94 | 9 | Came or was given, describing how the LORD’s message arrived. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 95–98 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 95–98 | implicit / unaligned | Introduces the LORD’s particular message. Hebrew uses a construct phrase. |   |
 | word | 99–103 | 10 | Introduces the prophetic message as coming from the LORD. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 104–106 | 10 | Introduces the prophetic message as coming from the LORD. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 107–110 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 107–110 | implicit / unaligned | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |   |
 | LORD | 111–115 | 11 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. | KJV / KJV grammatical affix confirmed against an accepted native owner, KJV divine name confirmed at the exact Hebrew position /data/word-study/alignment/kjv-scope-expansion/NOTICE.md |
 | by | 116–118 | 12 | Through Haggai as the messenger. The Hebrew says by the hand of Haggai. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Haggai | 119–125 | 13 | Review displayed dictionary fallback separately | KJV with ASV and STEP positioned Hebrew or Aramaic correspondence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| Haggai | 119–125 | 13 | A prophet from the time of the Exile and Return. | KJV with ASV and STEP positioned Hebrew or Aramaic correspondence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 126–129 | 14 | Identifies Haggai as the prophet who delivered the message. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | prophet | 130–137 | 14 | Identifies Haggai as the prophet who delivered the message. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | unto | 138–142 | 15 | Introduces Zerubbabel as a recipient of the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Zerubbabel | 143–153 | 16 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| the | 154–157 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| Zerubbabel | 143–153 | 16 | A governor identified as a child of Pedaiah from the tribe of Judah. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| the | 154–157 | implicit / unaligned | Identifies the son of Shealtiel. The Hebrew uses a construct noun. |   |
 | son | 158–161 | 17 | A son or male descendant identified by his relationship to Shealtiel. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 162–164 | 18 | Identifies Shealtiel as Zerubbabel’s father. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | Shealtiel | 165–174 | 18 | Identifies Shealtiel as Zerubbabel’s father. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
-| governor | 176–184 | 19 | Review displayed dictionary fallback separately | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
+| governor | 176–184 | 19 | A regional governor within a larger kingdom, responsible for enforcing the law of the king, collecting taxes for the king, and leading regional armies. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | of | 185–187 | 20 | Identifies Judah as the territory governed by Zerubbabel. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | Judah | 188–193 | 20 | Identifies Judah as the territory governed by Zerubbabel. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | and | 195–198 | 21 | Adds Joshua as a second recipient of the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | to | 199–201 | 21 | Adds Joshua as a second recipient of the message. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | Joshua | 202–208 | 22 | Joshua, the high priest and second recipient named. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| the | 209–212 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 209–212 | implicit / unaligned | Identifies Joshua as the son named in the next phrase. Hebrew uses a construct. |   |
 | son | 213–216 | 23 | A son or male descendant identified by his relationship to Josedech. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 217–219 | 23 | Links Joshua as a son with his father Josedech. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| Josedech | 220–228 | 24 | Review displayed dictionary fallback separately | KJV with exact STEP Bible proper-name evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| Josedech | 220–228 | 24 | A high Priest identified as a child of Seraiah from the tribe of Levi. | KJV with exact STEP Bible proper-name evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 230–233 | 26 | Identifies Joshua as chief among the priests. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | high | 234–238 | 26 | Identifies Joshua as chief among the priests. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | priest | 239–245 | 25 | The chief priest who holds oversight of the worship or priestly work described. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
@@ -141,7 +141,7 @@ Correction ID, exact occurrence, proposed owner/gloss, reasoning and witness: __
 | remaineth | 91–100 | 8 | Continues to stand or remain rather than departing. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | among | 101–106 | 9 | In the midst of the people to whom the LORD is speaking. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | you | 107–110 | 9 | In the midst of the people to whom the LORD is speaking. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| fear | 112–116 | 11 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| fear | 112–116 | 11 | State in which humans experience fear. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | ye | 117–119 | 11 | Be afraid. With the following negative, it is a command to the people to have courage. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | not | 120–123 | 10 | Makes the command a prohibition against fearing. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 
@@ -184,33 +184,33 @@ In that day, saith the LORD of hosts, will I take thee, O Zerubbabel, my servant
 |---|---|---|---|---|
 | In | 0–2 | 0 | Locates the promise in the particular day the LORD identifies. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | that | 3–7 | 1 | Points to the future day referred to in the oracle. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| day | 8–11 | 0 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| day | 8–11 | 0 | The time of day that it is light, as opposed to the time that it is dark. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | saith | 13–18 | 2 | Delivered a declaration attributed to the LORD. The KJV uses a speech verb to render the Hebrew prophetic formula. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 19–22 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 19–22 | implicit / unaligned | Introduces the first divine name in the English oracle formula. |   |
 | LORD | 23–27 | 3 | The first occurrence of the divine name in this verse. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 28–30 | 4 | Part of the title LORD of hosts in the first formula. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | hosts | 31–36 | 4 | Armies. Here the phrase is a title for the LORD as commander. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | will | 38–42 | 5 | The LORD will take Zerubbabel, selecting him for the promised role. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | I | 43–44 | 5 | The LORD will take Zerubbabel, selecting him for the promised role. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| take | 45–49 | 5 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| take | 45–49 | 5 | Action by which humans or animals take hold of an inanimate object for a certain purpose. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thee | 50–54 | 5 | The LORD will take Zerubbabel, selecting him for the promised role. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| O | 56–57 | implicit / unaligned | Review displayed dictionary fallback separately |   |
-| Zerubbabel | 58–68 | 6 | Review displayed dictionary fallback separately | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| O | 56–57 | implicit / unaligned | English introduces a direct address to Zerubbabel. The Hebrew gives the name without a separate vocative particle. |   |
+| Zerubbabel | 58–68 | 6 | A governor identified as a child of Pedaiah from the tribe of Judah. | KJV with independently positioned Hebrew or Aramaic evidence /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | my | 70–72 | 9 | The LORD’s servant, a designation for Zerubbabel. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | servant | 73–80 | 9 | The LORD’s servant, a designation for Zerubbabel. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
-| the | 82–85 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 82–85 | implicit / unaligned | Identifies the particular son of Shealtiel. Hebrew uses a construct noun. |   |
 | son | 86–89 | 7 | A son or male descendant identified by his relationship to Shealtiel. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | of | 90–92 | 8 | Identifies Shealtiel as Zerubbabel’s father. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | Shealtiel | 93–102 | 8 | Identifies Shealtiel as Zerubbabel’s father. | KJV / KJV lexical scope and independently positioned Berean morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | saith | 104–109 | 10 | Marks the second declaration as coming from the LORD. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 110–113 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 110–113 | implicit / unaligned | Introduces the divine name in the second English oracle formula. |   |
 | LORD | 114–118 | 11 | The divine name in the second declaration. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | and | 120–123 | 12 | The LORD will appoint Zerubbabel to the status pictured by the signet. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | will | 124–128 | 12 | The LORD will appoint Zerubbabel to the status pictured by the signet. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | make | 129–133 | 12 | The LORD will appoint Zerubbabel to the status pictured by the signet. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thee | 134–138 | 12 | The LORD will appoint Zerubbabel to the status pictured by the signet. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | as | 139–141 | 13 | Compares Zerubbabel to a signet used to mark and authorize things. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| a | 142–143 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| a | 142–143 | implicit / unaligned | Introduces a signet as the English comparison. Hebrew uses a fused preposition and article. |   |
 | signet | 144–150 | 13 | A seal, often on a ring, used to show ownership or authenticate a decision. | KJV with verified Hebrew or Aramaic clause scope and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | for | 152–155 | 14 | Gives the LORD’s choice of Zerubbabel as the reason for the promise. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | I | 156–157 | 16 | The LORD has selected Zerubbabel for this role. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -218,7 +218,7 @@ In that day, saith the LORD of hosts, will I take thee, O Zerubbabel, my servant
 | chosen | 163–169 | 16 | The LORD has selected Zerubbabel for this role. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | thee | 170–174 | 15 | Zerubbabel, the one the LORD chose. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | saith | 176–181 | 17 | Closes the final explanation as the LORD’s declaration. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| the | 182–185 | implicit / unaligned | Review displayed dictionary fallback separately |   |
+| the | 182–185 | implicit / unaligned | Introduces the final divine name in the English oracle formula. |   |
 | LORD | 186–190 | 18 | The divine name in the final declaration. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 191–193 | 19 | Part of the title LORD of hosts, closing the promise to Zerubbabel. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | hosts | 194–199 | 19 | Part of the title LORD of hosts, closing the promise to Zerubbabel. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |

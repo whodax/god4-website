@@ -78,7 +78,7 @@ I gathered me also silver and gold, and the peculiar treasure of kings and of th
 | and | 36–39 | 5 | and special treasure normally kept as royal or provincial property. | KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | the | 40–43 | 5 | and special treasure normally kept as royal or provincial property. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | peculiar | 44–52 | 5 | and special treasure normally kept as royal or provincial property. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| treasure | 53–61 | 5 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| treasure | 53–61 | 5 | Valuable objects in a person's possession. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | of | 62–64 | 6 | monarchs as the first source or owners of the treasure. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | kings | 65–70 | 6 | monarchs as the first source or owners of the treasure. | KJV / CrossWire KJV English and Berean phrase agreement with verified native positions /data/word-study/alignment/kjv-expansion/NOTICE.md |
 | and | 71–74 | 7 | and administrative regions whose stored wealth is named. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -267,7 +267,7 @@ For to him that is joined to all the living there is hope: for a living dog is b
 | living | 37–43 | 6 | People who are currently alive. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | there | 44–49 | 7 | Declares that the hope is still available. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | is | 50–52 | 7 | Declares that the hope is still available. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| hope | 53–57 | 8 | Review displayed dictionary fallback separately | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
+| hope | 53–57 | 8 | State in which humans live with confidence and without fear. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | for | 59–62 | 9 | Introduces the proverb illustrating the advantage of life. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | a | 63–64 | 10 | A dog, the less prestigious animal in the comparison. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | living | 65–71 | 11 | Alive, the quality that gives the dog the advantage. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
@@ -311,9 +311,9 @@ For God shall bring every work into judgment, with every secret thing, whether [
 | English occurrence | UTF-16 range | Native positions | Explanation | Source evidence |
 |---|---|---|---|---|
 | For | 0–3 | 0 | Gives the reason for keeping the stated commands. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| God | 4–7 | 4 | Review displayed dictionary fallback separately | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
+| God | 4–7 | 4 | The highest God, creator of heaven and earth. | KJV / Independently positioned Hebrew or Aramaic lexical phrase /data/word-study/alignment/kjv-corpus-completion/NOTICE.md |
 | shall | 8–13 | 5 | “shall” is part of how the KJV expresses the action or state of the highlighted verb. | KJV with verified Hebrew or Aramaic syntactic position /data/word-study/alignment/kjv-reviewed/NOTICE.md |
-| bring | 14–19 | 5 | Review displayed dictionary fallback separately | KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
+| bring | 14–19 | 5 | Causative action by which humans, supernatural beings, animals, or forces cause other humans, supernatural beings, animals, object, and forces move towards a location in focus. | KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology /data/word-study/alignment/kjv-morphology/NOTICE.md |
 | every | 20–25 | 2 | Each and every action. | KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | work | 26–30 | 3 | A deed or act done by a person. | KJV with verified Hebrew or Aramaic sequence and morphology /data/word-study/alignment/kjv-reviewed/NOTICE.md |
 | into | 31–35 | 6 | Into judgment or assessment. | KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness) /data/word-study/alignment/corpus/NOTICE.md |
