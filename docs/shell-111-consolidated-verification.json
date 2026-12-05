@@ -1134,5 +1134,15 @@
     "startupDecodedJavaScript": 290674,
     "ceiling": 290914
   },
-  "conclusion": "All completed Shell 111 scoped checks pass. The full historical suite is not clean; remaining initial failures and baseline controls are retained as test-maintenance evidence. No independent human linguistic approval is claimed."
+  "conclusion": "All 253 initial failures now have individual follow-up dispositions: 180 pass in subsequent checks; 73 reproduce the same failing assertion on accepted Shell 110. No Shell 111-only failing assertion was found in the 93-case paired replay. The historical full suite is not green; baseline failures remain maintenance/release-assessment work, not waived tests.",
+  "closeout": {
+    "report": "shell-111-closeout-regression.json",
+    "freshUnitPassed": 608,
+    "freshScopedBrowserPassed": 41,
+    "all93IndividuallyReplayed": true,
+    "additionalInitialFailuresPassed": 20,
+    "totalInitialFailuresClosedByPassingFollowup": 180,
+    "remainingKnownBaselineFailures": 73,
+    "shell111OnlyFailures": 0
+  }
 }

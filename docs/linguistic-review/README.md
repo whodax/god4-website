@@ -2,6 +2,8 @@
 
 **Status: qualified independent human review has not occurred.** No packet has human approval. Owner-confirmed Android usability passes and automated engineering checks do not establish linguistic accuracy. Earlier source labels containing “reviewed” or “independently positioned” describe engineering/editorial checks and evidence ancestry, not external human sign-off.
 
+Independent human linguistic review is an outstanding **production-release requirement**, not a blocker to continued development or development previews. After Shell 111 acceptance, Shell 112 may continue whole-book KJV Old Testament completion while human review remains pending. New or corrected development artifacts must retain evidence, reproducibility and explicit unreviewed status; engineering passes never substitute for signed linguistic decisions.
+
 ## Scope and sampling
 
 The generated manifest pins the accepted Shell 110 documentation baseline. The 71 initial passages cover first, middle and final reviewed verses of all 17 completed Old Testament books, with additional repeated-word, implicit grammar and alternate-reading cases. Five New Testament books supply Greek witness cases. Daniel 2:4, 5:8 and 5:25 cover the Hebrew/Aramaic boundary, qere and repeated Aramaic tokens. The NT sample includes Acts 8:37, 1 John 2:23, 2 Corinthians 8:14 and Revelation 7:6. Sampling is a release-risk screen, not exhaustive accuracy certification; reviewers may request adjacent clauses, chapters or larger samples.

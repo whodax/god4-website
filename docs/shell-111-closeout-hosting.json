@@ -1,0 +1,25 @@
+{
+  "verifiedAt": "2026-12-05T03:06:08.197Z",
+  "authentication": "Existing Wrangler OAuth session; read-only GET requests; no login or scope change",
+  "wranglerVersion": "4.113.0",
+  "project": "god4-us",
+  "productionBranch": "main",
+  "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+  "expectedProduction": "bce66f94-ae16-4e66-a514-125c663652e9",
+  "productionUnchanged": true,
+  "sharedOutputDefault": "",
+  "originalSharedOutputDefault": "",
+  "sharedDefaultRestored": true,
+  "versionedOutput": "./dist",
+  "versionedOutputRetained": true,
+  "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+  "preview": {
+    "url": "https://2f0c31d0.god4-us.pages.dev",
+    "environment": "preview",
+    "status": "success",
+    "commit": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4"
+  },
+  "mutationsPerformed": 0,
+  "mcpAuthorization": "deferred",
+  "betaCliInstalled": false
+}
