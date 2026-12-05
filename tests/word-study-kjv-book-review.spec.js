@@ -399,3 +399,71 @@ test('Shell 110 distinguishes three alternate readings in Daniel 11:10 offline',
     await compare();
   }finally{await context.setOffline(false);}
 });
+
+test('Shell 112 identifies vintage in the traditional Hebrew reading of Zechariah',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'zechariah',11,2,'Zechariah 11:2');
+  await verifyAlternate(study,term(study.row,'vintage'),{
+    offset:122,index:15,sourceIndex:14,surface:'הַ/בָּצִֽיר',anchor:'ה/בצור',authority:'Westminster Leningrad Codex',
+    definition:/grape harvest/,reverse:['the','vintage']
+  });
+});
+
+test('Shell 112 gives Ezra’s three Aramaic payments distinct ownership',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'ezra',4,20,'Ezra 4:20');
+  await verifyGold(study,term(study.row,'toll'),110,9,['and','toll'],/tax or levy/,'tap',undefined,'Aramaic');
+  await verifyGold(study,term(study.row,'custom'),129,11,['and','custom'],/customs charge or toll/,'tap',undefined,'Aramaic');
+});
+
+test('Shell 112 explains Nehemiah’s washing clause without a Hebrew highlight',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'nehemiah',4,23,'Nehemiah 4:23'),washing=term(study.row,'washing');
+  await washing.press('Enter');
+  await expect(study.displayedReference).toHaveText(study.reference);
+  await expect(washing).toHaveAttribute('data-word-study-start','165');
+  await expect(study.definition).toHaveText(/Latin Vulgate.*Hebrew reads water without a verb for washing/);
+  await expect(study.source).toHaveText('Scripture context · KJV implicit rendering');
+  await expect(study.native.locator('button').first()).toBeVisible();
+  await expect(study.native.locator('[data-aligned="true"]')).toHaveCount(0);
+  await expect(study.row.locator('[data-aligned="true"]')).toHaveCount(0);
+  await study.close.press('Enter');
+  await expect(washing).toBeFocused();
+});
+
+test('Shell 112 retains Nehemiah’s separately sourced horses and mules reading offline',async({page,context})=>{
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();
+  await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  expect(await page.evaluate(async()=>(await BibleTranslationLoader.retain('kjv')).ok)).toBe(true);
+
+  async function checkReading(){
+    const study=await passage(page,'nehemiah',7,68,'Nehemiah 7:68'),mules=term(study.row,'mules');
+    await mules.press('Enter');
+    await expect(study.displayedReference).toHaveText(study.reference);
+    await expect(mules).toHaveAttribute('data-word-study-start','50');
+    await expect(study.definition).toHaveText('The mules belonging to the returning community.');
+    const gold=study.native.locator('[data-aligned="true"]');
+    await expect(gold).toHaveCount(1);
+    await expect(gold).toHaveText('פִּרְדֵי/הֶ֕ם');
+    await expect(gold).toHaveAttribute('data-original-language-token-index','5');
+    await expect(gold).toHaveAttribute('aria-label',/Hebrew, token 6, alternate reading from the Hebrew witness published by Chabad\.org for Nehemiah 7:68/);
+    await expect(study.originalNotice).toHaveText(/alternate Hebrew reading from the Hebrew witness published by Chabad\.org for Nehemiah 7:68/);
+    await expect(gold).toHaveCSS('outline-style','solid');
+    await gold.press('Enter');
+    await expect(study.row.locator('[data-aligned="true"]')).toHaveText(['their','mules']);
+    await study.close.press('Enter');
+    await expect(mules).toBeFocused();
+  }
+
+  await checkReading();
+  for(const path of ['/data/word-study/original-language-variants/nehemiah-7-68.json','/data/word-study/alignment/kjv-reviewed/nehemiah/7.json']){
+    await expect.poll(()=>page.evaluate(async url=>Boolean(await caches.match(url)),path)).toBe(true);
+  }
+  await context.setOffline(true);
+  try{
+    await page.reload();
+    await checkReading();
+  }finally{await context.setOffline(false);}
+});

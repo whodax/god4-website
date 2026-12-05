@@ -1,6 +1,6 @@
 # Shell 112 — whole-book KJV Old Testament completion
 
-Start implementation after the owner accepts Shell 111's two existing physical Android checks. Independent qualified human linguistic review remains a production-release requirement and does not block development. PR #131 stays open and draft; no production deployment or hosting/permission change is authorized.
+The owner confirmed both Shell 111 Android checks passed on December 4, 2026. The 73 historical regression failures and independent qualified human linguistic review remain outstanding for production release. Shell 112 uses the existing Wrangler development deployment workflow. PR #131 stays open and draft. [Recorded acceptance](shell-111-engineering.md#physical-android-acceptance) · [Production release tracker](https://github.com/whodax/god4-website/issues/132)
 
 The verified [Shell 110 ranked inventory](shell-110-kjv-ranked-inventory.json) orders books by eligible KJV English occurrences, excluding marked supplied words. Seventeen OT books are complete and 22 remain unfinished. The next smallest unfinished books are:
 

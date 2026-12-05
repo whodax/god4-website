@@ -86,12 +86,12 @@ The live audit retains **475,665 KJV literal correspondences**, all nine Reader 
 
 The owner confirmed **both Shell 110 passes** on December 4, 2026: touchscreen KJV Daniel 2:4 and TalkBack KJV Daniel 5:8, on runtime `209b4290e245d20ea1980323079078c56339bc14`. [Recorded acceptance](shell-110-word-study.md#targeted-android-acceptance). **Shell 109 remains separately pending.** These passes verify usability, not independent linguistic approval.
 
-The only two outstanding Shell 111 physical checks use [the verified preview](https://2f0c31d0.god4-us.pages.dev/#companion):
+The owner confirmed **both Shell 111 Android checks passed** on December 4, 2026, on runtime `40b804cab3983efafd4eb4e9dd65ae62dbc55ca4`. [Verified preview](https://2f0c31d0.god4-us.pages.dev/#companion)
 
 1. With Android TalkBack, reach and activate **Skip to content**, confirm focus reaches main content, then enter the Reader.
 2. Retain KJV, open **Daniel 11:10** and study **sons**. Reload offline and confirm the same gold Hebrew alternate reading and Close focus return. Reconnect and open the visible Word Study sources/license link.
 
-These are the same two previously requested checks, not additional requests. No Shell 111 physical pass is recorded until the owner supplies its result. Shell 109 remains separately pending.
+Shell 109 remains separately pending. The Shell 111 results cover the two Android interactions above. Independent qualified human linguistic review remains outstanding. [Production release tracker](https://github.com/whodax/god4-website/issues/132)
 
 ## Runable disposition and remaining work
 
@@ -120,7 +120,7 @@ The owner explicitly approved restoring Cloudflare’s shared fallback output di
 
 ## Completed engineering closeout — December 4, 2026
 
-Automated engineering closeout is complete. The two Shell 111 physical checks above remain outstanding. Independent human linguistic review is a production-release requirement and does not block development. Runtime assets and Word Study coverage did not change during this closeout; the verified runtime remains `40b804cab3983efafd4eb4e9dd65ae62dbc55ca4`. Shell 112 implementation waits for owner acceptance of Shell 111, then begins with Zechariah, followed by Ezra and Nehemiah in eligible-word order. [Shell 112 handoff](shell-112-handoff.md).
+Automated engineering closeout and the two Shell 111 physical checks are complete. Runtime assets and Word Study coverage stayed at verified runtime `40b804cab3983efafd4eb4e9dd65ae62dbc55ca4` through the closeout. Shell 112 begins with Zechariah, followed by Ezra and Nehemiah in eligible-word order. The 73 historical regression failures and independent qualified human linguistic review remain outstanding for production release. [Shell 112 handoff](shell-112-handoff.md) · [Production release tracker](https://github.com/whodax/god4-website/issues/132)
 
 ### Regression and preservation
 

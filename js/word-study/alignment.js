@@ -811,12 +811,17 @@
   function lookupKjvScopeExpansion(context,records,previous){
     return context.translationId==='kjv'?lookupExtension(context,records,previous,kjvScopeExpansionCatalog):null;
   }
-  function replaceReviewGroups(groups,replaced,corrections,local,alternateSpans){
+  function reviewCoversSpan(start,end,replacementSpans,verseText){
+    var words=replacementSpans.filter(([a,b])=>a>=start&&b<=end).sort((a,b)=>a[0]-b[0]);
+    return words[0]?.[0]===start&&words.at(-1)[1]===end&&words.every(([a],i)=>
+      i===0||/^\s+$/.test(verseText.slice(words[i-1][1],a)));
+  }
+  function replaceReviewGroups(groups,replaced,corrections,local,replacementSpans,verseText){
     for(var [spans,before,after,narrowed] of corrections||[]){
       var target=groups.findIndex(group=>JSON.stringify([group.english.map(span=>[span.start,span.end]),group.original])===JSON.stringify([spans,before]));
       if(target<0||after.some(position=>!local[position])) return false;
       if(!after.length){
-        if(narrowed?.length!==0||!alternateSpans||!spans.every(([start,end])=>alternateSpans.some(([a,b])=>a===start&&b===end)))return false;
+        if(narrowed?.length!==0||!replacementSpans||!spans.every(([start,end])=>reviewCoversSpan(start,end,replacementSpans,verseText)))return false;
         replaced.push(groups[target]);
         groups.splice(target,1);
         continue;
@@ -837,6 +842,181 @@
     };
   }
   var reviewedHebrewWitnesses={
+    'nehemiah:12:9':{
+      id:'wlc-nehemiah-12-9-qere',position:1,length:5,
+      installed:['ו/ענו','H6042','HC/Np','hebrew'],alternate:['וְ/עֻנִּ֧י','H6042','HC/Np','hebrew'],
+      words:[[15,18,'and'],[19,23,'Unni']],
+      source:hebrewReadingSource('Neh',5057,'Nehemiah 12:9, Masoretic qere, MorphHB 16ZT8')
+    },
+    'nehemiah:12:14':{
+      id:'wlc-nehemiah-12-14-qere',position:0,length:4,
+      installed:['ל/מלוכי','H4409','HR/Np','hebrew'],alternate:['לִ/מְלִ֨יכוּ֙','H4409','HR/Np','hebrew'],
+      words:[[0,2,'Of'],[3,9,'Melicu']],
+      source:hebrewReadingSource('Neh',5099,'Nehemiah 12:14, Masoretic qere, MorphHB 16mHM')
+    },
+    'nehemiah:12:16':{
+      id:'wlc-nehemiah-12-16-qere',position:0,length:4,
+      installed:['ל/עדיא','H5714','HR/Np','hebrew'],alternate:['לְ/עִדּ֥וֹא','H5714','HR/Np','hebrew'],
+      words:[[0,2,'Of'],[3,7,'Iddo']],
+      source:hebrewReadingSource('Neh',5111,'Nehemiah 12:16, Masoretic qere, MorphHB 16rRa')
+    },
+    'nehemiah:7:52':{
+      id:'wlc-nehemiah-7-52-qere',position:5,length:6,
+      installed:['נפושסים','H5300','HNgmpa','hebrew'],alternate:['נְפִֽישְׁסִֽים','H5304','HNgmpa','hebrew'],
+      words:[[63,74,'Nephishesim']],
+      source:hebrewReadingSource('Neh',2927,'Nehemiah 7:52, Masoretic qere, MorphHB 16t2f')
+    },
+    'nehemiah:11:17':{
+      id:'wlc-nehemiah-11-17-qere',position:20,length:21,
+      installed:['ידיתון','H3038','HNp','hebrew'],alternate:['יְדוּתֽוּן','H3038','HNp','hebrew'],
+      words:[[225,227,'of'],[228,236,'Jeduthun']],
+      source:hebrewReadingSource('Neh',4826,'Nehemiah 11:17, Masoretic qere, MorphHB 16v9T')
+    },
+    'nehemiah:4:13':{
+      id:'wlc-nehemiah-4-13-qere',position:5,length:14,
+      installed:['ב/צחחיים','H6708','HRd/Ncmpa','hebrew'],alternate:['בַּ/צְּחִיחִ֑ים','H6706','HRd/Ncmpa','hebrew'],
+      words:[[59,61,'on'],[62,65,'the'],[66,72,'higher'],[73,79,'places']],
+      source:hebrewReadingSource('Neh',1580,'Nehemiah 4:13 (Hebrew 4:7), Masoretic qere, MorphHB 16j2a')
+    },
+    'nehemiah:5:9':{
+      id:'wlc-nehemiah-5-9-qere',position:0,length:14,
+      installed:['ו/יאמר','H559','HC/Vqw3ms','hebrew'],alternate:['וָ/אוֹמַ֕ר','H559','HC/Vqw1cs','hebrew'],
+      words:[[0,4,'Also'],[5,6,'I'],[7,11,'said']],
+      source:hebrewReadingSource('Neh',1882,'Nehemiah 5:9, Masoretic qere, MorphHB 16TmV')
+    },
+    'nehemiah:7:3':{
+      id:'wlc-nehemiah-7-3-qere',position:0,length:24,
+      installed:['ו/יאמר','H559','HC/Vqw3ms','hebrew'],alternate:['וָ/אֹמַ֣ר','H559','HC/Vqw1cs','hebrew'],
+      words:[[0,3,'And'],[4,5,'I'],[6,10,'said']],
+      source:hebrewReadingSource('Neh',2443,'Nehemiah 7:3, Masoretic qere, MorphHB 16EAA')
+    },
+    'nehemiah:3:15':{
+      id:'wlc-nehemiah-3-15-qere',position:14,length:29,
+      installed:['ו/יעמידו','H5975','HC/Vhi3mp','hebrew'],alternate:['וְ/יַעֲמִיד֙','H5975','HC/Vhi3ms','hebrew'],
+      words:[[126,129,'and'],[130,133,'set'],[134,136,'up']],
+      source:hebrewReadingSource('Neh',1123,'Nehemiah 3:15, Masoretic qere, MorphHB 16BYi')
+    },
+    'nehemiah:3:30':{
+      id:'wlc-nehemiah-3-30-qere',position:0,length:18,
+      installed:['אחר/י','H310','HR/Sp1cs','hebrew'],alternate:['אַחֲרָ֨י/ו','H310','HR/Sp3ms','hebrew'],
+      words:[[0,5,'After'],[6,9,'him']],
+      source:hebrewReadingSource('Neh',1342,'Nehemiah 3:30, Masoretic qere, MorphHB 16Y6k')
+    },
+    'nehemiah:3:31':{
+      id:'wlc-nehemiah-3-31-qere',position:0,length:15,
+      installed:['אחרי','H310','HR','hebrew'],alternate:['אַחֲרָ֣י/ו','H310','HR/Sp3ms','hebrew'],
+      words:[[0,5,'After'],[6,9,'him']],
+      source:hebrewReadingSource('Neh',1361,'Nehemiah 3:31, Masoretic qere, MorphHB 166R1')
+    },
+    'ezra:2:46':{
+      id:'wlc-ezra-2-46-qere',position:3,length:6,
+      installed:['שמלי','H8073','HNp','hebrew'],alternate:['שַׁלְמַ֖י','H8014','HNp','hebrew'],
+      words:[[39,46,'Shalmai']],source:hebrewReadingSource('Ezra',930,'Ezra 2:46, Masoretic qere, MorphHB 15Sjh')
+    },
+    'ezra:2:50':[
+      {
+        id:'wlc-ezra-2-50-mehunim-qere',position:3,length:6,
+        installed:['מעינים','H4586','HNgmpa','hebrew'],alternate:['מְעוּנִ֖ים','H4586','HNgmpa','hebrew'],
+        words:[[39,46,'Mehunim']],source:hebrewReadingSource('Ezra',954,'Ezra 2:50, Masoretic qere, MorphHB 15Abd')
+      },
+      {
+        id:'wlc-ezra-2-50-nephusim-qere',position:5,length:6,
+        installed:['נפיסים','H5304','HNgmpa','hebrew'],alternate:['נְפוּסִֽים','H5304','HNgmpa','hebrew'],
+        words:[[64,72,'Nephusim']],source:hebrewReadingSource('Ezra',956,'Ezra 2:50, Masoretic qere, MorphHB 15gMU')
+      }
+    ],
+    'ezra:3:3':{
+      id:'wlc-ezra-3-3-qere',position:9,length:16,
+      installed:['ו/יעל','H5927','HC/Vhw3ms','hebrew'],alternate:['וַ/יַּעֲל֨וּ','H5927','HC/Vhw3mp','hebrew'],
+      words:[[106,109,'and'],[110,114,'they'],[115,122,'offered']],
+      source:hebrewReadingSource('Ezra',1232,'Ezra 3:3, Masoretic plural qere, MorphHB 156Tj')
+    },
+    'ezra:4:2':{
+      id:'wlc-ezra-4-2-qere',position:14,length:25,
+      installed:['ו/לא','H3808','HC/Tn','hebrew'],alternate:['וְ/ל֣/וֹ',null,'HC/R/Sp3ms','hebrew'],
+      words:[[140,143,'and'],[160,164,'unto'],[165,168,'him']],
+      source:hebrewReadingSource('Ezra',1469,'Ezra 4:2, Masoretic qere, MorphHB 15ozy')
+    },
+    'ezra:4:9':{
+      id:'wlc-ezra-4-9-qere',position:15,length:17,
+      installed:['ד/הוא','H1768','ATr/Ta','aramaic'],alternate:['דֶּהָיֵ֖/א','H1723','ANgmpd/Td','aramaic'],
+      words:[[211,214,'the'],[215,224,'Dehavites']],
+      source:hebrewReadingSource('Ezra',1595,'Ezra 4:9, Masoretic Aramaic qere, MorphHB 15QHV')
+    },
+    'ezra:5:12':{
+      id:'wlc-ezra-5-12-qere',position:13,length:20,
+      installed:['כסדי/א','H3679','ANgmpd/Td','aramaic'],alternate:['כַּסְדָּאָ֑/ה','H3679','ANgmsd/Td','aramaic'],
+      words:[[136,139,'the'],[140,148,'Chaldean']],
+      source:hebrewReadingSource('Ezra',2090,'Ezra 5:12, Masoretic singular Aramaic qere, MorphHB 15mxT')
+    },
+    'ezra:6:17':{
+      id:'wlc-ezra-6-17-qere',position:14,length:23,
+      installed:['ל/חטיא','H2409','AR/Vpc','aramaic'],alternate:['לְ/חַטָּאָ֤ה','H2402','AR/Vpc','aramaic'],
+      words:[[114,117,'for'],[118,119,'a'],[120,123,'sin'],[124,132,'offering']],
+      source:hebrewReadingSource('Ezra',2530,'Ezra 6:17, Masoretic Aramaic qere, MorphHB 15Upn')
+    },
+    'ezra:8:17':[
+      {
+        id:'wlc-ezra-8-17-command-qere',position:0,length:22,
+        installed:['ו/אוצא/ה','H3318','HC/Vhw1cs/Sh','hebrew'],alternate:['וָ/אֲצַוֶּ֤ה','H6680','HC/Vpw1cs','hebrew'],
+        words:[[16,20,'with'],[21,32,'commandment']],
+        source:hebrewReadingSource('Ezra',3246,'Ezra 8:17, Masoretic qere, MorphHB 15D5E')
+      },
+      {
+        id:'wlc-ezra-8-17-servants-qere',position:14,length:22,
+        installed:['ה/נתונים','H5411','HTd/Vqsmpa','hebrew'],alternate:['הַ/נְּתִינִים֙','H5411','HTd/Ncmpa','hebrew'],
+        words:[[146,149,'the'],[150,159,'Nethinims']],
+        source:hebrewReadingSource('Ezra',3258,'Ezra 8:17, Masoretic qere, MorphHB 15x1h')
+      }
+    ],
+    'ezra:10:2':{
+      id:'wlc-ezra-10-2-qere',position:5,length:22,
+      installed:['עולם','H5867','HNp','hebrew'],alternate:['עֵילָם֙','H5867','HNp','hebrew'],
+      words:[[55,59,'Elam']],
+      source:hebrewReadingSource('Ezra',3888,'Ezra 10:2, Masoretic qere, MorphHB 15GwE')
+    },
+    'ezra:10:12':{
+      id:'wlc-ezra-10-12-qere',position:7,length:10,
+      installed:['כ/דברי/ך','H1697','HR/Ncmpc/Sp2ms','hebrew'],alternate:['כִּ/דְבָרְ/ךָ֥','H1697','HR/Ncmsc/Sp2ms','hebrew'],
+      words:[[63,65,'As'],[66,70,'thou'],[71,75,'hast'],[76,80,'said']],
+      source:hebrewReadingSource('Ezra',4052,'Ezra 10:12, Masoretic qere, MorphHB 15Kbe')
+    },
+    'ezra:10:29':{
+      id:'wlc-ezra-10-29-qere',position:7,length:8,
+      installed:['ירמות','H3406','HNp','hebrew'],alternate:['וְ/רָמֽוֹת','H3406','HC/Np','hebrew'],
+      words:[[76,79,'and'],[80,86,'Ramoth']],
+      source:hebrewReadingSource('Ezra',4282,'Ezra 10:29, Masoretic qere, MorphHB 15SCH')
+    },
+    'ezra:10:35':{
+      id:'wlc-ezra-10-35-qere',position:2,length:3,
+      installed:['כלהי','H3622','HNp','hebrew'],alternate:['כְּלֽוּהוּ','H3622','HNp','hebrew'],
+      words:[[18,25,'Chelluh']],
+      source:hebrewReadingSource('Ezra',4338,'Ezra 10:35, Masoretic qere, MorphHB 15wi3')
+    },
+    'ezra:10:44':{
+      id:'wlc-ezra-10-44-qere',position:2,length:10,
+      installed:['נשא/י','H5375','HVqp3ms/Sp1cs','hebrew'],alternate:['נָשְׂא֖וּ','H5375','HVqp3cp','hebrew'],
+      words:[[10,13,'had'],[14,19,'taken']],
+      source:hebrewReadingSource('Ezra',4389,'Ezra 10:44, Masoretic qere, MorphHB 15wX7')
+    },
+    'zechariah:4:2':{
+      id:'wlc-zechariah-4-2-qere',position:5,length:24,
+      installed:['ו/יאמר','H559','HC/Vqw3ms','hebrew'],alternate:['וָ/אֹמַ֡ר','H559','HC/Vqw1cs','hebrew'],
+      words:[[35,38,'And'],[39,40,'I'],[41,45,'said']],
+      source:hebrewReadingSource('Zech',1040,'Zechariah 4:2, Masoretic qere, MorphHB 38CVM')
+    },
+    'zechariah:11:2':{
+      id:'wlc-zechariah-11-2-qere',position:14,length:15,
+      installed:['ה/בצור','H1208','HTd/Vqsmsa','hebrew'],alternate:['הַ/בָּצִֽיר','H1219','HTd/Ncmsa','hebrew'],
+      words:[[118,121,'the'],[122,129,'vintage']],
+      source:hebrewReadingSource('Zech',2607,'Zechariah 11:2, Masoretic qere, MorphHB 38ckH')
+    },
+    'zechariah:14:6':{
+      id:'wlc-zechariah-14-6-qere',position:7,length:8,
+      installed:['יקפאו/ן','H7087','HVqi3mp/Sn','hebrew'],alternate:['וְ/קִפָּאֽוֹן','H7087','HC/Ncmsa','hebrew'],
+      words:[[82,86,'dark']],
+      source:hebrewReadingSource('Zech',3329,'Zechariah 14:6, Masoretic qere, MorphHB 38eb2')
+    },
     'zephaniah:3:15':{
       id:'bomberg-1525',position:10,length:13,
       installed:['תִֽירְאִ֥י','H3372','HVqi2fs','hebrew'],
@@ -1108,14 +1288,14 @@
     if(!replaceReviewGroups(groups,replaced,row[6],local))return null;
     var bookCorrections=row[8], bookStart=bookCorrections?.[0];
     var alternateScopes=row[9]?(Array.isArray(row[9][0]?.[0])?row[9]:[row[9]]):[];
-    var alternateSpans=alternateScopes.flat();
+    var replacementSpans=alternateScopes.flat().concat(row[3].map(([start,end])=>[start,end]));
     if(bookCorrections&&(!Number.isInteger(bookStart)||bookStart<0||bookStart>row[2].length))return null;
     var matching=function(selection){return matchingGroups({status:'available',groups:groups},selection);};
     if(row[2].length){
       var supplement=matchChapterRow(context,local,row,source);
       if(!supplement) return null;
       for(var [index,group] of supplement.groups.entries()){
-        if(index===bookStart&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,alternateSpans))return null;
+        if(index===bookStart&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,replacementSpans,context.verseText))return null;
         var [, ,part,definition,grammar,priorSpans]=row[2][index];
         if(group.english.some(span=>matching(span).length)||!group.original.every(function(tokenIndex){
           var expected=priorSpans?.[tokenIndex]||[];
@@ -1139,7 +1319,7 @@
         groups.push(group);
       }
     }
-    if(bookStart===row[2].length&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,alternateSpans))return null;
+    if(bookStart===row[2].length&&!replaceReviewGroups(groups,replaced,bookCorrections[1],local,replacementSpans,context.verseText))return null;
     if(!groups.length) return null;
     var alignment={status:'available',groups:groups,source:previous?.source||source,reviewNotes:row[3]};
     if(row[7])alignment.bookMeanings=row[7];

@@ -373,8 +373,13 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
           resolved=engine.refineKjv?.(context,records,resolved)||resolved;
           if(reviewedVerses?.includes(verse)){
             const reviewed=await engine.lookupKjvReview(context,records,resolved);
-            if(!reviewed||resolved?.groups?.some((group,i)=>reviewed.alignment.groups[i]!==group&&!reviewed.replacedGroups.includes(group))||
-              records.some((record,i)=>reviewed.records[i]!==record)) throw Error('KJV review failed exact publication at '+key(context));
+            let previousPosition=-1;
+            const lostGroup=reviewed&&resolved?.groups?.some(group=>{
+              if(reviewed.replacedGroups.includes(group)) return false;
+              previousPosition=reviewed.alignment.groups.indexOf(group,previousPosition+1);
+              return previousPosition<0;
+            });
+            if(!reviewed||lostGroup||records.some((record,i)=>reviewed.records[i]!==record)) throw Error('KJV review failed exact publication at '+key(context));
             resolved=reviewed.alignment;
             records=reviewed.records;
           }

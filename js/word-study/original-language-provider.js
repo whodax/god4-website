@@ -8,7 +8,8 @@ var OriginalLanguageWordStudyProvider = (function createOriginalLanguageWordStud
     'acts-8-37':['kjv','ylt','webster','gnv','dra'],
     'acts-15-34':['kjv','ylt','webster','gnv'],
     'acts-24-7':['kjv','ylt','dby','webster','gnv','dra'],
-    'luke-17-36':['kjv','ylt','dby','webster','gnv']
+    'luke-17-36':['kjv','ylt','dby','webster','gnv'],
+    'nehemiah-7-68':['kjv']
   };
   // Reader verses whose boundaries don't match an individual source verse.
   var unavailableVerses = {

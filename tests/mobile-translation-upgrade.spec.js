@@ -106,7 +106,8 @@ for(const previous of [
   {version:107,commit:'c6ad4bb7eb50a17c7b058d5be74b595952f6affe',assets:52},
   {version:108,commit:'be5e599ec6ba6a91713176f4ea9ca6bd23401d36',assets:52},
   {version:109,commit:'103f930ed34f8cd1433c1ff91a1cafb405c73699',assets:52},
-  {version:110,commit:'209b4290e245d20ea1980323079078c56339bc14',assets:52}
+  {version:110,commit:'209b4290e245d20ea1980323079078c56339bc14',assets:52},
+  {version:111,commit:'40b804cab3983efafd4eb4e9dd65ae62dbc55ca4',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -179,7 +180,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
   expect(normalized).toBe(prior['/sw.js'].toString('utf8').replace(/\r\n/g,'\n'));
   expect(requiredAssets).toHaveLength(52);
   if(previous.version>=59){
-    expect(digest(Buffer.from(normalizeSource(prior['/'])))).toBe(previous.version>=71?'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6':previous.version>=63?'a3c12993dd0d0279848f14d4fc804a33acd34089d8c2c0566bb6516728f31dd8':previous.version===62?'1ae164e488bf338ec053fbe5ba68739d73a84cacaefa9eaacc0fef27571ef513':previous.version===61?'0c7b055a36695e6d0ed35907953805fe08a41698caf99055014797161818ce4d':previous.version===60?shell60HomepagePin:discoveryPins['/']);
+    expect(digest(Buffer.from(normalizeSource(prior['/'])))).toBe(previous.version===111?currentHomepageDigest:previous.version>=71?'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6':previous.version>=63?'a3c12993dd0d0279848f14d4fc804a33acd34089d8c2c0566bb6516728f31dd8':previous.version===62?'1ae164e488bf338ec053fbe5ba68739d73a84cacaefa9eaacc0fef27571ef513':previous.version===61?'0c7b055a36695e6d0ed35907953805fe08a41698caf99055014797161818ce4d':previous.version===60?shell60HomepagePin:discoveryPins['/']);
   }
   const scrollbarPins={"/js/app.js":"764688812f36e40830cdb94e183e11dc71935ea4538c25274f9848dd4b8ded61","/js/bible/reader.js":"24c39f8519381f20d4306caeca2510af739a0bfeb6e368e2bd4799d0b01049e1","/js/bible/translation-picker.js":"e7b10c7dade2c728d87c05c24b78b7360783b85bc62591d117bd675940a69f9a","/css/companion.css":"e1a898e7b50992871185c18351833b361fed8ba50af1f9d049b953f737ddfe52","/":"a3c12993dd0d0279848f14d4fc804a33acd34089d8c2c0566bb6516728f31dd8"};
   // Pin only the changed and added assets against the production Shell 54 baseline.
@@ -192,7 +193,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
     [alignmentPath]:currentAlignmentDigest,
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
-    [lexiconProviderPath]:'26442c26186010cad9ea56aaecd624c09b016c9d6f41556d3e630ea4f02c150e',
+    [lexiconProviderPath]:'efbd127b21cebfbf724ae76ce6573af9bc5e2e5abcad7da987800c9a6b6b42ec',
     '/js/word-study/controller.js':currentControllerDigest
   };
   for(const asset of requiredAssets){
@@ -217,8 +218,15 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe(priorController);
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);
   }
+  // The Shell 112 provider adds the separately sourced Nehemiah 7:68 reading.
+  if(previous.version>=80){
+    const deployedProvider=normalizeSource(current[lexiconProviderPath]);
+    const withoutNehemiah=deployedProvider.replace(/,\n    'nehemiah-7-68':\['kjv'\](?=\n  \};)/,'');
+    expect(withoutNehemiah,lexiconProviderPath+' must add only the KJV variant gate').not.toBe(deployedProvider);
+    expect(withoutNehemiah,lexiconProviderPath+' must preserve the previous provider').toBe(normalizeSource(prior[lexiconProviderPath]));
+  }
   // Shell 111's skip navigation and attribution markup are pinned explicitly above.
-  if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
+  if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,lexiconProviderPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
     expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))))),asset)
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));
   }

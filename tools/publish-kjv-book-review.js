@@ -71,7 +71,7 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
       where+' alternate witness or English scope changed');
     for(const [start] of spans)alternateOwners.set(start,records.length+index);
   }
-  const replacedByAlternate=[];
+  const removedScopes=[];
   const acceptedDisputes=verifiedDisputes.map(([withheldEnglish,verifiedEnglish,native,evidence])=>{
     const withheld=wordsFor(withheldEnglish).map(scope), spans=wordsFor(verifiedEnglish).map(scope), positions=positionsFor(native);
     const matches=protectedCases.filter(item=>same(item.spans,withheld)&&same(item.positions,positions));
@@ -93,7 +93,7 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
     (supplemental[8]??=[original[2].length,[]])[1].push([originalSpans,from,to,replacement]);
     if(alternate){
       groups.splice(groups.indexOf(selected),1);
-      replacedByAlternate.push(...originalSpans);
+      removedScopes.push(...before.map(scope));
     }else{
       selected.original=to;
       selected.english=replacement.map(([start,end])=>({start,end}));
@@ -142,7 +142,9 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
     supplemental[9]=alternateScopes.length===1?alternateScopes[0]:alternateScopes;
   }
   const alternateSpans=alternateScopes.flat();
-  assert.ok(replacedByAlternate.every(span=>alternateSpans.some(alternate=>same(span,alternate))),where+' removed group lacks an exact alternate');
+  const implicitSpans=[...decisions.values()].filter(decision=>decision.status==='implicit').map(({word})=>scope(word));
+  assert.ok(removedScopes.every(span=>alternateSpans.some(alternate=>same(span,alternate))||
+    implicitSpans.some(implicit=>same(span,implicit))),where+' removed group lacks an exact alternate or implicit explanation');
   assert.ok(acceptedDisputes.every(({spans,used})=>spans.every(([start])=>used.has(start))),where+' unused disputed occurrence approval');
   assert.deepEqual(sort(decisions.keys()),eligible.map(w=>w.start),where+' review does not cover every eligible word');
   const retainedStarts=new Set(retainedMeanings?wordsFor(retainedMeanings).map(word=>word.start):[]);

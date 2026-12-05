@@ -17,6 +17,17 @@ const series=forms=>JSON.stringify(forms.map(consonants));
 
 function sourcePassage(context){
   const {bookId,chapter,verse}=context;
+  // The KJV and Hebrew witnesses divide these passages at different points.
+  // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='zechariah'){
+    if(chapter===1&&verse>=18)return {...context,chapter:2,verse:verse-17};
+    if(chapter===2)return {...context,verse:verse+4};
+  }
+  if(bookId==='nehemiah'){
+    if(chapter===4)return verse<=6?{...context,chapter:3,verse:verse+32}:{...context,verse:verse-6};
+    if(chapter===9&&verse===38)return {...context,chapter:10,verse:1};
+    if(chapter===10)return {...context,verse:verse+1};
+  }
   if(bookId!=='daniel')return context;
   if(chapter===4)return verse<=3?{...context,chapter:3,verse:verse+30}:{...context,verse:verse-3};
   if(chapter===5&&verse===31)return {...context,chapter:6,verse:1};
@@ -85,4 +96,4 @@ if(require.main===module){
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }
 
-module.exports={prepare};
+module.exports={prepare,sourcePassage};

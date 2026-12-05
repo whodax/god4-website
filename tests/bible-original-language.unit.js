@@ -76,7 +76,12 @@ test('the live provider expands compact Hebrew, Aramaic and Greek and respects v
   assert.equal((await lookup('psalms',23,1,'dra')).status,'unavailable');
   assert.equal((await lookup('acts',8,37,'web')).status,'unavailable');
   assert.equal((await lookup('luke',17,36,'dra')).status,'unavailable');
-  assert.equal((await lookup('nehemiah',7,68)).status,'unavailable');
+  assert.equal((await lookup('nehemiah',7,68,'web')).status,'unavailable');
+  const separateWitness = await lookup('nehemiah',7,68);
+  assert.equal(separateWitness.status,'available');
+  assert.equal(separateWitness.records.length,9);
+  assert.ok(separateWitness.records.every(record => record.hebrewAlternate && record.language==='hebrew'));
+  assert.match(separateWitness.records[5].source,/Hebrew witness published by Chabad\.org/);
   for(const [book,chapter,verse,count] of [['acts',8,37,23],['acts',15,34,6],['acts',24,7,13],['luke',17,36,12]]){
     const result = await lookup(book,chapter,verse);
     assert.equal(result.status,'available');
