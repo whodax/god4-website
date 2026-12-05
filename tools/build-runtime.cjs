@@ -33,7 +33,7 @@ function manifest(){
 }
 function build(){
   if(path.dirname(output)!==root||path.basename(output)!=='dist')throw Error('Unsafe output path');
-  fs.rmSync(output,{recursive:true,force:true});
+  fs.rmSync(output,{recursive:true,force:true,maxRetries:8,retryDelay:150});
   fs.mkdirSync(output,{recursive:true});
   const {selected,rewritten,revision}=manifest();
   const hashes={};
@@ -48,8 +48,8 @@ function build(){
   if(selected.length>20000)throw Error('Free Pages asset capacity exceeded');
   const assetCount=selected.filter(file=>!['_headers','_routes.json'].includes(file)).length;
   const report={revision,count:selected.length,assetCount,headroom:20000-assetCount,noticeLinksToRepository:[...rewritten.keys()],sha256:hashes};
-  fs.mkdirSync(path.join(root,'test-results'),{recursive:true});
-  fs.writeFileSync(path.join(root,'test-results/runtime-manifest.json'),JSON.stringify(report,null,2)+'\n');
+  fs.mkdirSync(path.join(root,'.shell-111'),{recursive:true});
+  fs.writeFileSync(path.join(root,'.shell-111/runtime-manifest.json'),JSON.stringify(report,null,2)+'\n');
   console.log(JSON.stringify({count:report.count,headroom:report.headroom,noticeLinksToRepository:rewritten.size}));
   return report;
 }
