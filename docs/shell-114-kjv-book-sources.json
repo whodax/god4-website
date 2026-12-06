@@ -1,0 +1,95 @@
+{
+  "acceptedBaseline": {
+    "runtime": "640ed6814c960cf7acd7d73afc8e427b8d887fc1",
+    "documentation": "6718087ff2e08d920dfee8b799715b85536a56a4",
+    "physicalAcceptance": "Owner confirmed Shells 111, 112 and 113 passed"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Judg.xml": "3b3a909f04041dbd52dc6b7293a96ce75d94db8a90fdeda878943db7b8fac57f",
+      "1Chr.xml": "8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4",
+      "2Sam.xml": "e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    },
+    "publishedTranslatorNotes": {
+      "judges": [
+        "https://classic.net.bible.org/verse.php?book=Jdg&chapter=5&theme=false&verse=10",
+        "https://classic.net.bible.org/passage.php?mode=print&passage=Jdg+5%3A13",
+        "https://tips.translation.bible/story/sil-translators-notes-on-judges-322/"
+      ]
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "judges.json": "e8fffa10005ef9f0b9bb1263d19e045a129473176a4969cbb53ca7f0286ae56e",
+    "1-chronicles.json": "da9200c4cb003d64630f3964beca87cac00cb234798cbb40192de260d964d6ae",
+    "2-samuel.json": "bdd202d994fa7fd8d7f872d89459e24a8ee3a3375992c7787769961b0658cff7"
+  },
+  "versification": {
+    "1-chronicles": [
+      "KJV 6:1–15 = Hebrew 5:27–41",
+      "KJV 6:16–81 = Hebrew 6:1–66",
+      "KJV 12:4 combines Hebrew 12:4 and 12:5, with an exact six-token split",
+      "KJV 12:5–40 = Hebrew 12:6–41"
+    ],
+    "2-samuel": [
+      "KJV 18:33 = Hebrew 19:1",
+      "KJV 19:1–43 = Hebrew 19:2–44"
+    ]
+  },
+  "comparisonCoverage": {
+    "judges": {
+      "verses": 618,
+      "positionedOet": 617,
+      "positionedMacula": 542
+    },
+    "1-chronicles": {
+      "verses": 942,
+      "positionedOet": 938,
+      "positionedMacula": 840
+    },
+    "2-samuel": {
+      "verses": 695,
+      "positionedOet": 695,
+      "positionedMacula": 567
+    }
+  },
+  "alternateReadings": {
+    "count": 38,
+    "registry": "js/word-study/alignment.js",
+    "guards": [
+      "exact Reader text and English UTF-16 offsets",
+      "exact installed full-verse fingerprint",
+      "exact source-position tuple and verse token count",
+      "separate appended alternate, never mutation of the written native witness"
+    ]
+  },
+  "reviewStatus": "Engineering editorial decisions; independent qualified human linguistic review remains an outstanding production-release requirement and is not a blocker to continued development.",
+  "historicalRegressionFailures": 73
+}

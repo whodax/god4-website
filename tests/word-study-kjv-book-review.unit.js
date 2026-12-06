@@ -38,6 +38,11 @@ test('whole-book preparation reconciles Hebrew verse numbering without changing 
     ['nehemiah',10,39,10,40],['nehemiah',11,1,11,1],['ezra',4,8,4,8],
     ['job',40,24,40,24],['job',41,1,40,25],['job',41,8,40,32],
     ['job',41,9,41,1],['job',41,34,41,26],['job',42,1,42,1],
+    ['1-chronicles',6,1,5,27],['1-chronicles',6,15,5,41],
+    ['1-chronicles',6,16,6,1],['1-chronicles',6,81,6,66],
+    ['1-chronicles',12,4,12,4],['1-chronicles',12,5,12,6],['1-chronicles',12,40,12,41],
+    ['2-samuel',18,32,18,32],['2-samuel',18,33,19,1],
+    ['2-samuel',19,1,19,2],['2-samuel',19,43,19,44],['2-samuel',20,1,20,1],
     ['daniel',4,1,3,31],['daniel',4,4,4,1],['daniel',5,31,6,1],['daniel',6,1,6,2]
   ];
   for(const [bookId,chapter,verse,sourceChapter,sourceVerse] of cases){
@@ -124,4 +129,14 @@ test('territory list splits compound names and guards against order and ownershi
   const changedMorphology=structuredClone(passage);
   changedMorphology.native[1].morphology='HC/Np';
   assert.equal(properNameList(changedMorphology,jps,description),null);
+});
+
+test('contextual corrections require exact previous wording and preserve native ownership',()=>{
+ const input=fixture(),alignment={groups:[{english:[{start:4,end:10}],original:[0]}]};
+ const prior={partOfSpeech:'noun',definition:'The fields of the earlier territory.',source:'Scripture context'};
+ const priorMeanings=new Map([[4,prior]]),updatedMeanings=[[1,prior.partOfSpeech,prior.definition,'Comparison with the exact source clause supports this contextual clarification.']];
+ const result=compileVerse({...input,alignment,priorMeanings,updatedMeanings});
+ assert.equal(result.row[7][0][4],input.plan[0][3]);assert.deepEqual(result.row[7][0][2],[0]);
+ assert.throws(()=>compileVerse({...input,alignment,priorMeanings,updatedMeanings:[[1,'noun','stale wording',updatedMeanings[0][3]]]}),/prior wording changed/);
+ assert.throws(()=>compileVerse({...input,priorMeanings,updatedMeanings}),/original scope and evidence/);
 });

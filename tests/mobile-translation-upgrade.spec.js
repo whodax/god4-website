@@ -108,7 +108,8 @@ for(const previous of [
   {version:109,commit:'103f930ed34f8cd1433c1ff91a1cafb405c73699',assets:52},
   {version:110,commit:'209b4290e245d20ea1980323079078c56339bc14',assets:52},
   {version:111,commit:'40b804cab3983efafd4eb4e9dd65ae62dbc55ca4',assets:52},
-  {version:112,commit:'a85f42d95949043dc5d86176297cd237213c7820',assets:52}
+  {version:112,commit:'a85f42d95949043dc5d86176297cd237213c7820',assets:52},
+  {version:113,commit:'640ed6814c960cf7acd7d73afc8e427b8d887fc1',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -238,7 +239,8 @@ test('the new shell preserves activation, Bible caches and the exact required as
   }
   // Shell 111's skip navigation and attribution markup are pinned explicitly above.
   if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,loaderPath,lexiconProviderPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
-    expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))))),asset)
+    const preservedFile=['/js/bible/speech.js','/js/bible/plans.js'].includes(asset)?'tools/runtime-sources/'+path.basename(fileFor(asset)):fileFor(asset);
+    expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,preservedFile))))),asset)
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));
   }
   if(previous.version===53) for(const asset of requiredAssets.filter(url=>![...discoveryAssets,...Object.keys(wordStudyPins),'/','/css/layout.css','/js/home-commandments.js','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js'].includes(url))){

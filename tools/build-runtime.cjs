@@ -32,6 +32,7 @@ function manifest(){
   return {selected:[...selected].sort(),rewritten,revision};
 }
 function build(){
+  require('./build-compact-runtime.cjs').build(true);
   if(path.dirname(output)!==root||path.basename(output)!=='dist')throw Error('Unsafe output path');
   fs.rmSync(output,{recursive:true,force:true,maxRetries:8,retryDelay:150});
   fs.mkdirSync(output,{recursive:true});

@@ -43,7 +43,7 @@ function indices(value,limit){
   return out;
 }
 
-function compileVerse({context,records,alignment,eligible,plan,corrections,fingerprint,row,priorMeanings,retainedMeanings,alternateWitness,protectedCases=[],verifiedDisputes=[]}){
+function compileVerse({context,records,alignment,eligible,plan,corrections,fingerprint,row,priorMeanings,retainedMeanings,updatedMeanings=[],alternateWitness,protectedCases=[],verifiedDisputes=[]}){
   const {chapter,verse,verseText}=context;
   const where=[context.bookId,chapter,verse].join(':');
   const witness=records.map(tuple);
@@ -148,6 +148,16 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
   assert.ok(acceptedDisputes.every(({spans,used})=>spans.every(([start])=>used.has(start))),where+' unused disputed occurrence approval');
   assert.deepEqual(sort(decisions.keys()),eligible.map(w=>w.start),where+' review does not cover every eligible word');
   const retainedStarts=new Set(retainedMeanings?wordsFor(retainedMeanings).map(word=>word.start):[]);
+  const updatedStarts=new Set();
+  for(const [ordinal,expectedPart,expectedDefinition,evidence] of updatedMeanings){
+    const [word]=wordsFor(String(ordinal)),prior=priorMeanings.get(word.start),decision=decisions.get(word.start);
+    assert.ok(prior&&decision?.status==='literal'&&same(decision.owners,previousOwners.get(word.start))&&
+      !updatedStarts.has(word.start)&&!retainedStarts.has(word.start)&&evidence?.trim().length>=40,
+      where+' contextual correction requires its exact original scope and evidence');
+    assert.equal(prior.partOfSpeech,expectedPart,where+' contextual correction part changed');
+    assert.equal(prior.definition,expectedDefinition,where+' contextual correction prior wording changed');
+    updatedStarts.add(word.start);
+  }
   for(const start of retainedStarts){
     const decision=decisions.get(start);
     assert.ok(priorMeanings.has(start)&&decision?.status==='literal'&&same(decision.owners,previousOwners.get(start)),
@@ -157,9 +167,11 @@ function compileVerse({context,records,alignment,eligible,plan,corrections,finge
     if(status==='implicit')continue;
     const prior=priorMeanings.get(word.start), former=previousOwners.get(word.start);
     const retained=retainedStarts.has(word.start);
-    if(prior&&same(owners,former)&&!retained)continue;
+    const updated=updatedStarts.has(word.start);
+    if(prior&&same(owners,former)&&!retained&&!updated)continue;
     const identity=positions=>positions.map(p=>witness[p]?.slice(1));
-    const preserve=retained||prior&&same(identity(owners),identity(former));
+    const preserve=!updated&&(retained||prior&&same(identity(owners),identity(former)));
+    if(updated&&supplemental[7])supplemental[7]=supplemental[7].filter(note=>note[0]!==word.start||note[1]!==word.end);
     (supplemental[7]??=[]).push(preserve?
       [...scope(word),owners,prior.partOfSpeech,prior.definition,false,prior.source]:
       [...scope(word),owners,part,meaning,!lexical.has(part)]);
@@ -212,6 +224,7 @@ async function build(baseline,files){
       const result=compileVerse({context,records,alignment,eligible,plan:spec.chapters[chapter][verse],
         corrections:spec.corrections?.[ref]||[],fingerprint:refs[ref],row:chapterFile[verse],priorMeanings:meanings,
         retainedMeanings:spec.retainedMeanings?.[ref],
+        updatedMeanings:spec.updatedMeanings?.[ref],
         alternateWitness:spec.alternateWitnesses?.[ref],
         verifiedDisputes:spec.verifiedDisputes?.[ref],
         protectedCases:protectedRows.get(book+':'+ref)||[]});

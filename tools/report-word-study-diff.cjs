@@ -4,7 +4,7 @@ const path=require('node:path');
 const {execFileSync}=require('node:child_process');
 const {createHash}=require('node:crypto');
 const root=path.resolve(__dirname,'..');
-const [before,after,output]=process.argv.slice(2);
+const [before,after,output,sourceLedger='docs/shell-110-kjv-book-sources.json']=process.argv.slice(2);
 if(!/^[a-f0-9]{40}$/.test(before)||!/^[a-f0-9]{40}$/.test(after)||!output)throw Error('Expected two immutable commits and an output directory');
 const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',maxBuffer:16e6});
 const prefix='data/word-study/alignment/kjv-reviewed/';
@@ -33,7 +33,7 @@ for(const file of files){
       for(const note of row?.[3]||[])if(!(other?.[3]||[]).some(value=>same(value,note)))
         md+='| '+[label+' implicit',text.slice(note[0],note[1]),note[0]+'–'+note[1],'none',note[3]].map(escape).join(' | ')+' |\n';
     }
-    md+='\nEvidence: [catalog attribution and marker provenance](https://github.com/whodax/god4-website/blob/'+after+'/'+prefix+'NOTICE.md), [exact chapter artifact](https://github.com/whodax/god4-website/blob/'+after+'/'+file+'), [Shell 110 source ledger](https://github.com/whodax/god4-website/blob/'+after+'/docs/shell-110-kjv-book-sources.json). Evidence is not independent human approval.\n';
+    md+='\nEvidence: [catalog attribution and marker provenance](https://github.com/whodax/god4-website/blob/'+after+'/'+prefix+'NOTICE.md), [exact chapter artifact](https://github.com/whodax/god4-website/blob/'+after+'/'+file+'), [source ledger](https://github.com/whodax/god4-website/blob/'+after+'/'+sourceLedger+'). Evidence is not independent human approval.\n';
     sections.push(md);
   }
 }

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Bible website",
   "scripts": {
-    "build": "node tools/build-runtime.cjs",
+    "build": "node tools/build-compact-runtime.cjs --check && node tools/build-runtime.cjs",
     "test": "npm run test:validate && npm run test:e2e",
     "test:e2e": "playwright test",
     "test:journey-coverage": "node tests/reading-journey-coverage.test.js",
@@ -15,10 +15,12 @@
     "import:webster": "node tools/import-webster.js",
     "import:rv": "node tools/import-rv.js",
     "import:gnv": "node tools/import-gnv.js",
-    "import:dra": "node tools/import-dra.js"
+    "import:dra": "node tools/import-dra.js",
+    "generate:compact-runtime": "node tools/build-compact-runtime.cjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",
+    "esbuild": "0.28.1",
     "http-server": "^14.1.1"
   }
 }

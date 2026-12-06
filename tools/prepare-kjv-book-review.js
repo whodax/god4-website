@@ -29,6 +29,14 @@ function sourcePassage(context){
     if(chapter===10)return {...context,verse:verse+1};
   }
   if(bookId==='job'&&chapter===41)return verse<=8?{...context,chapter:40,verse:verse+24}:{...context,verse:verse-8};
+  if(bookId==='1-chronicles'){
+    if(chapter===6)return verse<=15?{...context,chapter:5,verse:verse+26}:{...context,verse:verse-15};
+    if(chapter===12&&verse>=5)return {...context,verse:verse+1};
+  }
+  if(bookId==='2-samuel'){
+    if(chapter===18&&verse===33)return {...context,chapter:19,verse:1};
+    if(chapter===19)return {...context,verse:verse+1};
+  }
   if(bookId!=='daniel')return context;
   if(chapter===4)return verse<=3?{...context,chapter:3,verse:verse+30}:{...context,verse:verse-3};
   if(chapter===5&&verse===31)return {...context,chapter:6,verse:1};
@@ -74,12 +82,25 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
       return {ordinal,...word,supplied,owners,implicit};
     });
     const source=sourcePassage(context);
-    const positioned=oet.forVerse(source,records);
+    let positioned=oet.forVerse(source,records);
+    let syntax=nativeSyntax(source.chapter+':'+source.verse,records);
+    // One KJV verse contains both Hebrew 12:4 and 12:5. Each segment must
+    // independently match the complete ordered surface/morphology witness.
+    if(book==='1-chronicles'&&chapter===12&&verse===4){
+      assert.equal(records.length,11,'1 Chronicles 12:4 combined witness changed');
+      const first=records.slice(0,6).map((record,i)=>({...record,tokenIndex:i}));
+      const second=records.slice(6).map((record,i)=>({...record,tokenIndex:i}));
+      const a=oet.forVerse({...source,verse:4},first),b=oet.forVerse({...source,verse:5},second);
+      const x=nativeSyntax('12:4',first),y=nativeSyntax('12:5',second);
+      assert.ok(a?.ref==='12:4'&&b?.ref==='12:5'&&x?.ref==='12:4'&&y?.ref==='12:5','1 Chronicles 12:4 segmented source mismatch');
+      positioned={ref:'12:4-5',terms:[...a.terms,...b.terms],groups:[...a.groups,...b.groups.map(group=>({positions:group.positions.map(p=>p+6),indices:group.indices.map(i=>i+a.terms.length)}))]};
+      syntax={ref:'12:4-5',positions:[...x.positions,...y.positions],nodes:[...x.nodes,...y.nodes.map(node=>({...node,positions:node.positions.map(p=>p+6),parts:node.parts.map(([role,positions])=>[role,positions.map(p=>p+6)])}))]};
+    }
     const comparison=positioned&&{ref:positioned.ref,terms:positioned.terms,groups:positioned.groups};
     const chapterRows=packet.chapters[chapter]??={};
     chapterRows[verse]={verseText,fingerprint:fingerprint(verseText,records),reader,
       native:records.map(({tokenIndex,surface,strongsNumber,morphology,language})=>({tokenIndex,surface,strongsNumber,morphology,language})),
-      oet:comparison,macula:nativeSyntax(source.chapter+':'+source.verse,records),protected:locked.get(book+':'+ref)||[]};
+      oet:comparison,macula:syntax,protected:locked.get(book+':'+ref)||[]};
     packet.counts.verses++;
     packet.counts.eligible+=eligible.length;
   }});

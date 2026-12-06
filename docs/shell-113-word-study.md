@@ -120,7 +120,7 @@ Independent qualified human linguistic review and the 73 historical regression f
 
 ## Targeted Android acceptance
 
-Both checks are pending owner confirmation.
+Both checks passed by owner confirmation on December 6, 2026, on runtime `640ed6814c960cf7acd7d73afc8e427b8d887fc1`. This records physical usability acceptance, not independent human linguistic approval.
 
 1. **Touchscreen, KJV Proverbs 8:16.** Tap “earth.” Read the definition about the inhabited world and confirm gold marks the separately labeled Second Rabbinic Bible reading. Tap that Hebrew token to return gold to “earth.” Close Word Study and confirm focus returns to “earth.”
 2. **TalkBack, KJV Joshua 24:32.** Activate each “Shechem” in turn. Confirm TalkBack reaches Hebrew token 10 for the burial place and token 20 for Hamor’s son. Activate “silver” and confirm the explanation says the Hebrew names the payment unit without specifying its metal. No Hebrew token should turn gold for “silver.” Close Word Study and confirm focus returns to “silver.”
