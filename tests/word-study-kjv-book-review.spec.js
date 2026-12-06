@@ -467,3 +467,48 @@ test('Shell 112 retains Nehemiah’s separately sourced horses and mules reading
     await checkReading();
   }finally{await context.setOffline(false);}
 });
+
+test('Shell 113 identifies earth in the separately labeled Hebrew reading of Proverbs 8:16',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'proverbs',8,16,'Proverbs 8:16');
+  await verifyAlternate(study,term(study.row,'earth'),{
+    offset:61,index:7,sourceIndex:6,surface:'אָרֶץ',anchor:'צֶֽדֶק',authority:'Second Rabbinic Bible',
+    definition:/inhabited world/,reverse:['earth']
+  });
+});
+
+test('Shell 113 retains the written Hebrew negative in Job 41:12',async({page})=>{
+  await page.goto('/');
+  const study=await passage(page,'job',41,12,'Job 41:12');
+  await verifyGold(study,term(study.row,'not'),7,0,['not'],/Denies keeping silent in the written Hebrew/);
+});
+
+test('Shell 113 distinguishes the two Shechem occurrences and implicit silver after offline reload',async({page,context})=>{
+  await page.goto('/');
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+  if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();
+  await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  expect(await page.evaluate(async()=>(await BibleTranslationLoader.retain('kjv')).ok)).toBe(true);
+  async function reviewBurial(){
+    const study=await passage(page,'joshua',24,32,'Joshua 24:32');
+    const names=term(study.row,'shechem');
+    await expect(names).toHaveCount(2);
+    await verifyGold(study,names.first(),94,9,['in','Shechem'],/location where Joseph was buried/);
+    await verifyGold(study,names.last(),179,19,['Shechem'],/person who was the son of Hamor/);
+    const silver=term(study.row,'silver');
+    await silver.press('Enter');
+    await expect(study.definition).toHaveText(/without explicitly naming its metal/);
+    await expect(study.source).toHaveText('Scripture context · KJV implicit rendering');
+    await expect(study.native.locator('button').first()).toBeVisible();
+    await expect(study.native.locator('[data-aligned="true"]')).toHaveCount(0);
+    await expect(study.row.locator('[data-aligned="true"]')).toHaveCount(0);
+    await study.close.press('Enter');
+    await expect(silver).toBeFocused();
+  }
+  await reviewBurial();
+  await context.setOffline(true);
+  try{
+    await page.reload();
+    await reviewBurial();
+  }finally{await context.setOffline(false);}
+});

@@ -1,4 +1,4 @@
-const {currentBaseCssDigest,currentHomepageDigest,currentAlignmentDigest,currentControllerDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
+const {currentBaseCssDigest,currentHomepageDigest,currentAlignmentDigest,currentControllerDigest,currentLoaderDigest,currentShellCache,currentShellRevision,currentShellVersion:currentVersion}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -107,16 +107,18 @@ for(const previous of [
   {version:108,commit:'be5e599ec6ba6a91713176f4ea9ca6bd23401d36',assets:52},
   {version:109,commit:'103f930ed34f8cd1433c1ff91a1cafb405c73699',assets:52},
   {version:110,commit:'209b4290e245d20ea1980323079078c56339bc14',assets:52},
-  {version:111,commit:'40b804cab3983efafd4eb4e9dd65ae62dbc55ca4',assets:52}
+  {version:111,commit:'40b804cab3983efafd4eb4e9dd65ae62dbc55ca4',assets:52},
+  {version:112,commit:'a85f42d95949043dc5d86176297cd237213c7820',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
 const runtimePath='/js/bible/translation-picker.js';
 const alignmentPath='/js/word-study/alignment.js';
+const loaderPath='/js/word-study/loader.js';
 const dictionaryPath='/js/word-study/dictionary-provider.js';
 const lexiconProviderPath='/js/word-study/original-language-provider.js';
 const manifestPath='/js/bible/translation-manifest.js';
-const assetPaths=['/','/css/layout.css',manifestPath,'/js/bible/cloud-tts.js','/js/storage/user-data.js','/css/components.css','/css/companion.css','/js/bible/reader.js','/js/bible/scripture-picker.js','/js/bible/compare.js','/js/word-study/controller.js',lexiconProviderPath,dictionaryPath,'/js/app.js','/js/bible/speech.js',...(previous.version>=44?[runtimePath]:[]),...(previous.version>=48?[alignmentPath]:[])];
+const assetPaths=['/','/css/layout.css',manifestPath,'/js/bible/cloud-tts.js','/js/storage/user-data.js','/css/components.css','/css/companion.css','/js/bible/reader.js','/js/bible/scripture-picker.js','/js/bible/compare.js','/js/word-study/controller.js',lexiconProviderPath,dictionaryPath,'/js/app.js','/js/bible/speech.js',...(previous.version>=44?[runtimePath]:[]),...(previous.version>=48?[alignmentPath]:[]),...(previous.version>=80?[loaderPath]:[])];
 const themePaths=['/css/theme.css','/js/theme.js'];
 const warmedWordStudy=['/data/word-study/alignment/web/index.json',
   '/data/word-study/alignment/web/numbers/32.json','/data/word-study/original-language/numbers/32.json'];
@@ -180,13 +182,13 @@ test('the new shell preserves activation, Bible caches and the exact required as
   expect(normalized).toBe(prior['/sw.js'].toString('utf8').replace(/\r\n/g,'\n'));
   expect(requiredAssets).toHaveLength(52);
   if(previous.version>=59){
-    expect(digest(Buffer.from(normalizeSource(prior['/'])))).toBe(previous.version===111?currentHomepageDigest:previous.version>=71?'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6':previous.version>=63?'a3c12993dd0d0279848f14d4fc804a33acd34089d8c2c0566bb6516728f31dd8':previous.version===62?'1ae164e488bf338ec053fbe5ba68739d73a84cacaefa9eaacc0fef27571ef513':previous.version===61?'0c7b055a36695e6d0ed35907953805fe08a41698caf99055014797161818ce4d':previous.version===60?shell60HomepagePin:discoveryPins['/']);
+    expect(digest(Buffer.from(normalizeSource(prior['/'])))).toBe(previous.version>=111?currentHomepageDigest:previous.version>=71?'2b4f020a910a66406fa04cdfd3d8abe6200068b599107d3e33de7d0d61e396e6':previous.version>=63?'a3c12993dd0d0279848f14d4fc804a33acd34089d8c2c0566bb6516728f31dd8':previous.version===62?'1ae164e488bf338ec053fbe5ba68739d73a84cacaefa9eaacc0fef27571ef513':previous.version===61?'0c7b055a36695e6d0ed35907953805fe08a41698caf99055014797161818ce4d':previous.version===60?shell60HomepagePin:discoveryPins['/']);
   }
   const scrollbarPins={"/js/app.js":"764688812f36e40830cdb94e183e11dc71935ea4538c25274f9848dd4b8ded61","/js/bible/reader.js":"24c39f8519381f20d4306caeca2510af739a0bfeb6e368e2bd4799d0b01049e1","/js/bible/translation-picker.js":"e7b10c7dade2c728d87c05c24b78b7360783b85bc62591d117bd675940a69f9a","/css/companion.css":"e1a898e7b50992871185c18351833b361fed8ba50af1f9d049b953f737ddfe52","/":"a3c12993dd0d0279848f14d4fc804a33acd34089d8c2c0566bb6516728f31dd8"};
   // Pin only the changed and added assets against the production Shell 54 baseline.
   const homepageAssets={"/":"4fbdc1c0ef304fa50dad52b62542db19738e7541b69f2915c5c074762baca31c","/css/layout.css":"3580a30382bd0a452edaeea54fb1c33fb0309e24648deb025274c87442103fae","/js/app.js":"f1f4035a743d60fcebd93693372854cc74ef1c235c0e3ab5fd85ed65b21e09df","/js/home-commandments.js":"1e389624a305ee3fec1dbb97dc52dccce758117501bd8723b8f9a23dd8f385ad"};
   const wordStudyPins={
-    '/js/word-study/loader.js':'fd9c157bcd771c2787581302febd4e26eb1dfb00f4bed401e433094643ef362e',
+    [loaderPath]:currentLoaderDigest,
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':currentHomepageDigest,
     '/css/base.css':currentBaseCssDigest,
@@ -218,15 +220,24 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe(priorController);
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);
   }
+  if(previous.version>=80){
+    const priorLoader='fd9c157bcd771c2787581302febd4e26eb1dfb00f4bed401e433094643ef362e';
+    expect(digest(Buffer.from(normalizeSource(prior[loaderPath])))).toBe(priorLoader);
+    expect(digest(Buffer.from(normalizeSource(current[loaderPath])))).toBe(currentLoaderDigest);
+  }
   // The Shell 112 provider adds the separately sourced Nehemiah 7:68 reading.
   if(previous.version>=80){
     const deployedProvider=normalizeSource(current[lexiconProviderPath]);
-    const withoutNehemiah=deployedProvider.replace(/,\n    'nehemiah-7-68':\['kjv'\](?=\n  \};)/,'');
-    expect(withoutNehemiah,lexiconProviderPath+' must add only the KJV variant gate').not.toBe(deployedProvider);
-    expect(withoutNehemiah,lexiconProviderPath+' must preserve the previous provider').toBe(normalizeSource(prior[lexiconProviderPath]));
+    if(previous.version>=112){
+      expect(deployedProvider).toBe(normalizeSource(prior[lexiconProviderPath]));
+    }else{
+      const withoutNehemiah=deployedProvider.replace(/,\n    'nehemiah-7-68':\['kjv'\](?=\n  \};)/,'');
+      expect(withoutNehemiah,lexiconProviderPath+' must add only the KJV variant gate').not.toBe(deployedProvider);
+      expect(withoutNehemiah,lexiconProviderPath+' must preserve the previous provider').toBe(normalizeSource(prior[lexiconProviderPath]));
+    }
   }
   // Shell 111's skip navigation and attribution markup are pinned explicitly above.
-  if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,lexiconProviderPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
+  if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,loaderPath,lexiconProviderPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
     expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))))),asset)
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));
   }

@@ -28,6 +28,7 @@ function sourcePassage(context){
     if(chapter===9&&verse===38)return {...context,chapter:10,verse:1};
     if(chapter===10)return {...context,verse:verse+1};
   }
+  if(bookId==='job'&&chapter===41)return verse<=8?{...context,chapter:40,verse:verse+24}:{...context,verse:verse-8};
   if(bookId!=='daniel')return context;
   if(chapter===4)return verse<=3?{...context,chapter:3,verse:verse+30}:{...context,verse:verse-3};
   if(chapter===5&&verse===31)return {...context,chapter:6,verse:1};
@@ -59,7 +60,8 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
   const packet={book,rank,sources:{oet:oet.revision,macula:syntaxManifest.revision},counts:{verses:0,eligible:0,literal:0,implicit:0,unresolved:0},chapters:{}};
   const contextCatalog=reviewDirectory?path.join(reviewDirectory,'kjv-context'):
     path.resolve(__dirname,'../data/word-study/alignment/kjv-context');
-  await run({kjvBooks:new Set([book]),reviewCatalog:reviewDirectory,contextCatalog,inspectKjvVerse(context,records,alignment,eligible){
+  const reviewCode=reviewDirectory?fs.readFileSync(path.join(reviewDirectory,'alignment.js'),'utf8'):null;
+  await run({kjvBooks:new Set([book]),reviewCatalog:reviewDirectory,contextCatalog,reviewCode,inspectKjvVerse(context,records,alignment,eligible){
     const {chapter,verse,verseText}=context, ref=chapter+':'+verse;
     const starts=new Set(eligible.map(word=>word.start));
     const groups=alignment?.groups||[], notes=new Map((alignment?.reviewNotes||[]).map(([start,end,kind,text])=>[start,{end,kind,text}]));

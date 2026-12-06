@@ -5,6 +5,7 @@ const {createHash}=require('node:crypto');
 const test=require('node:test');
 const {tokens}=require('../tools/audit-word-study-corpus');
 const {compileVerse,rankedBooks}=require('../tools/publish-kjv-book-review');
+const {properNameList}=require('../tools/prepare-kjv-territory-list-review');
 const {sourcePassage}=require('../tools/prepare-kjv-book-review');
 
 function fixture(){
@@ -35,6 +36,8 @@ test('whole-book preparation reconciles Hebrew verse numbering without changing 
     ['nehemiah',4,7,4,1],['nehemiah',4,23,4,17],['nehemiah',5,1,5,1],
     ['nehemiah',9,37,9,37],['nehemiah',9,38,10,1],['nehemiah',10,1,10,2],
     ['nehemiah',10,39,10,40],['nehemiah',11,1,11,1],['ezra',4,8,4,8],
+    ['job',40,24,40,24],['job',41,1,40,25],['job',41,8,40,32],
+    ['job',41,9,41,1],['job',41,34,41,26],['job',42,1,42,1],
     ['daniel',4,1,3,31],['daniel',4,4,4,1],['daniel',5,31,6,1],['daniel',6,1,6,2]
   ];
   for(const [bookId,chapter,verse,sourceChapter,sourceVerse] of cases){
@@ -93,4 +96,32 @@ test('a prior gold span can be removed only for an exact alternate or an implici
   const unsupportedPlan=[[first[0],'?','grammar','Evidence for this particular phrase is unresolved.'],...rest];
   assert.throws(()=>compileVerse({...input,alignment,corrections,plan:unsupportedPlan}),
     /removed group lacks an exact alternate or implicit explanation/);
+});
+
+test('territory list splits compound names and guards against order and ownership changes',()=>{
+  const verseText='And Beth-arabah, and Zemaraim, and Beth-el,';
+  const jps='and Beth-arabah, and Zemaraim, and Beth-el;';
+  const passage={
+    verseText,
+    protected:[],
+    reader:tokens(verseText).map(word=>({...word,owners:[]})),
+    native:[
+      ['וּ/בֵ֧ית','HC/Np'],['הָֽעֲרָבָ֛ה','HNp'],['וּ/צְמָרַ֖יִם','HC/Np'],
+      ['וּ/בֵֽית','HC/Np'],['אֵֽל','HNp']
+    ].map(([surface,morphology],tokenIndex)=>({surface,morphology,tokenIndex,language:'hebrew'})),
+    oet:{terms:['and','and','and'],groups:[0,2,3].map((position,index)=>({positions:[position],indices:[index]}))}
+  };
+  const description='a town in the first group listed in Benjamin';
+  const plan=properNameList(passage,jps,description);
+  assert.deepEqual(plan.map(row=>row.slice(0,2)),[['0','0'],['1','0-1'],['2','2'],['3','2'],['4','3'],['5','3-4']]);
+  assert.equal(properNameList(passage,'and Beth-el, and Zemaraim, and Beth-arabah;',description),null);
+  const wrongOwner=structuredClone(passage);
+  wrongOwner.reader[1].owners=[0];
+  assert.equal(properNameList(wrongOwner,jps,description),null);
+  const displacedConjunction=structuredClone(passage);
+  displacedConjunction.oet.groups[2].positions=[4];
+  assert.equal(properNameList(displacedConjunction,jps,description),null);
+  const changedMorphology=structuredClone(passage);
+  changedMorphology.native[1].morphology='HC/Np';
+  assert.equal(properNameList(changedMorphology,jps,description),null);
 });

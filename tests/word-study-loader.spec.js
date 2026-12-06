@@ -87,6 +87,28 @@ for(const activation of ['click','Enter','Space','touch'])test(`first ${activati
   expect(await page.evaluate(()=>[studyInitializations,WordStudyProvider.normalizeLookupTerm===WordStudyLoader.normalizeLookupTerm])).toEqual([1,true]);
   await page.locator('#wordStudyHeading').press('Escape');await expect(word(page)).toBeFocused();
 });
+test('first activation fetches the controller while its dictionary dependency is pending',async({page})=>{
+  let release;
+  const gate=new Promise(resolve=>release=resolve);
+  const controllerPath='/js/word-study/controller.js';
+  let controllerRequested=false;
+  page.on('request',request=>{
+    if(new URL(request.url()).pathname===controllerPath) controllerRequested=true;
+  });
+  await page.route('**/js/word-study/dictionary-provider.js',async route=>{await gate;await route.continue();});
+  try{
+    await open(page);
+    expect(controllerRequested).toBe(false);
+    await word(page).press('Enter');
+    await expect.poll(()=>controllerRequested).toBe(true);
+    await expect(page.locator('#wordStudyPanel')).toHaveAttribute('data-word-study-state','loading');
+    expect(await page.evaluate(()=>[typeof WordStudyController,studyOpens])).toEqual(['undefined',0]);
+  }finally{release();}
+  await result(page);
+  await expect(page.locator('#wordStudyOriginalTokens button')).toHaveCount(17);
+  expect(await page.evaluate(()=>[studyInitializations,studyOpens])).toEqual([1,1]);
+});
+
 test('canonical eager normalization matches the accepted standalone provider for punctuation, Unicode, and all ASCII characters',()=>{
   const realm=vm.createContext({window:{},document:{readyState:'loading',addEventListener(){}}});
   vm.runInContext(fs.readFileSync(path.join(root,'js/word-study/loader.js'),'utf8'),realm);

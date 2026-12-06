@@ -842,6 +842,541 @@
     };
   }
   var reviewedHebrewWitnesses={
+    'proverbs:1:27':{
+      id:'wlc-proverbs-1-27-qere',position:1,length:10,
+      installed:['כ/שאוה','H7584','HR/Ncfsa','hebrew'],alternate:['כְ/שׁוֹאָ֨ה','H7722','HR/Ncfsa','hebrew'],
+      words:[[22,24,'as'],[25,35,'desolation']],
+      source:hebrewReadingSource('Prov',550,'Proverbs 1:27, Masoretic qere, MorphHB 20iee')
+    },
+    'proverbs:2:7':{
+      id:'wlc-proverbs-2-7-qere',position:0,length:6,
+      installed:['ו/צפן','H6845','HC/Vqq3ms','hebrew'],alternate:['יִצְפֹּ֣ן','H6845','HVqi3ms','hebrew'],
+      words:[[0,2,'He'],[3,9,'layeth'],[10,12,'up']],
+      source:hebrewReadingSource('Prov',661,'Proverbs 2:7, Masoretic qere, MorphHB 20GpK')
+    },
+    'proverbs:2:8':{
+      id:'wlc-proverbs-2-8-qere',position:4,length:6,
+      installed:['חסיד/ו','H2623','HAamsc/Sp3ms','hebrew'],alternate:['חֲסִידָ֣י/ו','H2623','HAampc/Sp3ms','hebrew'],
+      words:[[60,63,'his'],[64,70,'saints']],
+      source:hebrewReadingSource('Prov',673,'Proverbs 2:8, Masoretic plural qere, MorphHB 20Unh')
+    },
+    'proverbs:3:15':{
+      id:'wlc-proverbs-3-15-qere',position:2,length:8,
+      installed:['מ/פניים','H6443','HR/Ncbpa','hebrew'],alternate:['מִ/פְּנִינִ֑ים','H6443','HR/Ncbpa','hebrew'],
+      words:[[23,27,'than'],[28,34,'rubies']],
+      source:hebrewReadingSource('Prov',913,'Proverbs 3:15, Masoretic qere, MorphHB 20w1U')
+    },
+    'proverbs:3:27':{
+      id:'wlc-proverbs-3-27-qere',position:6,length:8,
+      installed:['ידי/ך','H3027','HNcbdc/Sp2ms','hebrew'],alternate:['יָדְ/ךָ֣','H3027','HNcbsc/Sp2ms','hebrew'],
+      words:[[74,79,'thine'],[80,84,'hand']],
+      source:hebrewReadingSource('Prov',1009,'Proverbs 3:27, Masoretic qere, MorphHB 20GXq')
+    },
+    'proverbs:3:28':{
+      id:'wlc-proverbs-3-28-qere',position:2,length:9,
+      installed:['ל/רעי/ך','H7453','HR/Ncmpc/Sp2ms','hebrew'],alternate:['לְ/רֵֽעֲ/ךָ֨','H7453','HR/Ncmsc/Sp2ms','hebrew'],
+      words:[[8,12,'unto'],[13,16,'thy'],[17,26,'neighbour']],
+      source:hebrewReadingSource('Prov',1014,'Proverbs 3:28, Masoretic qere, MorphHB 20kCD')
+    },
+    'proverbs:3:34':{
+      id:'wlc-proverbs-3-34-qere',position:4,length:7,
+      installed:['ו/ל/עניים','H6041','HC/R/Aampa','hebrew'],alternate:['וְ֝/לַ/עֲנָוִ֗ים','H6035','HC/R/Aampa','hebrew'],
+      words:[[33,36,'but'],[53,57,'unto'],[58,61,'the'],[62,67,'lowly']],
+      source:hebrewReadingSource('Prov',1066,'Proverbs 3:34, Masoretic qere, MorphHB 20j8W')
+    },
+    'proverbs:4:16':{
+      id:'wlc-proverbs-4-16-qere',position:10,length:11,
+      installed:['יכשולו','H3782','HVqi3mp','hebrew'],alternate:['יַכְשִֽׁילוּ','H3782','HVhi3mp','hebrew'],
+      words:[[90,94,'they'],[95,100,'cause'],[108,110,'to'],[111,115,'fall']],
+      source:hebrewReadingSource('Prov',1213,'Proverbs 4:16, Masoretic qere, MorphHB 20UCh')
+    },
+    'proverbs:6:16':{
+      id:'wlc-proverbs-6-16-qere',position:5,length:7,
+      installed:['תועבות','H8441','HNcfpc','hebrew'],alternate:['תּוֹעֲבַ֥ת','H8441','HNcfsc','hebrew'],
+      words:[[59,70,'abomination']],
+      source:hebrewReadingSource('Prov',1640,'Proverbs 6:16, Masoretic qere, MorphHB 20mY8')
+    },
+    'proverbs:8:16':{
+      id:'bomberg-proverbs-8-16-earth',position:6,length:7,
+      installed:['צֶֽדֶק','H6664','HNcmsa','hebrew'],alternate:['אָרֶץ','H776','HNcbsa','hebrew'],
+      words:[[61,66,'earth']],
+      source:{title:'Second Rabbinic Bible (Bomberg, 1525)',
+        reference:'https://www.sbl-site.org/wp-content/uploads/2024/11/Proverbs_Fox_SBL.pdf#page=176',
+        revision:'Proverbs 8:16, HBCE Proverbs p. 154, Masoretic reading also attributed to the Hilleli manuscript',
+        reviewedBy:'GOD4.us KJV book review'}
+    },
+    'proverbs:8:17':{
+      id:'wlc-proverbs-8-17-qere',position:1,length:5,
+      installed:['אהבי/ה','H157','HVqrmpc/Sp3fs','hebrew'],alternate:['אֹהֲבַ֣/י','H157','HVqrmpc/Sp1cs','hebrew'],
+      words:[[7,11,'them'],[12,16,'that'],[17,21,'love'],[22,24,'me']],
+      source:hebrewReadingSource('Prov',2185,'Proverbs 8:17, Masoretic qere, MorphHB 20eeu')
+    },
+    'proverbs:8:35':{
+      id:'wlc-proverbs-8-35-qere',position:2,length:7,
+      installed:['מצאי','H4672','HVqrmpc','hebrew'],alternate:['מָצָ֣א','H4672','HVqp3ms','hebrew'],
+      words:[[21,28,'findeth']],
+      source:hebrewReadingSource('Prov',2347,'Proverbs 8:35, Masoretic qere, MorphHB 204Th')
+    },
+    'proverbs:11:3':{
+      id:'wlc-proverbs-11-3-qere',position:5,length:6,
+      installed:['ו/שד/ם','H7703','HC/Ncmsc/Sp3mp','hebrew'],alternate:['יְשָׁדֵּֽ/ם','H7703','HVqi3ms/Sp3mp','hebrew'],
+      words:[[85,90,'shall'],[91,98,'destroy'],[99,103,'them']],
+      source:hebrewReadingSource('Prov',2827,'Proverbs 11:3, Masoretic qere, MorphHB 20DUx')
+    },
+    'proverbs:12:14':{
+      id:'wlc-proverbs-12-14-qere',position:8,length:10,
+      installed:['ישוב','H7725','HVqi3ms','hebrew'],alternate:['יָשִׁ֥יב','H7725','HVhi3ms','hebrew'],
+      words:[[100,105,'shall'],[106,108,'be'],[109,117,'rendered']],
+      source:hebrewReadingSource('Prov',3185,'Proverbs 12:14, Masoretic qere, MorphHB 20VcL')
+    },
+    'proverbs:13:20':[
+      {
+        id:'wlc-proverbs-13-20-0-qere',position:0,length:7,
+        installed:['הלוך','H1980','HVqa','hebrew'],alternate:['הוֹלֵ֣ךְ','H1980','HVqrmsa','hebrew'],
+        words:[[0,2,'He'],[3,7,'that'],[8,15,'walketh']],
+        source:hebrewReadingSource('Prov',3474,'Proverbs 13:20, Masoretic qere (walking), MorphHB 20Mem')
+      },
+      {
+        id:'wlc-proverbs-13-20-3-qere',position:3,length:7,
+        installed:['ו/חכם','H2449','HC/Vqv2ms','hebrew'],alternate:['יֶחְכָּ֑ם','H2449','HVqi3ms','hebrew'],
+        words:[[32,37,'shall'],[38,40,'be'],[41,45,'wise']],
+        source:hebrewReadingSource('Prov',3478,'Proverbs 13:20, Masoretic qere (become wise), MorphHB 20yr6')
+      },
+    ],
+    'proverbs:15:14':{
+      id:'wlc-proverbs-15-14-qere',position:4,length:8,
+      installed:['ו/פני','H6440','HC/Ncbpc','hebrew'],alternate:['וּ/פִ֥י','H6310','HC/Ncmsc','hebrew'],
+      words:[[60,63,'but'],[64,67,'the'],[68,73,'mouth'],[74,76,'of']],
+      source:hebrewReadingSource('Prov',3948,'Proverbs 15:14, Masoretic qere, MorphHB 204qd')
+    },
+    'proverbs:16:19':{
+      id:'wlc-proverbs-16-19-qere',position:4,length:9,
+      installed:['עניים','H6041','HAampa','hebrew'],alternate:['עֲנָוִ֑ים','H6035','HAampa','hebrew'],
+      words:[[46,49,'the'],[50,55,'lowly']],
+      source:hebrewReadingSource('Prov',4284,'Proverbs 16:19, Masoretic qere, MorphHB 20bfm')
+    },
+    'proverbs:17:13':{
+      id:'wlc-proverbs-17-13-qere',position:5,length:8,
+      installed:['תמיש','H4185','HVhi3fs','hebrew'],alternate:['תָמ֥וּשׁ','H4185','HVqi3fs','hebrew'],
+      words:[[36,41,'shall'],[46,52,'depart']],
+      source:hebrewReadingSource('Prov',4524,'Proverbs 17:13, Masoretic qere, MorphHB 202pa')
+    },
+    'proverbs:17:27':{
+      id:'wlc-proverbs-17-27-qere',position:4,length:8,
+      installed:['ו/קר','H7119','HC/Aamsc','hebrew'],alternate:['יְקַר','H3368','HAamsc','hebrew'],
+      words:[[80,89,'excellent']],
+      source:hebrewReadingSource('Prov',4648,'Proverbs 17:27, Masoretic qere, MorphHB 206Fc')
+    },
+    'proverbs:18:17':{
+      id:'wlc-proverbs-18-17-qere',position:3,length:6,
+      installed:['יבא','H935','HVqi3ms','hebrew'],alternate:['וּ/בָֽא','H935','HC/Vqq3ms','hebrew'],
+      words:[[52,55,'but'],[70,76,'cometh']],
+      source:hebrewReadingSource('Prov',4801,'Proverbs 18:17, Masoretic qere, MorphHB 20jvq')
+    },
+    'proverbs:18:19':{
+      id:'wlc-proverbs-18-19-qere',position:4,length:7,
+      installed:['ו/מדונים','H4066','HC/Ncmpa','hebrew'],alternate:['וּ֝/מִדְיָנִ֗ים','H4079','HC/Ncmpa','hebrew'],
+      words:[[61,64,'and'],[73,84,'contentions']],
+      source:hebrewReadingSource('Prov',4816,'Proverbs 18:19, Masoretic qere, MorphHB 205EL')
+    },
+    'proverbs:19:16':{
+      id:'wlc-proverbs-19-16-qere',position:6,length:7,
+      installed:['יומת','H4191','HVHi3ms','hebrew'],alternate:['יָמֽוּת','H4191','HVqi3ms','hebrew'],
+      words:[[87,92,'shall'],[93,96,'die']],
+      source:hebrewReadingSource('Prov',5014,'Proverbs 19:16, Masoretic qere, MorphHB 20SmQ')
+    },
+    'proverbs:19:19':{
+      id:'wlc-proverbs-19-19-qere',position:0,length:9,
+      installed:['גרל','H1632','HNcmsc','hebrew'],alternate:['גְּֽדָל','H1419','HAamsc','hebrew'],
+      words:[[0,1,'A'],[2,5,'man'],[6,8,'of'],[9,14,'great']],
+      source:hebrewReadingSource('Prov',5034,'Proverbs 19:19, Masoretic qere, MorphHB 20yUJ')
+    },
+    'proverbs:20:16':{
+      id:'wlc-proverbs-20-16-qere',position:6,length:8,
+      installed:['נכרים','H5237','HAampa','hebrew'],alternate:['נָכְרִיָּ֣ה','H5237','HAafsa','hebrew'],
+      words:[[79,80,'a'],[81,88,'strange'],[89,94,'woman']],
+      source:hebrewReadingSource('Prov',5266,'Proverbs 20:16, Masoretic qere, MorphHB 20uMy')
+    },
+    'proverbs:20:21':{
+      id:'wlc-proverbs-20-21-qere',position:1,length:6,
+      installed:['מבחלת','H973','HVPsfsa','hebrew'],alternate:['מְבֹהֶ֣לֶת','H926','HVPsfsa','hebrew'],
+      words:[[24,30,'gotten'],[31,38,'hastily']],
+      source:hebrewReadingSource('Prov',5306,'Proverbs 20:21, Masoretic qere, MorphHB 20JoU')
+    },
+    'proverbs:21:19':{
+      id:'wlc-proverbs-21-19-qere',position:5,length:7,
+      installed:['מדונים','H4066','HNcmpa','hebrew'],alternate:['מִדְיָנִ֣ים','H4079','HNcmpa','hebrew'],
+      words:[[55,66,'contentious']],
+      source:hebrewReadingSource('Prov',5548,'Proverbs 21:19, Masoretic qere, MorphHB 20VTa')
+    },
+    'proverbs:21:29':{
+      id:'wlc-proverbs-21-29-qere',position:7,length:8,
+      installed:['דרכי/ו','H1870','HNcbpc/Sp3ms','hebrew'],alternate:['דַּרְכּֽ/וֹ','H1870','HNcbsc/Sp3ms','hebrew'],
+      words:[[72,75,'his'],[76,79,'way']],
+      source:hebrewReadingSource('Prov',5639,'Proverbs 21:29, Masoretic qere, MorphHB 2027y')
+    },
+    'proverbs:22:20':{
+      id:'wlc-proverbs-22-20-qere',position:3,length:6,
+      installed:['שלשום','H8032','HD','hebrew'],alternate:['שָׁלִישִׁ֑ים','H7991','HAompa','hebrew'],
+      words:[[27,36,'excellent'],[37,43,'things']],
+      source:hebrewReadingSource('Prov',5836,'Proverbs 22:20, Masoretic qere, MorphHB 20aYb')
+    },
+    'proverbs:22:25':{
+      id:'wlc-proverbs-22-25-qere',position:2,length:6,
+      installed:['ארחת/ו','H734','HNcbsc/Sp3ms','hebrew'],alternate:['אֹֽרְחֹתָ֑י/ו','H734','HNcbpc/Sp3ms','hebrew'],
+      words:[[16,19,'his'],[20,24,'ways']],
+      source:hebrewReadingSource('Prov',5879,'Proverbs 22:25, Masoretic qere, MorphHB 202eu')
+    },
+    'proverbs:23:5':{
+      id:'wlc-proverbs-23-5-qere',position:0,length:12,
+      installed:['ה/תעוף','H5774','HTi/Vqi2ms','hebrew'],alternate:['הֲ/תָ֤עִיף','H5774','HTi/Vhi2ms','hebrew'],
+      words:[[0,4,'Wilt'],[5,9,'thou'],[10,13,'set']],
+      source:hebrewReadingSource('Prov',5954,'Proverbs 23:5, Masoretic qere, MorphHB 20Tsm')
+    },
+    'proverbs:23:24':{
+      id:'wlc-proverbs-23-24-qere',position:4,length:8,
+      installed:['יולד','H3205','HVqrmsa','hebrew'],alternate:['וְ/יוֹלֵ֥ד','H3205','HC/Vqrmsa','hebrew'],
+      words:[[51,54,'and'],[55,57,'he'],[58,62,'that'],[63,72,'begetteth']],
+      source:hebrewReadingSource('Prov',6118,'Proverbs 23:24, Masoretic qere, MorphHB 209VK')
+    },
+    'proverbs:23:26':{
+      id:'wlc-proverbs-23-26-qere',position:6,length:7,
+      installed:['תרצנה','H7521','HVqj3fp','hebrew'],alternate:['תִּצֹּֽרְנָה','H5341','HVqj3fp','hebrew'],
+      words:[[33,36,'let'],[48,55,'observe']],
+      source:hebrewReadingSource('Prov',6134,'Proverbs 23:26, Masoretic qere, MorphHB 20RFy')
+    },
+    'proverbs:23:29':{
+      id:'wlc-proverbs-23-29-qere',position:5,length:14,
+      installed:['מדונים','H4066','HNcmpa','hebrew'],alternate:['מִדְיָנִ֨ים','H4079','HNcmpa','hebrew'],
+      words:[[40,51,'contentions']],
+      source:hebrewReadingSource('Prov',6159,'Proverbs 23:29, Masoretic qere, MorphHB 20BVw')
+    },
+    'proverbs:23:31':{
+      id:'wlc-proverbs-23-31-qere',position:7,length:11,
+      installed:['ב/כיס','H3599','HRd/Ncmsa','hebrew'],alternate:['בַּ/כּ֣וֹס','H3563','HRd/Ncfsa','hebrew'],
+      words:[[70,72,'in'],[73,76,'the'],[77,80,'cup']],
+      source:hebrewReadingSource('Prov',6183,'Proverbs 23:31, Masoretic qere, MorphHB 20GXn')
+    },
+    'proverbs:24:17':{
+      id:'wlc-proverbs-24-17-qere',position:1,length:8,
+      installed:['אויבי/ך','H341','HVqrmpc/Sp2ms','hebrew'],alternate:['אֽ֭וֹיִבְ/ךָ','H341','HVqrmsc/Sp2ms','hebrew'],
+      words:[[17,22,'thine'],[23,28,'enemy']],
+      source:hebrewReadingSource('Prov',6373,'Proverbs 24:17, Masoretic qere, MorphHB 20UXx')
+    },
+    'proverbs:25:24':{
+      id:'wlc-proverbs-25-24-qere',position:6,length:9,
+      installed:['מדונים','H4066','HNcmpa','hebrew'],alternate:['מִ֝דְיָנִ֗ים','H4079','HNcmpa','hebrew'],
+      words:[[67,75,'brawling']],
+      source:hebrewReadingSource('Prov',6761,'Proverbs 25:24, Masoretic qere, MorphHB 20KEw')
+    },
+    'proverbs:26:21':{
+      id:'wlc-proverbs-26-21-qere',position:5,length:8,
+      installed:['מדונים','H4066','HNcmpa','hebrew'],alternate:['מִ֝דְיָנִ֗ים','H4079','HNcmpa','hebrew'],
+      words:[[63,74,'contentious']],
+      source:hebrewReadingSource('Prov',6981,'Proverbs 26:21, Masoretic qere, MorphHB 20NA8')
+    },
+    'proverbs:26:24':{
+      id:'wlc-proverbs-26-24-qere',position:0,length:6,
+      installed:['ב/שפת/ו','H8193','HR/Ncfsc/Sp3ms','hebrew'],alternate:['בִּ֭/שְׂפָתָי/ו','H8193','HR/Ncfdc/Sp3ms','hebrew'],
+      words:[[27,31,'with'],[32,35,'his'],[36,40,'lips']],
+      source:hebrewReadingSource('Prov',7003,'Proverbs 26:24, Masoretic qere, MorphHB 20RP4')
+    },
+    'proverbs:27:10':{
+      id:'wlc-proverbs-27-10-qere',position:1,length:16,
+      installed:['ו/רעה','H7463','HC/Ncmsc','hebrew'],alternate:['וְ/רֵ֪עַ','H7453','HC/Ncmsc','hebrew'],
+      words:[[18,21,'and'],[35,41,'friend']],
+      source:hebrewReadingSource('Prov',7129,'Proverbs 27:10, Masoretic qere, MorphHB 2044e')
+    },
+    'proverbs:27:15':{
+      id:'wlc-proverbs-27-15-qere',position:5,length:7,
+      installed:['מדונים','H4066','HNcmpa','hebrew'],alternate:['מִ֝דְיָנִ֗ים','H4079','HNcmpa','hebrew'],
+      words:[[47,58,'contentious']],
+      source:hebrewReadingSource('Prov',7187,'Proverbs 27:15, Masoretic qere, MorphHB 20BJQ')
+    },
+    'proverbs:27:20':{
+      id:'wlc-proverbs-27-20-qere',position:1,length:8,
+      installed:['ו/אבדה','H10','HC/Ncmsc','hebrew'],alternate:['וַ֭/אֲבַדּוֹ','H10','HC/Ncmsc','hebrew'],
+      words:[[5,8,'and'],[9,20,'destruction']],
+      source:hebrewReadingSource('Prov',7224,'Proverbs 27:20, Masoretic qere, MorphHB 20mvX')
+    },
+    'proverbs:28:16':{
+      id:'wlc-proverbs-28-16-qere',position:5,length:9,
+      installed:['שנאי','H8130','HVqrmpc','hebrew'],alternate:['שֹׂ֥נֵא','H8130','HVqrmsa','hebrew'],
+      words:[[73,75,'he'],[76,80,'that'],[81,87,'hateth']],
+      source:hebrewReadingSource('Prov',7449,'Proverbs 28:16, Masoretic qere, MorphHB 2052N')
+    },
+    'proverbs:31:16':{
+      id:'wlc-proverbs-31-16-qere',position:5,length:7,
+      installed:['נטע','H5193','HVqp3ms','hebrew'],alternate:['נָ֣טְעָה','H5193','HVqp3fs','hebrew'],
+      words:[[68,71,'she'],[72,80,'planteth']],
+      source:hebrewReadingSource('Prov',8279,'Proverbs 31:16, Masoretic qere, MorphHB 20ATh')
+    },
+    'job:6:29':{
+      id:'wlc-job-6-29-qere',position:5,length:9,
+      installed:['ו/שבי','H7725','HC/Vqv2fs','hebrew'],alternate:['וְ/שׁ֥וּבוּ','H7725','HC/Vqv2mp','hebrew'],
+      words:[[44,47,'yea'],[49,55,'return']],
+      source:hebrewReadingSource('Job',1777,'Job 6:29, Masoretic qere, MorphHB 18zd1')
+    },
+    'job:7:5':{
+      id:'wlc-job-7-5-qere',position:3,length:8,
+      installed:['ו/גיש','H1487','HC/Ncmsc','hebrew'],alternate:['וְ/ג֣וּשׁ','H1487','HC/Ncmsc','hebrew'],
+      words:[[31,34,'and'],[35,40,'clods'],[41,43,'of']],
+      source:hebrewReadingSource('Job',1830,'Job 7:5, Masoretic qere, MorphHB 18Nvj')
+    },
+    'job:9:30':{
+      id:'wlc-job-9-30-qere',position:2,length:7,
+      installed:['במו','H1119','HR','hebrew'],alternate:['בְ/מֵי','H4325','HR/Ncmpc','hebrew'],
+      words:[[17,21,'with'],[27,32,'water']],
+      source:hebrewReadingSource('Job',2400,'Job 9:30, Masoretic qere, MorphHB 181ME')
+    },
+    'job:10:20':[
+      {
+        id:'wlc-job-10-20-3-qere',position:3,length:8,
+        installed:['יחדל','H2308','HVqj3ms','hebrew'],alternate:['וַ/חֲדָ֑ל','H2308','HC/Vqv2ms','hebrew'],
+        words:[[23,28,'cease']],
+        source:hebrewReadingSource('Job',2611,'Job 10:20, Masoretic qere, MorphHB 18otL')
+      },
+      {
+        id:'wlc-job-10-20-4-qere',position:4,length:8,
+        installed:['ישית','H7896','HVqj3ms','hebrew'],alternate:['וְ/שִׁ֥ית','H7896','HC/Vqv2ms','hebrew'],
+        words:[[41,44,'let'],[48,53,'alone']],
+        source:hebrewReadingSource('Job',2612,'Job 10:20, Masoretic qere, MorphHB 18KjJ')
+      },
+    ],
+    'job:13:15':{
+      id:'wlc-job-13-15-qere',position:2,length:9,
+      installed:['לא','H3808','HTn','hebrew'],alternate:['ל֣/וֹ',null,'HR/Sp3ms','hebrew'],
+      words:[[36,38,'in'],[39,42,'him']],
+      source:hebrewReadingSource('Job',3148,'Job 13:15, Masoretic qere, MorphHB 18Vvg')
+    },
+    'job:14:5':{
+      id:'wlc-job-14-5-qere',position:6,length:10,
+      installed:['חק/ו','H2706','HNcmsc/Sp3ms','hebrew'],alternate:['חֻקָּ֥י/ו','H2706','HNcmpc/Sp3ms','hebrew'],
+      words:[[96,99,'his'],[100,106,'bounds']],
+      source:hebrewReadingSource('Job',3301,'Job 14:5, Masoretic qere, MorphHB 18Vg9')
+    },
+    'job:15:15':{
+      id:'wlc-job-15-15-qere',position:1,length:8,
+      installed:['ב/קדש/ו','H6918','HR/Aamsc/Sp3ms','hebrew'],alternate:['בִּ֭/קְדֹשָׁי/ו','H6918','HR/Aampc/Sp3ms','hebrew'],
+      words:[[28,30,'in'],[31,34,'his'],[35,41,'saints']],
+      source:hebrewReadingSource('Job',3573,'Job 15:15, Masoretic qere, MorphHB 18Vdb')
+    },
+    'job:21:13':{
+      id:'wlc-job-21-13-qere',position:0,length:6,
+      installed:['יבלו','H1086','HVpi3mp','hebrew'],alternate:['יְכַלּ֣וּ','H3615','HVpi3mp','hebrew'],
+      words:[[0,4,'They'],[5,10,'spend']],
+      source:hebrewReadingSource('Job',4859,'Job 21:13, Masoretic qere, MorphHB 18Kmu')
+    },
+    'job:22:30':{
+      id:'ralbag-job-22-30-island',position:1,length:6,
+      installed:['אִֽי','H336','HTj','hebrew'],alternate:['אִֽי','H339','HNcmsc','hebrew'],
+      words:[[17,20,'the'],[21,27,'island'],[28,30,'of']],
+      source:{title:'Gersonides on Job 22:30',
+        reference:'https://www.sefaria.org/Ralbag_on_Job.22.30',
+        revision:'Traditional noun interpretation of the same written Hebrew, distinct from the installed negative particle',
+        reviewedBy:'GOD4.us KJV book review'}
+    },
+    'job:23:2':{
+      id:'bhk-job-23-2-bitter',position:2,length:8,
+      installed:['מְרִ֣י','H4805','HNcmsa','hebrew'],alternate:['מַר','H4751','HAamsa','hebrew'],
+      words:[[30,36,'bitter']],
+      source:{title:'Proposed Hebrew reading supported by ancient translations',
+        reference:'https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/job.pdf#page=68',
+        revision:'Job 23:2, BHK proposal supported by Targum Job, Peshitta and Vulgate, distinct from the base Hebrew noun for rebellion',
+        reviewedBy:'GOD4.us KJV book review'}
+    },
+    'job:24:1':{
+      id:'wlc-job-24-1-qere',position:5,length:9,
+      installed:['ו/ידע/ו','H3045','HC/Vqrmsc/Sp3ms','hebrew'],alternate:['וְ֝/יֹדְעָ֗י/ו','H3045','HC/Vqrmpc/Sp3ms','hebrew'],
+      words:[[55,59,'they'],[60,64,'that'],[65,69,'know'],[70,73,'him']],
+      source:hebrewReadingSource('Job',5439,'Job 24:1, Masoretic qere, MorphHB 186Qq')
+    },
+    'job:24:6':{
+      id:'wlc-job-24-6-qere',position:2,length:6,
+      installed:['יקצירו','H7114','HVhi3mp','hebrew'],alternate:['יִקְצ֑וֹרוּ','H7114','HVqi3mp','hebrew'],
+      words:[[0,4,'They'],[5,9,'reap']],
+      source:hebrewReadingSource('Job',5483,'Job 24:6, Masoretic qere, MorphHB 18Afb')
+    },
+    'job:27:15':{
+      id:'wlc-job-27-15-qere',position:0,length:6,
+      installed:['שריד/ו','H8300','HNcmsc/Sp3ms','hebrew'],alternate:['שְׂ֭רִידָי/ו','H8300','HNcmpc/Sp3ms','hebrew'],
+      words:[[0,5,'Those'],[6,10,'that'],[11,17,'remain'],[18,20,'of'],[21,24,'him']],
+      source:hebrewReadingSource('Job',5956,'Job 27:15, Masoretic qere, MorphHB 18FeL')
+    },
+    'job:30:11':{
+      id:'wlc-job-30-11-qere',position:1,length:7,
+      installed:['יתר/ו','H3499','HNcmsc/Sp3ms','hebrew'],alternate:['יִתְרִ֣/י','H3499','HNcmsc/Sp1cs','hebrew'],
+      words:[[23,25,'my'],[26,30,'cord']],
+      source:hebrewReadingSource('Job',6576,'Job 30:11, Masoretic qere, MorphHB 18EEj')
+    },
+    'job:30:22':{
+      id:'wlc-job-30-22-qere',position:5,length:6,
+      installed:['תשוה','H7738','HVPi2ms','hebrew'],alternate:['תּוּשִׁיָּֽה','H8454','HNcfsa','hebrew'],
+      words:[[85,94,'substance']],
+      source:hebrewReadingSource('Job',6678,'Job 30:22, Masoretic qere, MorphHB 18XBR')
+    },
+    'job:33:19':{
+      id:'wlc-job-33-19-qere',position:4,length:7,
+      installed:['ו/ריב','H7379','HC/Ncbsc','hebrew'],alternate:['וְ/ר֖וֹב','H7230','HC/Ncbsc','hebrew'],
+      words:[[45,48,'and'],[49,52,'the'],[53,62,'multitude'],[63,65,'of']],
+      source:hebrewReadingSource('Job',7483,'Job 33:19, Masoretic qere, MorphHB 18BUv')
+    },
+    'job:33:21':{
+      id:'wlc-job-33-21-qere',position:3,length:7,
+      installed:['ו/שפי','H8205','HC/Ncmsc','hebrew'],alternate:['וְ/שֻׁפּ֥וּ','H8192','HC/VPq3cp','hebrew'],
+      words:[[52,55,'and'],[87,92,'stick'],[93,96,'out']],
+      source:hebrewReadingSource('Job',7499,'Job 33:21, Masoretic qere, MorphHB 18koC')
+    },
+    'job:33:28':[
+      {
+        id:'wlc-job-33-28-1-qere',position:1,length:7,
+        installed:['נפש/י','H5315','HNcbsc/Sp1cs','hebrew'],alternate:['נַ֭פְשׁ/וֹ','H5315','HNcbsc/Sp3ms','hebrew'],
+        words:[[16,19,'his'],[20,24,'soul']],
+        source:hebrewReadingSource('Job',7565,'Job 33:28, Masoretic qere, MorphHB 18J2d')
+      },
+      {
+        id:'wlc-job-33-28-4-qere',position:4,length:7,
+        installed:['ו/חית/י','H2416','HC/Ncfsc/Sp1cs','hebrew'],alternate:['וְ֝/חַיָּת/וֹ','H2416','HC/Ncfsc/Sp3ms','hebrew'],
+        words:[[50,53,'and'],[54,57,'his'],[58,62,'life']],
+        source:hebrewReadingSource('Job',7568,'Job 33:28, Masoretic qere, MorphHB 18Vpi')
+      },
+    ],
+    'job:37:12':{
+      id:'wlc-job-37-12-qere',position:3,length:12,
+      installed:['ב/תחבולת/ו','H8458','HR/Ncfsc/Sp3ms','hebrew'],alternate:['בְּ/תַחְבּוּלֹתָ֣י/ו','H8458','HR/Ncfpc/Sp3ms','hebrew'],
+      words:[[29,31,'by'],[32,35,'his'],[36,44,'counsels']],
+      source:hebrewReadingSource('Job',8433,'Job 37:12, Masoretic qere, MorphHB 18w2K')
+    },
+    'job:38:12':[
+      {
+        id:'wlc-job-38-12-3-qere',position:3,length:6,
+        installed:['ידעתה','H3045','HVpp2ms','hebrew'],alternate:['יִדַּ֖עְתָּה','H3045','HVpp2ms','hebrew'],
+        words:[[54,60,'caused'],[75,77,'to'],[78,82,'know']],
+        source:hebrewReadingSource('Job',8645,'Job 38:12, Masoretic qere, MorphHB 18xRA')
+      },
+      {
+        id:'wlc-job-38-12-4-qere',position:4,length:6,
+        installed:['שחר','H7837','HNcmsa','hebrew'],alternate:['הַ/שַּׁ֣חַר','H7837','HTd/Ncmsa','hebrew'],
+        words:[[61,64,'the'],[65,74,'dayspring']],
+        source:hebrewReadingSource('Job',8645,'Job 38:12, Masoretic qere, MorphHB 18CvE')
+      },
+    ],
+    'job:38:41':{
+      id:'wlc-job-38-41-qere',position:5,length:12,
+      installed:['ילד/ו','H3206','HNcmsc/Sp3ms','hebrew'],alternate:['יְ֭לָדָי/ו','H3206','HNcmpc/Sp3ms','hebrew'],
+      words:[[43,46,'his'],[47,52,'young'],[53,57,'ones']],
+      source:hebrewReadingSource('Job',8879,'Job 38:41, Masoretic qere, MorphHB 18CGK')
+    },
+    'job:39:12':{
+      id:'wlc-job-39-12-qere',position:3,length:7,
+      installed:['ישוב','H7725','HVqi3ms','hebrew'],alternate:['יָשִׁ֣יב','H7725','HVhi3ms','hebrew'],
+      words:[[28,30,'he'],[31,35,'will'],[36,41,'bring'],[42,46,'home']],
+      source:hebrewReadingSource('Job',8982,'Job 39:12, Masoretic qere, MorphHB 18kyK')
+    },
+    'job:39:26':{
+      id:'wlc-job-39-26-qere',position:4,length:6,
+      installed:['כנפ/ו','H3671','HNcfsc/Sp3ms','hebrew'],alternate:['כְּנָפָ֣י/ו','H3671','HNcfpc/Sp3ms','hebrew'],
+      words:[[47,50,'her'],[51,56,'wings']],
+      source:hebrewReadingSource('Job',9097,'Job 39:26, Masoretic qere, MorphHB 18upQ')
+    },
+    'job:39:30':{
+      id:'wlc-job-39-30-qere',position:0,length:7,
+      installed:['ו/אפרח/ו','H667','HC/Ncmsc/Sp3ms','hebrew'],alternate:['וְ/אֶפְרֹחָ֥י/ו','H667','HC/Ncmpc/Sp3ms','hebrew'],
+      words:[[0,3,'Her'],[4,9,'young'],[10,14,'ones'],[15,19,'also']],
+      source:hebrewReadingSource('Job',9123,'Job 39:30, Masoretic qere, MorphHB 18dNA')
+    },
+    'job:40:17':{
+      id:'wlc-job-40-17-qere',position:5,length:7,
+      installed:['פחד/ו','H6344','HNcmsc/Sp3ms','hebrew'],alternate:['פַחֲדָ֣י/ו','H6344','HNcmdc/Sp3ms','hebrew'],
+      words:[[47,50,'his'],[51,57,'stones']],
+      source:hebrewReadingSource('Job',9268,'Job 40:17, Masoretic qere, MorphHB 18SUy')
+    },
+    'job:42:2':{
+      id:'wlc-job-42-2-qere',position:0,length:8,
+      installed:['ידעת','H3045','HVqp2ms','hebrew'],alternate:['יָ֭דַעְתִּי','H3045','HVqp1cs','hebrew'],
+      words:[[0,1,'I'],[2,6,'know']],
+      source:hebrewReadingSource('Job',9639,'Job 42:2, Masoretic qere, MorphHB 18Mpf')
+    },
+    'joshua:2:13':{
+      id:'wlc-joshua-2-13-qere',position:8,length:17,
+      installed:['אחות/י','H269','HNcfsc/Sp1cs','hebrew'],alternate:['אַחְיוֹתַ֔/י','H269','HNcfpc/Sp1cs','hebrew'],
+      words:[[77,79,'my'],[80,87,'sisters']],
+      source:hebrewReadingSource('Josh',844,'Joshua 2:13, Masoretic qere, MorphHB 06FYV')
+    },
+    'joshua:3:16':{
+      id:'wlc-joshua-3-16-qere',position:9,length:26,
+      installed:['ב/אדם','H121','HRd/Np','hebrew'],alternate:['מֵֽ/אָדָ֤ם','H121','HR/Np','hebrew'],
+      words:[[85,89,'from'],[99,103,'Adam']],
+      source:hebrewReadingSource('Josh',1284,'Joshua 3:16, Masoretic qere, MorphHB 06rKT')
+    },
+    'joshua:20:8':{
+      id:'wlc-joshua-20-8-qere',position:17,length:21,
+      installed:['גלון','H1474','HNp','hebrew'],alternate:['גּוֹלָ֥ן','H1474','HNp','hebrew'],
+      words:[[181,186,'Golan']],
+      source:hebrewReadingSource('Josh',8205,'Joshua 20:8, Masoretic qere, MorphHB 06H48')
+    },
+    'joshua:21:27':{
+      id:'wlc-joshua-21-27-qere',position:12,length:22,
+      installed:['גלון','H1474','HNp','hebrew'],alternate:['גּוֹלָ֤ן','H1474','HNp','hebrew'],
+      words:[[120,125,'Golan']],
+      source:hebrewReadingSource('Josh',8565,'Joshua 21:27, Masoretic qere, MorphHB 06d3M')
+    },
+    'joshua:6:7':{
+      id:'wlc-joshua-6-7-qere',position:0,length:12,
+      installed:['ו/יאמרו','H559','HC/Vqw3mp','hebrew'],alternate:['וַ/יֹּ֨אמֶר֙','H559','HC/Vqw3ms','hebrew'],
+      words:[[0,3,'And'],[4,6,'he'],[7,11,'said']],
+      source:hebrewReadingSource('Josh',2085,'Joshua 6:7, Masoretic qere, MorphHB 06UF1')
+    },
+    'joshua:6:9':{
+      id:'wlc-joshua-6-9-qere',position:4,length:13,
+      installed:['תקעו','H8628','HVqp3cp','hebrew'],alternate:['תֹּקְעֵ֖י','H8628','HVqrmpc','hebrew'],
+      words:[[42,46,'that'],[47,51,'blew']],
+      source:hebrewReadingSource('Josh',2123,'Joshua 6:9, Masoretic qere, MorphHB 068HL')
+    },
+    'joshua:6:13':{
+      id:'wlc-joshua-6-13-qere',position:21,length:24,
+      installed:['הולך','H1980','HVqrmsa','hebrew'],alternate:['הָל֖וֹךְ','H1980','HVqa','hebrew'],
+      words:[[231,236,'going'],[237,239,'on']],
+      source:hebrewReadingSource('Josh',2196,'Joshua 6:13, Masoretic qere, MorphHB 06o3f')
+    },
+    'joshua:18:19':[
+      {
+        id:'wlc-joshua-18-19-7-qere',position:7,length:22,
+        installed:['ו/היה','H1961','HC/Vqq3ms','hebrew'],alternate:['וְ/הָי֣וּ','H1961','HC/Vqq3cp','hebrew'],
+        words:[[66,69,'and'],[98,102,'were']],
+        source:hebrewReadingSource('Josh',7432,'Joshua 18:19, Masoretic qere, MorphHB 06RMp')
+      },
+      {
+        id:'wlc-joshua-18-19-8-qere',position:8,length:22,
+        installed:['תצאותי/ו','H8444','HNcfpc/Sp3ms','hebrew'],alternate:['תֹּצְא֣וֹת','H8444','HNcfpc','hebrew'],
+        words:[[70,73,'the'],[74,83,'outgoings'],[84,86,'of']],
+        source:hebrewReadingSource('Josh',7434,'Joshua 18:19, Masoretic qere, MorphHB 06JXW')
+      },
+    ],
+    'joshua:15:47':{
+      id:'wlc-joshua-15-47-qere',position:10,length:12,
+      installed:['ה/גבול','H1366','HTd/Ncmsa','hebrew'],alternate:['הַ/גָּד֖וֹל','H1419','HTd/Aamsa','hebrew'],
+      words:[[107,110,'the'],[111,116,'great']],
+      source:hebrewReadingSource('Josh',6524,'Joshua 15:47, Masoretic qere, MorphHB 06S8w')
+    },
+    'joshua:15:53':{
+      id:'wlc-joshua-15-53-qere',position:0,length:4,
+      installed:['ו/ינים','H3241','HC/Np','hebrew'],alternate:['וְ/יָנ֥וּם','H3241','HC/Np','hebrew'],
+      words:[[0,3,'And'],[4,9,'Janum']],
+      source:hebrewReadingSource('Josh',6559,'Joshua 15:53, Masoretic qere, MorphHB 06MUh')
+    },
+    'joshua:15:63':{
+      id:'wlc-joshua-15-63-qere',position:5,length:18,
+      installed:['יוכלו','H3201','HVqi3mp','hebrew'],alternate:['יָכְל֥וּ','H3201','HVqp3cp','hebrew'],
+      words:[[73,78,'could']],
+      source:hebrewReadingSource('Josh',6639,'Joshua 15:63, Masoretic qere, MorphHB 06Enx')
+    },
+    'joshua:19:22':{
+      id:'wlc-joshua-19-22-qere',position:3,length:14,
+      installed:['ו/שחצומ/ה','H7831','HC/Np/Sd','hebrew'],alternate:['וְ/שַׁחֲצִ֨ימָ/ה֙','H7831','HC/Np/Sd','hebrew'],
+      words:[[33,36,'and'],[37,47,'Shahazimah']],
+      source:hebrewReadingSource('Josh',7740,'Joshua 19:22, Masoretic qere, MorphHB 06Xp8')
+    },
     'nehemiah:12:9':{
       id:'wlc-nehemiah-12-9-qere',position:1,length:5,
       installed:['ו/ענו','H6042','HC/Np','hebrew'],alternate:['וְ/עֻנִּ֧י','H6042','HC/Np','hebrew'],

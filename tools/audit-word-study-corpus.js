@@ -86,8 +86,8 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,definitionBaselineContext,reviewCatalog,contextCatalog,kjvBooks,inspectKjvVerse}={}){
-  const engine=runtime(null,reviewCatalog,contextCatalog), lookup=provider(), definitions=dictionary();
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,definitionBaselineContext,reviewCatalog,contextCatalog,reviewCode,kjvBooks,inspectKjvVerse}={}){
+  const engine=runtime(reviewCode,reviewCatalog,contextCatalog), lookup=provider(), definitions=dictionary();
   const baselineDefinitions=definitionBaseline?runtime(definitionBaseline,definitionBaselineCatalog,definitionBaselineContext):null;
   const baselineSources=new Map(baselineDefinitions?Object.entries(engine.sourceIdentities)
     .map(([name,source])=>[source,baselineDefinitions.sourceIdentities[name]]):[]);
