@@ -92,7 +92,7 @@ Witness SHA-256: `31699404bed59660a70501ef46f6af10693105789a4380e6d59787c084c012
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and he rose early. |
-| 1 | Absalom | 19 | Absalom names the person or place identified in this verse. |
+| 1 | Absalom | 1 | Absalom in this clause corresponds to Absalom at native position 1, separately from its repeated English occurrence elsewhere in the verse. |
 | 2 | rose | 0 | rose renders and he rose early in the expression “And rose up early”. |
 | 3 | up | 0 | up renders and he rose early in the expression “And rose up early”. |
 | 4 | early | 0 | early renders and he rose early in the expression “And rose up early”. |
@@ -144,6 +144,8 @@ Witness SHA-256: `31699404bed59660a70501ef46f6af10693105789a4380e6d59787c084c012
 | 53 | tribes | 28 | The kinship division or divisions identified by the name “Israel.” |
 | 54 | of | 29 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Israel. |
 | 55 | Israel | 29 | The Israelite people, described here as descendants or tribes of Israel. |
+
+Ownership correction: `["1","19","1","1"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:2.
 
 ## 2-samuel 15:3
 
@@ -599,8 +601,8 @@ Witness SHA-256: `39a3b10a2d16c62d1040cef7ca0a8fbeaaef225087d8fe526b1ea222e35c21
 | 9 | Jerusalem | 5 | Jerusalem, the city named as the location or destination. |
 | 12 | called | 6 | called renders invited in the expression “called”. |
 | 13 | and | 7 | Joins this clause or expression to the preceding one. Here the source expression is and going. |
-| 14 | they | 2 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they went. |
-| 15 | went | 2 | went renders they went in the expression “went they went”. |
+| 14 | they | 7 | Identifies the participant or possessor expressed in this local source form. Here the source expression is and [who were] going, at native position 7. |
+| 15 | went | 7 | went in this clause corresponds to and [who were] going at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | in | 8 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is to innocence their. |
 | 17 | their | 8 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to innocence their. |
 | 18 | simplicity | 8 | Simplicity means innocence or lack of knowledge of the conspiracy. |
@@ -610,6 +612,8 @@ Witness SHA-256: `39a3b10a2d16c62d1040cef7ca0a8fbeaaef225087d8fe526b1ea222e35c21
 | 22 | not | 9 | Negates the linked statement or command. Here the source expression is and not. |
 | 23 | any | 11 | any renders any in the expression “any”. |
 | 24 | thing | 12 | thing renders thing in the expression “thing”. |
+
+Ownership correction: `["14 15","2","14 15","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:11.
 
 ## 2-samuel 15:12
 
@@ -831,9 +835,9 @@ Witness SHA-256: `c53345c8e65dfc071feaa76da97d27c41dbc6ada1eecc0abd131aa7ca51f11
 | 2 | king’s | 2 | king’s renders of the king in the expression “the king’s”. |
 | 3 | servants | 1 | People in the ruler’s service who act under the ruler’s authority. |
 | 4 | said | 0 | Addressed the person or people named next. The words after the comma give the message spoken to them. |
-| 5 | unto | 9 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is the king. |
-| 6 | the | 9 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
-| 7 | king | 9 | The ruler approached or addressed in the account. The action takes place in relation to the royal court. |
+| 5 | unto | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the king, at native position 4. |
+| 6 | the | 4 | Determines the noun in this local English expression. Here the source expression is the king, at native position 4. |
+| 7 | king | 4 | king in this clause corresponds to the king at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 8 | Behold | 10 | Behold renders here! in the expression “Behold”. |
 | 9 | thy | 11 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is servants your. |
 | 10 | servants | 11 | servants renders servants your in the expression “thy servants”. |
@@ -844,6 +848,8 @@ Witness SHA-256: `c53345c8e65dfc071feaa76da97d27c41dbc6ada1eecc0abd131aa7ca51f11
 | 19 | king | 9 | king renders the king in the expression “unto the king the king”. |
 | 20 | shall | 7 | Expresses the prospective or modal force of the linked Hebrew predicate. Here the source expression is he will choose. |
 | 21 | appoint | 7 | Appoint means choose or decide in this assurance of obedience. |
+
+Ownership correction: `["6 7","9","6 7","4"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:15.
 
 ## 2-samuel 15:16
 
@@ -2022,11 +2028,13 @@ Witness SHA-256: `5cfcbfe27de1fad9574b3e2ce0069b79390defdff93d28a7a032a1b1a53731
 | 29 | shalt | 13 | Expresses second-person prospective or modal force in the linked predicate. Here the source expression is you will tell. |
 | 30 | tell | 13 | Causative action by which humans pass on information to others, usually by word of mouth. |
 | 32 | to | 14 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to Zadok. |
-| 33 | Zadok | 3 | Zadok names the person or place identified in this verse. |
+| 33 | Zadok | 14 | Zadok in this clause corresponds to to Zadok at native position 14, separately from its repeated English occurrence elsewhere in the verse. |
 | 34 | and | 15 | Joins this clause or expression to the preceding one. Here the source expression is and to Abiathar. |
 | 35 | Abiathar | 15 | Abiathar names the person or place identified in this verse. |
 | 36 | the | 16 | The article identifies the noun or noun phrase as definite in this expression. |
 | 37 | priests | 16 | priests renders the priests in the expression “the priests”. |
+
+Ownership correction: `["33","3","33","14"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:35.
 
 ## 2-samuel 15:36
 

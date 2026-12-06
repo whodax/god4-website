@@ -45,7 +45,7 @@ Witness SHA-256: `e79cfc2b7b9f811fa298b25e8101e36bef72cc8e3b301fe601222affc72d33
 | 10 | son | 6 | A son or descendant of the named ancestor. The phrase identifies a family line. |
 | 11 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Jesse. |
 | 12 | Jesse | 7 | Jesse names the person or place identified in this verse. |
-| 13 | said | 1 | said renders the words in the expression “words said said”. |
+| 13 | said | 4 | said in this clause corresponds to the utterance at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 14 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is and the utterance. |
 | 15 | the | 9 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the man. |
 | 16 | man | 9 | man renders of the man in the expression “the man”. |
@@ -66,7 +66,7 @@ Witness SHA-256: `e79cfc2b7b9f811fa298b25e8101e36bef72cc8e3b301fe601222affc72d33
 | 33 | psalmist | 16 | psalmist renders of the songs in the expression “psalmist”. |
 | 34 | of | 17 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Israel. |
 | 35 | Israel | 17 | Israel names the person or place identified in this verse. |
-| 36 | said | 1 | said renders the words in the expression “words said said”. |
+| 36 | said | 8 | said in this clause corresponds to and the utterance at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
 
 ## 2-samuel 23:2
 
@@ -533,8 +533,8 @@ Witness SHA-256: `75923f0d73d52d3750b23fee9aff87d2d7505ebc604759f1b77ce106ac999c
 | 9 | was | 6 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is it was weary. |
 | 10 | weary | 6 | weary renders it was weary in the expression “was weary”. |
 | 11 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is and it cleaved. |
-| 12 | his | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is hand his. |
-| 13 | hand | 7 | hand renders hand his in the expression “his hand his hand”. |
+| 12 | his | 9 | Identifies the participant or possessor expressed in this local source form. Here the source expression is hand his, at native position 9. |
+| 13 | hand | 9 | hand in this clause corresponds to hand his at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 14 | clave | 8 | clave renders and it cleaved in the expression “and clave”. |
 | 15 | unto | 11 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is the sword. |
 | 16 | the | 11 | The article identifies the noun or noun phrase as definite in this expression. |
@@ -557,6 +557,8 @@ Witness SHA-256: `75923f0d73d52d3750b23fee9aff87d2d7505ebc604759f1b77ce106ac999c
 | 33 | only | 21 | only renders only in the expression “only”. |
 | 34 | to | 22 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to strip. |
 | 35 | spoil | 22 | Spoil means strip the fallen of their equipment or take plunder. |
+
+Ownership correction: `["12 13","7","12 13","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 23:10.
 
 ## 2-samuel 23:11
 
@@ -956,7 +958,7 @@ Witness SHA-256: `754146e6cead41aa004bacd8d4a8e26802697dd26a668049aeff098060859a
 | 36 | These | 13 | These renders these in the expression “These things these”. |
 | 37 | things | 13 | things renders these in the expression “These things these”. |
 | 38 | did | 14 | Forms the English past-tense expression with the linked predicate. Here the source expression is they did. |
-| 39 | these | 13 | these renders these in the expression “These things these”. |
+| 39 | these | 15 | These specifies the three warriors, corresponding to the definite numeral in the Hebrew subject rather than the preceding demonstrative for these deeds. |
 | 40 | three | 15 | three renders the three in the expression “three”. |
 | 41 | mighty | 16 | mighty renders the warriors in the expression “mighty men”. |
 | 42 | men | 16 | men renders the warriors in the expression “mighty men”. |
@@ -1212,8 +1214,8 @@ Witness SHA-256: `92d4ced787b88fb2ad229e140224569c1218620f3d0bf930722be00ac2ebbf
 | 32 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the from. |
 | 33 | Egyptian’s | 17 | Egyptian’s names the person or place identified in this verse. |
 | 34 | hand | 16 | hand renders from the hand of in the expression “out of hand”. |
-| 35 | and | 1 | Joins this clause or expression to the preceding one. Here the source expression is he struck down. |
-| 36 | slew | 1 | slew renders he struck down in the expression “slew and slew”. |
+| 35 | and | 18 | Connects this local clause or expression to the preceding one. Here the source expression is and he/it killed him/it, at native position 18. |
+| 36 | slew | 18 | slew in this clause corresponds to and he/it killed him/it at native position 18, separately from its repeated English occurrence elsewhere in the verse. |
 | 37 | him | 18 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he/it killed him/it. |
 | 38 | with | 19 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with his own of spear. |
 | 39 | his | 19 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with his own of spear. |

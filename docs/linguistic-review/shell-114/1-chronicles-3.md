@@ -325,10 +325,10 @@ Witness SHA-256: `4f246dab5c4c0cb6123f7d26e098ddd404588c56135d231678a356ab68f949
 | 5 | of | 2 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of David. |
 | 6 | David | 2 | David names the person or place identified in this verse. |
 | 7 | beside | 3 | beside renders (from) besides in the expression “beside”. |
-| 8 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons. |
-| 9 | sons | 1 | sons renders the sons in the expression “the sons the sons of the”. |
-| 10 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons. |
-| 11 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons. |
+| 8 | the | 4 | Determines the noun in this local English expression. Here the source expression is sons, at native position 4. |
+| 9 | sons | 4 | sons in this clause corresponds to sons at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
+| 10 | of | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is sons, at native position 4. |
+| 11 | the | 5 | Determines the noun in this local English expression. Here the source expression is of concubines, at native position 5. |
 | 12 | concubines | 5 | concubines renders of concubines in the expression “concubines”. |
 | 13 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and Tamar. |
 | 14 | Tamar | 6 | Tamar names the person or place identified in this verse. |
@@ -688,9 +688,9 @@ Witness SHA-256: `ce33a4dbec30244a3f7881b0da93a0d3a1fe3ad8a52b3f256fddd0cafdd000
 
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
-| 0 | And | 4 | Joins this clause or expression to the preceding one. Here the source expression is the sons. |
-| 1 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons. |
-| 2 | sons | 4 | The sons or male descendants of Hananiah, identified here as a family group. |
+| 0 | And | 0 | Connects this local clause or expression to the preceding one. Here the source expression is and the son, at native position 0. |
+| 1 | the | 0 | Determines the noun in this local English expression. Here the source expression is and the son, at native position 0. |
+| 2 | sons | 0 | sons in this clause corresponds to and the son at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 3 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Hananiah. |
 | 4 | Hananiah | 1 | Hananiah names the person or place identified in this verse. |
 | 5 | Pelatiah | 2 | Pelatiah names the person or place identified in this verse. |
@@ -712,6 +712,8 @@ Witness SHA-256: `ce33a4dbec30244a3f7881b0da93a0d3a1fe3ad8a52b3f256fddd0cafdd000
 | 21 | sons | 10 | The sons or male descendants of Shechaniah, identified here as a family group. |
 | 22 | of | 10 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons. |
 | 23 | Shechaniah | 11 | Shechaniah names the person or place identified in this verse. |
+
+Ownership correction: `["0 1 2","4","0 1 2","0"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 3:21.
 
 ## 1-chronicles 3:22
 

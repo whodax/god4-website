@@ -98,7 +98,7 @@ Witness SHA-256: `c08bd32dd3c1b9b4f49da62e84102de434c23c6d5a24f0f65e5a44d1d0d2fa
 | 13 | the | 9 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the people. |
 | 14 | children | 9 | The Israelite people, described as the descendants of Israel. |
 | 15 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the people. |
-| 16 | Israel | 4 | Jacob, also called Israel, whose descendants are named in this phrase. |
+| 16 | Israel | 10 | Israel in this clause corresponds to of Israel at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 17 | made | 7 | Causative action by which human or deities produce an object, either personally or by others on behalf of them. |
 | 18 | them | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they made. |
 | 19 | the | 12 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the dens. |
@@ -112,6 +112,8 @@ Witness SHA-256: `c08bd32dd3c1b9b4f49da62e84102de434c23c6d5a24f0f65e5a44d1d0d2fa
 | 28 | and | 17 | Joins this clause or expression to the preceding one. Here the source expression is and (et). |
 | 29 | strong | 18 | Fortified refuges or strongholds. |
 | 30 | holds | 18 | Fortified refuges or strongholds. |
+
+Ownership correction: `["16","4","16","10"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 6:2.
 
 ## judges 6:3
 
@@ -1020,8 +1022,8 @@ Witness SHA-256: `fd9a69577751b50da40118800846d5e109ffe05a924425665ba932599e9a8a
 | 25 | will | 14 | Expresses the prospective or volitional force of the linked Hebrew predicate. Here the source expression is I will remain. |
 | 26 | tarry | 14 | Remain or wait. |
 | 27 | until | 15 | until renders until in the expression “until”. |
-| 28 | thou | 5 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is come I. |
-| 29 | come | 5 | come renders come I in the expression “I come and bring thou come”. |
+| 28 | thou | 16 | Identifies the participant or possessor expressed in this local source form. Here the source expression is return you, at native position 16. |
+| 29 | come | 16 | come in this clause corresponds to return you at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
 | 30 | again | 16 | Return; English again is included in the meaning of the Hebrew return verb. |
 
 ## judges 6:19
@@ -1285,9 +1287,9 @@ Witness SHA-256: `0f98468bbef3892f9a719ddf5e7ea557ca8e686e9c345a4340496d91abce42
 | 5 | he | 6 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he said. |
 | 7 | an | - | English uses an indefinite messenger in this recognition clause. |
 | 8 | angel | 3 | angel renders the angel in the expression “angel”. |
-| 9 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is Lord my. |
-| 10 | the | 9 | Identifies the particular person, object or class named in the linked expression. Here the source expression is Lord my. |
-| 11 | LORD | 9 | LORD renders Lord my in the expression “of the LORD O Lord”. |
+| 9 | of | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Yahweh, at native position 4. |
+| 10 | the | 4 | Determines the noun in this local English expression. Here the source expression is of Yahweh, at native position 4. |
+| 11 | LORD | 4 | LORD in this clause corresponds to of Yahweh at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | Gideon | 7 | Gideon names the person or place identified in this verse. |
 | 13 | said | 6 | To speak the words being introduced in this passage. |
 | 14 | Alas | 8 | Alas renders alas! in the expression “Alas”. |

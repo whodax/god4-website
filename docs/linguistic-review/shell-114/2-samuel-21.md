@@ -808,9 +808,9 @@ Witness SHA-256: `b0fd56aa49bf48a10163a0f9f96ca4da4a77fde5d3050ed3385984842bfee3
 | 7 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is שָׁאוּל֙. |
 | 8 | Saul | 5 | Saul names the person or place identified in this verse. |
 | 9 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and. |
-| 10 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the bones of. |
-| 11 | bones | 4 | bones renders the bones of in the expression “the bones the bones of”. |
-| 12 | of | 4 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the bones of. |
+| 10 | the | 7 | Determines the noun in this local English expression. Here the source expression is the bones of, at native position 7. |
+| 11 | bones | 7 | bones in this clause corresponds to the bones of at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
+| 12 | of | 7 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the bones of, at native position 7. |
 | 13 | Jonathan | 8 | Jonathan names the person or place identified in this verse. |
 | 14 | his | 9 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is his/its son. |
 | 15 | son | 9 | son renders his/its son in the expression “his son”. |
@@ -842,6 +842,8 @@ Witness SHA-256: `b0fd56aa49bf48a10163a0f9f96ca4da4a77fde5d3050ed3385984842bfee3
 | 41 | Saul | 28 | Saul names the person or place identified in this verse. |
 | 42 | in | 24 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in/on day. |
 | 43 | Gilboa | 29 | Gilboa names the person or place identified in this verse. |
+
+Ownership correction: `["10 11","4","10 11","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 21:12.
 
 ## 2-samuel 21:13
 
@@ -1338,13 +1340,13 @@ Witness SHA-256: `375df7f23f2389a529267eb03782dad05b7e03dec25f56c2601cae29a3c129
 | 15 | that | 7 | Connects the following clause or identifies the referent described by it. Here the source expression is and the fingers of. |
 | 16 | had | 7 8 | Had expresses the man’s possession of the fingers described in the Hebrew nominal clause. |
 | 17 | on | 8 | Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is his hands of his. |
-| 18 | every | 5 | every renders a man of in the expression “a man of every every”. |
+| 18 | every | 8 | every in this clause corresponds to his hands of his at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
 | 19 | hand | 8 | hand renders his hands of his in the expression “had on hand”. |
 | 20 | six | 11 | six renders six in the expression “six”. |
 | 21 | fingers | 7 | fingers renders and the fingers of in the expression “that had fingers”. |
 | 22 | and | 9 | Joins this clause or expression to the preceding one. Here the source expression is and the toes of. |
 | 23 | on | 10 | Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is his feet of his. |
-| 24 | every | 5 | every renders a man of in the expression “a man of every every”. |
+| 24 | every | 10 | every in this clause corresponds to his feet of his at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 25 | foot | 10 | foot renders his feet of his in the expression “on foot”. |
 | 26 | six | 12 | six renders and six in the expression “six”. |
 | 27 | toes | 9 | toes renders and the toes of in the expression “and toes”. |

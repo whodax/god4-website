@@ -1159,11 +1159,11 @@ Witness SHA-256: `e0a7f130d64737ec65f4dfd37e849a7c597013703dcef2b11e0898df7cda17
 | 21 | LORD | 8 | The divine name YHWH in the phrase “angel of the LORD.” |
 | 22 | ascended | 6 | ascended renders and he went up in the expression “that ascended”. |
 | 23 | in | 9 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in the flame. |
-| 24 | the | 2 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the flame. |
-| 25 | flame | 2 | flame renders the flame in the expression “the flame the flame”. |
-| 26 | of | 4 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the altar. |
-| 27 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the altar. |
-| 28 | altar | 4 | altar renders the altar in the expression “the altar of the altar”. |
+| 24 | the | 9 | Determines the noun in this local English expression. Here the source expression is in the flame, at native position 9. |
+| 25 | flame | 9 | flame in this clause corresponds to in the flame at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
+| 26 | of | 10 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of the altar, at native position 10. |
+| 27 | the | 10 | Determines the noun in this local English expression. Here the source expression is of the altar, at native position 10. |
+| 28 | altar | 10 | altar in this clause corresponds to of the altar at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 29 | And | 11 | Joins this clause or expression to the preceding one. Here the source expression is and Manoah. |
 | 30 | Manoah | 11 | Manoah names the person or place identified in this verse. |
 | 31 | and | 12 | Joins this clause or expression to the preceding one. Here the source expression is and wife his. |
@@ -1179,6 +1179,10 @@ Witness SHA-256: `e0a7f130d64737ec65f4dfd37e849a7c597013703dcef2b11e0898df7cda17
 | 42 | to | 17 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is ground to. |
 | 43 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is ground to. |
 | 44 | ground | 17 | The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land. |
+
+Ownership correction: `["27 28","4","27 28","10"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 13:20.
+
+Ownership correction: `["24 25","2","24 25","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 13:20.
 
 ## judges 13:21
 
@@ -1350,7 +1354,7 @@ Witness SHA-256: `002f3b0db9336659b9d3f06c300bf1158a29d21e604d76d4d48b0a9a385c5c
 | 45 | told | 0 | told renders and she said in the expression “But said have told”. |
 | 46 | us | 19 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he caused us to hear. |
 | 49 | as | 20 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is like this. |
-| 50 | these | 16 | these renders these in the expression “these these”. |
+| 50 | these | 20 | these in this clause corresponds to like this at native position 20, separately from its repeated English occurrence elsewhere in the verse. |
 
 ## judges 13:24
 

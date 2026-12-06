@@ -1858,12 +1858,14 @@ Witness SHA-256: `6205bdf379a43ebc301940e67df886888f5ff53a7ef88353435d9689cd4daa
 | 16 | the | 10 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the grave. |
 | 17 | grave | 10 | grave renders the grave in the expression “the grave of”. |
 | 18 | of | 10 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the grave. |
-| 19 | Abner | 2 | Abner names the person or place identified in this verse. |
+| 19 | Abner | 11 | Abner in this clause corresponds to of Abner at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
 | 20 | and | 13 | Joins this clause or expression to the preceding one. Here the source expression is all. |
 | 21 | all | 13 | all renders all in the expression “and all”. |
 | 22 | the | 14 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the people. |
 | 23 | people | 14 | A relatively large body of people united by a common location, descent, religion, language, activity, or fate. |
 | 24 | wept | 12 | wept renders and they wept in the expression “wept”. |
+
+Ownership correction: `["19","2","19","11"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 3:32.
 
 ## 2-samuel 3:33
 
@@ -2075,7 +2077,7 @@ Witness SHA-256: `d757ac9749ddfb24ef49266b9ca908e9a4eb9e13d931820daba47225bf8f03
 | 14 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 15 | king | 8 | king renders the king in the expression “the king”. |
 | 16 | did | 7 | Forms the English past-tense expression with the linked predicate. Here the source expression is he did. |
-| 17 | pleased | 3 | pleased renders and it was good in the expression “and it pleased pleased”. |
+| 17 | pleased | 12 | pleased in this clause corresponds to it was good at native position 12, separately from its repeated English occurrence elsewhere in the verse. |
 | 18 | all | 10 | all renders of all in the expression “all the”. |
 | 19 | the | 10 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of all. |
 | 20 | people | 11 | people renders the people in the expression “people”. |

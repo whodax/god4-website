@@ -502,12 +502,14 @@ Witness SHA-256: `db7d1f4f1819cf1810f58095883b8d6a50257bfd0663141db6bf85143294b8
 | 28 | the | 14 | Identifies the particular person, object or class named in the linked expression. Here the source expression is like the name. |
 | 29 | name | 14 | name renders like the name in the expression “like unto the name”. |
 | 30 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the great. |
-| 31 | the | 13 | Identifies the particular person, object or class named in the linked expression. Here the source expression is great. |
-| 32 | great | 13 | great renders great in the expression “great the great”. |
+| 31 | the | 15 | Determines the noun in this local English expression. Here the source expression is of the great [people], at native position 15. |
+| 32 | great | 15 | great in this clause corresponds to of the great [people] at native position 15, separately from its repeated English occurrence elsewhere in the verse. |
 | 34 | that | 16 | Connects the following clause or identifies the referent described by it. Here the source expression is who. |
 | 36 | in | 2 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in every. |
 | 37 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is on earth. |
 | 38 | earth | 17 | The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land. |
+
+Ownership correction: `["32","13","32","15"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 7:9.
 
 ## 2-samuel 7:10
 
@@ -574,7 +576,7 @@ Witness SHA-256: `a39b5229d367fbbe4f783670b905588404bbcb6ce7368b1ccb5ade7843398f
 | 34 | afflict | 14 | afflict renders to afflict it in the expression “afflict”. |
 | 35 | them | 11 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they will repeat. |
 | 36 | any | 9 | any renders again in the expression “more any more”. |
-| 37 | more | 9 | more renders again in the expression “more any more”. |
+| 37 | more | 11 | more in this clause corresponds to they will repeat at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
 | 38 | as | 15 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is just as. |
 | 39 | beforetime | 16 | beforetime renders at in the expression “beforetime”. |
 
@@ -917,13 +919,13 @@ Witness SHA-256: `ba5de955027721105d9d2c5c8ca7113bd052204e316c382bbea0e324faffa5
 
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
-| 0 | According | 9 | According renders to in the expression “According to according to unto”. |
+| 0 | According | 0 | According in this clause corresponds to according to all at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 1 | to | 9 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 2 | all | 0 | all renders according to all in the expression “all”. |
 | 3 | these | 2 | these renders (the) these in the expression “these”. |
 | 4 | words | 1 | Words spoken by humans and deities and, in certain cases, written down. |
 | 5 | and | 3 | Joins this clause or expression to the preceding one. Here the source expression is and according to all. |
-| 6 | according | 9 | according renders to in the expression “According to according to unto”. |
+| 6 | according | 3 | according in this clause corresponds to and according to all at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 7 | to | 9 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 8 | all | 3 | all renders and according to all in the expression “and all”. |
 | 9 | this | 5 | this renders (the) this in the expression “this”. |
@@ -1251,8 +1253,8 @@ Witness SHA-256: `8f74f56d06598011c7fcdd3c02e55f9f37f609aa086de8b5cc2f17c225c276
 | 17 | to | 9 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to redeem. |
 | 18 | redeem | 9 | redeem renders to redeem in the expression “to redeem”. |
 | 19 | for | 11 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is to a people. |
-| 20 | a | 21 | Introduces one person, object or instance in the following expression. Here the source expression is people your. |
-| 21 | people | 21 | A relatively large body of people united by a common location, descent, religion, language, activity, or fate. |
+| 20 | a | 11 | Determines the noun in this local English expression. Here the source expression is to a people, at native position 11. |
+| 21 | people | 11 | people in this clause corresponds to to a people at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
 | 22 | to | 10 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is for himself. |
 | 23 | himself | 10 | himself renders for himself in the expression “to himself”. |
 | 24 | and | 15 | Joins this clause or expression to the preceding one. Here the source expression is and to do. |
@@ -1289,6 +1291,8 @@ Witness SHA-256: `8f74f56d06598011c7fcdd3c02e55f9f37f609aa086de8b5cc2f17c225c276
 | 56 | their | 27 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and gods its. |
 | 57 | gods | 27 | gods renders and gods its in the expression “and their gods”. |
 
+Ownership correction: `["21","21","21","11"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 7:23.
+
 ## 2-samuel 7:24
 
 For thou hast confirmed to thyself thy people Israel [to be] a people unto thee for ever: and thou, LORD, art become their God.
@@ -1324,7 +1328,7 @@ Witness SHA-256: `ca7450ba1739dab5e9608edeba3418c90a3456336f081d1ca5cb84a0c32582
 | 7 | people | 3 | people renders people your in the expression “thy people people”. |
 | 8 | Israel | 4 | Israel names the person or place identified in this verse. |
 | 11 | a | 6 | Introduces one person, object or instance in the following expression. Here the source expression is to a people. |
-| 12 | people | 3 | A relatively large body of people united by a common location, descent, religion, language, activity, or fate. |
+| 12 | people | 6 | people in this clause corresponds to to a people at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 13 | unto | 5 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is your. |
 | 14 | thee | 5 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is your. |
 | 15 | for | 8 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is perpetuity. |
@@ -1336,6 +1340,8 @@ Witness SHA-256: `ca7450ba1739dab5e9608edeba3418c90a3456336f081d1ca5cb84a0c32582
 | 21 | become | 11 | become renders you have become in the expression “hast art become”. |
 | 22 | their | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is (into) God. |
 | 23 | God | 13 | God, described by his relationship to the person or community in view. |
+
+Ownership correction: `["12","3","12","6"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 7:24.
 
 ## 2-samuel 7:25
 

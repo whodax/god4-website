@@ -286,7 +286,7 @@ Witness SHA-256: `c10e25a6c59c705762f144901065666c0563fdbbb9d27dc9f813b4bdf84068
 | 13 | into | 4 | Expresses into as the grammatical relation or modifier of the linked expression. Here the source expression is among the standing grain(s). |
 | 14 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is among the standing grain(s). |
 | 15 | standing | 4 | standing renders among the standing grain(s) in the expression “the into the standing of the the the standing with the”. |
-| 16 | corn | 7 | corn renders from stack of sheaves in the expression “corn both shocks corn”. |
+| 16 | corn | 4 | corn in this clause corresponds to among the standing grain(s) at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 17 | of | 4 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is among the standing grain(s). |
 | 18 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is among the standing grain(s). |
 | 19 | Philistines | 5 | Philistines names the person or place identified in this verse. |
@@ -298,9 +298,9 @@ Witness SHA-256: `c10e25a6c59c705762f144901065666c0563fdbbb9d27dc9f813b4bdf84068
 | 25 | shocks | 7 | Stacks of harvested sheaves. |
 | 26 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is and unto. |
 | 27 | also | - | English also emphasizes the extension from harvested stacks to standing grain. |
-| 28 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is among the standing grain(s). |
-| 29 | standing | 4 | standing renders among the standing grain(s) in the expression “the into the standing of the the the standing with the”. |
-| 30 | corn | 7 | corn renders from stack of sheaves in the expression “corn both shocks corn”. |
+| 28 | the | 9 | Determines the noun in this local English expression. Here the source expression is [the] standing grain, at native position 9. |
+| 29 | standing | 9 | standing in this clause corresponds to [the] standing grain at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
+| 30 | corn | 9 | corn in this clause corresponds to [the] standing grain at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 31 | with | 4 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is among the standing grain(s). |
 | 32 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is among the standing grain(s). |
 | 33 | vineyards | 11 | vineyards renders vineyard in the expression “vineyards”. |

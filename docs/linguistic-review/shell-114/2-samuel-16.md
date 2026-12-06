@@ -122,7 +122,7 @@ Witness SHA-256: `7863e7bd69ff57b25769e49c9f66f67af905aeb46c9228c790e7aa0558c5c8
 | 2 | king | 1 | king renders the king in the expression “And the king”. |
 | 3 | said | 0 | said renders and he/it said in the expression “said”. |
 | 4 | unto | 2 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
-| 5 | Ziba | 8 | Ziba names the person or place identified in this verse. |
+| 5 | Ziba | 3 | Ziba in this clause corresponds to צִיבָ֖א at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 6 | What | 4 | What renders what in the expression “What meanest”. |
 | 7 | meanest | 4 6 | Meanest interprets the question what are these to you, asking Ziba’s purpose. |
 | 8 | thou | 6 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to you. |
@@ -165,6 +165,8 @@ Witness SHA-256: `7863e7bd69ff57b25769e49c9f66f67af905aeb46c9228c790e7aa0558c5c8
 | 46 | wilderness | 20 | wilderness renders in wilderness in the expression “in the wilderness”. |
 | 47 | may | 18 | Expresses may as the grammatical relation or modifier of the linked expression. Here the source expression is to drink. |
 | 48 | drink | 18 | drink renders to drink in the expression “that may drink”. |
+
+Ownership correction: `["5","8","5","3"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 16:2.
 
 ## 2-samuel 16:3
 
@@ -1304,7 +1306,7 @@ Witness SHA-256: `d79ed3c3a45d4bb37b966d24b6fb8d180d39915b23628689c04acfb56ecbc4
 | 10 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the roof. |
 | 11 | house | 4 | house renders the roof in the expression “the top of the house”. |
 | 12 | and | 5 | Joins this clause or expression to the preceding one. Here the source expression is and he went. |
-| 13 | Absalom | 1 | Absalom names the person or place identified in this verse. |
+| 13 | Absalom | 6 | Absalom in this clause corresponds to Absalom at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 14 | went | 5 | went renders and he went in the expression “and went in”. |
 | 15 | in | 5 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is and he went. |
 | 16 | unto | 10 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to the eyes. |
@@ -1317,6 +1319,8 @@ Witness SHA-256: `d79ed3c3a45d4bb37b966d24b6fb8d180d39915b23628689c04acfb56ecbc4
 | 23 | of | 10 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is to the eyes. |
 | 24 | all | 11 | all renders of all in the expression “all”. |
 | 25 | Israel | 12 | The people of Israel considered as a whole. |
+
+Ownership correction: `["13","1","13","6"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 16:22.
 
 ## 2-samuel 16:23
 

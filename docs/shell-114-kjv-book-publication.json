@@ -17645,8 +17645,8 @@
         },
         "20:48": {
           "eligible": 48,
-          "literal": 42,
-          "implicit": 6,
+          "literal": 41,
+          "implicit": 7,
           "unresolved": 0
         },
         "21:1": {
@@ -17816,12 +17816,12 @@
         "1:13": "dbca10decd6d25c3cf52e854ca7a7638e69cfe29e5fcdc1e6346c510b62ff225",
         "1:14": "e0b69b16c2362e8b2b03125f791e2856c5592907ea6a848908444b22e6f851a9",
         "1:15": "916ce570a795780c179d91a5136383f944ce7d1239ee64aa2d6f01daabfa5a5b",
-        "1:16": "682e179595e7ed188bc7f1d005cbfae9cd1614a7cf9bff4203fdd0ae7e5971a0",
+        "1:16": "f9be10a56531cb37e60a4d1f1a4ab6ee96c3711e2d5ab31393bc7b263a89cec6",
         "1:17": "a2ec046851b27db6160dd5a8212792e5146ff0f350b28ff866a5dccef4c5040f",
         "1:18": "aa5fddd745a7a35edd8ef177584ec006d949e78c0dc2d65d7aa3500463e08ee4",
         "1:19": "742cc37423d2956ea237e1ff1ab63966861966ebc67ee5a38f877b97e924aeac",
         "1:20": "516ea2c9bb7ae92196940e58044703752c8e36510cff6e75b142e307281c9f09",
-        "1:21": "19d8eef7fa6bc634d50254b649c1add67c0a61f35d29da2611dad1d4d0df0cf4",
+        "1:21": "c98f2798973dcbe75c53f38527459d93aea1f3fae4f268236f73793e652cc7d3",
         "1:22": "3e560faadfe6484ba9b336ba44e234047e295a933056b0a8e5a0c63115711c6b",
         "1:23": "dcab79f6b3d300d8879c517d88a3e5ba9140b81237226a162b94161527dac243",
         "1:24": "1916ae292f9e06c5b6b09bafb007b1926150bc7e852192c813052c946bff3f7a",
@@ -17851,7 +17851,7 @@
         "2:12": "6e9bfac866f9619f1cfb7c91716d89bfe932a3a6244eed166408c46c228c8e5f",
         "2:13": "145317f7fdc6a4ece1712cad9239c6ceeb76bb24229fd9697051cce7c6ed0a44",
         "2:14": "ef8d1d91d457e9efbee598e1aa48867bee88c8665f6bd9f04076aba731ca06fa",
-        "2:15": "c3ac87cb7b65d0938536acf3ff920955dfb55acfd3460074834853f8d6d7fc8b",
+        "2:15": "1c8478d2af4aece978d98eee5873a50362eac0552eb08dc6f35c0aa9d5e7f6f1",
         "2:16": "d40567209fd949bc9088699b231b925c32f762203338326fa6261fcde4d638c6",
         "2:17": "f1ea3f8fa58fd8582743a51742b56ecc87a5f1d4bb58ccfd3f2f25169f70c8dc",
         "2:18": "7d34fcf934792721ca0d4ca7f042d45d0b5d7dcf556903d0c7e1a36c90ba53ec",
@@ -17871,7 +17871,7 @@
         "3:9": "76a704ca2a1f34f6721ff5277370f446e61d80bb10c77eade622ff0b5ba0ff4b",
         "3:10": "d47f6ad730d30083de7be60c2d3c9c6c46a0e0c61f5221672868ab5b66d485b0",
         "3:11": "d232e5726210a808a59b74b92dee7a10433c6d1ef63a2ab166c2792bbbd6040c",
-        "3:12": "d67675b9ac04d61d6c650e08e1031749d2acc39b5044763d17cbddfe18ad3c20",
+        "3:12": "afd6728e00b879073d285f43056ba70186f1538e7ac87f386c82307a6540bf7b",
         "3:13": "5a1590a77c3b21ba9ce12a3780e93b5fbf43ed46355298f638f7b4ca71b74015",
         "3:14": "1c53d963f5c6e95ce68cc57ce3bdc7e00dbe441f259adf20382e7545e6c71b1a",
         "3:15": "fae605c87feb32a931b471276135bab01897cafec8e5e3bc9288cce5332a9193",
@@ -17885,7 +17885,7 @@
         "3:23": "b8274bd8c3a2be376c11fd787b9f12af243a3b31dea2b889b625019d1be181ad",
         "3:24": "2359f93b48051e25a94b72be8fc6fb3240ca26c65efdf1efc2996d747eab7661",
         "3:25": "e92bad73cbf71b8de90e8ee4fda46c1134bebd8a351c5a71d88c7e37a66f9c14",
-        "3:26": "cf96babf5e27899a74093509a6cf410b3b09ebb11f591fb49615a71f00b8f04d",
+        "3:26": "393b06e8eefe46124699c7caeabad1ca6d38578b5a3f23a6d1b1c13b60a52af7",
         "3:27": "96cc484252bb5ab2138c8294b334149e8ca18f21a3d57128b275d53df400d034",
         "3:28": "029b8b49ff56408a2a8d858fcb4fcb3e5928d4db5082aa47220bb454c72334ac",
         "3:29": "3d1e1998a04146bdb0f1fbf7ca10fd6b5d2bf46d4667b30ec069bc9435f4c8a4",
@@ -17900,7 +17900,7 @@
         "4:7": "2f2af5b8ba35ff9802c249fe9f97e3f4eb783587e2d74324b974f2d56cf31c3f",
         "4:8": "73ea91a42fc2504e8b820fccdded5e8586974ec0e72a48c17d536aac992ffdae",
         "4:9": "50270ef8df5abe4a2eef13720796953e83e5203aae4cb7a60ada306f1c18bdd2",
-        "4:10": "0d1ac065644444314c8415416e502a9bd43d3ff6962276783a316d0ce036c9cb",
+        "4:10": "19e8a040d4d5396dbd37d8812e3cff3cfca4ead1075c642a7b4f22b5e2f0c896",
         "4:11": "51fc871f4a4d604b7a10ec4174c0b3271daaecb2bab6b827bf2566c3e5fcbceb",
         "4:12": "d8b1108ac22076405d9eee54c455424411f968fede82d1a7f172df0e0387ad05",
         "4:13": "b81624eb58c0d8c294e3473e1040a5ec020acf4f33da813492bce250733604f7",
@@ -17911,17 +17911,17 @@
         "4:18": "c14facf8e9f583105e81e8837e5359b11491ae1850fa11912cbbe035769b0d4e",
         "4:19": "a899311f569d41f6af6452f54ad96d8417b515865edd427e6dc3e8e9efefe0b6",
         "4:20": "7dbf3d4657ece17a8637cc00a35e03279bf3a686c516092f51ce3dd8bdd27368",
-        "4:21": "95a1de9795b0f67a0b223c46dc37722578bf9a8de9b732fe500711a162bb1d76",
+        "4:21": "6f0915e997f9d6cf486b88d25bb8886b08f04f20eecafa1a3396e851053ea767",
         "4:22": "6cd3d72ce9bed37b9486a7fdc5a3a4f56890373c8c110ac961e551bb843103c7",
         "4:23": "4b9963b3817ab08157ea901e955b46a157dd7e80cb7bce914971126613652f3b",
-        "4:24": "c011240e4ebfb2ca6995b811f8336b6ce3224042b2760bd4510412bd420c954a",
+        "4:24": "ae22ff7791b8636593a2e67131e8905145d0f1210006998aa89fdc834fad6dd4",
         "5:1": "4f7a7d670564211c6896bbd84d053fe03e68fedfc5f6e63e7f6be975dfe2beaa",
         "5:2": "14c0e5683f345f064af217279bc1c6b685f2e6cabf2ec97df3ba4c0613638fe1",
         "5:3": "e424149e701210a26820cf2a9e4e02addf4948e5abd4f19ebeae1fa8401bc70a",
         "5:4": "75cacc35f155dfeb5ba1448ba3a29746898b7a766aa24a10191405936c861843",
         "5:5": "a79771385bd12593f45cb76ba9eae651bccec19cd590289a1732523587e3df4a",
         "5:6": "a4491b62ad5775f332792b3ebfee4de5bbd51d109f2baf0aaea84fca2a7c988f",
-        "5:7": "9a9028b0c4d6ce0ee74cce4185353a62612adab30382d004ce6956ac26318738",
+        "5:7": "f351d209aaabda6e397f30b764364c75622255797a61380b5f76fd44aab7fb78",
         "5:8": "14b1bd8fcda6c8e7dade02266759ddf071014f5105f8af14c7812fd7c422f762",
         "5:9": "9d877525c732437618eef553030517c1d6af526db897df38ce0457de12b3707f",
         "5:10": "a698b9d2fcda35e985c6ecacbb0011004702622d326ca2ffc34cdebcc84726f8",
@@ -17940,14 +17940,14 @@
         "5:23": "d68e42cba74ae7ca8e44240002babc0c22f3e14bf51820594b6b33f54d987636",
         "5:24": "992e8d09b54da83002f9e7a54f2da282c0d7fc87a2e6920253b8dccb4289a937",
         "5:25": "7202a0a8219f76c421825a3c970347221dbc888411cb8bcf090bd2e81950ce3e",
-        "5:26": "b64b3f5c0a5dc8da7dd790b2db9eb855ac50bd1c9039e8c1793b2b63639a94c6",
+        "5:26": "56c01352396d228a4be44b3437d0f6c41a162f011ef3949372db474c7329e8e2",
         "5:27": "4a66a7220eb200da889e85dbe245f0bcfd2d019d89ed3c77e451f421d2e9666a",
         "5:28": "d1e63c86b912dc0a78fcb1a3ef660e6040a8e5ccf70b3f7965b1b98215c4e5f4",
         "5:29": "cded9e356334057e18aae5dbc97ceec5c89f610a2ee9a45f21875d6f5d24e1ce",
         "5:30": "418490066bbe95c2673bca4fd6f570346547a0db77d8acb844b4bb57e09a8eb6",
         "5:31": "acaa81d9f599c15313cfa4174e9e42c9d26ece534d97bfd8282a26aa89c3c727",
         "6:1": "95f6710eda23fb9e1ed491813b5196082f3753d4a38a41b8876b13115bf1f6c9",
-        "6:2": "0407e738939db7f3e26889054282f1061e0a5ddb6d7f65e2636fd6457c12ac3a",
+        "6:2": "f8ead6b24b40b6754d12625ee1fe07ca8c043f8cab6168e9fe53630dd623a456",
         "6:3": "fad5826556d3c8938aa72d2ce2eae4dc004dd94569fde87243ffdde44f7080f0",
         "6:4": "118009d387281d7ad39a08e4d6264b91f7c03c8c38b255ab64f95ab5dbebd793",
         "6:5": "e602ce2c229d0ce6875b48014c52b3924565df6ba64814cf4e45e8c31f511621",
@@ -17963,11 +17963,11 @@
         "6:15": "65a19f121497871eda6a5836224201f90a8627e6cc78a79860a99e3f9857595c",
         "6:16": "c3c3687e8725e6f4a9e98ac7d63479d7ced1afd626b8915a9166d444a0563657",
         "6:17": "455764c679082e9a7b7fdc0b867b6d2cd7bca4c145364a66ac61008e1fbe95aa",
-        "6:18": "1dab2adeb5a4cba68f6ffa4345a2368f784c87b83a039d13f771f8fc9663535e",
+        "6:18": "d79b44fbe8754066ef83cb87180499353c49e2cc4ea57a47b07d92b19c143fd1",
         "6:19": "22e75ee39eba9336b43998ee6ae0d399b5f41469c8f165cbd2ac793ed8b37b23",
         "6:20": "7864b62f34cf4437ef52e52827fcc9b1f018e5b71b7b16b9179327b39941ec50",
         "6:21": "2190f92634c33dfcad335775f2e8a98c4fd0cb89484b518d56d47245146f3e18",
-        "6:22": "eeabac7b949dea29128cb85279181fb9a9f6d4ecd4625364b01f33dcf9e798e2",
+        "6:22": "a6bdb083b3595139c8fd9ca4c75ffa5e93c3886a77249563914eca21410b0a62",
         "6:23": "25f93798701192bd994d811a9a3539cc5e5cc9cf6941292108bbe730fa384367",
         "6:24": "f91831270c1cf69a9afa2a9338a4cd42e2c9ed9d18a6018ab6759295a22497c0",
         "6:25": "182f05d6fe55a05ea21d3d41076ad97450bfe568ca05da1c6c297c4aa1a68fab",
@@ -18018,7 +18018,7 @@
         "8:5": "2032f998ac6f25aa9a8133b0aaee151d327cb927460cec6ab3f4a90d5385619e",
         "8:6": "fb6d252b3f65829476395678718e4cc7065144c7af534118fcf70a348b2c468a",
         "8:7": "ae78d2cf8b6d08644f07c1f43142207a764bbf3a1e8012816b5c3ccd38d8c9c8",
-        "8:8": "c80ffdb312d7a463a058d7d58117689e3fcdd8bb9dc136e4b50148ced0a6f344",
+        "8:8": "2ae7e26842f1bc060c1739a028d0ae8f4abf76d28c72c7503854f5c0c0f36263",
         "8:9": "7c4f462072c9e3e578753d2f110ab19abb0941ef3ea7ec9a6ed4e51b12562f14",
         "8:10": "e74e70268e24515df84ff58b6725f650c8596a929f91afdf86a2128c2512dd15",
         "8:11": "b19f32a221e85473e9272327da98a45e3526e750b5d4f6989826b2dd9f273916",
@@ -18034,7 +18034,7 @@
         "8:21": "3db9de527aa5145d9610b2fb32aa7213e71d6165029d14a380f8dc47a05d6d78",
         "8:22": "f1de759e5fcd27c4761b473602c6dc467293b264f5fb057bafc4fe41199ad333",
         "8:23": "3522c22a340cf54809f8fd8d22b6a00c543210af2badd3e26dc1ba56ed3b5dd8",
-        "8:24": "32a48ecba2fa5ff7615094d4d08c765597a591f7e42b74c8de6d0ad9e993f830",
+        "8:24": "86f98c8bc057d3f12e2d7ae91c5698309d278fa575c4f241d24509d4d802c012",
         "8:25": "5ebc189926b6b596b70cd40c6b8dde3f84557ec09bc4e012d47431b1fc6032cf",
         "8:26": "bb919deb30e63bb2b0430d636b6dab629ff787f91ea639b0d6a1c193ce9b7b36",
         "8:27": "ea81ef4ca17df9d4cac53fa530521d46765f88c2900f1288231cf1154ba34639",
@@ -18051,7 +18051,7 @@
         "9:3": "6d95ba923e7a62d84aad01b9d27e0ec765d5044d2b810033bf6ce373f395f0ee",
         "9:4": "b787dbdad7cb30846402f9a74436377046d8d05209cd6ed93362ca1fb8f1583a",
         "9:5": "c38c19dea1ff6ddd7c105f75dd395475830696d261d219f46e8a778878c7d3db",
-        "9:6": "33dfd87bf3f53a5d89e0dfdee7391844491b52531e40eaec31d40c8f7f01937e",
+        "9:6": "2c0d72620ccf96466d062aab6b0fcf1e7d6241a89ea42d3749cb53d95f317195",
         "9:7": "7ff3e90e3d8e812b4bb670e74f77e6f7e30f59e4d03c9157039fefafd9dc0c31",
         "9:8": "e13ef6a85db6e34c4243d9cb99f44688fff26a5340e538172c86f855cff718fb",
         "9:9": "cdab987b1317efe57abb98f4a8556414579f3bca757d6e76eb9927de8525531c",
@@ -18065,7 +18065,7 @@
         "9:17": "fc933b53b3eb024b4fe748e6b8aadd35013933cd968e63a22ab29e2b6c82ecd1",
         "9:18": "6aedfb9ef47bcf4664cd4b061a896e9d2e06ce8d69ee3c0d4e6e8aefd5f39e88",
         "9:19": "c9cf934415f4d1d19872cd551f2e1ad21ef208027beb32d51b112f42f29a843a",
-        "9:20": "1af6caf72a3043b0e1e9f92acea8de4ebe1450270ab4e42eaaf0d2d575331bad",
+        "9:20": "d95142567b087e93391660e44143b5fa623200007cb4a5d0ef25a539e2d2de87",
         "9:21": "88564fc8c12778b48f3853f18a76a6f1be3ef6167d6b872fdbe075e8408a4f70",
         "9:22": "33746904d33cad1a0193e11ace5a1c7198e2f2ce4f9b117adf5f0432a274094b",
         "9:23": "28629bdf865d94cbaef29ca80d34ae30a96bd32ae8af1530c2dd62d2648a5245",
@@ -18093,7 +18093,7 @@
         "9:45": "a484029a7688bcaa64c5af962afc2d8f22dbb4b8affd23779a15a6c49d709580",
         "9:46": "0417e493c2b97f1aa61dabfd9fb089d764e8008267bb4aab5a3a8f05b48fd9df",
         "9:47": "0681a7e92b61c0bb6ea14c46506a25117d091426f60c2a4608a08234809e4d0f",
-        "9:48": "de5f578e23ff9cf9cd11d6ddfefe161cb9798ac392b225a844f0a145518414ae",
+        "9:48": "464742e143215cc4b0068015b3486d4e84122e7fb6e410178d38c2f7beed8f23",
         "9:49": "ec067a0906a3130ca8c38e5d3fbf83130b120250576f5822ff9d1510e2c9fa78",
         "9:50": "3fd84447c7bcfbd9d9ba18b5aa0b777004aad70b3a548400a5c788293868f37b",
         "9:51": "2935c2cb751098e4a464db747488c7843246794b9820c2bd814559be8491be05",
@@ -18109,7 +18109,7 @@
         "10:4": "2ff7cac9979867420c30f2b3efe2893fbfd6b421852760c0bc5f33dfe03283eb",
         "10:5": "b77245b301701305c3472a91ac18f618af198766c2382757770a6c6869c75f25",
         "10:6": "c09a92165feea1c8f44b58a3a58962f4812fc10f964330da14e6c96bb93e929a",
-        "10:7": "77301cc49eb24f4e07f1cab7462d2a0bbc04761b5d1b35e74082d328086d0c35",
+        "10:7": "f145204983bfe9078307b7a5019086e5632f3c0e5e465e087b229e3f30189e70",
         "10:8": "dae426151fec5476ac5161b4e62da172682f642115c69ab3fab91bda53d58a9f",
         "10:9": "bc1bedefffc7e5c2664a9e42c773b93698ef21dd60468c357a973800b67ea1cf",
         "10:10": "5e48509d7a8b835444dbcce5125beef54e167c877ee6667bbf772aa187dd37d6",
@@ -18163,7 +18163,7 @@
         "11:40": "392029f855eb9dc6789fc85c4308f5c326a314d00f7a655b831258715f340c6d",
         "12:1": "c72c501348255fc86da0b0af4f7c902373255afecd2c4f527bbeae5867606025",
         "12:2": "f966efa54f9e145f85dd76b16b3f2358f6b11abe3c94f6ce92eaa16274e2785e",
-        "12:3": "f91ba87e65eed6c79c56242f86c09b1998341f048065fe31d34c74a32f254279",
+        "12:3": "9dd46ce3140ad8f8f6128cdd98dc4c399de616ee05c71830ccf5f3dd8ddf74fe",
         "12:4": "09d22cf1decd6bb45f276981ccfc38aa33d7ca3e95a6c702566506c1f345b6c9",
         "12:5": "7db0e67a3ccc24b56cf110304adae179254b65cd11ae652bc910bfb3b06ec1ea",
         "12:6": "788151c6f14b7555907c38257bafd9cb99e22c448a4807a8811d3c9dd8b36372",
@@ -18195,10 +18195,10 @@
         "13:17": "7d8036c9110a403874dfbe0458eb7e87a6f06dad510baa5a385fd2416c16c612",
         "13:18": "ce13320ceee4d524dde067e7de29185f67f5b5886aa0010f0c75735dc12df13e",
         "13:19": "37884bc4ba0adc0d06ccceea9d40e512906b826479f176499bf1104fbd2a24bd",
-        "13:20": "719557c9ef160f3515754f7d40d78510bdefc12f67f943195bbf99ee4d8f7d46",
+        "13:20": "adacafb9b610004eb888fd70e1e7e3c84591f2a0f63ad139aa05d340b8feeb58",
         "13:21": "13b26cabbc6e32688f34670c0284190943dd643796da453d413318ab95be7878",
         "13:22": "68c0ae8fa9b125f954e0215faf4a39f15edb322674ee944818b9f9c6001921a8",
-        "13:23": "cf53aa20ed72e4f7f97d519f1f6619f178eb397e2a548549a721b2cd49efad95",
+        "13:23": "fadb9dc5b1ef0d29daa14467deb68391333bb37ab9d42b3ecc32188137cec908",
         "13:24": "dac747912e4274fb76677cff08d1dcd7405b40011e1f7499b40f5669b1ac7dd2",
         "13:25": "37618b83ec46f0a0e8bf9e3d0691adf8722a6d906382777c26e9422532d8fdf0",
         "14:1": "fcf3ec29832d6137e87e548e18d3fa297bc366d9bcaebdf58b61c56f3172b76a",
@@ -18225,7 +18225,7 @@
         "15:2": "020766ee0fdbe672e31f0fe3d03953eaf1cd012a780dd4d7a3634b83db27fdd8",
         "15:3": "cffbdc081051bfa9bcdda4358835fc67d0b049c4002ec917a5aa973dc30bb1c6",
         "15:4": "6c7a56c0596c28264fdbe52928d27ee0c9a6d223cc0d0b8111cb184a270d05be",
-        "15:5": "a88b1bb81d5d9bab0020387bc4da34655ac8a39983fa361c8ea1b0a880e94174",
+        "15:5": "0344a48367916195b12acccc5efa7c3790ec3ba3120a60104a6eccdc9dd77954",
         "15:6": "f73e243995bfd144a71caa74d60df13e372e73a2fb7a5d4a021fb2c322a71add",
         "15:7": "100f0c7463288e597c4169c01e099f9ca5e96ca1368dad2a462c7c32c69cfe5f",
         "15:8": "f189f09a8366db1efb9d4bbf3b2bf7af6d5f1f70f65e7b8d520f8c63510154d5",
@@ -18253,7 +18253,7 @@
         "16:10": "746e7e3b29e559fb2c094a3a43cdf603da38d3cd34c19f9e336890b39b04561b",
         "16:11": "34b97d3f8566f03417666dc4de8c24df6c0bb5119cb80850b4701fe8d5788a72",
         "16:12": "bae083e6b312445f24aef322dfbbab3ed3efe89c178a7e6c437deddeacab5dbe",
-        "16:13": "12245e79eedef51183a5b77d330e69693679d571103a2fe4e42e2223e28cadba",
+        "16:13": "d23a6b1c7b5c0cb518c11baf758a39bca536b3012614b5294e4ee8cc87e3fdaf",
         "16:14": "480d02a76ff188aa56acbda3dfb503f9c99c58db3990995e13e3b069bd15c4d1",
         "16:15": "8b14ef3abb39aa97adb34d19bc0ff498907b2995a35fed90dea48490fe2cda6b",
         "16:16": "573cdd6dd04f4901c863ae2bd6dc1b034e249f99acbfbb353b87846fe46e83db",
@@ -18271,7 +18271,7 @@
         "16:28": "7700ea3f96b22a049bffa366c05174801bff26118d4ac9ac26238e9d462b61c8",
         "16:29": "3140117f9bc8bf8d806b745edff7b5dca92320d2f8e9c7e2ada484e46804f411",
         "16:30": "afbd28890bf5a0f0babd909a68f6b85483c6fdc152cd22c442c1820613db5fcc",
-        "16:31": "b9770a6dcfac6182d5264b370d3eb26ea85ca93c14e9d57098f4a60ea5b146a3",
+        "16:31": "2c2431c9872106d658389fb5c73c8d4e873fcb2a340303f9c3ad51291f53de6a",
         "17:1": "4b3f67c9c712dade1ac03cc3367fd564f18f0e3add8430afcc164d4c3fe22c07",
         "17:2": "5639bcca7b0e3c11a50a5e9880bd20c90d6975cf16f5c3b658be6b3764bd75da",
         "17:3": "f1f4bc9c8052d444fb81e90cc3954852ff2fb1e497ee287e9dbc40c817c664b2",
@@ -18287,7 +18287,7 @@
         "17:13": "43dd4d7c1f8427b352b7302aa97c837b4f522aa9e51d6d7feddfff68206de898",
         "18:1": "f7ed7867b0af8577baf822ec5665da6361f8d8de703d5575c898cebf1159564a",
         "18:2": "cf4b68bb6cad98496369b322947cfa625d7be6f166331ed3b9eae6deddeabb1f",
-        "18:3": "ff69eddf1631bdb84e1e5110820f41a48b055f250d2852e503cfe302e537395c",
+        "18:3": "9e16912fba70587bf108fac13f8dd4a25342b4a09062aa14c942a8cc5055a300",
         "18:4": "dd72b269835c4f50624a49daed8fde9bb870d6019bb21ac804f8a8f1f23a525a",
         "18:5": "616e89bc1b92ca89dd83798197c08ef0a20fd2226395e3d33d98981f53ac7d42",
         "18:6": "7f313b13990f549df711a3aff727cb394baf190550dca4d72546134020a20a6d",
@@ -18308,13 +18308,13 @@
         "18:21": "a48bf426103e7708c1c6086c0f20e1cc32af300ba68bb7ef2da3ecc7b46e0240",
         "18:22": "75c350e99bca2d7791a697684aba301706eb9bb380c3d6e9e3f8e736313251a2",
         "18:23": "10817cc88b67380e3a40c56d3d584fc573f9e490ac882ac000f72782f24d07f8",
-        "18:24": "0beb6a980d927aa7d207958e18b25e61b9f25db9c78416f40523619ae3a4a847",
+        "18:24": "3e4d07dca8bc09b1e12efd9decb9ec957540fbf89d36385b169b1fd3978cc44e",
         "18:25": "7a7947e90eeddd8bb231af804e4a601118f2bc0748a7ad8ddd15e955d824a11b",
         "18:26": "5bb1512f88406dac294500ef4ac0b0507ad37a93c1fe0023835f010c0b96ec1a",
         "18:27": "bddde0074fee4e33c3cdb52857a92a3d681f455bdd44b53408585791f1d554e1",
         "18:28": "6ccfa7316c577257e8c6a4cf05c0169709f788360b96758add8fd347250d81e9",
         "18:29": "59401c64f46816bb005be60e37434092f2cd11dd943ecfabe74e8904b3cd5f80",
-        "18:30": "d596fae6b8358c7ab17baa6f9c2c86e3c51aeb3b36d18799b97debfa64e7b853",
+        "18:30": "375d9a839061b63416ca1c99f253419a866193fcd70a8dff049e405af141dee5",
         "18:31": "f19afb95a16cd98cf21953e89205eacf05a979534ff67907e1b7c7ed071a8d86",
         "19:1": "e6bac3b5f89855de56251751bdfb0f9d5526677b892840fd0a4f77870779c9b4",
         "19:2": "a69c229fca88fde0a28ab7d4415170c86e7291b14a28cb1e45ae727eba7b8b7a",
@@ -18338,14 +18338,14 @@
         "19:20": "7c3f6641801c3b339c8dda58c0a5457263e80daec319930cf8d7c796a478c793",
         "19:21": "1166c03b25a7737c8b3b43e0a42e5b290b5c2b099c60fecb530e9c9e46c440d0",
         "19:22": "c721c9bf604fc37985de233992f1e77548e012e6355845ad652891343793e6ca",
-        "19:23": "be035be89429cc914b6c987fbe9374dcd60df570b7e8f225bf60502a55f3bc5b",
+        "19:23": "1bc8ec047d7f93aaf131093b040e4fbe6afd87158f0fc1b6335405e82a7a0d7a",
         "19:24": "4df55847183458c50dd61d8c29e110afe167acf133ba7e350888e364bfbf1e2f",
         "19:25": "69a601ed6be4e566a47f7cc65b7fd605bb6ac817e95c973b7ebe3af5b1099a91",
         "19:26": "13bdfc44fcc0c91844321cc52ac88f7d98ea32697b179891f8161cbc8294196b",
         "19:27": "129a13cd7358ac3667afe9811f64389d19014d3d18f4691b0f90ed153af8a49c",
-        "19:28": "8b12ff439de9ced79ead785e037d8b1d04733bd4f6e8c668fa79c180600b95d5",
+        "19:28": "547d833b1ca660206c61ca10a78eb2eb82f91bcb97dfcf4c69984b3fe2d1a371",
         "19:29": "4c50f41b634b6ec910f026c328e4c081bc821ab4c6b93c5caf48b1d0a7baaaf3",
-        "19:30": "5e209fe9078e1131d309654adb221bd0c809d50a25ac911cc2ed6fb0260f54b9",
+        "19:30": "1d98214cb1cb909aca7c75d4d40b7e6a9f65672997bb4a91c1229d0320bf651e",
         "20:1": "f5337d7fa64dd11685b02c00e078dd7a7099896683ae84299c9a4adf2f2172af",
         "20:2": "6eaf2ea923fe93cbf348355b673f5fe92f6b25b01da40fd9b026c070d19110cc",
         "20:3": "bc470369e22e3f33c0194994e7c906c175ffd8c695abbaa7c2b5b1c06b1c6476",
@@ -18363,7 +18363,7 @@
         "20:15": "4a33c376ec0ecb5965e3f956542e024f6bcbf31b1047694ad6d1e4a95a99d386",
         "20:16": "6c776b5b66372eb9b53cb0e04cf8859c189232cfc0c9a5bf1259f73adb09c1cb",
         "20:17": "f4a62f7c756ae34f58f9efb8d079e105b067649e166f653c4fe409b4eb359f22",
-        "20:18": "f11e66df3720496e8194d78641538301afb023d7d535b27b303dee6c11d36c08",
+        "20:18": "945e8c5a97678808cf06ddb4f2224d03ae4384a1fbbbc9a8a62d9ff92defe364",
         "20:19": "6ff8499a7a2fba642f8f959cfaa52cfe58f9b936ed7234ccc87ac25f15e90190",
         "20:20": "1d36395f4c4533247013043993cfa56082e6375b5f08ce4649372658c1031f5b",
         "20:21": "9035b798d32f4d09eb0cc32937cc0f41844f86e283bff68528a2b02b9527b269",
@@ -18384,7 +18384,7 @@
         "20:36": "fa9395fcfd8e4fc61708c919b1023dd88cdae9b19c35cf0df41bcc5f5bfd1b76",
         "20:37": "7e94cce80685f67f4994d12d096a30d1b9f38dbf4d843cd824bf1b90f228e454",
         "20:38": "cb642826107f8f2b806f0263b1d0f60bc49006efbc19800ac17f331eca4357bd",
-        "20:39": "a2da7251b16e36f0b5e09287b67e46820c672fcb927aeb1fffda1ec9c212d08b",
+        "20:39": "037c0cda84c7cdce766e2c6f545486c501aeeaff239d4db8a7c9ed59781daf3f",
         "20:40": "b7d950e76ddbaf3384fd50def06738cf760f119fe84c38f7180aab1804dae62f",
         "20:41": "0b7b74da2c3429f9ea8a96f6f8072f954b393ad1e44a34c72d581c46ea6b471e",
         "20:42": "93d4c7e15d522f25a5cb97b4aea58ec4ececa5335d77aa267e7f9d2d7935861d",
@@ -18393,9 +18393,9 @@
         "20:45": "280b3e8d236bfcaac744d8b1b8c58c94c0b6293b86de34f9e589a155d599dee9",
         "20:46": "8520c1fe3065df64cf0f4bc874ff1bef60d4bc9d8606ce006589f0627d122508",
         "20:47": "3b3e2ae98fa1a875f1b2a13ec6fc40c455dd5c66dc456631e77a74ba2a342d7b",
-        "20:48": "5921000340aee882860fd370a39a8a2790cdffa509a9ef70dcd2001ca73cd36f",
+        "20:48": "26323413c9b33bdf04231e00e5d327f204b03e33ccd6f8f49077b7f11fc2854c",
         "21:1": "3cd19c7644be1d3fc8aaa0cc4228fe674a2e492757b9d2846b32db6d60f4d1c0",
-        "21:2": "5474185b7b8a46222a020a1be66c0beda2a441c6c899f0b382c3dc91edcf7ff4",
+        "21:2": "42c57fd7ce62069f52e52bddbfc20ca86e30effd1a742dd659ddfbbca73e99af",
         "21:3": "4683cb90c2322bb1a5a0378c437050279e03095159b88e61006886ae2e26b2fa",
         "21:4": "e5584f2d78bffe2e533bef75213dd676fb4a8e62e0f4b4c624d9831cd91f13c5",
         "21:5": "e2dee3f434e756f46bd8b1522be916d46b05737bf6f05346f24070ee4fa2b911",
@@ -18557,8 +18557,8 @@
         "20": {
           "verses": 48,
           "eligible": 1412,
-          "literal": 1362,
-          "implicit": 50,
+          "literal": 1361,
+          "implicit": 51,
           "unresolved": 0
         },
         "21": {
@@ -18569,10 +18569,611 @@
           "unresolved": 0
         }
       },
-      "added": 9204,
-      "newImplicit": 384,
-      "explanations": 15799,
-      "corrections": [],
+      "added": 9203,
+      "newImplicit": 385,
+      "explanations": 15808,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 16,
+          "original": [
+            [
+              101,
+              109
+            ]
+          ],
+          "retained": [
+            [
+              101,
+              109
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 1:16."
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "original": [
+            [
+              141,
+              153
+            ]
+          ],
+          "retained": [
+            [
+              141,
+              143
+            ],
+            [
+              144,
+              153
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            13
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 1:21."
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "original": [
+            [
+              84,
+              88
+            ]
+          ],
+          "retained": [
+            [
+              84,
+              88
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            10
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 2:15."
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "original": [
+            [
+              20,
+              26
+            ]
+          ],
+          "retained": [
+            [
+              20,
+              26
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 3:12."
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "original": [
+            [
+              73,
+              80
+            ]
+          ],
+          "retained": [
+            [
+              73,
+              80
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 3:26."
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "original": [
+            [
+              56,
+              63
+            ]
+          ],
+          "retained": [
+            [
+              56,
+              60
+            ],
+            [
+              61,
+              63
+            ]
+          ],
+          "from": [
+            12
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 4:10."
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "original": [
+            [
+              123,
+              128
+            ]
+          ],
+          "retained": [
+            [
+              123,
+              128
+            ]
+          ],
+          "from": [
+            7
+          ],
+          "to": [
+            14
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 4:24."
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "original": [
+            [
+              134,
+              136
+            ],
+            [
+              137,
+              143
+            ]
+          ],
+          "retained": [
+            [
+              134,
+              136
+            ],
+            [
+              137,
+              143
+            ]
+          ],
+          "from": [
+            9
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 4:24."
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "original": [
+            [
+              47,
+              53
+            ]
+          ],
+          "retained": [
+            [
+              47,
+              53
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            3
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 5:7."
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "original": [
+            [
+              42,
+              46
+            ]
+          ],
+          "retained": [
+            [
+              42,
+              46
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            3
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 5:7."
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "original": [
+            [
+              97,
+              103
+            ]
+          ],
+          "retained": [
+            [
+              97,
+              103
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            10
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 6:2."
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "original": [
+            [
+              78,
+              84
+            ]
+          ],
+          "retained": [
+            [
+              78,
+              84
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:8."
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "original": [
+            [
+              124,
+              132
+            ]
+          ],
+          "retained": [
+            [
+              124,
+              132
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:8."
+        },
+        {
+          "chapter": 8,
+          "verse": 24,
+          "original": [
+            [
+              96,
+              104
+            ]
+          ],
+          "retained": [
+            [
+              96,
+              104
+            ]
+          ],
+          "from": [
+            12
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:24."
+        },
+        {
+          "chapter": 8,
+          "verse": 24,
+          "original": [
+            [
+              105,
+              107
+            ]
+          ],
+          "retained": [
+            [
+              105,
+              107
+            ]
+          ],
+          "from": [
+            12
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:24."
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "original": [
+            [
+              106,
+              120
+            ]
+          ],
+          "retained": [
+            [
+              106,
+              110
+            ],
+            [
+              111,
+              114
+            ],
+            [
+              115,
+              120
+            ]
+          ],
+          "from": [
+            5
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 10:7."
+        },
+        {
+          "chapter": 13,
+          "verse": 20,
+          "original": [
+            [
+              130,
+              139
+            ]
+          ],
+          "retained": [
+            [
+              130,
+              133
+            ],
+            [
+              134,
+              139
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            10
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 13:20."
+        },
+        {
+          "chapter": 13,
+          "verse": 20,
+          "original": [
+            [
+              117,
+              126
+            ]
+          ],
+          "retained": [
+            [
+              117,
+              120
+            ],
+            [
+              121,
+              126
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 13:20."
+        },
+        {
+          "chapter": 16,
+          "verse": 13,
+          "original": [
+            [
+              127,
+              131
+            ]
+          ],
+          "retained": [
+            [
+              127,
+              131
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            15
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 16:13."
+        },
+        {
+          "chapter": 16,
+          "verse": 31,
+          "original": [
+            [
+              36,
+              49
+            ]
+          ],
+          "retained": [
+            [
+              36,
+              38
+            ],
+            [
+              39,
+              42
+            ],
+            [
+              43,
+              49
+            ]
+          ],
+          "from": [
+            16
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 16:31."
+        },
+        {
+          "chapter": 19,
+          "verse": 23,
+          "original": [
+            [
+              8,
+              11
+            ]
+          ],
+          "retained": [
+            [
+              8,
+              11
+            ]
+          ],
+          "from": [
+            15
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 19:23."
+        },
+        {
+          "chapter": 19,
+          "verse": 23,
+          "original": [
+            [
+              4,
+              7
+            ]
+          ],
+          "retained": [
+            [
+              4,
+              7
+            ]
+          ],
+          "from": [
+            15
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 19:23."
+        },
+        {
+          "chapter": 19,
+          "verse": 30,
+          "original": [
+            [
+              84,
+              91
+            ]
+          ],
+          "retained": [
+            [
+              84,
+              87
+            ],
+            [
+              88,
+              91
+            ]
+          ],
+          "from": [
+            16
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 19:30."
+        },
+        {
+          "chapter": 20,
+          "verse": 39,
+          "original": [
+            [
+              88,
+              95
+            ]
+          ],
+          "retained": [
+            [
+              88,
+              91
+            ],
+            [
+              92,
+              95
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 20:39."
+        }
+      ],
       "unresolved": [],
       "resolvedDisputes": [
         {
@@ -23817,19 +24418,19 @@
         "2:3": "89f8164c0c4c1c5c4521da0d811057314ff51b2d5689edc568f7f16a699eeedf",
         "2:4": "95be3395087a37f0d7a7c0b46416403c6fea7392f2cb8380fae399424c02784c",
         "2:5": "995a5d83d02fcda723c854362555d42a1ac687ea518ec84dc72025735024678f",
-        "2:6": "e46b7c4230c686c870ce688db91e6c3b69e80017b03ca1320048c758eede5034",
+        "2:6": "6cc2c8c4c943b8ccae133b6f965c7cd57b056701a462ee9ec6a47d9526bbd6bf",
         "2:7": "f6453754944a2064ac7277e1ccdfcbb7508f04ffc76d5551f6646e188f061285",
         "2:8": "064eb2801e4290599ffbdf478d05cf3b65aa2c8be9a1e7cf73a1c721871daf0a",
         "2:9": "dca0ee2188f7279e3beee3e360fe3cdcc07925286ce1fde46f6b4027bc99dd89",
         "2:10": "a15e737b6879239dd94bf176a0921bf664c413a1af94ac9cf4f9e444f8bf85f9",
         "2:11": "7f394308c9c18eda4f9d6c6454f8d812ec4341888a4e337e175c1141df64d7e4",
         "2:12": "523ce245c66abc02a5c7757790870555686906b79cb2d8a9366573b83fa57a14",
-        "2:13": "277d2d7f4b3edfa5a52869454eb2c907c29181f691971597bf736ddcd8f179d1",
+        "2:13": "ee92819ba9af99de7a1a846743487f40d09f789a93680c83ef8ab9ec30d8f3e8",
         "2:14": "aad9f96ee6a5aa03d563159bbd7a6c78dc05aba66631370d1d8d7e835cf740cf",
         "2:15": "f93eceb978dbc3ac168f78bf8d950501befeab75fc447cc07f8b659ec5cb671a",
         "2:16": "3932fb804860903265909e24ccf4ae35427bb13b802d24647790c7b6a1e93845",
         "2:17": "28f6d53bf33460c7ab893cff3d226de2cf4837048669b44411acdce52e17d4af",
-        "2:18": "0f6ea47a0907e661a442d8e491ddb036328861c3e9ae753953767967eb3ee786",
+        "2:18": "56964b0bed520918d050293acc5b264e8b501adcb4b68c8bb149b565a6ea99b5",
         "2:19": "43b91a117dcb6bb38c96e135a42cbfc0710270841ae02b84b7c90d98fde8870c",
         "2:20": "d6d6b829e4b1fc094da52975c588a77399ee1712326b4bd555277dd644de7c21",
         "2:21": "4e7a27fe2fcedc767ffe8d7d7fac763b185a7f95a7429c22bc946d09fe0f38c8",
@@ -23875,11 +24476,11 @@
         "3:29": "3dfe0e0a7214d914d8c2f1eec8e651945ffa781075c191a4168da2c52dd2c040",
         "3:30": "b954f63db38fd7193c6dc5539877ec5cd51aafdf8414eb438ed5b0248464ece5",
         "3:31": "819bbbae8e59b39dbfbfff4f8458f11737c58d768748c53c7c1a0ec759b6371c",
-        "3:32": "0dde237b00636e49b30543341ebf2fcda3e71201056a488becab5c1710bb8a38",
+        "3:32": "d8d96256741ca2be2ac754c765f5995c56878423785dbcd7a2722d3dff0fb759",
         "3:33": "af4573a2eda565ca2a73db2b33d3063d942fd041e91199e35934ffceaa1ba0dd",
         "3:34": "c36bff3e87c1ca27c2237b07da7068e87719c0b48099c1fecf93a66ee1cd5705",
         "3:35": "26d6edd7422b918be47f14ee5d0c3052a803410ac0d8d27bee90800f8b4585c0",
-        "3:36": "168bb6f1dac7e807b0cb36410b73f62bb54b6556cf8e1c036cfe1609526cbda0",
+        "3:36": "799f57d63ee6a0f6e98ff06c420edfedb288bb148862d640360bb8813b763246",
         "3:37": "d2e649ef5a5a724ae23523c0ae2258f69c7514779b9c5ac7012e684772972633",
         "3:38": "a075608bed5a813b9dfb322b62d84f8645a41eea31be048658e32bb54021eadd",
         "3:39": "7fc8b6efd6e722e3fdde06a097baa9b97902d122967b1cd2b5d7853552fd66e3",
@@ -23892,17 +24493,17 @@
         "4:7": "b28155fe02d78648a07d226cfe06688a4ece1b5c8b0b79adabe5b188c50c6935",
         "4:8": "cd11a936fc4124b58de48f7abcd7bc28c9d5dbe1c68878405e7f60a02414063f",
         "4:9": "c57704b619622ffad7f77559a87e3572bf2f04403f8d45ae9c6bf58fb1e459be",
-        "4:10": "3859aee1cb299cc10c869ea0db745324077c6bd39e710503a41442a58bbf949b",
+        "4:10": "a7ca933b7a9a56e36eccd0ccd55cd681d95c81e6b58acbdafd66e13c8b655cc3",
         "4:11": "57dfdfdc53cbb0a88802a54b0ffd2130955f83156a22bc410e62e2ee95c5da7f",
         "4:12": "304a19c08a8cb6e18deaad4929dcb9bf3ea625bc2e85a07126bc25466b631a2f",
         "5:1": "325f894d6195e7b6b2078f342b8b7a02c05c2e58d21004f8451a90f30a572e65",
         "5:2": "bc2cc9cf2f5f3c15ccf8526200a7ab992ada3415a556e84c7a3a5c4918fe6d2c",
-        "5:3": "6c3e7b021db91ca144c176fa61dd38fcd7a8df59300a7629a1806928c358e7f3",
+        "5:3": "a1ec443e5ce8b761fe95b87979803df103201adeb1f18d96c7b016c8c7f743d1",
         "5:4": "f075a8e4490787b8cf5984a773266e93186de5a0aeacd870e28b00b2fe06b778",
         "5:5": "601fdc1b649d1b8e4e5a2d780a1a220a8ca4efdc54629fd04ec20cc6e41a0578",
         "5:6": "cb46dab9628d20e138ca9cdd3c0ac1ec35b88fafe2c32526e87a9751f854b25e",
         "5:7": "38ad90d538035fae933c9c47778ec690fa03be299b7badebba8b387c45615361",
-        "5:8": "c41c5e446f91d916fba3a0aef31f94082153645ed5edefc630de3f1c6a47b5ab",
+        "5:8": "ade0c5c6d79ecc9ef6e8b4e5b4396bfbc1b9a1be25dc66f41ca4e6f08768a9fc",
         "5:9": "e066eb1bfe03182685f9d5d6c8c94c72f405f486209588b2adcf1398553db2c5",
         "5:10": "a5608ddf8bc34f39ab49734dc15035738676ce5f68ba536e861f7b4eaaebe073",
         "5:11": "71fcd94f4f6d10733d70a9c45a32d4893fbd68cd625bcad996dcf3d2d2b6762c",
@@ -23913,7 +24514,7 @@
         "5:16": "2021deab42f9008d2ca69c5b1e9aec724121ee0669f8cf9914e44fd772069b45",
         "5:17": "1a34a911aedf4494f7fda1d19a8be2bcc13caefa4079d3a5c77514f8ba0a82de",
         "5:18": "f77a62dc14781f5513c8dd464a071556b9bc941fdd7c1c289e2fa4abf3fcc1eb",
-        "5:19": "dd27ef6c01bef5e94516c93f827039a4592e63b5927274e4e95e67f7ba48a5b1",
+        "5:19": "14eebba7af3671cd9efc5f733fb2de4d163f2381a31a37169c2198c8020deb77",
         "5:20": "ccf311068c350b85ea1408ee6304f84ce646098174a93a3f5776331e3683cf9e",
         "5:21": "e43448bbc038d8b95798705340592f929cd8942053f4666817c41456687d46e9",
         "5:22": "c7137d86977626fd00fe49b4e9da735d46d6134c493e9347bea6a006c955324c",
@@ -23921,12 +24522,12 @@
         "5:24": "2a216912253eb62814a1385bbe0cd42ffef8a4145df5f9165a79db19812cb8b2",
         "5:25": "6b71322965185fab4dc79c2788646f6fc9ef5e5ed86a620e2571c6692b159a1c",
         "6:1": "9bdc58640e1bb43907fc311d6057732a97e8cef418e4cc7a187f00e50b8119d4",
-        "6:2": "c999cd7e203f69d584129cd2d959631561824afc09252b06e9097665fc254eab",
+        "6:2": "932d9efa28695fcd551537d59882e7618e153be2b8982ded3d2637181dcf6eaf",
         "6:3": "d002843e9010ff8bccc138ad5986abf763c675bbc3190be8b43c6f7dd2e9ef3b",
         "6:4": "071f948feae9a5d8d46ee265aa5eafe2dd4d7d98dd2af8fa5c3acd4781638272",
-        "6:5": "3cd673f05b9388135d86c120004b0423da83cebe7dbff5565b281ffd0560b8df",
+        "6:5": "479c41f493edb9c44586510d12cf102c900431a8482b7a8b55485ad84c584a7d",
         "6:6": "4dffbf6ae7a75a1e0bf64929ccaf03eab0c48513b4a89a1a8f361ad6ff68b650",
-        "6:7": "77bfacfdcf7e75483f0f0a5782b27f514fdaf008233f1c17f6df10641c60d8dc",
+        "6:7": "fc2a84ee1f637b6a1270319aea9b1d163e1a4616ce9f276281515bc5e67887c2",
         "6:8": "713e76d59b1dd6f552228e988693dbfebdd43fdd9e7607f76dd59bd8375cdfed",
         "6:9": "d1884c4a696678b121f89594431ab8ceff0e9969e904c21fec43808616d1355d",
         "6:10": "2edb161985564cf4f180774f12c8b996e534cb753c181bebba77ab1a80d276ca",
@@ -23951,22 +24552,22 @@
         "7:6": "4d09fab2863ee468094926a54eb7d75fa7f3297337fbc17a4a1d9aa3b3c60e30",
         "7:7": "eacaa004df412c8be7774a26771cc9d47a48d7365480ae8b9cbe1b7970a02193",
         "7:8": "261d8080f11eb47dba3f9615c0092fc926b60fd5949837a33d3f28d6fa047506",
-        "7:9": "dc4f51f33ee6f43af5c2c49f2b12e7e4df9a911a4ed361a5b66260ffd6e6caed",
-        "7:10": "8b8895fc8ab4391d4292a324a2f07de211dbacd6e8200f9830a0f50a2286f724",
+        "7:9": "cc025eb82bcfc0f3be4918ae28ec2c9b09bd96f2405e43e94cbd8806b6898385",
+        "7:10": "c978e3b2369d100b937a69a2eaf1c395a24d044432d3f6e2bb8acd21b57db999",
         "7:11": "2e09a14fffadd87bb2420a0e920b080f86a79ca3f697023ed646888c3c7fe92c",
         "7:12": "ed89f9ccd002e1b5893b5530fb4fea46c35b421136c3a3da7bba0a6155350b05",
         "7:13": "a48e42d7e69f435cda7589f880dab1ea40ea271cfcd42944dfd1a8c100a21d71",
         "7:14": "dd93ec6fa93c3848e25f223b479488c08aed41122030041856a6d3cddda6e235",
         "7:15": "02b855651dfadcdccc778a0c90bcd8d3a7a331cc8061eb3cae7de91be114e042",
         "7:16": "8b19d7f2aaee0651657089b9984ceca13c2419b524d00bd66700d337f6492a9d",
-        "7:17": "218c96700a426ee98266b05b2473e0bb795d7f268084d0566c48da0dd7cdf074",
+        "7:17": "e15ebd32bcfe2f8aa9858605cca12755916cee532b012408eddcae84336d4067",
         "7:18": "4342c03af591c9dbdb2689bcb916f3fd9c07afb04a6ca5bd360d64ac13aa91aa",
         "7:19": "aa57495867457b249ec50c1aa59dd327e643cb4a0a7423843df0c47e578745d1",
         "7:20": "6ebafcb87cfbf025af625971ae3443639f4eb9e96d4b4410ba720f22db800fe1",
         "7:21": "77e3c00aff6852bd3dbeb58a5e83db213e07ccfebd652a0f7ed365af48c97c66",
         "7:22": "d85c633999020da92041eb29f69207bddaa2ada4d5f34371ffc4d0b292c206a3",
-        "7:23": "9815dfcb98bebc5caceefbe569cd48cf52b81c93833b00127cc8cde2175c3e72",
-        "7:24": "3eba83ac3a1b697c18e91f15e0608203f9d388af056f8e3ae52e567ccad63b38",
+        "7:23": "df9b388b4c241da59daeefecf7c9e1142e17d552383aafa901890b52b36927a3",
+        "7:24": "c7290376dcde535acb19fa46197ac1150b1cd128c932aff14a8a3548186d9091",
         "7:25": "b507f97ffa00da0edb1759da6d4aaa4a816b9c49b247ef50b23a400d2763893d",
         "7:26": "c80034deb756205e44adfc1ef6df6e60ba0e82da84091555e76803ee5ba3aa18",
         "7:27": "20fba706ccc342bf6ce1a497129df8e0bb6d58b726b30681d78726e22f2e5122",
@@ -24016,7 +24617,7 @@
         "10:11": "7942e8a973e00a40f5d0e1f9df86b2cfb0ce86978c43b3b833f2984fa304cbfa",
         "10:12": "494819488ded97b0a0bba863b3268067d1592b365e13b249311d50450f41162c",
         "10:13": "eb5fc063bee13bbb05d62eef73555b078e6e393987f984ef4bcd71ac29105097",
-        "10:14": "7fb8907abf2cc7b3e58577d6a85a363151b385cbe3e36a6ad54ef89e00459fc7",
+        "10:14": "5f4547bbc8d467c87aecf332800f947739fd6cd917b99777051106f9e13f677e",
         "10:15": "55c27edf0c18df5c1838066eeb3717e3754ec763cbe37e170c2a67f7ea35b64e",
         "10:16": "6e27cc49104c11f37204b333a57fa4f14fe6a8678027c353226af76cd890c2ca",
         "10:17": "5d085190230f59daa911a996a149268ed35236a0c4d0f858f7beb44b2f8fc86f",
@@ -24059,12 +24660,12 @@
         "12:8": "57bc3cb74ac67868e95242353d2146452eee9721bb38b9c9872e993bab971d59",
         "12:9": "2a8f8a7985c1e725c22ee9ff612e3cc55468cf11dd41d3df6ab91af492b62cbb",
         "12:10": "3f260b61f9dc5525693f66ac6a39a75f47412886a2319159ad8564db0c6f6d81",
-        "12:11": "24a1f2843e56cc851f23bcd77a3020037c122e43a995807b02bdac82e9ed43aa",
+        "12:11": "9a398291e892673456a21214ab75e42a50ad8500dff3f4960eb373b9d5fb2d0c",
         "12:12": "422510fad7fd33a56f01d8f0ba0fc60062da2c4f0cc07dc1dd5a61f68efc0779",
         "12:13": "70a3059dee01d5aec550e4cdd00dbc46c376f56b1e8a80668d870c0b39de886c",
         "12:14": "aec6f1548154244f966c5781da46272852d05a2475aa1081a7fffd3cf8bdb591",
         "12:15": "c27ab654d6e27b61612ead083b4359f59dd63f2d3c8a006956f10a4695c2c80f",
-        "12:16": "d4d9ac7735a5cfbd948e016b33aaa92dd0054a70f8e50584ddc41becf57515fa",
+        "12:16": "e6829ba364045c6d1cddb1326511bbc32a0d055ce1132fce55589fc63efcc12f",
         "12:17": "28d04e5d2128dd5c74f47152e4b0ebfa1f458dde6949d818bd50cc2bfbafbf9c",
         "12:18": "0ed875764c06cc3cebfb73a5dbbab793bbefa93159f18091b1da048c90270dc6",
         "12:19": "219a61f8f71a410eb243de45ed5bdb8bdd22b574616cbe300a386619023377cb",
@@ -24102,12 +24703,12 @@
         "13:20": "d96a0da1b40aa93e0ac97e944a241c75fe343d1ff59fb6754ae780eca35bb0cf",
         "13:21": "bddd3200abd99dc3bc7bb76a11aa25be295207c06d6dcb8a383b31f8809d774f",
         "13:22": "90f6751ff30c036b93fa5f37af1df5c9b7399d54cd61200d908c6a626b8ad139",
-        "13:23": "8f23ef11fd0c81c6678eeb4893353cb6bc346dc46c76e877ed5ed2ca47741f18",
+        "13:23": "6d55270e9d8a922fee2fac995c297d4e4c650e6f7d79a1a1e56ea54e8e92d3ee",
         "13:24": "454018cbfd72d25f909d03246480de5a52406da297bd4ca93bbe92e19e7f04ac",
         "13:25": "feced6d07cc823ed9abf89174658977b4208d7f0c6bbc706516c6cee2a9d7c40",
         "13:26": "009f6bcb2d4df8c7ba39172ac553095ac162069d21c739129d343a1b0127674d",
         "13:27": "ffbfd83acc454b4c52cfc7946aadc0fddb9328ab52926c5cabd5d955e27f94ea",
-        "13:28": "a16e3d447cf6750dfb6a03ab3079a990af6577f958427068f2598f7818ae9405",
+        "13:28": "96357f93397037173cee32c38b06f51864e672d628766e606266c85eb116d594",
         "13:29": "96d1d36f09fa028a40d7192fea80a7968cb88f3101ef077ccb93a5563efc100e",
         "13:30": "790b8db7255a9d4ca00736a3f54d93b5d560b7e66019974ee09e45965501a085",
         "13:31": "eb44093d07e360080f11243dc97e60646e29061e5b3b13ad16a7039a382268bf",
@@ -24115,7 +24716,7 @@
         "13:33": "3827765b4ca5ee4776d8c200711a0d161f83c1601693c65aa5693922b6fc3b01",
         "13:34": "8adcfe1b7f771b58be307ce3c5b67e8dc5785ffa2efd23d4f417a0f4f4e23d5d",
         "13:35": "1db847c0e1dcc2ae4c3b7a0befda6d8534ad25f2cb8c0f9d7fa68c9167be1786",
-        "13:36": "e17f12d062c2c09d843a464667e2938a28f1e8ba105ac4db18fea8a063ec7ee4",
+        "13:36": "ca2991b970e2f650b1774a734d38c12dc6662912dc428d988e8da2a70e54a412",
         "13:37": "3a329ac92a4dbf34360a0d6fa66238c3b69bbeb59f645fd481d9258454b89b22",
         "13:38": "c3d77637432fdd08090c7ad1863ba584f45139924b7714f17e555b9d62b21217",
         "13:39": "ce4cf1624224dceefa9e3005964606281262e7aa7d914b0325351e548916c029",
@@ -24130,12 +24731,12 @@
         "14:9": "4199ab4ca6d4ad155c4a39dc2c3cbeb3e25faf877031b1ebe80e74f52a333469",
         "14:10": "85f62137f59e377194525e57db258b8b2546f753a667ad7eef0c510a981f14fe",
         "14:11": "d59567f8c06020c3bb8b6c7ab0d11df7a103999551739eaf4cdf1052d29b5728",
-        "14:12": "1edece678af6cfd4b4e2b7f6706b53c8cf351062a9761490a630b8908dd31a42",
-        "14:13": "3df6c6cff25dcd33c2914bdf88009eb672e17d1044a2ed329536c386d5208888",
+        "14:12": "37e766f0ff8e140eb6b9c3d9595587fb14dfe47dda4b384f013cf880e819f42a",
+        "14:13": "695ef6f8a79903277bf509f48962d213c9f73fedcb8a1b1235c63700ba6a5423",
         "14:14": "2574ae631910c2cdf345d6dbc3d13ec9faca77b6e70e5f2b92093444f9796f7d",
         "14:15": "f30585a76c04062e6fd8f722ab501cd8e93d4ead22b1bd5c64e8fa9b12f3c471",
         "14:16": "2396591e1c62aa0884a20472ca09531490433f79113bbb2e57b2841127ba61db",
-        "14:17": "82defd9fd4a154645a51078833135a6cf4fd7e04e01a886e1283213d4d7f52f7",
+        "14:17": "f2bfe7b35fb0205026eb260a76d4ed4df507a7fae85677f9be632b87ad1b4469",
         "14:18": "bd731989ff247ec89350c6616c0fd47af2e52c61839005b6f54fc79b98d0b974",
         "14:19": "b5832925a6674454e8c48ef9a87238234b3a364a122769594b99a0318a8ff5cf",
         "14:20": "4139ace3182fe20286b71f0c6db68a990ce1ba28bc33a4d015622e17ddf632e9",
@@ -24144,7 +24745,7 @@
         "14:23": "26c4fcd68b9d7b6791d2a2dd7b4ef3b70b441894889d292bfdc4fa6540d07f3b",
         "14:24": "612913e4bd247b36108c52355193839cbb96cf98a28d4f83b390bb52f8ee673a",
         "14:25": "4eff047dfa3bacea7d7360fb6e45445d58489dc66c4a2d45dd03b3b40b2f90fc",
-        "14:26": "e034a80c555997ba0dfa8276347bb43bb09655f6ffb37da19b15163135d3e6c7",
+        "14:26": "3b7af75648e58aa180b6f5c2cb40f0eed257ea2f4f7f52e6c6a99cc1f82e18ed",
         "14:27": "065569e0ec16ccec43fdd7cce727cc9e30574aa852009a421dc6096df6a9a52e",
         "14:28": "cd4ec0a775073dbde43a269d4d5afc3fa0fbae145358c589326141892e3e19ab",
         "14:29": "c76897ab1ff6315947844f05ce2d44f6d606bf1f9aa9955a8be4b7d1d4e74d77",
@@ -24153,7 +24754,7 @@
         "14:32": "49da3700a65d968d7f7465cb185122a8259ce2fa512219ca69dc37ea6bae4c11",
         "14:33": "6716ee492c15e5066bd05a03c9d543d39d7066af0dd95c136236a4c984bf3b36",
         "15:1": "46c42fd81f51d64f6e010ee4be71202364b27ed7d3b953762563d289edfa7ed8",
-        "15:2": "48611f7f3a3a0be9029dbf7ffaafbdd67902d4e544f280173e608b36e56f3371",
+        "15:2": "de17300e19505574dcfd28791f19fd6d5f4d9cce45930c07496948d70eeaf535",
         "15:3": "0161a503685c70776e89f4eced6f79ca4334cc7e2e0ec4537e8a843f7ffcb253",
         "15:4": "34425850293d68ddfe539ff857d3f78bcd05ea80b431250f4aa1263c23dbe4cd",
         "15:5": "db4492dad019961d04db7cb79d473d3c3c7726484cc2f57a5a17f21940faeac8",
@@ -24162,11 +24763,11 @@
         "15:8": "82b47a23b927355d53985a838e2ea0e10b2d438323f7132c015e5803befadd9a",
         "15:9": "e8f2f6bf8dd137e76a827ce9af5c98fb22756da1c869d8ee8fb8e0a1ba31a0a2",
         "15:10": "d7817c821a6b0febe9a53c0cb8051cbdb5599d258e1f94689e530e72a380388f",
-        "15:11": "d4f02d2ea081b4bd2ae8e2a1b9598eedee3d7f83f4914104cbb1f137b64dd692",
+        "15:11": "d3f075d5af65993da82ce2f0f1ae523a39a20677209d7ebdec6415649f5a0065",
         "15:12": "0d4607a17b96e5243f8ce7f737fcc04a0dbffa4ada0c0394f00b6242b2ee8276",
         "15:13": "29662334cf392eb06848948d2e7e2748fc77b5961c4c3aced28bf5a671b1e965",
         "15:14": "3b4ed8a3896319a2667892a735ed8585bf84f57a9436d787e92a5a4997554ef0",
-        "15:15": "42ab02ecb9237e62570f06f77b91c2d288152450537c99432e7e27a257ca2408",
+        "15:15": "0d1c85f6c196c6e718b7776c4939b7f094805c315516264e4a5726cb2c7d3503",
         "15:16": "adf7df1fc9c7d4163dc171169e05306d9b11294296f70a0772e4d80063c7deda",
         "15:17": "e9479748f73712a7eeb2b9109e7861769dd6e9718023069da744687482df2bdf",
         "15:18": "bbbb6c92af18958f1ee3619869e91786b7ea0d64e072f1eb707b5fcfeea24477",
@@ -24186,11 +24787,11 @@
         "15:32": "d7faf9d94e0593528395a34cabcf76c6469aa64cc291078682abd0b5e08d48a8",
         "15:33": "d2973f7da658e595d5ed0c0091714be2d9eddfa52be666ef98d11840d55d0ec9",
         "15:34": "5e9a6fdadc9d0cbe45c532f67fd3b56c1ec1f9d50a46c1bc1b67fa8dec97e483",
-        "15:35": "7b496370641d0b6ef9082d7a0770f348a7145bee694fc706203977d926c01d20",
+        "15:35": "5f9f5cfdf6ae2f011e75d2bfd86d80805b99efe81beeeaa6101d62a4abbdb9cf",
         "15:36": "eb6ad20959d2bccbfef246784b4a6bc843739d0582f20140c7357d4efe706d4e",
         "15:37": "b8199bef772d5c822a6e19b74bffcd9d17141ec5b1da3726f99f1851f9121d48",
         "16:1": "66f5e434da3327c657bd0a896f5b1926fdf876fe9f71a5b96259f569aedf0f2a",
-        "16:2": "d506881f0e8cfbebe7282d14d960a884450707601a0e193766d515bcdebc5b58",
+        "16:2": "0180d6586e89ae82bb0b9b9a11a70a595eb58051e8d88fd4cda6bd53bb18057c",
         "16:3": "fa103d0cbff8ffb16739bb6cc84fa54907f5350e2bc3c13dee1918e039147d16",
         "16:4": "b4a2078e57f4628384a3f01172c2f5d8ef3578497cd572a4c2574543cff7912a",
         "16:5": "4f9ba543488850934cacc947771986a011364e66e9bc54dab1347934cc99cfbd",
@@ -24210,7 +24811,7 @@
         "16:19": "c2155c488da85fca67faa914782a24ba0722955dcdea6bdb877bbb58e8b65dfd",
         "16:20": "83a401b69ccb1ebc44e6d73b5f2803b9669286c80ff0daf454255affe5030025",
         "16:21": "ffd64c975c42a7bc246e10c225348b637d4c2c1c8a6f02ee0301a89b8a300c6e",
-        "16:22": "27bf69a5cc68eb9184a04460d61808bc5b69ea848cc2ee030f925ddf54819185",
+        "16:22": "130517746d2bb2963df13e29dd7fbe48bb0ea10a80aa028eccccef10eb3ef541",
         "16:23": "98aba59136b1a0165df4b06696200d2645c0b1e3ac34b5ffc4912fcf7d237bb7",
         "17:1": "4b62325eb8c2552ab7615b6fe84a6d373773a82b4cdde6a55978fea482a95376",
         "17:2": "f9fd0dab41877fd514d5f6e76782f008aee4223cc458d8a7c56d92df529683ce",
@@ -24221,7 +24822,7 @@
         "17:7": "a1c87030d6fc235f075a27aef5c183494a881463ccc2022888d7ebf1ac234d2e",
         "17:8": "c4e0bb4c771e26428751a5b7910186724c4f7c53f689b9f81db3185ba6a6987d",
         "17:9": "d1250b543341a67fd73afd5c1e915079a675eedc48d1de8db6146958f181e1ea",
-        "17:10": "ee217b1a3f34299449da155a8a32fb7fbcdb7733ab648fa0850bdef680e3fa3b",
+        "17:10": "62ccfb2c8af14215e4aab72840a62fdcfd3c396a0820e9308b3efe9dda339046",
         "17:11": "9a67fea6bc697bd8cf144e6fd0578530d29320c0d71d787bc91946c3a06205b9",
         "17:12": "e25a16c792822d11643f8462a5c290df79587109d67387906ab53c08bf07df12",
         "17:13": "5060db232b4f7419caf4203cd17c0303782c5650b398b406190aae68bd5ecc4e",
@@ -24232,7 +24833,7 @@
         "17:18": "37652778072fab55639c8568e3a1b7bc53137182081b39cf6905047688268b99",
         "17:19": "71bf46b773447328d81525c46bb0d7f8e1afe6dd6d1496f03b0451003d13a175",
         "17:20": "5be6b74c142e4e0bdc6235b4ec6ed34f62e453c20b58192bb44675a8fdedc6eb",
-        "17:21": "c8dca03938f2c66f3e512790887b0f245d7fcd5d564a4f88132ffbc42946e3af",
+        "17:21": "eda55ef3a7ecb597cb86d048df98ac580f9d5bbd4cbb06a7ed5541eb1e85fb98",
         "17:22": "6caf5e114068f5a0b8dc8ff718ffe25fd23a7c4a66e0fc8e237142d34c354444",
         "17:23": "a475e8e848fe1fca720169d980423743f599571bcffb2eb85363b51c1d9c0311",
         "17:24": "ab5295750fd0df9fe2be3dd1384ae7d16d8b5557f4f35e20cdfa6aff6d8acb67",
@@ -24247,13 +24848,13 @@
         "18:4": "e4f8219408e592d32334f75340241926ef7059f2556a031222265483c0d22a3a",
         "18:5": "551fece21ab90b34ad3084fc83976ea057cf190e659ea767512ba59d238cccc8",
         "18:6": "9b09d3c0e2072d65e4d65e2f49aa13dbd5201ef60635480e53f9cc16e90360e5",
-        "18:7": "46828f361efe2bbe7df2446452d5c85e85f2c93f99ce6812ffca6f80d197b122",
+        "18:7": "5eb84b58940579db26a9d6a4497d57d53533a6cb7bb73d4b0f61ad729d280adb",
         "18:8": "c3b2bae16c7c880e17ad28efd318ee16c689adda03df55e03433b9610de7d0b2",
-        "18:9": "ff2ab38a3a9bb2fe645a4d3e5174400500bee5b9d9482b752cc8b9d19ae38ccb",
+        "18:9": "60e038c15d253f6e6d48d79388d0261498511b2d66eab966d3232357ac601bdb",
         "18:10": "d8d0c0ef7b80f4068b809756b7fb8174b6bf8a047d94d78c5f631ec368eddfd2",
         "18:11": "61adbdb6528a9cc072da79792991d393ad48c10226a5b5aec022e8ca0f734375",
-        "18:12": "d00ddc1921b6a8fb02dc7e7e4e196e6c695b190c9a22954d84b179637e2ae066",
-        "18:13": "a4af70a68c6f96a350f292077efc2695115643d52063e74ea13dc56fc8882c3d",
+        "18:12": "1d5794a2f8369c23b8729fd62e7fd112ae97d4a443ca89c447492761a45f029f",
+        "18:13": "a09ae57c8c791d0234b37939087f61a66e5100925bbc5aae85421e330bd42914",
         "18:14": "6bf17ee9d2cccc53fd68bc8e418389ffe2fd635369efab8d4e0fe4ad47f2d2c7",
         "18:15": "c85d068df2d84caefd7b955cd9f4ac2fef9076b4db9790e4a3b2a4dfc7d5eb05",
         "18:16": "46e96eb62676d6d9a053098832663c6bc8422b0bf96b4175da1959296216a2fb",
@@ -24262,20 +24863,20 @@
         "18:19": "bc7e6aeac9cdf3fa70fbfde18c734c2b3f1c7854da7e8f16eb42e42c9b514b5e",
         "18:20": "f809777f2cb473a0fbc74a4a2de5171009b1779474ea6545591244621eb82525",
         "18:21": "db8093553d176a63fb000fae91f0cbb5ce1a09a30a33da88da8b52bd853e8b18",
-        "18:22": "f3526310deb4df1ab5e4886c9e526f36d62348f6099d54633302ea5e61f1671f",
+        "18:22": "e40c530dc7f83027431eed1f3f1418256d0ea5217038a1b850ae77b440094ceb",
         "18:23": "e105ad1f8bc68946c907c39ac42f68bf02d7c97092a83c308fad5f8ce96011f7",
         "18:24": "e13fbf06408770fe21678d9d57142b7cc3449d96f074529ce18a72ed5937e6e5",
         "18:25": "0130806d2289cc498bbab81318679738f51c74ed47e1a40cb72bd167c839a337",
-        "18:26": "d5d3d59bd6dcce7361c0ce1083704cf234ed5a3e42112e90923f9684cfe6673c",
+        "18:26": "3abad3fa7e521f6c9d8a80b7312541271cc138f1788882395f7d257028f279af",
         "18:27": "efbed838e7301376c1c441058f40a14d245a9c44fa207979b0b9f68ab6133135",
         "18:28": "0bea98201046a798d7e9fac2987a886e462980a8ed9d2db1ca03ad672bf5c69d",
         "18:29": "d77aa701b676792656a083a9cccac3db9c8133c57fe6a944c3f5cfde0370cfe6",
         "18:30": "8885009e9222ed69fe2e3cb1bc083b3c41b83f369a6740f0a5c9323878d67e5f",
         "18:31": "874963dcc20f10ba4e07a9dca9d8b30b050bdd97d557e33a015de9eaaefe9be9",
         "18:32": "cf62a997ef4dd2fba33ba5542a950be90c8226fa2f24a167210724f2e44159f2",
-        "18:33": "c0aa97e58da2d413b068f84e75d05c05eb2500d6f15ada19493d7c4ad5f50fb5",
+        "18:33": "f26cd6f4cf079845c01a10ed41fa271b6e99eb7db7b97e0ce4b0b3df9af475d6",
         "19:1": "7ec724b149db57739f78b41d0279a7f0f8d8eca5ff49737364e36d9e3042c762",
-        "19:2": "e37910e27910a70a6e9b07085e159d507241461089b2d61d9ea9f7099423f50f",
+        "19:2": "0ba32afeb9c8a49d282c74a4badd421eeb4c5cead4066ec04b406504e2bfcf48",
         "19:3": "72f427978caa43f080edbcc1abdbbf5e5c2eec5594e60b645373e7fc728c7875",
         "19:4": "ab48a11150b617eee508342a07fc726d5cbbd9269b823a88c7376bbdfaf43d2c",
         "19:5": "9a7159c55254b3d778c9f2c08f5b3ccdeaaf53be24f52ecfa820c17078d67e7b",
@@ -24288,7 +24889,7 @@
         "19:12": "4fc692d732b7fb435c0d745f2b032a09a76836b29d19e5d829870238afd0b89a",
         "19:13": "506874bed5d52543fd11ce07762a6e3da4056eedcf2d0026e915b360319c7dba",
         "19:14": "918b500dc26e415a37cfc6099c8137b638c88f448e3d870c720c1449e7580a07",
-        "19:15": "4d7c5fe34143283d52b873a67ef8f0719e828a404082ec67f8f4e17935e1cc4c",
+        "19:15": "5c99650d82a23f19118a9774e99396dd0b4e1743eda8b7091902fc58b4e80f05",
         "19:16": "cd128636496f00c33e21f05a69638c4e9a44361a6b604343e5d9007d108fc7f8",
         "19:17": "18ed1892730604b48bdeb27a4dc0be890fdb052d1bb0985c989775426e7ae22d",
         "19:18": "6377fd75915222a4811816c98a7706708f6ffeb0e55ee5b829f39085fa73315d",
@@ -24304,7 +24905,7 @@
         "19:28": "6f8b486247b0f369b6ea910989560ed3e9d6cb4db67b0c26c0c8a9b766c28db7",
         "19:29": "4ccbbccba3d21710ea2969fa3ff4af6a53e0ff0d3dadf8bd038edcd313d263dd",
         "19:30": "0f904bca8395360d753acdd5d025b636a32399c35617f767a66fbf6c20f17a9e",
-        "19:31": "38a4d181ad3d832f12e2a93ce15fe97def910725bdc594aa201759f6af37efe3",
+        "19:31": "9a4a59fdafdbdfd63752af23907063ec65bc72dd872bc5b2b46d84d8ca8be353",
         "19:32": "017d26a3f01573a392f0aaa45809d81438795fb12ee386ce32fb2a8fc45640d1",
         "19:33": "9819d73bb7d896627a708fac22fa34566fbdd89e332a92914b8e828da87e5a3e",
         "19:34": "5dd8c0549810221e6ce3bbd5aeeb5bfed2e5dac0dba3a22b8ed547124878ec3b",
@@ -24315,8 +24916,8 @@
         "19:39": "b16d1db81d75431b922277cb67718aa0202ad6b249bfd3429206ef7f19317408",
         "19:40": "201f529b40be19edc07ba8ab060cc6eb283cf37a4cab31190f22093fa592f392",
         "19:41": "4538b1453878ba9f1e44565f27897fc5d46968d5db0778d0b57c0b99d01fd2ac",
-        "19:42": "6ae51a988129145001f181e507054ccff9b8f5901ca6612b4594edbb0478666f",
-        "19:43": "c9fc22225459b1b6c836d8e4c27b7efeae8d2c9e8af631af7ec34c4597c3fe77",
+        "19:42": "29e38f12634a0d44b1b402cb54084ea41d1e2e853662c65bcdf14d060a269fa9",
+        "19:43": "cfcec4a1c18b8cddcaa10dcfcb0d82ab5711fd243ee23b572c1a2f71fb34c61f",
         "20:1": "35e47e0656a4b96076bf2d41b65a25b35daf61c4625cc07ad7204576335604a5",
         "20:2": "9bf507caeb0fd83a064b220aa78e9926c4e7de9fff06437ca43b810f27e408a6",
         "20:3": "2642fcd8fe6a420959c09a86607e4964dc814dfd7d24e0bb657e4e0711566c88",
@@ -24324,7 +24925,7 @@
         "20:5": "017cd9e13da01cdbc0aef35afcd9f85e001a06a3785c4f5aaf79b1bbe8b6825a",
         "20:6": "34747b0a706fd00d9289156241f79599a848e4b8e3e8b9099615232c7e348aae",
         "20:7": "2469c69b202730c855d6667380551222e23cc06ab3e90321de90f00c865d851d",
-        "20:8": "6dad1e134af2f61c5f124f4e5b8c4189efb7e52912504bbdbc5293afa090512e",
+        "20:8": "2afa0e4f7b4f6b764671210e1aacd2a8ae2d5a1ee9beb3738edc547697fde927",
         "20:9": "edb2cf1722f79b160f8ab0556316df929c523840f7a0fbbd01770af8ed54e3c2",
         "20:10": "d2127cf8a21228d7a44b0d7337e6ad1c74d2fe34ba2bf111efdc62546b34a92b",
         "20:11": "a0d1d61e9ce95ef74edd92858f7c9dc9db8720f4351a430a642d7c5ba00e0a10",
@@ -24335,7 +24936,7 @@
         "20:16": "41d94dbffc0376780d02e6ecfaab36d4930851613936c10c1b28990370b173e7",
         "20:17": "2fd8fdbdfdddc74a2697e717effdcf03f47494412b6b9d55ff0e2bb38f314735",
         "20:18": "011949837040c5eb16c184f7d53471e47c637d9f9e610a40c9a8bf122e946c6b",
-        "20:19": "15f990291ef0dc675538aa3874c764bba90165b2892156d4985c23eeda1c5bec",
+        "20:19": "38c3ef886db17cadf890b1a874c2b2f4ea07128398e8bd3aa7fbd6bd1a304512",
         "20:20": "d6c2be9f2050208a7c7f9c5418a6270a161186813a54f686fa84974e6d914161",
         "20:21": "2ef79c119583c2a08bfe52c80f4a29feceb764bf11568feef786a00de80fa05e",
         "20:22": "1422a50ec1bbd17afe0ec5667627ab885f0cecf327f83c4637b5a1f0083faea5",
@@ -24354,7 +24955,7 @@
         "21:9": "0a2bbc59cf3098d075d054242ba36758dd01134f1c47c765b74f6bba535c1b78",
         "21:10": "4d89245bd86e4dc7a4433bc441d2c657caaac70f854ba35e51dbd391efdbe5d1",
         "21:11": "fb2b0056597a193abaf95989a7e1815295952e55e5fc37d4c194b35865840175",
-        "21:12": "daed9e52782e8a2f7a0b0248c5cd2e9d871b692893d4af92a61a20f7d6e5811c",
+        "21:12": "41c5dd0ed56e750cb3e2606b2ed44224e5c95bd900765742f740ca3aa53f6bf2",
         "21:13": "4557009c07026b2aaf2a9514f634dc5228ecaf7870176f8e49ddacf0aea6e9f7",
         "21:14": "3bd461ad340f08487fff60bd2a70ef7a95b285b239cf78015c89079f7ab99d31",
         "21:15": "de3d1e57aef3bd87f5df61cad66303595df040af491a99137837b356770188b5",
@@ -24362,7 +24963,7 @@
         "21:17": "ede0e00573c9928df14c06f10b624653234560620768338bf305a9a15086e529",
         "21:18": "04960b39411675e00d70f9952e469cdd22d95dba917f098271e554266fc12841",
         "21:19": "cabd7053d42202f87cc31cf957636a419634a8cd4a7e6c140fe750028feceab8",
-        "21:20": "bc85e420b2d9e3037caa66909247b80f3eac4080d71c264bcb508da507192c61",
+        "21:20": "f24ae935b221b26c70b5e5f45ca14cbe80360b965ca83946ec5ef9c7f1936013",
         "21:21": "f776bfce5a524b67cef770d4a8f0e0c6c3c451638f39e3ddf46d384bb91f3533",
         "21:22": "3db07590cbf481f8cac32bd27f172714236afa990fc56b2f03cea3df4d494e7d",
         "22:1": "9d43248c5f0ac5e25b08c8119cd4af9b165e56d6870b5cf89a88eea0c97a9bb0",
@@ -24372,7 +24973,7 @@
         "22:5": "9eae190d7bfeea193443ceeda2116fb7f53434502e28b6a6ea05d272449cd5cb",
         "22:6": "e7736dc687e2423acba1dbea485f8d3f0301b2245bd9edae5c17f99de9c768f1",
         "22:7": "ea9f9633c8931c3672af1b6a7c7e4b3a0ef9d7ddf61f439a5fa94ae34fe9654f",
-        "22:8": "1786d1e921d966b9e9b86a39138e71ec95440e67fb8139c6dcc66076f79d4586",
+        "22:8": "5c0ce96f55b71e2b4391b8d5bb3b672ec6ef349cb9ff231a4c8aabd20596c0d9",
         "22:9": "32422a013fde1de24dc5473d055710c8f905ae5e46795cebdc9bc7213a23fc67",
         "22:10": "6e850ec64528654d5365981406d9931a927e4ed467df012bbe9b94b4ef1105e1",
         "22:11": "86035f3105aeb93220d32b4c1ed9e104bcf1a36d9b1f53bc4538760dcdc42ec2",
@@ -24390,7 +24991,7 @@
         "22:23": "acb277758f780216912facc21bed13ba9fccd237b019736a8e5d8f4df8f4d31f",
         "22:24": "33e8664fb547d2ef5630752c779e456c7a22a8a2a60faaa992cd39244cc7e0d8",
         "22:25": "efbfa0a07ff624c6da504e32023db242e8444bfacd445301ddf7b2446068551d",
-        "22:26": "866a6a8389f9de45d427519244459066f0bd93d4e3dcef945d585981dc5cf6b8",
+        "22:26": "a28f0e7c08d1d7450467ce2d8ed554201a38871f21370358d4d02a761c510ac6",
         "22:27": "963607e34c694a2a0f4df177e4f8cedd655d4bd816b755516819f1a220ac28bf",
         "22:28": "3644e5378424034be2723cd19192b6a77287e6afdefbc5d8c10f3d5fc150ad20",
         "22:29": "7e143fdff626b7b8294664a2060b772645f9b3ed528f6c187f187c37f5b1fa46",
@@ -24404,7 +25005,7 @@
         "22:37": "f5c4c3da647c6ebd9dad98ea4544834e3867fe3d7586a7d88e0cf86ca91067af",
         "22:38": "259e03307ffc950f1c3de60f85cc1275f9811f0e58c59ce735c43de365eeeb36",
         "22:39": "baaeb98b303bd26e0f65487600d449c36f9fe22095575e3bd35e5d3197b54012",
-        "22:40": "4cc500f55068a7b050241cdb03bc0bcdc5bd31c833bc8326c90805edad541173",
+        "22:40": "2d9590693eb791a117fa262beb24948bcfc561e903a7e762de70351bb8f8db54",
         "22:41": "7441e28bcc14418e1bd596be1425a392dd22c4f12ce86c281ad7f941d666b263",
         "22:42": "4c3cd1c438374cf7ed99c85bc115df7bd887caad516d0deece9e03d5e3a6bba5",
         "22:43": "4d85a9eb451a786fa24934a4d6855a0f9692a675f508f808ce568ff019861269",
@@ -24416,7 +25017,7 @@
         "22:49": "8e685538e63452c112f245c93b48b5424daae9aa70becdc1ddf18146a777b25f",
         "22:50": "98561ca2e059043b47da2b66fe66df560a247ec1aab4a1949218feecc3d99182",
         "22:51": "34b4d94511f39d2ea5acaecf6e0518ea062caec945bdf97db1776de8a9975018",
-        "23:1": "2c8258b2de3836e7ca3f68888219d287a75c87475082a01c5871dd85d3ae5eed",
+        "23:1": "0922c77ed9842a8e747239846fa9b2b1b9c58153c652a1d2c754db2153b1b718",
         "23:2": "964fa19faf9920d1dff1fd54c75db6921eaf6dae1f3c15bb93e30dd5cccbbb05",
         "23:3": "0699ef7196639014f665c276fe0cf85fd485a289274e727c43b588c49d50cfc7",
         "23:4": "cd54749bca81af972446f5238c197e164f58276c9cf503d8526023235c45847d",
@@ -24425,18 +25026,18 @@
         "23:7": "ea9d637c87ca97580fa4ab2a956173417f78ddb6f37fa64958aba2f7396c358e",
         "23:8": "fe56b77d6c0be7f6104de3b6b980041581823c1ae2277727f04a0ccc3ef2eb03",
         "23:9": "04de7b15f9a386e1d3f9291ff5be0d73c74206cdc69071662a1b55f0100a5bd3",
-        "23:10": "6b50ceb7b11affabc523a623670af2f5487937e086f7005ba8364e03054c3eb2",
+        "23:10": "2c2d7b5131497e0100644c80d4707eef21fa188b32ea804429d97543eff96528",
         "23:11": "5af1c1a452b4203e196b7b6bff09c1f5e6d9280e94ea928dbad460df862e04ab",
         "23:12": "54b589e171f696c7f5583ec610ea7b50560c2807c8cfc398a4bf1bacf5b0b905",
         "23:13": "e2586e264f1b1fe2134fd2792b3998ad4e3b54329457557d4214ab8aaa85666a",
         "23:14": "21723f32fd1eeb9ed2b56e754111e66cedf6484a804789dd7545b44c72dd5a0f",
         "23:15": "6a3db0ac1e2a372e8a4ff47ceec7d5446017be09dac3c058e0600f1be1d630d8",
         "23:16": "39dfe871f68df3a4e2caaa926527d2590c8953785202e82118433d3a4dcf1e4f",
-        "23:17": "8874157ce957168a27ec86ded4eafd80ec514e58533f429e2d69d7bdeec5d822",
+        "23:17": "510e1fd9652062cd7971de2f94d793cb18db24c235be18f7a1d272d11fc6a361",
         "23:18": "dc2aaa645fb60bffcac15a45bcdf96db4c201475944c5b88c99771254b04d90e",
         "23:19": "18a655a7bf70bf9806eb59d9cfeae26956cab72d392ad724ff8fd13c6e8921d8",
         "23:20": "f8802b702fd46e9e0ed7ddb8bf0f729825596f0c084421da1cf2c09051fd3aed",
-        "23:21": "9bc8c7ad0fdd1ec0bc199e074420ed2666602259e98bd0bf4892d7f5a24814bf",
+        "23:21": "be59292995f8a973be39d28491e67a1ee90eef52c16679ddefbfb0807cd31f07",
         "23:22": "afdd3c288c779747ffe3d8af914a43b55989405b1d33edd532cffae72d59e9c4",
         "23:23": "bda078ceba9abf4830d8b61295c4a403652d3d45e337336708aabfeddde7c93a",
         "23:24": "36ba147b9d6e132c250ef5f760313c9d7a5053666000dd5d06999b4f6870c323",
@@ -24464,19 +25065,19 @@
         "24:7": "c4990c71bb803a1ee02056c1ad1c91c173f7e6f094c38e4ec8b7809d1ed62739",
         "24:8": "4f80f14adf38a836aca99bf04bd0f3037956ed6f41ce630d1be352943ba5f918",
         "24:9": "c0d4640aaf4c70cdb6d7bde7e05c3a65a9f1d7469d377bc48d9bc67dbb17807f",
-        "24:10": "4f66b05c1fff34ace02c8e4bc459b5c57691a854eb9a231a9c87398136db1540",
+        "24:10": "f05c97afa87752730bdfd028c3e940c7acdc516f0b85a4e612e8e4cfda206a99",
         "24:11": "bb92f9f903548a2defe0929bd766a425ecb1c1ebb867f9b41036cd4b3aa3398d",
         "24:12": "74157fc1e7c05fe49af0b23e8cab9c442f81e81dc5d83ebe564c167d6c78e963",
         "24:13": "7515a97e27c4bdf30907d3bfbc68afa247105e22d8749304a3f960d7adf42b7a",
         "24:14": "3f017beaa1ffc1ec66d10312532550094fe9e94bf1b24067429e93aae836ab4a",
         "24:15": "49a4a21cb09f185f1f227d0a1e0f05702476d505469d9a8e71dc6ba6be201eed",
-        "24:16": "c1326c6f7ccdb4c35a0c6126444207dfc9c9ff2cf8b8a794e029ade8d1fe7346",
-        "24:17": "2be65fe2b780004702d75f5b8e572c7dbf5953181e64642fa2eb356e8d9b3318",
+        "24:16": "7857ac5a8b1f18b3734066b519b2a766663895750ef29fb7ea9ea9c5fc082a4b",
+        "24:17": "da794855cface3f61ac5b8a7e6868b40fa81ce19bcd40ddbff9dc09d384d8daf",
         "24:18": "b53d99e36e42dc3431ac90866eadb6102b6d78ebbd3b9ca94cfd5fcffdd60b20",
         "24:19": "73f3febc1f99dbfcc991f690e20b98a25c15b0b6dcd44aedb855a1caa5f2c576",
         "24:20": "3a9c443cbf42048106f4a8ba861837a0120f21ba7b6601ea30a9f66a0bf5ad3f",
         "24:21": "13cabf53580fc32ca9e506e9141d9bfa260bd424c11f9d829964d8c4ba267485",
-        "24:22": "1f3bf87c7af4ad2b3449c9bfba30ea933d3b43bd5369a138c39bcb79efd7ef93",
+        "24:22": "61ff3bc1786e5a284784fb2727163504a78ed02fd911660bab594df730711fc9",
         "24:23": "bb1f7038b37049dc4b96ceb282f04b412e0eaa13df57cb42c27ec03888a99cf8",
         "24:24": "a4b2850eef27a926a4ffd3c39d7528d8da8b1097330462083429d77d0b29768e",
         "24:25": "3eb330801e06edea2222d5c1441ace9f6ee95acea42157b45c29746ec3911018"
@@ -24653,8 +25254,327 @@
       },
       "added": 10360,
       "newImplicit": 166,
-      "explanations": 17701,
+      "explanations": 17717,
       "corrections": [
+        {
+          "chapter": 2,
+          "verse": 13,
+          "original": [
+            [
+              86,
+              94
+            ]
+          ],
+          "retained": [
+            [
+              86,
+              89
+            ],
+            [
+              90,
+              94
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 2:13."
+        },
+        {
+          "chapter": 3,
+          "verse": 32,
+          "original": [
+            [
+              92,
+              97
+            ]
+          ],
+          "retained": [
+            [
+              92,
+              97
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 3:32."
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "original": [
+            [
+              48,
+              54
+            ]
+          ],
+          "retained": [
+            [
+              48,
+              54
+            ]
+          ],
+          "from": [
+            12
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 5:3."
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "original": [
+            [
+              108,
+              117
+            ]
+          ],
+          "retained": [
+            [
+              108,
+              111
+            ],
+            [
+              112,
+              117
+            ]
+          ],
+          "from": [
+            19
+          ],
+          "to": [
+            12
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 5:8."
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "original": [
+            [
+              149,
+              160
+            ]
+          ],
+          "retained": [
+            [
+              149,
+              151
+            ],
+            [
+              152,
+              155
+            ],
+            [
+              156,
+              160
+            ]
+          ],
+          "from": [
+            16
+          ],
+          "to": [
+            17
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 6:2."
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "original": [
+            [
+              64,
+              67
+            ]
+          ],
+          "retained": [
+            [
+              64,
+              67
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 6:5."
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "original": [
+            [
+              71,
+              76
+            ]
+          ],
+          "retained": [
+            [
+              71,
+              76
+            ]
+          ],
+          "from": [
+            10
+          ],
+          "to": [
+            5
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 6:7."
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "original": [
+            [
+              160,
+              165
+            ]
+          ],
+          "retained": [
+            [
+              160,
+              165
+            ]
+          ],
+          "from": [
+            13
+          ],
+          "to": [
+            15
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 7:9."
+        },
+        {
+          "chapter": 7,
+          "verse": 23,
+          "original": [
+            [
+              105,
+              111
+            ]
+          ],
+          "retained": [
+            [
+              105,
+              111
+            ]
+          ],
+          "from": [
+            21
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 7:23."
+        },
+        {
+          "chapter": 7,
+          "verse": 24,
+          "original": [
+            [
+              63,
+              69
+            ]
+          ],
+          "retained": [
+            [
+              63,
+              69
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 7:24."
+        },
+        {
+          "chapter": 10,
+          "verse": 14,
+          "original": [
+            [
+              152,
+              160
+            ]
+          ],
+          "retained": [
+            [
+              152,
+              160
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            14
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 10:14."
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "original": [
+            [
+              190,
+              199
+            ]
+          ],
+          "retained": [
+            [
+              190,
+              193
+            ],
+            [
+              194,
+              199
+            ]
+          ],
+          "from": [
+            10
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 12:11."
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "original": [
+            [
+              48,
+              53
+            ]
+          ],
+          "retained": [
+            [
+              48,
+              53
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 12:16."
+        },
         {
           "chapter": 12,
           "verse": 25,
@@ -24688,6 +25608,590 @@
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 2-samuel 12:25."
         },
         {
+          "chapter": 13,
+          "verse": 23,
+          "original": [
+            [
+              119,
+              126
+            ]
+          ],
+          "retained": [
+            [
+              119,
+              126
+            ]
+          ],
+          "from": [
+            5
+          ],
+          "to": [
+            12
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 13:23."
+        },
+        {
+          "chapter": 13,
+          "verse": 28,
+          "original": [
+            [
+              16,
+              25
+            ]
+          ],
+          "retained": [
+            [
+              16,
+              25
+            ]
+          ],
+          "from": [
+            23
+          ],
+          "to": [
+            0
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 13:28."
+        },
+        {
+          "chapter": 13,
+          "verse": 36,
+          "original": [
+            [
+              130,
+              134
+            ]
+          ],
+          "retained": [
+            [
+              130,
+              134
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 13:36."
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "original": [
+            [
+              101,
+              105
+            ]
+          ],
+          "retained": [
+            [
+              101,
+              105
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 14:12."
+        },
+        {
+          "chapter": 14,
+          "verse": 17,
+          "original": [
+            [
+              100,
+              103
+            ]
+          ],
+          "retained": [
+            [
+              100,
+              103
+            ]
+          ],
+          "from": [
+            18
+          ],
+          "to": [
+            10
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 14:17."
+        },
+        {
+          "chapter": 14,
+          "verse": 26,
+          "original": [
+            [
+              167,
+              175
+            ]
+          ],
+          "retained": [
+            [
+              167,
+              170
+            ],
+            [
+              171,
+              175
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 14:26."
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "original": [
+            [
+              4,
+              11
+            ]
+          ],
+          "retained": [
+            [
+              4,
+              11
+            ]
+          ],
+          "from": [
+            19
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:2."
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "original": [
+            [
+              80,
+              89
+            ]
+          ],
+          "retained": [
+            [
+              80,
+              84
+            ],
+            [
+              85,
+              89
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:11."
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "original": [
+            [
+              34,
+              42
+            ]
+          ],
+          "retained": [
+            [
+              34,
+              37
+            ],
+            [
+              38,
+              42
+            ]
+          ],
+          "from": [
+            9
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:15."
+        },
+        {
+          "chapter": 15,
+          "verse": 35,
+          "original": [
+            [
+              181,
+              186
+            ]
+          ],
+          "retained": [
+            [
+              181,
+              186
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            14
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 15:35."
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "original": [
+            [
+              23,
+              27
+            ]
+          ],
+          "retained": [
+            [
+              23,
+              27
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            3
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 16:2."
+        },
+        {
+          "chapter": 16,
+          "verse": 22,
+          "original": [
+            [
+              61,
+              68
+            ]
+          ],
+          "retained": [
+            [
+              61,
+              68
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 16:22."
+        },
+        {
+          "chapter": 17,
+          "verse": 10,
+          "original": [
+            [
+              51,
+              60
+            ]
+          ],
+          "retained": [
+            [
+              51,
+              54
+            ],
+            [
+              55,
+              60
+            ]
+          ],
+          "from": [
+            5
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 17:10."
+        },
+        {
+          "chapter": 17,
+          "verse": 21,
+          "original": [
+            [
+              126,
+              131
+            ]
+          ],
+          "retained": [
+            [
+              126,
+              131
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 17:21."
+        },
+        {
+          "chapter": 18,
+          "verse": 9,
+          "original": [
+            [
+              158,
+              161
+            ]
+          ],
+          "retained": [
+            [
+              158,
+              161
+            ]
+          ],
+          "from": [
+            13
+          ],
+          "to": [
+            17
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:9."
+        },
+        {
+          "chapter": 18,
+          "verse": 9,
+          "original": [
+            [
+              63,
+              67
+            ]
+          ],
+          "retained": [
+            [
+              63,
+              67
+            ]
+          ],
+          "from": [
+            23
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:9."
+        },
+        {
+          "chapter": 18,
+          "verse": 9,
+          "original": [
+            [
+              154,
+              157
+            ]
+          ],
+          "retained": [
+            [
+              154,
+              157
+            ]
+          ],
+          "from": [
+            13
+          ],
+          "to": [
+            17
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:9."
+        },
+        {
+          "chapter": 18,
+          "verse": 22,
+          "original": [
+            [
+              155,
+              158
+            ]
+          ],
+          "retained": [
+            [
+              155,
+              158
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            22
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:22."
+        },
+        {
+          "chapter": 18,
+          "verse": 26,
+          "original": [
+            [
+              87,
+              91
+            ]
+          ],
+          "retained": [
+            [
+              87,
+              91
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:26."
+        },
+        {
+          "chapter": 18,
+          "verse": 26,
+          "original": [
+            [
+              83,
+              86
+            ]
+          ],
+          "retained": [
+            [
+              83,
+              86
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:26."
+        },
+        {
+          "chapter": 19,
+          "verse": 2,
+          "original": [
+            [
+              77,
+              87
+            ]
+          ],
+          "retained": [
+            [
+              77,
+              80
+            ],
+            [
+              81,
+              87
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 19:2."
+        },
+        {
+          "chapter": 19,
+          "verse": 15,
+          "original": [
+            [
+              26,
+              30
+            ]
+          ],
+          "retained": [
+            [
+              26,
+              30
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 19:15."
+        },
+        {
+          "chapter": 19,
+          "verse": 43,
+          "original": [
+            [
+              31,
+              34
+            ],
+            [
+              35,
+              38
+            ]
+          ],
+          "retained": [
+            [
+              31,
+              34
+            ],
+            [
+              35,
+              38
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 19:43."
+        },
+        {
+          "chapter": 21,
+          "verse": 12,
+          "original": [
+            [
+              46,
+              55
+            ]
+          ],
+          "retained": [
+            [
+              46,
+              49
+            ],
+            [
+              50,
+              55
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 21:12."
+        },
+        {
           "chapter": 22,
           "verse": 33,
           "original": [
@@ -24702,6 +26206,56 @@
           ],
           "to": [],
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 2-samuel 22:33."
+        },
+        {
+          "chapter": 23,
+          "verse": 10,
+          "original": [
+            [
+              66,
+              74
+            ]
+          ],
+          "retained": [
+            [
+              66,
+              69
+            ],
+            [
+              70,
+              74
+            ]
+          ],
+          "from": [
+            7
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 23:10."
+        },
+        {
+          "chapter": 24,
+          "verse": 16,
+          "original": [
+            [
+              37,
+              41
+            ]
+          ],
+          "retained": [
+            [
+              37,
+              41
+            ]
+          ],
+          "from": [
+            16
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 24:16."
         }
       ],
       "unresolved": [],
@@ -24737,6 +26291,54 @@
             5
           ],
           "evidence": "The installed primary witness tuple is unchanged. This occurrence was compared with MACULA phrase structure and the OET ordered source correspondence, separating the dependent genitive and repeated English scopes; the of the belongs to native 5."
+        },
+        {
+          "chapter": 17,
+          "verse": 21,
+          "previouslyWithheld": [
+            [
+              126,
+              131
+            ]
+          ],
+          "spans": [
+            [
+              126,
+              131
+            ]
+          ],
+          "positions": [
+            11
+          ],
+          "evidence": "The installed primary witness tuple is unchanged. The repeated English occurrence was checked against the full native clause and pinned MACULA/OET evidence; David belongs to native positions 11. Independent human review remains outstanding."
+        },
+        {
+          "chapter": 23,
+          "verse": 10,
+          "previouslyWithheld": [
+            [
+              66,
+              69
+            ],
+            [
+              70,
+              74
+            ]
+          ],
+          "spans": [
+            [
+              66,
+              69
+            ],
+            [
+              70,
+              74
+            ]
+          ],
+          "positions": [
+            9
+          ],
+          "evidence": "The installed primary witness tuple is unchanged. The repeated English occurrence was checked against the full native clause and pinned MACULA/OET evidence; his hand belongs to native positions 9. Independent human review remains outstanding."
         }
       ]
     },
@@ -30414,7 +32016,7 @@
         "1:16": "272d05f23f34c6952d443072f701a9eb51764b6d62ec03cc9cce5ba695db98d3",
         "1:17": "a1ea7eb19ea87d09db35e20a4a06a215b55e07907e789c9f4f60e961bd3d9141",
         "1:18": "46416ee1da94a9810522084a872b715784d31504fe354b3e3ed4cee3084b0cc9",
-        "1:19": "8a9a3c3e38cde6d79fb5458c984bb587f30f7c20997f4bb8f8b9bcc013b093ca",
+        "1:19": "fd4f2fb3b328e2a75e6b7f0c91c990d0938901146be572372aaeb8a764973250",
         "1:20": "7e216942948e7cfd70be56af68f21c021c232da0c24d9c41afc79dc199451b9d",
         "1:21": "f455a40aabb4ff537f1bc326ab494176da6c79b49e092ad951013683d25dd390",
         "1:22": "59923786acb42471abdd7a7244aeeb722ffe6fbf19c237f11bc4c44eacc0fd77",
@@ -30483,7 +32085,7 @@
         "2:31": "91536ea1c191849b016704f449788979b241ff23a86e0c68348e29830cdc29fb",
         "2:32": "9e26a64274c31332efbef402d0827818f4cffa504d6bc14322907579bd59ae57",
         "2:33": "9b03e32035f7ac0bb0519ae76f01db95aa4aeddf0267312307b8d4f29ac67370",
-        "2:34": "a6434906b1f6d45a614c0ccb81b749fd2a602ca1fadb3f977660a522b3bd3715",
+        "2:34": "89116c92e6ec46a553b5cbaaa945413578dcc7a2525c816a370a03f714005a09",
         "2:35": "0123fa718ecd7c369192f856711014e992069f3a8b1a2ccd1f95e6380379d693",
         "2:36": "a7ae6236a50589e63aa35d2f8947920bd86b0d64f8ca38cdb9b731f4e2b6e6a8",
         "2:37": "88eb52f09baf3c508b476b81143e06f58ae4327c2f2d95f1719327bdc89122e6",
@@ -30491,7 +32093,7 @@
         "2:39": "cd2d8a6d09e6ad986e88cb640250309351189fc6a6ca1edb06d02e436c3bcb2e",
         "2:40": "a4426ce2753eeba1dc6f6b37d2f11ca4900c2746bcc0cd5c3bc0a6d76d068670",
         "2:41": "62e91ec3038cafa8fe7f76276bf1cf2c8af63448a91c7c52dcd713a02c2c5d1f",
-        "2:42": "51b114b492e23319b5ed0f75c23c63e231fa630eeada71d17c0e7032422b3cbb",
+        "2:42": "9b2916814279d7d8dad55953c538970f5fdc0c1ee7b4a80c6e53d085aa5981c4",
         "2:43": "90b0c4ee96657f0ee5de6afbf1d24de9c366fa7fc05ee3ac3ffa7118da07014b",
         "2:44": "9dbe0f050b3f30e13e6708cd776c150dd611aa311f258af97f18aa0edeac8c10",
         "2:45": "3f7c1dd1756fda97474abaceab7cf3403b59cf4277f54cb673f4ff41ed53fd73",
@@ -30513,7 +32115,7 @@
         "3:6": "725d5480bbdfb53abcad69f8a9bb5b644ed4c9deb7ab352a72c6b086986e34e3",
         "3:7": "0eb895cc09dc1ac5b896b49ebf09540cd8ff9efc07e2983644680b1c23a7acf9",
         "3:8": "26be984d32f41764bfda2ad6ca0d8be12a2d106415b07554fb2411d9eeabe7aa",
-        "3:9": "200ea11199a66232ecd467924e12fed879366fdad79a6b1030b9f9a7685882c9",
+        "3:9": "0d16eb47353dfa8a189c246de6c28d3a9aac3b75be8e7c68e4c52ab77490f129",
         "3:10": "a968437b0cf88b3ed3d330f91b5be10472c7c6e65c7939f7c5fe135b64f6f274",
         "3:11": "3f91dd0e1f1cd4d06b5fa94af804fef812d46d8a4f3c4e5c922c10b3ff109721",
         "3:12": "b767aa9011af02b4c38807cf86f32146aa8303822d688cd4ffdeb08250591ab8",
@@ -30525,7 +32127,7 @@
         "3:18": "65f15c5634e66e45c49b86af35fe447d034ec8460eb171dffec7c99bffb33a08",
         "3:19": "086538e9857795ad4db564b9faebd9200f7eebbf17ac104de82d66bb07f3e195",
         "3:20": "ee3a173c67c36e51995036d3db0252b1d46f53b7a07aefd3db612ca674675656",
-        "3:21": "4ece2019938318423db03234b890fce6989919b6b2095c2c976d97c812418125",
+        "3:21": "11938291a8b28b057bc6cc58eb54fb6c34d71c8a97c4ee57746f2d982022bbb0",
         "3:22": "192947627e7ad484b1e582c222f40caee8c8a7b3092dfcf675ccf9347d34eb3b",
         "3:23": "e61d9e06b464f059c3c9f683cb39a3dc56d772f3e1ed99a960c3fa4aa7087bf0",
         "3:24": "49457d5b9577b25ec6c2625fb00d3aec636f7ff9954b1d83832670b1f763e18f",
@@ -30570,7 +32172,7 @@
         "4:39": "5952866c858c6db5426429eaf56b86e6677041434a9c45d44a6ad51691271f02",
         "4:40": "cc4ecf8bde5f1042690dc95a26604ef1c054d8336147a05e59e5611d9579e7a2",
         "4:41": "7c3fae0dd87e5a34d9ad8cc3035451f28d1084793c1f1ac22220d9f2ddde95d8",
-        "4:42": "bfd6274649f6d5b56fcf467fe6a7fd20c6453b001467f0f1de69dd96107dc93f",
+        "4:42": "54cde900a907a2119603048df0e3b33c9869dba47382154ca260ecea35c02ba0",
         "4:43": "3630f44f444935e0532c2344cba52be1c315ae219b467c03779f83b267e03fe3",
         "5:1": "c05577d21c83faf1c341922d30d64c35fa4426e776cd3f6f9b6e6878779bef9c",
         "5:2": "8c665f90f40a706637fac1c98a52ac1e7c10179dd551f58a461ae2a5ca96b86b",
@@ -30589,15 +32191,15 @@
         "5:15": "7379c9638e6f74b34afcb6579ffa6955345791f926e3ef10feb3f9f45dd7168e",
         "5:16": "4eba2b99b32cb8cb6e8c1b124c5fd7a3b523e7e3e967ae51f39886d5ea4d2ea3",
         "5:17": "1eae375a35eaca2ed87f74b0c3143228b282fe6f8ef016dd9db49f7d8c36e9be",
-        "5:18": "6dd923a23832f84907af1b85019df9722c2bf8860471dc3297c16b2e433324d4",
+        "5:18": "1a0f12af5b83f17036fd66b0507dfce0523cf565ba6eff291318b42f0951d0fa",
         "5:19": "174e3da57aabd6bfc2465cafde5b24f4b1e6b24a126963d8c2908fc97d6cb4e5",
         "5:20": "7a5ac80cd675ce01f3f6c80553b78fa2e99edce83c0dacdf4f6f436db244b2da",
         "5:21": "11fd405ff9482ee9aa1b1a35b92566f19db5df936f588cf5173d3072906770c3",
         "5:22": "0be725163c9155670d518b9c8d0a099a0c1a7d759f818aba6ce154b518386bc9",
         "5:23": "cf2d131da6c6b15042d2a0bc705944a06f9f18f97b187a8bce50090a115cd329",
-        "5:24": "20745a3bc608c424500409fd24be6506d727ac1d526605c220220803de7e67f6",
+        "5:24": "3cef702a06121eba968e72646864b2c228b1f76a59aefd9661857dc8263414a9",
         "5:25": "c4a342a2bf8d89547ad025ed5d546976d9cac62b114b68fd6a8ce35220de2e2c",
-        "5:26": "0c7bd62e51bb76130479a7bc8cb71aebb34cf14f063c4be42d7caef6af061f7e",
+        "5:26": "34e18d136c656dd3c38d873472e057772bd4040d479e25ff24e4fe498da8dde5",
         "6:1": "cfa2857083de1c4f86df4d0ffb0c822e818cd64fb3819adc7f5fa82ade544b22",
         "6:2": "950293080a70e3d8f685820fe367a749423e3e5552a28c5c80ce561dd6e64584",
         "6:3": "1bf9825e8c2b238bff82facf9b1784f5dddca20ed4abf25f0432d3ca90ebb5af",
@@ -30658,7 +32260,7 @@
         "6:58": "85e5755df2ee78419d3c7cd50598236ababe700bd88ef54b46ed87b8dc179ba3",
         "6:59": "1581675eaf438782244d3c1e01d8fe62a6ca57c6e591306560b33973586e81bb",
         "6:60": "c3660fdb2d6f277d358b40688d5ef507c35a589f0b13a962978dfde3915c9e97",
-        "6:61": "1dfe056d1aa922f13eb0e3726009698a632f3aa0942e2779d7addf7660402930",
+        "6:61": "5e9c0f744ee6d4fda024321d837055f365fa02e941f026982c0a99173313ff08",
         "6:62": "59330c34bbf8f8dcf0b8816202e2ca673059758a472b98777a13327540627ada",
         "6:63": "cd82aab28912f75f72c269f67870f3713ac4a04dd39229b9cbee64ff9426904a",
         "6:64": "699630da0ba7a779664cc4925f7eef63c1b084d91ff7f1a09369de7ad573771f",
@@ -30675,7 +32277,7 @@
         "6:75": "68b93da31caef1a8727591f4cecd8b3ed118598dccccba910258aa559311965c",
         "6:76": "845a74423865abeca836c72f3a1e75b755e6bce4c594e7ffd459b303a514539a",
         "6:77": "30dc59de86c11aa0c55960819a1785ff1c4d706fb17b87998980b632bb4552d8",
-        "6:78": "64862a0dc7343720dc3e25900f48e86f00eb507da8bd6ab5f9efa5db62ade067",
+        "6:78": "82251b60acb4bdb3f8c50e8f53e3d17f2add5ee92325959d4992731a0f3c5de5",
         "6:79": "dfcbdbbd10cd8f0d9a41efd19d1e7a18be1b40f57201e3c606f3523b07bb45cb",
         "6:80": "7c7f2a04b3f4dea069d210d78f446a9f8f756f91ee3d4e372af9aac0da542459",
         "6:81": "c0447d37b149683922eac7a0a0250f149c57e9f964c49de1be23852dae3c8f56",
@@ -30701,7 +32303,7 @@
         "7:20": "03d9481fb1ebc093351d698ec1ed67c53b43175d6f81ee281da9c1bb6dc3b178",
         "7:21": "b101aac5985e7b58942dcd49d2139ae0c623249f1b4910bdcfb06338f2fe8eb7",
         "7:22": "601e7fb1d4d787db9cba8e15b00e906e363f09eecd2e5c584c71814f34df7af4",
-        "7:23": "62afef5394c80b4294cb2db5537bd1097a42a3292b096cd2beda6f3e72b75838",
+        "7:23": "214b8d562a8af7daa9024e8ac5af89bfb7b1835b01124e25fd479864447127eb",
         "7:24": "e250ffcaa5746c42d7d6e24daa624a84cb54bc4249df802b7e0e5ca809bbd5fe",
         "7:25": "e674189207a94937696336c393bd306ef2d4927bed23c0edacec0cb261d86eb7",
         "7:26": "2eecbed84a5d0dbf1f68ceb0c098b1f6109f32fd886c4379870cb21721762dc3",
@@ -30758,7 +32360,7 @@
         "8:37": "c6b2c207093b0afcbf1017d598a50a32f505305f069676ee17b810d06bce9130",
         "8:38": "f9f8d4c91a1fe890f13fcc675643befbea91e4b778c1a6f70e6e834588f886c8",
         "8:39": "7edd2e30876ef6dfab579b88ab00ea379bf34df6e08b60819406d8cb4fd64c47",
-        "8:40": "781c29246d5c52c5a7eaf46544ee44737b4725ca0625c1b56ed4d45b6299e0a0",
+        "8:40": "ba750783a7e1308b57a102d71e2fe044757d983868100669b6207432554cbc7d",
         "9:1": "647190b36a684b01a09ebb5b2fad359d80296143caf1fa8079bb50eca78170c0",
         "9:2": "177c5399ba7d0417c4055ecf594cc8cbd579e1db71b39e2d419b7547b3d7a859",
         "9:3": "1d4b109b1132cf50e068216350d4e1cb07e4388fa7f48f8478de8b4e99d62e8c",
@@ -30796,7 +32398,7 @@
         "9:35": "3c1096126e5ec9fcd219f787983c8fb9df5137b39bb63c36db5e9fd074a955c1",
         "9:36": "af72ade1d639dca65643c67095f5f0d1928c569f104de46a9230f11a4e9350d7",
         "9:37": "cbf839d89c2ad61a696d8dbcd082616247dbbced7910718bd46de8123f127025",
-        "9:38": "8edd0ec7c1175cde5052b7e8dabc923382c7f133668516c669551f352c0accde",
+        "9:38": "15707b5ad8cbf8b7c763ed6e32f5be9283742c88abf0c984f8958ffe8ead005f",
         "9:39": "1c72ff91c361cdacc42e7a199a48138ec9bdc29a9c628663bbe032298ae6c884",
         "9:40": "0deef8d8cb19e66b2e26da8274f95b9ee12abaa1a176d43289d3b3a12bf7c1fb",
         "9:41": "202976256a066c35d90ae4e851f3f8a61358ccac6a72ef1e874d44572ef313f8",
@@ -30804,13 +32406,13 @@
         "9:43": "0de407b43106d5c7aadf4527dcbcc26bc9b18240f5f0c71e9c24c43f2f54c627",
         "9:44": "f243ab323ecc0e6432427c7d591c7c73afb0388d739ddeb7ee76c6160b8acb27",
         "10:1": "1d4740c51a59720173d44286d5dd96fa47dfc9dc0d89b6173eb32fb29ccd3647",
-        "10:2": "0c02f94ed85c9b885179c7bb51983896cf8ee21e8834449080fb25d1cc02374b",
+        "10:2": "d7a0c0520ea9408b20532aff645d83368dbfe5d46da2f8d969c105fb3d7e80a6",
         "10:3": "a4aab8f3e064db0a635c7c56b3dde1fa0b536c62552d327e72f9b01d45c1acf0",
         "10:4": "e2ce2d68a3ec42e2cae00b3a32d6701687493eb6ba61cb35993fcffa4c0ce586",
         "10:5": "1aafef7aa3abbc144125aa9eaa2ff087c907f089d9630b73eb112ecedc6e7cf9",
         "10:6": "e1c5ff33f94a977867f20ea0d36cddc2742fed401b7fdcbca13418d391d2ba90",
         "10:7": "19b6069395e66be2c4169a6ea26a1dd777b1d7115103e2f2be2703f78c6759cc",
-        "10:8": "fe55c05fa0b920c4d34347706fb80950d5b6b14a730afe57c2975833bd2c2071",
+        "10:8": "a25a4af6758d69e8346b984fa81a6eddec2da278697c81e5d0c5ab96832ef3f6",
         "10:9": "ec70c2529bde0a216a51f0e916c220734b04250feb96d2b53e574b23bb6c841e",
         "10:10": "be41f4ec17c62fda79e55ddae71066b9da355e8f6cd81c941c8c7fae3a14e853",
         "10:11": "4c17df8b891f2148ad24394e3bacdd1c409f6b7455c53581aea775a66e4a6127",
@@ -30819,7 +32421,7 @@
         "10:14": "7c3c673f3e3f452986841af32b1894354a9001464eda70e9bceddf340e80d4b8",
         "11:1": "9a825df20cd131e52cf54e63848324d93e8b64a1413533d91b7a723bfac1df37",
         "11:2": "d9c6a6225c5656127c0db0a37f7f58329c27f8e69201d7b1f8cc085ab1614c11",
-        "11:3": "9e93e56c9ad19bc8cb2cc424c5605a1b14c88b3b84fa19eb296355690a0e38c7",
+        "11:3": "573eefc18efaa98cd9e93f19c2985cc6a8c3adaef9d973a0450fa07e5e7ca1eb",
         "11:4": "2ab12455c565c71d5c82db4f1a6ddb1c2d97d4478488895346b4960892ba235b",
         "11:5": "1015da8a8b65a9a571cbadcfb4381e09ada519c1ca40a87c3cac1451dd9b82bb",
         "11:6": "1def9ef73f7b58cc50df366c60c91a67484928bd43559021049cb1d4faee5c49",
@@ -30839,7 +32441,7 @@
         "11:20": "33e52267d1ffa8c8014c51e81d88069e93c3906321fe85323636d3b00c22ff16",
         "11:21": "09115f4a383162e04b2be100b171501de1375b195410e2745158a7bca2f7e64f",
         "11:22": "f03dd74790eb294273eb4c6bc98362e2e3ec02e8361163b11914946200790a38",
-        "11:23": "4666cec39b675b692ccdcd6bdcf797be69d433b60b344a477b6e294920101658",
+        "11:23": "7e264bb2311e368747fac0791514ef8bb8840692866dd8cd33dc4b895fa77acb",
         "11:24": "f080c6d5dc04aafe90727417c85e8432a9d58d949fbc542e85a78275198e7cc6",
         "11:25": "ac05b1633662757a5d74e7fce5eb8c412e0ed60512c368990289527357b9fe6a",
         "11:26": "3e7d06f6509fb71bc5cdf1192619bf365c72eb4e2adf35c93e6c48d2ee85e901",
@@ -30871,13 +32473,13 @@
         "12:5": "81a105664b6cf6bef6d9584b2e94dc76a944aba8d7c3261e15fa3f68b5f44ead",
         "12:6": "29525985b822ffbc8608082dd51c2606b39c8a626211b696783ec54fc461bc70",
         "12:7": "f7fe31c0e5fa486d49ad09c083b0751691e22bf8aebd7d7e1aeca32434c071bb",
-        "12:8": "d55e46736be3e0e2380716f9f5497831203f25db4819e71423bc0026fd2116e2",
+        "12:8": "7f2eb329f642895167eada4a4444319455bec8e4dd38ea0e38a1f84923ad7fdf",
         "12:9": "be65dbdb87cdc3a4e578be916cb4084248fa490856fa76123c0c2da8ea767b46",
         "12:10": "d4a1dc68a287829e3163c46d7520153ef659624d390450ae5c4b548cb0bfd166",
         "12:11": "4057b6e4d834c132d246b40787098cc00d99ee82c5f7a1e400044dbd84f54daf",
         "12:12": "6168e1ec593a1d517611d54f29fc1d6403c8d07124a53f355e38eb82804e970d",
         "12:13": "5acdef2c663e6d77546b8d9b5c85c2652bbaace98a77d2897c10f8acf2ea3677",
-        "12:14": "4f305313491e825ab777be3357847cda3fb6fb25d08c67e402331de031f6f608",
+        "12:14": "4d0f1603accdab84946932678e70557417cd13646c311591f48d6b25176b4215",
         "12:15": "cc6f7f40a9bdf8306f5aa8099a4e10e5c477af352a6a0a508a5376d6fe697086",
         "12:16": "ba39b4541db72daa832dacc8e24c1cbaa2acc6b0bc27d84634ed9d0280768d21",
         "12:17": "a7946526b2b0eb01d9d83fd8f47d220ffb2c285ecdb4d0df14b47f4ea5ae9fa6",
@@ -30901,7 +32503,7 @@
         "12:35": "82959cda73bc77fec4c974fe8ed62ce389baa249a3215e119b33f4f69a3a4c0d",
         "12:36": "bc421480da88690ee26735aadd8dfedb0327ecc228be1b7807ed569d646ecea7",
         "12:37": "6b947197e322d82a1962270a9ba726e03c51bb6f8f70067c3480c8b4c3d85575",
-        "12:38": "e0e23559224bbd930a65fd8c02317083fe031b0f72227358752751cf0cf94e97",
+        "12:38": "b5b4592c9f5aa6a3d771f49121fa1a45977a7f114c57927c0af2700cca255330",
         "12:39": "c23511d6c3f6c23a092041e72e009d2f2a69c9086a7c8d7d031ce785366436ff",
         "12:40": "7aae55b3ecb80729e35b7f54d6755739fa8203ca31e5a264c6e2bb594d9cf5c9",
         "13:1": "d4e1342f117165bb8ddac9740af1b74f65f6d7b5c077af00bba8c578962f91a0",
@@ -30931,12 +32533,12 @@
         "14:11": "c665ef721970db3e508ced3d9c4eb128ba9451c44d3a6564e47640e2438cc0d3",
         "14:12": "4d21f289fc7fe75a3514ae9044001ecf9ed3e09f895e606c35734a2d2fd080a1",
         "14:13": "dcd4ec70679e8c395f9cae5595b0d424efa1934bd451e8fb921169e26c5a730d",
-        "14:14": "98ae4339b9ac899fe032e214e8555f9358527deb378293414c111fb88f861960",
+        "14:14": "da8f3d0fbc58e0795e5bed1b15bdfbda2d67c159df0af054e946135fb7808a78",
         "14:15": "fa289e986dcc7c58d95ce4feed8110638e09f3c08acc12faa40cee9742c5b31b",
         "14:16": "16699537ba35c370193220e854a9a57ab49518a30d1d87200433794612c7c7de",
         "14:17": "b4ce5ef9e768454b6751a2811cddbdc1ee80073a8f56ef0f5a406f96760e8883",
         "15:1": "7b1c7b498e193c973060806230c1b8726b83a3a4088b44901bb05bfeb410f04f",
-        "15:2": "f293a40cb30d4d7d9b1c47e108e28a8f59de19d1608f0ffa4e6f4c1304b791f9",
+        "15:2": "0a239ae50cdca782574a7ead6ab9db7654ce4aefb8af1b2cddf776bbf2fd95e7",
         "15:3": "782602fd4fc8bb4bb31901b6a5eb3adf0b4684fd9c1d415b194203f38a64853b",
         "15:4": "ec8cd332661143aec4ab46d8c09c25b9663a1a15d0312c931b312415a7431ba6",
         "15:5": "aca283b8d889f345bb5586892f856c64f67d0934a1be960280a4802b569db8f9",
@@ -30982,7 +32584,7 @@
         "16:16": "b755e1bb9c7083ad4b7930f1121658c95614df911bba252c16e9b99e7d508209",
         "16:17": "a3f899cd93e592fe90b36b5275693a30c5703387bdd284a11bf704af176573f4",
         "16:18": "4aeff8b83562fad905913e4a92fca8dafc59fdf436b3c52619c727df6e4d049b",
-        "16:19": "15e5b08e02040f4b78756d9ae7ccdb8356a8d565c51843a10c5a9b5b4b7ddb96",
+        "16:19": "064f12e1b22219dd2a0fe8666ef115a64b120a390a1f1458e0ba8f06daa634b9",
         "16:20": "8ba925773266677a4ebfb48a5721e993d2f6eeb37191b868ab0a8d624ce17302",
         "16:21": "fbf20fd2c8991f5b4c724324a7dc28c1e232a4c93406c76a5ae93d3a8b89c216",
         "16:22": "e6462fee5234ae128a6b62f7cad1a786ff9c7bfa9d4ee07c5d687fe3c649b0ed",
@@ -31003,7 +32605,7 @@
         "16:37": "0138107d0f612714d9a08ce74143aeb0874ac2e7bd606833e3b9a822dda93724",
         "16:38": "0f108be4bc5a7dd55332673279a3803051cbeae07dcae4712312ba78d74f4cd1",
         "16:39": "ee0747547da867174224ad3e37384a1e8bfffbcdb24c93c8377cc0d51587ced5",
-        "16:40": "22ad5c5319c75f2b9f46584f3e76d2c86de18898deee9521053074ad5ae02153",
+        "16:40": "5108507a967d5600c917518800f48eb41877b4cb30f071b4f657cfe24e2ec59b",
         "16:41": "c808889d74d21e5a65a77679b7d6f516d157e5934666930fc77f1b728f890a57",
         "16:42": "e5d74b308cd8398076e78bc354b774000e451ce44b0c50a4e4d2acb6b9f8357d",
         "16:43": "41eba2df62a8d0caa56f7bb6205bec06731abac9d875e06eb24732237cc47a72",
@@ -31011,17 +32613,17 @@
         "17:2": "81f31cac2203dcce7b04e18556f8c3f30ae1ca565180654c6354b72574ac990a",
         "17:3": "b93f52a9a0c31b686ae282eb5f12bcfb87874dd15d6eb04d2a99ef2ae3f3db69",
         "17:4": "42a4c082198f5371703cf55b3c5844ee03c27811e72a5612cf9482889ee03678",
-        "17:5": "8194a227d74c8c2e26095690c3ba129fb48e952d405980e4c4004ead20733942",
+        "17:5": "96585204ae9ad3bb3eac607b6f8a2d4222737f26a7eb2415f00410b6aec46fa0",
         "17:6": "e05fe407f3a59cb708856b4a7a89ab0b24d6e714d67ce1272d2cb506bff0a8a4",
         "17:7": "2823993b7619f132a4ab460b8e2987ac735e2d3437edd95367c9601aa7b1abbf",
         "17:8": "ee2f6d50a5222241c1679e30fbad101d6f5fb8915758203dc3dfd057be450fee",
-        "17:9": "2d0369ee46d23550f23f9a5708dbfdf78e27b2c87b1035130e933258826814eb",
+        "17:9": "96599962b5bcf969242cc1d9b7d9afb9dd74294f72d768722ccc9fce6ba0ab19",
         "17:10": "413c18c865c7d05fa1048e68536efa33f2998726778ec50f5761dfd1ef3e669c",
         "17:11": "ee76f5c1cc4d44ca5a2e57219d1d39d448d9256740f9641d17db0adf44534db8",
         "17:12": "7d60589ac185662bb615006218021a42ee78470d9ac3fbce9554574f0dc16ea9",
         "17:13": "7c697417ddf7d134e098c7c7cfd20489bf9f174f5be47e9b5ed8bd7ac8a89773",
         "17:14": "874d6ff7e0494cef88c68a6636cb38a9ba81de41f0f0cf7bd9cfdc7c96c5809e",
-        "17:15": "218c96700a426ee98266b05b2473e0bb795d7f268084d0566c48da0dd7cdf074",
+        "17:15": "e15ebd32bcfe2f8aa9858605cca12755916cee532b012408eddcae84336d4067",
         "17:16": "e1803ae288634aeebacd918faea2aa1b480c24c69ed344ece40ca76c36ff2cba",
         "17:17": "815709a33dff64d7472a7d848c7b770355c36f299cffb00e0dfcbfa519d8a367",
         "17:18": "3f2e601c5ee22137af4387f1afbe7b5222bdd0c0fb974b87d27174092eb0e3bd",
@@ -31041,7 +32643,7 @@
         "18:5": "eb8f3feb42d9be6dd6a00b30281e203e198f7d69de3c56b2dbeb6c26a8d351b8",
         "18:6": "0c964c98b1de3b9a4f4478817673799794a36c9de27e590b401f4992fee27736",
         "18:7": "15f41ca884a489c62897c91d937ac579917766f119ac116c61ea018da15f8fb8",
-        "18:8": "2877a407a247948d89ecdcc62b06bf27ff915a3405fc865b571e1b92886f218e",
+        "18:8": "a0da112ca7a27fc0058d26af7c2890861d956b14458063bd50f8a1cf4a9f1a87",
         "18:9": "ebc1e5c30186f649a1392060ebbaa5cd474b98b7a773b8fded92ee29d278ed13",
         "18:10": "b4f37fa8d570bb6acef7395c634e2fb74506f774489a366a368dea61d9157b9d",
         "18:11": "7fa59d3a808db2684a4977702a0d6a8b31279ae3c82c140dacc22df030cc0842",
@@ -31052,7 +32654,7 @@
         "18:16": "69b7c1acf18dc3d6c938a844fe58ba082cd718f615c3bba2c89fa896c50a4643",
         "18:17": "831e32cfc5660a13518e3c83489fe34f4d4e476ff36eb35c5ca02e8bf9e632cf",
         "19:1": "00095800ba6dc73a833074d709900b9c1649c5e2b75da32bfb50a521a77faed0",
-        "19:2": "fd90407f08354cabfa9e2d1e1f33a874ebfcf6845ee4fb7f98a1d234e0300731",
+        "19:2": "f4a92efc62e81a6910b212cc079e8e3ad797ec8f9ec50c70c799de8856ce5e79",
         "19:3": "c6fdc98bd1c598b59c86ae739a3138d469600428221cacad48d55bd7cf533366",
         "19:4": "657d19673613f5dc6d0133bc26e6825762f7a98b1f50a87407a98fc800d15ca2",
         "19:5": "df762db3f15e905660390a7a85892038ff929bf4efb3ddbbca4db42094803d9d",
@@ -31067,15 +32669,15 @@
         "19:14": "7d1cfc911819f608896829f8e7e99c32ae92154a0e28a3713b904efc5bebb341",
         "19:15": "a730f63f5aed2ed69520d041efd73f71b5d6660805f46ace66546373b619d1ab",
         "19:16": "c7ee4a3f703059152870be85b8ef06b6095270eacd1659abc8cdb740a99d56c1",
-        "19:17": "feeb9acfce3c0683f7ad1f0eaee122dc833ec871e7f280a4c2b430c1239afd2d",
+        "19:17": "a33ce3fc7a847fb485b33ffef74b149148390a1f6761c7cf9f03dad7d1f542ca",
         "19:18": "d6269b905e03a6174cfac3b8924e0157e259bd57e661b136835010e7fa99e7b2",
-        "19:19": "825936db334a2682af730cf5cf8f3e5b689332b46a259a1731cc687bc1c70bec",
+        "19:19": "353efaef717fde8148d17d15ad5ebad55f27e3dcf23cfe6dab9a830059a504e9",
         "20:1": "28b6b3e74a963eb75cbac324ca200f6ccf66397cef8037aa7326134553a7e62a",
         "20:2": "8094f96e501f75ba8563a6a6c7814e0c225d7b7bfac1644dada4280a3790b9ad",
         "20:3": "14dccd8a0d993c716a20ada51472a3a23594563fda1a5cbc24dfd0745c8de19c",
         "20:4": "3dd154b5da1014f519f8b6d99e2705b68496bf8833c0f0611ebe6825e0e01870",
         "20:5": "3238ae5ac4377f7df8dc79eee3371c01eb036ec22645121086c3522ff6fe5add",
-        "20:6": "75cef92d10870f5cfec59b98db86058c19b0a830055da95109f339d812057715",
+        "20:6": "1e56fa6cd6622f442df0b3a58a685461baba63fa719bf85fd1a2a0dc25e52e76",
         "20:7": "a454c3a3e06f2b1756a9d0a48ba13fb79c25fb09946151e9c9d594d58c725b89",
         "20:8": "c4648a709018b44784de819e44acd417e9a54233889d1d20c76e726000a8824f",
         "21:1": "12d802da8f252dda0e948f80fc7b8eae8794022adaa441db8d2dde06bb09159b",
@@ -31085,7 +32687,7 @@
         "21:5": "44e099c3b520dbdc700de19b95c2afd3acf5adc05eb95b891231e56922784605",
         "21:6": "e4ce022a20eb8d92ece8fe8ec6cd70cf22194d33168e83d4b795d78da54de279",
         "21:7": "e207ed2c1ae876abec73db6ae648cd341846962832c1103f5202c24d1b8476c2",
-        "21:8": "b0c6d5f3e18423eb78d07e309fae73af17a7bebe2ea14960b9437db9074b175a",
+        "21:8": "740770bf2c1045563e2857afccfcdab476afb0dfa2fed20f79b48e290b9758f4",
         "21:9": "577fd15b6132be354f7a02b5ce100691ddf39021df0c24bdaf469966933be9db",
         "21:10": "62a65377d22564b89299a69045acdb2c10d05bb2fe5eb0e29172d224e7e4cc19",
         "21:11": "d5fc85dc7e822367c569293784c776d21bfe3975a64f8bc9231459dde2ccd488",
@@ -31103,7 +32705,7 @@
         "21:23": "a1d5b7f7c8383c8fcb565d3c33f86dfbd4d9d81c3424a45f57f4f03de347876a",
         "21:24": "d07940fb057c2c431baa0edcb7f9e6a40dbfa79f7f8ff640e14b9450e9968d72",
         "21:25": "5ab4752ab2a165741e446f99bda88a6e12bdd49503731b09deadeff061e850ee",
-        "21:26": "db4a555bc56ab054d87da7d018bcb0ef5a0be41a2dc8031af899e8677f9766f7",
+        "21:26": "62683de49117f9f27068b833941e948d7469fb07857b72e3b7b463685c2a2120",
         "21:27": "38a289bc7a6459511a737e339d53431588ba5b646f0f8e63c6d1229a3b478b14",
         "21:28": "468bd2ec0c91c0e396c090bc7b4df01aa91f8be5e617e32db6f2442284088538",
         "21:29": "8443a6857e5173b19d562809155175251ff592138dc46f358880c9982f09b694",
@@ -31159,7 +32761,7 @@
         "23:30": "6de22bd747bd2fc52a9910f08e03ed95254d11c9555fe3cc71f99a32f79061d0",
         "23:31": "ec35f94242d67b736e039d6f360079cbe3ba39a07f52e8061a0d4a85aa3b9423",
         "23:32": "e9084879bf863964102f641c66f2aa0efd5164ac059b88337bf895ae382a3d2c",
-        "24:1": "99609e2f90f66b360d1eb4a24792f70188ecbd3611998cfb256459037dcd35bd",
+        "24:1": "c79552021b60ed46106ad9e88a8731a8ecae75c1242ab785ccfc5b2b197596f8",
         "24:2": "6935857e03977a54944269d7272b49d752b9340e802292ef7e8535b2b96155f8",
         "24:3": "d5cb5489be50c2dc2ed3e839e60b2351332a641f2d8de1f4c968509bbf759f57",
         "24:4": "4ba1940c5c00d3c02e7509a033adb99e539bd1b916717e0beec241d31ebe23db",
@@ -31179,7 +32781,7 @@
         "24:18": "1ae52a98449a65d2fc3a21d3d7560aa68fa2a409abd98197cba4554aef1babf6",
         "24:19": "131c0f500684ea9c8b7133e1e9ad7ca005106712a9a84cc2643f4852aa255e79",
         "24:20": "7c2b306c4f703a1a9dbdb5d08c0f7cf966b3d6377f524d17c7f3bbf21b94e6fd",
-        "24:21": "64800e0c9760359f79b2cf4e9b429cccb894f84921177d4ea842ecdf81f46236",
+        "24:21": "9f23fbad4d1738bfcf4118b9abb5cdfc20083c256fece7d9ec70267f69fdfc8f",
         "24:22": "5efc9374be02b278f7557845896a28d85a7a7a5c6bb5c2f5699d973f72c8ce2d",
         "24:23": "6571f2fd5f0b2f21fed87e4fdef0601a40498867bb33111bd4153a5ff314ef6e",
         "24:24": "900017755da4d7ddb9537a59c629037ba9a157c05c0c7da10190a4cec258001a",
@@ -31232,7 +32834,7 @@
         "26:9": "0f01d61c03a3fcc2c1a75f73c6b60c154ab809168ddcf377ddd19f3e48180b62",
         "26:10": "81722a36b8e6bddc0e0d92b0748b399195c7c60d6b052a9bd50ebd0d88c2ff4a",
         "26:11": "c3ba28ea25c0f277dc70424bfa8768e95469a0071c306085a3c69c78369c6efd",
-        "26:12": "49c3b74bbd6aed42218671de9aa85cfc8445281af44d0f093023b86cb5381d8c",
+        "26:12": "b71df7131596b6a1bcefee1677cee5508a0da62ceeff9f0e6d6409cc7851ca53",
         "26:13": "934be37a52a186e2c4275c3f20676e4476c50bffd17772a975fd6423ac803df2",
         "26:14": "62e00d6f0f48cef246f9f262003372b4357a2f30650b866d85e0e8b8ec0a9575",
         "26:15": "2f57d080e845a362aea845afd9cc4f6b9e6a86b44f2321e813746e68db07b249",
@@ -31240,8 +32842,8 @@
         "26:17": "b44ef66067ca78a72b6adc3fc3cc909ab561863a1aafafdb2ab7b6e3d764362a",
         "26:18": "a31c36e463fc4cfab9fbb02f93347c2ea20963c8735795fa20cae97a0dd3d403",
         "26:19": "992aaa5753f24f3f0e811bb0f963873538042e8282f887672f0d7bbbf6bf9e7c",
-        "26:20": "602cf0deb77e2eb5a26fdf5cd0dfe9b91cb8f3990a771a6271b48dd14b14d995",
-        "26:21": "d2f2a02c7a71a007bbd6af84a7af7560e6b1e8f3326ad37e593dcb27021add56",
+        "26:20": "e8267aff9c78f5e9c6bec16a520f6a476b9d7bd138b452c5180b78faef3b7a26",
+        "26:21": "0921dc9f511374b477a74020b7da5d16424b1257ff48809d91ecde5e5a3bf0ca",
         "26:22": "cd7650cc5df322f20664172a65f10e2f857b349e9678dde345fc7c9aee4166b8",
         "26:23": "35b415671aaaeadc35748520bff93a34a411c8a071d167bf256a4e6b5d21d4da",
         "26:24": "edd996b0d4091be610024bbc9971e1f556b88e44178c7bc645cf17c5a9d550a2",
@@ -31280,7 +32882,7 @@
         "27:25": "f54c0c8be7cfd87c9acf63d1d0475f6900a8771bc3d0ca26f7931586bebbdddf",
         "27:26": "4e6caa1a07b836b4da5d10b9ba872c1e0de9ef33696fc52e6a72fb7043c7f4de",
         "27:27": "8cbbc349478360a20ea3b301ad222daa664930558e025b9a33fc387f3e8297f2",
-        "27:28": "f7bee89a72172d039f4021e80f93eccbdbc2b7077a2897163486c35797a1d8de",
+        "27:28": "0081879fc1cb82d572bd8ef0eb247575274192a6d221bc6f6d407771ce5c9def",
         "27:29": "a5b03caf5cda086ea14e40cf77b35113107e96a8731b67f2f8bf485789cbdc93",
         "27:30": "b7940a4c32527047dfc9d9ce39b076291b0edd890dd4344659f84626614ee1d8",
         "27:31": "4e7996aa122d3a4dec2122925776e58741e1730c61cad9085c9cf02e8a78c07d",
@@ -31298,11 +32900,11 @@
         "28:9": "b8289aaa1e6ead9200e6b90d4876f4c699e29289f7eba6806811d4bb82c50f7e",
         "28:10": "2523fddf43dee5dde77c349e71269a78344677946f4bc7b152c16d9fff6000f0",
         "28:11": "62d7db2c5150d6bf70220cdcbaea7bc6e17a17c2201518a1345c70d936d18949",
-        "28:12": "dcfe5f5ca58a943bc575f3654b21df5099cecfa574a04cff70437de804703bf6",
+        "28:12": "0d6cebef295f74f184f657b8bd0713d9bcb8ca0dd226093f2f5e682258ed5caa",
         "28:13": "d948c4c7aec6c7dec02439e282b5058a8ae35d12d79af6ffdf0b00be6957f278",
         "28:14": "21fee4dc130ee8b2fa03dde85fc408954221599503a51053007a7a32e09a4d3c",
         "28:15": "9a355553d3bbd0096d4df07113303976372cf75b1f1097512ff60023d6a9f5da",
-        "28:16": "46962ee7b8e815bd1b0720a88eccaf7b25695cd4afb0ce75455b905b2993dd2c",
+        "28:16": "c542e93bd65305c1434897e76acafc9e085ad36a313686272a0681b2a7557e94",
         "28:17": "1677226742b85137d8a899d3abb88142b35f21e10666d553bac3eca4d9069bf0",
         "28:18": "d0c4b6a31e0365b2f1491e69207d737f47d57ceacde43ddb6fcf13e0589a1ee2",
         "28:19": "3689d6b94f2b42846854957f940ff84c32049610c02db5cde5bc154bfcc35b73",
@@ -31317,7 +32919,7 @@
         "29:7": "70535dfa926ac04ad9cfb1f349950469ee4d71efad8704b0bda8c2d43894f60c",
         "29:8": "d523bd8dc01183fc24dc004ab7622d6a4424c16126af349d72f9f78426419a14",
         "29:9": "87534bca5fa3101ffb91ffc49762faf505b7e76addc4694ea51e8e373fb26abe",
-        "29:10": "b169b7f63a533651a2f2762e0fc4ea00c61177ef204eec13f20dcfeb2baa2bf7",
+        "29:10": "3c91f820e8fae09e1db393c9fb5d838dd4c5bf0d759fe2a39db30e563df26e62",
         "29:11": "03602846f15fa148fe484ac338eb5af079b688d9674c60ec0b2f8efe4d8f4945",
         "29:12": "75f1eac9ee5cb0c3ff7f37d101cfef9ae717a70316ae2a1c0c930566e939ca73",
         "29:13": "9f7b37b945d6f5ab86f9458a18389b165a300b173cdddca996e3b31de4b07b4d",
@@ -31544,9 +33146,9 @@
           "unresolved": 0
         }
       },
-      "added": 8335,
+      "added": 8336,
       "newImplicit": 334,
-      "explanations": 17023,
+      "explanations": 17033,
       "corrections": [
         {
           "chapter": 1,
@@ -31565,6 +33167,210 @@
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-chronicles 1:6."
         },
         {
+          "chapter": 1,
+          "verse": 19,
+          "original": [
+            [
+              38,
+              42
+            ]
+          ],
+          "retained": [
+            [
+              38,
+              42
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 1:19."
+        },
+        {
+          "chapter": 2,
+          "verse": 34,
+          "original": [
+            [
+              44,
+              51
+            ]
+          ],
+          "retained": [
+            [
+              44,
+              51
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 2:34."
+        },
+        {
+          "chapter": 2,
+          "verse": 42,
+          "original": [
+            [
+              110,
+              118
+            ]
+          ],
+          "retained": [
+            [
+              110,
+              113
+            ],
+            [
+              114,
+              118
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 2:42."
+        },
+        {
+          "chapter": 2,
+          "verse": 42,
+          "original": [
+            [
+              106,
+              109
+            ]
+          ],
+          "retained": [
+            [
+              106,
+              109
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 2:42."
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "original": [
+            [
+              0,
+              12
+            ]
+          ],
+          "retained": [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            0
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 3:21."
+        },
+        {
+          "chapter": 4,
+          "verse": 42,
+          "original": [
+            [
+              30,
+              38
+            ]
+          ],
+          "retained": [
+            [
+              30,
+              33
+            ],
+            [
+              34,
+              38
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 4:42."
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "original": [
+            [
+              21,
+              26
+            ]
+          ],
+          "retained": [
+            [
+              21,
+              26
+            ]
+          ],
+          "from": [
+            16
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 5:24."
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "original": [
+            [
+              72,
+              82
+            ]
+          ],
+          "retained": [
+            [
+              72,
+              75
+            ],
+            [
+              76,
+              82
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 5:26."
+        },
+        {
           "chapter": 6,
           "verse": 58,
           "original": [
@@ -31579,6 +33385,33 @@
           ],
           "to": [],
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-chronicles 6:58."
+        },
+        {
+          "chapter": 6,
+          "verse": 78,
+          "original": [
+            [
+              58,
+              67
+            ]
+          ],
+          "retained": [
+            [
+              58,
+              60
+            ],
+            [
+              61,
+              67
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 6:78."
         },
         {
           "chapter": 6,
@@ -31604,6 +33437,213 @@
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-chronicles 6:79."
         },
         {
+          "chapter": 8,
+          "verse": 40,
+          "original": [
+            [
+              86,
+              90
+            ]
+          ],
+          "retained": [
+            [
+              86,
+              90
+            ]
+          ],
+          "from": [
+            10
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 8:40."
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "original": [
+            [
+              144,
+              148
+            ]
+          ],
+          "retained": [
+            [
+              144,
+              148
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 10:2."
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "original": [
+            [
+              55,
+              61
+            ]
+          ],
+          "retained": [
+            [
+              55,
+              61
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 11:3."
+        },
+        {
+          "chapter": 12,
+          "verse": 38,
+          "original": [
+            [
+              142,
+              148
+            ]
+          ],
+          "retained": [
+            [
+              142,
+              148
+            ]
+          ],
+          "from": [
+            15
+          ],
+          "to": [
+            19
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 12:38."
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "original": [
+            [
+              43,
+              46
+            ]
+          ],
+          "retained": [
+            [
+              43,
+              46
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 14:14."
+        },
+        {
+          "chapter": 16,
+          "verse": 40,
+          "original": [
+            [
+              9,
+              24
+            ]
+          ],
+          "retained": [
+            [
+              15,
+              24
+            ]
+          ],
+          "from": [
+            5
+          ],
+          "to": [
+            5
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 16:40."
+        },
+        {
+          "chapter": 17,
+          "verse": 5,
+          "original": [
+            [
+              114,
+              118
+            ]
+          ],
+          "retained": [
+            [
+              114,
+              118
+            ]
+          ],
+          "from": [
+            14
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 17:5."
+        },
+        {
+          "chapter": 18,
+          "verse": 8,
+          "original": [
+            [
+              165,
+              170
+            ]
+          ],
+          "retained": [
+            [
+              165,
+              170
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            19
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 18:8."
+        },
+        {
+          "chapter": 19,
+          "verse": 2,
+          "original": [
+            [
+              192,
+              197
+            ]
+          ],
+          "retained": [
+            [
+              192,
+              197
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            21
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 19:2."
+        },
+        {
           "chapter": 20,
           "verse": 3,
           "original": [
@@ -31618,6 +33658,179 @@
           ],
           "to": [],
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-chronicles 20:3."
+        },
+        {
+          "chapter": 20,
+          "verse": 6,
+          "original": [
+            [
+              144,
+              147
+            ]
+          ],
+          "retained": [
+            [
+              144,
+              147
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 20:6."
+        },
+        {
+          "chapter": 21,
+          "verse": 26,
+          "original": [
+            [
+              170,
+              175
+            ]
+          ],
+          "retained": [
+            [
+              170,
+              175
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 21:26."
+        },
+        {
+          "chapter": 24,
+          "verse": 1,
+          "original": [
+            [
+              33,
+              41
+            ]
+          ],
+          "retained": [
+            [
+              33,
+              36
+            ],
+            [
+              37,
+              41
+            ]
+          ],
+          "from": [
+            3
+          ],
+          "to": [
+            0
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 24:1."
+        },
+        {
+          "chapter": 24,
+          "verse": 21,
+          "original": [
+            [
+              36,
+              44
+            ]
+          ],
+          "retained": [
+            [
+              36,
+              44
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 24:21."
+        },
+        {
+          "chapter": 26,
+          "verse": 21,
+          "original": [
+            [
+              48,
+              62
+            ]
+          ],
+          "retained": [
+            [
+              48,
+              51
+            ],
+            [
+              52,
+              62
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            3
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 26:21."
+        },
+        {
+          "chapter": 28,
+          "verse": 12,
+          "original": [
+            [
+              173,
+              187
+            ]
+          ],
+          "retained": [
+            [
+              173,
+              176
+            ],
+            [
+              177,
+              187
+            ]
+          ],
+          "from": [
+            12
+          ],
+          "to": [
+            15
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 28:12."
+        },
+        {
+          "chapter": 28,
+          "verse": 16,
+          "original": [
+            [
+              115,
+              121
+            ]
+          ],
+          "retained": [
+            [
+              115,
+              121
+            ]
+          ],
+          "from": [
+            7
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 28:16."
         },
         {
           "chapter": 29,
@@ -31643,6 +33856,29 @@
             17
           ],
           "evidence": "Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-chronicles 29:7."
+        },
+        {
+          "chapter": 29,
+          "verse": 10,
+          "original": [
+            [
+              28,
+              32
+            ]
+          ],
+          "retained": [
+            [
+              28,
+              32
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            3
+          ],
+          "evidence": "Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 29:10."
         }
       ],
       "unresolved": [],
@@ -90842,84 +93078,84 @@
     "kjv-reviewed/joshua/22.json": "e4e9400f61be66d74f83d918c10cc4d80ec3533b4e3dbfca8fd44a4c38ceac64",
     "kjv-reviewed/joshua/23.json": "1d59a7cbfbbfad703d2b96ae2de63440ced84ad71f98d3baf410d3db88aeec3d",
     "kjv-reviewed/joshua/24.json": "c43ac46b048c279e6c750a3a5f26da98ea5988c37bd7284f95f2c7ac3de5ec01",
-    "kjv-reviewed/judges/1.json": "ed05e253218e46b7bf50082d6ec3e3fd879383ac18f81f9aaf7c5f2417f14efb",
-    "kjv-reviewed/judges/2.json": "433736e9e7f9ad1a9b19bb9ec329094033551fd8b961449dfd3d748d790b4b9e",
-    "kjv-reviewed/judges/3.json": "a6fe213e9f9b391bef25aa3acb192385602a50103571cff39f4ce55f741363c3",
-    "kjv-reviewed/judges/4.json": "e4774c9fba2789d6f2c95c35e8d7eeed26d92a02fbff64119b0f7309dae413d9",
-    "kjv-reviewed/judges/5.json": "cf767ba00ac7f13f27ebb87d8f0977130289db90d6eb982136b2ee1f6017374b",
-    "kjv-reviewed/judges/6.json": "f966d83066ce148af1c9de3906547ef4d7cd6ae97965e94100212b38df6c9d98",
+    "kjv-reviewed/judges/1.json": "bc2a2a3879814ebe221dcae36b5fc45cb2f423bfad55b54a2bc259e5ca22785b",
+    "kjv-reviewed/judges/2.json": "76b7c795c5f53503f2cc1ac179ec09133fb9104456ce66bc017ba44d7fa490eb",
+    "kjv-reviewed/judges/3.json": "51dcd02c3b322d09d079ed2e6e313b2ae71373a17b91d0bd6eafff9427490269",
+    "kjv-reviewed/judges/4.json": "aca092f353e3b8ad4bae0d00571ac945010042cafbbacc2856abaa07d62c2b11",
+    "kjv-reviewed/judges/5.json": "2386dc7f171a323425f8057f14e2d6c442896b7138d344358670da12628b913a",
+    "kjv-reviewed/judges/6.json": "b8159a49209826c9d92ceed7a98acf97b519f7b0222214fbb5448b7f3d661902",
     "kjv-reviewed/judges/7.json": "f870ccea9456d9e24e896fa913ab6e5215dd89ba690e93cb895361ee56708c2e",
-    "kjv-reviewed/judges/8.json": "e1ca3a21437731ec035dff23f3ab64c00d1d55a59361917a3ed6f5d3ab9462f8",
-    "kjv-reviewed/judges/9.json": "cd15219335394e485ea4eee3fb54fb738fb213c86bcb54c5335779e5b875885a",
-    "kjv-reviewed/judges/10.json": "fbea0129ce34bb7048e6220ced71878330a54c76d89cec7cd3b129e2e5d050a5",
+    "kjv-reviewed/judges/8.json": "ea9370ae6e47ee4b73714c2fd0c7238e430bf4e75028d2d17cd14c4e7db9e9e4",
+    "kjv-reviewed/judges/9.json": "9b952e6fda639f0f92fb96e6ab18e0dea87e8f0ecf6d6ef9e63bd9be3f091e3d",
+    "kjv-reviewed/judges/10.json": "daf101eec670807445f6ecc427a88944c4856490efc4efe5045f6977c6c66661",
     "kjv-reviewed/judges/11.json": "9494744c420f37a789ac97c45b7e9200f636d177ab719dad42a6d9a4e5e4da0a",
-    "kjv-reviewed/judges/12.json": "d226d9aa2db9b2167ce38470bc6d580e4a0e3269a865b35bd4414146b38a6996",
-    "kjv-reviewed/judges/13.json": "b967ac106c945be385e485073341cdb52d71fa642dd2ef703e7ee8704da9ed63",
+    "kjv-reviewed/judges/12.json": "67e109f591847daa50ccb44fd21ed1a68b2326e6a40307f5b26091c27c366ff6",
+    "kjv-reviewed/judges/13.json": "9afede8948341502caab8648f04ec84453b6dc31cca4d1f7056e20ee00aeca3b",
     "kjv-reviewed/judges/14.json": "e6ab3316c7c95383872cbc3fc5aa1713db44858d55222d0d07f84541ad0df82c",
-    "kjv-reviewed/judges/15.json": "7a4fc290515e7c382aa78d68f93b54e8c43f70fc707afeb60f40771df3e1c712",
-    "kjv-reviewed/judges/16.json": "63a2ea3761bb9ca8975e8e5741f3fbe1f655bf7a8c2e1072e160cf84eedd0e15",
+    "kjv-reviewed/judges/15.json": "bd69fdc76f97f8fe6b23c6bd6a1e825941b2b446175d1949ae21c11f694d122f",
+    "kjv-reviewed/judges/16.json": "e763bce6778d80cb9562e6f280ec9daf28401575f9eae7608ed6d5c8c6bec6ae",
     "kjv-reviewed/judges/17.json": "a255ba4c236fbed47a0e17b5de2bcdce2da304e7d2a4389eada262954fb23579",
-    "kjv-reviewed/judges/18.json": "30434f34c08b66d6291409d8b08708177f9eb0d3aee6a003a71a91ab5601fcbd",
-    "kjv-reviewed/judges/19.json": "ca43a3def5e2b181c5933377db572ed589aad1f3e98677c8fd2da9cbe21d0851",
-    "kjv-reviewed/judges/20.json": "21cd3dbc3615e2e578b59fc5dcf6dbcea096caf4385e70703b30fc3edf990078",
-    "kjv-reviewed/judges/21.json": "7f2f31ff46e5f8845ba64d0d150f9d99921a1cd8c28024487818ba1ba60ae872",
+    "kjv-reviewed/judges/18.json": "126a51761cece88351c111381c26126c044ef0dfbf6ff7ef795b13ec768dd2c6",
+    "kjv-reviewed/judges/19.json": "302ce0b368c05f710f5cd510b36caa231a8bc6568f69751a7e4d85219561a71c",
+    "kjv-reviewed/judges/20.json": "e2294ac2b859d19e380ec4092cf54c830409739add5609bad245b1bbb7ebf23a",
+    "kjv-reviewed/judges/21.json": "2805ff9aed839b6929a9869b41d22e0225d4fa34420384a1ee92d1a82bbcbcee",
     "kjv-reviewed/ruth/1.json": "2d81e97c6082bd0730e674dd6af62af634d03c588356c281590109aef32a7325",
     "kjv-reviewed/ruth/2.json": "2de6e6ac2006283900a605e55a27abb82b917b3b781387338a74a3504e503f5d",
     "kjv-reviewed/ruth/3.json": "1dec2cfa2d87607d4d4f787f48e9b37bd33e021f4c5a079a45f75dccc054975f",
     "kjv-reviewed/ruth/4.json": "9e8680f124177c6d02eec97fbdd80f9a1e966202eec9fe31c58166e8add92329",
     "kjv-reviewed/2-samuel/1.json": "414d90783069d3e62b2762ed3a033e14450b5428374441816e69da648dc27739",
-    "kjv-reviewed/2-samuel/2.json": "83631078c580c615e852f9de9e890ab898a687becf33c7cae333aa6bfaba287e",
-    "kjv-reviewed/2-samuel/3.json": "67c9fd314ca67d238c9b7bdefed25c1a12bb364ae5ae3801def7ceeb137bcdae",
-    "kjv-reviewed/2-samuel/4.json": "9fa78430d6d44da89b33a85b21789800624530eb29a715cf9e2b2a42c2d9918f",
-    "kjv-reviewed/2-samuel/5.json": "7014044016bb6e75fdeb81a5ac708c6a7c095c4aa1695ea20de86ec273098872",
-    "kjv-reviewed/2-samuel/6.json": "cf580c3496298f8ff069b215496d87a2242f626849d95ec75c11651e3f429ef3",
-    "kjv-reviewed/2-samuel/7.json": "f4487d7f337ba67f1918703e51a3d65da741d15d535ea5865f324d227cab1b80",
+    "kjv-reviewed/2-samuel/2.json": "e41ca3d1e22dc49119cf7e9d7ddab3cee5f818fb5c900c60e47bfea77029f557",
+    "kjv-reviewed/2-samuel/3.json": "c8024f5674f16b84d2caaf69ea1ca133c1cdb2619730e32260ee5dc036f0c285",
+    "kjv-reviewed/2-samuel/4.json": "41b655b9c570feb9f7f8f686cedb7d332ddd55b77b1bdcaaf49801540066747e",
+    "kjv-reviewed/2-samuel/5.json": "23dfcf49daee984a3a7f8022201a71a62f642edc58875ff5e46b74a9a654c54f",
+    "kjv-reviewed/2-samuel/6.json": "8427dbac11a0280fc2c7dc0cbc598cba2a334a3613d468dcc6ee6084ae89cb23",
+    "kjv-reviewed/2-samuel/7.json": "1af233c9491298c4153b3dd5e756f7fb7ad4b68015ccc71538bdc1ff637c2252",
     "kjv-reviewed/2-samuel/8.json": "4e6ec13f6d8f79f40b10afac2b84f1bef9f6ad35785a773719495607e8afc263",
     "kjv-reviewed/2-samuel/9.json": "0f762b36f9322386000d02635be1fdc0fa49a35ab54ceb0dcb14c12133f8e1e2",
-    "kjv-reviewed/2-samuel/10.json": "cd4445a068b089769b1e7d7ef53d9fb29d53ba72d72edfa37a766e7d50d1dd8e",
+    "kjv-reviewed/2-samuel/10.json": "f12005235ebf70f00a72cea219f4c6032153d65257910666cca89a89f0b4fbbd",
     "kjv-reviewed/2-samuel/11.json": "73650ff63ea3a924a8b21cf1751e1b12d520caa92725db31529fe49fb95adbb7",
-    "kjv-reviewed/2-samuel/12.json": "fb13a0c4b2e3e679ca2ed69b4624cebc6d392bfa7fd192d41df7cb2284f3af8b",
-    "kjv-reviewed/2-samuel/13.json": "9c32f252daea1a1c7c9f4bd4cc9ce68797eb666c7d2b872de96f5023e581cc1b",
-    "kjv-reviewed/2-samuel/14.json": "dae7320a57fc6f1dafdf273029f525e4bd2233ac4291d2fd99da7ea7d10bfd06",
-    "kjv-reviewed/2-samuel/15.json": "defffdebfddbf2ba1d450280ba9695b06029612cd57fee9c0b7b8101b3524993",
-    "kjv-reviewed/2-samuel/16.json": "d3c239840de4e708598c06cfcf03b9898b69cc0d21b9229bbbdfcf6396bbabd8",
-    "kjv-reviewed/2-samuel/17.json": "9b9412421913459424a71c0c9deb20ec4267561128cd470df240c38423c577d2",
-    "kjv-reviewed/2-samuel/18.json": "eb7be7ede78a9eda013bc44ea7197a4acd0fbafc3e782df4430f5f90101dca30",
-    "kjv-reviewed/2-samuel/19.json": "71516f182fc8eff810337fbad510e92fc4b02de4496c71296abede893ac53ee0",
-    "kjv-reviewed/2-samuel/20.json": "a3c176ab0ceccc02138ac0e8ba1d97b53ee93afa1a00c97cfc449e5f489ae352",
-    "kjv-reviewed/2-samuel/21.json": "178e7c61dd28ae98c9cf0b31d4f7071019363c7804749acbe03e6d3d50576095",
-    "kjv-reviewed/2-samuel/22.json": "d41d1cfce56ace2570ce518cfd67b0cb29d3017ed2257960955f288ca89b2f1b",
-    "kjv-reviewed/2-samuel/23.json": "56c06c1277ec5e097b86c1a3a77f9392ed6285d54acb521c3029e801533776d9",
-    "kjv-reviewed/2-samuel/24.json": "f67d989b00a05f370ca73ea439d0e07f261c36bbc1272250c769e69f1e0bfc0d",
-    "kjv-reviewed/1-chronicles/1.json": "a8ccc849287c65569234535470ce6e787dbfc9626d437bd02c2981bef347b1ee",
-    "kjv-reviewed/1-chronicles/2.json": "4dfbbc68e8422f37388a69f85fbc7511cf0c5509d379c4c3c81a2f6df46e89bc",
-    "kjv-reviewed/1-chronicles/3.json": "0cc40a2e72ccff95c55315acde6027e786a9805348e49ec2c42c380507e92489",
-    "kjv-reviewed/1-chronicles/4.json": "2464089ff3988f0648e0e81f64e53270fa3b3006faf1bb67d64dbef1dffbc1e4",
-    "kjv-reviewed/1-chronicles/5.json": "2e042a06c08eaaeb0439f7dedabd01d49c1eddcbd2f2e361eed742258bfc0145",
-    "kjv-reviewed/1-chronicles/6.json": "c32f661e822fc3c7a7daa014b738342b382f55311682d3b4bf8f4a34e108ef32",
-    "kjv-reviewed/1-chronicles/7.json": "6cb45052969f212481fcadb3d7793940fb0f479c25006680d2ed1f04cfc0a54e",
-    "kjv-reviewed/1-chronicles/8.json": "f1bc8f92f45002db066ceb4071413d5eba07ba30b5993166b87a2de8a59069ba",
-    "kjv-reviewed/1-chronicles/9.json": "4e4de639a136908b04860c53a4376a3f8305830a72d76b36729a6de5b554d79a",
-    "kjv-reviewed/1-chronicles/10.json": "7cb2b3fa9ea3580905dec886b4a64e3002e36ad87045b8827ded830fd760396d",
-    "kjv-reviewed/1-chronicles/11.json": "f7578118c9b90ae26cbb9a6638e48502b0510da08797ee0c8f8e3eae6ee179a5",
-    "kjv-reviewed/1-chronicles/12.json": "578ce1f83d510db2b6a1169b7c18fa358a1624a04f70e5aeb35dc47c67999159",
+    "kjv-reviewed/2-samuel/12.json": "5b88f373334f143359c7adbcc2fde870add3ad4987152858f398499b68bfc350",
+    "kjv-reviewed/2-samuel/13.json": "2b1663b57ae4dae6cef4a4d4322f3711a82bc9d2f6dbcdc38215adedad9b610c",
+    "kjv-reviewed/2-samuel/14.json": "c21c45410093e05e080e5c5a02f3a437ddb49d2cf629b815d4d2766bb7c07d6c",
+    "kjv-reviewed/2-samuel/15.json": "d5410c83ec7f06831f261d8a683e8855b99df475009d4c37114c8addd33c79ef",
+    "kjv-reviewed/2-samuel/16.json": "701bacd8be937c5d47ea7fa07b89a02caa348b0eb0e9cc6dee08ceaac7e18a7d",
+    "kjv-reviewed/2-samuel/17.json": "b967e2f76d5240dec9e490977bf160b37ad6348ba267d203ad024192b0697198",
+    "kjv-reviewed/2-samuel/18.json": "e6450036e7cb3a143278e1c6936c4736027cf8843323bf9ad6100b80485b83d9",
+    "kjv-reviewed/2-samuel/19.json": "4f054e0d99179a5d19cfff4cf391751c32a9025c93b3cab48d00b71b40dddd01",
+    "kjv-reviewed/2-samuel/20.json": "bd7bfb0e8c19216fcb90e2e315e6118e798b1cbbec41d2c60206c26ded08c46a",
+    "kjv-reviewed/2-samuel/21.json": "38ca4757fc6929c3cefa02ff9fb3bc5b190437e068d611fe931f821f18a141fa",
+    "kjv-reviewed/2-samuel/22.json": "66c1ab9baeb99c5b36ae3fa5930e521c5c3afbebfc8dc6a6e247f9f2831c0ef1",
+    "kjv-reviewed/2-samuel/23.json": "454ac0791914faf49612975b5693efe7bc0390ddfb6d924883ce722228272381",
+    "kjv-reviewed/2-samuel/24.json": "e9f95a8592f31a938120e31628e77307408bbc2339ca80f5f348008a8753457b",
+    "kjv-reviewed/1-chronicles/1.json": "702a736d96a9edcee662b11b2928b18875d73f0ba1da0cf7be65ad594af35773",
+    "kjv-reviewed/1-chronicles/2.json": "3dd376ebd5e1ce32858a6c2657c0e1d1d2b1bf0ecd9e4f8375b01b36cc1fc55c",
+    "kjv-reviewed/1-chronicles/3.json": "1d993802b04947609fa363067580e0aa79d62536940d14fc181f921b16df98ef",
+    "kjv-reviewed/1-chronicles/4.json": "93b4ae8c78ecdfaba3695ff3e1d7d61c4f79cb81024d67b197d9b2f1e1ed4c0e",
+    "kjv-reviewed/1-chronicles/5.json": "e4eae899dae443ebb4a5dad12810e642b9e44780ec75354217728d5056debf71",
+    "kjv-reviewed/1-chronicles/6.json": "3204931a2c9becb84b2536a29099b8c8467b208e44959292a17447aaa7abb258",
+    "kjv-reviewed/1-chronicles/7.json": "ed1949de47de78c1f7ef3092f31e61f322ad0b8d32dc36294acd10000af43a6a",
+    "kjv-reviewed/1-chronicles/8.json": "767b244831e32d872844520ef1c680d415f398bb573322ab9a49156c1bc46c6f",
+    "kjv-reviewed/1-chronicles/9.json": "0ebbf9b479794c07d93accff64ab666efe2f9f69de7bb4ab73c8250b36ee312a",
+    "kjv-reviewed/1-chronicles/10.json": "2c8b6b8625b0ac5eaf09aa7ef8e83d3d644258d0cb4397421ad15450e4cf0e57",
+    "kjv-reviewed/1-chronicles/11.json": "2eaeef19bb5e4040196489d6a906855c7cca0fabf0bfa179dd8c5d1d39a19cfb",
+    "kjv-reviewed/1-chronicles/12.json": "01c49977f6b6f398e62088d95f16a2ea7c8d92459269a4806c53b0e2051b346d",
     "kjv-reviewed/1-chronicles/13.json": "89730248e8d6980574e274122b2f9425b7f0f9e1dc463f470ad09bbe1b826d90",
-    "kjv-reviewed/1-chronicles/14.json": "14d39b2d20e015c9d32d9804fbe00f0bb39b24b1e2ad6261aef0619fa125776f",
-    "kjv-reviewed/1-chronicles/15.json": "f70fefbac49578760eadfa0dcd4a303b0dfb3071c83ec30fb8116b0fe9202b89",
-    "kjv-reviewed/1-chronicles/16.json": "b2bc4acc397c2b267d402ce4648de06234084e55817d960dd19ced6734d452ac",
-    "kjv-reviewed/1-chronicles/17.json": "2c774009a84e2b553c3c2c36889440dcc73772f03952b03df1ccd6a4bd4dfa0b",
-    "kjv-reviewed/1-chronicles/18.json": "df2cca30db33c8449ca3149a182fe335b3acf6abc2660e62d24f676c6f2faed6",
-    "kjv-reviewed/1-chronicles/19.json": "ef69f17f462744e5610f44bd3654bef2e95d0f0d3e9fb95d2657cdbce65fb09d",
-    "kjv-reviewed/1-chronicles/20.json": "bdb7480db13ed34c453bccce8b22b91c91e1598e653e58d3cef45f0a8c230814",
-    "kjv-reviewed/1-chronicles/21.json": "d2e74238ab19ce8815fbeec3714488903833d00cb6ac74aac77a136e193ad43a",
+    "kjv-reviewed/1-chronicles/14.json": "c2b447b23c864c8c4d98cac490c37b248e6137c6cc790a33c9187ba9b489d9cc",
+    "kjv-reviewed/1-chronicles/15.json": "bf2210ecf60abadf964928f77456e1c86be6bc6e62ab0dd6380aa7f5ca479721",
+    "kjv-reviewed/1-chronicles/16.json": "2677266179c9239bec6982d9ac2b99e51699848e073861f82e8aac56fdce0aca",
+    "kjv-reviewed/1-chronicles/17.json": "ed42f6c0c40726d4a94db5c01ffd275960060cf8e7fc404093fec650e000f571",
+    "kjv-reviewed/1-chronicles/18.json": "5f3230ccca9c034c4cd21ddbf1c7b64c116e158fd092351281c1d18688f2ecc3",
+    "kjv-reviewed/1-chronicles/19.json": "3716fb2982dc0f030cebf3be40b37dc3b25d05ee111bf97957516fb9b85692ea",
+    "kjv-reviewed/1-chronicles/20.json": "95ac9ef17de689b6f83f0c6b32d1eab173d639e60a1794cec34e6ac50bb5fc90",
+    "kjv-reviewed/1-chronicles/21.json": "c8a46719b2514c7c52c2f9306c22771262a31e9513583ac5725e14c32217e2b9",
     "kjv-reviewed/1-chronicles/22.json": "016e8bbfb54c935e3eeb93c4ae16c2052a15f6a295bfb2b865d484ae97777d31",
     "kjv-reviewed/1-chronicles/23.json": "cc0ea1e9270dbde819139ccd3961ce3f0f6ec6473e091e0500c230d0cf4af5af",
-    "kjv-reviewed/1-chronicles/24.json": "2e530f0441effdb1ef63a4002c2ce998fd4e39e58781790b597a556f59a5ff56",
+    "kjv-reviewed/1-chronicles/24.json": "948399a0dc20ed697e66bb1f55639c7219f0a1820936ea96db7cc273d7c0017a",
     "kjv-reviewed/1-chronicles/25.json": "18dff13fbbfb952d1bd359e4f466d68def1bd22cf8f60a48521ded5d3d174a82",
-    "kjv-reviewed/1-chronicles/26.json": "edf2b3cdb607ca50b554d01e679502bb94bc4e8641cd1c466a27247d723ebd13",
-    "kjv-reviewed/1-chronicles/27.json": "eabeac6dc2ab8ec5af078861f6f41b13255ff32f60bcf202ab2acfe1abe794d6",
-    "kjv-reviewed/1-chronicles/28.json": "ae861fb5fc16a55b2081f2e344cfe3a61a5bc5515da3373bdea3bfb994d0fae2",
-    "kjv-reviewed/1-chronicles/29.json": "9739e6926dc1a548cded054f427a1b77276a1c93625edaa666bc9711d8018321",
+    "kjv-reviewed/1-chronicles/26.json": "a66c2559ea5cfad171964af33e10f9b8398629cebdef59ce9727dec7d6b2c5e7",
+    "kjv-reviewed/1-chronicles/27.json": "24a390e0629fc1a45fb72a306eb72416621ed98cab9632ca3ad24ff21ff31e03",
+    "kjv-reviewed/1-chronicles/28.json": "a3bb9dcac1e88f7469033acb800923e5bbfa6e02cdc5a6a377a310594aab3084",
+    "kjv-reviewed/1-chronicles/29.json": "6cbf7ab5836f63c2c2f36ddcddb67db4cba8953fde020bde9fd7c3bfa40cf888",
     "kjv-reviewed/ezra/1.json": "7ef43829e46045432c6e77b79a38e8990b69791ebfc04c1f451aafd76d8828d8",
     "kjv-reviewed/ezra/2.json": "68237b9123a4325378e554884812ce4e2a60625772ddf8c2eef60b3443de7227",
     "kjv-reviewed/ezra/3.json": "0fffb8904873da69518dce538dfb37855f19cefaf8940f9190e9be5eb63859ab",

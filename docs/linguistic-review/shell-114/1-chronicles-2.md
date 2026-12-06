@@ -1254,7 +1254,7 @@ Witness SHA-256: `65dbd0f27eb4f4920b3830794137ca07ca89f45edeeadd2a5efcf964d653d3
 | 5 | but | 4 5 | Joins the next expression with a contrast in this context. Here the source expression is (dm) / (if). |
 | 6 | daughters | 6 | Direct or indirect female offspring of humans or animals, either biologically or through adoption. |
 | 7 | And | 7 | Joins this clause or expression to the preceding one. Here the source expression is and to Sheshan. |
-| 8 | Sheshan | 2 | Sheshan names the person or place identified in this verse. |
+| 8 | Sheshan | 7 | Sheshan in this clause corresponds to and [belonged] to Sheshan at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 9 | had | 7 | Places the linked action before the narrative reference point. Here the source expression is and to Sheshan. |
 | 10 | a | 8 | Introduces one person, object or instance in the following expression. Here the source expression is a slave. |
 | 11 | servant | 8 | servant renders a slave in the expression “a servant”. |
@@ -1263,6 +1263,8 @@ Witness SHA-256: `65dbd0f27eb4f4920b3830794137ca07ca89f45edeeadd2a5efcf964d653d3
 | 14 | whose | 10 | whose renders and name his in the expression “whose name”. |
 | 15 | name | 10 | name renders and name his in the expression “whose name”. |
 | 17 | Jarha | 11 | Jarha names the person or place identified in this verse. |
+
+Ownership correction: `["8","2","8","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 2:34.
 
 ## 1-chronicles 2:35
 
@@ -1513,15 +1515,19 @@ Witness SHA-256: `2dc4b71769f897dc8f061ce6419ca88f25da1a6d09daaa247307eea2bd7cd4
 | 16 | father | 7 | father renders the father in the expression “father of”. |
 | 17 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the father. |
 | 18 | Ziph | 8 | Ziph names the person or place identified in this verse. |
-| 19 | and | 0 | Joins this clause or expression to the preceding one. Here the source expression is and the sons. |
-| 20 | the | 0 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and the sons. |
-| 21 | sons | 0 | The male children or descendants of the person named. The passage identifies this family group in a list or record. |
-| 22 | of | 0 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the sons. |
+| 19 | and | 9 | Connects this local clause or expression to the preceding one. Here the source expression is and the sons, at native position 9. |
+| 20 | the | 9 | Determines the noun in this local English expression. Here the source expression is and the sons, at native position 9. |
+| 21 | sons | 9 | sons in this clause corresponds to and the sons at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
+| 22 | of | 9 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and the sons, at native position 9. |
 | 23 | Mareshah | 10 | Mareshah names the person or place identified in this verse. |
 | 24 | the | - | “The” marks “father of Hebron” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |
 | 25 | father | 11 | father renders the father in the expression “father of”. |
 | 26 | of | 11 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the father. |
 | 27 | Hebron | 12 | Hebron names the person or place identified in this verse. |
+
+Ownership correction: `["20 21","0","20 21","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 2:42.
+
+Ownership correction: `["19","0","19","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 2:42.
 
 ## 1-chronicles 2:43
 

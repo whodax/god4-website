@@ -200,7 +200,10 @@ test('the new shell preserves activation, Bible caches and the exact required as
     '/js/word-study/controller.js':currentControllerDigest
   };
   for(const asset of requiredAssets){
-    const body=fs.readFileSync(path.join(root,fileFor(asset)));
+    // The generated files are checked against these exact readable sources by compact-runtime.unit.js.
+    // Keep historical narration/plan pins unchanged while comparing their preserved source bytes.
+    const sourceFile=['/js/bible/speech.js','/js/bible/plans.js'].includes(asset)?'tools/runtime-sources/'+path.basename(fileFor(asset)):fileFor(asset);
+    const body=fs.readFileSync(path.join(root,sourceFile));
     if(wordStudyPins[asset])expect(digest(Buffer.from(normalizeSource(body))),asset).toBe(wordStudyPins[asset]);
     else if(scrollbarPins[asset])expect(digest(Buffer.from(normalizeSource(body))),asset).toBe(scrollbarPins[asset]);
     else if(narrationPins[asset])expect(digest(Buffer.from(normalizeSource(body))),asset).toBe(narrationPins[asset]);
@@ -222,7 +225,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);
   }
   if(previous.version>=80){
-    const priorLoader='fd9c157bcd771c2787581302febd4e26eb1dfb00f4bed401e433094643ef362e';
+    const priorLoader=previous.version>=113?currentLoaderDigest:'fd9c157bcd771c2787581302febd4e26eb1dfb00f4bed401e433094643ef362e';
     expect(digest(Buffer.from(normalizeSource(prior[loaderPath])))).toBe(priorLoader);
     expect(digest(Buffer.from(normalizeSource(current[loaderPath])))).toBe(currentLoaderDigest);
   }
@@ -244,7 +247,8 @@ test('the new shell preserves activation, Bible caches and the exact required as
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));
   }
   if(previous.version===53) for(const asset of requiredAssets.filter(url=>![...discoveryAssets,...Object.keys(wordStudyPins),'/','/css/layout.css','/js/home-commandments.js','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js'].includes(url))){
-    expect(normalizeSource(fs.readFileSync(path.join(root,fileFor(asset)))),asset+' stays unchanged from production 53').toBe(normalizeSource(prior[new URL(asset,'http://localhost').pathname]));
+    const preservedFile=asset==='/js/bible/plans.js'?'tools/runtime-sources/plans.js':fileFor(asset);
+    expect(normalizeSource(fs.readFileSync(path.join(root,preservedFile))),asset+' stays unchanged from production 53').toBe(normalizeSource(prior[new URL(asset,'http://localhost').pathname]));
   }
   expect(normalizeSource(current[manifestPath])===normalizeSource(prior[manifestPath])).toBe(previous.version>=52);
 

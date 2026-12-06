@@ -179,7 +179,7 @@ Witness SHA-256: `c576777068da542595377db089a8f0993640b6564cba61e42015f288e7053c
 | 3 | saw | 0 | Process or action by which living creatures perceive something, primarily --though not necessarily exclusively-- with their eyes, either as a spontaneous incident or as the result of focusing the eyes on something. |
 | 4 | that | 1 | Connects the following clause or identifies the referent described by it. Here the source expression is (dm) that. |
 | 5 | ye | 2 | The KJV addresses the group as ye; the Hebrew pronominal suffix here is singular. |
-| 6 | delivered | 11 | delivered renders and he gave them in the expression “delivered and delivered them”. |
+| 6 | delivered | 3 | delivered in this clause corresponds to [were] a deliverer at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 8 | not | 2 | Negates the linked statement or command. Here the source expression is not you. |
 | 9 | I | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and I put. |
 | 10 | put | 4 | put renders and I put in the expression “I put”. |

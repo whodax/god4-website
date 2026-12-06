@@ -346,8 +346,8 @@ Witness SHA-256: `99d65e69c8e03d161704f2d23a9b6f1d869ee66ee1a8cace8bd1bec47c4200
 | 12 | to | 6 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is wilderness towards. |
 | 13 | the | 6 | Identifies the particular person, object or class named in the linked expression. Here the source expression is wilderness towards. |
 | 14 | wilderness | 6 | wilderness renders wilderness towards in the expression “to the wilderness”. |
-| 15 | men | 9 | men renders men in the expression “men of men of”. |
-| 16 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is men. |
+| 15 | men | 7 | men in this clause corresponds to the mighty [men] at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
+| 16 | of | 7 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the mighty [men], at native position 7. |
 | 17 | might | 8 | Expresses might as the grammatical relation or modifier of the linked expression. Here the source expression is of (the) strength. |
 | 19 | men | 9 | men renders men in the expression “men of men of”. |
 | 20 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is men. |
@@ -528,13 +528,13 @@ Witness SHA-256: `9a807b19c1044b230d1f400e54e85285755117d0c280049f163a28f33f5a9f
 | 12 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is one. |
 | 13 | the | 7 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the little. |
 | 14 | least | 7 | least renders the little in the expression “the least”. |
-| 16 | over | 1 | over renders from the descendants in the expression “of the sons of over over”. |
+| 16 | over | 6 | over in this clause corresponds to to a hundred at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 17 | an | 6 | Introduces one person, object or instance in the following expression. Here the source expression is to a hundred. |
 | 18 | hundred | 6 | hundred renders to a hundred in the expression “an hundred”. |
 | 19 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is and the great. |
 | 20 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and the great. |
 | 21 | greatest | 8 | greatest renders and the great in the expression “and the greatest”. |
-| 22 | over | 1 | over renders from the descendants in the expression “of the sons of over over”. |
+| 22 | over | 9 | over in this clause corresponds to [was one] to a thousand at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 23 | a | 9 | Introduces one person, object or instance in the following expression. Here the source expression is to a thousand. |
 | 24 | thousand | 9 | thousand renders to a thousand in the expression “a thousand”. |
 
@@ -1771,8 +1771,8 @@ Witness SHA-256: `42636046fe9ea14751112bd325881e61261c1ef4cc51c7af75c6f2db10e269
 | 25 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the remainder. |
 | 26 | rest | 18 | rest renders the remainder in the expression “the rest”. |
 | 27 | also | 16 | Expresses also as the grammatical relation or modifier of the linked expression. Here the source expression is and also. |
-| 28 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is Israel. |
-| 29 | Israel | 15 | Israel names the person or place identified in this verse. |
+| 28 | of | 19 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Israel, at native position 19. |
+| 29 | Israel | 19 | Israel in this clause corresponds to of Israel at native position 19, separately from its repeated English occurrence elsewhere in the verse. |
 | 31 | of | 21 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is one. |
 | 32 | one | 21 | one renders one in the expression “of one”. |
 | 33 | heart | 20 | heart renders a heart in the expression “heart”. |
@@ -1780,6 +1780,8 @@ Witness SHA-256: `42636046fe9ea14751112bd325881e61261c1ef4cc51c7af75c6f2db10e269
 | 35 | make | 22 | make renders to make king in the expression “to make king”. |
 | 36 | David | 24 | David names the person or place identified in this verse. |
 | 37 | king | 22 | king renders to make king in the expression “to make king”. |
+
+Ownership correction: `["29","15","29","19"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 12:38.
 
 ## 1-chronicles 12:39
 

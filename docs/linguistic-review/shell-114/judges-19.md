@@ -1442,8 +1442,8 @@ Witness SHA-256: `c4a7305e11e79174d791de5ba707b01076335dd31d2dd1fc03ead248bac776
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and he went out. |
-| 1 | the | 15 | The article identifies the noun or noun phrase as definite in this expression. |
-| 2 | man | 15 | A male adult animal or human being. |
+| 1 | the | 2 | Determines the noun in this local English expression. Here the source expression is the man, at native position 2. |
+| 2 | man | 2 | man in this clause corresponds to the man at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
 | 3 | the | - | English article; identified noun has no separate Hebrew article. |
 | 4 | master | 3 | master renders the master in the expression “master of”. |
 | 5 | of | 3 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the master. |
@@ -1479,6 +1479,10 @@ Witness SHA-256: `c4a7305e11e79174d791de5ba707b01076335dd31d2dd1fc03ead248bac776
 | 37 | not | 19 | Negates the linked statement or command. Here the source expression is do not. |
 | 38 | this | 23 | this renders (the) this in the expression “this”. |
 | 39 | folly | 22 | Foolish actions that show a lack of respect for God and/or one's fellow human beings. |
+
+Ownership correction: `["2","15","2","2"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 19:23.
+
+Ownership correction: `["1","15","1","2"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 19:23.
 
 ## judges 19:24
 
@@ -1790,8 +1794,8 @@ Witness SHA-256: `ca164a2a9af687da7c0fca6d65044456ace79d830869dadfded52f05e23893
 | 12 | none | 4 | none renders and there not in the expression “But none”. |
 | 13 | answered | 5 | answered renders answered in the expression “answered”. |
 | 14 | Then | 6 | Connects this action with the preceding event in the narrative. Here the source expression is and he took her. |
-| 15 | the | 10 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the man. |
-| 16 | man | 10 | man renders the man in the expression “the man the man”. |
+| 15 | the | 6 | Determines the noun in this local English expression. Here the source expression is and he took her, at native position 6. |
+| 16 | man | 6 | The first man identifies the subject of the Hebrew verb he took her; the explicit Hebrew noun man occurs later with arose. |
 | 17 | took | 6 | took renders and he took her in the expression “Then took her”. |
 | 18 | her | 6 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he took her. |
 | 20 | upon | 7 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is on. |
@@ -1927,8 +1931,8 @@ Witness SHA-256: `a123e32192d88700f600b88386300f8ddfa1d3f063f5920c698abfcb0b37bc
 | 16 | nor | 6 | Extends a preceding negation to the coordinated expression. Here the source expression is and not. |
 | 17 | seen | 7 | seen renders it has been seen in the expression “seen”. |
 | 18 | from | 9 | Expresses from as the grammatical relation or modifier of the linked expression. Here the source expression is (to) from the day. |
-| 19 | the | 16 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the day. |
-| 20 | day | 16 | day renders the day in the expression “the day day”. |
+| 19 | the | 9 | Determines the noun in this local English expression. Here the source expression is (to) from the day, at native position 9. |
+| 20 | day | 9 | day in this clause corresponds to (to) from the day at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 21 | that | - | English introduces a relative clause about the exodus; Hebrew uses an infinitive coming up. |
 | 22 | the | 11 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the people. |
 | 23 | children | 11 | children renders the people in the expression “the children of”. |
@@ -1952,5 +1956,7 @@ Witness SHA-256: `a123e32192d88700f600b88386300f8ddfa1d3f063f5920c698abfcb0b37bc
 | 41 | advice | 21 | Counsel or deliberate about what should be done. |
 | 42 | and | 22 | Joins this clause or expression to the preceding one. Here the source expression is and speak. |
 | 43 | speak | 22 | speak renders and speak in the expression “and speak”. |
+
+Ownership correction: `["19 20","16","19 20","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 19:30.
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

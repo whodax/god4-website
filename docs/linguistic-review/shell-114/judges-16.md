@@ -791,7 +791,7 @@ Witness SHA-256: `658bc0f316271395eb2fbed5ed8c41522072f1e4ccd503a667d23632001b97
 | 20 | bound | 14 | bound renders will you be bound in the expression “thou mightest be bound”. |
 | 21 | And | 15 | Joins this clause or expression to the preceding one. Here the source expression is and he said. |
 | 22 | he | 15 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he said. |
-| 23 | said | 0 | Addressed the person or people named next. The words after the comma give the message spoken to them. |
+| 23 | said | 15 | said in this clause corresponds to and he said at native position 15, separately from its repeated English occurrence elsewhere in the verse. |
 | 24 | unto | 16 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to her. |
 | 25 | her | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to her. |
 | 26 | If | 17 | Expresses If as the grammatical relation or modifier of the linked expression. Here the source expression is if. |
@@ -806,6 +806,8 @@ Witness SHA-256: `658bc0f316271395eb2fbed5ed8c41522072f1e4ccd503a667d23632001b97
 | 35 | with | 23 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with. |
 | 36 | the | 24 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the web. |
 | 37 | web | 24 | web renders the web in the expression “the web”. |
+
+Ownership correction: `["23","0","23","15"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 16:13.
 
 ## judges 16:14
 
@@ -1975,9 +1977,9 @@ Witness SHA-256: `94fb5981e0265e37701ff99a7489f4414831ae10fd9bc66c696d83670d4fe2
 | 4 | all | 2 | The whole of what is specified here as “the house” is included. |
 | 5 | the | 2 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and all. |
 | 6 | house | 3 | house renders the household in the expression “house”. |
-| 7 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is father his. |
-| 8 | his | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is father his. |
-| 9 | father | 16 | The ancestor whose family household or line is named here. |
+| 7 | of | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is his father his, at native position 4. |
+| 8 | his | 4 | Identifies the participant or possessor expressed in this local source form. Here the source expression is his father his, at native position 4. |
+| 9 | father | 4 | father in this clause corresponds to his father his at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 10 | came | 0 | came renders and they went down in the expression “Then came down”. |
 | 11 | down | 0 | down renders and they went down in the expression “Then came down”. |
 | 12 | and | 5 | Joins this clause or expression to the preceding one. Here the source expression is and they carried. |
@@ -2006,5 +2008,7 @@ Witness SHA-256: `94fb5981e0265e37701ff99a7489f4414831ae10fd9bc66c696d83670d4fe2
 | 36 | Israel | 20 | Israel names the person or place identified in this verse. |
 | 37 | twenty | 21 | Gives the number 20 in the expression “twenty years.” |
 | 38 | years | 22 | The time period representing a full cycle of seasons, calculated as a sequence of twelve months, though adjusted on a regular basis by adding a thirteenth month. |
+
+Ownership correction: `["7 8 9","16","7 8 9","4"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 16:31.
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

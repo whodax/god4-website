@@ -1249,8 +1249,8 @@ Witness SHA-256: `8b0671d7bff17f6d0fb2918ffcd62fe432c882420e4e4e3bebe6b969e83597
 | 13 | many | 8 | many renders and had many in the expression “and had many”. |
 | 14 | sons | 9 | sons renders children in the expression “sons sons”. |
 | 15 | and | 10 | Joins this clause or expression to the preceding one. Here the source expression is and children. |
-| 16 | sons | 9 | sons renders children in the expression “sons sons”. |
-| 17 | sons | 10 | sons renders and children in the expression “and sons”. |
+| 16 | sons | 10 | sons in this clause corresponds to and children at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
+| 17 | sons | 11 | The last sons in sons’ sons denotes grandchildren, the descendants of the children, at the third Hebrew children token in this clause. |
 | 18 | an | 12 | Introduces one person, object or instance in the following expression. Here the source expression is one hundred. |
 | 19 | hundred | 12 | hundred renders one hundred in the expression “an hundred”. |
 | 20 | and | 13 | Joins this clause or expression to the preceding one. Here the source expression is and fifty. |
@@ -1262,5 +1262,7 @@ Witness SHA-256: `8b0671d7bff17f6d0fb2918ffcd62fe432c882420e4e4e3bebe6b969e83597
 | 27 | sons | 16 | Male descendants or members of the family line named next. |
 | 28 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the descendants. |
 | 29 | Benjamin | 17 | Benjamin names the person or place identified in this verse. |
+
+Ownership correction: `["17","10","17","11"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 8:40.
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

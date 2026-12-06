@@ -428,8 +428,8 @@ Witness SHA-256: `7d491d0bfb313ac26aaa586a730b0570a155789703be8a999d684039497abb
 | 21 | and | 11 | Joins this clause or expression to the preceding one. Here the source expression is and four. |
 | 22 | twenty | 10 | twenty renders twenty in the expression “twenty”. |
 | 23 | six | 8 | six renders six in the expression “six and six”. |
-| 27 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is six. |
-| 28 | six | 8 | six renders six in the expression “six and six”. |
+| 27 | and | 9 | Connects this local clause or expression to the preceding one. Here the source expression is and six, at native position 9. |
+| 28 | six | 9 | six in this clause corresponds to and six at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 32 | and | 13 | Joins this clause or expression to the preceding one. Here the source expression is he. |
 | 33 | he | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he. |
 | 34 | also | 12 | Expresses also as the grammatical relation or modifier of the linked expression. Here the source expression is and also. |
@@ -439,6 +439,8 @@ Witness SHA-256: `7d491d0bfb313ac26aaa586a730b0570a155789703be8a999d684039497abb
 | 38 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is to the Rapha. |
 | 39 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is to the Rapha. |
 | 40 | giant | 15 | The Rapha or Rephaite giant lineage. |
+
+Ownership correction: `["28","8","28","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 20:6.
 
 ## 1-chronicles 20:7
 

@@ -6,18 +6,20 @@ Shell 114 completes Judges, 1 Chronicles and 2 Samuel: 74 chapters, 2,255 verses
 
 | Book | Chapters | Verses | Eligible | Literal | Implicit or interpretive | Unresolved | Lexical definitions |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Judges | 21 | 618 | 18,410 | 17,856 | 554 | 0 | 8,601 |
+| Judges | 21 | 618 | 18,410 | 17,855 | 555 | 0 | 8,601 |
 | 1 Chronicles | 29 | 942 | 19,465 | 18,953 | 512 | 0 | 9,924 |
-| 2 Samuel | 24 | 695 | 19,920 | 19,623 | 297 | 0 | 9,852 |
-| Total | 74 | 2,255 | 57,795 | 56,432 | 1,363 | 0 | 28,377 |
+| 2 Samuel | 24 | 695 | 19,920 | 19,623 | 297 | 0 | 9,851 |
+| Total | 74 | 2,255 | 57,795 | 56,431 | 1,364 | 0 | 28,376 |
 
-Lexical definitions are a subset of contextual explanations. Function words, grammar, supplied senses and interpretive differences receive explanations without inventing a literal correspondence. The compiler records seven corrections to inherited groups and exact prior wording guards for changed contextual explanations. [Publication and correction ledger](shell-114-kjv-book-publication.json) · [Ranked inventory](shell-114-kjv-ranked-inventory.json)
+Lexical definitions are a subset of contextual explanations. Function words, grammar, supplied senses and interpretive differences receive explanations without inventing a literal correspondence. The compiler records 96 corrections to inherited groups and exact prior wording guards for changed contextual explanations. [Publication and correction ledger](shell-114-kjv-book-publication.json) · [Ranked inventory](shell-114-kjv-ranked-inventory.json)
 
-The Old Testament now has 26 completed books, 312 chapters and 7,736 verses. Of 587,409 eligible OT occurrences, 365,016 have literal positions, 7,666 have implicit explanations and 214,727 remain unresolved outside completed books. The New Testament retains 176,225 literal correspondences plus 81 implicit explanations, covering all 176,306 eligible occurrences. All 238 previously completed chapter shards, all 36 other ranked book rows, all eight other Reader editions and the 86-book Ethiopian collection are preserved. Scripture, Reader design, typography and colors are unchanged. The original local modification to `tests/word-study-kjv-scopes.spec.js` remains unstaged and excluded from commits. [Preservation checks](shell-114-preservation.json)
+The Old Testament now has 26 completed books, 312 chapters and 7,736 verses. Of 587,409 eligible OT occurrences, 365,015 have literal positions, 7,667 have implicit explanations and 214,727 remain unresolved outside completed books. The New Testament retains 176,225 literal correspondences plus 81 implicit explanations, covering all 176,306 eligible occurrences. All 238 previously completed chapter shards, all 36 other ranked book rows, all eight other Reader editions and the 86-book Ethiopian collection are preserved. Scripture, Reader design, typography and colors are unchanged. The original local modification to `tests/word-study-kjv-scopes.spec.js` remains unstaged and excluded from commits. [Preservation checks](shell-114-preservation.json)
 
 ## Source evidence and linguistic review
 
 Each new verse has an exact KJV fingerprint, positioned native witness and occurrence decisions. The source ledger pins MorphHB, OET, MACULA and the independent JPS 1917 comparison. Shared Hebrew ancestry means agreement among machine-readable sources is supporting evidence, not an independent linguistic verdict. [Source versions and comparison coverage](shell-114-kjv-book-sources.json)
+
+A browser-detected repeated-word error triggered a broader audit of 153 repeated-content groups. Source-backed corrections separate repeated names, nouns and verbs by clause, with 159 logged occurrence decisions plus the separately recorded first-son, grandchildren and grammar corrections. The 116 dependent grammatical decisions separately check conjunctions, possessors, articles, prepositions and verbal participants. One unnamed English subject is explained as implicit against the Hebrew passive construction. Legitimate shared predicates remain linked. [Repeated-occurrence evidence](shell-114-repeated-occurrences.json)
 
 The preparation tool handles the Hebrew numbering boundaries in 1 Chronicles 6 and 12, including the two Hebrew verses combined in KJV 12:4, and the 2 Samuel 18:33–19 boundary. Exact native sequence guards apply before positioned evidence is accepted. Thirty-eight traditional readings have separate guarded identities; the written witness is never replaced. A different name or unsupported interpretive reading receives a contextual note without false gold. Examples include Riphath/Diphath, Vashni/“and the second,” the Judges 3:22 discharge expression and the copper or bronze sense behind “steel” in 2 Samuel 22:35.
 

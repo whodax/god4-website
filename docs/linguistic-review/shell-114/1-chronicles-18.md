@@ -396,7 +396,9 @@ Witness SHA-256: `90b647982bd0656c7b23bb524f2f4218506fbbb5f1f5abc2035a0eb0b096d0
 | 24 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the articles. |
 | 25 | vessels | 18 | vessels renders the articles in the expression “and the vessels of”. |
 | 26 | of | 18 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the articles. |
-| 27 | brass | 6 | brass renders bronze in the expression “brass brass”. |
+| 27 | brass | 19 | brass in this clause corresponds to of (the) bronze at native position 19, separately from its repeated English occurrence elsewhere in the verse. |
+
+Ownership correction: `["27","6","27","19"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 18:8.
 
 ## 1-chronicles 18:9
 

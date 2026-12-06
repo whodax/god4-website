@@ -623,9 +623,9 @@ Witness SHA-256: `55cf38b2cfd00b6546100c0f20058e3113842ef45b3a7657ffd705ca007a0f
 |---|---|---|---|
 | 0 | Wherefore | 0 | Wherefore renders and he blessed in the expression “Wherefore”. |
 | 1 | David | 1 | David names the person or place identified in this verse. |
-| 2 | blessed | 9 | blessed renders blessed in the expression “blessed Blessed”. |
+| 2 | blessed | 0 | blessed in this clause corresponds to and he blessed at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 3 | the | - | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |
-| 4 | LORD | 11 | The personal name of Israel’s God, YHWH. In this verse it identifies God as the one speaking or giving a command. |
+| 4 | LORD | 3 | LORD in this clause corresponds to Yahweh at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 5 | before | 5 | Expresses before as the grammatical relation or modifier of the linked expression. Here the source expression is of all. |
 | 6 | all | 5 | all renders of all in the expression “before all”. |
 | 7 | the | 6 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the assembly. |
@@ -645,6 +645,8 @@ Witness SHA-256: `55cf38b2cfd00b6546100c0f20058e3113842ef45b3a7657ffd705ca007a0f
 | 22 | ever | 15 | ever renders from antiquity in the expression “for ever”. |
 | 23 | and | 16 | Joins this clause or expression to the preceding one. Here the source expression is and until. |
 | 24 | ever | 17 | ever renders perpetuity in the expression “ever”. |
+
+Ownership correction: `["4","11","4","3"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 29:10.
 
 ## 1-chronicles 29:11
 

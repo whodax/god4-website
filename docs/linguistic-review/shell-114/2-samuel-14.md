@@ -694,9 +694,11 @@ Witness SHA-256: `463446f2a938e44eccb19aa9dd2d12be41fd8f9b1dd00e73015ff3643b9d4b
 | 17 | king | 7 | king renders the king in the expression “the king on”. |
 | 18 | And | 9 | Joins this clause or expression to the preceding one. Here the source expression is and he said. |
 | 19 | he | 9 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he said. |
-| 20 | said | 0 | To speak the words being introduced in this passage. |
+| 20 | said | 9 | said in this clause corresponds to and he said at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 21 | Say | 10 | Say renders speak in the expression “Say”. |
 | 22 | on | 7 | Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is the king. |
+
+Ownership correction: `["20","0","20","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 14:12.
 
 ## 2-samuel 14:13
 
@@ -750,7 +752,7 @@ Witness SHA-256: `3f099a28d279a9997e6c37a8e1ce296bf21cc64ece36c7171556b236717a1f
 | 20 | doth | 8 | Forms the English present-tense expression with the linked predicate. Here the source expression is and because has spoken. |
 | 21 | speak | 8 | speak renders and because has spoken in the expression “doth speak”. |
 | 22 | this | 4 | this renders like this in the expression “thing this thing”. |
-| 23 | thing | 4 | thing renders like this in the expression “thing this thing”. |
+| 23 | thing | 10 | thing in this clause corresponds to the word at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 24 | as | 12 | As one which is faulty renders like a guilty person in the woman’s charge. |
 | 25 | one | 12 | As one which is faulty renders like a guilty person in the woman’s charge. |
 | 26 | which | 12 | As one which is faulty renders like a guilty person in the woman’s charge. |
@@ -1025,8 +1027,8 @@ Witness SHA-256: `d9578bbfaac7eeef763e3f4adbf3ea7227b3dd5f0622ba266ad53bc5c28589
 | 16 | as | 9 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is like the angel. |
 | 17 | an | - | English article; identified noun has no separate Hebrew article. |
 | 18 | angel | 9 | A human or supernatural being who carries a message on behalf of someone else. |
-| 19 | of | 18 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is God your. |
-| 20 | God | 18 | Generic term for a supernatural being, worshiped by individuals or entire nations. |
+| 19 | of | 10 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of (the) God, at native position 10. |
+| 20 | God | 10 | God in this clause corresponds to of (the) God at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 21 | so | 11 | so renders so in the expression “so”. |
 | 23 | my | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is lord my. |
 | 24 | lord | 12 | A respectful title used by someone addressing or speaking about the king. |
@@ -1046,6 +1048,8 @@ Witness SHA-256: `d9578bbfaac7eeef763e3f4adbf3ea7227b3dd5f0622ba266ad53bc5c28589
 | 38 | be | 19 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is may he be. |
 | 39 | with | 20 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with you. |
 | 40 | thee | 20 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with you. |
+
+Ownership correction: `["20","18","20","10"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 14:17.
 
 ## 2-samuel 14:18
 
@@ -1645,8 +1649,8 @@ Witness SHA-256: `a9de95634e6b4198c49d3b4c4bf45c0f0d4a331de326f41d7992a6364938ea
 | 30 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the hair. |
 | 31 | hair | 15 | The fine thread-like strands growing from the skin of humans and certain animals. |
 | 32 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the hair. |
-| 33 | his | 2 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is head his. |
-| 34 | head | 2 | head renders head his in the expression “his head his head”. |
+| 33 | his | 16 | Identifies the participant or possessor expressed in this local source form. Here the source expression is his head his, at native position 16. |
+| 34 | head | 16 | head in this clause corresponds to his head his at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
 | 35 | at | 13 | At introduces the measured amount as a complement of weighed. |
 | 36 | two | 17 | two renders two hundred in the expression “two hundred”. |
 | 37 | hundred | 17 | Contributes 100 as a number or counting unit in the expression “two hundred shekels.” |
@@ -1655,6 +1659,8 @@ Witness SHA-256: `a9de95634e6b4198c49d3b4c4bf45c0f0d4a331de326f41d7992a6364938ea
 | 40 | the | 20 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the king. |
 | 41 | king’s | 20 | king’s renders of the king in the expression “the king’s”. |
 | 42 | weight | 19 | weight renders by the weight in the expression “after weight”. |
+
+Ownership correction: `["33 34","2","33 34","16"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 14:26.
 
 ## 2-samuel 14:27
 

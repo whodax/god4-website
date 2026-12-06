@@ -1296,7 +1296,7 @@ Witness SHA-256: `0071ccac2c60f70953a2288dd26ec48a3a2f757a3163bd2228191d6bbda1bf
 | 5 | and | 2 | Joins this clause or expression to the preceding one. Here the source expression is and the sycamores. |
 | 6 | the | 2 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and the sycamores. |
 | 7 | sycomore | 2 | sycomore renders and the sycamores in the expression “and the sycomore”. |
-| 8 | trees | 1 | trees renders the olive trees in the expression “the olive trees trees”. |
+| 8 | trees | 2 | trees in this clause corresponds to and the sycamores at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
 | 9 | that | 3 | Connects the following clause or identifies the referent described by it. Here the source expression is which. |
 | 11 | in | 4 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in shephelah. |
 | 12 | the | 4 | The Shephelah, the lowland region. |

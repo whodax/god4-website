@@ -1068,7 +1068,7 @@ Witness SHA-256: `2309cd3172a2818bf1bdd6cf43f2c24f966d80b6d8397152710fc22909144c
 | 19 | Beriah | 9 | Beriah names the person or place identified in this verse. |
 | 20 | because | 10 | Expresses because as the grammatical relation or modifier of the linked expression. Here the source expression is (dm). |
 | 21 | it | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is it was. |
-| 22 | went | 0 | went renders and he went in the expression “he went went”. |
+| 22 | went | 12 | Went forms the English expression it went evil with his house; the Hebrew predicate is it was, with the distress expression in the preceding token. |
 | 23 | evil | 11 | evil renders in distress in the expression “evil”. |
 | 24 | with | 13 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is in house his. |
 | 25 | his | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is in house his. |

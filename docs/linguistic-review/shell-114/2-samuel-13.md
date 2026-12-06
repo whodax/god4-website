@@ -1332,12 +1332,14 @@ Witness SHA-256: `dac5dc11ed5ab846a7db162a69e7006ed9bf59d2df767ab49b4227b7ac4474
 | 17 | beside | 9 | beside renders near in the expression “beside”. |
 | 18 | Ephraim | 10 | Ephraim names the person or place identified in this verse. |
 | 19 | and | 11 | Joins this clause or expression to the preceding one. Here the source expression is and he/it called. |
-| 20 | Absalom | 5 | Absalom names the person or place identified in this verse. |
+| 20 | Absalom | 12 | Absalom in this clause corresponds to אַבְשָׁל֖וֹם at native position 12, separately from its repeated English occurrence elsewhere in the verse. |
 | 21 | invited | 11 | invited renders and he/it called in the expression “and invited”. |
 | 22 | all | 13 | The whole of what is specified here as “the king’s” is included. |
 | 23 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 24 | king’s | 15 | king’s renders the king in the expression “the king’s”. |
 | 25 | sons | 14 | sons renders the sons of in the expression “sons”. |
+
+Ownership correction: `["20","5","20","12"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 13:23.
 
 ## 2-samuel 13:24
 
@@ -1591,8 +1593,8 @@ Witness SHA-256: `17beb4197fc216b643ab4fae34149518ea0d2b85765994c2c453be1682457b
 |---|---|---|---|
 | 0 | Now | 1 | Expresses Now as the grammatical relation or modifier of the linked expression. Here the source expression is Absalom. |
 | 1 | Absalom | 1 | Absalom names the person or place identified in this verse. |
-| 2 | had | 23 | Places the linked action before the narrative reference point. Here the source expression is I have commanded. |
-| 3 | commanded | 23 | commanded renders I have commanded in the expression “had commanded have commanded”. |
+| 2 | had | 0 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and he commanded, at native position 0. |
+| 3 | commanded | 0 | commanded in this clause corresponds to and he commanded at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 4 | his | 3 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is servants his. |
 | 5 | servants | 3 | servants renders servants his in the expression “his servants”. |
 | 6 | saying | 4 | To speak the words being introduced in this passage. |
@@ -1629,6 +1631,8 @@ Witness SHA-256: `17beb4197fc216b643ab4fae34149518ea0d2b85765994c2c453be1682457b
 | 37 | and | 26 | Joins this clause or expression to the preceding one. Here the source expression is and become. |
 | 38 | be | 25 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is be strong. |
 | 39 | valiant | 28 | valiant renders of strength in the expression “valiant”. |
+
+Ownership correction: `["3","23","3","0"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 13:28.
 
 ## 2-samuel 13:29
 
@@ -2104,8 +2108,8 @@ Witness SHA-256: `59b8ba1449614e8f65ea4dc23aa7d78c7e0812344387ba4893a89bd0e13269
 | 23 | up | 7 | up renders and they lifted up in the expression “and lifted up”. |
 | 24 | their | 8 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is voice their. |
 | 25 | voice | 8 | An audible cry or speech made loudly, as described in the passage. |
-| 26 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is they wept. |
-| 27 | wept | 14 | wept renders they wept in the expression “and wept wept”. |
+| 26 | and | 9 | Connects this local clause or expression to the preceding one. Here the source expression is and they wept, at native position 9. |
+| 27 | wept | 9 | wept in this clause corresponds to and they wept at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 28 | and | 5 | Joins this clause or expression to the preceding one. Here the source expression is of the king. |
 | 29 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the king. |
 | 30 | king | 5 | king renders of the king in the expression “the king’s and the king”. |
@@ -2117,6 +2121,8 @@ Witness SHA-256: `59b8ba1449614e8f65ea4dc23aa7d78c7e0812344387ba4893a89bd0e13269
 | 36 | wept | 14 | wept renders they wept in the expression “and wept wept”. |
 | 37 | very | 17 | very renders very in the expression “very sore”. |
 | 38 | sore | 17 | Sore means intensely or greatly, modifying their weeping. |
+
+Ownership correction: `["27","14","27","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 13:36.
 
 ## 2-samuel 13:37
 

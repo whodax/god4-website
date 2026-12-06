@@ -629,9 +629,9 @@ Witness SHA-256: `42cf369b49d7b3afcc2385c10088572ce7f0b796d081f5c41714d2bd7244fc
 | 39 | thy | 23 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is your servant your. |
 | 40 | servant | 23 | servant renders your servant your in the expression “of thy servant”. |
 | 41 | for | 24 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is (dm). |
-| 42 | I | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I have done. |
-| 43 | have | 16 | Forms the English verbal expression with the linked predicate. Here the source expression is I have done. |
-| 44 | done | 16 | done renders I have done in the expression “I have done I have done”. |
+| 42 | I | 25 | Identifies the participant or possessor expressed in this local source form. Here the source expression is I have acted foolishly, at native position 25. |
+| 43 | have | 25 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is I have acted foolishly, at native position 25. |
+| 44 | done | 25 | done in this clause corresponds to I have acted foolishly at native position 25, separately from its repeated English occurrence elsewhere in the verse. |
 | 45 | very | 26 | very renders exceedingly in the expression “very”. |
 | 46 | foolishly | 25 | foolishly renders I have acted foolishly in the expression “foolishly”. |
 
@@ -1006,7 +1006,7 @@ Witness SHA-256: `18f68c3059a2658fadd3ace3862401c25726fd5053fb94695e4646b09bfae7
 | 4 | stretched | 0 | stretched renders and he stretched out in the expression “And stretched out”. |
 | 5 | out | 0 | Expresses out as the grammatical relation or modifier of the linked expression. Here the source expression is and he stretched out. |
 | 6 | his | 1 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is his/its hand. |
-| 7 | hand | 16 | The physical hand or hands used in the action described here. |
+| 7 | hand | 1 | hand in this clause corresponds to his/its hand at native position 1, separately from its repeated English occurrence elsewhere in the verse. |
 | 8 | upon | 3 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is יְרֽוּשָׁלִַם֮. |
 | 9 | Jerusalem | 3 | Jerusalem names the person or place identified in this verse. |
 | 10 | to | 4 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to destroy it. |
@@ -1049,6 +1049,8 @@ Witness SHA-256: `18f68c3059a2658fadd3ace3862401c25726fd5053fb94695e4646b09bfae7
 | 48 | the | 23 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the. |
 | 49 | Jebusite | 23 | Jebusite names the person or place identified in this verse. |
 | 47 | Araunah | alternate | The KJV expression Araunah follows the traditional Hebrew reading הָ/אֲרַ֥וְנָה; the written source form ה/אורנה remains separately preserved. |
+
+Ownership correction: `["7","16","7","1"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 24:16.
 
 Traditional-reading IDs: `["wlc-2-samuel-24-16-22-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-114-kjv-book-sources.json).
 
@@ -1111,8 +1113,8 @@ Witness SHA-256: `1692b3bc8c2aa08bbbcaa8fd376d7d91efc076d6c7f60626067fdef9bdcf17
 | 20 | sinned | 12 | sinned renders I have sinned in the expression “I have sinned”. |
 | 21 | and | 13 | Joins this clause or expression to the preceding one. Here the source expression is and I. |
 | 22 | I | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and I. |
-| 23 | have | 18 | Forms the English verbal expression with the linked predicate. Here the source expression is have they done. |
-| 24 | done | 18 | done renders have they done in the expression “have done have they done”. |
+| 23 | have | 14 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is I have done wrong, at native position 14. |
+| 24 | done | 14 | done in this clause corresponds to I have done wrong at native position 14, separately from its repeated English occurrence elsewhere in the verse. |
 | 25 | wickedly | 14 | wickedly renders I have done wrong in the expression “wickedly”. |
 | 26 | but | 15 | Joins the next expression with a contrast in this context. Here the source expression is and these. |
 | 27 | these | 15 | these renders and these in the expression “but these”. |
@@ -1131,7 +1133,7 @@ Witness SHA-256: `1692b3bc8c2aa08bbbcaa8fd376d7d91efc076d6c7f60626067fdef9bdcf17
 | 40 | against | 22 | against renders on me in the expression “against me against”. |
 | 41 | me | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is on me. |
 | 42 | and | 23 | Joins this clause or expression to the preceding one. Here the source expression is and on the house. |
-| 43 | against | 22 | against renders on me in the expression “against me against”. |
+| 43 | against | 23 | against in this clause corresponds to and on the house at native position 23, separately from its repeated English occurrence elsewhere in the verse. |
 | 44 | my | 24 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is my father my. |
 | 45 | father’s | 24 | father’s renders my father my in the expression “my father’s”. |
 | 46 | house | 23 | The home or household of the family member identified by the preceding words. |
@@ -1405,7 +1407,7 @@ Witness SHA-256: `9ef27b24ff4c73242c86e8e0ad1b695a451f1fff86e1fad1a18f762c15bc3f
 | 25 | sacrifice | 12 | sacrifice renders for offering in the expression “for burnt sacrifice”. |
 | 26 | and | 13 | Joins this clause or expression to the preceding one. Here the source expression is and the threshing-sledges. |
 | 27 | threshing | 13 | threshing renders and the threshing-sledges in the expression “and threshing”. |
-| 28 | instruments | 14 | instruments renders and the of in the expression “instruments and instruments of”. |
+| 28 | instruments | 13 | instruments in this clause corresponds to and the threshing-sledges at native position 13, separately from its repeated English occurrence elsewhere in the verse. |
 | 29 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is and the of. |
 | 31 | instruments | 14 | instruments renders and the of in the expression “instruments and instruments of”. |
 | 32 | of | 14 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the of. |

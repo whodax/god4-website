@@ -27,10 +27,10 @@ Witness SHA-256: `26ba4ce22b71d92c54a8c46c585acfd53ce498acc6cd33e43cd1c250236957
 | 0 | Now | 0 | Expresses Now as the grammatical relation or modifier of the linked expression. Here the source expression is and to the descendants. |
 | 3 | the | - | English article; identified noun has no separate Hebrew article. |
 | 4 | divisions | 2 | divisions renders divisions their in the expression “divisions”. |
-| 5 | of | 3 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons. |
-| 6 | the | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons. |
-| 7 | sons | 3 | Male descendants or members of the family line named next. |
-| 8 | of | 3 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons. |
+| 5 | of | 0 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and to the descendants, at native position 0. |
+| 6 | the | 0 | Determines the noun in this local English expression. Here the source expression is and to the descendants, at native position 0. |
+| 7 | sons | 0 | sons in this clause corresponds to and to the descendants at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
+| 8 | of | 0 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and to the descendants, at native position 0. |
 | 9 | Aaron | 1 | Aaron names the person or place identified in this verse. |
 | 10 | The | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons. |
 | 11 | sons | 3 | sons renders the sons in the expression “of the sons of The sons of”. |
@@ -42,6 +42,8 @@ Witness SHA-256: `26ba4ce22b71d92c54a8c46c585acfd53ce498acc6cd33e43cd1c250236957
 | 17 | Eleazar | 7 | Eleazar names the person or place identified in this verse. |
 | 18 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is and Ithamar. |
 | 19 | Ithamar | 8 | Ithamar names the person or place identified in this verse. |
+
+Ownership correction: `["6 7","3","6 7","0"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 24:1.
 
 ## 1-chronicles 24:2
 
@@ -806,10 +808,12 @@ Witness SHA-256: `dd466af884b4ed67a15abbc5c62b3e0d516e938ecb605cd6a9cf792b0adc16
 | 3 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the sons. |
 | 4 | sons | 1 | The sons or male descendants of Rehabiah, identified here as a family group. |
 | 5 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the sons. |
-| 6 | Rehabiah | 0 | Rehabiah names the person or place identified in this verse. |
+| 6 | Rehabiah | 2 | Rehabiah in this clause corresponds to of Rehabiah at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
 | 7 | the | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the chief. |
 | 8 | first | 3 | first renders the chief in the expression “the first”. |
 | 10 | Isshiah | 4 | Isshiah names the person or place identified in this verse. |
+
+Ownership correction: `["6","0","6","2"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 24:21.
 
 ## 1-chronicles 24:22
 

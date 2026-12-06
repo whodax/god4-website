@@ -109,8 +109,8 @@ Witness SHA-256: `668f9230e5ac06c0432becfc1cf507ce5c4fae3a63af84ba193cec942e00be
 | 21 | carry | 15 | carry renders to carry in the expression “to carry”. |
 | 22 | the | - | English supplies an article before the construct ark. |
 | 23 | ark | 17 | ark renders the ark in the expression “ark”. |
-| 24 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of (the) God. |
-| 25 | God | 7 | God renders of (the) God in the expression “God of God”. |
+| 24 | of | 18 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Yahweh, at native position 18. |
+| 25 | God | 18 | God is the KJV divine title in the second ark expression; the installed Hebrew here names Yahweh. |
 | 26 | and | 19 | Joins this clause or expression to the preceding one. Here the source expression is and to serve him. |
 | 27 | to | 19 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is and to serve him. |
 | 28 | minister | 19 | minister renders and to serve him in the expression “and to minister unto him”. |

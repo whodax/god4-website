@@ -448,7 +448,7 @@ Witness SHA-256: `f7d753cb7d2ae4c7577523c95b5abd2182d7a8d2ae3aeccccf1218d49b732e
 | 12 | and | 7 | Joins this clause or expression to the preceding one. Here the source expression is and it was. |
 | 13 | there | 7 | there renders and it was in the expression “and there was there”. |
 | 14 | was | 7 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is and it was. |
-| 15 | there | 7 | there renders and it was in the expression “and there was there”. |
+| 15 | there | 8 | there in this clause corresponds to there at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | a | 10 | Introduces one person, object or instance in the following expression. Here the source expression is great. |
 | 17 | great | 10 | great renders great in the expression “a great”. |
 | 18 | slaughter | 9 | slaughter renders the slaughter in the expression “slaughter”. |
@@ -562,8 +562,8 @@ Witness SHA-256: `542606029367697f75247ad4eb10d5a31a691e0e1e9a8c7515d7309344729b
 | 9 | rode | 6 | rode renders riding in the expression “rode”. |
 | 10 | upon | 7 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is on. |
 | 11 | a | - | A introduces the mule in English; Hebrew uses the mule with a definite article. |
-| 12 | mule | 23 | mule renders and the mule in the expression “mule and and the mule”. |
-| 13 | and | 23 | Joins this clause or expression to the preceding one. Here the source expression is and the mule. |
+| 12 | mule | 8 | mule in this clause corresponds to the mule at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
+| 13 | and | 9 | Connects this local clause or expression to the preceding one. Here the source expression is and it went, at native position 9. |
 | 14 | the | 10 | The article identifies the noun or noun phrase as definite in this expression. |
 | 15 | mule | 10 | mule renders the mule in the expression “the mule”. |
 | 16 | went | 9 | went renders and it went in the expression “went”. |
@@ -580,9 +580,9 @@ Witness SHA-256: `542606029367697f75247ad4eb10d5a31a691e0e1e9a8c7515d7309344729b
 | 27 | head | 16 | head renders head his in the expression “and his head”. |
 | 28 | caught | 15 | caught renders and it was firm in the expression “caught hold”. |
 | 29 | hold | 15 | hold renders and it was firm in the expression “caught hold”. |
-| 30 | of | 13 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the terebinth. |
-| 31 | the | 13 | The article identifies the noun or noun phrase as definite in this expression. |
-| 32 | oak | 13 | oak renders of the terebinth in the expression “oak of the oak”. |
+| 30 | of | 17 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is in terebinth, at native position 17. |
+| 31 | the | 17 | Determines the noun in this local English expression. Here the source expression is in terebinth, at native position 17. |
+| 32 | oak | 17 | oak in this clause corresponds to in terebinth at native position 17, separately from its repeated English occurrence elsewhere in the verse. |
 | 33 | and | 18 | Joins this clause or expression to the preceding one. Here the source expression is and he was put. |
 | 34 | he | 18 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he was put. |
 | 35 | was | 18 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is and he was put. |
@@ -602,6 +602,12 @@ Witness SHA-256: `542606029367697f75247ad4eb10d5a31a691e0e1e9a8c7515d7309344729b
 | 50 | him | 25 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is under him. |
 | 51 | went | 26 | went renders it passed on in the expression “went away”. |
 | 52 | away | 26 | away renders it passed on in the expression “went away”. |
+
+Ownership correction: `["32","13","32","17"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:9.
+
+Ownership correction: `["12","23","12","8"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:9.
+
+Ownership correction: `["31","13","31","17"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:9.
 
 ## 2-samuel 18:10
 
@@ -769,8 +775,8 @@ Witness SHA-256: `a55e7f1d93abbf39203c866280a3aeaaed885185a251188f1b7b23742271a0
 | 13 | of | 10 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is silver. |
 | 14 | silver | 10 | silver renders silver in the expression “of silver”. |
 | 15 | in | 18 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in ears of our. |
-| 16 | mine | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is hand of my. |
-| 17 | hand | 13 | hand renders hand of my in the expression “mine hand mine hand”. |
+| 16 | mine | 8 | Identifies the participant or possessor expressed in this local source form. Here the source expression is palms of my, at native position 8. |
+| 17 | hand | 8 | hand in this clause corresponds to palms of my at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
 | 19 | would | 12 | Expresses would as the grammatical relation or modifier of the linked expression. Here the source expression is i will stretch out. |
 | 20 | I | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is i will stretch out. |
 | 21 | not | 11 | Negates the linked statement or command. Here the source expression is not. |
@@ -833,7 +839,7 @@ Witness SHA-256: `35727a317ec2399f796e6a8439360cc3d50326889fc80ac2f440bdc016476c
 | 3 | have | 1 | Forms the English verbal expression with the linked predicate. Here the source expression is i had done. |
 | 4 | wrought | 1 | wrought renders i had done in the expression “I should have wrought have set”. |
 | 5 | falsehood | 3 | falsehood renders falsehood in the expression “falsehood”. |
-| 6 | against | 12 | against renders from in front in the expression “against against”. |
+| 6 | against | 2 | against in this clause corresponds to in/on/at/with at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
 | 10 | for | 4 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is and all. |
 | 11 | there | - | There introduces the negative existence statement in English. |
 | 12 | is | 7 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is it is hidden. |
@@ -1389,7 +1395,7 @@ Witness SHA-256: `c0c4ce781f23b4b39b49701ff2d5980e64f96936d0a199423dbf6d39a5de37
 | 27 | thou | 20 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you. |
 | 28 | run | 21 | run renders running in the expression “run”. |
 | 29 | my | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is my son my. |
-| 30 | son | 3 | The child or descendant related to the person indicated immediately before the word. |
+| 30 | son | 22 | son in this clause corresponds to my son my at native position 22, separately from its repeated English occurrence elsewhere in the verse. |
 | 31 | seeing | 23 | seeing renders and for you in the expression “seeing hast”. |
 | 32 | that | 20 | Connects the following clause or identifies the referent described by it. Here the source expression is you. |
 | 33 | thou | 20 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you. |
@@ -1397,6 +1403,8 @@ Witness SHA-256: `c0c4ce781f23b4b39b49701ff2d5980e64f96936d0a199423dbf6d39a5de37
 | 35 | no | 24 | Expresses absence or negation in the linked expression. Here the source expression is there not. |
 | 36 | tidings | 25 | tidings renders news in the expression “tidings”. |
 | 37 | ready | 26 | Ready renders finding or profitable news, understood as news that would gain a reward. |
+
+Ownership correction: `["30","3","30","22"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:22.
 
 ## 2-samuel 18:23
 
@@ -1607,8 +1615,8 @@ Witness SHA-256: `fa465fb81433c9e2b12478433a6ab35061f8ca471711188741cb09db0a1064
 | 11 | unto | 7 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 12 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the gatekeeper. |
 | 13 | porter | 8 | Porter means gatekeeper. |
-| 14 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is and he said. |
-| 15 | said | 14 | Spoke the words that follow. Here the verb introduces someone’s own words in the account. |
+| 14 | and | 9 | Connects this local clause or expression to the preceding one. Here the source expression is and he said, at native position 9. |
+| 15 | said | 9 | said in this clause corresponds to and he said at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | Behold | 10 | Behold renders there! in the expression “Behold”. |
 | 18 | man | 11 | man renders a man in the expression “man”. |
 | 19 | running | 12 | running renders running in the expression “running”. |
@@ -1621,6 +1629,10 @@ Witness SHA-256: `fa465fb81433c9e2b12478433a6ab35061f8ca471711188741cb09db0a1064
 | 26 | also | 16 | Expresses also as the grammatical relation or modifier of the linked expression. Here the source expression is also. |
 | 27 | bringeth | 18 | bringeth renders bearing news in the expression “bringeth tidings”. |
 | 28 | tidings | 18 | tidings renders bearing news in the expression “bringeth tidings”. |
+
+Ownership correction: `["15","14","15","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:26.
+
+Ownership correction: `["14","14","14","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 18:26.
 
 ## 2-samuel 18:27
 
@@ -2025,7 +2037,7 @@ Witness SHA-256: `754652d496fdc11907827b40617b337da94129485883e40e8becfab135c628
 
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
-| 0 | And | 1 | Joins this clause or expression to the preceding one. Here the source expression is the king. |
+| 0 | And | 0 | Joins the opening narrative verb he was agitated to the preceding account. |
 | 1 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 2 | king | 1 | king renders the king in the expression “And the king”. |
 | 3 | was | 0 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is and he was agitated. |
@@ -2042,7 +2054,7 @@ Witness SHA-256: `754652d496fdc11907827b40617b337da94129485883e40e8becfab135c628
 | 14 | gate | 5 | gate renders of the gate in the expression “over the gate”. |
 | 15 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and he wept. |
 | 16 | wept | 6 | wept renders and he wept in the expression “and wept and”. |
-| 17 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and he wept. |
+| 17 | and | 7 | Introduces what David said as he walked, corresponding to the conjunction in and thus. |
 | 18 | as | 9 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is when went he. |
 | 19 | he | 9 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is when went he. |
 | 20 | went | 9 | went renders when went he in the expression “as he went”. |
@@ -2051,10 +2063,10 @@ Witness SHA-256: `754652d496fdc11907827b40617b337da94129485883e40e8becfab135c628
 | 23 | said | 8 | said renders he said in the expression “he said”. |
 | 24 | O | 10 | O marks the direct address my son without a separate Hebrew vocative particle. |
 | 25 | my | 10 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is my son my. |
-| 26 | son | 12 | son renders son my in the expression “son my son”. |
+| 26 | son | 10 | The first son is David’s first direct address to Absalom, at the first Hebrew my son in this lament. |
 | 27 | Absalom | 11 | Absalom names the person or place identified in this verse. |
 | 28 | my | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is son my. |
-| 29 | son | 12 | son renders son my in the expression “son my son”. |
+| 29 | son | 12 | The second son repeats David’s address, at the next Hebrew my son. |
 | 30 | my | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is son my. |
 | 31 | son | 13 | son renders son my in the expression “my son”. |
 | 32 | Absalom | 14 | Absalom names the person or place identified in this verse. |
@@ -2065,7 +2077,7 @@ Witness SHA-256: `754652d496fdc11907827b40617b337da94129485883e40e8becfab135c628
 | 37 | died | 17 | died renders died I in the expression “had died”. |
 | 38 | for | 19 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is in place of you. |
 | 39 | thee | 19 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is in place of you. |
-| 40 | O | 20 | O names the person or place identified in this verse. |
+| 40 | O | 20 | O marks the direct address Absalom without a separate Hebrew vocative particle. |
 | 41 | Absalom | 20 | Absalom names the person or place identified in this verse. |
 | 42 | my | 21 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is son my. |
 | 43 | son | 21 | son renders son my in the expression “my son”. |

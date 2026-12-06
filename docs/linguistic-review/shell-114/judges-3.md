@@ -624,7 +624,7 @@ Witness SHA-256: `004876d4d94a668035040f6d63cd2d7085b8a7104e860f9fceaa5c2dc00759
 | 1 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the people. |
 | 2 | children | 1 | The Israelite people, described as the descendants of Israel. |
 | 3 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the people. |
-| 4 | Israel | 14 | Jacob, also called Israel, whose descendants are named in this phrase. |
+| 4 | Israel | 2 | Israel in this clause corresponds to of Israel at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
 | 5 | did | 3 | Forms the English past-tense expression with the linked predicate. Here the source expression is to do. |
 | 6 | evil | 4 | evil renders the evil in the expression “evil”. |
 | 7 | again | 0 | again renders and they repeated in the expression “again”. |
@@ -656,6 +656,8 @@ Witness SHA-256: `004876d4d94a668035040f6d63cd2d7085b8a7104e860f9fceaa5c2dc00759
 | 33 | of | 20 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is in the eyes. |
 | 34 | the | - | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |
 | 35 | LORD | 21 | YHWH, Israel’s God. The expression places the action under his observation or judgment. |
+
+Ownership correction: `["4","14","4","2"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 3:12.
 
 ## judges 3:13
 
@@ -1395,9 +1397,11 @@ Witness SHA-256: `b05532ab40943292517e1978344de40bbfce2969461d4d3298d663a98f40bb
 | 9 | the | 7 | The article identifies the noun or noun phrase as definite in this expression. |
 | 10 | quarries | 7 | quarries renders the idols in the expression “the quarries”. |
 | 11 | and | 8 | Joins this clause or expression to the preceding one. Here the source expression is and he escaped. |
-| 12 | escaped | 1 | escaped renders he escaped in the expression “escaped escaped”. |
+| 12 | escaped | 8 | escaped in this clause corresponds to and he escaped at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
 | 13 | unto | 9 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to (the) Seirah. |
 | 14 | Seirath | 9 | Seirath, the destination of Ehud escape; the Hebrew name includes a directional ending. |
+
+Ownership correction: `["12","1","12","8"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 3:26.
 
 ## judges 3:27
 

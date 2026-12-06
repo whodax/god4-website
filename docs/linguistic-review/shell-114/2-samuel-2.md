@@ -344,7 +344,7 @@ Witness SHA-256: `1f2b0c14bd769229e35a0adacac33f063a4b48b989afe1965134ed781dbffe
 | 14 | requite | 8 | Requite means repay or respond with a good deed; Hebrew says I will do with you this good. |
 | 15 | you | 9 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with you. |
 | 16 | this | 11 | this renders (the) this in the expression “this”. |
-| 17 | kindness | 4 | kindness renders covenant loyalty in the expression “kindness kindness”. |
+| 17 | kindness | 10 | kindness in this clause corresponds to the good at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 18 | because | 12 | Expresses because as the grammatical relation or modifier of the linked expression. Here the source expression is that. |
 | 19 | ye | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you have done. |
 | 20 | have | 13 | Forms the English verbal expression with the linked predicate. Here the source expression is you have done. |
@@ -702,8 +702,8 @@ Witness SHA-256: `0a309ffe31499e7e7aa908aa58635fd72896424446af16255066d50bacc69d
 | 14 | met | 6 | met renders and they met them in the expression “and met”. |
 | 15 | together | 10 | together renders together in the expression “together”. |
 | 16 | by | 7 | Expresses by as the grammatical relation or modifier of the linked expression. Here the source expression is at. |
-| 17 | the | 14 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the pool. |
-| 18 | pool | 14 | pool renders the pool in the expression “the pool of the pool”. |
+| 17 | the | 8 | Determines the noun in this local English expression. Here the source expression is the pool, at native position 8. |
+| 18 | pool | 8 | pool in this clause corresponds to the pool at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
 | 19 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Gibeon. |
 | 20 | Gibeon | 9 | Gibeon names the person or place identified in this verse. |
 | 21 | and | 11 | Joins this clause or expression to the preceding one. Here the source expression is and they sat down. |
@@ -729,6 +729,8 @@ Witness SHA-256: `0a309ffe31499e7e7aa908aa58635fd72896424446af16255066d50bacc69d
 | 41 | of | 18 | Of the pool identifies the pool beside which the second group sat. |
 | 42 | the | 18 | Of the pool identifies the pool beside which the second group sat. |
 | 43 | pool | 18 | Of the pool identifies the pool beside which the second group sat. |
+
+Ownership correction: `["17 18","14","17 18","8"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 2:13.
 
 ## 2-samuel 2:14
 
@@ -960,8 +962,8 @@ Witness SHA-256: `7192b10b7cbe8d0b4ee791aab4505e84384d1d6e5428f8f191fced8983c946
 
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
-| 0 | And | 1 | Joins this clause or expression to the preceding one. Here the source expression is there. |
-| 1 | there | 1 | there renders there in the expression “And there there”. |
+| 0 | And | 0 | Connects this local clause or expression to the preceding one. Here the source expression is and they were, at native position 0. |
+| 1 | there | 0 | The first there forms the English existential construction there were; the later there renders the separate Hebrew location word. |
 | 2 | were | 0 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is and they were. |
 | 3 | three | 2 | Gives the number 3 in the expression “three sons.” |
 | 4 | sons | 3 | sons renders the sons in the expression “sons as a”. |

@@ -657,7 +657,7 @@ Witness SHA-256: `451d69748a284d0a94a86763ade48320f9751f245a0f54a785def5830b7f65
 | 34 | reward | 18 | A reward for his tidings is the KJV interpretation of the Hebrew news noun as payment for bringing news. |
 | 35 | for | 18 | A reward for his tidings is the KJV interpretation of the Hebrew news noun as payment for bringing news. |
 | 36 | his | 10 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is in his own eyes. |
-| 37 | tidings | 9 | tidings renders like bearing news in the expression “good tidings tidings”. |
+| 37 | tidings | 18 | tidings in this clause corresponds to news at native position 18, separately from its repeated English occurrence elsewhere in the verse. |
 
 ## 2-samuel 4:11
 

@@ -791,7 +791,7 @@ Witness SHA-256: `e08d7b263bab38c18d134e2dd0fd647480deab2212aac8af19ee301b2dc9de
 | 12 | Manasseh | 5 | Manasseh names the person or place identified in this verse. |
 | 13 | of | 6 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is from. |
 | 14 | valiant | 8 | valiant renders of strength in the expression “valiant”. |
-| 15 | men | 9 | men renders men in the expression “men men to the”. |
+| 15 | men | 7 | men in this clause corresponds to [the] sons at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | men | 9 | men renders men in the expression “men men to the”. |
 | 17 | able | 10 | able renders carried in the expression “able to bear”. |
 | 18 | to | 10 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is carried. |
@@ -1107,9 +1107,9 @@ Witness SHA-256: `ec548527e4dded8c6f80102e5f6ec640e9d8708fdf60d4a0a9d5ae4cec5fcf
 |---|---|---|---|
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and these. |
 | 1 | these | 0 | these renders and these in the expression “And these”. |
-| 3 | the | 16 | Identifies the particular person, object or class named in the linked expression. Here the source expression is heads. |
-| 4 | heads | 16 | heads renders heads in the expression “the heads of heads”. |
-| 5 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is heads. |
+| 3 | the | 1 | Determines the noun in this local English expression. Here the source expression is [were] the heads, at native position 1. |
+| 4 | heads | 1 | heads in this clause corresponds to [were] the heads at native position 1, separately from its repeated English occurrence elsewhere in the verse. |
+| 5 | of | 1 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is [were] the heads, at native position 1. |
 | 6 | the | - | English supplies an article before the construct house. |
 | 7 | house | 2 | house renders of the house in the expression “house of”. |
 | 8 | of | 2 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the house. |
@@ -1142,6 +1142,8 @@ Witness SHA-256: `ec548527e4dded8c6f80102e5f6ec640e9d8708fdf60d4a0a9d5ae4cec5fcf
 | 36 | of | 17 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the house. |
 | 37 | their | 18 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is their fathers their. |
 | 38 | fathers | 18 | fathers renders their fathers their in the expression “their fathers”. |
+
+Ownership correction: `["4","16","4","1"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 5:24.
 
 ## 1-chronicles 5:25
 
@@ -1248,10 +1250,10 @@ Witness SHA-256: `64cbe43ca99449770030716e14b61c65812bf74c81d8221a2a861085bd6ba8
 | 11 | king | 6 | The ruler of the kingdom named next. |
 | 12 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is אַשּׁ֗וּר. |
 | 13 | Assyria | 7 | Assyria names the person or place identified in this verse. |
-| 14 | and | 4 | Joins this clause or expression to the preceding one. Here the source expression is the spirit of. |
-| 15 | the | 4 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the spirit of. |
-| 16 | spirit | 4 | spirit renders the spirit of in the expression “the spirit and the spirit of”. |
-| 17 | of | 4 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the spirit of. |
+| 14 | and | 8 | Connects this local clause or expression to the preceding one. Here the source expression is and, at native position 8. |
+| 15 | the | 9 | Determines the noun in this local English expression. Here the source expression is the spirit of, at native position 9. |
+| 16 | spirit | 9 | spirit in this clause corresponds to the spirit of at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
+| 17 | of | 9 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the spirit of, at native position 9. |
 | 18 | Tilgath-pilneser | 10 11 | Tiglath-pileser. |
 | 19 | king | 12 | king renders the king of in the expression “king of”. |
 | 20 | of | 12 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the king of. |
@@ -1290,5 +1292,7 @@ Witness SHA-256: `64cbe43ca99449770030716e14b61c65812bf74c81d8221a2a861085bd6ba8
 | 53 | unto | 26 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is until. |
 | 54 | this | 27 | this renders the day in the expression “this day”. |
 | 55 | day | 27 | The time of the person speaking or recounting the event. The expression says that something lasted up to that point. |
+
+Ownership correction: `["15 16","4","15 16","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 5:26.
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

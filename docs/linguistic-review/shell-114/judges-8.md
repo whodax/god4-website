@@ -449,7 +449,7 @@ Witness SHA-256: `26b8c2649c14fab605d6b169addcbdd054e49fffe9638e567b91773993cef8
 | 13 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the men. |
 | 14 | men | 8 | men renders the men in the expression “the men of”. |
 | 15 | of | 8 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the men. |
-| 16 | Penuel | 2 | Penuel names the person or place identified in this verse. |
+| 16 | Penuel | 9 | Penuel in this clause corresponds to of Penuel at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 17 | answered | 6 | answered renders and they answered in the expression “and answered answered”. |
 | 18 | him | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is him. |
 | 19 | as | 10 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is just as. |
@@ -458,7 +458,11 @@ Witness SHA-256: `26b8c2649c14fab605d6b169addcbdd054e49fffe9638e567b91773993cef8
 | 22 | of | 13 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Succoth. |
 | 23 | Succoth | 13 | Succoth names the person or place identified in this verse. |
 | 24 | had | 11 | Places the linked action before the narrative reference point. Here the source expression is they had answered. |
-| 25 | answered | 6 | answered renders and they answered in the expression “and answered answered”. |
+| 25 | answered | 11 | answered in this clause corresponds to they had answered at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
+
+Ownership correction: `["16","2","16","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:8.
+
+Ownership correction: `["25","6","25","11"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:8.
 
 ## judges 8:9
 
@@ -1329,8 +1333,8 @@ Witness SHA-256: `e5c587352f367a5e9c3b27fd3ff7c553260a22929d02b01ea9cd6e4d8919fb
 | 17 | every | 8 | every renders everyone in the expression “every man”. |
 | 18 | man | 8 | man renders everyone in the expression “every man”. |
 | 19 | the | 9 | Identifies the particular person, object or class named in the linked expression. Here the source expression is (the) earring. |
-| 20 | earrings | 12 | earrings renders earrings in the expression “earrings of earrings”. |
-| 21 | of | 12 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is earrings. |
+| 20 | earrings | 9 | earrings in this clause corresponds to (the) earring at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
+| 21 | of | 9 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is (the) earring, at native position 9. |
 | 22 | his | 10 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is his plunder his. |
 | 23 | prey | 10 | The plunder or booty taken in battle. |
 | 24 | For | 14 | Expresses For as the grammatical relation or modifier of the linked expression. Here the source expression is to them. |
@@ -1341,6 +1345,10 @@ Witness SHA-256: `e5c587352f367a5e9c3b27fd3ff7c553260a22929d02b01ea9cd6e4d8919fb
 | 29 | because | 15 | Expresses because as the grammatical relation or modifier of the linked expression. Here the source expression is (dm). |
 | 30 | they | 17 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they. |
 | 32 | Ishmaelites | 16 | Ishmaelites names the person or place identified in this verse. |
+
+Ownership correction: `["20","12","20","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:24.
+
+Ownership correction: `["21","12","21","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 8:24.
 
 ## judges 8:25
 

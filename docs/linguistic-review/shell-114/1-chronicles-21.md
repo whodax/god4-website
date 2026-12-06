@@ -434,9 +434,9 @@ Witness SHA-256: `3129661d28584afd3c8310abca1820f2ed572665ea43ec2436ca0eb3d0c0d4
 | 25 | thy | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is your servant your. |
 | 26 | servant | 16 | servant renders your servant your in the expression “of thy servant”. |
 | 27 | for | 17 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is (dm). |
-| 28 | I | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I have done. |
-| 29 | have | 7 | Forms the English verbal expression with the linked predicate. Here the source expression is I have done. |
-| 30 | done | 7 | done renders I have done in the expression “I have done do I have done”. |
+| 28 | I | 18 | Identifies the participant or possessor expressed in this local source form. Here the source expression is I have acted foolishly, at native position 18. |
+| 29 | have | 18 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is I have acted foolishly, at native position 18. |
+| 30 | done | 18 | done in this clause corresponds to I have acted foolishly at native position 18, separately from its repeated English occurrence elsewhere in the verse. |
 | 31 | very | 19 | very renders exceedingly in the expression “very”. |
 | 32 | foolishly | 18 | foolishly renders I have acted foolishly in the expression “foolishly”. |
 
@@ -1549,11 +1549,13 @@ Witness SHA-256: `4a23c60697468bbaaa0605330a930cf93daa4438f9bbacb172aa2fd9e49c00
 | 27 | by | 12 | Expresses by as the grammatical relation or modifier of the linked expression. Here the source expression is by fire. |
 | 28 | fire | 12 | The flame at the altar or offering. This passage locates the burning at the place of worship. |
 | 29 | upon | 15 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is on. |
-| 30 | the | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is an altar. |
-| 31 | altar | 3 | The altar on which offerings were burned in worship. |
-| 32 | of | 3 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is an altar. |
+| 30 | the | 16 | Determines the noun in this local English expression. Here the source expression is the altar, at native position 16. |
+| 31 | altar | 16 | altar in this clause corresponds to the altar at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
+| 32 | of | 16 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the altar, at native position 16. |
 | 33 | burnt | 17 | An offering consumed by fire on the altar. The word identifies the kind of offering. |
 | 34 | offering | 17 | An offering burned on the altar as an act of worship. |
+
+Ownership correction: `["31","3","31","16"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 21:26.
 
 ## 1-chronicles 21:27
 

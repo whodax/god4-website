@@ -286,8 +286,8 @@ Witness SHA-256: `fce709335d6dc65fc4464cd0ef89961d49662a46ba30256299296fb26e830e
 | 3 | the | - | English supplies an article before the collective rural population. |
 | 4 | villages | 1 | The rural population or unwalled settlements. |
 | 5 | ceased | 0 | ceased renders they ceased in the expression “ceased they ceased”. |
-| 6 | they | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they ceased. |
-| 7 | ceased | 0 | ceased renders they ceased in the expression “ceased they ceased”. |
+| 6 | they | 3 | Identifies the participant or possessor expressed in this local source form. Here the source expression is they ceased, at native position 3. |
+| 7 | ceased | 3 | ceased in this clause corresponds to they ceased at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 8 | in | 2 | “in Israel” locates the action or situation within the place named. |
 | 9 | Israel | 2 | Israel names the person or place identified in this verse. |
 | 10 | until | 4 | until renders until in the expression “until”. |
@@ -302,6 +302,10 @@ Witness SHA-256: `fce709335d6dc65fc4464cd0ef89961d49662a46ba30256299296fb26e830e
 | 19 | mother | 8 | mother renders a mother in the expression “a mother”. |
 | 20 | in | 9 | “in Israel” locates the action or situation within the place named. |
 | 21 | Israel | 9 | Israel names the person or place identified in this verse. |
+
+Ownership correction: `["7","0","7","3"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 5:7.
+
+Ownership correction: `["6","0","6","3"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 5:7.
 
 ## judges 5:8
 
@@ -1173,7 +1177,7 @@ Witness SHA-256: `c78684a565bb448237cb8c824340b0e589c914e0aa176477d6f354f4834a0c
 | 15 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and she struck. |
 | 16 | with | - | English recasts the hammer as an instrument of the following blow; Hebrew directly coordinates she struck. |
 | 17 | the | - | English article; identified noun has no separate Hebrew article. |
-| 18 | hammer | 4 | hammer renders to a hammer in the expression “to hammer hammer”. |
+| 18 | hammer | 6 | The second hammer is conveyed in the Hebrew verb for striking or hammering, rather than a second occurrence of the noun for the workmen’s hammer. |
 | 19 | she | 6 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and she struck. |
 | 20 | smote | 6 | smote renders and she struck in the expression “and she smote”. |
 | 21 | Sisera | 7 | Sisera names the person or place identified in this verse. |

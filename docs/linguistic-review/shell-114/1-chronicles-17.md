@@ -249,10 +249,12 @@ Witness SHA-256: `7e9c8dfa69f19a88bee1e4a7540f885ff983ef8a27f5b496f4abd0273730cf
 | 22 | from | 14 | Expresses from as the grammatical relation or modifier of the linked expression. Here the source expression is from tent. |
 | 23 | tent | 14 | tent renders from tent in the expression “from tent tent”. |
 | 24 | to | 15 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
-| 25 | tent | 14 | tent renders from tent in the expression “from tent tent”. |
+| 25 | tent | 16 | tent in this clause corresponds to tent at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
 | 26 | and | 17 | Joins this clause or expression to the preceding one. Here the source expression is and from tabernacle. |
 | 27 | from | 17 | Expresses from as the grammatical relation or modifier of the linked expression. Here the source expression is and from tabernacle. |
 | 29 | tabernacle | 17 | tabernacle renders and from tabernacle in the expression “and from tabernacle”. |
+
+Ownership correction: `["25","14","25","16"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 17:5.
 
 ## 1-chronicles 17:6
 
@@ -523,7 +525,7 @@ Witness SHA-256: `3ce2794ab0b59909dd319c31f8581d43960f1370ad88712e49e29ad63b3447
 | 33 | waste | 14 | Wear down, destroy or consume. |
 | 34 | them | 11 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they will repeat. |
 | 35 | any | 9 | any renders again in the expression “more any more”. |
-| 36 | more | 9 | more renders again in the expression “more any more”. |
+| 36 | more | 11 | more in this clause corresponds to they will repeat at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
 | 37 | as | 15 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is just as. |
 | 38 | at | 16 | Expresses at as the grammatical relation or modifier of the linked expression. Here the source expression is at. |
 | 39 | the | 16 | Identifies the particular person, object or class named in the linked expression. Here the source expression is at. |
@@ -816,13 +818,13 @@ Witness SHA-256: `ac8ec18707ad45004b5fd2a098ced15e5e1fce43d109961f27478c71d6e11d
 
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
-| 0 | According | 9 | According renders to in the expression “According to according to unto”. |
+| 0 | According | 0 | According in this clause corresponds to according to all at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 1 | to | 9 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 2 | all | 0 | all renders according to all in the expression “all”. |
 | 3 | these | 2 | these renders (the) these in the expression “these”. |
 | 4 | words | 1 | Words spoken by humans and deities and, in certain cases, written down. |
 | 5 | and | 3 | Joins this clause or expression to the preceding one. Here the source expression is and according to all. |
-| 6 | according | 9 | according renders to in the expression “According to according to unto”. |
+| 6 | according | 3 | according in this clause corresponds to and according to all at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 7 | to | 9 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 8 | all | 3 | all renders and according to all in the expression “and all”. |
 | 9 | this | 5 | this renders (the) this in the expression “this”. |

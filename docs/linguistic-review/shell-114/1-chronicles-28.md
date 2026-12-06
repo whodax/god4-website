@@ -880,12 +880,14 @@ Witness SHA-256: `ed8134ce9e76a8c53c4738880eaa43baec74826ba1dfd648866909db5527b5
 | 34 | God | 14 | God renders of (the) God in the expression “of God”. |
 | 35 | and | 15 | Joins this clause or expression to the preceding one. Here the source expression is and for the storehouses. |
 | 36 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and for the storehouses. |
-| 37 | the | 12 | Identifies the particular person, object or class named in the linked expression. Here the source expression is for the storehouses. |
-| 38 | treasuries | 12 | treasuries renders for the storehouses in the expression “of the treasuries the treasuries”. |
+| 37 | the | 15 | Determines the noun in this local English expression. Here the source expression is and for the storehouses, at native position 15. |
+| 38 | treasuries | 15 | treasuries in this clause corresponds to and for the storehouses at native position 15, separately from its repeated English occurrence elsewhere in the verse. |
 | 39 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the holy things. |
 | 40 | the | 16 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the holy things. |
 | 41 | dedicated | 16 | dedicated renders of the holy things in the expression “of the dedicated things”. |
 | 42 | things | 16 | things renders of the holy things in the expression “of the dedicated things”. |
+
+Ownership correction: `["37 38","12","37 38","15"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 28:12.
 
 ## 1-chronicles 28:13
 
@@ -1120,8 +1122,10 @@ Witness SHA-256: `45c1365f01e965a642524829da3ee1d76616312f8b7dda8a90c5a8ab0446e3
 | 17 | for | 8 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is for the tables. |
 | 18 | the | - | English article; identified noun has no separate Hebrew article. |
 | 19 | tables | 8 | tables renders for the tables in the expression “for tables”. |
-| 20 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and silver. |
-| 21 | silver | 7 | silver renders and silver in the expression “and silver of silver”. |
+| 20 | of | 9 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of (the) silver, at native position 9. |
+| 21 | silver | 9 | silver in this clause corresponds to of (the) silver at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
+
+Ownership correction: `["21","7","21","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 28:16.
 
 ## 1-chronicles 28:17
 

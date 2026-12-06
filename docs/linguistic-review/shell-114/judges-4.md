@@ -565,10 +565,10 @@ Witness SHA-256: `9a953f7de49b16d470d05a7acfc0b5dfa7e82e34cc5c75b6c150352ad4875e
 | 5 | Naphtali | 5 | Naphtali names the person or place identified in this verse. |
 | 6 | to | 6 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to Kedesh. |
 | 7 | Kedesh | 6 | Kedesh names the person or place identified in this verse. |
-| 8 | and | 12 | Joins this clause or expression to the preceding one. Here the source expression is and she went up. |
-| 9 | he | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and she went up. |
-| 10 | went | 12 | went renders and she went up in the expression “and he went up went up”. |
-| 11 | up | 12 | up renders and she went up in the expression “and he went up went up”. |
+| 8 | and | 7 | Connects this local clause or expression to the preceding one. Here the source expression is and it went up, at native position 7. |
+| 9 | he | 7 | Identifies the participant or possessor expressed in this local source form. Here the source expression is and it went up, at native position 7. |
+| 10 | went | 7 | went in this clause corresponds to and it went up at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
+| 11 | up | 7 | up in this clause corresponds to and it went up at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | with | 13 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with him. |
 | 13 | ten | 9 | Contributes 10 as a number or counting unit in the expression “ten thousand men.” |
 | 14 | thousand | 10 | Contributes 1000 as a number or counting unit in the expression “ten thousand men.” |
@@ -582,6 +582,8 @@ Witness SHA-256: `9a953f7de49b16d470d05a7acfc0b5dfa7e82e34cc5c75b6c150352ad4875e
 | 22 | up | 12 | up renders and she went up in the expression “and he went up went up”. |
 | 23 | with | 13 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with him. |
 | 24 | him | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with him. |
+
+Ownership correction: `["10 11","12","10 11","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 4:10.
 
 ## judges 4:11
 
@@ -1251,8 +1253,8 @@ Witness SHA-256: `b3668a4cb63db557d0a65ec310c04f42bb8cdea211e135c1ea9aabc7204ec6
 | 7 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the peg. |
 | 8 | the | 6 | The article identifies the noun or noun phrase as definite in this expression. |
 | 9 | tent | 6 | tent renders of the tent in the expression “the tent”. |
-| 10 | and | 0 | Joins this clause or expression to the preceding one. Here the source expression is and she took. |
-| 11 | took | 0 | took renders and she took in the expression “Then took and took”. |
+| 10 | and | 7 | Connects this local clause or expression to the preceding one. Here the source expression is and she put, at native position 7. |
+| 11 | took | 7 | took in this clause corresponds to and she put at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | an | - | English uses an indefinite article before hammer; Hebrew marks the hammer as definite. |
 | 13 | hammer | 9 | hammer renders the hammer in the expression “hammer”. |
 | 14 | in | 10 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in hand her. |
@@ -1455,9 +1457,13 @@ Witness SHA-256: `18035579adbd2d2d831c082f17a06357d668550caa1be17f88b933c3a7f4ea
 | 18 | they | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they cut off. |
 | 19 | had | 12 | Places the linked action before the narrative reference point. Here the source expression is they cut off. |
 | 20 | destroyed | 12 | destroyed renders they cut off in the expression “they had destroyed”. |
-| 21 | Jabin | 7 | Jabin names the person or place identified in this verse. |
+| 21 | Jabin | 14 | Jabin in this clause corresponds to Jabin at native position 14, separately from its repeated English occurrence elsewhere in the verse. |
 | 22 | king | 15 | king renders the king in the expression “king”. |
-| 23 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Canaan. |
-| 24 | Canaan | 9 | Canaan names the person or place identified in this verse. |
+| 23 | of | 16 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Canaan, at native position 16. |
+| 24 | Canaan | 16 | Canaan in this clause corresponds to of Canaan at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
+
+Ownership correction: `["21","7","21","14"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 4:24.
+
+Ownership correction: `["23 24","9","23 24","16"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 4:24.
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

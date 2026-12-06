@@ -1750,10 +1750,10 @@ Witness SHA-256: `3b68ba754b37140d8b0ce9feeb782dd8c0466a8de1c6dad3c61db8df1ac4be
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and some of them. |
 | 2 | of | 0 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and some of them. |
 | 3 | them | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and some of them. |
-| 5 | of | 14 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons. |
-| 6 | the | 14 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons. |
-| 7 | sons | 14 | The sons or male descendants of Simeon, identified here as a family group. |
-| 8 | of | 14 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons. |
+| 5 | of | 2 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the descendants, at native position 2. |
+| 6 | the | 2 | Determines the noun in this local English expression. Here the source expression is the descendants, at native position 2. |
+| 7 | sons | 2 | sons in this clause corresponds to the descendants at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
+| 8 | of | 2 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the descendants, at native position 2. |
 | 9 | Simeon | 3 | Simeon names the person or place identified in this verse. |
 | 10 | five | 8 | five renders five in the expression “five”. |
 | 11 | hundred | 9 | hundred renders hundred(s) in the expression “hundred”. |
@@ -1777,6 +1777,8 @@ Witness SHA-256: `3b68ba754b37140d8b0ce9feeb782dd8c0466a8de1c6dad3c61db8df1ac4be
 | 29 | sons | 14 | sons renders the sons in the expression “of the sons of the sons”. |
 | 30 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Ishi. |
 | 31 | Ishi | 15 | Ishi names the person or place identified in this verse. |
+
+Ownership correction: `["6 7","14","6 7","2"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 4:42.
 
 ## 1-chronicles 4:43
 

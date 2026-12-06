@@ -364,14 +364,16 @@ Witness SHA-256: `b5cd65319a5d94a0e337e7332a4cdcaa57000e5f0dc582506455702db22c46
 | 18 | the | 6 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of Philistines. |
 | 19 | Philistines | 6 | Philistines names the person or place identified in this verse. |
 | 20 | and | 7 | Joins this clause or expression to the preceding one. Here the source expression is and in the hand. |
-| 21 | into | 5 | Expresses into as the grammatical relation or modifier of the linked expression. Here the source expression is in the hand. |
-| 22 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is in the hand. |
-| 23 | hands | 5 | hands renders in the hand in the expression “into hands of into the hands of”. |
-| 24 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is in the hand. |
+| 21 | into | 7 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and in the hand, at native position 7. |
+| 22 | the | 7 | Determines the noun in this local English expression. Here the source expression is and in the hand, at native position 7. |
+| 23 | hands | 7 | hands in this clause corresponds to and in the hand at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
+| 24 | of | 7 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and in the hand, at native position 7. |
 | 25 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the people. |
 | 26 | children | 8 | The people descended from the person or people named next. |
 | 27 | of | 8 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the people. |
 | 28 | Ammon | 9 | Ammon names the person or place identified in this verse. |
+
+Ownership correction: `["21 22 23","5","21 22 23","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 10:7.
 
 ## judges 10:8
 

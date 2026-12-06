@@ -828,7 +828,7 @@ Witness SHA-256: `9151f219ef0b4c27265ced69c22734365065b925e712d91dfdf46a90d0a313
 | 13 | evil | 7 | evil renders for harm in the expression “for evil”. |
 | 14 | as | 8 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is just as. |
 | 15 | the | - | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |
-| 16 | LORD | 4 | The personal name of Israel’s God, YHWH. In this verse it identifies God as the one speaking or giving a command. |
+| 16 | LORD | 10 | LORD in this clause corresponds to Yahweh at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 17 | had | 9 | Places the linked action before the narrative reference point. Here the source expression is he had spoken. |
 | 18 | said | 9 | said renders he had spoken in the expression “had said”. |
 | 19 | and | 11 | Joins this clause or expression to the preceding one. Here the source expression is and just as. |
@@ -844,6 +844,8 @@ Witness SHA-256: `9151f219ef0b4c27265ced69c22734365065b925e712d91dfdf46a90d0a313
 | 29 | were | 5 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is it was. |
 | 30 | greatly | 17 | greatly renders exceedingly in the expression “greatly”. |
 | 31 | distressed | 15 | distressed renders and it was distress in the expression “distressed”. |
+
+Ownership correction: `["16","4","16","10"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 2:15.
 
 ## judges 2:16
 

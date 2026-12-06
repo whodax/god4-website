@@ -84,8 +84,8 @@ Witness SHA-256: `90f5d67659cecbf73357ac37351b238846e6248a225ed7cbad9740eebcfc45
 | 4 | to | 8 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to face of/in front of/before. |
 | 5 | the | - | English supplies an article in translating the place name Bethel. |
 | 6 | house | 2 | House, in the place name Bethel. |
-| 7 | of | 9 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the. |
-| 8 | God | 9 | God renders the in the expression “of God God”. |
+| 7 | of | 3 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is אֵ֔ל, at native position 3. |
+| 8 | God | 3 | God forms the second element of the place name Bethel, rendered house of God in the KJV; the later God refers to God before whom the people remained. |
 | 9 | and | 4 | Joins this clause or expression to the preceding one. Here the source expression is and they lived. |
 | 10 | abode | 4 | abode renders and they lived in the expression “and abode”. |
 | 11 | there | 5 | there renders there in the expression “there”. |

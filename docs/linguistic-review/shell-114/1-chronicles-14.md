@@ -572,7 +572,7 @@ Witness SHA-256: `9154e82895e5f6050df6951af4340ebb8470ffc33acccee411bb0c73db13f9
 | 4 | of | 14 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is from in front of. |
 | 5 | God | 3 | God renders by God in the expression “God God”. |
 | 6 | and | 4 | Joins this clause or expression to the preceding one. Here the source expression is and he said. |
-| 7 | God | 3 | God, named here as the one who speaks or gives the instruction. |
+| 7 | God | 6 | God in this clause corresponds to (the) God at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 8 | said | 4 | Addressed the person or people named next. The words after the comma give the message spoken to them. |
 | 9 | unto | 5 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to him. |
 | 10 | him | 5 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to him. |
@@ -594,6 +594,8 @@ Witness SHA-256: `9154e82895e5f6050df6951af4340ebb8470ffc33acccee411bb0c73db13f9
 | 26 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the balsam trees. |
 | 27 | mulberry | 15 | Balsam trees or another uncertain tree species, traditionally called mulberry trees in the KJV. |
 | 28 | trees | 15 | trees renders the balsam trees in the expression “the mulberry trees”. |
+
+Ownership correction: `["7","3","7","6"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 14:14.
 
 ## 1-chronicles 14:15
 

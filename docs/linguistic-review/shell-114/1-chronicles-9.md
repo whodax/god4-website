@@ -1698,8 +1698,8 @@ Witness SHA-256: `90cd33c61950ca73fe6082b74b3e8872ae13c37dfd39917e7da1564dd2d476
 | 12 | Jerusalem | 9 | Jerusalem, the city named as a destination or location in this account. |
 | 13 | over | 6 | over renders before in the expression “over against”. |
 | 14 | against | 6 | against renders before in the expression “over against”. |
-| 15 | their | 11 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is relatives their. |
-| 16 | brethren | 11 | brethren renders relatives their in the expression “their brethren their brethren”. |
+| 15 | their | 7 | Identifies the participant or possessor expressed in this local source form. Here the source expression is relatives their, at native position 7. |
+| 16 | brethren | 7 | brethren in this clause corresponds to relatives their at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 
 ## 1-chronicles 9:39
 

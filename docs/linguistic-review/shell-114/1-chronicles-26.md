@@ -472,14 +472,14 @@ Witness SHA-256: `70890d9a75734ceaf66e34a39c770836cb75963ce3c555de4dd04c51b64009
 
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
-| 0 | Among | 7 | Among renders relatives their in the expression “Among among another”. |
+| 0 | Among | 0 | Among in this clause corresponds to [belonged] to these at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 1 | these | 0 | these renders to these in the expression “these”. |
 | 3 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the divisions. |
 | 4 | divisions | 1 | divisions renders the divisions in the expression “the divisions of”. |
 | 5 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the divisions. |
 | 6 | the | 2 | The article identifies the noun or noun phrase as definite in this expression. |
 | 7 | porters | 2 | porters renders of the gatekeepers in the expression “the porters”. |
-| 9 | among | 7 | among renders relatives their in the expression “Among among another”. |
+| 9 | among | 3 | among in this clause corresponds to to the chiefs at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 10 | the | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is to the chiefs. |
 | 11 | chief | 3 | chief renders to the chiefs in the expression “the chief”. |
 | 12 | men | 4 | men renders of the men in the expression “men one”. |
@@ -794,7 +794,7 @@ Witness SHA-256: `b8933f8e9b2dcafde6f7a5ed0e903da984b6c01da762b8566ebd69a32fd125
 | 12 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of (the) God. |
 | 13 | God | 5 | God renders of (the) God in the expression “of God”. |
 | 14 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and to the storehouses. |
-| 15 | over | 2 | over renders over in the expression “over over”. |
+| 15 | over | 6 | over in this clause corresponds to and to the storehouses at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | the | - | English supplies an article before the storehouses. |
 | 17 | treasures | 6 | treasures renders and to the storehouses in the expression “and treasures”. |
 | 18 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the holy things. |
@@ -830,8 +830,8 @@ Witness SHA-256: `62bcbdcf68f512a715a83481852af3447ee048c12da7f0c0555efad1786505
 | 6 | the | - | English supplies an article before the construct descendants. |
 | 7 | sons | 2 | sons renders the descendants in the expression “sons of”. |
 | 8 | of | 2 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the descendants. |
-| 9 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the Gershonite. |
-| 10 | Gershonite | 8 | Gershonite names the person or place identified in this verse. |
+| 9 | the | 3 | Determines the noun in this local English expression. Here the source expression is of the Gershonite[s], at native position 3. |
+| 10 | Gershonite | 3 | Gershonite in this clause corresponds to of the Gershonite[s] at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 11 | Laadan | 4 | Laadan names the person or place identified in this verse. |
 | 12 | chief | 5 | chief renders the heads in the expression “chief”. |
 | 13 | fathers | 6 | fathers renders of the fathers in the expression “fathers”. |
@@ -840,6 +840,8 @@ Witness SHA-256: `62bcbdcf68f512a715a83481852af3447ee048c12da7f0c0555efad1786505
 | 17 | the | 8 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the Gershonite. |
 | 18 | Gershonite | 8 | Gershonite names the person or place identified in this verse. |
 | 20 | Jehieli | 9 | Jehieli names the person or place identified in this verse. |
+
+Ownership correction: `["9 10","8","9 10","3"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 26:21.
 
 ## 1-chronicles 26:22
 

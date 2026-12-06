@@ -701,14 +701,16 @@ Witness SHA-256: `c1f11b139594d0a98d27b53f1f5e286797c9145fbe9f6f1e8c5a5e340b6c57
 | 34 | shall | 14 | Expresses the prospective or modal force of the linked Hebrew predicate. Here the source expression is and he will lie. |
 | 35 | lie | 14 | lie renders and he will lie in the expression “and he shall lie”. |
 | 36 | with | 15 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with. |
-| 37 | thy | 10 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is wives your. |
-| 38 | wives | 10 | wives renders wives your in the expression “thy wives thy wives”. |
+| 37 | thy | 16 | Identifies the participant or possessor expressed in this local source form. Here the source expression is wives your, at native position 16. |
+| 38 | wives | 16 | wives in this clause corresponds to wives your at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
 | 39 | in | 17 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is to the eyes. |
 | 40 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is to the eyes. |
 | 41 | sight | 17 | sight renders to the eyes in the expression “in the sight of”. |
 | 42 | of | 17 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is to the eyes. |
 | 43 | this | 19 | this renders (the) this in the expression “this”. |
 | 44 | sun | 18 | sun renders of the sun in the expression “sun”. |
+
+Ownership correction: `["37 38","10","37 38","16"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 12:11.
 
 ## 2-samuel 12:12
 
@@ -943,8 +945,8 @@ Witness SHA-256: `7bd409b9fd480304aa187fe85b45abd9962ea17e31faf4ec5f3e19ef832335
 | 4 | for | 4 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is for. |
 | 5 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the lad. |
 | 6 | child | 5 | child renders the lad in the expression “the child”. |
-| 7 | and | 1 | Joins this clause or expression to the preceding one. Here the source expression is David. |
-| 8 | David | 1 | David names the person or place identified in this verse. |
+| 7 | and | 6 | Connects this local clause or expression to the preceding one. Here the source expression is and he fasted, at native position 6. |
+| 8 | David | 7 | David in this clause corresponds to David at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 9 | fasted | 6 | fasted renders and he fasted in the expression “fasted”. |
 | 10 | and | 9 | Joins this clause or expression to the preceding one. Here the source expression is and he went. |
 | 11 | went | 9 | went renders and he went in the expression “and went in”. |
@@ -956,6 +958,8 @@ Witness SHA-256: `7bd409b9fd480304aa187fe85b45abd9962ea17e31faf4ec5f3e19ef832335
 | 17 | upon | 12 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is ground to. |
 | 18 | the | 12 | Identifies the particular person, object or class named in the linked expression. Here the source expression is ground to. |
 | 19 | earth | 12 | The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land. |
+
+Ownership correction: `["8","1","8","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 12:16.
 
 ## 2-samuel 12:17
 

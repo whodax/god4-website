@@ -91,5 +91,14 @@
     ]
   },
   "reviewStatus": "Engineering editorial decisions; independent qualified human linguistic review remains an outstanding production-release requirement and is not a blocker to continued development.",
-  "historicalRegressionFailures": 73
+  "historicalRegressionFailures": 73,
+  "repeatedOccurrenceReview": {
+    "candidateGroups": 153,
+    "evidence": "shell-114-repeated-occurrences.json",
+    "loggedDecisions": 159,
+    "additionalCorrections": 5,
+    "independentHumanApproval": false,
+    "grammarEvidence": "shell-114-grammatical-occurrences.json",
+    "dependentGrammarDecisions": 116
+  }
 }

@@ -102,7 +102,9 @@ Witness SHA-256: `065f0d7da59903fcc6db89151a5e63a8a656fc9b9a2aea515804f427afc87a
 | 20 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons of. |
 | 21 | sons | 15 | sons renders the sons of in the expression “the the the sons of”. |
 | 22 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons of. |
-| 23 | Saul | 3 | Saul names the person or place identified in this verse. |
+| 23 | Saul | 16 | Saul in this clause corresponds to שָׁאֽוּל at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
+
+Ownership correction: `["23","3","23","16"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 10:2.
 
 ## 1-chronicles 10:3
 
@@ -396,7 +398,7 @@ Witness SHA-256: `2bc51803f678627bc44e36fc1ac9b01bf785a8836d1e88ce04c911b7b59f60
 |---|---|---|---|
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and it was. |
 | 1 | it | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and it was. |
-| 2 | came | 2 | came renders and they came in the expression “came when came”. |
+| 2 | came | 0 | came in this clause corresponds to and it was at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 3 | to | 4 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to strip. |
 | 4 | pass | 0 | pass renders and it was in the expression “And it pass”. |
 | 5 | on | 13 | Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is on the mountain. |

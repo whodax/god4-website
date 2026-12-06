@@ -173,7 +173,7 @@ Witness SHA-256: `7bb8a192487c20c3276fc2555a1001df307bb284cba164dfabc02b760479ab
 | 8 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 9 | king | 5 | The ruler approached or addressed in the account. The action takes place in relation to the royal court. |
 | 10 | to | 6 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to Hebron. |
-| 11 | Hebron | 11 | Hebron, the city named in the surrounding events. |
+| 11 | Hebron | 6 | Hebron in this clause corresponds to to Hebron at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | and | 9 | Joins this clause or expression to the preceding one. Here the source expression is David. |
 | 13 | David | 9 | David, the king from the tribe of Judah. This person is named as the person carrying out the action. |
 | 14 | made | 7 | Entered into or established the covenant. The Hebrew expression literally uses the verb for cutting. |
@@ -202,6 +202,8 @@ Witness SHA-256: `7bb8a192487c20c3276fc2555a1001df307bb284cba164dfabc02b760479ab
 | 37 | LORD | 21 | YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him. |
 | 38 | by | 22 | Expresses by as the grammatical relation or modifier of the linked expression. Here the source expression is by the hand. |
 | 39 | Samuel | 23 | Samuel names the person or place identified in this verse. |
+
+Ownership correction: `["11","11","11","6"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 11:3.
 
 ## 1-chronicles 11:4
 
@@ -1287,8 +1289,8 @@ Witness SHA-256: `cad6a21c29353da421936b8134a8be22bb01b8cfe1617be7b98bcc00ad4c58
 | 40 | the | 21 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the Egyptian. |
 | 41 | Egyptian’s | 21 | Egyptian’s names the person or place identified in this verse. |
 | 42 | hand | 20 | hand renders from the hand in the expression “out of hand”. |
-| 43 | and | 1 | Joins this clause or expression to the preceding one. Here the source expression is he struck down. |
-| 44 | slew | 1 | slew renders he struck down in the expression “slew and slew”. |
+| 43 | and | 22 | Connects this local clause or expression to the preceding one. Here the source expression is and he killed him, at native position 22. |
+| 44 | slew | 22 | slew in this clause corresponds to and he killed him at native position 22, separately from its repeated English occurrence elsewhere in the verse. |
 | 45 | him | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he killed him. |
 | 46 | with | 23 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with his own spear. |
 | 47 | his | 23 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with his own spear. |

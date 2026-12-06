@@ -848,14 +848,16 @@ Witness SHA-256: `92807d5300a6672e0df4f62343643b37e11f887e82d235a9d42b6eaf577cdd
 | 24 | Joab | 12 | Joab names the person or place identified in this verse. |
 | 25 | returned | 11 | returned renders and he returned in the expression “returned”. |
 | 26 | from | 13 | Expresses from as the grammatical relation or modifier of the linked expression. Here the source expression is from on. |
-| 27 | the | 0 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and the people. |
-| 28 | children | 0 | The people descended from the person or people named next. |
-| 29 | of | 0 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the people. |
+| 27 | the | 14 | Determines the noun in this local English expression. Here the source expression is the people, at native position 14. |
+| 28 | children | 14 | children in this clause corresponds to the people at native position 14, separately from its repeated English occurrence elsewhere in the verse. |
+| 29 | of | 14 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the people, at native position 14. |
 | 30 | Ammon | 15 | Ammon names the person or place identified in this verse. |
 | 31 | and | 16 | Joins this clause or expression to the preceding one. Here the source expression is and he went. |
 | 32 | came | 16 | came renders and he went in the expression “and came”. |
 | 33 | to | 17 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is Jerusalem. |
 | 34 | Jerusalem | 17 | Jerusalem, the city named as a destination or location in this account. |
+
+Ownership correction: `["28","0","28","14"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 10:14.
 
 ## 2-samuel 10:15
 

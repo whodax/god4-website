@@ -78,8 +78,8 @@ Witness SHA-256: `488bb23e427b33c1c9faa54498e7430fe23bdc090d1d86e32cc1a9d969322f
 | 11 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is for all. |
 | 12 | people | 6 | people renders the people in the expression “people the people”. |
 | 13 | for | 5 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is for all. |
-| 14 | the | 6 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the people. |
-| 15 | people | 6 | The people collectively taking part in the exchange or public response. |
+| 14 | the | 9 | Determines the noun in this local English expression. Here the source expression is the people, at native position 9. |
+| 15 | people | 9 | people in this clause corresponds to the people at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | heard | 8 | heard renders it heard in the expression “heard”. |
 | 17 | say | 12 | say renders (cmp) in the expression “say”. |
 | 18 | that | 11 | Connects the following clause or identifies the referent described by it. Here the source expression is (the) that. |
@@ -92,6 +92,8 @@ Witness SHA-256: `488bb23e427b33c1c9faa54498e7430fe23bdc090d1d86e32cc1a9d969322f
 | 25 | for | 5 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is for all. |
 | 26 | his | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is son his. |
 | 27 | son | 16 | son renders son his in the expression “his son”. |
+
+Ownership correction: `["14 15","6","14 15","9"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 19:2.
 
 ## 2-samuel 19:3
 
@@ -947,8 +949,8 @@ Witness SHA-256: `55f71612bc2c0e65c3503c3981d2a654dd9499cd9d920d544180e9204c5a75
 | 1 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 2 | king | 1 | king renders the king in the expression “So the king”. |
 | 3 | returned | 0 | returned renders and he returned in the expression “returned”. |
-| 4 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is it came. |
-| 5 | came | 6 | Action by which humans, supernatural beings, animals and forces move towards a location in focus. |
+| 4 | and | 2 | Connects this local clause or expression to the preceding one. Here the source expression is and he came, at native position 2. |
+| 5 | came | 2 | came in this clause corresponds to and he came at native position 2, separately from its repeated English occurrence elsewhere in the verse. |
 | 6 | to | 3 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 7 | Jordan | 4 | Jordan names the person or place identified in this verse. |
 | 8 | And | 5 | Joins this clause or expression to the preceding one. Here the source expression is and Judah. |
@@ -968,6 +970,8 @@ Witness SHA-256: `55f71612bc2c0e65c3503c3981d2a654dd9499cd9d920d544180e9204c5a75
 | 22 | king | 13 | king renders the king in the expression “the king”. |
 | 23 | over | 11 | over renders to bring over in the expression “to conduct over”. |
 | 24 | Jordan | 15 | Jordan names the person or place identified in this verse. |
+
+Ownership correction: `["5","6","5","2"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 19:15.
 
 ## 2-samuel 19:16
 
@@ -1933,7 +1937,7 @@ Witness SHA-256: `884245c2452f8dad3b9e1dbc5b7237d685acf86d2f7740f94b4716d6f6b524
 | 15 | to | 8 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to send him off. |
 | 16 | conduct | 8 | conduct renders to send him off in the expression “to conduct him”. |
 | 17 | him | 8 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to send him off. |
-| 18 | over | 4 | over renders and he/it passed through in the expression “and went over over”. |
+| 18 | over | 10 | Over is the KJV relation to Jordan in the farewell clause; the installed Hebrew preposition here can be read at or by the Jordan. |
 | 19 | Jordan | 10 | Jordan names the person or place identified in this verse. |
 
 ## 2-samuel 19:32
@@ -2634,8 +2638,8 @@ Witness SHA-256: `397731444058e4d13d1dd9f01d070227d36ec4c98feea54c3ee7792135e94b
 | 28 | have | 19 | Forms the English verbal expression with the linked predicate. Here the source expression is have we eaten. |
 | 29 | we | 19 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is have we eaten. |
 | 30 | eaten | 18 19 | eaten renders ever (eat)? / have we eaten in the expression “have we eaten”. |
-| 31 | at | 1 | Expresses at as the grammatical relation or modifier of the linked expression. Here the source expression is every. |
-| 32 | all | 1 | all renders every in the expression “And all the at all”. |
+| 31 | at | 18 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is ever (eat)?, at native position 18. |
+| 32 | all | 18 | all in this clause corresponds to ever (eat)? at native position 18, separately from its repeated English occurrence elsewhere in the verse. |
 | 33 | of | 21 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the king. |
 | 34 | the | 21 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 35 | king’s | 21 | king’s renders the king in the expression “of the king’s”. |
@@ -2696,9 +2700,9 @@ Witness SHA-256: `0f3f627824836621e9298aae3dcd1f0d66ac1c6c9dd94d04830fc23abd2137
 | 3 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man. |
 | 4 | Israel | 2 | Israel names the person or place identified in this verse. |
 | 5 | answered | 0 | answered renders and he answered in the expression “And answered”. |
-| 6 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the man. |
-| 7 | men | 1 | The men belonging to the place or group named next. |
-| 8 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man. |
+| 6 | the | 4 | Determines the noun in this local English expression. Here the source expression is the man, at native position 4. |
+| 7 | men | 4 | men in this clause corresponds to the man at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
+| 8 | of | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the man, at native position 4. |
 | 9 | Judah | 5 | Judah names the person or place identified in this verse. |
 | 10 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and he said. |
 | 11 | said | 6 | said renders and he said in the expression “and said”. |
@@ -2755,5 +2759,7 @@ Witness SHA-256: `0f3f627824836621e9298aae3dcd1f0d66ac1c6c9dd94d04830fc23abd2137
 | 63 | men | 30 | men renders of the man in the expression “the men of”. |
 | 64 | of | 30 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the man. |
 | 65 | Israel | 31 | Israel names the person or place identified in this verse. |
+
+Ownership correction: `["6 7","1","6 7","4"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 19:43.
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

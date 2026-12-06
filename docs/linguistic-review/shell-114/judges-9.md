@@ -371,7 +371,7 @@ Witness SHA-256: `73e3ce45e2200e82770e4892a5c65fc0fdafac09fd57e7912b9a6d294071bf
 | 6 | gathered | 0 | gathered renders and they gathered in the expression “And gathered together and”. |
 | 7 | together | 0 | together renders and they gathered in the expression “And gathered together and”. |
 | 8 | and | 0 | Joins this clause or expression to the preceding one. Here the source expression is and they gathered. |
-| 9 | all | 1 | all renders all of in the expression “all all”. |
+| 9 | all | 4 | all in this clause corresponds to and all at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 10 | the | 2 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the citizens of. |
 | 11 | house | 5 | house renders house or household in this local designation in the expression “house of”. |
 | 12 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is house or household in this local designation. |
@@ -1131,7 +1131,7 @@ Witness SHA-256: `0bf7ea0c6ef7d6db7c37a51773100e3de19cea8115e7b4643b928f9ac9c38d
 | 16 | the | - | English supplies an article before the house. |
 | 17 | house | 10 | house renders house or household in this local designation in the expression “house of”. |
 | 18 | of | 10 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is house or household in this local designation. |
-| 19 | Millo | 17 | Millo names the person or place identified in this verse. |
+| 19 | Millo | 11 | Millo in this clause corresponds to מִלּ֑וֹא at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
 | 20 | and | 12 | Joins this clause or expression to the preceding one. Here the source expression is and let it go out. |
 | 21 | let | 12 | Marks a command, request or wish in the English expression. Here the source expression is and let it go out. |
 | 22 | fire | 13 | fire renders a fire in the expression “fire”. |
@@ -2669,8 +2669,8 @@ Witness SHA-256: `1cc40c6eb5ca4e10a795db8da15aefa8c5eef224950249b4956f8ace6a97a2
 | 30 | from | 16 | Expresses from as the grammatical relation or modifier of the linked expression. Here the source expression is of wood(s). |
 | 31 | the | 16 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of wood(s). |
 | 32 | trees | 16 | trees renders of wood(s) in the expression “from the trees”. |
-| 33 | and | 9 | Joins this clause or expression to the preceding one. Here the source expression is and he took. |
-| 34 | took | 9 | took renders and he took in the expression “and took and took”. |
+| 33 | and | 17 | Connects this local clause or expression to the preceding one. Here the source expression is and he lifted it up, at native position 17. |
+| 34 | took | 17 | took in this clause corresponds to and he lifted it up at native position 17, separately from its repeated English occurrence elsewhere in the verse. |
 | 35 | it | 17 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he lifted it up. |
 | 36 | and | 18 | Joins this clause or expression to the preceding one. Here the source expression is and he put. |
 | 37 | laid | 18 | laid renders and he put in the expression “and laid”. |

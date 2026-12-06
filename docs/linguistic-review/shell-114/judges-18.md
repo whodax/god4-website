@@ -240,14 +240,14 @@ Witness SHA-256: `81ef32af5e1e4d3c7f3e97bf3227ee741e91c9048deceb890d25748789b035
 | 28 | brought | 15 | brought renders did he bring you in the expression “brought thee”. |
 | 29 | thee | 15 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is did he bring you. |
 | 30 | hither | 16 | hither renders here in the expression “hither”. |
-| 31 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is who?. |
-| 32 | what | 14 | what renders who? in the expression “Who and what and what”. |
+| 31 | and | 17 | Connects this local clause or expression to the preceding one. Here the source expression is and what?, at native position 17. |
+| 32 | what | 17 | what in this clause corresponds to and what? at native position 17, separately from its repeated English occurrence elsewhere in the verse. |
 | 33 | makest | 19 | makest renders doing in the expression “makest”. |
 | 34 | thou | 18 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you. |
 | 35 | in | 20 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in this. |
 | 36 | this | 20 | this renders in this in the expression “in in this”. |
-| 38 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is who?. |
-| 39 | what | 14 | what renders who? in the expression “Who and what and what”. |
+| 38 | and | 21 | Connects this local clause or expression to the preceding one. Here the source expression is and what?, at native position 21. |
+| 39 | what | 21 | what in this clause corresponds to and what? at native position 21, separately from its repeated English occurrence elsewhere in the verse. |
 | 40 | hast | - | English hast expresses the possessive sense of what is to you here; Hebrew has no separate have verb. |
 | 41 | thou | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to you. |
 | 42 | here | 23 | here renders here in the expression “here”. |
@@ -1461,13 +1461,13 @@ Witness SHA-256: `29a1dd3ab8d545d7b11934988742eb6af6392253173a11a5585fb770c4f05f
 | 17 | are | 14 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is are you saying. |
 | 18 | gone | 8 | gone renders and you have gone in the expression “and ye gone away thee”. |
 | 19 | away | 8 | away renders and you have gone in the expression “and ye gone away thee”. |
-| 20 | and | 3 | Joins this clause or expression to the preceding one. Here the source expression is which. |
-| 21 | what | 3 | what renders which in the expression “which and what and what”. |
+| 20 | and | 9 | Connects this local clause or expression to the preceding one. Here the source expression is and what?, at native position 9. |
+| 21 | what | 9 | what in this clause corresponds to and what? at native position 9, separately from its repeated English occurrence elsewhere in the verse. |
 | 22 | have | 4 | Forms the English verbal expression with the linked predicate. Here the source expression is I made. |
 | 23 | I | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I made. |
 | 24 | more | 11 | more renders still in the expression “more”. |
-| 25 | and | 3 | Joins this clause or expression to the preceding one. Here the source expression is which. |
-| 26 | what | 3 | what renders which in the expression “which and what and what”. |
+| 25 | and | 12 | Connects this local clause or expression to the preceding one. Here the source expression is and why?, at native position 12. |
+| 26 | what | 12 | what in this clause corresponds to and why? at native position 12, separately from its repeated English occurrence elsewhere in the verse. |
 | 28 | this | 13 | this renders this in the expression “this”. |
 | 30 | ye | 14 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is are you saying. |
 | 31 | say | 14 | say renders are you saying in the expression “are ye say”. |
@@ -1855,7 +1855,7 @@ Witness SHA-256: `2c403608be37bd937f6b543d873ed9a0d0194d6136cf275056f5f227620b76
 | 27 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the tribe. |
 | 28 | tribe | 15 | The kinship division or divisions identified by the name “Dan.” |
 | 29 | of | 15 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the tribe. |
-| 30 | Dan | 3 | Dan names the person or place identified in this verse. |
+| 30 | Dan | 16 | Dan in this clause corresponds to of the Danite[s] at native position 16, separately from its repeated English occurrence elsewhere in the verse. |
 | 31 | until | 18 | until renders the day in the expression “until the day”. |
 | 32 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the day. |
 | 33 | day | 18 | day renders the day in the expression “until the day”. |

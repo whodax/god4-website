@@ -173,7 +173,7 @@ Witness SHA-256: `d53c1aed85cd8e13516f414bed2fd57978342be459d6fe4c80c0de0d428cf1
 | 8 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king. |
 | 9 | king | 5 | The ruler approached or addressed in the account. The action takes place in relation to the royal court. |
 | 10 | to | 6 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to Hebron. |
-| 11 | Hebron | 12 | Hebron, the city named in the surrounding events. |
+| 11 | Hebron | 6 | Hebron in this clause corresponds to to Hebron at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | and | 7 | Joins this clause or expression to the preceding one. Here the source expression is and he made. |
 | 13 | king | 9 | king renders the king in the expression “king”. |
 | 14 | David | 10 | David, identified by his title as king in the events described. |
@@ -194,6 +194,8 @@ Witness SHA-256: `d53c1aed85cd8e13516f414bed2fd57978342be459d6fe4c80c0de0d428cf1
 | 29 | king | 18 | A ruler who exercises royal authority over the people or place named in the passage. |
 | 30 | over | 19 | over renders over in the expression “with them over”. |
 | 31 | Israel | 20 | Israel names the person or place identified in this verse. |
+
+Ownership correction: `["11","12","11","6"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 5:3.
 
 ## 2-samuel 5:4
 
@@ -451,8 +453,8 @@ Witness SHA-256: `beb33eab3c2a461c8bf7a418ff557d92282116ecc5320a450162afdf3a849a
 | 17 | the | 10 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the lame. |
 | 18 | lame | 10 | lame renders the lame in the expression “the lame”. |
 | 19 | and | 11 | Joins this clause or expression to the preceding one. Here the source expression is and. |
-| 20 | the | 19 | Identifies the particular person, object or class named in the linked expression. Here the source expression is a blind. |
-| 21 | blind | 19 | blind renders a blind in the expression “the blind The blind”. |
+| 20 | the | 12 | Determines the noun in this local English expression. Here the source expression is the blind, at native position 12. |
+| 21 | blind | 12 | blind in this clause corresponds to the blind at native position 12, separately from its repeated English occurrence elsewhere in the verse. |
 | 24 | hated | 13 | hated renders hated of in the expression “hated”. |
 | 25 | of | 14 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the self of. |
 | 26 | David’s | 15 | David’s names the person or place identified in this verse. |
@@ -471,6 +473,8 @@ Witness SHA-256: `beb33eab3c2a461c8bf7a418ff557d92282116ecc5320a450162afdf3a849a
 | 45 | into | 23 | Expresses into as the grammatical relation or modifier of the linked expression. Here the source expression is into. |
 | 46 | the | 24 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the house. |
 | 47 | house | 24 | house renders the house in the expression “the house”. |
+
+Ownership correction: `["20 21","19","20 21","12"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 5:8.
 
 ## 2-samuel 5:9
 
@@ -927,8 +931,8 @@ Witness SHA-256: `a91f5c143264523f11988dc33dab039f143d3f596e28e19cd75538a19a7db6
 | 9 | go | 4 | go renders will I go up? in the expression “Shall I go up”. |
 | 10 | up | 4 | up renders will I go up? in the expression “Shall I go up”. |
 | 11 | to | 5 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is against. |
-| 12 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the Philistines. |
-| 13 | Philistines | 18 | Philistines names the person or place identified in this verse. |
+| 12 | the | 6 | Determines the noun in this local English expression. Here the source expression is [the] Philistines, at native position 6. |
+| 13 | Philistines | 6 | Philistines in this clause corresponds to [the] Philistines at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 14 | wilt | 7 | Expresses second-person intent or prospective force in the linked predicate. Here the source expression is will you give them?. |
 | 15 | thou | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is will you give them?. |
 | 16 | deliver | 7 | deliver renders will you give them? in the expression “wilt thou deliver them”. |

@@ -539,8 +539,8 @@ Witness SHA-256: `d185d58a0d664a159c5c5d6be0f8fa12bfb88897410d3d548e33a4707e50ad
 | 42 | thereof | 19 | thereof renders in sheath of its in the expression “in sheath thereof”. |
 | 43 | and | 4 | Joins this clause or expression to the preceding one. Here the source expression is which. |
 | 44 | as | 4 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is which. |
-| 45 | he | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he came. |
-| 46 | went | 7 | went renders he came in the expression “went he went”. |
+| 45 | he | 21 | Identifies the participant or possessor expressed in this local source form. Here the source expression is he went forward, at native position 21. |
+| 46 | went | 21 | went in this clause corresponds to he went forward at native position 21, separately from its repeated English occurrence elsewhere in the verse. |
 | 47 | forth | 21 | forth renders he went forward in the expression “forth”. |
 | 48 | it | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and it fell. |
 | 49 | fell | 22 | fell renders and it fell in the expression “it fell”. |
@@ -1182,8 +1182,8 @@ Witness SHA-256: `bf961f44c68683c4b47a04b6556f39980abbe32f3b573ff6cfe4770bd83b1f
 | 0 | I | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I. |
 | 7 | peaceable | 1 | peaceable renders the peaceful in the expression “peaceable”. |
 | 9 | faithful | 2 | faithful renders of the faithful in the expression “faithful”. |
-| 10 | in | 9 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in Israel. |
-| 11 | Israel | 9 | Israel names the person or place identified in this verse. |
+| 10 | in | 3 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Israel, at native position 3. |
+| 11 | Israel | 3 | Israel in this clause corresponds to of Israel at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | thou | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you. |
 | 13 | seekest | 5 | seekest renders seeking in the expression “seekest”. |
 | 14 | to | 6 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to kill. |

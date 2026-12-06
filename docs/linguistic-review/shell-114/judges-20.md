@@ -974,8 +974,8 @@ Witness SHA-256: `9d5087bc431d77e3bb37a62a7291c11823af358cd4dfc8db23dae18456e428
 | 9 | to | - | English supplies to before the destination Bethel. |
 | 10 | the | - | English supplies an article in translating the place name Bethel. |
 | 11 | house | 2 | House, in the place name Bethel, literally house of God. |
-| 12 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is by god. |
-| 13 | God | 5 | God renders by god in the expression “of God of God”. |
+| 12 | of | 3 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is אֵל֮, at native position 3. |
+| 13 | God | 3 | God forms the second element of the place name Bethel, rendered house of God in the KJV; the later God is the divine title in the inquiry. |
 | 14 | and | 4 | Joins this clause or expression to the preceding one. Here the source expression is and they enquired. |
 | 15 | asked | 4 | asked renders and they enquired in the expression “and asked counsel”. |
 | 16 | counsel | 4 | counsel renders and they enquired in the expression “and asked counsel”. |
@@ -2219,10 +2219,10 @@ Witness SHA-256: `7dc86e12e4a453b2f6659f01fa890c948a91355f28beaf109727fd72a6f3d3
 | 12 | to | 6 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to strike down. |
 | 13 | smite | 6 | smite renders to strike down in the expression “to smite”. |
 | 15 | kill | 7 | kill renders fatally wounded in the expression “kill”. |
-| 16 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man. |
-| 17 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the man. |
-| 18 | men | 1 | The men belonging to the place or group named next. |
-| 19 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man. |
+| 16 | of | 8 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is among the man, at native position 8. |
+| 17 | the | 8 | Determines the noun in this local English expression. Here the source expression is among the man, at native position 8. |
+| 18 | men | 8 | men in this clause corresponds to among the man at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
+| 19 | of | 8 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is among the man, at native position 8. |
 | 20 | Israel | 9 | Israel names the person or place identified in this verse. |
 | 21 | about | 10 | about renders about thirty in the expression “about thirty”. |
 | 22 | thirty | 10 | thirty renders about thirty in the expression “about thirty”. |
@@ -2241,6 +2241,8 @@ Witness SHA-256: `7dc86e12e4a453b2f6659f01fa890c948a91355f28beaf109727fd72a6f3d3
 | 36 | the | 20 | Identifies the particular person, object or class named in the linked expression. Here the source expression is (the) first. |
 | 37 | first | 20 | first renders (the) first in the expression “the first”. |
 | 38 | battle | 19 | Armed conflict between different countries or different groups within a country. |
+
+Ownership correction: `["17 18","1","17 18","8"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 20:39.
 
 ## judges 20:40
 
@@ -2722,7 +2724,7 @@ Witness SHA-256: `bbe924ac3738122c2f56338d268a40fb68eefcc66247e9bb00be46b3dfe55b
 | 31 | and | - | English and coordinates the last scope of destruction; Hebrew uses a repeated unto. |
 | 32 | all | 14 | all renders every in the expression “all”. |
 | 33 | that | 15 | Connects the following clause or identifies the referent described by it. Here the source expression is (the) found. |
-| 34 | came | 2 | came renders they turned back in the expression “turned again came they came”. |
+| 34 | came | 15 | came in this clause corresponds to (the) [thing which was] found at native position 15, separately from its repeated English occurrence elsewhere in the verse. |
 | 35 | to | - | English completes the idiom came to hand; Hebrew says what was found. |
 | 36 | hand | - | English hand is part of came to hand; the Hebrew has no separate hand noun. |
 | 37 | also | 16 | Expresses also as the grammatical relation or modifier of the linked expression. Here the source expression is also. |
@@ -2734,8 +2736,8 @@ Witness SHA-256: `bbe924ac3738122c2f56338d268a40fb68eefcc66247e9bb00be46b3dfe55b
 | 43 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the cities. |
 | 44 | cities | 18 | cities renders the cities in the expression “the cities”. |
 | 45 | that | 19 | Connects the following clause or identifies the referent described by it. Here the source expression is found. |
-| 46 | they | 2 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they turned back. |
-| 47 | came | 2 | came renders they turned back in the expression “turned again came they came”. |
+| 46 | they | - | They supplies the unnamed people who encountered the cities. The Hebrew describes the cities as found, using a passive participle rather than an explicit pronoun for those people. |
+| 47 | came | 19 | came in this clause corresponds to [which were] found at native position 19, separately from its repeated English occurrence elsewhere in the verse. |
 | 48 | to | 3 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is against. |
 
 Source evidence: [Shell 114 source ledger](../../shell-114-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).

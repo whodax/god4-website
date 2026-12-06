@@ -124,8 +124,8 @@ Witness SHA-256: `2986ece168427c39ce60d6bc451b4e85f1ab4c348d3b48fb952e55bc231551
 | 30 | So | 19 | So renders and they came in the expression “So came”. |
 | 31 | the | 20 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the servants. |
 | 32 | servants | 20 | A person or people in the service of the ruler or household named in the phrase. |
-| 33 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is David. |
-| 34 | David | 1 | David, the Israelite leader whose speech or action the account describes next. |
+| 33 | of | 21 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of David, at native position 21. |
+| 34 | David | 21 | David in this clause corresponds to of David at native position 21, separately from its repeated English occurrence elsewhere in the verse. |
 | 35 | came | 19 | To enter or arrive at the place named next. |
 | 36 | into | 22 | Expresses into as the grammatical relation or modifier of the linked expression. Here the source expression is into. |
 | 37 | the | 23 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the land. |
@@ -140,6 +140,8 @@ Witness SHA-256: `2986ece168427c39ce60d6bc451b4e85f1ab4c348d3b48fb952e55bc231551
 | 46 | to | 28 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to comfort him. |
 | 47 | comfort | 28 | Causative action by which humans or deities seek to make (other) humans feel relief after a time of grief, anxiety, or fear. |
 | 48 | him | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he said. |
+
+Ownership correction: `["34","1","34","21"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 19:2.
 
 ## 1-chronicles 19:3
 
@@ -1018,8 +1020,8 @@ Witness SHA-256: `faf60f763876e3540ba788d6b4d6c7774341c16fc6c8b64acb7a4571ae5658
 | 19 | set | 10 | set renders and he deployed in the expression “and set array”. |
 | 22 | in | 17 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is and they engaged in battle. |
 | 23 | array | 10 | array renders and he deployed in the expression “and set array”. |
-| 24 | against | 14 | against renders to meet in the expression “against them against”. |
-| 25 | them | 14 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to meet. |
+| 24 | against | 11 | against in this clause corresponds to against them at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
+| 25 | them | 11 | Identifies the participant or possessor expressed in this local source form. Here the source expression is against them, at native position 11. |
 | 26 | So | 12 | So renders and he deployed in the expression “So had put array”. |
 | 27 | when | - | English when subordinates David’s deployment before the fighting. |
 | 28 | David | 13 | David names the person or place identified in this verse. |
@@ -1148,8 +1150,8 @@ Witness SHA-256: `6071fe08aa3651af61cb736840f5fb9775a5d2cf0c658db78d9a381b814fdb
 | 20 | David | 9 | David names the person or place identified in this verse. |
 | 21 | and | 10 | Joins this clause or expression to the preceding one. Here the source expression is and they served him. |
 | 22 | became | 10 | became renders and they served him in the expression “and became”. |
-| 23 | his | 1 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is the servants. |
-| 24 | servants | 1 | servants renders the servants in the expression “the servants of his servants”. |
+| 23 | his | 10 | Identifies the participant or possessor expressed in this local source form. Here the source expression is and they served him, at native position 10. |
+| 24 | servants | 10 | servants in this clause corresponds to and they served him at native position 10, separately from its repeated English occurrence elsewhere in the verse. |
 | 25 | neither | 11 | Introduces or continues a negative coordinated expression. Here the source expression is and not. |
 | 26 | would | 12 | Expresses would as the grammatical relation or modifier of the linked expression. Here the source expression is it was willing. |
 | 27 | the | - | English article; identified noun has no separate Hebrew article. |

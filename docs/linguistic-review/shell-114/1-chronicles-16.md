@@ -741,7 +741,7 @@ Witness SHA-256: `dce25695e8427f31f5e04e82487616d54d8a0459b5bc01761b836351c933eb
 | 1 | ye | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is when were you. |
 | 2 | were | 0 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is when were you. |
 | 3 | but | - | English but emphasizes the small number. |
-| 4 | few | 3 | few renders like a little in the expression “few even a few”. |
+| 4 | few | 1 2 | The first few expresses the Hebrew idiom men of number, meaning a small count of people; the later few belongs to the separate expression like a little. |
 | 5 | even | 3 | Expresses even as the grammatical relation or modifier of the linked expression. Here the source expression is like a little. |
 | 6 | a | 3 | Introduces one person, object or instance in the following expression. Here the source expression is like a little. |
 | 7 | few | 3 | few renders like a little in the expression “few even a few”. |
@@ -1563,7 +1563,7 @@ Witness SHA-256: `36ab3bc770e2094fad6430c6b9899e129f6c66a484ddc4a37964e561fcd4d7
 |---|---|---|---|
 | 0 | To | 0 | Expresses To as the grammatical relation or modifier of the linked expression. Here the source expression is to offer up. |
 | 1 | offer | 0 | To present or send up an offering in worship. |
-| 2 | burnt | 5 | An offering consumed by fire on the altar. The word identifies the kind of offering. |
+| 2 | burnt | 1 | burnt in this clause corresponds to burnt offerings at native position 1, separately from its repeated English occurrence elsewhere in the verse. |
 | 3 | offerings | 5 | An offering burned on the altar as an act of worship. |
 | 4 | unto | 2 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to Yahweh. |
 | 5 | the | - | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |
@@ -1596,6 +1596,8 @@ Witness SHA-256: `36ab3bc770e2094fad6430c6b9899e129f6c66a484ddc4a37964e561fcd4d7
 | 34 | he | 14 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he commanded. |
 | 35 | commanded | 14 | commanded renders he commanded in the expression “he commanded”. |
 | 36 | Israel | 16 | Israel names the person or place identified in this verse. |
+
+Ownership correction: `["2 3","5","3","5"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 16:40.
 
 ## 1-chronicles 16:41
 

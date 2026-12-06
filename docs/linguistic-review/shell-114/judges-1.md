@@ -846,9 +846,9 @@ Witness SHA-256: `e03ed60ae0ae25e0cb7ce0bee396d9fd4377316a940254cf3dc7b134f17865
 | 17 | palm | 6 | palm renders of the palm trees in the expression “palm trees”. |
 | 18 | trees | 6 | trees renders of the palm trees in the expression “palm trees”. |
 | 19 | with | 7 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with. |
-| 20 | the | 0 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and the descendants. |
-| 21 | children | 0 | The people descended from the person or people named next. |
-| 22 | of | 0 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the descendants. |
+| 20 | the | 8 | Determines the noun in this local English expression. Here the source expression is the descendants, at native position 8. |
+| 21 | children | 8 | children in this clause corresponds to the descendants at native position 8, separately from its repeated English occurrence elsewhere in the verse. |
+| 22 | of | 8 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the descendants, at native position 8. |
 | 23 | Judah | 9 | The family line or tribe descended from Judah, identified by the preceding expression. |
 | 24 | into | - | English marks the wilderness as the destination; Hebrew uses the place expression without a separate preposition here. |
 | 25 | the | 10 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the wilderness. |
@@ -869,6 +869,8 @@ Witness SHA-256: `e03ed60ae0ae25e0cb7ce0bee396d9fd4377316a940254cf3dc7b134f17865
 | 41 | among | 17 | among renders with in the expression “among”. |
 | 42 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the people. |
 | 43 | people | 18 | The community within which, before which, or from which the action described takes place. |
+
+Ownership correction: `["21","0","21","8"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 1:16.
 
 ## judges 1:17
 
@@ -1124,11 +1126,13 @@ Witness SHA-256: `dc0e63c1fcf5942de938522e3c53eb76b9cd7f0b1ca21914b289743742a279
 | 20 | children | 11 | children renders the descendants in the expression “the children of”. |
 | 21 | of | 11 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the descendants. |
 | 22 | Benjamin | 12 | Benjamin names the person or place identified in this verse. |
-| 23 | in | 3 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is Jerusalem. |
-| 24 | Jerusalem | 3 | Jerusalem, the city named as a destination or location in this account. |
+| 23 | in | 13 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is in Jerusalem, at native position 13. |
+| 24 | Jerusalem | 13 | Jerusalem in this clause corresponds to in Jerusalem at native position 13, separately from its repeated English occurrence elsewhere in the verse. |
 | 25 | unto | 14 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is until. |
 | 26 | this | 15 | this renders the day in the expression “this day”. |
 | 27 | day | 15 | The time of the person speaking or recounting the event. The expression says that something lasted up to that point. |
+
+Ownership correction: `["23 24","3","23 24","13"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for judges 1:21.
 
 ## judges 1:22
 

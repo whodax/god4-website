@@ -2133,8 +2133,8 @@ Witness SHA-256: `307a63cd9516ffbeda59d9a93ad45cb7b40627b8a298b31f810ae21a89c5d7
 | 14 | tribe | 4 | tribe renders of the tribe in the expression “tribe”. |
 | 18 | out | 5 | Expresses out as the grammatical relation or modifier of the linked expression. Here the source expression is from the half. |
 | 19 | of | 6 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the tribe. |
-| 20 | the | 7 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the half. |
-| 21 | half | 7 | half renders of the half in the expression “the half the half”. |
+| 20 | the | 5 | Determines the noun in this local English expression. Here the source expression is from the half, at native position 5. |
+| 21 | half | 5 | half in this clause corresponds to from the half at native position 5, separately from its repeated English occurrence elsewhere in the verse. |
 | 22 | tribe | 6 | tribe renders of the tribe in the expression “of tribe”. |
 | 26 | the | 7 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of the half. |
 | 27 | half | 7 | half renders of the half in the expression “the half the half”. |
@@ -2902,8 +2902,8 @@ Witness SHA-256: `c373b23e157e92c72505df0d09ee6972a0ece28e7db9d0b84ab08007708c93
 | 9 | the | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is to the east. |
 | 10 | east | 3 | east renders to the east in the expression “on the east side”. |
 | 11 | side | 3 | side renders to the east in the expression “on the east side”. |
-| 12 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the Jordan. |
-| 13 | Jordan | 1 | Jordan names the person or place identified in this verse. |
+| 12 | of | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of the Jordan, at native position 4. |
+| 13 | Jordan | 4 | Jordan in this clause corresponds to of the Jordan at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
 | 17 | out | 5 | Expresses out as the grammatical relation or modifier of the linked expression. Here the source expression is from the tribe. |
 | 18 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is from the tribe. |
 | 19 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is from the tribe. |
@@ -2922,6 +2922,8 @@ Witness SHA-256: `c373b23e157e92c72505df0d09ee6972a0ece28e7db9d0b84ab08007708c93
 | 32 | with | 14 | English with expresses the accompanying pasture lands; Hebrew coordinates them with and. |
 | 33 | her | 15 | The pasture lands belonging to the city. |
 | 34 | suburbs | 15 | The town’s surrounding pasture lands, rather than a modern residential suburb. |
+
+Ownership correction: `["12 13","1","12 13","4"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 6:78.
 
 ## 1-chronicles 6:79
 

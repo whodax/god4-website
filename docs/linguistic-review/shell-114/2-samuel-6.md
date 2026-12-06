@@ -98,10 +98,10 @@ Witness SHA-256: `6a1f7c3ee2174fa9867489e97a740efd8325a71f4aae95867d039072553717
 | 27 | name | 16 | name renders name in the expression “name by the name of”. |
 | 28 | is | 15 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is it is called. |
 | 29 | called | 15 | called renders it is called in the expression “is called”. |
-| 30 | by | 16 | Expresses by as the grammatical relation or modifier of the linked expression. Here the source expression is name. |
-| 31 | the | 16 | Identifies the particular person, object or class named in the linked expression. Here the source expression is name. |
-| 32 | name | 16 | The name by which the LORD is called. The phrase ties the action or words to him. |
-| 33 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is name. |
+| 30 | by | 17 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the name of, at native position 17. |
+| 31 | the | 17 | Determines the noun in this local English expression. Here the source expression is the name of, at native position 17. |
+| 32 | name | 17 | name in this clause corresponds to the name of at native position 17, separately from its repeated English occurrence elsewhere in the verse. |
+| 33 | of | 17 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the name of, at native position 17. |
 | 34 | the | - | The KJV uses an article with “LORD” here. The original has the divine name without a separate article. |
 | 35 | LORD | 18 | YHWH, the personal name of Israel’s God. The surrounding phrase refers to his name or his voice. |
 | 36 | of | 19 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is soldiers/messengers. |
@@ -110,6 +110,8 @@ Witness SHA-256: `6a1f7c3ee2174fa9867489e97a740efd8325a71f4aae95867d039072553717
 | 39 | dwelleth | 20 | dwelleth renders sits in the expression “that dwelleth”. |
 | 41 | the | 21 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the cherubims. |
 | 42 | cherubims | 21 | cherubims renders the cherubims in the expression “the cherubims”. |
+
+Ownership correction: `["30 31 32","16","30 31 32","17"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 6:2.
 
 ## 2-samuel 6:3
 
@@ -264,8 +266,8 @@ Witness SHA-256: `c3b6e6aa7d82eae6077955fe7085fa13d63e7bca5080c9d21d20357ae7007c
 | 9 | before | 5 | Expresses before as the grammatical relation or modifier of the linked expression. Here the source expression is before. |
 | 10 | the | 6 | Identifies the particular person, object or class named in the linked expression. Here the source expression is Yahweh. |
 | 11 | LORD | 6 | LORD names the person or place identified in this verse. |
-| 12 | on | 1 | Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is and all. |
-| 13 | all | 1 | all renders and all in the expression “all on all manner of”. |
+| 12 | on | 7 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is on all, at native position 7. |
+| 13 | all | 7 | all in this clause corresponds to on all at native position 7, separately from its repeated English occurrence elsewhere in the verse. |
 | 14 | manner | 1 | manner renders and all in the expression “all on all manner of”. |
 | 15 | of | 1 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and all. |
 | 19 | fir | 9 | fir renders of fir trees in the expression “fir”. |
@@ -285,6 +287,8 @@ Witness SHA-256: `c3b6e6aa7d82eae6077955fe7085fa13d63e7bca5080c9d21d20357ae7007c
 | 33 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is and on cymbals. |
 | 34 | on | 14 | Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is and on cymbals. |
 | 35 | cymbals | 14 | cymbals renders and on cymbals in the expression “and on cymbals”. |
+
+Ownership correction: `["13","1","13","7"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 6:5.
 
 ## 2-samuel 6:6
 
@@ -375,7 +379,7 @@ Witness SHA-256: `d5350ec87ab1d10875966d09e141155afa1a796f733ce57bd8d144b08a1335
 | 11 | God | 6 | Generic term for a supernatural being, worshiped by individuals or entire nations. |
 | 12 | smote | 4 | smote renders and he struck him down in the expression “and smote him”. |
 | 13 | him | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he struck him down. |
-| 14 | there | 10 | there renders there in the expression “there there”. |
+| 14 | there | 5 | there in this clause corresponds to there at native position 5, separately from its repeated English occurrence elsewhere in the verse. |
 | 15 | for | 7 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is on. |
 | 17 | error | 8 | error renders the presumption in the expression “error”. |
 | 18 | and | 9 | Joins this clause or expression to the preceding one. Here the source expression is and he died. |
@@ -387,6 +391,8 @@ Witness SHA-256: `d5350ec87ab1d10875966d09e141155afa1a796f733ce57bd8d144b08a1335
 | 24 | ark | 12 | ark renders the ark in the expression “the ark of”. |
 | 25 | of | 12 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the ark. |
 | 26 | God | 13 | Generic term for a supernatural being, worshiped by individuals or entire nations. |
+
+Ownership correction: `["14","10","14","5"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 6:7.
 
 ## 2-samuel 6:8
 

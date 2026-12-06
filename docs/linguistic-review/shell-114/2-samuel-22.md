@@ -329,8 +329,8 @@ Witness SHA-256: `3a70e96d2496ac3e522e42f3187271b4dc95e049c1b693dfe232b65c856e12
 | 0 | Then | 0 | Connects this action with the preceding event in the narrative. Here the source expression is and. |
 | 1 | the | 2 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the earth/land. |
 | 2 | earth | 2 | earth renders the earth/land in the expression “the earth”. |
-| 3 | shook | 6 | shook renders and they shook back and forth in the expression “shook and and shook”. |
-| 4 | and | 6 | Joins this clause or expression to the preceding one. Here the source expression is and they shook back and forth. |
+| 3 | shook | 0 | shook in this clause corresponds to and at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
+| 4 | and | 1 | Connects this local clause or expression to the preceding one. Here the source expression is and it quaked, at native position 1. |
 | 5 | trembled | 5 | trembled renders they trembled in the expression “trembled moved”. |
 | 6 | the | 3 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the foundations of. |
 | 7 | foundations | 3 | foundations renders the foundations of in the expression “the foundations of”. |
@@ -980,7 +980,7 @@ Witness SHA-256: `fecec6f246ab75a47c6b33ca5130c0d89c3c64dfbefcb7b5775610c1f05f08
 | 14 | wilt | 6 | Expresses second-person intent or prospective force in the linked predicate. Here the source expression is you show yourself blameless. |
 | 15 | shew | 6 | shew renders you show yourself blameless in the expression “thou wilt shew thyself”. |
 | 16 | thyself | 6 | thyself renders you show yourself blameless in the expression “thou wilt shew thyself”. |
-| 17 | upright | 5 | upright renders blameless in the expression “upright upright”. |
+| 17 | upright | 6 | upright in this clause corresponds to you show yourself blameless at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 
 ## 2-samuel 22:27
 
@@ -1460,7 +1460,7 @@ Witness SHA-256: `1cd98f718c69d2207d591e3f51f45d98bc4a14639abf9d1a1b3dfefa318756
 |---|---|---|---|
 | 0 | For | 2 | Expresses For as the grammatical relation or modifier of the linked expression. Here the source expression is for battle. |
 | 1 | thou | 3 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you made bow down. |
-| 2 | hast | 4 | hast renders rose against me in the expression “hast them that rose up against me hast”. |
+| 2 | hast | 0 | hast in this clause corresponds to and you girded me at native position 0, separately from its repeated English occurrence elsewhere in the verse. |
 | 3 | girded | 0 | girded renders and you girded me in the expression “girded me”. |
 | 4 | me | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and you girded me. |
 | 5 | with | 1 | With introduces strength as the equipment provided; Hebrew directly follows gird with strength. |
@@ -1473,7 +1473,7 @@ Witness SHA-256: `1cd98f718c69d2207d591e3f51f45d98bc4a14639abf9d1a1b3dfefa318756
 | 12 | up | 4 | up renders rose against me in the expression “hast them that rose up against me hast”. |
 | 13 | against | 4 | against renders rose against me in the expression “hast them that rose up against me hast”. |
 | 14 | me | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is rose against me. |
-| 15 | hast | 4 | hast renders rose against me in the expression “hast them that rose up against me hast”. |
+| 15 | hast | 3 | hast in this clause corresponds to you made bow down at native position 3, separately from its repeated English occurrence elsewhere in the verse. |
 | 16 | thou | 3 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is you made bow down. |
 | 17 | subdued | 3 | subdued renders you made bow down in the expression “thou thou subdued”. |
 | 18 | under | 5 | under renders under me in the expression “under me”. |

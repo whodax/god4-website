@@ -535,8 +535,8 @@ Witness SHA-256: `d908ebe2282670308a2d41718c15aaf78b1de99929f15b6904f74d9af4c823
 | 6 | whose | 4 5 | whose renders whom / heart his in the expression “whose heart the heart”. |
 | 7 | heart | 5 | heart renders heart his in the expression “whose heart the heart”. |
 | 9 | as | 6 | Expresses as as the grammatical relation or modifier of the linked expression. Here the source expression is like the heart. |
-| 10 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is heart his. |
-| 11 | heart | 5 | heart renders heart his in the expression “whose heart the heart”. |
+| 10 | the | 6 | Determines the noun in this local English expression. Here the source expression is [is] like the heart, at native position 6. |
+| 11 | heart | 6 | heart in this clause corresponds to [is] like the heart at native position 6, separately from its repeated English occurrence elsewhere in the verse. |
 | 12 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of (the) lion. |
 | 13 | a | 7 | Introduces one person, object or instance in the following expression. Here the source expression is of (the) lion. |
 | 14 | lion | 7 | lion renders of (the) lion in the expression “of a lion”. |
@@ -559,6 +559,8 @@ Witness SHA-256: `d908ebe2282670308a2d41718c15aaf78b1de99929f15b6904f74d9af4c823
 | 34 | him | 20 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with him. |
 | 36 | valiant | 18 | valiant renders of strength in the expression “valiant”. |
 | 37 | men | 17 | men renders and sons in the expression “and men”. |
+
+Ownership correction: `["10 11","5","10 11","6"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 17:10.
 
 ## 2-samuel 17:11
 
@@ -1300,7 +1302,7 @@ Witness SHA-256: `c1cb8e4d9e810415fbc90ff9c18211a4a7c5a36072d6bd939bae174c771e49
 | 23 | and | 9 | Joins this clause or expression to the preceding one. Here the source expression is and they said. |
 | 24 | said | 9 | Addressed the person or people named next. The words after the comma give the message spoken to them. |
 | 25 | unto | 10 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
-| 26 | David | 8 | David, the king from the tribe of Judah. This person receives the words or instruction being reported. |
+| 26 | David | 11 | David in this clause corresponds to David at native position 11, separately from its repeated English occurrence elsewhere in the verse. |
 | 27 | Arise | 12 | Action by which humans or animals rise up, either fully or partially, from a lying, kneeling, crouching or sitting position. |
 | 28 | and | 13 | Joins this clause or expression to the preceding one. Here the source expression is and pass over. |
 | 29 | pass | 13 | pass renders and pass over in the expression “and pass over”. |
@@ -1315,6 +1317,8 @@ Witness SHA-256: `c1cb8e4d9e810415fbc90ff9c18211a4a7c5a36072d6bd939bae174c771e49
 | 38 | counselled | 19 | counselled renders he has counseled in the expression “hath counselled”. |
 | 39 | against | 20 | against renders on you in the expression “against you”. |
 | 40 | you | 20 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is on you. |
+
+Ownership correction: `["26","8","26","11"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 2-samuel 17:21.
 
 ## 2-samuel 17:22
 

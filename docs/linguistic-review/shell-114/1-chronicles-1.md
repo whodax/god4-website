@@ -558,9 +558,9 @@ Witness SHA-256: `ddd053aab30b25efcfe2521770e4cbb5919956949a959e8fdff985855881fe
 | 4 | born | 1 | born renders it was born in the expression “were born”. |
 | 5 | two | 2 | Gives the number 2 in the expression “two sons.” |
 | 6 | sons | 3 | sons renders sons in the expression “sons”. |
-| 7 | the | 11 | Identifies the particular person, object or class named in the linked expression. Here the source expression is and the name. |
-| 8 | name | 11 | name renders and the name in the expression “the name of and name”. |
-| 9 | of | 11 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the name. |
+| 7 | the | 4 | Determines the noun in this local English expression. Here the source expression is the name, at native position 4. |
+| 8 | name | 4 | name in this clause corresponds to the name at native position 4, separately from its repeated English occurrence elsewhere in the verse. |
+| 9 | of | 4 | Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the name, at native position 4. |
 | 10 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is of (the) one. |
 | 11 | one | 5 | one renders of (the) one in the expression “the one”. |
 | 13 | Peleg | 6 | Peleg names the person or place identified in this verse. |
@@ -577,6 +577,8 @@ Witness SHA-256: `ddd053aab30b25efcfe2521770e4cbb5919956949a959e8fdff985855881fe
 | 24 | brother’s | 12 | brother’s renders his brother his in the expression “his brother’s”. |
 | 25 | name | 11 | name renders and the name in the expression “the name of and name”. |
 | 27 | Joktan | 13 | Joktan names the person or place identified in this verse. |
+
+Ownership correction: `["8","11","8","4"]`. Repeated English occurrence correction checked against the full ordered native witness, local clause participants and the pinned comparison sources; see Shell 114 repeated-occurrence evidence for 1-chronicles 1:19.
 
 ## 1-chronicles 1:20
 
