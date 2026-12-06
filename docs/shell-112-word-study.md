@@ -59,7 +59,7 @@ All nine hosted Chromium checks passed, with exit code 0. They cover the four ne
 
 ## Targeted Android acceptance
 
-Shell 112 physical acceptance is pending owner confirmation. The owner confirmed both Shell 111 Android passes on December 4, 2026. [Recorded Shell 111 acceptance](shell-111-engineering.md#physical-android-acceptance)
+The owner confirmed both Shell 112 Android checks passed for runtime a85f42d95949043dc5d86176297cd237213c7820. This records the touchscreen check for Ezra 4:20 and the TalkBack check for Nehemiah 7:68. The owner confirmed both Shell 111 Android passes on December 4, 2026. [Recorded Shell 111 acceptance](shell-111-engineering.md#physical-android-acceptance)
 
 1. **Touchscreen, KJV Ezra 4:20.** Tap “toll” and confirm the definition describes a tax or levy and the Aramaic token is gold. Tap that token and confirm only “and toll” is highlighted in English. Close Word Study, then tap “custom” and confirm it explains a customs charge and highlights a different Aramaic token.
 2. **TalkBack, KJV Nehemiah 7:68.** Open “mules.” Confirm the definition refers to the returning community and TalkBack identifies Hebrew token 6 as an alternate reading from the Hebrew witness published by Chabad.org. Activate the Hebrew token and confirm Word Study highlights “their mules.” Close and confirm focus returns to “mules.”

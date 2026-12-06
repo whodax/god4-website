@@ -1,0 +1,231 @@
+{
+  "runtime": "640ed6814c960cf7acd7d73afc8e427b8d887fc1",
+  "staticAssets": {
+    "exitCode": 0,
+    "readerEditions": 9,
+    "startupRequests": 22,
+    "manifestIcons": 3
+  },
+  "sourceAndCorpus": {
+    "packetReconstructionExitCode": 0,
+    "packetHashes": "shell-113-kjv-book-sources.json",
+    "alternateNativeSourceLineChecks": 83,
+    "deterministicPublicationExitCode": 0,
+    "reproducedGeneratedFiles": 240,
+    "rankedAuditExitCode": 0,
+    "liveCorpusExitCode": 0,
+    "routeVerificationExitCode": 0,
+    "previouslyCompletedChapterShardsPreserved": 141
+  },
+  "unit": {
+    "pass": 614,
+    "fail": 0,
+    "exitCode": 0,
+    "concurrency": 1,
+    "scopedFinalCompilerReplay": {
+      "pass": 8,
+      "fail": 0,
+      "exitCode": 0
+    }
+  },
+  "chromium": {
+    "startTime": "2026-12-06T14:37:30.358Z",
+    "durationMs": 1486520.991,
+    "passed": 639,
+    "failed": 3,
+    "flaky": 0,
+    "skipped": 0,
+    "exitCode": 1,
+    "workers": 1,
+    "scope": "Word Study, Reader hardening, Ethiopian Reader, translation integrity and retention, PWA, cache contracts and full Shell 112 lifecycle. The pre-existing locally edited KJV scopes spec was preserved and excluded.",
+    "cache": {
+      "historicalAssetContractsPassed": 69,
+      "shell112LifecycleInConsolidated": 9,
+      "shell112LifecycleOnExactReplay": 1
+    },
+    "critical": [
+      {
+        "file": "word-study-extensions.spec.js",
+        "title": "Shell 87 Old Testament chapters load on demand and preserve contextual Moab offline"
+      },
+      {
+        "file": "word-study-kjv-book-review.spec.js",
+        "title": "Shell 113 identifies earth in the separately labeled Hebrew reading of Proverbs 8:16"
+      },
+      {
+        "file": "word-study-kjv-book-review.spec.js",
+        "title": "Shell 113 retains the written Hebrew negative in Job 41:12"
+      },
+      {
+        "file": "word-study-kjv-book-review.spec.js",
+        "title": "Shell 113 distinguishes the two Shechem occurrences and implicit silver after offline reload"
+      },
+      {
+        "file": "word-study-loader.spec.js",
+        "title": "first activation fetches the controller while its dictionary dependency is pending"
+      }
+    ],
+    "replay": {
+      "startTime": "2026-12-06T15:02:31.001Z",
+      "durationMs": 28292.08,
+      "passed": 3,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "workers": 1,
+      "cases": [
+        {
+          "file": "ethiopian-reader-controls.spec.js",
+          "title": "Ethiopian Fullscreen retains the controls and the footer returns to the passage top",
+          "firstPass": "failed",
+          "why": "Initial passage scroll predicate reached its 5-second deadline before Fullscreen was opened.",
+          "exactReplay": "passed",
+          "sameDeadlines": true
+        },
+        {
+          "file": "pwa.spec.js",
+          "title": "canonical homepage and controlled fallback remain usable offline",
+          "firstPass": "failed",
+          "why": "The initial online page.goto reached the 30-second test deadline before the offline assertions.",
+          "exactReplay": "passed",
+          "sameDeadlines": true
+        },
+        {
+          "file": "mobile-translation-upgrade.spec.js",
+          "title": "installed shell 112 waits for acceptance and preserves offline data across tabs at 1280px",
+          "firstPass": "failed",
+          "why": "The 60-second whole-test deadline closed the session during the 1280px voice-control assertion. The separate 320px and 390px lifecycle cases passed.",
+          "exactReplay": "passed",
+          "sameDeadlines": true
+        }
+      ]
+    }
+  },
+  "startup": {
+    "decodedBytes": 296629,
+    "canonicalBytes": 290882,
+    "limitDecodedBytes": 290914,
+    "resources": [
+      {
+        "path": "/js/theme.js",
+        "decoded": 1478,
+        "transfer": 1778
+      },
+      {
+        "path": "/js/bible/library.js",
+        "decoded": 13912,
+        "transfer": 14212
+      },
+      {
+        "path": "/js/bible/translation-manifest.js",
+        "decoded": 13667,
+        "transfer": 13967
+      },
+      {
+        "path": "/js/bible/canon.js",
+        "decoded": 12867,
+        "transfer": 13167
+      },
+      {
+        "path": "/js/bible/data.js",
+        "decoded": 11344,
+        "transfer": 11644
+      },
+      {
+        "path": "/js/bible/translation-loader.js",
+        "decoded": 8236,
+        "transfer": 8536
+      },
+      {
+        "path": "/js/storage/local-provider.js",
+        "decoded": 1029,
+        "transfer": 1329
+      },
+      {
+        "path": "/js/storage/user-data.js",
+        "decoded": 6249,
+        "transfer": 6549
+      },
+      {
+        "path": "/js/bible/cloud-tts.js",
+        "decoded": 4491,
+        "transfer": 4791
+      },
+      {
+        "path": "/js/word-study/loader.js",
+        "decoded": 7981,
+        "transfer": 8281
+      },
+      {
+        "path": "/js/bible/speech.js",
+        "decoded": 29477,
+        "transfer": 29777
+      },
+      {
+        "path": "/js/bible/scripture-picker.js",
+        "decoded": 11181,
+        "transfer": 11481
+      },
+      {
+        "path": "/js/bible/reader.js",
+        "decoded": 91008,
+        "transfer": 91308
+      },
+      {
+        "path": "/js/bible/compare-loader.js",
+        "decoded": 5225,
+        "transfer": 5525
+      },
+      {
+        "path": "/js/bible/reading-journey.js",
+        "decoded": 3687,
+        "transfer": 3987
+      },
+      {
+        "path": "/js/bible/plans.js",
+        "decoded": 17563,
+        "transfer": 17863
+      },
+      {
+        "path": "/js/auth/config.js",
+        "decoded": 2183,
+        "transfer": 2483
+      },
+      {
+        "path": "/js/app.js",
+        "decoded": 33829,
+        "transfer": 34129
+      },
+      {
+        "path": "/js/auth/loader.js",
+        "decoded": 3411,
+        "transfer": 3711
+      },
+      {
+        "path": "/js/pwa/offline-translations-loader.js",
+        "decoded": 3081,
+        "transfer": 3381
+      },
+      {
+        "path": "/js/auth/account-ui.js",
+        "decoded": 12177,
+        "transfer": 12477
+      },
+      {
+        "path": "/js/pwa/register.js",
+        "decoded": 2553,
+        "transfer": 2853
+      }
+    ]
+  },
+  "numbersOffline": {
+    "acceptedLoaderHeldDictionaryControlExitCode": 1,
+    "firstFocusedShell113ExitCode": 1,
+    "firstFocusedPass": 13,
+    "firstFocusedFail": 1,
+    "exactFocusedReplayExitCode": 0,
+    "exactFocusedPass": 5,
+    "consolidatedOriginalDeadline": "passed"
+  }
+}
