@@ -160,7 +160,7 @@ var WordStudyController = (function createWordStudyController(){
     }
     var fields = [
       ['inThisVerse', 'In this verse'],
-      ['adjacentReference', 'Greek source reference'],
+      ['adjacentReference', 'Original-language source reference'],
       ['surface', 'Surface'],
       ['language', 'Language'],
       ['lemma', 'Lemma'],
@@ -234,7 +234,7 @@ var WordStudyController = (function createWordStudyController(){
         'Greek words from the Textus Receptus.' : 'Original-language words in this verse';
     var adjacent = [...new Set(result.records.map(function(record){return record.adjacentReference;}).filter(Boolean))];
     if(adjacent.length) intro.querySelector('.word-study-original-note').textContent +=
-      ' Includes corresponding Greek words from '+adjacent.join(', ')+'.';
+      ' Includes corresponding '+[...new Set(result.records.filter(record=>record.adjacentReference).map(record=>displayLanguage(record.language)))].join(' and ')+' words from '+adjacent.join(', ')+'.';
     if(result.records.some(record=>record.sameVerseAlternate))
       intro.querySelector('.word-study-original-note').textContent +=
         ' Includes an alternate clause from the Scrivener 1894 Textus Receptus.';

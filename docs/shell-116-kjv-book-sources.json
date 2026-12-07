@@ -1,0 +1,2418 @@
+{
+  "acceptedBaseline": {
+    "runtime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+    "documentation": "407147c112f740328d6bc760f7d2fea8d628cc4b",
+    "physicalAcceptance": {
+      "status": "Both Shell 115 Android checks passed; do not repeat",
+      "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7485319637"
+    }
+  },
+  "resumedCheckpoint": "2d131d1bb1278b56c03b8d04905981ad3bc863b9",
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "1Sam.xml": "960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb",
+      "2Chr.xml": "507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb",
+      "Deut.xml": "04f8087442a1e67a631cd70f2ac4e42fe0a780ae132edb165a3a29f3f290358f"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "1-samuel.json": "982714f6c1475d419f125a3301a4f522ec5c2c2c7dadc31ed66318e5520cac7d",
+    "2-chronicles.json": "705bcb0d6cb616fa69b08571dd048831d50bd29b9bcc1b9eb1e4845e3892863e",
+    "deuteronomy.json": "a59e383895dbb085142bf4b7cd13e9ac79e4c9ab8bf633637794632df791c39f"
+  },
+  "versification": {
+    "1-samuel": [
+      "KJV 20:42 combines Hebrew 20:42 and 21:1; both segments verified against the full installed sequence",
+      "KJV 21:1–15 = Hebrew 21:2–16",
+      "KJV 23:29 = Hebrew 24:1; KJV 24:1–22 = Hebrew 24:2–23",
+      "KJV 19:2 opening clause = Hebrew 19:1 positions 11–16, appended as explicitly referenced adjacent tokens"
+    ],
+    "2-chronicles": [
+      "KJV 2:1 = Hebrew 1:18; KJV 2:2–18 = Hebrew 2:1–17",
+      "KJV 14:1 = Hebrew 13:23; KJV 14:2–15 = Hebrew 14:1–14",
+      "KJV 30:18 every one = Hebrew 30:19 position 0, appended as an explicitly referenced adjacent token"
+    ],
+    "deuteronomy": [
+      "KJV 12:32 = Hebrew 13:1; KJV 13:1–18 = Hebrew 13:2–19",
+      "KJV 22:30 = Hebrew 23:1; KJV 23:1–25 = Hebrew 23:2–26",
+      "KJV 29:1 = Hebrew 28:69; KJV 29:2–29 = Hebrew 29:1–28"
+    ]
+  },
+  "comparisonCoverage": {
+    "1-samuel": {
+      "verses": 810,
+      "positionedOet": 810,
+      "positionedMacula": 699
+    },
+    "2-chronicles": {
+      "verses": 822,
+      "positionedOet": 822,
+      "positionedMacula": 750
+    },
+    "deuteronomy": {
+      "verses": 959,
+      "positionedOet": 958,
+      "positionedMacula": 923
+    }
+  },
+  "alternateReadings": {
+    "count": 42,
+    "adjacentTokens": 7,
+    "registry": "js/word-study/alignment.js",
+    "guards": "Exact edition, book, verse, English text and offsets, full primary verse fingerprint, written token tuple and verse length. Adjacent Hebrew records additionally require the same chapter, an immediately neighboring verse and an in-range source position; primary written records remain unchanged.",
+    "records": {
+      "1-samuel:2:3": [
+        {
+          "id": "wlc-1-samuel-2-3-12-0-qere",
+          "position": 12,
+          "length": 15,
+          "installed": [
+            "ו/לא",
+            "H3808",
+            "HC/Tn",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/ל֥/וֹ",
+            null,
+            "HC/R/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              117,
+              120,
+              "and"
+            ],
+            [
+              121,
+              123,
+              "by"
+            ],
+            [
+              124,
+              127,
+              "him"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L769",
+            "revision": "2:3; source 2:3, Masoretic qere, MorphHB 09gXh; source lemma 3808 withheld because it conflicts with preposition/pronoun morphology",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:2:9": [
+        {
+          "id": "wlc-1-samuel-2-9-1-0-qere",
+          "position": 1,
+          "length": 11,
+          "installed": [
+            "חסיד/ו",
+            "H2623",
+            "HAamsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֲסִידָי/ו֙",
+            "H2623",
+            "HAampc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              25,
+              28,
+              "his"
+            ],
+            [
+              29,
+              35,
+              "saints"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L841",
+            "revision": "2:9; source 2:9, Masoretic qere, MorphHB 09jaD",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:2:10": [
+        {
+          "id": "wlc-1-samuel-2-10-2-0-qere",
+          "position": 2,
+          "length": 16,
+          "installed": [
+            "מריב/ו",
+            "H7378",
+            "HVhrmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מְרִיבָ֗י/ו",
+            "H7378",
+            "HVhrmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              4,
+              15,
+              "adversaries"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L852",
+            "revision": "2:10; source 2:10, Masoretic qere, MorphHB 09UXS",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:3:2": [
+        {
+          "id": "wlc-1-samuel-3-2-6-0-qere",
+          "position": 6,
+          "length": 12,
+          "installed": [
+            "ו/עינ/ו",
+            "H5869",
+            "HC/Ncbsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/עֵינָי/ו֙",
+            "H5869",
+            "HC/Ncbdc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              73,
+              76,
+              "and"
+            ],
+            [
+              77,
+              80,
+              "his"
+            ],
+            [
+              81,
+              85,
+              "eyes"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L1316",
+            "revision": "3:2; source 3:2, Masoretic qere, MorphHB 09Mdv",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:4:13": [
+        {
+          "id": "wlc-1-samuel-4-13-6-0-qere",
+          "position": 6,
+          "length": 23,
+          "installed": [
+            "יך",
+            "H5221",
+            "HVhc",
+            "hebrew"
+          ],
+          "alternate": [
+            "יַ֥ד",
+            "H3027",
+            "HNcbsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              42,
+              44,
+              "by"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L1812",
+            "revision": "4:13; source 4:13, Masoretic qere, MorphHB 09KHf",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:7:9": [
+        {
+          "id": "wlc-1-samuel-7-9-5-0-qere",
+          "position": 5,
+          "length": 17,
+          "installed": [
+            "ו/יעלה",
+            "H5927",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יַּעֲלֵ֧/הוּ",
+            "H5927",
+            "HC/Vhw3ms/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              32,
+              35,
+              "and"
+            ],
+            [
+              36,
+              43,
+              "offered"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L2739",
+            "revision": "7:9; source 7:9, Masoretic qere, MorphHB 09YS7",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:9:1": [
+        {
+          "id": "wlc-1-samuel-9-1-3-0-qere",
+          "position": 3,
+          "length": 19,
+          "installed": [
+            "ימין",
+            "H3225",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/בִּנְיָמִ֗ין",
+            "H1144",
+            "HR/Np",
+            "hebrew"
+          ],
+          "words": [
+            [
+              20,
+              22,
+              "of"
+            ],
+            [
+              23,
+              31,
+              "Benjamin"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L3170",
+            "revision": "9:1; source 9:1, Masoretic qere, MorphHB 09EC9",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:12:10": [
+        {
+          "id": "wlc-1-samuel-12-10-3-0-qere",
+          "position": 3,
+          "length": 19,
+          "installed": [
+            "ו/יאמר",
+            "H559",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יֹּאמְר֣וּ",
+            "H559",
+            "HC/Vqw3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              30,
+              33,
+              "and"
+            ],
+            [
+              34,
+              38,
+              "said"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L4525",
+            "revision": "12:10; source 12:10, Masoretic qere, MorphHB 09Es6",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:13:19": [
+        {
+          "id": "wlc-1-samuel-13-19-7-0-qere",
+          "position": 7,
+          "length": 15,
+          "installed": [
+            "אמר",
+            "H559",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אָמְר֣וּ",
+            "H559",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              84,
+              88,
+              "said"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L5078",
+            "revision": "13:19; source 13:19, Masoretic qere, MorphHB 09Y4x",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:14:27": [
+        {
+          "id": "wlc-1-samuel-14-27-21-0-qere",
+          "position": 21,
+          "length": 23,
+          "installed": [
+            "ו/תראנה",
+            "H7200",
+            "HC/Vqw3fp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/תָּאֹ֖רְנָה",
+            "H215",
+            "HC/Vqw3fp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              214,
+              218,
+              "were"
+            ],
+            [
+              219,
+              230,
+              "enlightened"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L5573",
+            "revision": "14:27; source 14:27, Masoretic qere, MorphHB 09xwi",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:14:32": [
+        {
+          "id": "wlc-1-samuel-14-32-0-0-qere",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "ו/יעש",
+            "H6213",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יַּ֤עַט",
+            "H5860",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              15,
+              19,
+              "flew"
+            ],
+            [
+              20,
+              24,
+              "upon"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L5656",
+            "revision": "14:32; source 14:32, Masoretic qere, MorphHB 09B7n",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-14-32-3-0-qere",
+          "position": 3,
+          "length": 15,
+          "installed": [
+            "שלל",
+            "H7998",
+            "HNcmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/שָּׁלָ֔ל",
+            "H7998",
+            "HTd/Ncmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              25,
+              28,
+              "the"
+            ],
+            [
+              29,
+              34,
+              "spoil"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L5656",
+            "revision": "14:32; source 14:32, Masoretic qere, MorphHB 09cMk",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:15:16": [
+        {
+          "id": "wlc-1-samuel-15-16-13-0-qere",
+          "position": 13,
+          "length": 16,
+          "installed": [
+            "ו/יאמרו",
+            "H559",
+            "HC/Vqw3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יֹּ֥אמֶר",
+            "H559",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              97,
+              100,
+              "And"
+            ],
+            [
+              101,
+              103,
+              "he"
+            ],
+            [
+              104,
+              108,
+              "said"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L6234",
+            "revision": "15:16; source 15:16, Masoretic qere, MorphHB 09ExA",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:17:7": [
+        {
+          "id": "wlc-1-samuel-17-7-0-0-qere",
+          "position": 0,
+          "length": 14,
+          "installed": [
+            "ו/חץ",
+            "H2671",
+            "HC/Ncmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/עֵ֣ץ",
+            "H6086",
+            "HC/Ncmsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              4,
+              7,
+              "the"
+            ],
+            [
+              8,
+              13,
+              "staff"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L6983",
+            "revision": "17:7; source 17:7, Masoretic qere, MorphHB 09vQR",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:17:23": [
+        {
+          "id": "wlc-1-samuel-17-23-11-0-qere",
+          "position": 11,
+          "length": 18,
+          "installed": [
+            "מ/מערות",
+            "H4630",
+            "HR/Ncfpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/מַּעַרְכ֣וֹת",
+            "H4634",
+            "HR/Ncfpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              105,
+              108,
+              "out"
+            ],
+            [
+              109,
+              111,
+              "of"
+            ],
+            [
+              112,
+              115,
+              "the"
+            ],
+            [
+              116,
+              122,
+              "armies"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L7221",
+            "revision": "17:23; source 17:23, Masoretic qere, MorphHB 09d4o",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:18:1": [
+        {
+          "id": "wlc-1-samuel-18-1-10-0-qere",
+          "position": 10,
+          "length": 13,
+          "installed": [
+            "ו/יאהבו",
+            "H157",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יֶּאֱהָבֵ֥/הוּ",
+            "H157",
+            "HC/Vqw3ms/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              127,
+              130,
+              "and"
+            ],
+            [
+              140,
+              145,
+              "loved"
+            ],
+            [
+              146,
+              149,
+              "him"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L7836",
+            "revision": "18:1; source 18:1, Masoretic qere, MorphHB 097PM",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:18:9": [
+        {
+          "id": "wlc-1-samuel-18-9-2-0-qere",
+          "position": 2,
+          "length": 8,
+          "installed": [
+            "עון",
+            "H5771",
+            "HNcbsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עוֹיֵ֣ן",
+            "H5770",
+            "HVqrmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              9,
+              13,
+              "eyed"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L7956",
+            "revision": "18:9; source 18:9, Masoretic qere, MorphHB 09BVU",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:20:2": [
+        {
+          "id": "wlc-1-samuel-20-2-7-0-qere",
+          "position": 7,
+          "length": 27,
+          "installed": [
+            "עשה",
+            "H6213",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "לֹֽא",
+            "H3808",
+            "HTn",
+            "hebrew"
+          ],
+          "words": [
+            [
+              80,
+              87,
+              "nothing"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L8707",
+            "revision": "20:2; source 20:2, Masoretic qere, MorphHB 09uGu",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-20-2-7-1-qere",
+          "position": 7,
+          "length": 27,
+          "installed": [
+            "עשה",
+            "H6213",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יַעֲשֶׂ֨ה",
+            "H6213",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              72,
+              76,
+              "will"
+            ],
+            [
+              77,
+              79,
+              "do"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L8707",
+            "revision": "20:2; source 20:2, Masoretic qere, MorphHB 09dRu",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:20:38": [
+        {
+          "id": "wlc-1-samuel-20-38-12-0-qere",
+          "position": 12,
+          "length": 16,
+          "installed": [
+            "ה/חצי",
+            "H2678",
+            "HTd/Ncmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ֣/חִצִּ֔ים",
+            "H2678",
+            "HTd/Ncmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              94,
+              97,
+              "the"
+            ],
+            [
+              98,
+              104,
+              "arrows"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L9293",
+            "revision": "20:38; source 20:38, Masoretic qere, MorphHB 09nbe",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:24:4": [
+        {
+          "id": "wlc-1-samuel-24-4-14-0-qere",
+          "position": 14,
+          "length": 30,
+          "installed": [
+            "איבי/ך",
+            "H341",
+            "HVqrmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֹֽיִבְ/ךָ֙",
+            "H341",
+            "HVqrmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              108,
+              113,
+              "thine"
+            ],
+            [
+              114,
+              119,
+              "enemy"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L10589",
+            "revision": "24:4; source 24:5, Masoretic qere, MorphHB 09vNC",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:24:8": [
+        {
+          "id": "wlc-1-samuel-24-8-6-0-qere",
+          "position": 6,
+          "length": 21,
+          "installed": [
+            "ה/מערה",
+            "H4631",
+            "HTd/Ncfsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "מֵֽ/הַ/מְּעָרָ֔ה",
+            "H4631",
+            "HR/Td/Ncfsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              41,
+              43,
+              "of"
+            ],
+            [
+              44,
+              47,
+              "the"
+            ],
+            [
+              48,
+              52,
+              "cave"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L10669",
+            "revision": "24:8; source 24:9, Masoretic qere, MorphHB 098Qr",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:25:3": [
+        {
+          "id": "wlc-1-samuel-25-3-16-0-qere",
+          "position": 16,
+          "length": 17,
+          "installed": [
+            "כ/לב/ו",
+            "H3820",
+            "HR/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "כָלִבִּֽי",
+            "H3614",
+            "HNgmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              212,
+              214,
+              "of"
+            ],
+            [
+              215,
+              218,
+              "the"
+            ],
+            [
+              219,
+              224,
+              "house"
+            ],
+            [
+              225,
+              227,
+              "of"
+            ],
+            [
+              228,
+              233,
+              "Caleb"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L10969",
+            "revision": "25:3; source 25:3, Masoretic qere, MorphHB 09Cyq",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:30:6": [
+        {
+          "id": "wlc-1-samuel-30-6-14-0-qere",
+          "position": 14,
+          "length": 21,
+          "installed": [
+            "בנ/ו",
+            "H1121",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בָּנָ֣י/ו",
+            "H1121",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              133,
+              136,
+              "his"
+            ],
+            [
+              137,
+              141,
+              "sons"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml#L13070",
+            "revision": "30:6; source 30:6, Masoretic qere, MorphHB 09gLX",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:4:11": [
+        {
+          "id": "wlc-2-chronicles-4-11-9-0-qere",
+          "position": 9,
+          "length": 19,
+          "installed": [
+            "חירם",
+            "H2438",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "חוּרָ֗ם",
+            "H2361",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              62,
+              67,
+              "Huram"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L1383",
+            "revision": "4:11; source 4:11, Masoretic qere, MorphHB 14Zy7",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:8:10": [
+        {
+          "id": "wlc-2-chronicles-8-10-2-0-qere",
+          "position": 2,
+          "length": 10,
+          "installed": [
+            "ה/נציבים",
+            "H5333",
+            "HTd/Ncmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/נִּצָּבִ֛ים",
+            "H5324",
+            "HTd/VNrmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              35,
+              44,
+              "Solomon’s"
+            ],
+            [
+              45,
+              53,
+              "officers"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L3048",
+            "revision": "8:10; source 8:10, Masoretic qere, MorphHB 14q1J",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:9:10": [
+        {
+          "id": "wlc-2-chronicles-9-10-2-0-qere",
+          "position": 2,
+          "length": 14,
+          "installed": [
+            "חירם",
+            "H2438",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "חוּרָם֙",
+            "H2361",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              22,
+              24,
+              "of"
+            ],
+            [
+              25,
+              30,
+              "Huram"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L3362",
+            "revision": "9:10; source 9:10, Masoretic qere, MorphHB 14VEv",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:11:18": [
+        {
+          "id": "wlc-2-chronicles-11-18-6-0-qere",
+          "position": 6,
+          "length": 15,
+          "installed": [
+            "בן",
+            "H1121",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "בַּת",
+            "H1323",
+            "HNcfsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              35,
+              43,
+              "daughter"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L4204",
+            "revision": "11:18; source 11:18, Masoretic qere, MorphHB 14jsc",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:18:8": [
+        {
+          "id": "wlc-2-chronicles-18-8-8-0-qere",
+          "position": 8,
+          "length": 11,
+          "installed": [
+            "מיכהו",
+            "H4318",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִיכָ֥יְהוּ",
+            "H4321",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              81,
+              88,
+              "Micaiah"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L6048",
+            "revision": "18:8; source 18:8, Masoretic qere, MorphHB 14RDi",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:18:33": [
+        {
+          "id": "wlc-2-chronicles-18-33-15-0-qere",
+          "position": 15,
+          "length": 21,
+          "installed": [
+            "ידי/ך",
+            "H3027",
+            "HNcbdc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יָדְ/ךָ֛",
+            "H3027",
+            "HNcbsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              152,
+              157,
+              "thine"
+            ],
+            [
+              158,
+              162,
+              "hand"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L6434",
+            "revision": "18:33; source 18:33, Masoretic qere, MorphHB 14sbC",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:25:17": [
+        {
+          "id": "wlc-2-chronicles-25-17-14-0-qere",
+          "position": 14,
+          "length": 17,
+          "installed": [
+            "לך",
+            null,
+            "HVqv2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "לְכָ֖/ה",
+            "H1980",
+            "HVqv2ms/Sh",
+            "hebrew"
+          ],
+          "words": [
+            [
+              121,
+              125,
+              "Come"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L8919",
+            "revision": "25:17; source 25:17, Masoretic qere, MorphHB 14tNx",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:32:21": [
+        {
+          "id": "wlc-2-chronicles-32-21-19-0-qere",
+          "position": 19,
+          "length": 24,
+          "installed": [
+            "ו/מ/יציא/ו",
+            "H3329",
+            "HC/R/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/מִֽ/יצִיאֵ֣י",
+            "H3329",
+            "HC/R/Ncmpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              236,
+              240,
+              "they"
+            ],
+            [
+              241,
+              245,
+              "that"
+            ],
+            [
+              246,
+              250,
+              "came"
+            ],
+            [
+              251,
+              256,
+              "forth"
+            ],
+            [
+              257,
+              259,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L11729",
+            "revision": "32:21; source 32:21, Masoretic qere, MorphHB 14mZJ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:34:5": [
+        {
+          "id": "wlc-2-chronicles-34-5-4-0-qere",
+          "position": 4,
+          "length": 10,
+          "installed": [
+            "מזבחותים",
+            "H4196",
+            "HNcmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִזְבְּחוֹתָ֑/ם",
+            "H4196",
+            "HNcmpc/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              43,
+              48,
+              "their"
+            ],
+            [
+              49,
+              55,
+              "altars"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L12405",
+            "revision": "34:5; source 34:5, Masoretic qere, MorphHB 14MNm",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:34:6": [
+        {
+          "id": "wlc-2-chronicles-34-6-7-0-qere",
+          "position": 7,
+          "length": 9,
+          "installed": [
+            "בתי/הם",
+            "H1004",
+            "HNcmpc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּ/חַרְבֹתֵי/הֶ֖ם",
+            "H2719",
+            "HR/Ncfpc/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              88,
+              92,
+              "with"
+            ],
+            [
+              93,
+              98,
+              "their"
+            ],
+            [
+              99,
+              107,
+              "mattocks"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L12414",
+            "revision": "34:6; source 34:6, Masoretic qere, MorphHB 14CXE",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:34:9": [
+        {
+          "id": "wlc-2-chronicles-34-9-25-0-qere",
+          "position": 25,
+          "length": 27,
+          "installed": [
+            "ו/ישבי",
+            "H3427",
+            "HC/Vqrmpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יָּשֻׁ֖בוּ",
+            "H7725",
+            "HC/Vqw3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              265,
+              268,
+              "and"
+            ],
+            [
+              269,
+              273,
+              "they"
+            ],
+            [
+              274,
+              282,
+              "returned"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml#L12461",
+            "revision": "34:9; source 34:9, Masoretic qere, MorphHB 14d7c",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "deuteronomy:5:10": [
+        {
+          "id": "wlc-deuteronomy-5-10-5-0-qere",
+          "position": 5,
+          "length": 6,
+          "installed": [
+            "מצות/ו",
+            "H4687",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִצְוֺתָֽ/י",
+            "H4687",
+            "HNcfpc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              63,
+              65,
+              "my"
+            ],
+            [
+              66,
+              78,
+              "commandments"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L2963",
+            "revision": "5:10; source 5:10, Masoretic qere, MorphHB 05rMa",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "deuteronomy:13:15": [
+        {
+          "id": "wlc-deuteronomy-13-15-5-0-qere",
+          "position": 5,
+          "length": 18,
+          "installed": [
+            "ה/הוא",
+            "H1931",
+            "HTd/Pp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/הִ֖יא",
+            "H1931",
+            "HTd/Pp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              43,
+              47,
+              "that"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L6535",
+            "revision": "13:15; source 13:16, Masoretic qere, MorphHB 05oxJ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "deuteronomy:21:7": [
+        {
+          "id": "wlc-deuteronomy-21-7-4-0-qere",
+          "position": 4,
+          "length": 11,
+          "installed": [
+            "שפכה",
+            "H8210",
+            "HVqp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָֽׁפְכוּ֙",
+            "H8210",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              41,
+              45,
+              "have"
+            ],
+            [
+              50,
+              54,
+              "shed"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L9131",
+            "revision": "21:7; source 21:7, Masoretic qere, MorphHB 05aaD",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "deuteronomy:28:30": [
+        {
+          "id": "wlc-deuteronomy-28-30-4-0-qere",
+          "position": 4,
+          "length": 14,
+          "installed": [
+            "ישגל/נה",
+            "H7693",
+            "HVqi3ms/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִשְׁכָּבֶ֔/נָּה",
+            "H7901",
+            "HVqi3ms/Sp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              43,
+              48,
+              "shall"
+            ],
+            [
+              49,
+              52,
+              "lie"
+            ],
+            [
+              53,
+              57,
+              "with"
+            ],
+            [
+              58,
+              61,
+              "her"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L11927",
+            "revision": "28:30; source 28:30, Masoretic qere, MorphHB 0578q",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "deuteronomy:33:2": [
+        {
+          "id": "wlc-deuteronomy-33-2-14-0-qere",
+          "position": 14,
+          "length": 16,
+          "installed": [
+            "אשדת",
+            "H799",
+            "HNcfsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵ֥שׁ",
+            "H784",
+            "HNcbsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              177,
+              182,
+              "fiery"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L14577",
+            "revision": "33:2; source 33:2, Masoretic qere, MorphHB 059bG",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-deuteronomy-33-2-14-1-qere",
+          "position": 14,
+          "length": 16,
+          "installed": [
+            "אשדת",
+            "H799",
+            "HNcfsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "דָּ֖ת",
+            "H1881",
+            "HNcfsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              183,
+              186,
+              "law"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L14577",
+            "revision": "33:2; source 33:2, Masoretic qere, MorphHB 05UNy",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "deuteronomy:33:9": [
+        {
+          "id": "wlc-deuteronomy-33-9-10-0-qere",
+          "position": 10,
+          "length": 18,
+          "installed": [
+            "בנ/ו",
+            "H1121",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בָּנָ֖י/ו",
+            "H1121",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              115,
+              118,
+              "his"
+            ],
+            [
+              119,
+              122,
+              "own"
+            ],
+            [
+              123,
+              131,
+              "children"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Deut.xml#L14667",
+            "revision": "33:9; source 33:9, Masoretic qere, MorphHB 05HDg",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-samuel:19:2": [
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-11",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וִ/יהֽוֹנָתָן֙",
+            "H3129",
+            "HC/Np",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 11,
+            "length": 17
+          },
+          "words": [
+            [
+              0,
+              3,
+              "But"
+            ],
+            [
+              4,
+              12,
+              "Jonathan"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 11",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-12",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בֶּן",
+            "H1121",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 12,
+            "length": 17
+          },
+          "words": [
+            [
+              20,
+              23,
+              "son"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 12",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-13",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָׁא֔וּל",
+            "H7586",
+            "HNp",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 13,
+            "length": 17
+          },
+          "words": [
+            [
+              13,
+              19,
+              "Saul’s"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 13",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-14",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חָפֵ֥ץ",
+            "H2654",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 14,
+            "length": 17
+          },
+          "words": [
+            [
+              24,
+              33,
+              "delighted"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 14",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-15",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּ/דָוִ֖ד",
+            "H1732",
+            "HR/Np",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 15,
+            "length": 17
+          },
+          "words": [
+            [
+              39,
+              41,
+              "in"
+            ],
+            [
+              42,
+              47,
+              "David"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 15",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-16",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מְאֹֽד",
+            "H3966",
+            "HD",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 16,
+            "length": 17
+          },
+          "words": [
+            [
+              34,
+              38,
+              "much"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 16",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-chronicles:30:18": [
+        {
+          "id": "wlc-2-chronicles-30-18-source-30-19-0",
+          "position": 0,
+          "length": 25,
+          "installed": [
+            "כִּ֣י",
+            "H3588",
+            "HC",
+            "hebrew"
+          ],
+          "alternate": [
+            "כָּל",
+            "H3605",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 30,
+            "verse": 19,
+            "position": 0,
+            "length": 11
+          },
+          "words": [
+            [
+              241,
+              246,
+              "every"
+            ],
+            [
+              247,
+              250,
+              "one"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 30:19, source position 0",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    }
+  },
+  "adjacentEvidence": [
+    {
+      "readerReference": "1 Samuel 19:2",
+      "sourceReference": "Hebrew 19:1",
+      "sourceSha256": "7219e95994e3f1fb37fd3f0dd4bff31e6b75831e80880a8b60a33d7b505ab759",
+      "sourceWitness": [
+        [
+          "וַ/יְדַבֵּ֣ר",
+          "H1696",
+          "HC/Vpw3ms",
+          "hebrew"
+        ],
+        [
+          "שָׁא֗וּל",
+          "H7586",
+          "HNp",
+          "hebrew"
+        ],
+        [
+          "אֶל",
+          "H413",
+          "HR",
+          "hebrew"
+        ],
+        [
+          "יוֹנָתָ֤ן",
+          "H3129",
+          "HNp",
+          "hebrew"
+        ],
+        [
+          "בְּנ/וֹ֙",
+          "H1121",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ],
+        [
+          "וְ/אֶל",
+          "H413",
+          "HC/R",
+          "hebrew"
+        ],
+        [
+          "כָּל",
+          "H3605",
+          "HNcmsc",
+          "hebrew"
+        ],
+        [
+          "עֲבָדָ֔י/ו",
+          "H5650",
+          "HNcmpc/Sp3ms",
+          "hebrew"
+        ],
+        [
+          "לְ/הָמִ֖ית",
+          "H4191",
+          "HR/Vhc",
+          "hebrew"
+        ],
+        [
+          "אֶת",
+          "H853",
+          "HTo",
+          "hebrew"
+        ],
+        [
+          "דָּוִ֑ד",
+          "H1732",
+          "HNp",
+          "hebrew"
+        ],
+        [
+          "וִ/יהֽוֹנָתָן֙",
+          "H3129",
+          "HC/Np",
+          "hebrew"
+        ],
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ],
+        [
+          "שָׁא֔וּל",
+          "H7586",
+          "HNp",
+          "hebrew"
+        ],
+        [
+          "חָפֵ֥ץ",
+          "H2654",
+          "HVqp3ms",
+          "hebrew"
+        ],
+        [
+          "בְּ/דָוִ֖ד",
+          "H1732",
+          "HR/Np",
+          "hebrew"
+        ],
+        [
+          "מְאֹֽד",
+          "H3966",
+          "HD",
+          "hebrew"
+        ]
+      ],
+      "entries": [
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-11",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וִ/יהֽוֹנָתָן֙",
+            "H3129",
+            "HC/Np",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 11,
+            "length": 17
+          },
+          "words": [
+            [
+              0,
+              3,
+              "But"
+            ],
+            [
+              4,
+              12,
+              "Jonathan"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 11",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-12",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בֶּן",
+            "H1121",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 12,
+            "length": 17
+          },
+          "words": [
+            [
+              20,
+              23,
+              "son"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 12",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-13",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָׁא֔וּל",
+            "H7586",
+            "HNp",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 13,
+            "length": 17
+          },
+          "words": [
+            [
+              13,
+              19,
+              "Saul’s"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 13",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-14",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חָפֵ֥ץ",
+            "H2654",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 14,
+            "length": 17
+          },
+          "words": [
+            [
+              24,
+              33,
+              "delighted"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 14",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-15",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּ/דָוִ֖ד",
+            "H1732",
+            "HR/Np",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 15,
+            "length": 17
+          },
+          "words": [
+            [
+              39,
+              41,
+              "in"
+            ],
+            [
+              42,
+              47,
+              "David"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 15",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-samuel-19-2-source-19-1-16",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "וַ/יַּגֵּ֤ד",
+            "H5046",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מְאֹֽד",
+            "H3966",
+            "HD",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 19,
+            "verse": 1,
+            "position": 16,
+            "length": 17
+          },
+          "words": [
+            [
+              34,
+              38,
+              "much"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Sam.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 19:1, source position 16",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    },
+    {
+      "readerReference": "2 Chronicles 30:18",
+      "sourceReference": "Hebrew 30:19",
+      "sourceSha256": "6faa88d9ed3215ce3f60a257af5072bdfebc7d2b154ede7a9ce188b6a618ab11",
+      "sourceWitness": [
+        [
+          "כָּל",
+          "H3605",
+          "HNcmsc",
+          "hebrew"
+        ],
+        [
+          "לְבָב֣/וֹ",
+          "H3824",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ],
+        [
+          "הֵכִ֔ין",
+          "H3559",
+          "HVhp3ms",
+          "hebrew"
+        ],
+        [
+          "לִ/דְר֛וֹשׁ",
+          "H1875",
+          "HR/Vqc",
+          "hebrew"
+        ],
+        [
+          "הָ/אֱלֹהִ֥ים",
+          "H430",
+          "HTd/Ncmpa",
+          "hebrew"
+        ],
+        [
+          "יְהוָ֖ה",
+          "H3068",
+          "HNp",
+          "hebrew"
+        ],
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ],
+        [
+          "אֲבוֹתָ֑י/ו",
+          "H1",
+          "HNcmpc/Sp3ms",
+          "hebrew"
+        ],
+        [
+          "וְ/לֹ֖א",
+          "H3808",
+          "HC/Tn",
+          "hebrew"
+        ],
+        [
+          "כְּ/טָהֳרַ֥ת",
+          "H2893",
+          "HR/Ncbsc",
+          "hebrew"
+        ],
+        [
+          "הַ/קֹּֽדֶשׁ",
+          "H6944",
+          "HTd/Ncmsa",
+          "hebrew"
+        ]
+      ],
+      "entries": [
+        {
+          "id": "wlc-2-chronicles-30-18-source-30-19-0",
+          "position": 0,
+          "length": 25,
+          "installed": [
+            "כִּ֣י",
+            "H3588",
+            "HC",
+            "hebrew"
+          ],
+          "alternate": [
+            "כָּל",
+            "H3605",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "adjacent": {
+            "chapter": 30,
+            "verse": 19,
+            "position": 0,
+            "length": 11
+          },
+          "words": [
+            [
+              241,
+              246,
+              "every"
+            ],
+            [
+              247,
+              250,
+              "one"
+            ]
+          ],
+          "source": {
+            "title": "installed Hebrew at the KJV verse boundary",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Chr.xml",
+            "revision": "MorphHB 3d15126fb1ef74867fc1434be1942e837932691f; Hebrew 30:19, source position 0",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    }
+  ],
+  "reviewStatus": "Engineering editorial and automated verification only. Independent qualified human linguistic review remains an outstanding production-release requirement, not a blocker to continued development.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "1 Samuel 2:3 traditional by him reading has a null alternate Strong number because the MorphHB lemma metadata conflicts with the written negative; no negative Strong number is fabricated for the pronoun.",
+    "2 Chronicles 10:14 My father is the interpretive KJV subject against the written I will make heavy; the first father receives an explicit explanation without false gold.",
+    "Deuteronomy 33:2 fiery law retains the disputed traditional two-word reading with separately guarded tokens.",
+    "Deuteronomy 28:57 young one is explained as the afterbirth or placenta, separately from the following children.",
+    "Algum timber, several animal identifications and differing proper-name readings retain uncertainty or written-versus-traditional notes."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded."
+}
