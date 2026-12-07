@@ -1547,7 +1547,7 @@ Witness SHA-256: `a66d573c6aede0149e84c41d8504ca98dd7d9f4129e2721d729397b10a3f33
 | 40 | burden | 24 | burden renders the oracle in the expression “burden”. |
 | 41 | upon | 22 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is on/upon/above him/it. |
 | 42 | him | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is on/upon/above him/it. |
-| 5 6 | his … captain | alternate | The KJV expression his captain follows the traditional Hebrew reading שָֽׁלִשׁ֔/וֹ; the written form שלשה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 5 6 | his … captain | alternate | The KJV expression his captain follows the traditional Hebrew reading שָֽׁלִשׁ֔/וֹ; the written form שלשה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-9-25-3-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1987,7 +1987,7 @@ Witness SHA-256: `95118903fab6b9ee1ef59a6d4997673a645c3994a61fc7eb90967544f9dbb6
 | 28 | her | 9 | Trampled her underfoot. |
 | 29 | under | 9 | Trampled her underfoot. |
 | 30 | foot | 9 | Trampled her underfoot. |
-| 3 4 5 | Throw … her … down | alternate | The KJV expression Throw her down follows the traditional Hebrew reading שִׁמְט֖וּ/הָ; the written form שמט/הו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 3 4 5 | Throw … her … down | alternate | The KJV expression Throw her down follows the traditional Hebrew reading שִׁמְט֖וּ/הָ; the written form שמט/הו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-9-33-1-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

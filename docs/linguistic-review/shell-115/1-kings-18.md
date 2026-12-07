@@ -2051,7 +2051,7 @@ Witness SHA-256: `6cfdfc487ed8496bd450b1c2e05c51b8d4bc85b06ee48a11ee7c0b54301c36
 | 54 | all | 23 | all renders all of in the expression “all”. |
 | 55 | these | 25 | these renders the these in the expression “these things”. |
 | 56 | things | 25 | things renders the these in the expression “these things”. |
-| 49 57 58 59 | and … at … thy … word | alternate | The KJV expression and at thy word follows the traditional Hebrew reading וּ/בִ/דְבָרְ/ךָ֣; the written form ו/ב/דברי/ך remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 49 57 58 59 | and … at … thy … word | alternate | The KJV expression and at thy word follows the traditional Hebrew reading וּ/בִ/דְבָרְ/ךָ֣; the written form ו/ב/דברי/ך remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-18-36-20-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

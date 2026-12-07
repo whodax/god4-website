@@ -2402,7 +2402,7 @@ Witness SHA-256: `bb1caaa95b166a332ef7a3d43bee76b63ed83820e19954ad7c573167c7873c
 | 35 | talent | 15 | talent renders and a talent of in the expression “and a talent”. |
 | 36 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is gold. |
 | 37 | gold | 16 | Gold measured or counted as wealth in the passage. |
-| 13 14 15 16 17 | that … he … might … not … reign | alternate | The KJV expression that he might not reign follows the traditional Hebrew reading מִ/מְּלֹ֖ךְ; the written form ב/מלך remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 13 14 15 16 17 | that … he … might … not … reign | alternate | The KJV expression that he might not reign follows the traditional Hebrew reading מִ/מְּלֹ֖ךְ; the written form ב/מלך remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-23-33-6-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -2619,7 +2619,7 @@ Witness SHA-256: `b7d0764ae31f7f3dee48a3419380ca730ebbfc30b0166882e6db5433b9f11d
 | 28 | Pedaiah | 15 | Pedaiah names the person or place identified in this verse. |
 | 29 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is from. |
 | 30 | Rumah | 17 | Rumah names the person or place identified in this verse. |
-| 24 | Zebudah | alternate | The KJV expression Zebudah follows the traditional Hebrew reading זְבוּדָּ֥ה; the written form זבידה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 24 | Zebudah | alternate | The KJV expression Zebudah follows the traditional Hebrew reading זְבוּדָּ֥ה; the written form זבידה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-23-36-13-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

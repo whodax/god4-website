@@ -1060,7 +1060,7 @@ Witness SHA-256: `2051d0f37a37af97844c3b706ea12296f78fc3cfc47982f766ec778488565f
 | 31 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the. |
 | 32 | other | 17 | other renders the in the expression “the other”. |
 | 33 | chapiter | 16 | A pillar capital. |
-| 18 19 | the … network | alternate | The KJV expression the network follows the traditional Hebrew reading הַ/שְּׂבָכָ֑ה; the written form שבכה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 18 19 | the … network | alternate | The KJV expression the network follows the traditional Hebrew reading הַ/שְּׂבָכָ֑ה; the written form שבכה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-7-20-10-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1806,7 +1806,7 @@ Witness SHA-256: `c125d832200ded5d7878ce281eef6dbc7c77b1b9fffaaf4ebcdb0a76b0f5ab
 | 21 | felloes | 7 | The KJV wheel-component label felloes corresponds here to Hebrew chishshuq. Its lexical identification is usually a connecting spoke; the traditional English component labels are uncertain. |
 | 22 | and | 7 | Joins this clause or expression to the preceding one. Here the source expression is and spokes their. |
 | 23 | their | 7 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and spokes their. |
-| 24 | spokes | 8 | The KJV label spokes corresponds here to Hebrew chishshur, usually identified as the wheel hub. The correspondence follows the Hebrew component order, while the technical English labels require linguistic review. |
+| 24 | spokes | 8 | The KJV label spokes corresponds here to Hebrew chishshur, usually identified as the wheel hub. The correspondence follows the Hebrew component order; the traditional technical English labels remain uncertain. |
 | 26 | all | 9 | all renders (the) everything in the expression “all”. |
 | 27 | molten | 10 | molten renders cast in the expression “molten”. |
 

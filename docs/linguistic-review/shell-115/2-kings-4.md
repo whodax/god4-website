@@ -159,7 +159,7 @@ Witness SHA-256: `36d4144b961bcd87f16d37d4e681d6b003310da8bf8ce019edefff74ddb061
 | 33 | pot | 19 | A small jar or flask used for oil. |
 | 34 | of | 20 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is oil. |
 | 35 | oil | 20 | oil renders oil in the expression “of oil”. |
-| 9 10 | for … thee | alternate | The KJV expression for thee follows the traditional Hebrew reading לָ֖/ךְ; the written form ל/כי remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 9 10 | for … thee | alternate | The KJV expression for thee follows the traditional Hebrew reading לָ֖/ךְ; the written form ל/כי remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-4-2-10-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -431,7 +431,7 @@ Witness SHA-256: `108638de057dfc15d07e084fcf793e3ea31c89df1d13be203f7b7583e07011
 | 26 | of | 13 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is mmm. |
 | 27 | the | 15 | Identifies the particular person, object or class named in the linked expression. Here the source expression is by remainder. |
 | 28 | rest | 15 | rest renders by remainder in the expression “the rest”. |
-| 23 24 25 | and … thy … children | alternate | The KJV expression and thy children follows the traditional Hebrew reading וּ/בָנַ֔יִ/ךְ; the written form בני/כי remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 23 24 25 | and … thy … children | alternate | The KJV expression and thy children follows the traditional Hebrew reading וּ/בָנַ֔יִ/ךְ; the written form בני/כי remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-4-7-13-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

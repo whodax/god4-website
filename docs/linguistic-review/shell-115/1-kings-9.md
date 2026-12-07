@@ -613,7 +613,7 @@ Witness SHA-256: `f491573fe764ba01b3d0371ea8b5a4d93f9db9c8310c3dece061fe3711fd70
 | 43 | all | 25 | all renders all of in the expression “them all”. |
 | 44 | this | 27 | this renders this in the expression “this”. |
 | 45 | evil | 26 | evil renders the calamity in the expression “evil”. |
-| 29 30 31 | and … have … worshipped | alternate | The KJV expression and have worshipped follows the traditional Hebrew reading וַ/יִּשְׁתַּחֲו֥וּ; the written form ו/ישתחו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 29 30 31 | and … have … worshipped | alternate | The KJV expression and have worshipped follows the traditional Hebrew reading וַ/יִּשְׁתַּחֲו֥וּ; the written form ו/ישתחו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-9-9-16-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1057,7 +1057,7 @@ Witness SHA-256: `b03d63c0b4098a8fa8e85e1acd9a7a479a8b39fc3fe586453dbae08d6e515f
 | 7 | in | 5 | “in the land” locates the action or situation within the place named. |
 | 8 | the | 5 | Identifies the particular person, object or class named in the linked expression. Here the source expression is on the earth. |
 | 9 | land | 5 | land renders on the earth in the expression “in the land”. |
-| 3 | Tadmor | alternate | The KJV expression Tadmor follows the traditional Hebrew reading תַּדְמֹ֥ר; the written form תמר remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 3 | Tadmor | alternate | The KJV expression Tadmor follows the traditional Hebrew reading תַּדְמֹ֥ר; the written form תמר remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-9-18-3-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

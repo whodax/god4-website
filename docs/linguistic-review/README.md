@@ -29,3 +29,9 @@ Reproduce packets with `node tools/create-linguistic-packets.cjs`. Reproduce all
 ## Shell 114 packet extension
 
 Shell 114 adds 74 chapter packets covering all 2,255 verses and 57,795 eligible occurrences in Judges, 1 Chronicles and 2 Samuel. Each packet identifies the written native sequence, English ordinals, correspondence decisions, contextual explanations and recorded corrections. The [packet manifest](../shell-114-review-packets.json) pins every output. These are machine-assisted engineering/editorial artifacts awaiting qualified independent human review; no human decisions have been added to the approval log. Earlier Hebrew, Aramaic and Greek samples and review history remain in place.
+
+## Shell 115 packet extension
+
+Shell 115 adds [74 chapter packets](../shell-115-review-packets.json) covering all 2,394 verses and 69,936 eligible occurrences in 2 Kings, Leviticus and 1 Kings. The [source ledger](../shell-115-kjv-book-sources.json) records pinned witnesses, versification boundaries, 44 separately guarded traditional readings and interpretive uncertainties. Reviewers should include repeated altar and blood occurrences, the Leviticus 11:21 possession reading, Azazel, historical animal identifications and the architectural terminology. Every new passage has a full packet available for expanded review; these examples do not replace the wider sampling process. Reproduce the extension with `node tools/create-shell-115-review-packets.cjs`.
+
+Both owner-confirmed Shell 114 Android checks are accepted usability evidence and are not repeated. No qualified independent linguistic approval has been recorded. The production-release requirement and all earlier review records remain in force while development continues.

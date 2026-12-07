@@ -1342,7 +1342,7 @@ Witness SHA-256: `c9507c71c0fffb0387c037c97ab2ab591e58c779a1b3932e9390bbd62c358c
 | 61 | of | 21 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the forest of. |
 | 62 | his | 22 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is its plantation of his. |
 | 63 | Carmel | 22 | Carmel here is the fertile or cultivated woodland in the boast. The Hebrew term can denote a fruitful field or plantation and need not name Mount Carmel. |
-| 11 12 13 14 | With … the … multitude … of | alternate | The KJV expression With the multitude of follows the traditional Hebrew reading בְּ/רֹ֥ב; the written form ב/רכב remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 11 12 13 14 | With … the … multitude … of | alternate | The KJV expression With the multitude of follows the traditional Hebrew reading בְּ/רֹ֥ב; the written form ב/רכב remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-19-23-5-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -2124,7 +2124,7 @@ Witness SHA-256: `b4eaa098cf82b09fed77970938511b05ee970857c744c5ff9a95e0aeecd64a
 | 40 | in | 18 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in place of him. |
 | 41 | his | 18 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is in place of him. |
 | 42 | stead | 18 | stead renders in place of him in the expression “in in his stead”. |
-| 20 21 | his … sons | alternate | The KJV expression his sons follows the traditional Hebrew reading בָּנָי/ו֙; the written form וְ/שַׂרְאֶ֤צֶר remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 20 21 | his … sons | alternate | The KJV expression his sons follows the traditional Hebrew reading בָּנָי/ו֙; the written form וְ/שַׂרְאֶ֤צֶר remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-19-37-7-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

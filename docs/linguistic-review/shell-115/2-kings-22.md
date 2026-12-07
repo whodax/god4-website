@@ -316,7 +316,7 @@ Witness SHA-256: `c1dc9b5c9b8149836cca3d2e45ba151ca9c3bdd26689517bf24c2c9248baa8
 | 47 | of | 17 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the house. |
 | 48 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the house. |
 | 49 | house | 17 | house renders the house in the expression “of the house”. |
-| 0 1 2 3 4 | And … let … them … deliver … it | alternate | The KJV expression And let them deliver it follows the traditional Hebrew reading וְ/יִתְּנֻ֗/הוּ; the written form ו/יתנ/ה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 0 1 2 3 4 | And … let … them … deliver … it | alternate | The KJV expression And let them deliver it follows the traditional Hebrew reading וְ/יִתְּנֻ֗/הוּ; the written form ו/יתנ/ה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-22-5-0-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

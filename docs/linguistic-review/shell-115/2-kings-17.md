@@ -752,7 +752,7 @@ Witness SHA-256: `2974524c7a5798084a88a035ccf94250732d710ece6c482765bef66601d841
 | 50 | servants | 26 | servants renders my servants of my in the expression “my servants”. |
 | 51 | the | 27 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the prophets. |
 | 52 | prophets | 27 | prophets renders the prophets in the expression “the prophets”. |
-| 11 12 | the … prophets | alternate | The KJV expression the prophets follows the traditional Hebrew reading נְבִיאֵ֨י; the written form נביא/ו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 11 12 | the … prophets | alternate | The KJV expression the prophets follows the traditional Hebrew reading נְבִיאֵ֨י; the written form נביא/ו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-17-13-6-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1235,7 +1235,7 @@ Witness SHA-256: `afe85cd92c8d89c3c4e772ae44a8414afe53f305d008446d24ccfaf31fec75
 | 30 | a | 19 | Introduces one person, object or instance in the following expression. Here the source expression is great. |
 | 31 | great | 19 | great renders great in the expression “a great”. |
 | 32 | sin | 18 | sin renders a sin in the expression “sin”. |
-| 18 20 | and … drave | alternate | The KJV expression and drave follows the traditional Hebrew reading וַ/יַּדַּ֨ח; the written form ו/ידא remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 18 20 | and … drave | alternate | The KJV expression and drave follows the traditional Hebrew reading וַ/יַּדַּ֨ח; the written form ו/ידא remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-17-21-11-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1853,7 +1853,7 @@ Witness SHA-256: `881f204c7216ae5b7d95058de3e76c9a7ef395368f8f904f7490a4dc41e491
 | 17 | and | 11 | Joins this clause or expression to the preceding one. Here the source expression is and. |
 | 18 | Anammelech | 11 | Anammelech names the person or place identified in this verse. |
 | 22 | Sepharvaim | 13 | Sepharvaim names the person or place identified in this verse. |
-| 19 20 21 | the … gods … of | alternate | The KJV expression the gods of follows the traditional Hebrew reading אֱלֹהֵ֥י; the written form אלה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 19 20 21 | the … gods … of | alternate | The KJV expression the gods of follows the traditional Hebrew reading אֱלֹהֵ֥י; the written form אלה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-17-31-12-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

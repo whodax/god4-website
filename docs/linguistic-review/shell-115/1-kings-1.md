@@ -1454,7 +1454,7 @@ Witness SHA-256: `20b78685812c7f4e382f9c375c532fd394f25db953dc48e5c45afb050c9b4d
 | 28 | king | 16 | king renders the king in the expression “the king”. |
 | 29 | after | 17 | Expresses after as the grammatical relation or modifier of the linked expression. Here the source expression is after him. |
 | 30 | him | 17 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is after him. |
-| 16 17 | thy … servant | alternate | The KJV expression thy servant follows the traditional Hebrew reading עַבְדְּ/ךָ֔; the written form עבדי/ך remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 16 17 | thy … servant | alternate | The KJV expression thy servant follows the traditional Hebrew reading עַבְדְּ/ךָ֔; the written form עבדי/ך remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-1-27-10-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -2595,7 +2595,7 @@ Witness SHA-256: `2c7d571cc111c4addc88048cde8dfb4c10ab61f83cc7b61990e5c44eac2d67
 | 36 | upon | 22 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is on. |
 | 37 | the | 23 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the bed. |
 | 38 | bed | 23 | bed renders the bed in the expression “the bed”. |
-| 13 | God | alternate | The KJV expression God follows the traditional Hebrew reading אֱלֹהִ֜ים; the written form אלהי/ך remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 13 | God | alternate | The KJV expression God follows the traditional Hebrew reading אֱלֹהִ֜ים; the written form אלהי/ך remains separately preserved. |
 
 Ownership correction: `["13","11",null,null]`. Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-kings 1:47.
 

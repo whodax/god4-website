@@ -750,7 +750,7 @@ Witness SHA-256: `ebe68eae06a97af2de3ab7e7934a5ffeb4247ee22788965d636eb60641d1af
 | 42 | and | 7 | Joins this clause or expression to the preceding one. Here the source expression is to say. |
 | 43 | speak | 7 | speak renders to say in the expression “saying and speak”. |
 | 47 | good | 24 | good renders good in the expression “good”. |
-| 29 30 | thy … word | alternate | The KJV expression thy word follows the traditional Hebrew reading דְבָרְ/ךָ֗; the written form דברי/ך remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 29 30 | thy … word | alternate | The KJV expression thy word follows the traditional Hebrew reading דְבָרְ/ךָ֗; the written form דברי/ך remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-22-13-19-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -2151,7 +2151,7 @@ Witness SHA-256: `a82520275ae8b395ddfe674e113cc86f21e4adcbe9867d6c86b2380545de45
 | 18 | they | 11 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they bathed. |
 | 19 | washed | 11 | washed renders they bathed in the expression “they washed”. |
 | 20 | his | 9 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is blood his. |
-| 21 | armour | 10 | The KJV armour reflects a traditional interpretation of this phrase. The installed Hebrew form is ordinarily read the prostitutes, who bathed; the lexical and clause difference is retained for qualified linguistic review. |
+| 21 | armour | 10 | The KJV armour reflects a traditional interpretation of this phrase. The installed Hebrew form is ordinarily read the prostitutes, who bathed; the interpretation of this clause is disputed. |
 | 22 | according | 12 | according renders according to the word in the expression “according unto the word of”. |
 | 23 | unto | 12 | Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is according to the word. |
 | 24 | the | 12 | Identifies the particular person, object or class named in the linked expression. Here the source expression is according to the word. |
@@ -2649,8 +2649,8 @@ Witness SHA-256: `914322cf07e234f939e83860d37d88ead1fde021db041ba6e3c1340bc32dab
 | 17 | ships | 11 | ships renders ships in the expression “the ships”. |
 | 20 | at | 12 | Expresses at as the grammatical relation or modifier of the linked expression. Here the source expression is at. |
 | 21 | Ezion-geber | 12 13 | Ezion-geber, a two-part place name. |
-| 1 | made | alternate | The KJV expression made follows the traditional Hebrew reading עָשָׂה֩; the written form עשר remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
-| 18 19 | were … broken | alternate | The KJV expression were broken follows the traditional Hebrew reading נִשְׁבְּר֥וּ; the written form נשברה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 1 | made | alternate | The KJV expression made follows the traditional Hebrew reading עָשָׂה֩; the written form עשר remains separately preserved. |
+| 18 19 | were … broken | alternate | The KJV expression were broken follows the traditional Hebrew reading נִשְׁבְּר֥וּ; the written form נשברה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-22-48-1-qere","wlc-1-kings-22-48-10-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

@@ -346,7 +346,7 @@ Witness SHA-256: `8327e5ab24af5b7970a75a8ff534bd43154b132b1172af742b8f8e46e4c8a3
 | 58 | his | 26 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is for his own of sin. |
 | 59 | own | 26 | own renders for his own of sin in the expression “for for for his own sin”. |
 | 60 | sin | 26 | sin renders for his own of sin in the expression “for for for his own sin”. |
-| 52 53 54 55 56 | shall … be … put … to … death | alternate | The KJV expression shall be put to death follows the traditional Hebrew reading יוּמָֽת; the written form ימות remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 52 53 54 55 56 | shall … be … put … to … death | alternate | The KJV expression shall be put to death follows the traditional Hebrew reading יוּמָֽת; the written form ימות remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-14-6-27-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -788,7 +788,7 @@ Witness SHA-256: `f0877aff14ae7f1133c1eeb072135c788c58ba4ae69fb567d8ec7fe5a87e79
 | 40 | four | 24 | four renders four in the expression “four”. |
 | 41 | hundred | 25 | hundred renders hundred in the stated number in the expression “hundred”. |
 | 42 | cubits | 26 | Cubits, the length unit for the wall breach. |
-| 20 21 | and … came | alternate | The KJV expression and came follows the traditional Hebrew reading וַ/יָּבֹא֙; the written form ו/יבאו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 20 21 | and … came | alternate | The KJV expression and came follows the traditional Hebrew reading וַ/יָּבֹא֙; the written form ו/יבאו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-14-13-14-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

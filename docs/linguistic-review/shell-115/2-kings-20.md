@@ -218,7 +218,7 @@ Witness SHA-256: `6efb8a4daed7815d435f5b2966b3560aafa7474e881bb010363e3ca17c6e4d
 | 21 | to | 9 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to him/it. |
 | 22 | him | 9 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to him/it. |
 | 23 | saying | 10 | saying renders to say in the expression “saying”. |
-| 11 13 | the … court | alternate | The KJV expression the court follows the traditional Hebrew reading חָצֵ֖ר; the written form ה/עיר remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 11 13 | the … court | alternate | The KJV expression the court follows the traditional Hebrew reading חָצֵ֖ר; the written form ה/עיר remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-20-4-4-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1094,7 +1094,7 @@ Witness SHA-256: `04ef74f6928297c5f2189e10c0b28ec47e4d75dcc964cfe4823aa7caa85add
 | 27 | king | 10 | The ruler of the kingdom named next. |
 | 28 | of | 11 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of. |
 | 29 | Babylon | 11 | Babylon as the political realm to which the ruler or officers named in this expression belong. |
-| 13 14 15 16 | shall … they … take … away | alternate | The KJV expression shall they take away follows the traditional Hebrew reading יִקָּ֑חוּ; the written form יקח remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 13 14 15 16 | shall … they … take … away | alternate | The KJV expression shall they take away follows the traditional Hebrew reading יִקָּ֑חוּ; the written form יקח remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-20-18-6-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

@@ -703,7 +703,7 @@ Witness SHA-256: `ad9327fdf916ccae586d53e09aafa1464ab84004ddec267b3ff563000609ae
 | 21 | shall | 12 | Expresses the prospective or modal force of the linked Hebrew predicate. Here the source expression is he will die. |
 | 22 | surely | 11 | surely renders certainly in the expression “surely”. |
 | 23 | die | 12 | die renders he will die in the expression “he shall die”. |
-| 7 8 | unto … him | alternate | The KJV expression unto him follows the traditional Hebrew reading ל֖/וֹ; the written form לא remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 7 8 | unto … him | alternate | The KJV expression unto him follows the traditional Hebrew reading ל֖/וֹ; the written form לא remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-8-10-5-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

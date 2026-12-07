@@ -230,7 +230,7 @@ Witness SHA-256: `5867acfd0efdd6ac09f2fb767fb317adc1af1a053aafe97b739e76acd56cd2
 | 22 | in | 8 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is and in flesh of their. |
 | 23 | their | 8 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and in flesh of their. |
 | 24 | flesh | 8 | flesh renders and in flesh of their in the expression “in their flesh”. |
-| 0 1 3 | They … shall … make | alternate | The KJV expression They shall make follows the traditional Hebrew reading יִקְרְח֤וּ; the written form יקרחה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 0 1 3 | They … shall … make | alternate | The KJV expression They shall make follows the traditional Hebrew reading יִקְרְח֤וּ; the written form יקרחה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-leviticus-21-5-1-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

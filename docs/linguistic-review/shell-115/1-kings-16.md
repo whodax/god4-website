@@ -1114,7 +1114,7 @@ Witness SHA-256: `5c500529c1af1232dd9b08fa0614ad5cc78a670a762b7da302640bac391ed2
 | 31 | Israel | 16 | Israel names the person or place identified in this verse. |
 | 32 | to | 14 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to cause to sin. |
 | 33 | sin | 14 | sin renders to cause to sin in the expression “to sin”. |
-| 1 2 | his … sins | alternate | The KJV expression his sins follows the traditional Hebrew reading חַטֹּאתָי/ו֙; the written form חטאת/ו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 1 2 | his … sins | alternate | The KJV expression his sins follows the traditional Hebrew reading חַטֹּאתָי/ו֙; the written form חטאת/ו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-16-19-1-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1506,7 +1506,7 @@ Witness SHA-256: `7fe0fe4468412ea2be9a709cbfe0021cf3c25a55d770f88cb35f1c0eee0749
 | 32 | with | 16 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with vanities of their. |
 | 33 | their | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is with vanities of their. |
 | 34 | vanities | 16 | vanities renders with vanities of their in the expression “with their vanities”. |
-| 13 14 15 16 | and … in … his … sin | alternate | The KJV expression and in his sin follows the traditional Hebrew reading וּ/בְ/חַטָּאת֔/וֹ; the written form ו/ב/חטאתי/ו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 13 14 15 16 | and … in … his … sin | alternate | The KJV expression and in his sin follows the traditional Hebrew reading וּ/בְ/חַטָּאת֔/וֹ; the written form ו/ב/חטאתי/ו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-16-26-6-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

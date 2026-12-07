@@ -685,7 +685,7 @@ Witness SHA-256: `cb9d2bacf74a457e7e06a85b6751772cab5d02f58420472025e96b8dbb4bbc
 | 41 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the house of. |
 | 42 | the | 17 | Identifies the particular person, object or class named in the linked expression. Here the source expression is yhwh. |
 | 43 | LORD | 17 | LORD names the person or place identified in this verse. |
-| 16 17 18 19 20 | that … had … the … oversight … of | alternate | The KJV expression that had the oversight of follows the traditional Hebrew reading הַ/מֻּפְקָדִ֖ים; the written form ה/פקדים remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 16 17 18 19 20 | that … had … the … oversight … of | alternate | The KJV expression that had the oversight of follows the traditional Hebrew reading הַ/מֻּפְקָדִ֖ים; the written form ה/פקדים remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-12-11-8-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

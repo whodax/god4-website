@@ -696,7 +696,7 @@ Witness SHA-256: `1146ce5d7c8814d4033b90a2f27e22299c71316806d903fddc40d3661780da
 | 25 | ears | 17 | ears renders ears of his in the expression “his ears”. |
 | 26 | shall | 15 | Expresses the prospective or modal force of the linked Hebrew predicate. Here the source expression is they will tingle. |
 | 27 | tingle | 15 | tingle renders they will tingle in the expression “shall tingle”. |
-| 19 20 21 22 | whosoever … heareth … of … it | alternate | The KJV expression whosoever heareth of it follows the traditional Hebrew reading שֹׁ֣מְעָ֔/הּ; the written form שמעי/ו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 19 20 21 22 | whosoever … heareth … of … it | alternate | The KJV expression whosoever heareth of it follows the traditional Hebrew reading שֹׁ֣מְעָ֔/הּ; the written form שמעי/ו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-21-12-14-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

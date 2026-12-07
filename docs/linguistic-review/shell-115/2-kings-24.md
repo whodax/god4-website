@@ -537,7 +537,7 @@ Witness SHA-256: `b1f72d44825eac60e4c851bc502c7a82c20c3f4f0ecd59adc23b31f1f5f84d
 | 16 | city | 9 | city renders the city in the expression “and the city”. |
 | 17 | was | 8 10 | The city came under siege; KJV expresses the resulting state as was besieged. |
 | 18 | besieged | 8 10 | The city came under siege; KJV expresses the resulting state as was besieged. |
-| 10 11 | came … up | alternate | The KJV expression came up follows the traditional Hebrew reading עָל֗וּ; the written form עלה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 10 11 | came … up | alternate | The KJV expression came up follows the traditional Hebrew reading עָל֗וּ; the written form עלה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-24-10-2-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -865,7 +865,7 @@ Witness SHA-256: `e098932c374a1fb6939b25c263f3a0e9f62705b566eda7471d4373f148b984
 | 30 | Jerusalem | 17 | Jerusalem, the city named as a destination or location in this account. |
 | 31 | to | 18 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to. |
 | 32 | Babylon | 18 | Babylon, the destination or point of departure named in the passage. |
-| 19 20 21 | the … mighty … of | alternate | The KJV expression the mighty of follows the traditional Hebrew reading אֵילֵ֣י; the written form אולי remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 19 20 21 | the … mighty … of | alternate | The KJV expression the mighty of follows the traditional Hebrew reading אֵילֵ֣י; the written form אולי remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-24-15-13-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

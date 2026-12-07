@@ -971,7 +971,7 @@ Witness SHA-256: `740e65842870c624c8b2f4a79e860d472886fddc6c44a9f4b0b28f6e925e2e
 | 46 | with | 23 | Expresses with as the grammatical relation or modifier of the linked expression. Here the source expression is with. |
 | 47 | wreathen | 24 | The network or lattice decoration. |
 | 48 | work | 24 | The network or lattice decoration. |
-| 23 | cubits | alternate | The KJV expression cubits follows the traditional Hebrew reading אַמּוֹת֒; the written form אמה remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 23 | cubits | alternate | The KJV expression cubits follows the traditional Hebrew reading אַמּוֹת֒; the written form אמה remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-25-17-12-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

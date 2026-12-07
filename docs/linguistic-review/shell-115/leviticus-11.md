@@ -882,7 +882,7 @@ Witness SHA-256: `367551de4c078df84640fb4c93bbef163cdd991785a332019e90fc50e6b908
 | 24 | upon | 18 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is the earth/land. |
 | 25 | the | 18 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the earth/land. |
 | 26 | earth | 18 | earth renders the earth/land in the expression “upon the earth”. |
-| 16 | have | alternate | The KJV expression have follows the traditional Hebrew reading ל֤/וֹ; the written form לא remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 16 | have | alternate | The KJV expression have follows the traditional Hebrew reading ל֤/וֹ; the written form לא remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-leviticus-11-21-11-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

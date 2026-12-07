@@ -1506,7 +1506,7 @@ Witness SHA-256: `efba85911b0b25b58b242356eb3f2260411638d5ac305984fc277fb00ee1fa
 | 20 | David | 9 | David names the person or place identified in this verse. |
 | 21 | my | 10 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is father of my. |
 | 22 | father | 10 | father renders father of my in the expression “my father”. |
-| 7 8 | thy … word | alternate | The KJV expression thy word follows the traditional Hebrew reading דְּבָ֣רְ/ךָ֔; the written form דברי/ך remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 7 8 | thy … word | alternate | The KJV expression thy word follows the traditional Hebrew reading דְּבָ֣רְ/ךָ֔; the written form דברי/ך remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-8-26-5-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -2937,7 +2937,7 @@ Witness SHA-256: `9c192d0fc498b11b62e06cd7842857950e9b0fd23076ef8d7b6b258ccd0666
 | 51 | for | 24 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is for name of your. |
 | 52 | thy | 24 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is for name of your. |
 | 53 | name | 24 | name renders for name of your in the expression “for thy name”. |
-| 48 49 50 | I … have … built | alternate | The KJV expression I have built follows the traditional Hebrew reading בָּנִ֥יתִי; the written form בנית remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 48 49 50 | I … have … built | alternate | The KJV expression I have built follows the traditional Hebrew reading בָּנִ֥יתִי; the written form בנית remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-8-48-23-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

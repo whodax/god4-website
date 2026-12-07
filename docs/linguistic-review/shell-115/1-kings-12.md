@@ -378,7 +378,7 @@ Witness SHA-256: `20abc3c0fc7ab831f989326adbd8c90b6763c917226db00de7afb38184037a
 | 35 | servants | 17 | Servants or subjects. |
 | 36 | for | 16 | Expresses for as the grammatical relation or modifier of the linked expression. Here the source expression is to/for. |
 | 37 | ever | 18 19 | ever renders all of / the days in the expression “ever”. |
-| 0 1 2 | And … they … spake | alternate | The KJV expression And they spake follows the traditional Hebrew reading וַ/יְדַבְּר֨וּ; the written form ו/ידבר remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 0 1 2 | And … they … spake | alternate | The KJV expression And they spake follows the traditional Hebrew reading וַ/יְדַבְּר֨וּ; the written form ו/ידבר remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-12-7-0-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -1284,7 +1284,7 @@ Witness SHA-256: `4e8e9b8c5da03bd6b618bf202b5ddbce3d9eff728631df7083d8ff365335ef
 | 44 | son | 25 | son renders the son of in the expression “the son of”. |
 | 45 | of | 25 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the son of. |
 | 46 | Solomon | 26 | Solomon names the person or place identified in this verse. |
-| 0 1 2 3 4 | And … when … Rehoboam … was … come | alternate | The KJV expression And when Rehoboam was come follows the traditional Hebrew reading וַ/יָּבֹ֣א; the written form ו/יבאו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 0 1 2 3 4 | And … when … Rehoboam … was … come | alternate | The KJV expression And when Rehoboam was come follows the traditional Hebrew reading וַ/יָּבֹ֣א; the written form ו/יבאו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-12-21-0-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
@@ -2002,7 +2002,7 @@ Witness SHA-256: `444b05a6136337ffde8b70a647feb007ece69abdc228717789abe7570713a2
 | 46 | and | 23 | To burn incense, expressed by a causative infinitive. |
 | 47 | burnt | 23 | To burn incense, expressed by a causative infinitive. |
 | 48 | incense | 23 | incense renders to make smoke in the expression “unto and burnt incense”. |
-| 27 28 29 30 | of … his … own … heart | alternate | The KJV expression of his own heart follows the traditional Hebrew reading מִ/לִּבּ֑/וֹ; the written form מ/ל/בד remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 27 28 29 30 | of … his … own … heart | alternate | The KJV expression of his own heart follows the traditional Hebrew reading מִ/לִּבּ֑/וֹ; the written form מ/ל/בד remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-12-33-15-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

@@ -132,7 +132,7 @@ Witness SHA-256: `c3ff1dc2afa87d3c48692894dc5fae896e249ef01f753259c57a63f32b12af
 | 44 | was | 27 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is he was put to death. |
 | 45 | not | 26 | Negates the linked statement or command. Here the source expression is and not. |
 | 46 | slain | 27 | slain renders he was put to death in the expression “he was slain”. |
-| 26 | slain | alternate | The KJV expression slain follows the traditional Hebrew reading הַ/מּ֣וּמָתִ֔ים; the written form ה/ממותתים remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 26 | slain | alternate | The KJV expression slain follows the traditional Hebrew reading הַ/מּ֣וּמָתִ֔ים; the written form ה/ממותתים remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-2-kings-11-2-16-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 

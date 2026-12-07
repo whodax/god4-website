@@ -289,7 +289,7 @@ Witness SHA-256: `80e0d9e0bd44be935bb83998b16003f29fb7ecb0de144082709cd6887ce79e
 | 42 | spirit | 17 | spirit renders breath in the expression “spirit”. |
 | 43 | in | 15 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in her. |
 | 44 | her | 15 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is in her. |
-| 16 17 | his … ministers | alternate | The KJV expression his ministers follows the traditional Hebrew reading מְשָׁרְתָ֜י/ו; the written form משרת/ו remains separately preserved. This identifies the source reading and does not constitute independent human linguistic approval. |
+| 16 17 | his … ministers | alternate | The KJV expression his ministers follows the traditional Hebrew reading מְשָׁרְתָ֜י/ו; the written form משרת/ו remains separately preserved. |
 
 Traditional-reading IDs: `["wlc-1-kings-10-5-5-qere"]`. See the exact guarded registry in [alignment.js](../../../js/word-study/alignment.js) and the [source ledger](../../shell-115-kjv-book-sources.json).
 
