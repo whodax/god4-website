@@ -140,3 +140,13 @@ test('contextual corrections require exact previous wording and preserve native 
  assert.throws(()=>compileVerse({...input,alignment,priorMeanings,updatedMeanings:[[1,'noun','stale wording',updatedMeanings[0][3]]]}),/prior wording changed/);
  assert.throws(()=>compileVerse({...input,priorMeanings,updatedMeanings}),/original scope and evidence/);
 });
+
+test('Shell 115 source coordinates preserve the KJV/Hebrew numbering boundaries',()=>{
+ const {sourcePassage}=require('../tools/prepare-kjv-book-review');
+ for(const [bookId,chapter,verse,sourceChapter,sourceVerse]of [
+  ['leviticus',6,1,5,20],['leviticus',6,7,5,26],['leviticus',6,8,6,1],['leviticus',6,30,6,23],
+  ['2-kings',11,21,12,1],['2-kings',12,1,12,2],['2-kings',12,21,12,22],
+  ['1-kings',4,21,5,1],['1-kings',4,34,5,14],['1-kings',5,1,5,15],['1-kings',5,18,5,32],
+  ['1-kings',22,44,22,45],['1-kings',22,53,22,54]
+ ])assert.deepEqual(sourcePassage({bookId,chapter,verse}),{bookId,chapter:sourceChapter,verse:sourceVerse});
+});

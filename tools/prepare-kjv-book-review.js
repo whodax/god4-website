@@ -37,6 +37,17 @@ function sourcePassage(context){
     if(chapter===18&&verse===33)return {...context,chapter:19,verse:1};
     if(chapter===19)return {...context,verse:verse+1};
   }
+  if(bookId==='leviticus'&&chapter===6)return verse<=7?
+    {...context,chapter:5,verse:verse+19}:{...context,verse:verse-7};
+  if(bookId==='2-kings'){
+    if(chapter===11&&verse===21)return {...context,chapter:12,verse:1};
+    if(chapter===12)return {...context,verse:verse+1};
+  }
+  if(bookId==='1-kings'){
+    if(chapter===4&&verse>=21)return {...context,chapter:5,verse:verse-20};
+    if(chapter===5)return {...context,verse:verse+14};
+    if(chapter===22&&verse>=44)return {...context,verse:verse+1};
+  }
   if(bookId!=='daniel')return context;
   if(chapter===4)return verse<=3?{...context,chapter:3,verse:verse+30}:{...context,verse:verse-3};
   if(chapter===5&&verse===31)return {...context,chapter:6,verse:1};

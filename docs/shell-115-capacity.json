@@ -1,0 +1,67 @@
+{
+  "freeLimit": 20000,
+  "deployedStaticAssets": 15890,
+  "controlFiles": 2,
+  "totalOutputFiles": 15892,
+  "remaining": 4110,
+  "largestAssetBytes": 4761720,
+  "alignment": {
+    "files": 13425,
+    "chapterShards": 13403,
+    "otherJson": 22,
+    "bookPackages": 1024,
+    "decodedBytes": 117302015
+  },
+  "nineTranslationProjection": {
+    "editions": [
+      {
+        "id": "web",
+        "chapters": 1189
+      },
+      {
+        "id": "asv",
+        "chapters": 1189
+      },
+      {
+        "id": "kjv",
+        "chapters": 1189
+      },
+      {
+        "id": "ylt",
+        "chapters": 1189
+      },
+      {
+        "id": "dby",
+        "chapters": 1189
+      },
+      {
+        "id": "webster",
+        "chapters": 1189
+      },
+      {
+        "id": "rv",
+        "chapters": 1189
+      },
+      {
+        "id": "gnv",
+        "chapters": 1189
+      },
+      {
+        "id": "dra",
+        "chapters": 1334
+      }
+    ],
+    "chapterPackages": 10846,
+    "editionIndexes": 9,
+    "otherAssetsAssumedUnchanged": 2465,
+    "projectedAssets": 13320,
+    "remaining": 6680,
+    "assumptions": "Replace all alignment JSON layers with one final materialized representation per translation chapter and one index per edition. Preserve exact witness IDs, source positions, evidence, contextual explanations, lazy loading and chapter-granular offline access. Ancillary assets held constant. This is a file-count scenario, not implemented coverage or a measured payload guarantee."
+  },
+  "bookPackagingExperiment": {
+    "projectedAssets": 3511,
+    "implemented": false
+  },
+  "hostingUpgrade": false,
+  "limitSource": "https://developers.cloudflare.com/pages/platform/limits/"
+}
