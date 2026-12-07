@@ -243,7 +243,8 @@ test('the new shell preserves activation, Bible caches and the exact required as
   }
   // Shell 111's skip navigation and attribution markup are pinned explicitly above.
   if(previous.version>=80) for(const asset of requiredAssets.filter(asset=>!['/','/css/base.css',alignmentPath,loaderPath,lexiconProviderPath,"/js/word-study/controller.js","/js/word-study/provider.js","/css/companion.css"].includes(asset))){
-    const preservedFile=['/js/bible/speech.js','/js/bible/plans.js'].includes(asset)?'tools/runtime-sources/'+path.basename(fileFor(asset)):fileFor(asset);
+    // Shell 114 already deployed the compact outputs; earlier fixtures retain the readable bytes.
+    const preservedFile=previous.version<114&&['/js/bible/speech.js','/js/bible/plans.js'].includes(asset)?'tools/runtime-sources/'+path.basename(fileFor(asset)):fileFor(asset);
     expect(digest(Buffer.from(normalizeSource(fs.readFileSync(path.join(root,preservedFile))))),asset)
       .toBe(digest(Buffer.from(normalizeSource(prior[new URL(asset,'http://localhost').pathname]))));
   }
