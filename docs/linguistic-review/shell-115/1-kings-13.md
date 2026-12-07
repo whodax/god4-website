@@ -114,8 +114,8 @@ Witness SHA-256: `2fb8f94afbc912eb1c9e4572552d7e573a711671310411634dd92e518ac093
 | 12 | and | 5 | Joins this clause or expression to the preceding one. Here the source expression is and he said. |
 | 13 | said | 5 | To speak the words being introduced in this passage. |
 | 14 | O | - | English expression of direct appeal to God. |
-| 15 | altar | 7 | altar renders altar in the expression “altar altar”. |
-| 16 | altar | 7 | altar renders altar in the expression “altar altar”. |
+| 15 | altar | 6 | The first altar in the direct address, distinct from the repeated altar that follows. |
+| 16 | altar | 7 | The second altar in the direct address, distinct from the earlier narrative mention and the first address. |
 | 17 | thus | 8 | thus renders thus in the expression “thus”. |
 | 18 | saith | 9 | Introduces a message from YHWH in the words that follow. |
 | 19 | the | - | The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article. |
@@ -160,7 +160,7 @@ Witness SHA-256: `2fb8f94afbc912eb1c9e4572552d7e573a711671310411634dd92e518ac093
 | 58 | upon | 28 | Expresses upon as the grammatical relation or modifier of the linked expression. Here the source expression is on you. |
 | 59 | thee | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is a son. |
 
-Ownership correction: `["15","2","15","7"]`. Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-kings 13:2.
+Ownership correction: `["15","2","15","6"]`. Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for 1-kings 13:2.
 
 ## 1-kings 13:3
 
