@@ -48,6 +48,25 @@ function sourcePassage(context){
     if(chapter===5)return {...context,verse:verse+14};
     if(chapter===22&&verse>=44)return {...context,verse:verse+1};
   }
+  if(bookId==='1-samuel'){
+    if(chapter===21)return {...context,verse:verse+1};
+    if(chapter===23&&verse===29)return {...context,chapter:24,verse:1};
+    if(chapter===24)return {...context,verse:verse+1};
+  }
+  if(bookId==='2-chronicles'){
+    if(chapter===2&&verse===1)return {...context,chapter:1,verse:18};
+    if(chapter===2)return {...context,verse:verse-1};
+    if(chapter===14&&verse===1)return {...context,chapter:13,verse:23};
+    if(chapter===14)return {...context,verse:verse-1};
+  }
+  if(bookId==='deuteronomy'){
+    if(chapter===12&&verse===32)return {...context,chapter:13,verse:1};
+    if(chapter===13)return {...context,verse:verse+1};
+    if(chapter===22&&verse===30)return {...context,chapter:23,verse:1};
+    if(chapter===23)return {...context,verse:verse+1};
+    if(chapter===29&&verse===1)return {...context,chapter:28,verse:69};
+    if(chapter===29)return {...context,verse:verse-1};
+  }
   if(bookId!=='daniel')return context;
   if(chapter===4)return verse<=3?{...context,chapter:3,verse:verse+30}:{...context,verse:verse-3};
   if(chapter===5&&verse===31)return {...context,chapter:6,verse:1};
@@ -106,6 +125,16 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
       assert.ok(a?.ref==='12:4'&&b?.ref==='12:5'&&x?.ref==='12:4'&&y?.ref==='12:5','1 Chronicles 12:4 segmented source mismatch');
       positioned={ref:'12:4-5',terms:[...a.terms,...b.terms],groups:[...a.groups,...b.groups.map(group=>({positions:group.positions.map(p=>p+6),indices:group.indices.map(i=>i+a.terms.length)}))]};
       syntax={ref:'12:4-5',positions:[...x.positions,...y.positions],nodes:[...x.nodes,...y.nodes.map(node=>({...node,positions:node.positions.map(p=>p+6),parts:node.parts.map(([role,positions])=>[role,positions.map(p=>p+6)])}))]};
+    }
+    if(book==='1-samuel'&&chapter===20&&verse===42){
+      assert.equal(records.length,27,'1 Samuel 20:42 combined witness changed');
+      const first=records.slice(0,22).map((record,i)=>({...record,tokenIndex:i}));
+      const second=records.slice(22).map((record,i)=>({...record,tokenIndex:i}));
+      const a=oet.forVerse({...source,chapter:20,verse:42},first),b=oet.forVerse({...source,chapter:21,verse:1},second);
+      assert.ok(a?.ref==='20:42'&&b?.ref==='21:1','1 Samuel 20:42 segmented source mismatch');
+      positioned={ref:'20:42;21:1',terms:[...a.terms,...b.terms],groups:[...a.groups,...b.groups.map(group=>({positions:group.positions.map(p=>p+22),indices:group.indices.map(i=>i+a.terms.length)}))]};
+      const x=nativeSyntax('20:42',first),y=nativeSyntax('21:1',second);
+      if(x?.ref==='20:42'&&y?.ref==='21:1')syntax={ref:'20:42;21:1',positions:[...x.positions,...y.positions],nodes:[...x.nodes,...y.nodes.map(node=>({...node,positions:node.positions.map(p=>p+22),parts:node.parts.map(([role,positions])=>[role,positions.map(p=>p+22)])}))]};
     }
     const comparison=positioned&&{ref:positioned.ref,terms:positioned.terms,groups:positioned.groups};
     const chapterRows=packet.chapters[chapter]??={};

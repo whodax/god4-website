@@ -43,6 +43,13 @@ test('whole-book preparation reconciles Hebrew verse numbering without changing 
     ['1-chronicles',12,4,12,4],['1-chronicles',12,5,12,6],['1-chronicles',12,40,12,41],
     ['2-samuel',18,32,18,32],['2-samuel',18,33,19,1],
     ['2-samuel',19,1,19,2],['2-samuel',19,43,19,44],['2-samuel',20,1,20,1],
+    ['1-samuel',21,1,21,2],['1-samuel',21,15,21,16],
+    ['1-samuel',23,29,24,1],['1-samuel',24,1,24,2],['1-samuel',24,22,24,23],
+    ['2-chronicles',2,1,1,18],['2-chronicles',2,2,2,1],['2-chronicles',2,18,2,17],
+    ['2-chronicles',14,1,13,23],['2-chronicles',14,2,14,1],['2-chronicles',14,15,14,14],
+    ['deuteronomy',12,32,13,1],['deuteronomy',13,1,13,2],['deuteronomy',13,18,13,19],
+    ['deuteronomy',22,30,23,1],['deuteronomy',23,1,23,2],['deuteronomy',23,25,23,26],
+    ['deuteronomy',29,1,28,69],['deuteronomy',29,2,29,1],['deuteronomy',29,29,29,28],
     ['daniel',4,1,3,31],['daniel',4,4,4,1],['daniel',5,31,6,1],['daniel',6,1,6,2]
   ];
   for(const [bookId,chapter,verse,sourceChapter,sourceVerse] of cases){
