@@ -15420,7 +15420,7 @@
           "language": "hebrew"
         }
       ],
-      "explanation": "Us refers to the community asking for the ark’s removal; the Hebrew object suffix is singular me in the collective speech.",
+      "explanation": "Us is the KJV collective rendering of the city’s first-person singular object me; Ekron speaks for its inhabitants in asking that the ark not kill them.",
       "evidence": "Exact full-verse source packet, local clause order and morphology; independent qualified review outstanding."
     },
     {
@@ -15445,7 +15445,7 @@
           "language": "hebrew"
         }
       ],
-      "explanation": "Our identifies the people of that community; Hebrew has my people.",
+      "explanation": "Our is the KJV collective rendering of the singular possessive my on people; the city speaks as one for its inhabitants.",
       "evidence": "Exact full-verse source packet, local clause order and morphology; independent qualified review outstanding."
     },
     {
@@ -121401,6 +121401,31 @@
       ],
       "explanation": "Together completes gather the people, carried by the causative command assemble.",
       "evidence": "passage-specific: object-marker and dependent-grammar audit against the full written witness."
+    },
+    {
+      "book": "deuteronomy",
+      "reference": "4:10",
+      "englishOrdinal": 24,
+      "english": "and",
+      "scope": [
+        132,
+        135
+      ],
+      "before": [],
+      "after": [
+        14
+      ],
+      "native": [
+        {
+          "tokenIndex": 14,
+          "surface": "וְ/אַשְׁמִעֵ֖/ם",
+          "strongsNumber": "H8085",
+          "morphology": "HC/Vhi1cs/Sp3mp",
+          "language": "hebrew"
+        }
+      ],
+      "explanation": "And connects gathering the people with God making them hear his words, through the conjunction on I will make them hear; it is distinct from the later conjunction before their children.",
+      "evidence": "Exact full-verse source packet, local clause order and morphology; independent qualified review outstanding."
     },
     {
       "book": "deuteronomy",

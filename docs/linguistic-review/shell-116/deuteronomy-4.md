@@ -604,12 +604,12 @@ Witness SHA-256: `b4123a622561ff45c60b96a3934001ad624bc8909c088ed901dbb9fd580c8c
 | 21 | the | 13 | The article identifies the noun or noun phrase as definite in this expression. |
 | 22 | people | 13 | A relatively large body of people united by a common location, descent, religion, language, activity, or fate. |
 | 23 | together | 10 | Together completes gather the people, carried by the causative command assemble. |
-| 24 | and | 28 | Joins this clause or expression to the preceding one. Here the source expression is and (et). |
+| 24 | and | 14 | And connects gathering the people with God making them hear his words, through the conjunction on I will make them hear; it is distinct from the later conjunction before their children. |
 | 25 | I | 14 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is so that I may make them hear. |
 | 26 | will | 14 | Expresses the prospective or volitional force of the linked Hebrew predicate. Here the source expression is so that I may make them hear. |
-| 27 | make | 14 | make renders so that I may make them hear in the expression “I will make them hear”. |
+| 27 | make | 14 | make renders so that I may make them hear in the expression “and I will make them hear”. |
 | 28 | them | 14 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is so that I may make them hear. |
-| 29 | hear | 14 | hear renders so that I may make them hear in the expression “I will make them hear”. |
+| 29 | hear | 14 | hear renders so that I may make them hear in the expression “and I will make them hear”. |
 | 30 | my | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is words my. |
 | 31 | words | 16 | words renders words my in the expression “my words”. |
 | 32 | that | 17 | Connects the following clause or identifies the referent described by it. Here the source expression is that. |

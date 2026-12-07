@@ -729,10 +729,10 @@ Witness SHA-256: `e0d2ff81276bed512883adebac031eece8ae9d3d18abe88cf366262cb9f466
 | 32 | that | 12 | Connects the following clause or identifies the referent described by it. Here the source expression is so that it may return. |
 | 33 | it | 12 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is so that it may return. |
 | 34 | slay | 15 | slay renders it will kill in the expression “slay”. |
-| 35 | us | 16 | Us refers to the community asking for the ark’s removal; the Hebrew object suffix is singular me in the collective speech. |
+| 35 | us | 16 | Us is the KJV collective rendering of the city’s first-person singular object me; Ekron speaks for its inhabitants in asking that the ark not kill them. |
 | 36 | not | 14 | Negates the linked statement or command. Here the source expression is and not. |
 | 37 | and | 14 | Joins this clause or expression to the preceding one. Here the source expression is and not. |
-| 38 | our | 18 | Our identifies the people of that community; Hebrew has my people. |
+| 38 | our | 18 | Our is the KJV collective rendering of the singular possessive my on people; the city speaks as one for its inhabitants. |
 | 39 | people | 18 | A relatively large body of people united by a common location, descent, religion, language, activity, or fate. |
 | 40 | for | 19 | Introduces the reason or explanation for the preceding statement, matching the Hebrew ki clause. Here: “for there was a deadly destruction throughout all”. |
 | 41 | there | - | Implicit English there introduces the statement that deadly panic existed; it is not the final Hebrew locative there. |
