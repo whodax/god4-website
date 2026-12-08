@@ -1,0 +1,26 @@
+{
+  "preview": "https://2f0c31d0.god4-us.pages.dev",
+  "environment": "preview",
+  "commit": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4",
+  "status": "success",
+  "build": {
+    "command": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "destination": "dist"
+  },
+  "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+  "productionUnchanged": true,
+  "buildEvidence": [
+    "pages_build_output_dir: dist",
+    "{\"count\":15891,\"headroom\":4111,\"noticeLinksToRepository\":21}",
+    "Executing user command: if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "{\"count\":15891,\"headroom\":4111,\"noticeLinksToRepository\":21}",
+    "pages_build_output_dir: dist",
+    "Found Functions directory at /functions. Uploading.",
+    "Found _routes.json in output directory. Uploading.",
+    "Uploading... (15860/15889)",
+    "Uploading... (15869/15889)",
+    "Uploading... (15879/15889)",
+    "Uploading... (15889/15889)",
+    "✨ Success! Uploaded 29 files (15860 already uploaded) (1.13 sec)"
+  ]
+}

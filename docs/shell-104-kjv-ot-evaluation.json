@@ -1,0 +1,61 @@
+{
+  "positives": [
+    ["genesis", 1, 12, "and", [7], "residual-typed-attachment"],
+    ["joshua", 24, 13, "and", [7], "residual-typed-attachment"],
+    ["psalms", 94, 19, "In", [0], "residual-typed-attachment"],
+    ["ezra", 4, 10, "and", [12], "residual-typed-attachment"],
+    ["genesis", 2, 11, "Pison", [2], "residual-named-entity"],
+    ["judges", 1, 18, "Askelon", [7], "residual-named-entity"],
+    ["ezra", 4, 10, "Asnappar", [4], "residual-named-entity"],
+    ["jeremiah", 2, 16, "Noph", [2], "residual-named-entity"],
+    ["genesis", 3, 1, "unto", [11], "residual-standalone-construction"],
+    ["2-chronicles", 3, 13, "on", [8], "residual-standalone-construction"],
+    ["malachi", 2, 6, "with", [11], "residual-standalone-construction"],
+    ["genesis", 3, 6, "the tree", [11], "residual-dual-gloss-unit"],
+    ["1-samuel", 29, 6, "the day", [26], "residual-dual-gloss-unit"],
+    ["malachi", 1, 7, "and ye say", [5], "residual-dual-gloss-unit"],
+    ["daniel", 7, 4, "and lifted", [12], "residual-dual-gloss-unit"],
+    ["genesis", 3, 23, "he", [9], "residual-dual-gloss-attachment"],
+    ["zechariah", 13, 6, "I", [9], "residual-dual-gloss-attachment"],
+    ["genesis", 4, 11, "earth", [4], "residual-semantic-lexical"],
+    ["2-kings", 9, 11, "lord", [4], "residual-semantic-lexical"],
+    ["proverbs", 27, 4, "envy", [7], "residual-semantic-lexical"],
+    ["genesis", 6, 6, "on", [6], "residual-shared-construction"],
+    ["psalms", 91, 3, "thee", [2], "residual-shared-construction"],
+    ["deuteronomy", 1, 42, "said", [0], "residual-semantic-repeat"],
+    ["judges", 3, 12, "done", [17], "residual-semantic-repeat"],
+    ["2-samuel", 4, 11, "person", [6], "residual-semantic-repeat"],
+    ["zechariah", 7, 3, "speak", [0], "residual-semantic-repeat"]
+  ],
+  "negatives": [
+    ["genesis", 1, 12, "and", 8],
+    ["genesis", 2, 11, "Pison", 3],
+    ["genesis", 3, 1, "unto", 12],
+    ["genesis", 3, 6, "tree", 10],
+    ["genesis", 6, 6, "on", 5],
+    ["ezra", 4, 10, "Asnappar", 5],
+    ["proverbs", 27, 4, "envy", 6],
+    ["psalms", 91, 3, "thee", 4],
+    ["genesis", 19, 28, "country", 16],
+    ["daniel", 7, 4, "lifted", 13],
+    ["haggai", 1, 2, "say", 1],
+    ["deuteronomy", 2, 2, "saying", 0],
+    ["ezekiel", 39, 17, "Speak", 4],
+    ["1-kings", 22, 25, "chamber", null],
+    ["2-chronicles", 18, 24, "chamber", null]
+  ],
+  "implicitPositives": [
+    ["genesis", 9, 26, 26],
+    ["genesis", 11, 4, 38],
+    ["genesis", 11, 4, 49],
+    ["job", 33, 32, 62],
+    ["ecclesiastes", 10, 8, 16]
+  ],
+  "implicitNegatives": [
+    ["genesis", 1, 12, 76],
+    ["genesis", 3, 6, 28],
+    ["genesis", 6, 6, 46],
+    ["daniel", 7, 4, 109]
+  ],
+  "review": "Read the candidate English extents, native surface and morphology, and local anchors against the earlier accepted witness. The rejected controls pair nearby token positions with the same printed English, or attempt an implicit explanation on a literal correspondence."
+}

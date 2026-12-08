@@ -1,0 +1,109 @@
+{
+  "preview": "https://cc3c0e34.god4-us.pages.dev",
+  "runtime": "800a7b59a8e6d298534050b18b6cda078fc3284c",
+  "checked": 15889,
+  "matched": 15889,
+  "failures": [],
+  "manifestSha256": "cc500ba439fac41b22ba1c28769f542c8e369ba0ee8b99437616f20c36e62837",
+  "robots": "noindex",
+  "exposure": [
+    {
+      "route": "/tools/build-runtime.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-kjv-catalog-route.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-alignment.unit.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-110-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/workers/tts-rate-limit/worker.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/functions/api/tts.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/package.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/wrangler.toml",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/.git/config",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/does-not-exist",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/api/tts",
+      "status": 405,
+      "bytes": 21,
+      "custom404": false,
+      "json": true
+    }
+  ],
+  "apiBodyParsedAsJson": true,
+  "cloudflare": {
+    "project": "god4-us",
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "sharedBuildOutput": "",
+    "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "root": "",
+    "versionedOutput": "./dist",
+    "sharedDefaultRestored": true
+  },
+  "sharedDefaultRestoration": {
+    "sharedBuildOutput": "",
+    "restored": true,
+    "buildCommandPreserved": true,
+    "rootPreserved": true,
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "permissionsChanged": false,
+    "versionedOutput": "./dist"
+  }
+}

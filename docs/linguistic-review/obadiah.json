@@ -1,0 +1,2705 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "obadiah",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a rumour from the LORD, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2377",
+        "language": "hebrew",
+        "lemma": "חָזוֹן",
+        "transliteration": "châzôwn",
+        "pronunciation": "khaw-zone'",
+        "partOfSpeech": null,
+        "definition": "a sight (mentally), i.e. a dream, revelation, or oracle",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "חֲז֖וֹן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5662",
+        "language": "hebrew",
+        "lemma": "עֹבַדְיָה",
+        "transliteration": "ʻÔbadyâh",
+        "pronunciation": "o-bad-yaw'",
+        "partOfSpeech": null,
+        "definition": "Obadjah, the name of thirteen Israelites",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "עֹֽבַדְיָ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3541",
+        "language": "hebrew",
+        "lemma": "כֹּה",
+        "transliteration": "kôh",
+        "pronunciation": "ko",
+        "partOfSpeech": null,
+        "definition": "properly, like this, i.e. by implication, (of manner) thus (or so); also (of place) here (or hither); or (of time) now",
+        "morphology": "HD",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "כֹּֽה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HVqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "אָמַר֩"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H136",
+        "language": "hebrew",
+        "lemma": "אֲדֹנָי",
+        "transliteration": "ʼĂdônây",
+        "pronunciation": "ad-o-noy'",
+        "partOfSpeech": null,
+        "definition": "the Lord (used as a proper name of God only)",
+        "morphology": "HNcmpc/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "אֲדֹנָ֨/י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3069",
+        "language": "hebrew",
+        "lemma": "יְהֹוִה",
+        "transliteration": "Yᵉhôvih",
+        "pronunciation": "yeh-ho-vee'",
+        "partOfSpeech": null,
+        "definition": "{YHWH}",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "יְהוִ֜ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H123",
+        "language": "hebrew",
+        "lemma": "אֱדֹם",
+        "transliteration": "ʼĔdôm",
+        "pronunciation": "ed-ome'",
+        "partOfSpeech": null,
+        "definition": "Edom, the elder twin-brother of Jacob; hence the region (Idumaea) occupied by him",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "לֶ/אֱד֗וֹם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8052",
+        "language": "hebrew",
+        "lemma": "שְׁמוּעָה",
+        "transliteration": "shᵉmûwʻâh",
+        "pronunciation": "sehm-oo-aw'",
+        "partOfSpeech": null,
+        "definition": "something heard, i.e. an announcement",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 7,
+        "surface": "שְׁמוּעָ֨ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8085",
+        "language": "hebrew",
+        "lemma": "שָׁמַע",
+        "transliteration": "shâmaʻ",
+        "pronunciation": "shaw-mah'",
+        "partOfSpeech": null,
+        "definition": "to hear intelligently (often with implication of attention, obedience, etc.; causatively, to tell, etc.)",
+        "morphology": "HVqp1cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 8,
+        "surface": "שָׁמַ֜עְנוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H854",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, nearness (used only as a preposition or an adverb), near; hence, generally, with, by, at, among, etc.",
+        "morphology": "HR/R",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 9,
+        "surface": "מֵ/אֵ֤ת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 10,
+        "surface": "יְהוָה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6735",
+        "language": "hebrew",
+        "lemma": "צִיר",
+        "transliteration": "tsîyr",
+        "pronunciation": "tseer",
+        "partOfSpeech": null,
+        "definition": "a hinge (as pressed in turning); also a throe (as a phys. or mental pressure); also a herald or erranddoer (as constrained by the principal)",
+        "morphology": "HC/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 11,
+        "surface": "וְ/צִיר֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1471",
+        "language": "hebrew",
+        "lemma": "גּוֹי",
+        "transliteration": "gôwy",
+        "pronunciation": "go'-ee",
+        "partOfSpeech": null,
+        "definition": "a foreign nation; hence, a Gentile; also (figuratively) a troop of animals, or a flight of locusts",
+        "morphology": "HRd/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 12,
+        "surface": "בַּ/גּוֹיִ֣ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7971",
+        "language": "hebrew",
+        "lemma": "שָׁלַח",
+        "transliteration": "shâlach",
+        "pronunciation": "shaw-lakh'",
+        "partOfSpeech": null,
+        "definition": "to send away, for, or out (in a great variety of applications)",
+        "morphology": "HVPp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 13,
+        "surface": "שֻׁלָּ֔ח"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6965",
+        "language": "hebrew",
+        "lemma": "קוּם",
+        "transliteration": "qûwm",
+        "pronunciation": "koom",
+        "partOfSpeech": null,
+        "definition": "to rise (in various applications, literal, figurative, intensive and causative)",
+        "morphology": "HVqv2mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 14,
+        "surface": "ק֛וּמוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6965",
+        "language": "hebrew",
+        "lemma": "קוּם",
+        "transliteration": "qûwm",
+        "pronunciation": "koom",
+        "partOfSpeech": null,
+        "definition": "to rise (in various applications, literal, figurative, intensive and causative)",
+        "morphology": "HC/Vqh1cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 15,
+        "surface": "וְ/נָק֥וּמָה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR/Sp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 16,
+        "surface": "עָלֶי/הָ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4421",
+        "language": "hebrew",
+        "lemma": "מִלְחָמָה",
+        "transliteration": "milchâmâh",
+        "pronunciation": "mil-khaw-maw'",
+        "partOfSpeech": null,
+        "definition": "a battle (i.e. the engagement); generally, war (i.e. warfare)",
+        "morphology": "HRd/Ncfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 17,
+        "surface": "לַ/מִּלְחָמָֽה"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “vision of Obadiah” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "term": "vision",
+        "displayWord": "vision",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and equivalent STEP Bible morphology notation, KJV scope and independently agreeing phrase positions, KJV scope and independently positioned STEP Bible gloss components"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A revelation that the prophet receives and reports.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and equivalent STEP Bible morphology notation, KJV scope and independently agreeing phrase positions, KJV scope and independently positioned STEP Bible gloss components"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Links the revelation to Obadiah, the prophet who received it.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "term": "obadiah",
+        "displayWord": "Obadiah",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and equivalent STEP Bible morphology notation, KJV scope and independently agreeing phrase positions, KJV scope and independently positioned STEP Bible gloss components"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The prophet named as the recipient of this vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "term": "thus",
+        "displayWord": "Thus",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "In these words. It introduces the LORD’s message about Edom.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "term": "saith",
+        "displayWord": "saith",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Introduces a message from YHWH in the words that follow.",
+          "source": "Scripture context · Hebrew amar (H559)"
+        }
+      },
+      {
+        "start": 34,
+        "end": 37,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Identifies Lord as the specific sovereign speaking. English introduces the title with an article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "term": "lord",
+        "displayWord": "Lord",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Lord, the title that expresses God’s authority in this address.",
+          "source": "Scripture context · Hebrew adonay (H136)"
+        }
+      },
+      {
+        "start": 43,
+        "end": 46,
+        "term": "god",
+        "displayWord": "GOD",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The divine name, printed GOD after the title Lord in this verse.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "term": "concerning",
+        "displayWord": "concerning",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "About or directed toward Edom, the subject of the prophecy.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 58,
+        "end": 62,
+        "term": "edom",
+        "displayWord": "Edom",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The people and land named after Esau and addressed in this message.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 64,
+        "end": 66,
+        "term": "we",
+        "displayWord": "We",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-convergence/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV and independent positioned Hebrew or Aramaic scopes"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The speaker and those with him who received the report. Their number is expressed in the Hebrew verb.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "term": "have",
+        "displayWord": "have",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-convergence/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV and independent positioned Hebrew or Aramaic scopes"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb auxiliary",
+          "definition": "With heard, describes the report as already received.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "term": "heard",
+        "displayWord": "heard",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-convergence/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV and independent positioned Hebrew or Aramaic scopes"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Received the report, which is traced to the LORD.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 78,
+        "end": 79,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces a single report. The Hebrew report noun does not carry an article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "term": "rumour",
+        "displayWord": "rumour",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A report or message that has reached the speakers.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "term": "from",
+        "displayWord": "from",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies the LORD as the source of the report.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 92,
+        "end": 95,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scope-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV divine name confirmed at the exact Hebrew position"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "YHWH, Israel’s God, to whom the action or statement is directed.",
+          "source": "Scripture context · Hebrew YHWH (H3068)"
+        }
+      },
+      {
+        "start": 102,
+        "end": 105,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Adds the sending of an envoy to the report just received.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 108,
+        "term": "an",
+        "displayWord": "an",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces a messenger. The Hebrew envoy noun does not carry an article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "term": "ambassador",
+        "displayWord": "ambassador",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A messenger sent to rally the nations against Edom.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 120,
+        "end": 122,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb auxiliary",
+          "definition": "With sent, marks the passive. The envoy is the one dispatched.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "term": "sent",
+        "displayWord": "sent",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Dispatched to carry a call to the nations.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "term": "among",
+        "displayWord": "among",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies the nations among whom the messenger is sent.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 134,
+        "end": 137,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the nations addressed by the envoy. The Hebrew article is fused with the preposition.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "term": "heathen",
+        "displayWord": "heathen",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The other nations being summoned to fight Edom.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 147,
+        "end": 152,
+        "term": "arise",
+        "displayWord": "Arise",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Get up and prepare to act. It is a plural command to the nations.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 153,
+        "end": 155,
+        "term": "ye",
+        "displayWord": "ye",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "You, the nations hearing the command. The Hebrew imperative is plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 157,
+        "end": 160,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Moves from the command to the call for joint action.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 161,
+        "end": 164,
+        "term": "let",
+        "displayWord": "let",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb auxiliary",
+          "definition": "With us rise, expresses the speakers’ call to act together, corresponding to the Hebrew cohortative.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 165,
+        "end": 167,
+        "term": "us",
+        "displayWord": "us",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The speakers and those they call to join the attack. The Hebrew verb is first-person plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 168,
+        "end": 172,
+        "term": "rise",
+        "displayWord": "rise",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Mobilize together for the attack on Edom.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 173,
+        "end": 175,
+        "term": "up",
+        "displayWord": "up",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Mobilize together for the attack on Edom.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 176,
+        "end": 183,
+        "term": "against",
+        "displayWord": "against",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Marks Edom as the target of the military action.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 184,
+        "end": 187,
+        "term": "her",
+        "displayWord": "her",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "Edom, referred to as feminine in this call to battle.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 188,
+        "end": 190,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Indicates battle as the purpose of gathering against Edom.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 191,
+        "end": 197,
+        "term": "battle",
+        "displayWord": "battle",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Armed conflict between different countries or different groups within a country.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-106-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "obadiah",
+      "chapter": 1,
+      "verse": 11,
+      "verseText": "In the day that thou stoodest on the other side, in the day that the strangers carried away captive his forces, and foreigners entered into his gates, and cast lots upon Jerusalem, even thou [wast] as one of them."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3117",
+        "language": "hebrew",
+        "lemma": "יוֹם",
+        "transliteration": "yôwm",
+        "pronunciation": "yome",
+        "partOfSpeech": null,
+        "definition": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
+        "morphology": "HR/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 0,
+        "surface": "בְּ/יוֹם֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5975",
+        "language": "hebrew",
+        "lemma": "עָמַד",
+        "transliteration": "ʻâmad",
+        "pronunciation": "aw-mad'",
+        "partOfSpeech": null,
+        "definition": "to stand, in various relations (literal and figurative, intransitive and transitive)",
+        "morphology": "HVqc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 1,
+        "surface": "עֲמָֽדְ/ךָ֣"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5048",
+        "language": "hebrew",
+        "lemma": "נֶגֶד",
+        "transliteration": "neged",
+        "pronunciation": "neh'-ghed",
+        "partOfSpeech": null,
+        "definition": "a front, i.e. part opposite; specifically a counterpart, or mate; usually (adverbial, especially with preposition) over against or before",
+        "morphology": "HR/R",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 2,
+        "surface": "מִ/נֶּ֔גֶד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3117",
+        "language": "hebrew",
+        "lemma": "יוֹם",
+        "transliteration": "yôwm",
+        "pronunciation": "yome",
+        "partOfSpeech": null,
+        "definition": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
+        "morphology": "HR/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 3,
+        "surface": "בְּ/י֛וֹם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7617",
+        "language": "hebrew",
+        "lemma": "שָׁבָה",
+        "transliteration": "shâbâh",
+        "pronunciation": "shaw-baw'",
+        "partOfSpeech": null,
+        "definition": "to transport into captivity",
+        "morphology": "HVqc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 4,
+        "surface": "שְׁב֥וֹת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2114",
+        "language": "hebrew",
+        "lemma": "זוּר",
+        "transliteration": "zûwr",
+        "pronunciation": "zoor",
+        "partOfSpeech": null,
+        "definition": "to turn aside (especially for lodging); hence to be aforeigner, strange, profane; specifically (active participle) to commit adultery",
+        "morphology": "HAampa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 5,
+        "surface": "זָרִ֖ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2428",
+        "language": "hebrew",
+        "lemma": "חַיִל",
+        "transliteration": "chayil",
+        "pronunciation": "khah'-yil",
+        "partOfSpeech": null,
+        "definition": "probably a force, whether of men, means or other resources; an army, wealth, virtue, valor, strength",
+        "morphology": "HNcmsc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 6,
+        "surface": "חֵיל֑/וֹ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5237",
+        "language": "hebrew",
+        "lemma": "נׇכְרִי",
+        "transliteration": "nokrîy",
+        "pronunciation": "nok-ree'",
+        "partOfSpeech": null,
+        "definition": "strange, in a variety of degrees and applications (foreign, non-relative, adulterous, different, wonderful)",
+        "morphology": "HC/Aampa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 7,
+        "surface": "וְ/נָכְרִ֞ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H935",
+        "language": "hebrew",
+        "lemma": "בּוֹא",
+        "transliteration": "bôwʼ",
+        "pronunciation": "bo",
+        "partOfSpeech": null,
+        "definition": "to go or come (in a wide variety of applications)",
+        "morphology": "HVqp3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 8,
+        "surface": "בָּ֣אוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8179",
+        "language": "hebrew",
+        "lemma": "שַׁעַר",
+        "transliteration": "shaʻar",
+        "pronunciation": "shah'-ar",
+        "partOfSpeech": null,
+        "definition": "an opening, i.e. door or gate",
+        "morphology": "HNcmsc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 9,
+        "surface": "שער/ו"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HC/R",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 10,
+        "surface": "וְ/עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3389",
+        "language": "hebrew",
+        "lemma": "יְרוּשָׁלַ͏ִם",
+        "transliteration": "Yᵉrûwshâlaim",
+        "pronunciation": "yer-oo-shaw-lah'-im",
+        "partOfSpeech": null,
+        "definition": "Jerushalaim or Jerushalem, the capital city of Palestine",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 11,
+        "surface": "יְרוּשָׁלִַ֨ם֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3032",
+        "language": "hebrew",
+        "lemma": "יָדַד",
+        "transliteration": "yâdad",
+        "pronunciation": "yaw-dad'",
+        "partOfSpeech": null,
+        "definition": "properly, to handle, i.e. to throw, e.g. lots",
+        "morphology": "HVqp3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 12,
+        "surface": "יַדּ֣וּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1486",
+        "language": "hebrew",
+        "lemma": "גּוֹרָל",
+        "transliteration": "gôwrâl",
+        "pronunciation": "go-rawl'",
+        "partOfSpeech": null,
+        "definition": "properly, a pebble, i.e. a lot (small stones being used for that purpose); figuratively, a portion or destiny (as if determined by lot)",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 13,
+        "surface": "גוֹרָ֔ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1571",
+        "language": "hebrew",
+        "lemma": "גַּם",
+        "transliteration": "gam",
+        "pronunciation": "gam",
+        "partOfSpeech": null,
+        "definition": "properly, assemblage; used only adverbially also, even, yea, though; often repeated as correl. both...and",
+        "morphology": "HTa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 14,
+        "surface": "גַּם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H859",
+        "language": "hebrew",
+        "lemma": "אַתָּה",
+        "transliteration": "ʼattâh",
+        "pronunciation": "at-taw'",
+        "partOfSpeech": null,
+        "definition": "thou and thee, or (plural) ye and you",
+        "morphology": "HPp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 15,
+        "surface": "אַתָּ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H259",
+        "language": "hebrew",
+        "lemma": "אֶחָד",
+        "transliteration": "ʼechâd",
+        "pronunciation": "ekh-awd'",
+        "partOfSpeech": null,
+        "definition": "properly, united, i.e. one; or (as an ordinal) first",
+        "morphology": "HR/Acmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 16,
+        "surface": "כְּ/אַחַ֥ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "m",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 11,
+        "tokenIndex": 17,
+        "surface": "מֵ/הֶֽם"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "in",
+        "displayWord": "In",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Introduces the time when Edom stood aloof.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 3,
+        "end": 6,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Identifies the specific day described in the next words. Hebrew expresses it as a construct.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "term": "day",
+        "displayWord": "day",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The occasion on which Edom stood aside during Jerusalem’s fall.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "relative marker",
+          "definition": "English opens a clause specifying the day. Hebrew expresses the occasion as the day of Edom’s standing.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "Edom, the one who stood apart. The Hebrew expresses this subject with a suffix.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "term": "stoodest",
+        "displayWord": "stoodest",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Stood or took a position, here apart from those under attack.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "term": "on",
+        "displayWord": "on",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverbial phrase",
+          "definition": "Apart from the people under attack. Edom stood aside instead of helping.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 33,
+        "end": 36,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverbial phrase",
+          "definition": "Apart from the people under attack. Edom stood aside instead of helping.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "term": "other",
+        "displayWord": "other",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverbial phrase",
+          "definition": "Apart from the people under attack. Edom stood aside instead of helping.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "term": "side",
+        "displayWord": "side",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverbial phrase",
+          "definition": "Apart from the people under attack. Edom stood aside instead of helping.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 51,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Introduces the second description of the day when foreigners entered Jerusalem.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 52,
+        "end": 55,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Identifies the same day, now described by the foreigners’ actions. Hebrew uses a construct.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 56,
+        "end": 59,
+        "term": "day",
+        "displayWord": "day",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The occasion on which the foreigners took what belonged to Jerusalem.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "relative marker",
+          "definition": "English opens a clause describing the raid. Hebrew relates the day to an infinitive meaning to take captive.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 65,
+        "end": 68,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the specific outsiders who took part in the raid. The Hebrew adjective used as a noun has no article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "term": "strangers",
+        "displayWord": "strangers",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Foreign invaders who carried off what belonged to Jerusalem.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 86,
+        "term": "carried",
+        "displayWord": "carried",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Took away as captives or spoil after the attack.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "term": "away",
+        "displayWord": "away",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Took away as captives or spoil after the attack.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "term": "captive",
+        "displayWord": "captive",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Took away as captives or spoil after the attack.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 100,
+        "end": 103,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "possessive",
+          "definition": "Belonging to Jerusalem or Jacob’s people, from whom the invaders took it.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "term": "forces",
+        "displayWord": "forces",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The strength or resources of Jerusalem carried off by its enemies. The word can refer to fighting forces or wealth.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 112,
+        "end": 115,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Adds the entry of foreigners to the removal of what belonged to Jerusalem.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "term": "foreigners",
+        "displayWord": "foreigners",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "People from other nations who came into Jerusalem as invaders.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "term": "entered",
+        "displayWord": "entered",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Came in, as enemies entering the city.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 135,
+        "end": 139,
+        "term": "into",
+        "displayWord": "into",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "English marks movement through the gates as entry into the city. The Hebrew uses the verb of coming followed by gates.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 140,
+        "end": 143,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "possessive",
+          "definition": "Belonging to Jerusalem, the city the invaders entered.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 144,
+        "end": 149,
+        "term": "gates",
+        "displayWord": "gates",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The entrances of Jerusalem. The KJV uses the plural reading of the Hebrew word.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 151,
+        "end": 154,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Joins the casting of lots to the other acts of the invaders.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "term": "cast",
+        "displayWord": "cast",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Threw or drew lots to decide who would get a share.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "term": "lots",
+        "displayWord": "lots",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Objects used in deciding shares by chance.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "term": "upon",
+        "displayWord": "upon",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies Jerusalem as the city over which the lots were cast.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 170,
+        "end": 179,
+        "term": "jerusalem",
+        "displayWord": "Jerusalem",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The city of Jerusalem in the hill country of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
+      },
+      {
+        "start": 181,
+        "end": 185,
+        "term": "even",
+        "displayWord": "even",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Also or even. It singles out Edom as joining the conduct of the invaders.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 186,
+        "end": 190,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "You, referring to Edom as the one compared with the invaders.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 198,
+        "end": 200,
+        "term": "as",
+        "displayWord": "as",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "comparison marker",
+          "definition": "Like. It compares Edom’s conduct to the conduct of one of the invaders.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 201,
+        "end": 204,
+        "term": "one",
+        "displayWord": "one",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "numeral",
+          "definition": "One member of the group that invaded Jerusalem.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 205,
+        "end": 207,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Marks the group from which the example of one person is taken.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 208,
+        "end": 212,
+        "term": "them",
+        "displayWord": "them",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The foreign invaders, whose behavior Edom shared.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-106-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "obadiah",
+      "chapter": 1,
+      "verse": 21,
+      "verseText": "And saviours shall come up on mount Zion to judge the mount of Esau; and the kingdom shall be the LORD’s."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5927",
+        "language": "hebrew",
+        "lemma": "עָלָה",
+        "transliteration": "ʻâlâh",
+        "pronunciation": "aw-law'",
+        "partOfSpeech": null,
+        "definition": "to ascend, intransitively (be high) or actively (mount); used in a great variety of senses, primary and secondary, literal and figurative",
+        "morphology": "HC/Vqq3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 0,
+        "surface": "וְ/עָל֤וּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3467",
+        "language": "hebrew",
+        "lemma": "יָשַׁע",
+        "transliteration": "yâshaʻ",
+        "pronunciation": "yaw-shah'",
+        "partOfSpeech": null,
+        "definition": "properly, to be open, wide or free, i.e. (by implication) to be safe; causatively, to free or succor",
+        "morphology": "HVhrmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 1,
+        "surface": "מֽוֹשִׁעִים֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2022",
+        "language": "hebrew",
+        "lemma": "הַר",
+        "transliteration": "har",
+        "pronunciation": "har",
+        "partOfSpeech": null,
+        "definition": "a mountain or range of hills (sometimes used figuratively)",
+        "morphology": "HR/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 2,
+        "surface": "בְּ/הַ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6726",
+        "language": "hebrew",
+        "lemma": "צִיּוֹן",
+        "transliteration": "Tsîyôwn",
+        "pronunciation": "tsee-yone'",
+        "partOfSpeech": null,
+        "definition": "Tsijon (as a permanent capital), a mountain of Jerusalem",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 3,
+        "surface": "צִיּ֔וֹן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8199",
+        "language": "hebrew",
+        "lemma": "שָׁפַט",
+        "transliteration": "shâphaṭ",
+        "pronunciation": "shaw-fat'",
+        "partOfSpeech": null,
+        "definition": "to judge, i.e. pronounce sentence (for or against); by implication, to vindicate or punish; by extenssion, to govern; passively, to litigate (literally or figuratively)",
+        "morphology": "HR/Vqc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 4,
+        "surface": "לִ/שְׁפֹּ֖ט"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 5,
+        "surface": "אֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2022",
+        "language": "hebrew",
+        "lemma": "הַר",
+        "transliteration": "har",
+        "pronunciation": "har",
+        "partOfSpeech": null,
+        "definition": "a mountain or range of hills (sometimes used figuratively)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 6,
+        "surface": "הַ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6215",
+        "language": "hebrew",
+        "lemma": "עֵשָׂו",
+        "transliteration": "ʻÊsâv",
+        "pronunciation": "ay-sawv'",
+        "partOfSpeech": null,
+        "definition": "Esav, a son of Isaac, including his posterity",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 7,
+        "surface": "עֵשָׂ֑ו"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HC/Vqq3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 8,
+        "surface": "וְ/הָיְתָ֥ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 9,
+        "surface": "לַֽ/יהוָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4410",
+        "language": "hebrew",
+        "lemma": "מְלוּכָה",
+        "transliteration": "mᵉlûwkâh",
+        "pronunciation": "mel-oo-kaw'",
+        "partOfSpeech": null,
+        "definition": "something ruled, i.e. a realm",
+        "morphology": "HTd/Ncfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "obadiah",
+        "chapter": 1,
+        "verse": 21,
+        "tokenIndex": 10,
+        "surface": "הַ/מְּלוּכָֽה"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Continues the prophecy with the ascent of the deliverers to Zion.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 12,
+        "term": "saviours",
+        "displayWord": "saviours",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Deliverers or rescuers who go up to Zion and judge Esau’s region in the Masoretic reading used by the KJV.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb auxiliary",
+          "definition": "Marks their ascent to Zion as a future action in the prophecy.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "term": "come",
+        "displayWord": "come",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Go up to the elevated place named as Zion.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "term": "up",
+        "displayWord": "up",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Go up to the elevated place named as Zion.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "term": "on",
+        "displayWord": "on",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies the mountain as the place of the ascent.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "term": "mount",
+        "displayWord": "mount",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The mountain or highland named next, which identifies the location in the passage.",
+          "source": "Scripture context · Hebrew har (H2022)"
+        }
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "term": "zion",
+        "displayWord": "Zion",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The city of Jerusalem in the hill country of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
+      },
+      {
+        "start": 41,
+        "end": 43,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "purpose marker",
+          "definition": "Introduces the purpose of the deliverers’ ascent.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "term": "judge",
+        "displayWord": "judge",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "To settle disputes found among a group of people, which often is a metonym for exercising leadership over that group.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 50,
+        "end": 53,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the particular mountain region identified with Esau. Hebrew uses a construct.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 54,
+        "end": 59,
+        "term": "mount",
+        "displayWord": "mount",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The hill country of Esau, the region over which judgment is exercised.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 60,
+        "end": 62,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies the hill country with Esau and his descendants.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "term": "esau",
+        "displayWord": "Esau",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Esau, whose name identifies the region and people being judged.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 69,
+        "end": 72,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Adds the concluding statement about who rules.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 73,
+        "end": 76,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the kingship named in the concluding statement.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "term": "kingdom",
+        "displayWord": "kingdom",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Kingship or the authority to rule, declared here to belong to the LORD.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 85,
+        "end": 90,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "linking verb",
+          "definition": "Promises that the kingship will belong to the LORD.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 91,
+        "end": 93,
+        "term": "be",
+        "displayWord": "be",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "linking verb",
+          "definition": "Promises that the kingship will belong to the LORD.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 94,
+        "end": 97,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the divine name in the English possessive. Hebrew expresses ownership with a preposition on the name.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 98,
+        "end": 104,
+        "term": "lord's",
+        "displayWord": "LORD’s",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "possessive",
+          "definition": "Belonging to the LORD, who is declared to possess royal authority.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-106-kjv-book-sources.json"
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "baseline": "209b4290e245d20ea1980323079078c56339bc14",
+  "method": "Serve exact Git blobs through the same static server; same Chromium and test assertions. Representative failed cases, not every initial failure.",
+  "stats": {
+    "startTime": "2026-12-05T01:46:37.200Z",
+    "duration": 221002.949,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 18,
+    "flaky": 0
+  },
+  "files": 14,
+  "matchedInitial": 18,
+  "cases": [
+    {
+      "file": "genesis-original-language.spec.js",
+      "title": "kjv Genesis 31:54 displays the complete canonical Hebrew token set",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "initialError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]"
+    },
+    {
+      "file": "god4.spec.js",
+      "title": "Word Study dictionary provider resolves conservative English inflections after exact lookup",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Walk definition\"\nReceived: undefined",
+      "initialError": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Walk definition\"\nReceived: undefined"
+    },
+    {
+      "file": "header-android-destinations.spec.js",
+      "title": "320px dark=false: Reader, study and audio destinations reach the actual controls",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    14 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n",
+      "initialError": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.reader-toolbar')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('.reader-toolbar')\n    13 × locator resolved to <div role=\"group\" id=\"readerControlStack\" aria-label=\"Reader controls\" class=\"reader-toolbar reader-compact-mobile\">…</div>\n       - unexpected value \"null\"\n"
+    },
+    {
+      "file": "header-menu-focus-lifecycle.spec.js",
+      "title": "menu ownership expires on reading gesture so normal auto-hide remains intact",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "initialError": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n"
+    },
+    {
+      "file": "mobile-reader-reading-controls.spec.js",
+      "title": "320px fullscreen=false: hide and recover Options independently without moving Scripture",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n",
+      "initialError": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Show Reader controls', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Show Reader controls', exact: true })\n"
+    },
+    {
+      "file": "offline-plan-back-pointer.spec.js",
+      "title": "online Plan return mouse at 1280 normal",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+      "initialError": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate"
+    },
+    {
+      "file": "plan-tab-scroll.spec.js",
+      "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "presentInInitialRun": true,
+      "baselineError": "Test timeout of 30000ms exceeded.",
+      "initialError": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "file": "plan-tab-scroll.spec.js",
+      "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "presentInInitialRun": true,
+      "baselineError": "Test timeout of 30000ms exceeded.",
+      "initialError": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "file": "plan-tab-scroll.spec.js",
+      "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+      "presentInInitialRun": true,
+      "baselineError": "Test timeout of 30000ms exceeded.",
+      "initialError": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "file": "reader-mobile-sticky-tabs.spec.js",
+      "title": "no selection restores the previous anchor with reachable tabs",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 142\nReceived:    -1436.21875",
+      "initialError": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 142\nReceived:    -1436.9375"
+    },
+    {
+      "file": "reader-navigation-scroll.spec.js",
+      "title": "explicit targets retain focus and positioning",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 5\n+ Received  + 1\n\n- Array [\n-   \"instant\",\n-   \"instant\",\n-   \"instant\",\n- ]\n+ Array []",
+      "initialError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 5\n+ Received  + 1\n\n- Array [\n-   \"instant\",\n-   \"instant\",\n-   \"instant\",\n- ]\n+ Array []"
+    },
+    {
+      "file": "reader-navigation-scroll.spec.js",
+      "title": "explicit targets retain focus and positioning",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 5\n+ Received  + 1\n\n- Array [\n-   \"instant\",\n-   \"instant\",\n-   \"instant\",\n- ]\n+ Array []",
+      "initialError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 5\n+ Received  + 1\n\n- Array [\n-   \"instant\",\n-   \"instant\",\n-   \"instant\",\n- ]\n+ Array []"
+    },
+    {
+      "file": "reader-sticky-overlap.spec.js",
+      "title": "desktop 1024px keeps the existing toolbar and Compare reachable",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBeCloseTo(expected, precision)\n\nExpected: 187\nReceived: 203.46875\n\nExpected precision:    0\nExpected difference: < 0.5\nReceived difference:   16.46875",
+      "initialError": "Error: expect(received).toBeCloseTo(expected, precision)\n\nExpected: 187\nReceived: 203.1875\n\nExpected precision:    0\nExpected difference: < 0.5\nReceived difference:   16.1875"
+    },
+    {
+      "file": "reader-tab-position.spec.js",
+      "title": "unchanged genesis 24 preserves the reading location through settled Compare",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1836",
+      "initialError": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1836"
+    },
+    {
+      "file": "reader-tab-position.spec.js",
+      "title": "unchanged genesis 24 preserves the reading location through settled Compare",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1124",
+      "initialError": "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 3\nReceived:    1836"
+    },
+    {
+      "file": "romans-original-language.spec.js",
+      "title": "Word Study Romans 16:27 discovers published Greek and preserves English and keyboard behavior",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#wordStudyOriginalLanguage').locator('.word-study-original-token')\nTimeout: 5000ms\n- Expected  - 13\n+ Received  + 12\n\n  Array [\n-   \"μονω\",\n-   \"σοφω\",\n-   \"θεω\",\n-   \"δια\",\n-   \"ιησου\",\n-   \"χριστου\",\n-   \"ω\",\n-   \"η\",\n-   \"δοξα\",\n-   \"εις\",\n-   \"τους\",\n-   \"αιωνας\",\n-   \"αμην\",\n+   \"μόνῳ\",\n+   \"σοφῷ\",\n+   \"Θεῷ\",\n+   \"διὰ\",\n+   \"Ἰησοῦ\",\n+   \"Χριστοῦ\",\n+   \"ἡ\",\n+   \"δόξα\",\n+   \"εἰς\",\n+   \"τοὺς\",\n+   \"αἰῶνας\",\n+   \"ἀμήν\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" with timeout 5000ms\n  - waiting for locator('#wordStudyOriginalLanguage').locator('.word-study-original-token')\n    14 × locator resolved to 12 elements\n",
+      "initialError": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#wordStudyOriginalLanguage').locator('.word-study-original-token')\nTimeout: 5000ms\n- Expected  - 13\n+ Received  + 12\n\n  Array [\n-   \"μονω\",\n-   \"σοφω\",\n-   \"θεω\",\n-   \"δια\",\n-   \"ιησου\",\n-   \"χριστου\",\n-   \"ω\",\n-   \"η\",\n-   \"δοξα\",\n-   \"εις\",\n-   \"τους\",\n-   \"αιωνας\",\n-   \"αμην\",\n+   \"μόνῳ\",\n+   \"σοφῷ\",\n+   \"Θεῷ\",\n+   \"διὰ\",\n+   \"Ἰησοῦ\",\n+   \"Χριστοῦ\",\n+   \"ἡ\",\n+   \"δόξα\",\n+   \"εἰς\",\n+   \"τοὺς\",\n+   \"αἰῶνας"
+    },
+    {
+      "file": "shared-reader-fullscreen.spec.js",
+      "title": "fullscreen preserves the visible anchor at 1280px with selection null",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   866.75",
+      "initialError": "Error: expect(received).toBeLessThan(expected)\n\nExpected: < 1\nReceived:   866.75"
+    },
+    {
+      "file": "web-psalms.spec.js",
+      "title": "independent browser DOM extraction verifies every retained source verse and continuation",
+      "presentInInitialRun": true,
+      "baselineError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]",
+      "initialError": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\",\n+ ]"
+    }
+  ]
+}

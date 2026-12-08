@@ -1,3 +1,4 @@
+const {currentShellCache,currentShellRevision}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const fs=require('fs');
 const {execFileSync}=require('child_process');
@@ -147,7 +148,7 @@ test('real footer destinations and explicit unavailable labels replace navigatio
   await expect(page.getByRole('link',{name:'Ethiopian Bible information'})).toHaveAttribute('href','#ethiopian');
   await expect(page.getByRole('link',{name:'Explore the Ethiopian Bible guide'})).toHaveAttribute('href','/guides/ethiopian-bible.html');
   await expect(page.getByRole('link',{name:'Discover the Books of Enoch'})).toHaveAttribute('href','/books-of-enoch.html');
-  await expect(page.locator('.eth-cta')).toHaveText('Educational guides only — additional Scripture texts are not yet available in the Reader.');
+  await expect(page.getByRole('link',{name:'Read the Ethiopian collection',exact:true})).toHaveAttribute('href','/guides/ethiopian-readings.html');
   await expect(page.locator('.foot-col .nav-unavailable')).toHaveCount(3);
 });
 
@@ -185,12 +186,12 @@ test.describe('cached menu',()=>{
     await choose(page,'reader');await expect(page.locator('#readerContent')).toContainText('John 1');
     await choose(page,'saved');await expect(page.locator('#tray')).toHaveAttribute('aria-hidden','false');await expect(page.locator('#savedCount')).toHaveText('1');
     expect(await state(page)).toEqual(before);
-    expect(await page.evaluate(async()=>[...(await(await caches.open('god4-shell-compact-reader-64')).keys())].length)).toBe(52);
+    expect(await page.evaluate(async cacheName=>[...(await(await caches.open(cacheName)).keys())].length,currentShellCache)).toBe(52);
   });
 });
 
 test('Shell 64 preserves the shell asset count and startup budget',async()=>{
-  const sw=fs.readFileSync('sw.js','utf8');expect(sw).toContain("'compact-reader-64'");
+  const sw=fs.readFileSync('sw.js','utf8');expect(sw).toContain("'"+currentShellRevision+"'");
   expect((sw.split('const SHELL_ASSETS = [')[1].split('];')[0].match(/(?:HOME_URL|OFFLINE_URL|'[^']+')/g)||[]).length).toBe(52);
   const scripts=[...fs.readFileSync('index.html','utf8').matchAll(/<script[^>]+src="([^"]+)/g)].map(m=>m[1].split('?')[0].replace(/^\//,''));
   const bytes=scripts.reduce((n,file)=>n+Buffer.byteLength(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')),0);
@@ -213,7 +214,7 @@ for(const width of [320,390,430,1280])for(const dark of [false,true])for(const m
       await page.unroute('**/css/components.css');
       await page.evaluate(()=>{document.querySelector('link[href="css/components.css"]').href='/css/components.css?retry=1';});
       await expect(page.locator('#headerMenuTrigger')).toBeVisible();await expect(fallback).toBeHidden();await expect(page.locator('#headerMenuTrigger')).toBeFocused();
-      await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(16);
+      await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(17);
       await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
     }
   });
@@ -230,7 +231,7 @@ for(const followReference of [false,true])test(`delayed app, native reference fo
   release();await expect(page.locator('#headerMenuTrigger')).toBeVisible();
   if(!followReference)await expect(page.locator('#headerMenuTrigger')).toBeFocused();
   else await expect(page).toHaveURL(/#companion$/);
-  await page.locator('#headerMenuTrigger').click();await expect(menu(page)).toHaveCount(1);await expect(menu(page).locator('[data-destination]')).toHaveCount(16);
+  await page.locator('#headerMenuTrigger').click();await expect(menu(page)).toHaveCount(1);await expect(menu(page).locator('[data-destination]')).toHaveCount(17);
   await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
 });
 
@@ -286,7 +287,7 @@ for(const width of [320,390,430])for(const dark of [false,true]){
     await page.locator('#brandMark').focus();
     for(const selector of ['body>nav .theme-toggle','.saved-pill','#accountTrigger','#headerMenuTrigger']){await page.keyboard.press('Tab');await expect(page.locator(selector)).toBeFocused();}
     await page.screenshot({path:info.outputPath(`header-${width}-${dark}.png`)});
-    await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(16);await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
+    await page.locator('#headerMenuTrigger').click();await expect(menu(page).locator('[data-destination]')).toHaveCount(17);await page.keyboard.press('Escape');await expect(page.locator('#headerMenuTrigger')).toBeFocused();
   });
 }
 

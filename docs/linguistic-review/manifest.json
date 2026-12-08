@@ -1,0 +1,30 @@
+{
+  "baseline": "0d69bbbc8bfb2592c5a1a41b4fcd0a076100a982",
+  "status": "awaiting-qualified-human-review",
+  "selection": "First, middle and final reviewed verse per completed OT book plus declared language, repeated-word and alternate-reading cases; five NT witness samples. Not a statistically exhaustive certification.",
+  "books": {
+    "ruth": "c2148340c8e4b70a23742f7fefcd55df4518713e3d91c975ad33d45475ccfed1",
+    "esther": "f9802e0151a0887036eaa8ecf19397152bc7fe1b2af51b532ec9d3c9ab7dd036",
+    "ecclesiastes": "65067f9e701dca7688d29c753517acb4915b7f3b5b1a8cb6004dcaa997155999",
+    "song-of-solomon": "d5fa994d3dcf66cf543cdcb47372156f90d06cbbd54362d579a55b684f34c592",
+    "lamentations": "ce24ee6c7255cf137fc7c82d599efd6f2d52bb0d30a6acf36c70ed93acab9cc3",
+    "daniel": "0f4473dbcbe3cbe5f2e98e7880870f2387ce9b5986f309df85df6b5d963717b3",
+    "hosea": "13ec5d5c0628038ad05317895374efc30350ae7293d6c7315b72c4c7b8015b6e",
+    "joel": "9955d278cc958a6bcc2eb2ea7137f6fe34cfe4db7b08ca3406decedce404250b",
+    "amos": "c5922217a3d3b883496158a1b166170d95fd58fff4e118672c52805c3da47c40",
+    "obadiah": "9f2622e17dff79e016ba5ce3f02f58699fc7cb36fc9c482b81cbdb04420386c6",
+    "jonah": "8d9db30af99b1b347e2b876858605a438eacd7d933d74ec05876281709510f22",
+    "micah": "09627538ca7282b116bd6047c99c49495b4e5ee2bd92f1ebc01301cdcbd938eb",
+    "nahum": "4e775bd0fc4a3eff6272b70bdd27b3756589b59e2f4de9c9408203d0dc8baf9b",
+    "habakkuk": "fc835aae3154b71b58453a265121c2904d77ef962665620d9c0dbcc0c39a9d45",
+    "zephaniah": "194d193f940d0a20f62f2c1c5c29bc793a906684f1250da5cf6b95e245277667",
+    "haggai": "f713231afbec55a3fb85bbd771047bbcab93c8018d228764e1abb0cc6f1b52bb",
+    "malachi": "5a10737c32204093511eb180bc857e44ba2759f8f6631e9b72b56549afb3d152",
+    "matthew": "27443fabbfab5fbb487e94c2135f31eb98a2023dfd0d40626d778cd3ab1aabf5",
+    "acts": "366c908d4c9c735b76b28251335c3ae50f90628da05139dd03fee050c9c8a0ac",
+    "2-corinthians": "0641e9172c01f1980157de358c73736cef6656c394f275daccf60855cd06e8cd",
+    "1-john": "7be24b46b7079ba80540d1ef02900b53cd7da9e2e6191ef10b318b5d74beb2b9",
+    "revelation": "27d202c6abf44ea37c85fa9685f43d1422218c716200940a9c2f44a0b6adaf03"
+  },
+  "passages": 71
+}

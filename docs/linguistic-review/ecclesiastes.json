@@ -1,0 +1,4268 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ecclesiastes",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The words of the Preacher, the son of David, king in Jerusalem."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1697",
+        "language": "hebrew",
+        "lemma": "דָּבָר",
+        "transliteration": "dâbâr",
+        "pronunciation": "daw-baw'",
+        "partOfSpeech": null,
+        "definition": "a word; by implication, a matter (as spoken of) or thing; adverbially, a cause",
+        "morphology": "HNcmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "דִּבְרֵי֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6953",
+        "language": "hebrew",
+        "lemma": "קֹהֶלֶת",
+        "transliteration": "qôheleth",
+        "pronunciation": "ko-heh'-leth",
+        "partOfSpeech": null,
+        "definition": "a (female) assembler (i.e. lecturer); abstractly, preaching (used as a 'nom de plume', Koheleth)",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "קֹהֶ֣לֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1121",
+        "language": "hebrew",
+        "lemma": "בֵּן",
+        "transliteration": "bên",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "בֶּן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1732",
+        "language": "hebrew",
+        "lemma": "דָּוִד",
+        "transliteration": "Dâvid",
+        "pronunciation": "daw-veed'",
+        "partOfSpeech": null,
+        "definition": "David, the youngest son of Jesse",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "דָּוִ֔ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4428",
+        "language": "hebrew",
+        "lemma": "מֶלֶךְ",
+        "transliteration": "melek",
+        "pronunciation": "meh'-lek",
+        "partOfSpeech": null,
+        "definition": "a king",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "מֶ֖לֶךְ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3389",
+        "language": "hebrew",
+        "lemma": "יְרוּשָׁלַ͏ִם",
+        "transliteration": "Yᵉrûwshâlaim",
+        "pronunciation": "yer-oo-shaw-lah'-im",
+        "partOfSpeech": null,
+        "definition": "Jerushalaim or Jerushalem, the capital city of Palestine",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "בִּ/ירוּשָׁלִָֽם"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the teachings recorded in the book that follows.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 9,
+        "term": "words",
+        "displayWord": "words",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the teachings recorded in the book that follows.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the teachings recorded in the book that follows.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "the speaker who presents the book's observations, called Qoheleth in Hebrew.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "term": "preacher",
+        "displayWord": "Preacher",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "the speaker who presents the book's observations, called Qoheleth in Hebrew.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the speaker identified as a male descendant in the royal line.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "term": "son",
+        "displayWord": "son",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A son or descendant of the named ancestor. The phrase identifies a family line.",
+          "source": "Scripture context · Hebrew ben (H1121)"
+        }
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "David, the king named as the speaker's ancestor.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "term": "david",
+        "displayWord": "David",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "David, the king named as the speaker's ancestor.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "term": "king",
+        "displayWord": "king",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Clear.Bible and unfoldingWord Hebrew alignment (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the ruler whose position frames the speaker's account.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/extensions/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Berean and unfoldingWord positional agreement"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "“in Jerusalem” locates the action or situation within the place named.",
+          "source": "Scripture context · Hebrew positioned expression (H3389)"
+        }
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "term": "jerusalem",
+        "displayWord": "Jerusalem",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/extensions/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Berean and unfoldingWord positional agreement"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Jerusalem, the city named as the location or destination.",
+          "source": "Scripture context · Hebrew jerusalem (H3389)"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-110-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ecclesiastes",
+      "chapter": 2,
+      "verse": 8,
+      "verseText": "I gathered me also silver and gold, and the peculiar treasure of kings and of the provinces: I gat me men singers and women singers, and the delights of the sons of men, [as] musical instruments, and that of all sorts."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3664",
+        "language": "hebrew",
+        "lemma": "כָּנַס",
+        "transliteration": "kânaç",
+        "pronunciation": "kaw-nas'",
+        "partOfSpeech": null,
+        "definition": "to collect; hence, to enfold",
+        "morphology": "HVqp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 0,
+        "surface": "כָּנַ֤סְתִּי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "l",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 1,
+        "surface": "לִ/י֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1571",
+        "language": "hebrew",
+        "lemma": "גַּם",
+        "transliteration": "gam",
+        "pronunciation": "gam",
+        "partOfSpeech": null,
+        "definition": "properly, assemblage; used only adverbially also, even, yea, though; often repeated as correl. both...and",
+        "morphology": "HTa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 2,
+        "surface": "גַּם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3701",
+        "language": "hebrew",
+        "lemma": "כֶּסֶף",
+        "transliteration": "keçeph",
+        "pronunciation": "keh'-sef",
+        "partOfSpeech": null,
+        "definition": "silver (from its pale color); by implication, money",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 3,
+        "surface": "כֶּ֣סֶף"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2091",
+        "language": "hebrew",
+        "lemma": "זָהָב",
+        "transliteration": "zâhâb",
+        "pronunciation": "zaw-hawb'",
+        "partOfSpeech": null,
+        "definition": "gold, figuratively, something gold-colored (i.e. yellow), as oil, a clear sky",
+        "morphology": "HC/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 4,
+        "surface": "וְ/זָהָ֔ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5459",
+        "language": "hebrew",
+        "lemma": "סְגֻלָּה",
+        "transliteration": "çᵉgullâh",
+        "pronunciation": "seg-ool-law'",
+        "partOfSpeech": null,
+        "definition": "wealth (as closely shut up)",
+        "morphology": "HC/Ncfsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 5,
+        "surface": "וּ/סְגֻלַּ֥ת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4428",
+        "language": "hebrew",
+        "lemma": "מֶלֶךְ",
+        "transliteration": "melek",
+        "pronunciation": "meh'-lek",
+        "partOfSpeech": null,
+        "definition": "a king",
+        "morphology": "HNcmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 6,
+        "surface": "מְלָכִ֖ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4082",
+        "language": "hebrew",
+        "lemma": "מְדִינָה",
+        "transliteration": "mᵉdîynâh",
+        "pronunciation": "med-ee-naw'",
+        "partOfSpeech": null,
+        "definition": "properly, a judgeship, i.e. jurisdiction; by implication, a district (as ruled by a judge); generally, a region",
+        "morphology": "HC/Td/Ncfpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 7,
+        "surface": "וְ/הַ/מְּדִינ֑וֹת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6213",
+        "language": "hebrew",
+        "lemma": "עָשָׂה",
+        "transliteration": "ʻâsâh",
+        "pronunciation": "aw-saw'",
+        "partOfSpeech": null,
+        "definition": "to do or make, in the broadest sense and widest application",
+        "morphology": "HVqp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 8,
+        "surface": "עָשִׂ֨יתִי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "l",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 9,
+        "surface": "לִ֜/י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7891",
+        "language": "hebrew",
+        "lemma": "שִׁיר",
+        "transliteration": "shîyr",
+        "pronunciation": "sheer",
+        "partOfSpeech": null,
+        "definition": "to sing",
+        "morphology": "HVqrmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 10,
+        "surface": "שָׁרִ֣ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7891",
+        "language": "hebrew",
+        "lemma": "שִׁיר",
+        "transliteration": "shîyr",
+        "pronunciation": "sheer",
+        "partOfSpeech": null,
+        "definition": "to sing",
+        "morphology": "HC/Vqrfpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 11,
+        "surface": "וְ/שָׁר֗וֹת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8588",
+        "language": "hebrew",
+        "lemma": "תַּעֲנוּג",
+        "transliteration": "taʻănûwg",
+        "pronunciation": "tah-an-oog'",
+        "partOfSpeech": null,
+        "definition": "luxury",
+        "morphology": "HC/Ncmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 12,
+        "surface": "וְ/תַעֲנוּגֹ֛ת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1121",
+        "language": "hebrew",
+        "lemma": "בֵּן",
+        "transliteration": "bên",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+        "morphology": "HNcmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 13,
+        "surface": "בְּנֵ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H120",
+        "language": "hebrew",
+        "lemma": "אָדָם",
+        "transliteration": "ʼâdâm",
+        "pronunciation": "aw-dawm'",
+        "partOfSpeech": null,
+        "definition": "ruddy i.e. a human being (an individual or the species, mankind, etc.)",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 14,
+        "surface": "הָ/אָדָ֖ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7705",
+        "language": "hebrew",
+        "lemma": "שִׁדָּה",
+        "transliteration": "shiddâh",
+        "pronunciation": "shid-dah'",
+        "partOfSpeech": null,
+        "definition": "a wife (as mistress of the house)",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 15,
+        "surface": "שִׁדָּ֥ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7705",
+        "language": "hebrew",
+        "lemma": "שִׁדָּה",
+        "transliteration": "shiddâh",
+        "pronunciation": "shid-dah'",
+        "partOfSpeech": null,
+        "definition": "a wife (as mistress of the house)",
+        "morphology": "HC/Ncfpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 2,
+        "verse": 8,
+        "tokenIndex": 16,
+        "surface": "וְ/שִׁדּֽוֹת"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "accumulated valuable goods during his experiment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 2,
+        "end": 10,
+        "term": "gathered",
+        "displayWord": "gathered",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "accumulated valuable goods during his experiment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "me",
+        "displayWord": "me",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "for the speaker personally as owner of the stores.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "term": "also",
+        "displayWord": "also",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "adds precious metals to the earlier acquisitions.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "term": "silver",
+        "displayWord": "silver",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and independently agreeing phrase positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "costly silver accumulated as wealth.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 29,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and valuable gold stored along with silver.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "term": "gold",
+        "displayWord": "gold",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and valuable gold stored along with silver.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 36,
+        "end": 39,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and special treasure normally kept as royal or provincial property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and special treasure normally kept as royal or provincial property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "term": "peculiar",
+        "displayWord": "peculiar",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and special treasure normally kept as royal or provincial property.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 53,
+        "end": 61,
+        "term": "treasure",
+        "displayWord": "treasure",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Valuable objects in a person's possession.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
+      },
+      {
+        "start": 62,
+        "end": 64,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "monarchs as the first source or owners of the treasure.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 65,
+        "end": 70,
+        "term": "kings",
+        "displayWord": "kings",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "monarchs as the first source or owners of the treasure.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 71,
+        "end": 74,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and administrative regions whose stored wealth is named.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 75,
+        "end": 77,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and administrative regions whose stored wealth is named.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+          "source": "Scripture grammar · Hebrew"
+        }
+      },
+      {
+        "start": 82,
+        "end": 91,
+        "term": "provinces",
+        "displayWord": "provinces",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and Berean Hebrew or Aramaic morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and administrative regions whose stored wealth is named.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 94,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "acquired performers and sources of enjoyment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 95,
+        "end": 98,
+        "term": "gat",
+        "displayWord": "gat",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "acquired performers and sources of enjoyment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 99,
+        "end": 101,
+        "term": "me",
+        "displayWord": "me",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "for the speaker to enjoy in his own household.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 102,
+        "end": 105,
+        "term": "men",
+        "displayWord": "men",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "male vocal performers brought into his service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 113,
+        "term": "singers",
+        "displayWord": "singers",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "male vocal performers brought into his service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and female vocal performers brought into his service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 118,
+        "end": 123,
+        "term": "women",
+        "displayWord": "women",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and female vocal performers brought into his service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 124,
+        "end": 131,
+        "term": "singers",
+        "displayWord": "singers",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and female vocal performers brought into his service.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 133,
+        "end": 136,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and sources of enjoyment regarded as luxuries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 137,
+        "end": 140,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and sources of enjoyment regarded as luxuries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 141,
+        "end": 149,
+        "term": "delights",
+        "displayWord": "delights",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "and sources of enjoyment regarded as luxuries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 150,
+        "end": 152,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the people understood as enjoying such luxuries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 153,
+        "end": 156,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the people understood as enjoying such luxuries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 157,
+        "end": 161,
+        "term": "sons",
+        "displayWord": "sons",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the people understood as enjoying such luxuries.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 162,
+        "end": 164,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "humankind as the group to whom the delights appeal.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 165,
+        "end": 168,
+        "term": "men",
+        "displayWord": "men",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Human beings, identified through the expression that marks their human descent.",
+          "source": "Scripture context · Hebrew adam (H120)"
+        }
+      },
+      {
+        "start": 175,
+        "end": 182,
+        "term": "musical",
+        "displayWord": "musical",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "instruments in the KJV reading of the first rare Hebrew term.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 183,
+        "end": 194,
+        "term": "instruments",
+        "displayWord": "instruments",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "instruments in the KJV reading of the first rare Hebrew term.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 196,
+        "end": 199,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "variety or abundance conveyed by repeating the rare noun in the plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 200,
+        "end": 204,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "variety or abundance conveyed by repeating the rare noun in the plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 205,
+        "end": 207,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "variety or abundance conveyed by repeating the rare noun in the plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 208,
+        "end": 211,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "variety or abundance conveyed by repeating the rare noun in the plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "term": "sorts",
+        "displayWord": "sorts",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "textual expression",
+          "definition": "variety or abundance conveyed by repeating the rare noun in the plural.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-110-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ecclesiastes",
+      "chapter": 4,
+      "verse": 15,
+      "verseText": "I considered all the living which walk under the sun, with the second child that shall stand up in his stead."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7200",
+        "language": "hebrew",
+        "lemma": "רָאָה",
+        "transliteration": "râʼâh",
+        "pronunciation": "raw-aw'",
+        "partOfSpeech": null,
+        "definition": "to see, literally or figuratively (in numerous applications, direct and implied, transitive, intransitive and causative)",
+        "morphology": "HVqp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 0,
+        "surface": "רָאִ֨יתִי֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 1,
+        "surface": "אֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 2,
+        "surface": "כָּל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2416",
+        "language": "hebrew",
+        "lemma": "חַי",
+        "transliteration": "chay",
+        "pronunciation": "khah'-ee",
+        "partOfSpeech": null,
+        "definition": "alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun, especially in the feminine singular and masculine plural) life (or living thing), whether literally or figuratively",
+        "morphology": "HTd/Aampa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 3,
+        "surface": "הַ֣/חַיִּ֔ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1980",
+        "language": "hebrew",
+        "lemma": "הָלַךְ",
+        "transliteration": "hâlak",
+        "pronunciation": "haw-lak'",
+        "partOfSpeech": null,
+        "definition": "to walk (in a great variety of applications, literally and figuratively)",
+        "morphology": "HTd/Vprmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 4,
+        "surface": "הַֽ/מְהַלְּכִ֖ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8478",
+        "language": "hebrew",
+        "lemma": "תַּחַת",
+        "transliteration": "tachath",
+        "pronunciation": "takh'-ath",
+        "partOfSpeech": null,
+        "definition": "the bottom (as depressed); only adverbially, below (often with prepositional prefix underneath), in lieu of, etc.",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 5,
+        "surface": "תַּ֣חַת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8121",
+        "language": "hebrew",
+        "lemma": "שֶׁמֶשׁ",
+        "transliteration": "shemesh",
+        "pronunciation": "sheh'-mesh",
+        "partOfSpeech": null,
+        "definition": "the sun; by implication, the east; figuratively, a ray, i.e. (architectural) a notched battlement",
+        "morphology": "HTd/Ncbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 6,
+        "surface": "הַ/שָּׁ֑מֶשׁ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5973",
+        "language": "hebrew",
+        "lemma": "עִם",
+        "transliteration": "ʻim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "adverb or preposition, with (i.e. in conjunction with), in varied applications; specifically, equally with; often with prepositional prefix (and then usually unrepresented in English)",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 7,
+        "surface": "עִ֚ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3206",
+        "language": "hebrew",
+        "lemma": "יֶלֶד",
+        "transliteration": "yeled",
+        "pronunciation": "yeh'-led",
+        "partOfSpeech": null,
+        "definition": "something born, i.e. a lad or offspring",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 8,
+        "surface": "הַ/יֶּ֣לֶד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8145",
+        "language": "hebrew",
+        "lemma": "שֵׁנִי",
+        "transliteration": "shênîy",
+        "pronunciation": "shay-nee'",
+        "partOfSpeech": null,
+        "definition": "properly, double, i.e. second; also adverbially, again",
+        "morphology": "HTd/Aomsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 9,
+        "surface": "הַ/שֵּׁנִ֔י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 10,
+        "surface": "אֲשֶׁ֥ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5975",
+        "language": "hebrew",
+        "lemma": "עָמַד",
+        "transliteration": "ʻâmad",
+        "pronunciation": "aw-mad'",
+        "partOfSpeech": null,
+        "definition": "to stand, in various relations (literal and figurative, intransitive and transitive)",
+        "morphology": "HVqi3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 11,
+        "surface": "יַעֲמֹ֖ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8478",
+        "language": "hebrew",
+        "lemma": "תַּחַת",
+        "transliteration": "tachath",
+        "pronunciation": "takh'-ath",
+        "partOfSpeech": null,
+        "definition": "the bottom (as depressed); only adverbially, below (often with prepositional prefix underneath), in lieu of, etc.",
+        "morphology": "HR/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 4,
+        "verse": 15,
+        "tokenIndex": 12,
+        "surface": "תַּחְתָּֽי/ו"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "observed where the sympathy of the people went.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 2,
+        "end": 12,
+        "term": "considered",
+        "displayWord": "considered",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "observed where the sympathy of the people went.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "numeral",
+          "definition": "the full number of living people he observed.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "people still alive during the change of authority.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "term": "living",
+        "displayWord": "living",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "people still alive during the change of authority.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "term": "which",
+        "displayWord": "which",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "go about their ordinary lives in the earthly realm.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "term": "walk",
+        "displayWord": "walk",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "go about their ordinary lives in the earthly realm.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "term": "under",
+        "displayWord": "under",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "in the sphere of life on earth.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the sun in the expression describing earthly life.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 52,
+        "term": "sun",
+        "displayWord": "sun",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the sun in the expression describing earthly life.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "in company or sympathy with the young successor.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 59,
+        "end": 62,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the younger person attracting the support of the people.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 63,
+        "end": 69,
+        "term": "second",
+        "displayWord": "second",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and independently positioned STEP Bible gloss components"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "State in which a countable entity is the second in a range.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "term": "child",
+        "displayWord": "child",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "the younger person attracting the support of the people.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun or clause marker",
+          "definition": "identifies the youth by what he will do.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "will rise to assume the position of ruler.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 87,
+        "end": 92,
+        "term": "stand",
+        "displayWord": "stand",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "will rise to assume the position of ruler.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 95,
+        "term": "up",
+        "displayWord": "up",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "will rise to assume the position of ruler.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 98,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "in place of the person who held the position before him.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 99,
+        "end": 102,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "in place of the person who held the position before him.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 103,
+        "end": 108,
+        "term": "stead",
+        "displayWord": "stead",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "in place of the person who held the position before him.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-110-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ecclesiastes",
+      "chapter": 6,
+      "verse": 10,
+      "verseText": "That which hath been is named already, and it is known that it [is] man: neither may he contend with him that is mightier than he."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4100",
+        "language": "hebrew",
+        "lemma": "מָה",
+        "transliteration": "mâh",
+        "pronunciation": "maw",
+        "partOfSpeech": null,
+        "definition": "properly, interrogative what? (including how? why? when?); but also exclamation, what! (including how!), or indefinitely what (including whatever, and even relatively, that which); often used with prefixes in various adverbial or conjunctive senses",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 0,
+        "surface": "מַה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HTr/Vqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 1,
+        "surface": "שֶּֽׁ/הָיָ֗ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3528",
+        "language": "hebrew",
+        "lemma": "כְּבָר",
+        "transliteration": "kᵉbâr",
+        "pronunciation": "keb-awr'",
+        "partOfSpeech": null,
+        "definition": "properly, extent of time, i.e. a great while; hence, long ago, formerly, hitherto",
+        "morphology": "HD",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 2,
+        "surface": "כְּבָר֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7121",
+        "language": "hebrew",
+        "lemma": "קָרָא",
+        "transliteration": "qârâʼ",
+        "pronunciation": "kaw-raw'",
+        "partOfSpeech": null,
+        "definition": "to call out to (i.e. properly, address by name, but used in a wide variety of applications)",
+        "morphology": "HVNrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 3,
+        "surface": "נִקְרָ֣א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8034",
+        "language": "hebrew",
+        "lemma": "שֵׁם",
+        "transliteration": "shêm",
+        "pronunciation": "shame",
+        "partOfSpeech": null,
+        "definition": "an appellation, as amark or memorial of individuality; by implication honor, authority, character",
+        "morphology": "HNcmsc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 4,
+        "surface": "שְׁמ֔/וֹ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3045",
+        "language": "hebrew",
+        "lemma": "יָדַע",
+        "transliteration": "yâdaʻ",
+        "pronunciation": "yaw-dah'",
+        "partOfSpeech": null,
+        "definition": "to know (properly, to ascertain by seeing); used in a great variety of senses, figuratively, literally, euphemistically and inferentially (including observation, care, recognition; and causatively, instruction, designation, punishment, etc.)",
+        "morphology": "HC/VNrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 5,
+        "surface": "וְ/נוֹדָ֖ע"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 6,
+        "surface": "אֲשֶׁר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1931",
+        "language": "hebrew",
+        "lemma": "הוּא",
+        "transliteration": "hûwʼ",
+        "pronunciation": "hoo",
+        "partOfSpeech": null,
+        "definition": "he (she or it); only expressed when emphatic or without a verb; also (intensively) self, or (especially with the article) the same; sometimes (as demonstrative) this or that; occasionally (instead of copula) as or are",
+        "morphology": "HPp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 7,
+        "surface": "ה֣וּא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H120",
+        "language": "hebrew",
+        "lemma": "אָדָם",
+        "transliteration": "ʼâdâm",
+        "pronunciation": "aw-dawm'",
+        "partOfSpeech": null,
+        "definition": "ruddy i.e. a human being (an individual or the species, mankind, etc.)",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 8,
+        "surface": "אָדָ֑ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3808",
+        "language": "hebrew",
+        "lemma": "לֹא",
+        "transliteration": "lôʼ",
+        "pronunciation": "lo",
+        "partOfSpeech": null,
+        "definition": "not (the simple or abs. negation); by implication, no; often used with other particles",
+        "morphology": "HC/Tn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 9,
+        "surface": "וְ/לֹא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3201",
+        "language": "hebrew",
+        "lemma": "יָכֹל",
+        "transliteration": "yâkôl",
+        "pronunciation": "yaw-kole'",
+        "partOfSpeech": null,
+        "definition": "to be able, literally (can, could) or morally (may, might)",
+        "morphology": "HVqi3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 10,
+        "surface": "יוּכַ֣ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1777",
+        "language": "hebrew",
+        "lemma": "דִּין",
+        "transliteration": "dîyn",
+        "pronunciation": "deen",
+        "partOfSpeech": null,
+        "definition": "a straight course, i.e. sail direct",
+        "morphology": "HR/Vqc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 11,
+        "surface": "לָ/דִ֔ין"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5973",
+        "language": "hebrew",
+        "lemma": "עִם",
+        "transliteration": "ʻim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "adverb or preposition, with (i.e. in conjunction with), in varied applications; specifically, equally with; often with prepositional prefix (and then usually unrepresented in English)",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 12,
+        "surface": "עִ֥ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8630",
+        "language": "hebrew",
+        "lemma": "תָּקַף",
+        "transliteration": "tâqaph",
+        "pronunciation": "taw-kaf'",
+        "partOfSpeech": null,
+        "definition": "to overpower",
+        "morphology": "HTr/Vhc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 13,
+        "surface": "ש/התקיף"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4480",
+        "language": "hebrew",
+        "lemma": "מִן",
+        "transliteration": "min",
+        "pronunciation": "min",
+        "partOfSpeech": null,
+        "definition": "properly, a part of; hence (prepositionally), from or out of in many senses",
+        "morphology": "HR/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 14,
+        "surface": "מִמֶּֽ/נּוּ"
+      },
+      {
+        "status": "authoritative",
+        "bookId": "ecclesiastes",
+        "chapter": 6,
+        "verse": 10,
+        "tokenIndex": 15,
+        "sourceTokenIndex": 13,
+        "language": "hebrew",
+        "surface": "שֶׁ/תַּקִּ֖יף",
+        "strongsNumber": "H8623",
+        "morphology": "HTd/Aamsa",
+        "source": "Westminster Leningrad Codex (traditional reading)",
+        "hebrewAlternate": true
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "that",
+        "displayWord": "That",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Whatever thing or person has already come into being.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "term": "which",
+        "displayWord": "which",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Which has already existed or come into being.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "hath",
+        "displayWord": "hath",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Which has already existed or come into being.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "term": "been",
+        "displayWord": "been",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Which has already existed or come into being.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Has been called by a name or designated.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "term": "named",
+        "displayWord": "named",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Has been called by a name or designated.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "term": "already",
+        "displayWord": "already",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Long before the present.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "And it has become known or recognized.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "term": "it",
+        "displayWord": "it",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "And it has become known or recognized.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "And it has become known or recognized.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "term": "known",
+        "displayWord": "known",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "And it has become known or recognized.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Introduces what is known about the person.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 60,
+        "end": 62,
+        "term": "it",
+        "displayWord": "it",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Refers to the person whose identity is known.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 68,
+        "end": 71,
+        "term": "man",
+        "displayWord": "man",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A human being with the limits described here.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 73,
+        "end": 80,
+        "term": "neither",
+        "displayWord": "neither",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Negates the person's ability to dispute.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 81,
+        "end": 84,
+        "term": "may",
+        "displayWord": "may",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "The person is capable of, denied here.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 85,
+        "end": 87,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "The person is capable of, denied here.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 88,
+        "end": 95,
+        "term": "contend",
+        "displayWord": "contend",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "To dispute or argue one's case.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Introduces the other party in the argument.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 101,
+        "end": 104,
+        "term": "him",
+        "displayWord": "him",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1893"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "The one more powerful than the human being, understood here as God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1893"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "The one more powerful than the human being, understood here as God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 110,
+        "end": 112,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1893"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "The one more powerful than the human being, understood here as God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "term": "mightier",
+        "displayWord": "mightier",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L1893"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "The one more powerful than the human being, understood here as God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "term": "than",
+        "displayWord": "than",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Than the person just described.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 127,
+        "end": 129,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Than the person just described.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-110-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ecclesiastes",
+      "chapter": 9,
+      "verse": 4,
+      "verseText": "For to him that is joined to all the living there is hope: for a living dog is better than a dead lion."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 0,
+        "surface": "כִּי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4310",
+        "language": "hebrew",
+        "lemma": "מִי",
+        "transliteration": "mîy",
+        "pronunciation": "me",
+        "partOfSpeech": null,
+        "definition": "who? (occasionally, by a peculiar idiom, of things); also (indefinitely) whoever; often used in oblique construction with prefix or suffix",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 1,
+        "surface": "מִי֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 2,
+        "surface": "אֲשֶׁ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H977",
+        "language": "hebrew",
+        "lemma": "בָּחַר",
+        "transliteration": "bâchar",
+        "pronunciation": "baw-khar'",
+        "partOfSpeech": null,
+        "definition": "properly, to try, i.e. (by implication) select",
+        "morphology": "HVPi3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 3,
+        "surface": "יבחר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H413",
+        "language": "hebrew",
+        "lemma": "אֵל",
+        "transliteration": "ʼêl",
+        "pronunciation": "ale",
+        "partOfSpeech": null,
+        "definition": "near, with or among; often in general, to",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 4,
+        "surface": "אֶ֥ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 5,
+        "surface": "כָּל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2416",
+        "language": "hebrew",
+        "lemma": "חַי",
+        "transliteration": "chay",
+        "pronunciation": "khah'-ee",
+        "partOfSpeech": null,
+        "definition": "alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun, especially in the feminine singular and masculine plural) life (or living thing), whether literally or figuratively",
+        "morphology": "HTd/Aampa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 6,
+        "surface": "הַ/חַיִּ֖ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3426",
+        "language": "hebrew",
+        "lemma": "יֵשׁ",
+        "transliteration": "yêsh",
+        "pronunciation": "yaysh",
+        "partOfSpeech": null,
+        "definition": "there is or are (or any other form of the verb to be, as may suit the connection)",
+        "morphology": "HTm",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 7,
+        "surface": "יֵ֣שׁ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H986",
+        "language": "hebrew",
+        "lemma": "בִּטָּחוֹן",
+        "transliteration": "biṭṭâchôwn",
+        "pronunciation": "bit-taw-khone'",
+        "partOfSpeech": null,
+        "definition": "trust",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 8,
+        "surface": "בִּטָּח֑וֹן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 9,
+        "surface": "כִּֽי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3611",
+        "language": "hebrew",
+        "lemma": "כֶּלֶב",
+        "transliteration": "keleb",
+        "pronunciation": "keh'-leb",
+        "partOfSpeech": null,
+        "definition": "a dog; hence (by euphemism) a male prostitute",
+        "morphology": "HR/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 10,
+        "surface": "לְ/כֶ֤לֶב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2416",
+        "language": "hebrew",
+        "lemma": "חַי",
+        "transliteration": "chay",
+        "pronunciation": "khah'-ee",
+        "partOfSpeech": null,
+        "definition": "alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun, especially in the feminine singular and masculine plural) life (or living thing), whether literally or figuratively",
+        "morphology": "HAamsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 11,
+        "surface": "חַי֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1931",
+        "language": "hebrew",
+        "lemma": "הוּא",
+        "transliteration": "hûwʼ",
+        "pronunciation": "hoo",
+        "partOfSpeech": null,
+        "definition": "he (she or it); only expressed when emphatic or without a verb; also (intensively) self, or (especially with the article) the same; sometimes (as demonstrative) this or that; occasionally (instead of copula) as or are",
+        "morphology": "HPp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 12,
+        "surface": "ה֣וּא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2896",
+        "language": "hebrew",
+        "lemma": "טוֹב",
+        "transliteration": "ṭôwb",
+        "pronunciation": "tobe",
+        "partOfSpeech": null,
+        "definition": "good (as an adjective) in the widest sense; used likewise as a noun, both in the masculine and the feminine, the singular and the plural (good, a good or good thing, a good man or woman; the good, goods or good things, good men or women), also as an adverb (well)",
+        "morphology": "HAamsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 13,
+        "surface": "ט֔וֹב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4480",
+        "language": "hebrew",
+        "lemma": "מִן",
+        "transliteration": "min",
+        "pronunciation": "min",
+        "partOfSpeech": null,
+        "definition": "properly, a part of; hence (prepositionally), from or out of in many senses",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 14,
+        "surface": "מִן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H738",
+        "language": "hebrew",
+        "lemma": "אֲרִי",
+        "transliteration": "ʼărîy",
+        "pronunciation": "ar-ee'",
+        "partOfSpeech": null,
+        "definition": "a lion",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 15,
+        "surface": "הָ/אַרְיֵ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4191",
+        "language": "hebrew",
+        "lemma": "מוּת",
+        "transliteration": "mûwth",
+        "pronunciation": "mooth",
+        "partOfSpeech": null,
+        "definition": "to die (literally or figuratively); causatively, to kill",
+        "morphology": "HTd/Vqrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 16,
+        "surface": "הַ/מֵּֽת"
+      },
+      {
+        "status": "authoritative",
+        "bookId": "ecclesiastes",
+        "chapter": 9,
+        "verse": 4,
+        "tokenIndex": 17,
+        "sourceTokenIndex": 3,
+        "language": "hebrew",
+        "surface": "יְחֻבַּ֔ר",
+        "strongsNumber": "H2266",
+        "morphology": "HVPi3ms",
+        "source": "Westminster Leningrad Codex (traditional reading)",
+        "hebrewAlternate": true
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "for",
+        "displayWord": "For",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Explains the advantage still available in life.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Applies the statement to whoever meets the description.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "term": "him",
+        "displayWord": "him",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Applies the statement to whoever meets the description.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Introduces what is true of such a person.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L2616"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Belongs to or is associated with those who are alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "term": "joined",
+        "displayWord": "joined",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Eccl.xml#L2616"
+        ],
+        "evidenceTitles": [
+          "Westminster Leningrad Codex (traditional reading)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Belongs to or is associated with those who are alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Links the person to the community of the living.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 29,
+        "end": 32,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Everyone within the group of living people.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 33,
+        "end": 36,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "People who are currently alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "term": "living",
+        "displayWord": "living",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "People who are currently alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "term": "there",
+        "displayWord": "there",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Declares that the hope is still available.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Declares that the hope is still available.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 53,
+        "end": 57,
+        "term": "hope",
+        "displayWord": "hope",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "State in which humans live with confidence and without fear.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
+      },
+      {
+        "start": 59,
+        "end": 62,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Introduces the proverb illustrating the advantage of life.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A dog, the less prestigious animal in the comparison.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "term": "living",
+        "displayWord": "living",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Alive, the quality that gives the dog the advantage.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 75,
+        "term": "dog",
+        "displayWord": "dog",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A dog, the less prestigious animal in the comparison.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 76,
+        "end": 78,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Better off in the comparison because it is alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 85,
+        "term": "better",
+        "displayWord": "better",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Better off in the comparison because it is alive.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 86,
+        "end": 90,
+        "term": "than",
+        "displayWord": "than",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Introduces what the living animal is better than.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 91,
+        "end": 92,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Dead, the condition that removes the lion's advantage.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "term": "dead",
+        "displayWord": "dead",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and Berean native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Dead, the condition that removes the lion's advantage.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "term": "lion",
+        "displayWord": "lion",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A lion, the symbol of greater power in the comparison.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-110-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "ecclesiastes",
+      "chapter": 12,
+      "verse": 14,
+      "verseText": "For God shall bring every work into judgment, with every secret thing, whether [it be] good, or whether [it be] evil."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 0,
+        "surface": "כִּ֤י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H853",
+        "language": "hebrew",
+        "lemma": "אֵת",
+        "transliteration": "ʼêth",
+        "pronunciation": "ayth",
+        "partOfSpeech": null,
+        "definition": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
+        "morphology": "HTo",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 1,
+        "surface": "אֶת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 2,
+        "surface": "כָּל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4639",
+        "language": "hebrew",
+        "lemma": "מַעֲשֶׂה",
+        "transliteration": "maʻăseh",
+        "pronunciation": "mah-as-eh'",
+        "partOfSpeech": null,
+        "definition": "an action (good or bad); generally, a transaction; abstractly, activity; by implication, a product (specifically, a poem) or (generally) property",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 3,
+        "surface": "מַֽעֲשֶׂ֔ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H430",
+        "language": "hebrew",
+        "lemma": "אֱלֹהִים",
+        "transliteration": "ʼĕlôhîym",
+        "pronunciation": "el-o-heem'",
+        "partOfSpeech": null,
+        "definition": "gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative",
+        "morphology": "HTd/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 4,
+        "surface": "הָ/אֱלֹהִ֛ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H935",
+        "language": "hebrew",
+        "lemma": "בּוֹא",
+        "transliteration": "bôwʼ",
+        "pronunciation": "bo",
+        "partOfSpeech": null,
+        "definition": "to go or come (in a wide variety of applications)",
+        "morphology": "HVhi3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 5,
+        "surface": "יָבִ֥א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4941",
+        "language": "hebrew",
+        "lemma": "מִשְׁפָּט",
+        "transliteration": "mishpâṭ",
+        "pronunciation": "mish-pawt'",
+        "partOfSpeech": null,
+        "definition": "properly, a verdict (favorable or unfavorable) pronounced judicially, especially a sentence or formal decree (human or (participant's) divine law, individual or collective), including the act, the place, the suit, the crime, and the penalty; abstractly, justice, including a participant's right or privilege (statutory or customary), or even a style",
+        "morphology": "HR/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 6,
+        "surface": "בְ/מִשְׁפָּ֖ט"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 7,
+        "surface": "עַ֣ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 8,
+        "surface": "כָּל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5956",
+        "language": "hebrew",
+        "lemma": "עָלַם",
+        "transliteration": "ʻâlam",
+        "pronunciation": "aw-lam'",
+        "partOfSpeech": null,
+        "definition": "to veil from sight, i.e. conceal (literally or figuratively)",
+        "morphology": "HVNrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 9,
+        "surface": "נֶעְלָ֑ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H518",
+        "language": "hebrew",
+        "lemma": "אִם",
+        "transliteration": "ʼim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "used very widely as demonstrative, lo!; interrogative, whether?; or conditional, if, although; also Oh that!, when; hence, as a negative, not",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 10,
+        "surface": "אִם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2896",
+        "language": "hebrew",
+        "lemma": "טוֹב",
+        "transliteration": "ṭôwb",
+        "pronunciation": "tobe",
+        "partOfSpeech": null,
+        "definition": "good (as an adjective) in the widest sense; used likewise as a noun, both in the masculine and the feminine, the singular and the plural (good, a good or good thing, a good man or woman; the good, goods or good things, good men or women), also as an adverb (well)",
+        "morphology": "HAamsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 11,
+        "surface": "ט֖וֹב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H518",
+        "language": "hebrew",
+        "lemma": "אִם",
+        "transliteration": "ʼim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "used very widely as demonstrative, lo!; interrogative, whether?; or conditional, if, although; also Oh that!, when; hence, as a negative, not",
+        "morphology": "HC/C",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 12,
+        "surface": "וְ/אִם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7451",
+        "language": "hebrew",
+        "lemma": "רַע",
+        "transliteration": "raʻ",
+        "pronunciation": "rah",
+        "partOfSpeech": null,
+        "definition": "bad or (as noun) evil (natural or moral)",
+        "morphology": "HAamsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "ecclesiastes",
+        "chapter": 12,
+        "verse": 14,
+        "tokenIndex": 13,
+        "surface": "רָֽע"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "for",
+        "displayWord": "For",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Gives the reason for keeping the stated commands.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "term": "god",
+        "displayWord": "God",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The highest God, creator of heaven and earth.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 8,
+        "end": 13,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb auxiliary",
+          "definition": "“shall” is part of how the KJV expresses the action or state of the highlighted verb.",
+          "source": "Scripture grammar · Hebrew"
+        }
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "term": "bring",
+        "displayWord": "bring",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology, KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Causative action by which humans, supernatural beings, animals, or forces cause other humans, supernatural beings, animals, object, and forces move towards a location in focus.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "term": "every",
+        "displayWord": "every",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Each and every action.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "term": "work",
+        "displayWord": "work",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A deed or act done by a person.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "term": "into",
+        "displayWord": "into",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Into judgment or assessment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "term": "judgment",
+        "displayWord": "judgment",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Into judgment or assessment.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "With or concerning the hidden things.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "term": "every",
+        "displayWord": "every",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Every item among the things described as hidden.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "term": "secret",
+        "displayWord": "secret",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A deed or matter that has been concealed.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 64,
+        "end": 69,
+        "term": "thing",
+        "displayWord": "thing",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A deed or matter that has been concealed.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 71,
+        "end": 78,
+        "term": "whether",
+        "displayWord": "whether",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Opens the first possibility in the judgment.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "term": "good",
+        "displayWord": "good",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Good or morally right.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 95,
+        "term": "or",
+        "displayWord": "or",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Introduces the other possible character of the action.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 103,
+        "term": "whether",
+        "displayWord": "whether",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "grammar",
+          "definition": "Introduces the other possible character of the action.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 112,
+        "end": 116,
+        "term": "evil",
+        "displayWord": "evil",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Evil or morally wrong.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-110-kjv-book-sources.json"
+  }
+]

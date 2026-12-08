@@ -1,0 +1,164 @@
+{
+  "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+  "archiveSha256": "d9aa0b7d6a989c40cc7a66d778d82d161fa818655ceaf8ddf2fb09edd250051d",
+  "licenseSha256": "df45ba3224e7d6f9dba3ec8fd2d0b3f1d2febb2620147c889667886fccd4d8e1",
+  "chapterFiles": 930,
+  "books": {
+    "1CH": {
+      "verses": 943,
+      "sha256": "7b270cce1c1f9034e08d3cb985d83c8f1e69c1c0418952b1e113b7003f4cc8a3"
+    },
+    "1KI": {
+      "verses": 817,
+      "sha256": "a92ef414c07c47567c77a47a8e401437d52b5f7fd4da61c11d0c01afe53181aa"
+    },
+    "1SA": {
+      "verses": 811,
+      "sha256": "135bf949fd5166c013d6c1aac463cce9d9d76ba09c351d04cbb4b276a56da210"
+    },
+    "2CH": {
+      "verses": 822,
+      "sha256": "50f8b1b8150c9b049b641559aceda97df557ba3eeaa1532cd97ee2da7d7ef490"
+    },
+    "2KI": {
+      "verses": 719,
+      "sha256": "a98f23aaa0045a1f3ee60a0d2ef9168a025144d60b05cd6b879794d5b87fa5f3"
+    },
+    "2SA": {
+      "verses": 695,
+      "sha256": "3c8b502cf072b5965607d5c4e5fe391088e0edd617db7a718f53949a1fd65d21"
+    },
+    "AMO": {
+      "verses": 146,
+      "sha256": "e508c1abfe5355b4056772993368787655c1ba8a9efd01c06d5b894d8c6baec7"
+    },
+    "DAN": {
+      "verses": 357,
+      "sha256": "ca29d8aa59f284c9468004bc148a922b42b35d83ca280456992889d7a06d736b"
+    },
+    "DEU": {
+      "verses": 959,
+      "sha256": "2669fba2de272bf8a67ab37b28c76fb8f46880e65f0d28ac57db1acec3b2c4b9"
+    },
+    "ECC": {
+      "verses": 222,
+      "sha256": "ede7341eb05906234c58afb9bd28ea2c5a544d124c3ca10ff788bffec6eb270f"
+    },
+    "EST": {
+      "verses": 167,
+      "sha256": "9b67f253d49261b4a3b326d62b9f28f33bd246daa42eb3570c3e0e6f2d9ef41a"
+    },
+    "EXO": {
+      "verses": 1213,
+      "sha256": "07de23e65419a165df10db450cb51899b5410d16aa2ca7e6a8ca9e2cebbac3cd"
+    },
+    "EZK": {
+      "verses": 1273,
+      "sha256": "2e261bb18eced20475881db85a0d953e22af8a53a445c01d936e6c7d71a42bc7"
+    },
+    "EZR": {
+      "verses": 280,
+      "sha256": "247a0a883eedd2b31a25d98745a53f79f5b384124290a62ae0e782760dfec601"
+    },
+    "GEN": {
+      "verses": 1533,
+      "sha256": "bec99fd69b0c5a4665e0577b8538f8fe235d1763beb5f69de779b6ccf31a7c8e"
+    },
+    "HAB": {
+      "verses": 56,
+      "sha256": "31a35ecbcb3053485b4a062e6fdbf61d8001573d62152e1bb5b3ef54ba225fbc"
+    },
+    "HAG": {
+      "verses": 38,
+      "sha256": "c33c6302bb0475812c3c2c4081b32ac95170a4d0b86f6d2f538536f9ddd6f93a"
+    },
+    "HOS": {
+      "verses": 197,
+      "sha256": "9854e0713b5d347a4312d51834cd6681af3306092fb313896fd1d0953e5fca5d"
+    },
+    "ISA": {
+      "verses": 1291,
+      "sha256": "9c018b190d86c74c08489fe1fd1167bd620d154e7d8d70d3e2a19114af985c6c"
+    },
+    "JDG": {
+      "verses": 618,
+      "sha256": "ecc1a73c61da015284c5180fa9757f9d33eb1e3abccc82813c9c97379045bd35"
+    },
+    "JER": {
+      "verses": 1364,
+      "sha256": "86bf6abc01921c1512c357d10d716d011f639686e1cd158a97d829832606ecc9"
+    },
+    "JOB": {
+      "verses": 1070,
+      "sha256": "caeb21be5b50f420c7a618d1ee95a6ca1af76057fc43c033dba514d6013ff4f7"
+    },
+    "JOL": {
+      "verses": 73,
+      "sha256": "9809c1f9c38d0445e5ea510b0d850d854be293aef568918d35ec3378cc265c17"
+    },
+    "JON": {
+      "verses": 48,
+      "sha256": "4c6a5280fc0286a822952b2f006e74e5a599d34be5c44e08e24f808ad24a0d79"
+    },
+    "JOS": {
+      "verses": 658,
+      "sha256": "d8f3c3c0e4aa21ca69bca6e9990867fffeecd6a6a971dcb6a2633db1060ffb40"
+    },
+    "LAM": {
+      "verses": 154,
+      "sha256": "acd0eb85dbc71739885322a8896e0b11b02f5b6d54a4f2e4c80226737b6e16ec"
+    },
+    "LEV": {
+      "verses": 859,
+      "sha256": "ae823e48ef12fca40df71958b43438d3a1e6d1433ef8b1556a8c035f68de6030"
+    },
+    "MAL": {
+      "verses": 55,
+      "sha256": "e127f00d55c3180e78cb0150edf2cafd76445a5559a7fb18c250e6271ccc19b8"
+    },
+    "MIC": {
+      "verses": 105,
+      "sha256": "5f8cffb70a48e2b6b25a035151b8d23893bd36951d5b74b0723ce8be641e534e"
+    },
+    "NAM": {
+      "verses": 47,
+      "sha256": "5473229f68973bd151da3a024e1b38669be4c313718ce67eff4224354893ab50"
+    },
+    "NEH": {
+      "verses": 405,
+      "sha256": "f10c19ec7582d9715d8335a60ccba0ae54fe268a649a0a3f057b72f3b87c1029"
+    },
+    "NUM": {
+      "verses": 1289,
+      "sha256": "4a24caf6faf66e580ec8ff23f1c2c1794f9013b3a4bd0a425572e5df498ec2cf"
+    },
+    "OBA": {
+      "verses": 21,
+      "sha256": "abec48285a51058326e45e0ae83a686f2866d206b6f6944a3f697ad67f80826f"
+    },
+    "PRO": {
+      "verses": 915,
+      "sha256": "323f24c087c5a97da072ffcd9cfa47b7c459f297cac6bb80f168344856b617bd"
+    },
+    "PSA": {
+      "verses": 2527,
+      "sha256": "9437ce5af6287f4c4ff121f780c8b83933c9fb690c9eeb01d6025b95000d8df0"
+    },
+    "RUT": {
+      "verses": 85,
+      "sha256": "d6ca8ca1c6273a8bd0864aa455b8ce80efac8619b7ef14fdc7112aaf9130fd45"
+    },
+    "SNG": {
+      "verses": 117,
+      "sha256": "94afb6e875e563e464d8baace2c05396b7a1f1fa5afc24c8468b2a6933ba9801"
+    },
+    "ZEC": {
+      "verses": 211,
+      "sha256": "b35921992a888072dbadcd545d1996bb1eadf718b90b5ff9dbae47d5d54a4a32"
+    },
+    "ZEP": {
+      "verses": 53,
+      "sha256": "90654f582f9c50b92bbc904502467e874d0fe26e8c32c1ef81b5ef83ec80f3eb"
+    }
+  }
+}

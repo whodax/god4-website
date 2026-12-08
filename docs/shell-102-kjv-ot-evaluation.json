@@ -1,0 +1,3644 @@
+{
+  "independentMethod": "Review targets ordinary, repeated, compound, inflected, morphological, untagged, and ambiguous locations. Compare exact English offsets, installed native forms and codes, and the positioned English witness and anchors. Cases are targeted and do not estimate the error rate of the remainder.",
+  "positives": [
+    [
+      "genesis",
+      1,
+      2,
+      "face",
+      [
+        6
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      1,
+      2,
+      "face",
+      [
+        12
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      1,
+      3,
+      "Let there be",
+      [
+        2
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      1,
+      6,
+      "waters",
+      [
+        5
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      1,
+      6,
+      "waters",
+      [
+        10
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      1,
+      6,
+      "midst",
+      [
+        4
+      ],
+      "clause-historical"
+    ],
+    [
+      "genesis",
+      1,
+      14,
+      "in",
+      [
+        4
+      ],
+      "clause-preposition"
+    ],
+    [
+      "genesis",
+      1,
+      14,
+      "and",
+      [
+        14
+      ],
+      "clause-conjunction"
+    ],
+    [
+      "genesis",
+      1,
+      25,
+      "the",
+      [
+        4
+      ],
+      "clause-article"
+    ],
+    [
+      "genesis",
+      1,
+      27,
+      "created",
+      [
+        7
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      1,
+      27,
+      "created",
+      [
+        11
+      ],
+      "clause-positioned"
+    ],
+    [
+      "genesis",
+      3,
+      23,
+      "him",
+      [
+        0
+      ],
+      "clause-object"
+    ],
+    [
+      "genesis",
+      6,
+      18,
+      "sons",
+      [
+        11
+      ],
+      "clause-untagged"
+    ],
+    [
+      "genesis",
+      6,
+      18,
+      "I",
+      [
+        0
+      ],
+      "clause-subject"
+    ],
+    [
+      "genesis",
+      8,
+      18,
+      "sons",
+      [
+        5
+      ],
+      "clause-untagged"
+    ],
+    [
+      "genesis",
+      14,
+      4,
+      "thirteenth",
+      [
+        6,
+        7
+      ],
+      "clause-compound"
+    ],
+    [
+      "genesis",
+      16,
+      15,
+      "bare",
+      [
+        0
+      ],
+      "clause-historical"
+    ],
+    [
+      "genesis",
+      31,
+      33,
+      "Leah’s",
+      [
+        5
+      ],
+      "clause-historical"
+    ],
+    [
+      "genesis",
+      40,
+      17,
+      "upon",
+      [
+        12
+      ],
+      "clause-particle"
+    ],
+    [
+      "exodus",
+      6,
+      14,
+      "fathers",
+      [
+        3
+      ],
+      "clause-untagged"
+    ],
+    [
+      "exodus",
+      15,
+      3,
+      "of",
+      [
+        1
+      ],
+      "clause-construct"
+    ],
+    [
+      "exodus",
+      26,
+      2,
+      "twenty",
+      [
+        4
+      ],
+      "clause-positioned"
+    ],
+    [
+      "exodus",
+      30,
+      24,
+      "of",
+      [
+        3
+      ],
+      "clause-construct"
+    ],
+    [
+      "leviticus",
+      5,
+      12,
+      "handful",
+      [
+        6,
+        7
+      ],
+      "clause-compound"
+    ],
+    [
+      "leviticus",
+      7,
+      11,
+      "of",
+      [
+        1
+      ],
+      "clause-construct"
+    ],
+    [
+      "leviticus",
+      19,
+      9,
+      "your",
+      [
+        3
+      ],
+      "clause-possession"
+    ],
+    [
+      "numbers",
+      16,
+      27,
+      "door",
+      [
+        11
+      ],
+      "clause-historical"
+    ],
+    [
+      "numbers",
+      26,
+      65,
+      "son",
+      [
+        14
+      ],
+      "clause-positioned"
+    ],
+    [
+      "deuteronomy",
+      9,
+      7,
+      "from",
+      [
+        10
+      ],
+      "clause-particle"
+    ],
+    [
+      "deuteronomy",
+      11,
+      30,
+      "over against",
+      [
+        12
+      ],
+      "clause-positioned"
+    ],
+    [
+      "joshua",
+      1,
+      1,
+      "Moses",
+      [
+        13
+      ],
+      "clause-untagged"
+    ],
+    [
+      "joshua",
+      23,
+      2,
+      "elders",
+      [
+        4
+      ],
+      "clause-positioned"
+    ],
+    [
+      "judges",
+      6,
+      11,
+      "son",
+      [
+        13
+      ],
+      "clause-untagged"
+    ],
+    [
+      "1-samuel",
+      1,
+      13,
+      "spake",
+      [
+        2
+      ],
+      "clause-historical"
+    ],
+    [
+      "2-kings",
+      3,
+      24,
+      "they",
+      [
+        9
+      ],
+      "clause-subject"
+    ],
+    [
+      "2-chronicles",
+      15,
+      6,
+      "city",
+      [
+        4
+      ],
+      "clause-positioned"
+    ],
+    [
+      "ezra",
+      4,
+      10,
+      "in",
+      [
+        9
+      ],
+      "clause-preposition"
+    ],
+    [
+      "ezra",
+      4,
+      13,
+      "and",
+      [
+        9
+      ],
+      "clause-conjunction"
+    ],
+    [
+      "ezra",
+      5,
+      13,
+      "king",
+      [
+        8
+      ],
+      "clause-positioned"
+    ],
+    [
+      "ezra",
+      6,
+      7,
+      "and",
+      [
+        7
+      ],
+      "clause-conjunction"
+    ],
+    [
+      "psalms",
+      24,
+      5,
+      "He",
+      [
+        0
+      ],
+      "clause-subject"
+    ],
+    [
+      "proverbs",
+      11,
+      1,
+      "just",
+      [
+        5
+      ],
+      "clause-positioned"
+    ],
+    [
+      "isaiah",
+      49,
+      22,
+      "they",
+      [
+        13
+      ],
+      "clause-subject"
+    ],
+    [
+      "jeremiah",
+      15,
+      2,
+      "tell",
+      [
+        6
+      ],
+      "clause-positioned"
+    ],
+    [
+      "ezekiel",
+      32,
+      10,
+      "and",
+      [
+        12
+      ],
+      "clause-conjunction"
+    ],
+    [
+      "daniel",
+      2,
+      47,
+      "revealer",
+      [
+        13
+      ],
+      "clause-positioned"
+    ],
+    [
+      "hosea",
+      9,
+      12,
+      "them",
+      [
+        5
+      ],
+      "clause-object"
+    ],
+    [
+      "jonah",
+      3,
+      10,
+      "evil",
+      [
+        11
+      ],
+      "clause-positioned"
+    ],
+    [
+      "zechariah",
+      5,
+      4,
+      "house",
+      [
+        9
+      ],
+      "clause-positioned"
+    ]
+  ],
+  "negatives": [
+    [
+      "genesis",
+      1,
+      3,
+      "be",
+      5
+    ],
+    [
+      "genesis",
+      1,
+      6,
+      "waters",
+      4
+    ],
+    [
+      "genesis",
+      1,
+      27,
+      "created",
+      4
+    ],
+    [
+      "genesis",
+      14,
+      4,
+      "thirteenth",
+      5
+    ],
+    [
+      "ezra",
+      4,
+      13,
+      "walls",
+      8
+    ],
+    [
+      "ezra",
+      4,
+      13,
+      "and",
+      8
+    ],
+    [
+      "ezra",
+      5,
+      13,
+      "king",
+      9
+    ],
+    [
+      "daniel",
+      2,
+      47,
+      "revealer",
+      12
+    ],
+    [
+      "genesis",
+      2,
+      5,
+      "earth",
+      17
+    ],
+    [
+      "genesis",
+      29,
+      18,
+      "thee",
+      5
+    ],
+    [
+      "1-kings",
+      11,
+      23,
+      "of",
+      12
+    ],
+    [
+      "isaiah",
+      49,
+      2,
+      "sword",
+      2
+    ]
+  ],
+  "implicitPositives": [
+    [
+      "genesis",
+      4,
+      16,
+      62
+    ],
+    [
+      "genesis",
+      9,
+      18,
+      96
+    ],
+    [
+      "genesis",
+      10,
+      10,
+      81
+    ],
+    [
+      "genesis",
+      47,
+      26,
+      19
+    ],
+    [
+      "exodus",
+      12,
+      14,
+      68
+    ],
+    [
+      "exodus",
+      31,
+      13,
+      99
+    ],
+    [
+      "ezra",
+      6,
+      18,
+      148
+    ],
+    [
+      "ezra",
+      7,
+      15,
+      94
+    ]
+  ],
+  "implicitNegatives": [
+    [
+      "genesis",
+      1,
+      6,
+      55
+    ],
+    [
+      "genesis",
+      17,
+      19,
+      141
+    ],
+    [
+      "genesis",
+      49,
+      14,
+      14
+    ],
+    [
+      "ezra",
+      4,
+      13,
+      66
+    ]
+  ],
+  "verification": [
+    {
+      "reference": "genesis:1:2",
+      "english": "face",
+      "native": [
+        [
+          "פְּנֵ֣י",
+          "H6440",
+          "HNcbpc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "asv",
+          "terms": [
+            "face"
+          ],
+          "anchors": [
+            [
+              9,
+              8,
+              4
+            ],
+            [
+              16,
+              15,
+              7
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:2",
+      "english": "face",
+      "native": [
+        [
+          "פְּנֵ֥י",
+          "H6440",
+          "HNcbpc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "asv",
+          "terms": [
+            "face"
+          ],
+          "anchors": [
+            [
+              22,
+              21,
+              10
+            ],
+            [
+              28,
+              27,
+              13
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:3",
+      "english": "Let there be",
+      "native": [
+        [
+          "יְהִ֣י",
+          "H1961",
+          "HVqj3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "let",
+            "there",
+            "be"
+          ],
+          "anchors": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              6,
+              6,
+              3
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "let",
+            "there",
+            "be"
+          ],
+          "anchors": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              6,
+              6,
+              3
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:6",
+      "english": "waters",
+      "native": [
+        [
+          "הַ/מָּ֑יִם",
+          "H4325",
+          "HTd/Ncmpa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "berean"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "waters"
+          ],
+          "anchors": [
+            [
+              7,
+              8,
+              3
+            ],
+            [
+              19,
+              20,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "waters"
+          ],
+          "anchors": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              19,
+              14,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:6",
+      "english": "waters",
+      "native": [
+        [
+          "לָ/מָֽיִם",
+          "H4325",
+          "HR/Ncmpa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "waters"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "waters"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "waters"
+          ],
+          "anchors": [
+            [
+              19,
+              19,
+              9
+            ],
+            [
+              17,
+              17,
+              7
+            ]
+          ],
+          "kind": "exact",
+          "edge": "closing",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:6",
+      "english": "midst",
+      "native": [
+        [
+          "בְּ/ת֣וֹךְ",
+          "H8432",
+          "HR/Ncmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "middle"
+          ],
+          "anchors": [
+            [
+              7,
+              8,
+              3
+            ],
+            [
+              19,
+              20,
+              9
+            ]
+          ],
+          "kind": "historical",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "midst"
+          ],
+          "anchors": [
+            [
+              7,
+              7,
+              3
+            ],
+            [
+              17,
+              17,
+              7
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:14",
+      "english": "in",
+      "native": [
+        [
+          "בִּ/רְקִ֣יעַ",
+          "H7549",
+          "HR/Ncmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "in",
+            "firmament"
+          ],
+          "anchor": [
+            9,
+            9,
+            4
+          ],
+          "kind": "preposition"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "in",
+            "firmament"
+          ],
+          "anchor": [
+            9,
+            9,
+            4
+          ],
+          "kind": "preposition"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:14",
+      "english": "and",
+      "native": [
+        [
+          "וּ/לְ/יָמִ֖ים",
+          "H3117",
+          "HC/R/Ncmpa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "and",
+            "days"
+          ],
+          "anchor": [
+            31,
+            31,
+            14
+          ],
+          "kind": "conjunction"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "and",
+            "days"
+          ],
+          "anchor": [
+            31,
+            30,
+            14
+          ],
+          "kind": "conjunction"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:25",
+      "english": "the",
+      "native": [
+        [
+          "הָ/אָ֜רֶץ",
+          "H776",
+          "HTd/Ncbsa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "the",
+            "earth"
+          ],
+          "anchor": [
+            7,
+            6,
+            4
+          ],
+          "kind": "article"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "the",
+            "earth"
+          ],
+          "anchor": [
+            7,
+            7,
+            4
+          ],
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:27",
+      "english": "created",
+      "native": [
+        [
+          "בָּרָ֣א",
+          "H1254",
+          "HVqp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "created"
+          ],
+          "anchors": [
+            [
+              12,
+              13,
+              6
+            ],
+            [
+              16,
+              17,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "created"
+          ],
+          "anchors": [
+            [
+              12,
+              12,
+              6
+            ],
+            [
+              18,
+              18,
+              10
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "created"
+          ],
+          "anchors": [
+            [
+              12,
+              12,
+              6
+            ],
+            [
+              16,
+              16,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "created"
+          ],
+          "anchors": [
+            [
+              12,
+              12,
+              6
+            ],
+            [
+              16,
+              16,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:1:27",
+      "english": "created",
+      "native": [
+        [
+          "בָּרָ֥א",
+          "H1254",
+          "HVqp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "created"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "created"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "created"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "created"
+          ],
+          "anchors": [
+            [
+              18,
+              18,
+              10
+            ],
+            [
+              16,
+              16,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "edge": "closing",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:3:23",
+      "english": "him",
+      "native": [
+        [
+          "וַֽ/יְשַׁלְּחֵ֛/הוּ",
+          "H7971",
+          "HC/Vpw3ms/Sp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "him",
+            "sent"
+          ],
+          "anchor": [
+            4,
+            2,
+            0
+          ],
+          "kind": "object"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "him",
+            "sent"
+          ],
+          "anchor": [
+            4,
+            3,
+            0
+          ],
+          "kind": "object"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:6:18",
+      "english": "sons",
+      "native": [
+        [
+          "בָנֶ֖י/ךָ",
+          "H1121",
+          "HNcmpc/Sp2ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "berean",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "sons"
+          ],
+          "anchors": [
+            [
+              21,
+              20,
+              9
+            ],
+            [
+              25,
+              24,
+              10
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "sons"
+          ],
+          "anchors": [
+            [
+              21,
+              21,
+              9
+            ],
+            [
+              25,
+              25,
+              10
+            ]
+          ],
+          "kind": "exact"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:6:18",
+      "english": "I",
+      "native": [
+        [
+          "וַ/הֲקִמֹתִ֥י",
+          "H6965",
+          "HC/Vhp1cs",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "clear",
+        "ult",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "i",
+            "establish"
+          ],
+          "anchor": [
+            5,
+            3,
+            0
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "ult",
+          "terms": [
+            "i",
+            "establish"
+          ],
+          "anchor": [
+            5,
+            3,
+            0
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "i",
+            "establish"
+          ],
+          "anchor": [
+            5,
+            3,
+            0
+          ],
+          "kind": "subject"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:8:18",
+      "english": "sons",
+      "native": [
+        [
+          "בָנָ֖י/ו",
+          "H1121",
+          "HNcmpc/Sp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "sons"
+          ],
+          "anchors": [
+            [
+              9,
+              10,
+              3
+            ],
+            [
+              13,
+              14,
+              4
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "sons"
+          ],
+          "anchors": [
+            [
+              9,
+              10,
+              3
+            ],
+            [
+              13,
+              14,
+              4
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "sons"
+          ],
+          "anchors": [
+            [
+              9,
+              9,
+              3
+            ],
+            [
+              13,
+              13,
+              4
+            ]
+          ],
+          "kind": "exact"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:14:4",
+      "english": "thirteenth",
+      "native": [
+        [
+          "וּ/שְׁלֹשׁ",
+          "H7969",
+          "HC/Acfsa",
+          "hebrew"
+        ],
+        [
+          "עֶשְׂרֵ֥ה",
+          "H6240",
+          "HAcfsa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        6,
+        7
+      ],
+      "sources": [
+        "clear",
+        "ult"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "thirteenth"
+          ],
+          "anchors": [
+            [
+              4,
+              8,
+              5
+            ],
+            [
+              9,
+              13,
+              8
+            ]
+          ],
+          "kind": "compound"
+        },
+        {
+          "source": "ult",
+          "terms": [
+            "thirteenth"
+          ],
+          "anchors": [
+            [
+              4,
+              6,
+              5
+            ],
+            [
+              9,
+              10,
+              8
+            ]
+          ],
+          "kind": "compound"
+        }
+      ]
+    },
+    {
+      "reference": "genesis:16:15",
+      "english": "bare",
+      "native": [
+        [
+          "וַ/תֵּ֧לֶד",
+          "H3205",
+          "HC/Vqw3fs",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "bore"
+          ],
+          "anchors": [],
+          "kind": "historical",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "bore"
+          ],
+          "anchors": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              3,
+              2
+            ]
+          ],
+          "kind": "historical",
+          "forced": false
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "bore"
+          ],
+          "anchors": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              3,
+              2
+            ]
+          ],
+          "kind": "historical",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "bare"
+          ],
+          "anchors": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              3,
+              2
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:31:33",
+      "english": "Leah’s",
+      "native": [
+        [
+          "לֵאָ֗ה",
+          "H3812",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "leah"
+          ],
+          "anchors": [
+            [
+              5,
+              5,
+              2
+            ],
+            [
+              13,
+              17,
+              7
+            ]
+          ],
+          "kind": "english-genitive",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "leah's"
+          ],
+          "anchors": [
+            [
+              5,
+              5,
+              2
+            ],
+            [
+              18,
+              19,
+              10
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "leah's"
+          ],
+          "anchors": [
+            [
+              5,
+              5,
+              2
+            ],
+            [
+              13,
+              15,
+              7
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "leah's"
+          ],
+          "anchors": [
+            [
+              5,
+              5,
+              2
+            ],
+            [
+              13,
+              16,
+              7
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "genesis:40:17",
+      "english": "upon",
+      "native": [
+        [
+          "מֵ/עַ֥ל",
+          "H5921",
+          "HR/R",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "on"
+          ],
+          "anchors": [
+            [
+              23,
+              21,
+              11
+            ],
+            [
+              26,
+              24,
+              13
+            ]
+          ],
+          "kind": "particle"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "upon"
+          ],
+          "anchors": [
+            [
+              23,
+              24,
+              11
+            ],
+            [
+              26,
+              27,
+              13
+            ]
+          ],
+          "kind": "particle"
+        }
+      ]
+    },
+    {
+      "reference": "exodus:6:14",
+      "english": "fathers",
+      "native": [
+        [
+          "אֲבֹתָ֑/ם",
+          "H1",
+          "HNcmpc/Sp3mp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "fathers"
+          ],
+          "anchors": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              7,
+              7,
+              2
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "fathers"
+          ],
+          "anchors": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              7,
+              7,
+              2
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "fathers"
+          ],
+          "anchors": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              7,
+              7,
+              2
+            ]
+          ],
+          "kind": "exact"
+        }
+      ]
+    },
+    {
+      "reference": "exodus:15:3",
+      "english": "of",
+      "native": [
+        [
+          "אִ֣ישׁ",
+          "H376",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "ult"
+      ],
+      "evidence": [
+        {
+          "source": "ult",
+          "terms": [
+            "man",
+            "of",
+            "war"
+          ],
+          "anchors": [
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              6,
+              5,
+              2
+            ]
+          ],
+          "kind": "construct"
+        }
+      ]
+    },
+    {
+      "reference": "exodus:26:2",
+      "english": "twenty",
+      "native": [
+        [
+          "וְ/עֶשְׂרִים֙",
+          "H6242",
+          "HC/Acbpa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "asv",
+          "terms": [
+            "twenty"
+          ],
+          "anchors": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              13,
+              13,
+              6
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "exodus:30:24",
+      "english": "of",
+      "native": [
+        [
+          "בְּ/שֶׁ֣קֶל",
+          "H8255",
+          "HR/Ncmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "ult"
+      ],
+      "evidence": [
+        {
+          "source": "ult",
+          "terms": [
+            "shekel",
+            "of",
+            "sanctuary"
+          ],
+          "anchors": [
+            [
+              8,
+              6,
+              3
+            ],
+            [
+              11,
+              9,
+              4
+            ]
+          ],
+          "kind": "construct"
+        }
+      ]
+    },
+    {
+      "reference": "leviticus:5:12",
+      "english": "handful",
+      "native": [
+        [
+          "מְל֨וֹא",
+          "H4393",
+          "HNcmsc",
+          "hebrew"
+        ],
+        [
+          "קֻמְצ֜/וֹ",
+          "H7062",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        6,
+        7
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "handful"
+          ],
+          "anchors": [
+            [
+              10,
+              7,
+              2
+            ],
+            [
+              22,
+              20,
+              10
+            ]
+          ],
+          "kind": "compound"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "handful"
+          ],
+          "anchors": [
+            [
+              12,
+              12,
+              3
+            ],
+            [
+              22,
+              22,
+              10
+            ]
+          ],
+          "kind": "compound"
+        }
+      ]
+    },
+    {
+      "reference": "leviticus:7:11",
+      "english": "of",
+      "native": [
+        [
+          "תּוֹרַ֖ת",
+          "H8451",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "ult"
+      ],
+      "evidence": [
+        {
+          "source": "ult",
+          "terms": [
+            "law",
+            "of",
+            "sacrifice"
+          ],
+          "anchors": [
+            [
+              4,
+              4,
+              1
+            ],
+            [
+              7,
+              7,
+              2
+            ]
+          ],
+          "kind": "construct"
+        }
+      ]
+    },
+    {
+      "reference": "leviticus:19:9",
+      "english": "your",
+      "native": [
+        [
+          "אַרְצְ/כֶ֔ם",
+          "H776",
+          "HNcbsc/Sp2mp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "your",
+            "land"
+          ],
+          "anchor": [
+            8,
+            7,
+            3
+          ],
+          "kind": "possession"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "your",
+            "land"
+          ],
+          "anchor": [
+            8,
+            8,
+            3
+          ],
+          "kind": "possession"
+        }
+      ]
+    },
+    {
+      "reference": "numbers:16:27",
+      "english": "door",
+      "native": [
+        [
+          "פֶּ֚תַח",
+          "H6607",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "entrance"
+          ],
+          "anchors": [
+            [
+              19,
+              22,
+              9
+            ],
+            [
+              28,
+              28,
+              12
+            ]
+          ],
+          "kind": "historical",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "door"
+          ],
+          "anchors": [
+            [
+              22,
+              23,
+              10
+            ],
+            [
+              28,
+              29,
+              12
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "numbers:26:65",
+      "english": "son",
+      "native": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "son"
+          ],
+          "anchors": [
+            [
+              24,
+              22,
+              13
+            ],
+            [
+              28,
+              25,
+              15
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "son"
+          ],
+          "anchors": [
+            [
+              24,
+              19,
+              13
+            ],
+            [
+              28,
+              22,
+              15
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "son"
+          ],
+          "anchors": [
+            [
+              24,
+              23,
+              13
+            ],
+            [
+              28,
+              27,
+              15
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "deuteronomy:9:7",
+      "english": "from",
+      "native": [
+        [
+          "לְ/מִן",
+          "H4480",
+          "HR/R",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "from"
+          ],
+          "anchors": [
+            [
+              15,
+              17,
+              9
+            ],
+            [
+              18,
+              20,
+              11
+            ]
+          ],
+          "kind": "particle"
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "from"
+          ],
+          "anchors": [
+            [
+              15,
+              14,
+              9
+            ],
+            [
+              18,
+              17,
+              11
+            ]
+          ],
+          "kind": "particle"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "from"
+          ],
+          "anchors": [
+            [
+              15,
+              14,
+              9
+            ],
+            [
+              18,
+              17,
+              11
+            ]
+          ],
+          "kind": "particle"
+        }
+      ]
+    },
+    {
+      "reference": "deuteronomy:11:30",
+      "english": "over against",
+      "native": [
+        [
+          "מ֚וּל",
+          "H4136",
+          "HR",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "asv",
+          "terms": [
+            "over",
+            "against"
+          ],
+          "anchors": [
+            [
+              21,
+              21,
+              9
+            ],
+            [
+              29,
+              29,
+              13
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "joshua:1:1",
+      "english": "Moses",
+      "native": [
+        [
+          "מֹשֶׁ֖ה",
+          "H4872",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "moses"
+          ],
+          "anchors": [
+            [
+              24,
+              15,
+              11
+            ],
+            [
+              27,
+              18,
+              14
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "moses"
+          ],
+          "anchors": [
+            [
+              24,
+              22,
+              11
+            ],
+            [
+              26,
+              24,
+              12
+            ]
+          ],
+          "kind": "exact"
+        }
+      ]
+    },
+    {
+      "reference": "joshua:23:2",
+      "english": "elders",
+      "native": [
+        [
+          "לִ/זְקֵנָי/ו֙",
+          "H2205",
+          "HR/Aampc/Sp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "asv",
+          "terms": [
+            "elders"
+          ],
+          "anchors": [
+            [
+              5,
+              5,
+              3
+            ],
+            [
+              17,
+              16,
+              6
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "judges:6:11",
+      "english": "son",
+      "native": [
+        [
+          "בְּנ֗/וֹ",
+          "H1121",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "berean",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "son"
+          ],
+          "anchors": [
+            [
+              16,
+              14,
+              7
+            ],
+            [
+              26,
+              25,
+              12
+            ]
+          ],
+          "kind": "exact"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "son"
+          ],
+          "anchors": [
+            [
+              16,
+              14,
+              7
+            ],
+            [
+              26,
+              24,
+              12
+            ]
+          ],
+          "kind": "exact"
+        }
+      ]
+    },
+    {
+      "reference": "1-samuel:1:13",
+      "english": "spake",
+      "native": [
+        [
+          "מְדַבֶּ֣רֶת",
+          "H1696",
+          "HVprfsa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "speaking"
+          ],
+          "anchors": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              6,
+              6,
+              4
+            ]
+          ],
+          "kind": "inflection",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "spake"
+          ],
+          "anchors": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              6,
+              6,
+              4
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "2-kings:3:24",
+      "english": "they",
+      "native": [
+        [
+          "וַ/יָּנֻ֖סוּ",
+          "H5127",
+          "HC/Vqw3mp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "berean",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "they",
+            "fled"
+          ],
+          "anchor": [
+            20,
+            19,
+            9
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "they",
+            "fled"
+          ],
+          "anchor": [
+            20,
+            20,
+            9
+          ],
+          "kind": "subject"
+        }
+      ]
+    },
+    {
+      "reference": "2-chronicles:15:6",
+      "english": "city",
+      "native": [
+        [
+          "בְּ/עִ֑יר",
+          "H5892",
+          "HR/Ncfsa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "city"
+          ],
+          "anchors": [
+            [
+              7,
+              8,
+              3
+            ],
+            [
+              11,
+              12,
+              6
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "city"
+          ],
+          "anchors": [
+            [
+              7,
+              6,
+              3
+            ],
+            [
+              11,
+              10,
+              6
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "city"
+          ],
+          "anchors": [
+            [
+              7,
+              6,
+              3
+            ],
+            [
+              11,
+              10,
+              6
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "city"
+          ],
+          "anchors": [
+            [
+              7,
+              10,
+              3
+            ],
+            [
+              11,
+              14,
+              6
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "ezra:4:10",
+      "english": "in",
+      "native": [
+        [
+          "בְּ/קִרְיָ֖ה",
+          "H7149",
+          "AR/Ncfpa",
+          "aramaic"
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "in",
+            "cities"
+          ],
+          "anchor": [
+            18,
+            17,
+            9
+          ],
+          "kind": "preposition"
+        }
+      ]
+    },
+    {
+      "reference": "ezra:4:13",
+      "english": "and",
+      "native": [
+        [
+          "וְ/שׁוּרַיָּ֖/ה",
+          "H7792",
+          "AC/Ncmpd/Td",
+          "aramaic"
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "and",
+            "walls"
+          ],
+          "anchor": [
+            15,
+            18,
+            9
+          ],
+          "kind": "conjunction"
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "and",
+            "walls"
+          ],
+          "anchor": [
+            15,
+            16,
+            9
+          ],
+          "kind": "conjunction"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "and",
+            "walls"
+          ],
+          "anchor": [
+            15,
+            15,
+            9
+          ],
+          "kind": "conjunction"
+        }
+      ]
+    },
+    {
+      "reference": "ezra:5:13",
+      "english": "king",
+      "native": [
+        [
+          "מַלְכָּ/א֙",
+          "H4430",
+          "ANcmsd/Td",
+          "aramaic"
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "ult",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "ult",
+          "terms": [
+            "king"
+          ],
+          "anchors": [
+            [
+              10,
+              9,
+              6
+            ],
+            [
+              17,
+              15,
+              10
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "king"
+          ],
+          "anchors": [
+            [
+              10,
+              9,
+              6
+            ],
+            [
+              15,
+              13,
+              9
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        }
+      ]
+    },
+    {
+      "reference": "ezra:6:7",
+      "english": "and",
+      "native": [
+        [
+          "וּ/לְ/שָׂבֵ֣י",
+          "H7868",
+          "AC/R/Ncmpc",
+          "aramaic"
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "and",
+            "elders"
+          ],
+          "anchor": [
+            17,
+            11,
+            7
+          ],
+          "kind": "conjunction"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "and",
+            "elders"
+          ],
+          "anchor": [
+            17,
+            17,
+            7
+          ],
+          "kind": "conjunction"
+        }
+      ]
+    },
+    {
+      "reference": "psalms:24:5",
+      "english": "He",
+      "native": [
+        [
+          "יִשָּׂ֣א",
+          "H5375",
+          "HVqi3ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "berean",
+        "clear",
+        "asv",
+        "step"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "he",
+            "receive"
+          ],
+          "anchor": [
+            2,
+            2,
+            0
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "he",
+            "receive"
+          ],
+          "anchor": [
+            2,
+            2,
+            0
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "he",
+            "receive"
+          ],
+          "anchor": [
+            2,
+            2,
+            0
+          ],
+          "kind": "subject"
+        }
+      ]
+    },
+    {
+      "reference": "proverbs:11:1",
+      "english": "just",
+      "native": [
+        [
+          "שְׁלֵמָ֣ה",
+          "H8003",
+          "HAafsa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "asv",
+          "terms": [
+            "just"
+          ],
+          "anchors": [
+            [
+              4,
+              5,
+              2
+            ],
+            [
+              11,
+              11,
+              4
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "isaiah:49:22",
+      "english": "they",
+      "native": [
+        [
+          "וְ/הֵבִ֤יאוּ",
+          "H935",
+          "HC/Vhq3cp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "they",
+            "bring"
+          ],
+          "anchor": [
+            26,
+            25,
+            13
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "they",
+            "bring"
+          ],
+          "anchor": [
+            26,
+            26,
+            13
+          ],
+          "kind": "subject"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "they",
+            "bring"
+          ],
+          "anchor": [
+            26,
+            26,
+            13
+          ],
+          "kind": "subject"
+        }
+      ]
+    },
+    {
+      "reference": "jeremiah:15:2",
+      "english": "tell",
+      "native": [
+        [
+          "וְ/אָמַרְתָּ֨",
+          "H559",
+          "HC/Vqq2ms",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "berean",
+          "terms": [
+            "tell"
+          ],
+          "anchors": [
+            [
+              14,
+              7,
+              5
+            ],
+            [
+              24,
+              18,
+              10
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "tell"
+          ],
+          "anchors": [
+            [
+              14,
+              7,
+              5
+            ],
+            [
+              24,
+              18,
+              10
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "tell"
+          ],
+          "anchors": [
+            [
+              14,
+              14,
+              5
+            ],
+            [
+              29,
+              28,
+              12
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "ezekiel:32:10",
+      "english": "and",
+      "native": [
+        [
+          "וְ/חָרְד֤וּ",
+          "H2729",
+          "HC/Vqq3cp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "and",
+            "tremble"
+          ],
+          "anchor": [
+            29,
+            29,
+            12
+          ],
+          "kind": "conjunction"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "and",
+            "tremble"
+          ],
+          "anchor": [
+            29,
+            29,
+            12
+          ],
+          "kind": "conjunction"
+        }
+      ]
+    },
+    {
+      "reference": "daniel:2:47",
+      "english": "revealer",
+      "native": [
+        [
+          "וְ/גָלֵ֣ה",
+          "H1541",
+          "AC/Vqrmsc",
+          "aramaic"
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "clear",
+        "ult",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "clear",
+          "terms": [
+            "revealer"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "ult",
+          "terms": [
+            "revealer"
+          ],
+          "anchors": [
+            [
+              24,
+              22,
+              12
+            ],
+            [
+              34,
+              35,
+              19
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "revealer"
+          ],
+          "anchors": [
+            [
+              24,
+              21,
+              12
+            ],
+            [
+              29,
+              26,
+              14
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "hosea:9:12",
+      "english": "them",
+      "native": [
+        [
+          "וְ/שִׁכַּלְתִּ֖י/ם",
+          "H7921",
+          "HC/Vpq1cs/Sp3mp",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "them",
+            "bereave"
+          ],
+          "anchor": [
+            9,
+            12,
+            5
+          ],
+          "kind": "object"
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "them",
+            "bereave"
+          ],
+          "anchor": [
+            9,
+            9,
+            5
+          ],
+          "kind": "object"
+        }
+      ]
+    },
+    {
+      "reference": "jonah:3:10",
+      "english": "evil",
+      "native": [
+        [
+          "הָ/רָעָ֛ה",
+          "H7451",
+          "HTd/Ncfsa",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "evil"
+          ],
+          "anchors": [
+            [
+              11,
+              13,
+              6
+            ],
+            [
+              21,
+              25,
+              13
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "evil"
+          ],
+          "anchors": [
+            [
+              11,
+              11,
+              6
+            ],
+            [
+              21,
+              20,
+              13
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    },
+    {
+      "reference": "zechariah:5:4",
+      "english": "house",
+      "native": [
+        [
+          "בֵּ֛ית",
+          "H1004",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "ult",
+        "asv"
+      ],
+      "evidence": [
+        {
+          "source": "step",
+          "terms": [
+            "house"
+          ],
+          "anchors": [
+            [
+              19,
+              18,
+              7
+            ],
+            [
+              31,
+              26,
+              11
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "berean",
+          "terms": [
+            "house"
+          ],
+          "anchors": [
+            [
+              19,
+              18,
+              7
+            ],
+            [
+              31,
+              29,
+              11
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        },
+        {
+          "source": "clear",
+          "terms": [
+            "house"
+          ],
+          "anchors": [],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "ult",
+          "terms": [
+            "house"
+          ],
+          "anchors": [
+            [
+              19,
+              20,
+              7
+            ],
+            [
+              31,
+              31,
+              11
+            ]
+          ],
+          "kind": "exact",
+          "forced": false
+        },
+        {
+          "source": "asv",
+          "terms": [
+            "house"
+          ],
+          "anchors": [
+            [
+              19,
+              20,
+              7
+            ],
+            [
+              31,
+              32,
+              11
+            ]
+          ],
+          "kind": "exact",
+          "forced": true
+        }
+      ]
+    }
+  ]
+}

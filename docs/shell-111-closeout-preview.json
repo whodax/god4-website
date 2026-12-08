@@ -1,0 +1,579 @@
+{
+  "preview": "https://2f0c31d0.god4-us.pages.dev",
+  "runtime": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4",
+  "verifiedAt": "2026-12-05T03:09:01.951Z",
+  "startup": [
+    {
+      "scripts": [
+        {
+          "path": "/js/theme.js",
+          "decoded": 1451,
+          "encoded": 588,
+          "transfer": 888
+        },
+        {
+          "path": "/js/bible/library.js",
+          "decoded": 13735,
+          "encoded": 5310,
+          "transfer": 5610
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "decoded": 12805,
+          "encoded": 2959,
+          "transfer": 3259
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "decoded": 13665,
+          "encoded": 1730,
+          "transfer": 2030
+        },
+        {
+          "path": "/js/bible/data.js",
+          "decoded": 11081,
+          "encoded": 2675,
+          "transfer": 2975
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "decoded": 990,
+          "encoded": 335,
+          "transfer": 635
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "decoded": 6122,
+          "encoded": 1872,
+          "transfer": 2172
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "decoded": 8028,
+          "encoded": 1759,
+          "transfer": 2059
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "decoded": 28773,
+          "encoded": 6967,
+          "transfer": 7267
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "decoded": 4389,
+          "encoded": 1430,
+          "transfer": 1730
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "decoded": 7621,
+          "encoded": 2291,
+          "transfer": 2591
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "decoded": 10972,
+          "encoded": 3206,
+          "transfer": 3506
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "decoded": 89158,
+          "encoded": 21324,
+          "transfer": 21624
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "decoded": 3622,
+          "encoded": 1353,
+          "transfer": 1653
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "decoded": 17194,
+          "encoded": 5046,
+          "transfer": 5346
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "decoded": 5119,
+          "encoded": 1782,
+          "transfer": 2082
+        },
+        {
+          "path": "/js/app.js",
+          "decoded": 33104,
+          "encoded": 8884,
+          "transfer": 9184
+        },
+        {
+          "path": "/js/auth/config.js",
+          "decoded": 2134,
+          "encoded": 740,
+          "transfer": 1040
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "decoded": 3338,
+          "encoded": 1243,
+          "transfer": 1543
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "decoded": 11879,
+          "encoded": 2809,
+          "transfer": 3109
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "decoded": 3008,
+          "encoded": 920,
+          "transfer": 1220
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "decoded": 2486,
+          "encoded": 832,
+          "transfer": 1132
+        }
+      ],
+      "decoded": 290674,
+      "encoded": 76055,
+      "transfer": 82655,
+      "alignmentRequests": 0
+    },
+    {
+      "scripts": [
+        {
+          "path": "/js/theme.js",
+          "decoded": 1451,
+          "encoded": 588,
+          "transfer": 888
+        },
+        {
+          "path": "/js/bible/library.js",
+          "decoded": 13735,
+          "encoded": 5310,
+          "transfer": 5610
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "decoded": 13665,
+          "encoded": 1730,
+          "transfer": 2030
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "decoded": 12805,
+          "encoded": 2959,
+          "transfer": 3259
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "decoded": 8028,
+          "encoded": 1759,
+          "transfer": 2059
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "decoded": 990,
+          "encoded": 335,
+          "transfer": 635
+        },
+        {
+          "path": "/js/bible/data.js",
+          "decoded": 11081,
+          "encoded": 2675,
+          "transfer": 2975
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "decoded": 6122,
+          "encoded": 1872,
+          "transfer": 2172
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "decoded": 4389,
+          "encoded": 1430,
+          "transfer": 1730
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "decoded": 28773,
+          "encoded": 6920,
+          "transfer": 7220
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "decoded": 7621,
+          "encoded": 2291,
+          "transfer": 2591
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "decoded": 10972,
+          "encoded": 3215,
+          "transfer": 3515
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "decoded": 89158,
+          "encoded": 21324,
+          "transfer": 21624
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "decoded": 5119,
+          "encoded": 1782,
+          "transfer": 2082
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "decoded": 3622,
+          "encoded": 1353,
+          "transfer": 1653
+        },
+        {
+          "path": "/js/app.js",
+          "decoded": 33104,
+          "encoded": 8884,
+          "transfer": 9184
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "decoded": 17194,
+          "encoded": 5046,
+          "transfer": 5346
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "decoded": 3338,
+          "encoded": 1243,
+          "transfer": 1543
+        },
+        {
+          "path": "/js/auth/config.js",
+          "decoded": 2134,
+          "encoded": 740,
+          "transfer": 1040
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "decoded": 11879,
+          "encoded": 2808,
+          "transfer": 3108
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "decoded": 3008,
+          "encoded": 920,
+          "transfer": 1220
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "decoded": 2486,
+          "encoded": 832,
+          "transfer": 1132
+        }
+      ],
+      "decoded": 290674,
+      "encoded": 76016,
+      "transfer": 82616,
+      "alignmentRequests": 0
+    },
+    {
+      "scripts": [
+        {
+          "path": "/js/theme.js",
+          "decoded": 1451,
+          "encoded": 588,
+          "transfer": 888
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "decoded": 13665,
+          "encoded": 1730,
+          "transfer": 2030
+        },
+        {
+          "path": "/js/bible/library.js",
+          "decoded": 13735,
+          "encoded": 5310,
+          "transfer": 5610
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "decoded": 12805,
+          "encoded": 2959,
+          "transfer": 3259
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "decoded": 8028,
+          "encoded": 1759,
+          "transfer": 2059
+        },
+        {
+          "path": "/js/bible/data.js",
+          "decoded": 11081,
+          "encoded": 2675,
+          "transfer": 2975
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "decoded": 990,
+          "encoded": 335,
+          "transfer": 635
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "decoded": 6122,
+          "encoded": 1872,
+          "transfer": 2172
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "decoded": 4389,
+          "encoded": 1430,
+          "transfer": 1730
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "decoded": 28773,
+          "encoded": 6930,
+          "transfer": 7230
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "decoded": 7621,
+          "encoded": 2291,
+          "transfer": 2591
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "decoded": 89158,
+          "encoded": 21324,
+          "transfer": 21624
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "decoded": 10972,
+          "encoded": 3215,
+          "transfer": 3515
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "decoded": 5119,
+          "encoded": 1782,
+          "transfer": 2082
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "decoded": 17194,
+          "encoded": 5046,
+          "transfer": 5346
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "decoded": 3622,
+          "encoded": 1353,
+          "transfer": 1653
+        },
+        {
+          "path": "/js/app.js",
+          "decoded": 33104,
+          "encoded": 8888,
+          "transfer": 9188
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "decoded": 3338,
+          "encoded": 1243,
+          "transfer": 1543
+        },
+        {
+          "path": "/js/auth/config.js",
+          "decoded": 2134,
+          "encoded": 740,
+          "transfer": 1040
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "decoded": 11879,
+          "encoded": 2808,
+          "transfer": 3108
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "decoded": 3008,
+          "encoded": 920,
+          "transfer": 1220
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "decoded": 2486,
+          "encoded": 832,
+          "transfer": 1132
+        }
+      ],
+      "decoded": 290674,
+      "encoded": 76030,
+      "transfer": 82630,
+      "alignmentRequests": 0
+    }
+  ],
+  "interaction": [
+    {
+      "reference": "Daniel 2:4",
+      "word": "king",
+      "milliseconds": 425.90020000000004,
+      "gold": [
+        "מַלְכָּ/א֙"
+      ],
+      "definition": "O king, the form of address beginning the Aramaic dialogue.",
+      "reverseHighlightAndFocus": true
+    },
+    {
+      "reference": "Daniel 5:8",
+      "word": "interpretation",
+      "milliseconds": 396.7317000000003,
+      "gold": [
+        "וּ/פִשְׁרֵ֖/הּ"
+      ],
+      "definition": "Its meaning, with the traditional reading explicitly marking “its”.",
+      "reverseHighlightAndFocus": true
+    },
+    {
+      "reference": "Daniel 11:10",
+      "word": "sons",
+      "milliseconds": 208.8148000000001,
+      "gold": [
+        "וּ/בָנָ֣י/ו"
+      ],
+      "definition": "But the ruler's sons, plural in the traditional Hebrew reading.",
+      "reverseHighlightAndFocus": true
+    }
+  ],
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 32143,
+      "sha256": "3ec51a847662687a36d52682b0cd1d6d83a21cad24f7cb65519c837fd21a2fd9",
+      "verified": true
+    },
+    {
+      "path": "/sw.js",
+      "status": 200,
+      "bytes": 13610,
+      "sha256": "4721c123c9631bccba927dc42101ef854c4fe5898a8e3fa6556a842e60331f0d",
+      "verified": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 93,
+      "sha256": "57ec6036822268535b30df0d09a0b9cdc1d4a489f7e07ce6e644dac4d9917e39",
+      "verified": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 335,
+      "sha256": "3838d3b54d79053ecd94f1d63fb58d09625f1d2f0a22b8adde3cb9afdcfa6a19",
+      "verified": true
+    },
+    {
+      "path": "/data/word-study/SOURCES.md",
+      "status": 200,
+      "bytes": 1425,
+      "sha256": "7a4ee09cf16ec65cbaaad87d44c92dbd54073efefeee1af7977074d5041bc46a",
+      "verified": true
+    },
+    {
+      "path": "/tests/shell-111-hardening.unit.js",
+      "status": 404,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "verified": true
+    },
+    {
+      "path": "/workers/tts-rate-limit/worker.js",
+      "status": 404,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "verified": true
+    },
+    {
+      "path": "/docs/shell-111-engineering.md",
+      "status": 404,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "verified": true
+    },
+    {
+      "path": "/functions/api/tts.js",
+      "status": 404,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "verified": true
+    },
+    {
+      "path": "/package.json",
+      "status": 404,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "verified": true
+    },
+    {
+      "path": "/wrangler.toml",
+      "status": 404,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "verified": true
+    },
+    {
+      "path": "/api/tts",
+      "status": 405,
+      "bytes": 21,
+      "sha256": "4097fbde7bc543b7f711f010d9b5fa55a51a244fee4f943632683ddba1961a64",
+      "verified": true
+    }
+  ],
+  "limitations": "Single-machine Chromium lab measurements; not physical Android or field Core Web Vitals.",
+  "manifestSha256": "169ca9176508572f980b409133d08b0dd71ab1815ae5930ec45dffa7ba424ee1",
+  "assetCount": 15889,
+  "freeHeadroom": 4111,
+  "noindex": "noindex",
+  "invalidApiPost": {
+    "status": 400,
+    "body": {
+      "error": "Text is required."
+    },
+    "synthesisRequested": false
+  },
+  "skipNavigation": true,
+  "offline": {
+    "reference": "Daniel 11:10",
+    "word": "sons",
+    "milliseconds": 189.09890000000087,
+    "gold": [
+      "וּ/בָנָ֣י/ו"
+    ],
+    "definition": "But the ruler's sons, plural in the traditional Hebrew reading.",
+    "reverseHighlightAndFocus": true
+  },
+  "attribution": {
+    "url": "/data/word-study/SOURCES.md",
+    "visible": true
+  },
+  "pageErrors": [],
+  "coldInstallation": {
+    "workerRequestCount": 82,
+    "includesPrecachedAlignment": true
+  },
+  "fontFailureReadable": true,
+  "passed": true
+}

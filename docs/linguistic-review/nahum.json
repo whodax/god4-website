@@ -1,0 +1,1981 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "nahum",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The burden of Nineveh. The book of the vision of Nahum the Elkoshite."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4853",
+        "language": "hebrew",
+        "lemma": "מַשָּׂא",
+        "transliteration": "massâʼ",
+        "pronunciation": "mas-saw'",
+        "partOfSpeech": null,
+        "definition": "a burden; specifically, tribute, or (abstractly) porterage; figuratively, an utterance, chiefly adoom, especially singing; mental, desire",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "מַשָּׂ֖א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5210",
+        "language": "hebrew",
+        "lemma": "נִינְוֵה",
+        "transliteration": "Nîynᵉvêh",
+        "pronunciation": "nee-nev-ay'",
+        "partOfSpeech": null,
+        "definition": "Nineveh, the capital of Assyria",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "נִֽינְוֵ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5612",
+        "language": "hebrew",
+        "lemma": "סֵפֶר",
+        "transliteration": "çêpher",
+        "pronunciation": "say'-fer",
+        "partOfSpeech": null,
+        "definition": "properly, writing (the art or a document); by implication, a book",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "סֵ֧פֶר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2377",
+        "language": "hebrew",
+        "lemma": "חָזוֹן",
+        "transliteration": "châzôwn",
+        "pronunciation": "khaw-zone'",
+        "partOfSpeech": null,
+        "definition": "a sight (mentally), i.e. a dream, revelation, or oracle",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "חֲז֛וֹן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5151",
+        "language": "hebrew",
+        "lemma": "נַחוּם",
+        "transliteration": "Nachûwm",
+        "pronunciation": "nakh-oom'",
+        "partOfSpeech": null,
+        "definition": "Nachum, an Israelite prophet",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "נַח֖וּם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H512",
+        "language": "hebrew",
+        "lemma": "אֶלְקֹשִׁי",
+        "transliteration": "ʼElqôshîy",
+        "pronunciation": "el-ko-shee'",
+        "partOfSpeech": null,
+        "definition": "an Elkoshite or native of Elkosh",
+        "morphology": "HTd/Ngmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "הָ/אֶלְקֹשִֽׁי"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "construct phrase",
+          "definition": "The prophetic pronouncement directed against Nineveh.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "term": "burden",
+        "displayWord": "burden",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "construct phrase",
+          "definition": "The prophetic pronouncement directed against Nineveh.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and unfoldingWord native morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "construct phrase",
+          "definition": "The prophetic pronouncement directed against Nineveh.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "term": "nineveh",
+        "displayWord": "Nineveh",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Nineveh, the Assyrian city against which this prophecy is directed.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 23,
+        "end": 26,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The written record that preserves Nahum’s vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "term": "book",
+        "displayWord": "book",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The written record that preserves Nahum’s vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic revelation recorded in the book.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 35,
+        "end": 38,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic revelation recorded in the book.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "term": "vision",
+        "displayWord": "vision",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic revelation recorded in the book.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "name phrase",
+          "definition": "Identifies Nahum as the recipient of the vision.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "term": "nahum",
+        "displayWord": "Nahum",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/growth/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / edition-specific English tags and corroborated Hebrew positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "name phrase",
+          "definition": "Identifies Nahum as the recipient of the vision.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 55,
+        "end": 58,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "name phrase",
+          "definition": "Identifies Nahum with Elkosh. The location of Elkosh is uncertain.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 59,
+        "end": 68,
+        "term": "elkoshite",
+        "displayWord": "Elkoshite",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "name phrase",
+          "definition": "Identifies Nahum with Elkosh. The location of Elkosh is uncertain.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-106-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "nahum",
+      "chapter": 2,
+      "verse": 9,
+      "verseText": "Take ye the spoil of silver, take the spoil of gold: for [there is] none end of the store [and] glory out of all the pleasant furniture."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H962",
+        "language": "hebrew",
+        "lemma": "בָּזַז",
+        "transliteration": "bâzaz",
+        "pronunciation": "baw-zaz'",
+        "partOfSpeech": null,
+        "definition": "to plunder",
+        "morphology": "HVqv2mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 0,
+        "surface": "בֹּ֥זּוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3701",
+        "language": "hebrew",
+        "lemma": "כֶּסֶף",
+        "transliteration": "keçeph",
+        "pronunciation": "keh'-sef",
+        "partOfSpeech": null,
+        "definition": "silver (from its pale color); by implication, money",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 1,
+        "surface": "כֶ֖סֶף"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H962",
+        "language": "hebrew",
+        "lemma": "בָּזַז",
+        "transliteration": "bâzaz",
+        "pronunciation": "baw-zaz'",
+        "partOfSpeech": null,
+        "definition": "to plunder",
+        "morphology": "HVqv2mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 2,
+        "surface": "בֹּ֣זּוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2091",
+        "language": "hebrew",
+        "lemma": "זָהָב",
+        "transliteration": "zâhâb",
+        "pronunciation": "zaw-hawb'",
+        "partOfSpeech": null,
+        "definition": "gold, figuratively, something gold-colored (i.e. yellow), as oil, a clear sky",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 3,
+        "surface": "זָהָ֑ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H369",
+        "language": "hebrew",
+        "lemma": "אַיִן",
+        "transliteration": "ʼayin",
+        "pronunciation": "ah'-yin",
+        "partOfSpeech": null,
+        "definition": "a non-entity; generally used as a negative particle",
+        "morphology": "HC/Tn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 4,
+        "surface": "וְ/אֵ֥ין"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7097",
+        "language": "hebrew",
+        "lemma": "קָצֶה",
+        "transliteration": "qâtseh",
+        "pronunciation": "kaw-tseh'",
+        "partOfSpeech": null,
+        "definition": "an extremity",
+        "morphology": "HNcbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 5,
+        "surface": "קֵ֨צֶה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8498",
+        "language": "hebrew",
+        "lemma": "תְּכוּנָה",
+        "transliteration": "tᵉkûwnâh",
+        "pronunciation": "tek-oo-naw'",
+        "partOfSpeech": null,
+        "definition": "adjustment, i.e. structure; by implication, equipage",
+        "morphology": "HRd/Ncfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 6,
+        "surface": "לַ/תְּכוּנָ֔ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3519",
+        "language": "hebrew",
+        "lemma": "כָּבוֹד",
+        "transliteration": "kâbôwd",
+        "pronunciation": "kaw-bode'",
+        "partOfSpeech": null,
+        "definition": "properly, weight, but only figuratively in a good sense, splendor or copiousness",
+        "morphology": "HNcbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 7,
+        "surface": "כָּבֹ֕ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HR/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 8,
+        "surface": "מִ/כֹּ֖ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3627",
+        "language": "hebrew",
+        "lemma": "כְּלִי",
+        "transliteration": "kᵉlîy",
+        "pronunciation": "kel-ee'",
+        "partOfSpeech": null,
+        "definition": "something prepared, i.e. any apparatus (as an implement, utensil, dress, vessel or weapon)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 9,
+        "surface": "כְּלִ֥י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2532",
+        "language": "hebrew",
+        "lemma": "חֶמְדָּה",
+        "transliteration": "chemdâh",
+        "pronunciation": "khem-daw'",
+        "partOfSpeech": null,
+        "definition": "delight",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 2,
+        "verse": 9,
+        "tokenIndex": 10,
+        "surface": "חֶמְדָּֽה"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "take",
+        "displayWord": "Take",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Plunder or seize silver. The command addresses the people who take the spoil.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "ye",
+        "displayWord": "ye",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Plunder or seize silver. The command addresses the people who take the spoil.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 8,
+        "end": 11,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Plunder or seize silver. The command addresses the people who take the spoil.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "term": "spoil",
+        "displayWord": "spoil",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Plunder or seize silver. The command addresses the people who take the spoil.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Plunder or seize silver. The command addresses the people who take the spoil.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "term": "silver",
+        "displayWord": "silver",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Silver, the precious metal named as spoil.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "term": "take",
+        "displayWord": "take",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Seize gold as spoil, the second command to the plunderers.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 37,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Seize gold as spoil, the second command to the plunderers.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "term": "spoil",
+        "displayWord": "spoil",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Seize gold as spoil, the second command to the plunderers.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 46,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "imperative",
+          "definition": "Seize gold as spoil, the second command to the plunderers.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "term": "gold",
+        "displayWord": "gold",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-corpus-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / Independently positioned Hebrew or Aramaic lexical phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Gold, the second precious metal available for plunder.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 53,
+        "end": 56,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "negative coordination",
+          "definition": "Introduces the claim that the store of riches has no end.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "term": "none",
+        "displayWord": "none",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "negative coordination",
+          "definition": "Introduces the claim that the store of riches has no end.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 73,
+        "end": 76,
+        "term": "end",
+        "displayWord": "end",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A limit or finish, denied of the stock of goods.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 77,
+        "end": 79,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The amassed supply of possessions available to plunder.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 80,
+        "end": 83,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The amassed supply of possessions available to plunder.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "term": "store",
+        "displayWord": "store",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The amassed supply of possessions available to plunder.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 101,
+        "term": "glory",
+        "displayWord": "glory",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Splendor or abundance, describing the richness of the goods present.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 102,
+        "end": 105,
+        "term": "out",
+        "displayWord": "out",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "quantifier phrase",
+          "definition": "From every kind of thing in the collection of valuables.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 108,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "quantifier phrase",
+          "definition": "From every kind of thing in the collection of valuables.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 109,
+        "end": 112,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "quantifier phrase",
+          "definition": "From every kind of thing in the collection of valuables.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 113,
+        "end": 116,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the particular valuable objects in English. Hebrew uses a construct phrase.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 117,
+        "end": 125,
+        "term": "pleasant",
+        "displayWord": "pleasant",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Precious or desirable, describing the vessels available as spoil.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 126,
+        "end": 135,
+        "term": "furniture",
+        "displayWord": "furniture",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Objects, vessels, or household goods that can be taken as spoil.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-106-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "nahum",
+      "chapter": 3,
+      "verse": 19,
+      "verseText": "[There is] no healing of thy bruise; thy wound is grievous: all that hear the bruit of thee shall clap the hands over thee: for upon whom hath not thy wickedness passed continually?"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H369",
+        "language": "hebrew",
+        "lemma": "אַיִן",
+        "transliteration": "ʼayin",
+        "pronunciation": "ah'-yin",
+        "partOfSpeech": null,
+        "definition": "a non-entity; generally used as a negative particle",
+        "morphology": "HTn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 0,
+        "surface": "אֵין"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3545",
+        "language": "hebrew",
+        "lemma": "כֵּהָה",
+        "transliteration": "kêhâh",
+        "pronunciation": "kay-haw'",
+        "partOfSpeech": null,
+        "definition": "properly, a weakening; figuratively, alleviation, i.e. cure",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 1,
+        "surface": "כֵּהָ֣ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7667",
+        "language": "hebrew",
+        "lemma": "שֶׁבֶר",
+        "transliteration": "sheber",
+        "pronunciation": "sheh'-ber",
+        "partOfSpeech": null,
+        "definition": "a fracture, figuratively, ruin; specifically, a solution (of a dream)",
+        "morphology": "HR/Ncmsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 2,
+        "surface": "לְ/שִׁבְרֶ֔/ךָ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2470",
+        "language": "hebrew",
+        "lemma": "חָלָה",
+        "transliteration": "châlâh",
+        "pronunciation": "khaw-law'",
+        "partOfSpeech": null,
+        "definition": "properly, to be rubbed or worn; hence (figuratively) to be weak, sick, afflicted; or (causatively) to grieve, make sick; also to stroke (in flattering), entreat",
+        "morphology": "HVNsfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 3,
+        "surface": "נַחְלָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4347",
+        "language": "hebrew",
+        "lemma": "מַכָּה",
+        "transliteration": "makkâh",
+        "pronunciation": "mak-kaw'",
+        "partOfSpeech": null,
+        "definition": "a wound; figuratively, carnage, also pestilence",
+        "morphology": "HNcfsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 4,
+        "surface": "מַכָּתֶ֑/ךָ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 5,
+        "surface": "כֹּ֣ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8085",
+        "language": "hebrew",
+        "lemma": "שָׁמַע",
+        "transliteration": "shâmaʻ",
+        "pronunciation": "shaw-mah'",
+        "partOfSpeech": null,
+        "definition": "to hear intelligently (often with implication of attention, obedience, etc.; causatively, to tell, etc.)",
+        "morphology": "HVqrmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 6,
+        "surface": "שֹׁמְעֵ֣י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8088",
+        "language": "hebrew",
+        "lemma": "שֵׁמַע",
+        "transliteration": "shêmaʻ",
+        "pronunciation": "shay'-mah",
+        "partOfSpeech": null,
+        "definition": "something heard, i.e. a sound, rumor, announcement; abstractly, audience",
+        "morphology": "HNcmsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 7,
+        "surface": "שִׁמְעֲ/ךָ֗"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8628",
+        "language": "hebrew",
+        "lemma": "תָּקַע",
+        "transliteration": "tâqaʻ",
+        "pronunciation": "taw-kah'",
+        "partOfSpeech": null,
+        "definition": "to clatter, i.e. slap (the hands together), clang (an instrument); by analogy, to drive (a nail or tent-pin, a dart, etc.); by implication, to become bondsman by handclasping)",
+        "morphology": "HVqp3cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 8,
+        "surface": "תָּ֤קְעוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3709",
+        "language": "hebrew",
+        "lemma": "כַּף",
+        "transliteration": "kaph",
+        "pronunciation": "kaf",
+        "partOfSpeech": null,
+        "definition": "the hollow hand or palm (so of the paw of an animal, of the sole, and even of the bowl of a dish or sling, the handle of a bolt, the leaves of a palm-tree); figuratively, power",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 9,
+        "surface": "כַף֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 10,
+        "surface": "עָלֶ֔י/ךָ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 11,
+        "surface": "כִּ֗י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 12,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4310",
+        "language": "hebrew",
+        "lemma": "מִי",
+        "transliteration": "mîy",
+        "pronunciation": "me",
+        "partOfSpeech": null,
+        "definition": "who? (occasionally, by a peculiar idiom, of things); also (indefinitely) whoever; often used in oblique construction with prefix or suffix",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 13,
+        "surface": "מִ֛י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3808",
+        "language": "hebrew",
+        "lemma": "לֹא",
+        "transliteration": "lôʼ",
+        "pronunciation": "lo",
+        "partOfSpeech": null,
+        "definition": "not (the simple or abs. negation); by implication, no; often used with other particles",
+        "morphology": "HTn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 14,
+        "surface": "לֹֽא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5674",
+        "language": "hebrew",
+        "lemma": "עָבַר",
+        "transliteration": "ʻâbar",
+        "pronunciation": "aw-bar'",
+        "partOfSpeech": null,
+        "definition": "to cross over; used very widely of any transition (literal or figurative; transitive, intransitive, intensive, causative); specifically, to cover (in copulation)",
+        "morphology": "HVqp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 15,
+        "surface": "עָבְרָ֥ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7451",
+        "language": "hebrew",
+        "lemma": "רַע",
+        "transliteration": "raʻ",
+        "pronunciation": "rah",
+        "partOfSpeech": null,
+        "definition": "bad or (as noun) evil (natural or moral)",
+        "morphology": "HNcfsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 16,
+        "surface": "רָעָתְ/ךָ֖"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8548",
+        "language": "hebrew",
+        "lemma": "תָּמִיד",
+        "transliteration": "tâmîyd",
+        "pronunciation": "taw-meed'",
+        "partOfSpeech": null,
+        "definition": "properly, continuance (as indefinite extension); but used only (attributively as adjective) constant (or adverbially, constantly); ellipt. the regular (daily) sacrifice",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "nahum",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 17,
+        "surface": "תָּמִֽיד"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 13,
+        "term": "no",
+        "displayWord": "no",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "negative particle",
+          "definition": "Denies that the city’s injury can be relieved.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "term": "healing",
+        "displayWord": "healing",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV Cambridge Paragraph Bible spans checked against independent Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Relief or healing of the injury that has overtaken Nineveh.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "prepositional phrase",
+          "definition": "Of your injury, like a fracture or serious bruise that does not heal.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 25,
+        "end": 28,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "prepositional phrase",
+          "definition": "Of your injury, like a fracture or serious bruise that does not heal.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "term": "bruise",
+        "displayWord": "bruise",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "prepositional phrase",
+          "definition": "Of your injury, like a fracture or serious bruise that does not heal.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Nineveh’s own wound, an image for the disaster that has overtaken it.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "term": "wound",
+        "displayWord": "wound",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Nineveh’s own wound, an image for the disaster that has overtaken it.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 47,
+        "end": 49,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective phrase",
+          "definition": "Severe or grievous, describing the city’s wound.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 58,
+        "term": "grievous",
+        "displayWord": "grievous",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "State in which an event is very serious in nature.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 60,
+        "end": 63,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "quantifier",
+          "definition": "Includes every person who hears what has happened to the city.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "relative expression",
+          "definition": "Those who hear the news of Nineveh’s downfall.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 69,
+        "end": 73,
+        "term": "hear",
+        "displayWord": "hear",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Process or action by which living creatures perceive something, primarily --though not necessarily exclusively-- with their ears, either as a spontaneous incident or as the result of focusing the ears on something.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
+      },
+      {
+        "start": 74,
+        "end": 77,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the particular report in English. Hebrew marks the noun with a possessive suffix.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "term": "bruit",
+        "displayWord": "bruit",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The news or report about Nineveh that reaches other peoples.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 84,
+        "end": 86,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The news or report about Nineveh that reaches other peoples.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "term": "thee",
+        "displayWord": "thee",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The news or report about Nineveh that reaches other peoples.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 92,
+        "end": 97,
+        "term": "shall",
+        "displayWord": "shall",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Will strike their hands together in celebration of Nineveh’s fall.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "term": "clap",
+        "displayWord": "clap",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Will strike their hands together in celebration of Nineveh’s fall.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 103,
+        "end": 106,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "Introduces the hands used for the clapping. The Hebrew noun is bare.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "term": "hands",
+        "displayWord": "hands",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The palm or hand struck in the gesture of clapping.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 113,
+        "end": 117,
+        "term": "over",
+        "displayWord": "over",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "prepositional phrase",
+          "definition": "Over you, Nineveh, the object of the celebration.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 118,
+        "end": 122,
+        "term": "thee",
+        "displayWord": "thee",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "prepositional phrase",
+          "definition": "Over you, Nineveh, the object of the celebration.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 124,
+        "end": 127,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Introduces the reason the news is welcomed by other peoples.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "term": "upon",
+        "displayWord": "upon",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies those over whom Nineveh’s evil passed.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "term": "whom",
+        "displayWord": "whom",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "interrogative",
+          "definition": "Asks which people have escaped suffering from Nineveh’s conduct.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 138,
+        "end": 142,
+        "term": "hath",
+        "displayWord": "hath",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has passed over or reached the people affected by the city’s evil.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 143,
+        "end": 146,
+        "term": "not",
+        "displayWord": "not",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "negative particle",
+          "definition": "Forms the question expecting that no people escaped the city’s evil.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 147,
+        "end": 150,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The evil or cruelty Nineveh imposed on other peoples.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "term": "wickedness",
+        "displayWord": "wickedness",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The evil or cruelty Nineveh imposed on other peoples.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 162,
+        "end": 168,
+        "term": "passed",
+        "displayWord": "passed",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has passed over or reached the people affected by the city’s evil.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 169,
+        "end": 180,
+        "term": "continually",
+        "displayWord": "continually",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-residual/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and STEP Bible native position and gloss"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "State in which an activity endures for an extended amount of time or is repeated on a regular basis.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-106-kjv-book-sources.json"
+  }
+]

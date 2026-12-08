@@ -1,0 +1,144 @@
+{
+  "runtime": "a85f42d95949043dc5d86176297cd237213c7820",
+  "staticAssetValidation": {
+    "exitCode": 0,
+    "readerEditions": 9,
+    "startupScripts": 22
+  },
+  "deterministicPublication": {
+    "exitCode": 0,
+    "publishedFiles": 143,
+    "priorChapterShardsPreserved": 104,
+    "independentlyReplayedBookPackets": 3
+  },
+  "liveCorpusAudit": {
+    "exitCode": 0,
+    "editions": 9,
+    "ethiopianBooks": 86
+  },
+  "unit": {
+    "passed": 611,
+    "failed": 0,
+    "exitCode": 0,
+    "workers": 1,
+    "initialNonSerialExitCode": 1,
+    "initialNonSerialFindings": [
+      "The Nehemiah 7:68 fallback assertion conflicted with the new KJV-only witness.",
+      "A launch-time VM timeout in the importer suite cleared on the serial run at the original deadline."
+    ]
+  },
+  "chromium": {
+    "selected": "Checked-in Word Study browser suites except the locally modified KJV scopes diagnostic, plus Ethiopian Reader, Reader layout hardening, PWA and translation retention, 68 historical cache asset contracts and the complete Shell 111-to-112 lifecycle.",
+    "workers": 1,
+    "retries": 0,
+    "initial": {
+      "startTime": "2026-12-05T12:33:36.988Z",
+      "duration": 1617226.518,
+      "expected": 634,
+      "skipped": 0,
+      "unexpected": 3,
+      "flaky": 0,
+      "exitCode": 1
+    },
+    "repeat": {
+      "startTime": "2026-12-05T16:22:55.829Z",
+      "duration": 164385.001,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0,
+      "exitCode": 1
+    },
+    "scopeChanges": [
+      {
+        "reference": "Nehemiah 7:68",
+        "old": "KJV is dictionary-only",
+        "tested": "WEB remains dictionary-only and KJV uses its separately sourced Hebrew reading",
+        "isolatedPassed": 3,
+        "otherOutcome": "One WEB replay expired during page load before any selection."
+      },
+      {
+        "reference": "Ezra 6:5",
+        "old": "The last of and God shared both tokens",
+        "tested": "Last of owns the Aramaic construct house; God owns its separate token; reverse scopes and focus checked",
+        "isolatedPassed": 4
+      },
+      {
+        "reference": "Psalms 24:10",
+        "tested": "Retains original first glory selection and two-token Hebrew phrase",
+        "isolatedPassed": 3
+      }
+    ],
+    "shell111UpgradeInitial": {
+      "passed": 13,
+      "failed": 2,
+      "exitCode": 1,
+      "findings": [
+        "Shell 111 homepage fixture needed its own Git hash.",
+        "320px upgrade exceeded its original deadline once."
+      ],
+      "isolatedReplay": {
+        "passed": 2,
+        "exitCode": 0
+      },
+      "consolidatedLifecycle": {
+        "passed": 11,
+        "exitCode": 0
+      }
+    },
+    "numbers31": {
+      "originalAssertionPreserved": true,
+      "corpus": {
+        "englishStart": 180,
+        "englishEnd": 184,
+        "nativePosition": 20,
+        "witness": "מוֹאָ֔ב"
+      },
+      "exactTraced": {
+        "startTime": "2026-12-05T16:26:40.207Z",
+        "duration": 116872.914,
+        "expected": 3,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0,
+        "exitCode": 1
+      },
+      "trace": {
+        "repeat": 3,
+        "deadlineMs": 5000,
+        "expectationStarted": 71361.875,
+        "dictionaryRequest": 71397.652,
+        "dictionaryRequestDuration": 2.112,
+        "controllerRequest": 75606.242,
+        "controllerRequestDuration": 1.812,
+        "alignmentRequest": 77013.868,
+        "alignmentRequestDuration": 3.268,
+        "result": "The failed cycle waited 4.2 seconds between the completed dictionary provider transfer and the start of the controller request. The alignment script was requested after the assertion deadline. The cause of the script scheduling delay is unconfirmed."
+      },
+      "diagnosticControl": {
+        "acceptedShell111": {
+          "exitCode": 0,
+          "requests": 162,
+          "checks": [
+            "online",
+            "offline"
+          ]
+        },
+        "shell112": {
+          "exitCode": 0,
+          "requests": 162,
+          "checks": [
+            "online",
+            "offline"
+          ]
+        }
+      }
+    }
+  },
+  "startup": {
+    "limitDecodedBytes": 290914,
+    "canonicalDecodedBytes": 290674,
+    "windowsCheckoutDecodedBytes": 296416,
+    "eagerRequests": 22
+  }
+}
