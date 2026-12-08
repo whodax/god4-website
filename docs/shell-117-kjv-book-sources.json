@@ -1,0 +1,901 @@
+{
+  "acceptedBaseline": {
+    "runtime": "953a8a24c9bb1e06a77915facf520f5b5bf769c0",
+    "documentation": "9bbe63f533c80991abf3867ebe9d838d1751c6d3",
+    "physicalAcceptance": {
+      "status": "Shell 116 accepted by owner in December 8 Shell 117 instruction; prior physical checks are not repeated",
+      "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7489404803"
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Exod.xml": "ada84cc207ac0164cc9c1f9ffbaccd3861b848ebe3ee96639b0243fed4f570ae",
+      "Num.xml": "22f605420104466fda699362bbcf344ae59c1b5fcdbac6cfe932456411550710"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "exodus.json": "2606e7611beb892d00bdffddbbd7c3057ab27c5375937ac7b883807356a85258",
+    "numbers.json": "5dc8c8fbe6460ecc731d85d24ea95ed44f57c171f0bceb1563011ec4ae6c9284"
+  },
+  "versification": {
+    "exodus": [
+      "KJV 8:1–4 = Hebrew 7:26–29; KJV 8:5–32 = Hebrew 8:1–28",
+      "KJV 22:1 = Hebrew 21:37; KJV 22:2–31 = Hebrew 22:1–30"
+    ],
+    "numbers": [
+      "KJV 16:36–50 = Hebrew 17:1–15; KJV 17:1–13 = Hebrew 17:16–28",
+      "KJV 26:1 combines Hebrew 25:19 (three tokens) and 26:1 (ten tokens), checked in full against the installed 13-token witness",
+      "KJV 29:40 = Hebrew 30:1; KJV 30:1–16 = Hebrew 30:2–17"
+    ]
+  },
+  "comparisonCoverage": {
+    "exodus": {
+      "verses": 1213,
+      "positionedOet": 1213,
+      "positionedMacula": 1199
+    },
+    "numbers": {
+      "verses": 1288,
+      "positionedOet": 1287,
+      "positionedMacula": 1247
+    }
+  },
+  "alternateReadings": {
+    "count": 22,
+    "sourceCases": 21,
+    "adjacentTokens": 0,
+    "registry": "js/word-study/alignment.js",
+    "guards": "Exact edition, book, verse, English text and offsets, full primary verse fingerprint, written token tuple and verse length. Primary written records remain unchanged.",
+    "records": {
+      "exodus:4:2": [
+        {
+          "id": "wlc-exodus-4-2-3-0-qere",
+          "position": 3,
+          "length": 7,
+          "installed": [
+            "מ/זה",
+            "H2088",
+            "HTi/Pdxms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מַה",
+            "H4100",
+            "HTi",
+            "hebrew"
+          ],
+          "words": [
+            [
+              28,
+              32,
+              "What"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L1316",
+            "revision": "4:2; source 4:2, Masoretic qere, MorphHB 02Hmd",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-exodus-4-2-3-1-qere",
+          "position": 3,
+          "length": 7,
+          "installed": [
+            "מ/זה",
+            "H2088",
+            "HTi/Pdxms",
+            "hebrew"
+          ],
+          "alternate": [
+            "זֶּ֣ה",
+            "H2088",
+            "HPdxms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              38,
+              42,
+              "that"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L1316",
+            "revision": "4:2; source 4:2, Masoretic qere, MorphHB 024Yz",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:16:2": [
+        {
+          "id": "wlc-exodus-16-2-0-0-qere",
+          "position": 0,
+          "length": 10,
+          "installed": [
+            "ו/ילינו",
+            "H3885",
+            "HC/Vhw3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יִּלּ֜וֹנוּ",
+            "H3885",
+            "HC/VNw3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              53,
+              61,
+              "murmured"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L6454",
+            "revision": "16:2; source 16:2, Masoretic qere, MorphHB 02iJj",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:16:7": [
+        {
+          "id": "wlc-exodus-16-7-13-0-qere",
+          "position": 13,
+          "length": 15,
+          "installed": [
+            "תלונו",
+            "H3885",
+            "HVNi2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תַלִּ֖ינוּ",
+            "H3885",
+            "HVhi2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              139,
+              141,
+              "ye"
+            ],
+            [
+              142,
+              148,
+              "murmur"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L6539",
+            "revision": "16:7; source 16:7, Masoretic qere, MorphHB 02yoM",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:21:8": [
+        {
+          "id": "wlc-exodus-21-8-5-0-qere",
+          "position": 5,
+          "length": 15,
+          "installed": [
+            "לא",
+            "H3808",
+            "HTn",
+            "hebrew"
+          ],
+          "alternate": [
+            "ל֥/וֹ",
+            null,
+            "HR/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              53,
+              55,
+              "to"
+            ],
+            [
+              56,
+              63,
+              "himself"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L8424",
+            "revision": "21:8; source 21:8, Masoretic qere, MorphHB 023Mv",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:22:5": [
+        {
+          "id": "wlc-exodus-22-5-8-0-qere",
+          "position": 8,
+          "length": 17,
+          "installed": [
+            "בעיר/ה",
+            "H1165",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּעִיר֔/וֹ",
+            "H1165",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              71,
+              74,
+              "his"
+            ],
+            [
+              75,
+              80,
+              "beast"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L8852",
+            "revision": "22:5; source 22:4, Masoretic qere, MorphHB 02ADR",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:22:27": [
+        {
+          "id": "wlc-exodus-22-27-2-0-qere",
+          "position": 2,
+          "length": 17,
+          "installed": [
+            "כסות/ה",
+            "H3682",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "כְסוּת/וֹ֙",
+            "H3682",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              14,
+              17,
+              "his"
+            ],
+            [
+              18,
+              26,
+              "covering"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L9141",
+            "revision": "22:27; source 22:26, Masoretic qere, MorphHB 02CvC",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:27:11": [
+        {
+          "id": "wlc-exodus-27-11-7-0-qere",
+          "position": 7,
+          "length": 16,
+          "installed": [
+            "ו/עמד/ו",
+            "H5982",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/עַמּוּדָ֣י/ו",
+            "H5982",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              101,
+              104,
+              "his"
+            ],
+            [
+              112,
+              119,
+              "pillars"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L11027",
+            "revision": "27:11; source 27:11, Masoretic qere, MorphHB 02Uja",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:28:28": [
+        {
+          "id": "wlc-exodus-28-28-3-0-qere",
+          "position": 3,
+          "length": 18,
+          "installed": [
+            "מ/טבעת/ו",
+            "H2885",
+            "HR/Ncfpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִֽ/טַּבְּעֹתָ֞י/ו",
+            "H2885",
+            "HR/Ncfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              36,
+              38,
+              "by"
+            ],
+            [
+              39,
+              42,
+              "the"
+            ],
+            [
+              43,
+              48,
+              "rings"
+            ],
+            [
+              49,
+              56,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L11552",
+            "revision": "28:28; source 28:28, Masoretic qere, MorphHB 02Kuy",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:32:19": [
+        {
+          "id": "wlc-exodus-32-19-13-0-qere",
+          "position": 13,
+          "length": 20,
+          "installed": [
+            "מ/יד/ו",
+            "H3027",
+            "HR/Ncbsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/יָּדָי/ו֙",
+            "H3027",
+            "HR/Ncbdc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              150,
+              153,
+              "out"
+            ],
+            [
+              154,
+              156,
+              "of"
+            ],
+            [
+              157,
+              160,
+              "his"
+            ],
+            [
+              161,
+              166,
+              "hands"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L13460",
+            "revision": "32:19; source 32:19, Masoretic qere, MorphHB 02Qza",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:37:8": [
+        {
+          "id": "wlc-exodus-37-8-14-0-qere",
+          "position": 14,
+          "length": 15,
+          "installed": [
+            "קצוות/ו",
+            "H7117",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "קְצוֹתָֽי/ו",
+            "H7098",
+            "HNcbpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              143,
+              147,
+              "ends"
+            ],
+            [
+              148,
+              155,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L15667",
+            "revision": "37:8; source 37:8, Masoretic qere, MorphHB 027VD",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:39:4": [
+        {
+          "id": "wlc-exodus-39-4-6-0-qere",
+          "position": 6,
+          "length": 8,
+          "installed": [
+            "קצוות/ו",
+            "H7117",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "קְצוֹתָ֖י/ו",
+            "H7098",
+            "HNcbpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              69,
+              74,
+              "edges"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L16464",
+            "revision": "39:4; source 39:4, Masoretic qere, MorphHB 02fC7",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "exodus:39:33": [
+        {
+          "id": "wlc-exodus-39-33-12-0-qere",
+          "position": 12,
+          "length": 15,
+          "installed": [
+            "בריח/ו",
+            "H1280",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּרִיחָ֖י/ו",
+            "H1280",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              101,
+              104,
+              "his"
+            ],
+            [
+              105,
+              109,
+              "bars"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml#L16849",
+            "revision": "39:33; source 39:33, Masoretic qere, MorphHB 02V5k",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:1:16": [
+        {
+          "id": "wlc-numbers-1-16-1-0-qere",
+          "position": 1,
+          "length": 10,
+          "installed": [
+            "קריאי",
+            "H7148",
+            "HAampc",
+            "hebrew"
+          ],
+          "alternate": [
+            "קְרוּאֵ֣י",
+            "H7121",
+            "HVqsmpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              18,
+              26,
+              "renowned"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L442",
+            "revision": "1:16; source 1:16, Masoretic qere, MorphHB 04GK3",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:12:3": [
+        {
+          "id": "wlc-numbers-12-3-2-0-qere",
+          "position": 2,
+          "length": 10,
+          "installed": [
+            "ענו",
+            "H6035",
+            "HAamsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עָנָ֣יו",
+            "H6035",
+            "HAamsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              30,
+              34,
+              "meek"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L6388",
+            "revision": "12:3; source 12:3, Masoretic qere, MorphHB 04HkZ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:14:36": [
+        {
+          "id": "wlc-numbers-14-36-8-0-qere",
+          "position": 8,
+          "length": 17,
+          "installed": [
+            "ו/ילונו",
+            "H3885",
+            "HC/VNw3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יַּלִּ֤ינוּ",
+            "H3885",
+            "HC/Vhw3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              64,
+              67,
+              "and"
+            ],
+            [
+              68,
+              72,
+              "made"
+            ],
+            [
+              94,
+              96,
+              "to"
+            ],
+            [
+              97,
+              103,
+              "murmur"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L7457",
+            "revision": "14:36; source 14:36, Masoretic qere, MorphHB 04DkJ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:16:11": [
+        {
+          "id": "wlc-numbers-16-11-11-0-qere",
+          "position": 11,
+          "length": 13,
+          "installed": [
+            "תלונו",
+            "H3885",
+            "HVhi2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תַלִּ֖ינוּ",
+            "H3885",
+            "HVhi2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              116,
+              118,
+              "ye"
+            ],
+            [
+              119,
+              125,
+              "murmur"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L8253",
+            "revision": "16:11; source 16:11, Masoretic qere, MorphHB 04h7f",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:21:32": [
+        {
+          "id": "wlc-numbers-21-32-7-0-qere",
+          "position": 7,
+          "length": 12,
+          "installed": [
+            "ו/יירש",
+            "H3423",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יּ֖וֹרֶשׁ",
+            "H3423",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              70,
+              73,
+              "and"
+            ],
+            [
+              74,
+              79,
+              "drove"
+            ],
+            [
+              80,
+              83,
+              "out"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L10719",
+            "revision": "21:32; source 21:32, Masoretic qere, MorphHB 044RU",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:23:13": [
+        {
+          "id": "wlc-numbers-23-13-3-0-qere",
+          "position": 3,
+          "length": 21,
+          "installed": [
+            "לך",
+            "H3212",
+            "HVqv2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "לְכָ/ה",
+            "H1980",
+            "HVqv2ms/Sh",
+            "hebrew"
+          ],
+          "words": [
+            [
+              25,
+              29,
+              "Come"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L11589",
+            "revision": "23:13; source 23:13, Masoretic qere, MorphHB 04TcW",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:26:9": [
+        {
+          "id": "wlc-numbers-26-9-8-0-qere",
+          "position": 8,
+          "length": 21,
+          "installed": [
+            "קרואי",
+            "H7121",
+            "HVqsmpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "קְרִיאֵ֣י",
+            "H7148",
+            "HAampc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              102,
+              108,
+              "famous"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L12478",
+            "revision": "26:9; source 26:9, Masoretic qere, MorphHB 04aXz",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:32:7": [
+        {
+          "id": "wlc-numbers-32-7-1-0-qere",
+          "position": 1,
+          "length": 13,
+          "installed": [
+            "תנואו/ן",
+            "H5106",
+            "HVqi2mp/Sn",
+            "hebrew"
+          ],
+          "alternate": [
+            "תְנִיא֔וּ/ן",
+            "H5106",
+            "HVhi2mp/Sn",
+            "hebrew"
+          ],
+          "words": [
+            [
+              14,
+              24,
+              "discourage"
+            ],
+            [
+              25,
+              27,
+              "ye"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L15373",
+            "revision": "32:7; source 32:7, Masoretic qere, MorphHB 046rm",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "numbers:34:4": [
+        {
+          "id": "wlc-numbers-34-4-8-0-qere",
+          "position": 8,
+          "length": 18,
+          "installed": [
+            "ו/היה",
+            "H1961",
+            "HC/Vqq3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/הָיוּ֙",
+            "H1961",
+            "HC/Vqq3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              117,
+              122,
+              "shall"
+            ],
+            [
+              123,
+              125,
+              "be"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml#L16428",
+            "revision": "34:4; source 34:4, Masoretic qere, MorphHB 04t1e",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    }
+  },
+  "reviewStatus": "Engineering source verification and occurrence adjudication complete; qualified independent human linguistic review outstanding as a production-release requirement, not a development blocker.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Exodus 21:8 follows the traditional to himself reading; the written negative is preserved, and the alternate pronoun has no inherited negative Strong number.",
+    "Names, technical textile and sanctuary terminology, collective renderings and interpretive expansions retain passage-specific notes; independent human review remains required.",
+    "Numbers 27:5 has an embedded WLC x-large XML segment: raw witness and fingerprint preserved; only this recognized annotation is removed in display text.",
+    "OET and MACULA corroboration is source evidence, not independent human approval."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded."
+}

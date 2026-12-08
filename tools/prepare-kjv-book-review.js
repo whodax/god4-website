@@ -19,6 +19,16 @@ function sourcePassage(context){
   const {bookId,chapter,verse}=context;
   // The KJV and Hebrew witnesses divide these passages at different points.
   // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='exodus'){
+    if(chapter===8)return verse<=4?{...context,chapter:7,verse:verse+25}:{...context,verse:verse-4};
+    if(chapter===22)return verse===1?{...context,chapter:21,verse:37}:{...context,verse:verse-1};
+  }
+  if(bookId==='numbers'){
+    if(chapter===16&&verse>=36)return {...context,chapter:17,verse:verse-35};
+    if(chapter===17)return {...context,verse:verse+15};
+    if(chapter===29&&verse===40)return {...context,chapter:30,verse:1};
+    if(chapter===30)return {...context,verse:verse+1};
+  }
   if(bookId==='zechariah'){
     if(chapter===1&&verse>=18)return {...context,chapter:2,verse:verse-17};
     if(chapter===2)return {...context,verse:verse+4};
@@ -114,6 +124,16 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
     const source=sourcePassage(context);
     let positioned=oet.forVerse(source,records);
     let syntax=nativeSyntax(source.chapter+':'+source.verse,records);
+    if(book==='numbers'&&chapter===26&&verse===1){
+      assert.equal(records.length,13,'Numbers 26:1 combined witness changed');
+      const first=records.slice(0,3).map((record,i)=>({...record,tokenIndex:i}));
+      const second=records.slice(3).map((record,i)=>({...record,tokenIndex:i}));
+      const a=oet.forVerse({...source,chapter:25,verse:19},first),b=oet.forVerse({...source,chapter:26,verse:1},second);
+      assert.ok(a?.ref==='25:19'&&b?.ref==='26:1','Numbers 26:1 segmented source mismatch');
+      positioned={ref:'25:19;26:1',terms:[...a.terms,...b.terms],groups:[...a.groups,...b.groups.map(group=>({positions:group.positions.map(p=>p+3),indices:group.indices.map(i=>i+a.terms.length)}))]};
+      const x=nativeSyntax('25:19',first),y=nativeSyntax('26:1',second);
+      if(x?.ref==='25:19'&&y?.ref==='26:1')syntax={ref:'25:19;26:1',positions:[...x.positions,...y.positions],nodes:[...x.nodes,...y.nodes.map(node=>({...node,positions:node.positions.map(p=>p+3),parts:node.parts.map(([role,positions])=>[role,positions.map(p=>p+3)])}))]};
+    }
     // One KJV verse contains both Hebrew 12:4 and 12:5. Each segment must
     // independently match the complete ordered surface/morphology witness.
     if(book==='1-chronicles'&&chapter===12&&verse===4){

@@ -147,13 +147,20 @@ var WordStudyController = (function createWordStudyController(){
     highlightAlignment(selection);
   }
 
+  function visibleOriginalSurface(record){
+    // WLC large-letter markup is source annotation, not part of the word.
+    // Keep the original record unchanged for correspondence/fingerprint guards.
+    return record.language==='hebrew'&&typeof record.surface==='string'?
+      record.surface.replace(/<seg type="x-large">([^<>]*)<\/seg>/g,'$1'):record.surface;
+  }
+
   function showOriginalDetails(record, selectedButton){
     var view = elements();
     var groups = alignmentApi.matchingGroups(activeAlignment, {tokenIndex:record.panelTokenIndex??record.tokenIndex});
     var phrases = groups.flatMap(function(group){
       return group.english.map(function(span){ return activeContext.verseText.slice(span.start, span.end).trim(); });
     });
-    var details = Object.assign({}, record, {inThisVerse:[...new Set(phrases)].join(' … '), language:displayLanguage(record.language)});
+    var details = Object.assign({}, record, {inThisVerse:[...new Set(phrases)].join(' … '), surface:visibleOriginalSurface(record), language:displayLanguage(record.language)});
     // The main G2316 sense appears in the XML derivation field and was dropped by the import.
     if(details.language === 'Greek' && details.strongsNumber === 'G2316' && details.definition === 'figuratively, a magistrate; by Hebraism, very'){
       details.definition = 'A deity, especially the supreme Divinity when used with the definite article. Figuratively, a magistrate; by Hebraism, very.';
@@ -248,8 +255,8 @@ var WordStudyController = (function createWordStudyController(){
       var button = document.createElement('button');
       button.type = 'button';
       button.className = 'word-study-original-token';
-      button.textContent = record.surface;
-      button.setAttribute('aria-label', 'Original-language token ' + record.surface + ', ' + displayLanguage(record.language) + ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : '') + (record.hebrewAlternate ? ', alternate reading from the '+record.source : ''));
+      button.textContent = visibleOriginalSurface(record);
+      button.setAttribute('aria-label', 'Original-language token ' + visibleOriginalSurface(record) + ', ' + displayLanguage(record.language) + ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : '') + (record.hebrewAlternate ? ', alternate reading from the '+record.source : ''));
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-describedby', 'wordStudyAlignmentStatus');
       button.setAttribute('data-original-language-token-index', String(record.panelTokenIndex??record.tokenIndex));

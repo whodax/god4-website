@@ -1,0 +1,26 @@
+{
+  "acceptedRuntime": "953a8a24c9bb1e06a77915facf520f5b5bf769c0",
+  "acceptedDocumentation": "9bbe63f533c80991abf3867ebe9d838d1751c6d3",
+  "acceptance": "Shell 116 accepted by owner in the December 8, 2026 instruction; accepted physical checks are not repeated.",
+  "scope": {
+    "books": [
+      "exodus",
+      "numbers"
+    ],
+    "chapters": 76,
+    "verses": 2501,
+    "eligible": 63371,
+    "previouslyUnresolved": 31948
+  },
+  "deferred": {
+    "isaiah": "Shell 118"
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "releaseRequirements": {
+    "independentQualifiedHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+    "historicalRegressionFailures": 73
+  }
+}
