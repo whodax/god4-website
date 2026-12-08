@@ -30,7 +30,7 @@ for(const [translationId,bookId,chapter,verse] of [['kjv','isaiah',53,5],['web',
       await page.setViewportSize({width,height});
       let word=await open(page,translationId,bookId,chapter,verse);
       // Isaiah is complete: explicitly simulate missing correspondence for this fallback-layout fixture.
-      if(translationId==='kjv')await page.evaluate(()=>{WordStudyAlignment.lookup=()=>null;});
+      if(translationId==='kjv')await page.evaluate(()=>{for(const key of Object.keys(WordStudyAlignment))if(/^lookup/.test(key))WordStudyAlignment[key]=key==='lookup'?()=>({status:'unavailable',groups:[]}):()=>null;});
       if(bookId==='john')word=page.locator('#readerContent [data-verse-number="1"] [data-word-study-term="the"]').first();
       if(fullscreen)await toggleReaderFullscreen(page);
       await word.press('Enter');
@@ -115,7 +115,14 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
       const alignment=page.locator('#wordStudyAlignmentStatus');
       await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
       const tokens=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
-      if(bookId==='genesis'&&chapter===1&&verse===2&&index===0){
+      if(bookId==='isaiah'&&chapter===53&&verse===5&&index===0){
+        expect(text).toBe('But');
+        await expect(alignment).toContainText('Verified phrase alignment');
+        await expect(tokens).toHaveAttribute('data-original-language-token-index','0');
+        await expect(tokens).toHaveText('וְ/הוּא֙');
+        await tokens.press('Enter');
+        await expect(row.locator('[data-aligned="true"]')).toHaveText(['But','he']);
+      }else if(bookId==='genesis'&&chapter===1&&verse===2&&index===0){
         expect(text).toBe('And');
         await expect(word).toHaveAttribute('data-word-study-start','0');
         await expect(alignment).toContainText('KJV with verified Hebrew or Aramaic syntactic position');
@@ -151,7 +158,7 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
         await expect(tokens).toHaveAttribute('aria-label',label);
         await expect(tokens).toHaveText(form);
         await tokens.press('Enter');
-        await expect(row.locator('[data-aligned="true"]')).toHaveText([english]);
+        await expect(row.locator('[data-aligned="true"]')).toHaveText(bookId==='isaiah'?['are',english]:[english]);
       }else{
         await expect(alignment).toContainText('Exact word alignment is unavailable');
         await expect(tokens).toHaveCount(0);

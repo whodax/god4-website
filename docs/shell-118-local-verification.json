@@ -1,0 +1,126 @@
+{
+  "runtime": "b0c44a41c729b639cc81167b341684d7a440520f",
+  "acceptedRuntime": "800a7b59a8e6d298534050b18b6cda078fc3284c",
+  "acceptedDocumentation": "495cfd7493c7fb116f1309f4f9f0e10da543d874",
+  "unit": {
+    "tests": 625,
+    "passed": 625,
+    "failed": 0
+  },
+  "sourceAndCorpus": {
+    "publicationFiles": 631,
+    "replayExitCode": 0,
+    "chapterReviewPackets": 66,
+    "verifiedPacketHashes": 66,
+    "humanReadableChangedChapters": 66,
+    "priorCompletedChapterShardsPreserved": 563,
+    "unchangedOtherInventoryRows": 38,
+    "sourceBoundaryVerses": 1292,
+    "newBooks": 1,
+    "newChapters": 66,
+    "newVerses": 1292,
+    "newEligibleOccurrences": 35559,
+    "previouslyOutstandingOccurrences": 20231,
+    "unresolvedEligibleOccurrences": 0,
+    "catalogRouteReplayExitCode": 0,
+    "translationMetadataSets": 9
+  },
+  "chromium": {
+    "finalUniqueSelectedCasesPassing": 861,
+    "initialCompletedMatrix": {
+      "startTime": "2026-12-08T21:25:51.684Z",
+      "duration": 1488041.959,
+      "expected": 850,
+      "skipped": 0,
+      "unexpected": 11,
+      "flaky": 0
+    },
+    "correctedFallbackFollowup": {
+      "startTime": "2026-12-08T21:35:41.465Z",
+      "duration": 37686.52,
+      "expected": 7,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "correctedCanonicalFollowup": {
+      "startTime": "2026-12-08T21:36:45.076Z",
+      "duration": 2677.334,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "restoredHistoricalFixtures": {
+      "startTime": "2026-12-08T21:43:00.002Z",
+      "duration": 16840.085000000003,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "ntOfflineReplay": {
+      "startTime": "2026-12-08T21:42:08.296Z",
+      "duration": 4005.149,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "adjacentOfflineGroup": {
+      "startTime": "2026-12-08T21:43:20.495Z",
+      "duration": 15675.772,
+      "expected": 7,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "hostedShells114Through118": {
+      "startTime": "2026-12-08T21:34:19.839Z",
+      "duration": 163181.526,
+      "expected": 73,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "corrections": "Eight legacy cases expected incomplete Isaiah coverage. Seven fallback-layout cases now explicitly suppress all optional correspondence lookups; an initial stub suppressed only the first lookup and seven cases still found the completed chapter through fallback sources. A cross-command local-server attempt could not connect and was stopped; an isolated in-process server was used. The eighth case now verifies But at Hebrew position 0 and reverse highlights are/healed for the passive verb. Seven fallback cases and the final one-case canonical-offset follow-up pass. No runtime behavior, source guard, timeout or performance budget was relaxed. Two historical fixture commits were absent locally; fetching those exact commits allowed both affected upgrade cases to pass without test changes. One NT offline case failed in the combined run and passed both its isolated replay and the adjacent offline test group without code or assertion changes; its initial transient cause is unconfirmed and remains disclosed. An initial consolidated browser attempt was stopped because the sandbox redirected the installed-browser cache path; the installed browser was explicitly selected for the completed run.",
+    "initialLogSha256": "749ed079ac03647e49266a84601b3dbd25aa02ac7038e9d7a94d797f22dba4b6",
+    "coverage": "Accepted and new-book scopes, edition/witness isolation, English/native bidirectional gold, focus and keyboard navigation, Hebrew annotations and verse boundaries, nine translations, Ethiopian collection, narration, PWA, constrained/repeated cache access, retained offline reload, exact historical assets and successful/interrupted upgrades from immutable Shell 117. Owner diagnostic excluded."
+  },
+  "performance": {
+    "ceiling": 290914,
+    "canonicalDecodedStartup": 282532,
+    "canonicalScripts": 22,
+    "headroom": 8382,
+    "tallViewportDecoded": 284340,
+    "report": "shell-118-preview-performance.json",
+    "limitations": "Single-machine Chromium laboratory samples. No physical Android, field Core Web Vitals, or independent linguistic approval is implied."
+  },
+  "deployment": {
+    "preview": "https://5e50b983.god4-us.pages.dev",
+    "staticAssets": 15890,
+    "controlFiles": 2,
+    "remainingFreeCapacity": 4110,
+    "matchedHostedBodies": 15889,
+    "productionUnchanged": true,
+    "sharedOutputDefault": "",
+    "versionedOutput": "./dist",
+    "workerRevision": "compact-reader-118",
+    "permissionsBroadened": false
+  },
+  "productionReleaseRequirements": {
+    "independentHumanLinguisticReview": "Outstanding; not a blocker to continued development; no approval claimed",
+    "historicalRegressionFailures": 73,
+    "issue": "https://github.com/whodax/god4-website/issues/132"
+  },
+  "physicalAcceptance": {
+    "shell117": "Both checks owner-confirmed passed; not repeated",
+    "shell118": "Two new checks pending; see engineering report"
+  },
+  "pullRequest": {
+    "number": 131,
+    "requiredState": "open and draft",
+    "merge": false,
+    "productionDeployment": false
+  }
+}
