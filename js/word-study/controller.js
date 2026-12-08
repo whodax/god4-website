@@ -151,7 +151,7 @@ var WordStudyController = (function createWordStudyController(){
     // WLC large-letter markup is source annotation, not part of the word.
     // Keep the original record unchanged for correspondence/fingerprint guards.
     return record.language==='hebrew'&&typeof record.surface==='string'?
-      record.surface.replace(/<seg type="x-large">([^<>]*)<\/seg>/g,'$1'):record.surface;
+      record.surface.replace(/<seg type="x-(?:large|small)">([^<>]*)<\/seg>/g,'$1'):record.surface;
   }
 
   function showOriginalDetails(record, selectedButton){

@@ -112,7 +112,8 @@ for(const previous of [
   {version:113,commit:'640ed6814c960cf7acd7d73afc8e427b8d887fc1',assets:52},
   {version:114,commit:'0ca5a0d80a5b44f83b7ef540ab25e862713ea662',assets:52},
   {version:115,commit:'2713fc4b68e45dc693cbd6ff71ef46a0bb012949',assets:52},
-  {version:116,commit:'953a8a24c9bb1e06a77915facf520f5b5bf769c0',assets:52}
+  {version:116,commit:'953a8a24c9bb1e06a77915facf520f5b5bf769c0',assets:52},
+  {version:117,commit:'800a7b59a8e6d298534050b18b6cda078fc3284c',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -222,7 +223,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
   }
   if(previous.version>=99){
     const controller='/js/word-study/controller.js';
-    const priorController=previous.version>=116?'cecfcd3978370391dbcde9d77aebcbe9b0df6a5c39d792635552be7e8231a905':previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
+    const priorController=previous.version>=117?'f3354ffe9c1bff27dd13e39994bfc590d711f16f9a11cde589692120cea38bc6':previous.version>=116?'cecfcd3978370391dbcde9d77aebcbe9b0df6a5c39d792635552be7e8231a905':previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
       '64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526';
     expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe(priorController);
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);

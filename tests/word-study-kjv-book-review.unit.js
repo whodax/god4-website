@@ -30,6 +30,8 @@ test('book ranking uses eligible words across all 39 Old Testament books',()=>{
 
 test('whole-book preparation reconciles Hebrew verse numbering without changing the Reader reference',()=>{
   const cases=[
+    ['isaiah',9,1,8,23],['isaiah',9,2,9,1],['isaiah',9,21,9,20],
+    ['isaiah',64,1,63,19],['isaiah',64,2,64,1],['isaiah',64,12,64,11],
     ['exodus',8,1,7,26],['exodus',8,4,7,29],['exodus',8,5,8,1],['exodus',8,32,8,28],
     ['exodus',22,1,21,37],['exodus',22,2,22,1],['exodus',22,31,22,30],
     ['numbers',16,36,17,1],['numbers',16,50,17,15],['numbers',17,1,17,16],['numbers',17,13,17,28],

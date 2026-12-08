@@ -1,0 +1,95 @@
+{
+  "acceptedRuntime": "800a7b59a8e6d298534050b18b6cda078fc3284c",
+  "acceptedDocumentation": "495cfd7493c7fb116f1309f4f9f0e10da543d874",
+  "ownerConfirmedPhysicalAcceptance": [
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117"
+  ],
+  "shell117ChecksRepeated": false,
+  "editions": {
+    "web": {
+      "eligible": 752223,
+      "verified": 4254,
+      "definitions": 24
+    },
+    "asv": {
+      "eligible": 783821,
+      "verified": 8934,
+      "definitions": 37
+    },
+    "kjv": {
+      "eligible": 763715,
+      "verified": 665225,
+      "definitions": 239599
+    },
+    "ylt": {
+      "eligible": 786940,
+      "verified": 1101,
+      "definitions": 4
+    },
+    "dby": {
+      "eligible": 774598,
+      "verified": 2862,
+      "definitions": 13
+    },
+    "webster": {
+      "eligible": 788005,
+      "verified": 33716,
+      "definitions": 255
+    },
+    "rv": {
+      "eligible": 791291,
+      "verified": 10978,
+      "definitions": 43
+    },
+    "gnv": {
+      "eligible": 783934,
+      "verified": 1207,
+      "definitions": 6
+    },
+    "dra": {
+      "eligible": 889787,
+      "verified": 2424,
+      "definitions": 22
+    }
+  },
+  "ethiopianBooks": 86,
+  "oldTestament": {
+    "eligible": 587409,
+    "literal": 489000,
+    "implicit": 11310,
+    "unresolved": 87099,
+    "definitions": 256568
+  },
+  "newTestament": {
+    "eligible": 176306,
+    "literal": 176225
+  },
+  "newTestamentImplicit": 81,
+  "previouslyCompletedShardChecksums": 563,
+  "unchangedOtherRankedBookRows": 38,
+  "completedBooks": 35,
+  "completedChapters": 629,
+  "completedVerses": 16514,
+  "sourceScriptureDesignReaderUnchanged": true,
+  "preservedLocalModification": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "excludedFromCommit": true
+  },
+  "compilerBase": {
+    "revision": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+    "immutableSnapshot": ".shell-111/shell114/compiler-base",
+    "integrityGuardsPreserved": true
+  },
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "historicalRegressionFailures": 73,
+  "deferred": {
+    "furtherBooks": "Outside Shell 118 scope"
+  }
+}

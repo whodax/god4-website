@@ -19,6 +19,10 @@ function sourcePassage(context){
   const {bookId,chapter,verse}=context;
   // The KJV and Hebrew witnesses divide these passages at different points.
   // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='isaiah'){
+    if(chapter===9)return verse===1?{...context,chapter:8,verse:23}:{...context,verse:verse-1};
+    if(chapter===64)return verse===1?{...context,chapter:63,verse:19}:{...context,verse:verse-1};
+  }
   if(bookId==='exodus'){
     if(chapter===8)return verse<=4?{...context,chapter:7,verse:verse+25}:{...context,verse:verse-4};
     if(chapter===22)return verse===1?{...context,chapter:21,verse:37}:{...context,verse:verse-1};
@@ -124,6 +128,11 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
     const source=sourcePassage(context);
     let positioned=oet.forVerse(source,records);
     let syntax=nativeSyntax(source.chapter+':'+source.verse,records);
+    if(book==='isaiah'&&chapter===44&&verse===14){
+      // The small-letter wrapper is WLC annotation; preserve the raw witness.
+      const comparison=records.map(r=>({...r,surface:r.surface.replace(/<seg type="x-small">([^<>]*)<\/seg>/g,'$1')}));
+      positioned=oet.forVerse(source,comparison);
+    }
     if(book==='numbers'&&chapter===26&&verse===1){
       assert.equal(records.length,13,'Numbers 26:1 combined witness changed');
       const first=records.slice(0,3).map((record,i)=>({...record,tokenIndex:i}));
@@ -164,6 +173,22 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
     packet.counts.verses++;
     packet.counts.eligible+=eligible.length;
   }});
+  if(book==='isaiah'){
+    // Hebrew 63:19 is split between two KJV verses. Match its complete source
+    // before projecting either slice; never infer correspondence from a prefix.
+    const a=packet.chapters[63][19],b=packet.chapters[64][1];
+    assert.equal(a.native.length,9);assert.equal(b.native.length,7);
+    const full=[...a.native,...b.native].map((r,tokenIndex)=>({...r,tokenIndex,status:'authoritative'}));
+    const ordered=oet.forVerse({bookId:book,chapter:63,verse:19},full);
+    assert.equal(ordered?.ref,'63:19','Isaiah split source changed');
+    const syntax=nativeSyntax('63:19',full);
+    for(const [row,start,end]of [[a,0,9],[b,9,16]]){
+      const groups=ordered.groups.filter(g=>g.positions.every(i=>i>=start&&i<end));
+      const indices=new Set(groups.flatMap(g=>g.indices));
+      row.oet={ref:'63:19['+start+':'+end+']',terms:ordered.terms.map((term,i)=>indices.has(i)?term:null),groups:groups.map(g=>({...g,positions:g.positions.map(i=>i-start)}))};
+      if(syntax)row.macula={ref:'63:19['+start+':'+end+']',positions:syntax.positions.slice(start,end),nodes:syntax.nodes.filter(n=>n.positions.every(i=>i>=start&&i<end)).map(n=>({...n,positions:n.positions.map(i=>i-start),parts:n.parts.map(([role,ps])=>[role,ps.map(i=>i-start)])}))};
+    }
+  }
   return packet;
 }
 

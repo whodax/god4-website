@@ -29,6 +29,8 @@ for(const [translationId,bookId,chapter,verse] of [['kjv','isaiah',53,5],['web',
     test(`${translationId} ${mode}: unavailable alignment preserves words without overlapping context`,async({page},info)=>{
       await page.setViewportSize({width,height});
       let word=await open(page,translationId,bookId,chapter,verse);
+      // Isaiah is complete: explicitly simulate missing correspondence for this fallback-layout fixture.
+      if(translationId==='kjv')await page.evaluate(()=>{WordStudyAlignment.lookup=()=>null;});
       if(bookId==='john')word=page.locator('#readerContent [data-verse-number="1"] [data-word-study-term="the"]').first();
       if(fullscreen)await toggleReaderFullscreen(page);
       await word.press('Enter');
