@@ -78,7 +78,8 @@ test('Hebrew pastureland points to the positioned noun and its contextual defini
  await expect(page.locator('#wordStudyOriginalTokens')).toHaveAttribute('dir','rtl');
  await expect(page.locator('#wordStudyDefinition')).toHaveText('Open land around the town, set aside for pasture and livestock.');
  await aligned(page).tap();
- await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['suburbs']);
+ // The completed review now includes the conjunction on וּ/מִגְרָשׁ.
+ await expect(page.locator('#wordStudyVerse [data-aligned="true"]')).toHaveText(['and','suburbs']);
  await page.keyboard.press('Escape');
  await expect(word).toBeFocused();
 });

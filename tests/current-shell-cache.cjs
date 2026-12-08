@@ -4,7 +4,7 @@
 const currentShellVersion=117;
 const currentShellRevision='compact-reader-'+currentShellVersion;
 const currentShellCache='god4-shell-'+currentShellRevision;
-const currentAlignmentDigest="3627566313a126278e346f635a25dfa79c37a4c64b9d58d835dbca43d0c35978";
+const currentAlignmentDigest="22b2a4509b7ccf64275629403a6a62f7d5b1b6c0ca6c60d1be46d4665d03b775";
 const currentControllerDigest="f3354ffe9c1bff27dd13e39994bfc590d711f16f9a11cde589692120cea38bc6";
 const currentLoaderDigest='8c96818ff96d7d374314e8b6d221053d0fb1360a691eef837955cc430f78443d';
 

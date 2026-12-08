@@ -287,16 +287,20 @@ test('WEB Exodus 10 identifies Moses as a person and aligns his name in verse 1'
   await expect(page.locator('#wordStudyDefinition')).toHaveText('The man God called to lead the Israelites out of Egypt.');
 });
 
-test('KJV Moses receives the biblical name definition without an exact alignment',async({page})=>{
+test('KJV Moses in completed Exodus receives its contextual name definition and exact Hebrew occurrence',async({page})=>{
   await open(page,'kjv','exodus',2,15);
   const verse=page.locator('#readerContent [data-translation-id="kjv"][data-book-id="exodus"][data-chapter="2"][data-verse-number="15"]');
   const moses=verse.locator('[data-word-study-term="moses"]').first();
   await moses.press('Enter');
   await expect(page.locator('#wordStudyOriginalTokens button').first()).toBeVisible();
   await expect(moses).toHaveAttribute('data-word-study-start','53');
-  await expect(page.locator('#wordStudyDefinition')).toHaveText('The man God called to lead the Israelites out of Egypt.');
-  await expect(page.locator('#wordStudyAlignmentStatus')).toContainText('Exact word alignment is unavailable for this selection');
-  await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(0);
+  await expect(page.locator('#wordStudyDefinition')).toHaveText(/Moses is the name in .*he sought to slay Moses/);
+  const gold=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
+  await expect(gold).toHaveCount(1);
+  await expect(gold).toHaveAttribute('data-original-language-token-index','8');
+  await gold.press('Enter');
+  await expect(moses).toHaveAttribute('data-aligned','true');
+  await expect(verse.locator('[data-word-study-term="moses"]').nth(1)).not.toHaveAttribute('data-aligned','true');
 });
 
 test('KJV Exodus 3:4 waits for exact Hebrew ownership of both mentions of Moses',async({page})=>{

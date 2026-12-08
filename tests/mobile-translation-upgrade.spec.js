@@ -222,7 +222,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
   }
   if(previous.version>=99){
     const controller='/js/word-study/controller.js';
-    const priorController=previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
+    const priorController=previous.version>=116?'cecfcd3978370391dbcde9d77aebcbe9b0df6a5c39d792635552be7e8231a905':previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
       '64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526';
     expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe(priorController);
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);
