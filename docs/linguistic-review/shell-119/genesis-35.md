@@ -916,15 +916,15 @@ Witness SHA-256: `f96121e436496dc8933266790dbf6cc7e00cbb71107752ba486e8b3e4bb108
 |---|---|---|---|
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and he/it was. |
 | 1 | it | 0 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and he/it was. |
-| 2 | came | 0 | came renders and he/it was in the expression “And it came pass was”. |
+| 2 | came | 0 | came renders and he/it was in the expression “And it came pass”. |
 | 3 | to | 11 | Expresses to as the grammatical relation or modifier of the linked expression. Here the source expression is to him/it. |
-| 4 | pass | 0 | pass renders and he/it was in the expression “And it came pass was”. |
+| 4 | pass | 0 | pass renders and he/it was in the expression “And it came pass”. |
 | 5 | as | - | English as introduces the ongoing meal; Hebrew directly describes them making their heart glad. |
 | 6 | her | 2 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is life of her. |
 | 7 | soul | 2 | soul renders life of her in the expression “her soul”. |
-| 8 | was | 0 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is and he/it was. |
+| 8 | was | 1 | Was belongs to was in departing, the English past-progressive rendering of the Hebrew departure infinitive when her life went out. It belongs to that departure clause, not the earlier narrative and it came to pass verb. |
 | 9 | in | 1 | Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is when went out. |
-| 10 | departing | 1 | departing renders when went out in the expression “in departing”. |
+| 10 | departing | 1 | departing renders when went out in the expression “was in departing”. |
 | 11 | for | 3 | Introduces the reason or explanation for the preceding statement, matching the Hebrew ki clause. Here: “soul was in departing for she died that she called his name”. |
 | 12 | she | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is she died. |
 | 13 | died | 4 | To cease living, as said of the people or person here. |

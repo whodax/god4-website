@@ -2069,8 +2069,8 @@
         },
         "14:8": {
           "eligible": 42,
-          "literal": 42,
-          "implicit": 0,
+          "literal": 41,
+          "implicit": 1,
           "unresolved": 0
         },
         "14:9": {
@@ -9547,7 +9547,7 @@
         "14:5": "f0b17c6907134e8f952dd74ad2e342799262f682b844ddebac9de09aa69b9a5d",
         "14:6": "8475f8525863d78b10ebe8cd09bfba743ae8a64d3c3fe56fd2e975ef0aa404d5",
         "14:7": "140da8eb217dbf252d266a3ea98e6cd7f5299eb66aa4a65243fa48442366ed27",
-        "14:8": "7ab2c405403f40044de885820f2b47a73aa7d42f20ad2ea64e9ac5d373ff752f",
+        "14:8": "a714c49c54a831ddcdd169d6c038da157ead9b2d8194b7b6c6a64e69165ed94f",
         "14:9": "4e8340ed34963fdab8baa15c440488251c0f0572a394a95983dd937c098eadac",
         "14:10": "addbff918b6aa6c6962308019aa07413a81af6ee16706397bc30485f19dd6668",
         "14:11": "da4a71b63747f19a1e64033ad1ae2cf0bacccd75694dffe10c3fc0465b1dee17",
@@ -10232,7 +10232,7 @@
         "35:15": "d6d23e98c3458e5d495c72814f1239a9b2481bc90f277e60d7ebff21b74cacd4",
         "35:16": "35a994dc2eb4dd967edb0d42cf405df17c3a3c2e37fe5a8c90906a8f700c8e03",
         "35:17": "71d5c1dccd915653b5d604b383415deddc3b58d3a22d9490d5bb1f42b506e8e3",
-        "35:18": "1d87dc81726778fa6d3a002850a0067cbfb45b3e2a988ec37585458d3bbf07de",
+        "35:18": "5f2fe1dfe8c404774ab53b0a28a4d68221156064498859b1c69ee10b518f3002",
         "35:19": "ae1927369d3ef278f5070afeb6d2f7352f86d079fd2cd89d3208c49ba4463515",
         "35:20": "acdccfcd0cf9ea4e1313a95d921980f0bfa610a9266596da486828ff77b1d7f7",
         "35:21": "a80156855631d5addaa422d9923480e1abce0f656cdee022479e22d7fe375f19",
@@ -10832,8 +10832,8 @@
         "14": {
           "verses": 24,
           "eligible": 587,
-          "literal": 572,
-          "implicit": 15,
+          "literal": 571,
+          "implicit": 16,
           "unresolved": 0
         },
         "15": {
@@ -11089,9 +11089,9 @@
           "unresolved": 0
         }
       },
-      "added": 16913,
-      "newImplicit": 530,
-      "explanations": 31290,
+      "added": 16912,
+      "newImplicit": 531,
+      "explanations": 31289,
       "corrections": [
         {
           "chapter": 1,
@@ -177313,7 +177313,7 @@
     "kjv-reviewed/genesis/11.json": "dae58d469b338f3c2f74062779a3de07c884bd2b86ec0357f9fc1f2ba419027e",
     "kjv-reviewed/genesis/12.json": "7071299138ef1659cb57082d75f3737b6bd78eda4c5d025acae6f6b3c07d4161",
     "kjv-reviewed/genesis/13.json": "53be385fd7a48a54091550b4f32f12fb4c5df05d48b7827e955f9f61bcb410b7",
-    "kjv-reviewed/genesis/14.json": "4b57984a4f26fbbcc05797d52df584dfb49afe950cbe22ff4b3b7a6d2461f5c3",
+    "kjv-reviewed/genesis/14.json": "1fef930fe8a5b5e58340a5239c88fc8cc268d148c61a3c03ea3af433937393a0",
     "kjv-reviewed/genesis/15.json": "c14e50335bda3ba71391c81aba21001ffe0c5110294c42c59526546b3f82717b",
     "kjv-reviewed/genesis/16.json": "69f921e818784c4be4db275e9862a04c9673f050bf82817dec6ce61e158658a1",
     "kjv-reviewed/genesis/17.json": "2c6314e5945476ee6d5c73164af05ed3e9c5449388b9c5c9ebbe90dfaaa6b50c",
@@ -177334,7 +177334,7 @@
     "kjv-reviewed/genesis/32.json": "d01dda4c63fc74df4740de09a33201d57fd4b8e9734675ee4947b4a6548f961e",
     "kjv-reviewed/genesis/33.json": "a46d7e130f1bbd42596f989a0aa47c7ff4a46f21ebbac334535fb5a4fe3dff9f",
     "kjv-reviewed/genesis/34.json": "91ee39517085fba2db8f9b60c11a57054d61e6b38c3e1cc0569a178c9f2d40cb",
-    "kjv-reviewed/genesis/35.json": "be8b2475c4c80f3dba10ce8fe4de1556b4fac2112770c11780a175195f992776",
+    "kjv-reviewed/genesis/35.json": "295826fb6e7bba163c491107b662d5c4137844238eced5980c79110c4057a332",
     "kjv-reviewed/genesis/36.json": "4b97c56a1b6c4924a279ee009a626c92c995d5f9d0ed29db775d323919ef0a3f",
     "kjv-reviewed/genesis/37.json": "c3ca62c9b5d46d8ef47d0a092f4d9768ca1a63ed4fabf1686674c169b92ea781",
     "kjv-reviewed/genesis/38.json": "f4ecd9c3fdfa23ff29d5ed43315aaa9bf27fd895c4b95fd4e08a436ba38d2122",

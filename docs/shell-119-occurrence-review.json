@@ -3526,6 +3526,12 @@
         "definition": "English as introduces the ongoing meal; Hebrew directly describes them making their heart glad.",
         "evidence": "exactReviewedPhrase:complete source inflection frame and full local English phrase from 2-chronicles 25:16"
       },
+      "8": {
+        "owners": [
+          1
+        ],
+        "definition": "Was belongs to was in departing, the English past-progressive rendering of the Hebrew departure infinitive when her life went out. It belongs to that departure clause, not the earlier narrative and it came to pass verb."
+      },
       "11": {
         "owners": [
           3
@@ -13292,6 +13298,10 @@
       }
     },
     "14:8": {
+      "1": {
+        "owners": [],
+        "definition": "Implicit English there is the dummy subject in there went out, an English presentation of the departing kings; Hebrew has no separate location adverb there in this clause."
+      },
       "22": {
         "owners": [
           9
@@ -85155,10 +85165,10 @@
         {
           "ordinal": 1,
           "word": "there",
-          "positions": [
-            0
-          ],
-          "method": "corpusSuggestion"
+          "positions": [],
+          "method": "passage-specific editorial review: Implicit English there is the dummy subject in there went out, an English presentation of the departing kings; Hebrew has no separate location adverb there in this clause.",
+          "owners": [],
+          "definition": "Implicit English there is the dummy subject in there went out, an English presentation of the departing kings; Hebrew has no separate location adverb there in this clause."
         },
         {
           "ordinal": 2,
@@ -230257,9 +230267,13 @@
           "ordinal": 8,
           "word": "was",
           "positions": [
-            0
+            1
           ],
-          "method": "uniqueSource"
+          "method": "passage-specific editorial review: Was belongs to was in departing, the English past-progressive rendering of the Hebrew departure infinitive when her life went out. It belongs to that departure clause, not the earlier narrative and it came to pass verb.",
+          "owners": [
+            1
+          ],
+          "definition": "Was belongs to was in departing, the English past-progressive rendering of the Hebrew departure infinitive when her life went out. It belongs to that departure clause, not the earlier narrative and it came to pass verb."
         },
         {
           "ordinal": 9,

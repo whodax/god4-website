@@ -373,8 +373,8 @@ Witness SHA-256: `5f4032fbdfbd93869234b80144cf64f77540031ab11adcdf2857aaffe082a1
 | English ordinals | Occurrences | Source positions | Explanation |
 |---|---|---|---|
 | 0 | And | 0 | Joins this clause or expression to the preceding one. Here the source expression is and he/it went out. |
-| 1 | there | 0 | there renders and he/it went out in the expression “And there went out”. |
-| 2 | went | 0 | went renders and he/it went out in the expression “And there went out”. |
+| 1 | there | - | Implicit English there is the dummy subject in there went out, an English presentation of the departing kings; Hebrew has no separate location adverb there in this clause. |
+| 2 | went | 0 | went renders and he/it went out in the expression “And went out”. |
 | 3 | out | 0 | Expresses out as the grammatical relation or modifier of the linked expression. Here the source expression is and he/it went out. |
 | 4 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the king of. |
 | 5 | king | 1 | king renders the king of in the expression “the king”. |

@@ -135,6 +135,13 @@ for(const [bookId,chapter,verse] of [['isaiah',53,5],['genesis',1,2],['genesis',
         await expect(tokens).toHaveAttribute('aria-label',/Hebrew, token 14$/);
         await tokens.press('Enter');
         await expect(row.locator('[data-aligned="true"]')).toHaveText(['of','the','waters']);
+      }else if(bookId==='genesis'&&index===0&&((chapter===35&&verse===18)||(chapter===14&&verse===8))){
+        expect(text).toBe('And');
+        await expect(alignment).toContainText('Verified phrase alignment');
+        await expect(tokens).toHaveCount(1);
+        await expect(tokens).toHaveAttribute('data-original-language-token-index','0');
+        await tokens.press('Enter');
+        await expect(row.locator('[data-aligned="true"]')).toHaveText(chapter===35?['And','it','came','pass']:['And','went','out']);
       }else if(bookId==='genesis'&&chapter===14&&verse===8&&index===picks.length-1){
         await expect(alignment).toContainText('CrossWire KJV English and Berean phrase agreement');
         await expect(tokens).toHaveCount(1);
