@@ -23,10 +23,14 @@ async function main(){
     while(next<files.length){const file=files[next++];try{await request(file);matched++;}catch(error){failures.push({file,error:error.message});}}
   }));
   const exposure=[];
-  for(const route of ['/tools/build-runtime.cjs','/tools/build-kjv-catalog-route.js','/tests/word-study-alignment.unit.js','/docs/shell-110-word-study.md','/workers/tts-rate-limit/worker.js','/functions/api/tts.js','/package.json','/wrangler.toml','/.git/config','/does-not-exist','/api/tts']){
+  for(const route of ['/tools/build-runtime.cjs','/tools/build-kjv-catalog-route.js','/tools/word-study-book-reviews/genesis.json','/tests/word-study-alignment.unit.js','/docs/shell-110-word-study.md','/docs/shell-119-word-study.md','/AGENTS.md','/workers/tts-rate-limit/worker.js','/functions/api/tts.js','/package.json','/wrangler.toml','/.git/config','/does-not-exist','/api/tts']){
     const response=await fetch(origin+route),body=await response.text();
     exposure.push({route,status:response.status,bytes:Buffer.byteLength(body),custom404:body.includes('Page not found — GOD4.us'),json:response.headers.get('content-type')?.includes('application/json')});
     if(route==='/api/tts'?response.status!==405:response.status!==404)failures.push({file:route,error:'Unexpected public route status '+response.status});
+    if(route==='/api/tts'){
+      try{JSON.parse(body);if(!response.headers.get('content-type')?.includes('application/json'))throw Error();}
+      catch{failures.push({file:route,error:'Expected a JSON API response body'});}
+    }else if(!body.includes('Page not found — GOD4.us'))failures.push({file:route,error:'Expected the actual custom 404 response body'});
   }
   const response=await fetch(origin+'/');
   const report={preview:origin,runtime:manifest.revision,checked:files.length,matched,failures,

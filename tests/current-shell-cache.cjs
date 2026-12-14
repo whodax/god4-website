@@ -1,7 +1,7 @@
 'use strict';
 
 // The active runtime may advance while upgrade tests retain many historical workers.
-const currentShellVersion=118;
+const currentShellVersion=119;
 const currentShellRevision='compact-reader-'+currentShellVersion;
 const currentShellCache='god4-shell-'+currentShellRevision;
 const currentAlignmentDigest="571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52";

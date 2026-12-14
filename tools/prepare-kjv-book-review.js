@@ -19,6 +19,10 @@ function sourcePassage(context){
   const {bookId,chapter,verse}=context;
   // The KJV and Hebrew witnesses divide these passages at different points.
   // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='genesis'){
+    if(chapter===31&&verse===55)return {...context,chapter:32,verse:1};
+    if(chapter===32)return {...context,verse:verse+1};
+  }
   if(bookId==='isaiah'){
     if(chapter===9)return verse===1?{...context,chapter:8,verse:23}:{...context,verse:verse-1};
     if(chapter===64)return verse===1?{...context,chapter:63,verse:19}:{...context,verse:verse-1};
@@ -105,6 +109,14 @@ function readSyntax(directory,book){
   };
 }
 
+function genesisPrimaryWitness(ref,records){
+  const projection=require('../docs/shell-119-genesis-witness-projection.json').verses[ref];
+  if(!projection)return null;
+  assert.deepEqual(records.map(r=>[r.surface,r.strongsNumber,r.morphology,r.language]),projection.installed,'Genesis installed apparatus witness drift '+ref);
+  const positions=projection.primaryPositions;
+  return {positions,records:positions.map((position,tokenIndex)=>({...records[position],tokenIndex}))};
+}
+
 async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
   const rank=rankedBooks.indexOf(book)+1;
   assert.ok(rank,'Pass a KJV Old Testament book ID');
@@ -128,6 +140,20 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
     const source=sourcePassage(context);
     let positioned=oet.forVerse(source,records);
     let syntax=nativeSyntax(source.chapter+':'+source.verse,records);
+    if(book==='genesis'){
+      const projection=genesisPrimaryWitness(ref,records);
+      if(projection){
+        const {positions,records:primary}=projection;
+        positioned=oet.forVerse(source,primary);
+        if(positioned)positioned={...positioned,groups:positioned.groups.map(g=>({...g,positions:g.positions.map(i=>positions[i])}))};
+        const matched=nativeSyntax(source.chapter+':'+source.verse,primary);
+        syntax=null;
+        if(matched){
+          const trusted=Array(records.length).fill(null);positions.forEach((position,i)=>{trusted[position]=matched.positions[i];});
+          syntax={...matched,positions:trusted,nodes:matched.nodes.map(node=>({...node,positions:node.positions.map(i=>positions[i]),parts:node.parts.map(([role,ps])=>[role,ps.map(i=>positions[i])])}))};
+        }
+      }
+    }
     if(book==='isaiah'&&chapter===44&&verse===14){
       // The small-letter wrapper is WLC annotation; preserve the raw witness.
       const comparison=records.map(r=>({...r,surface:r.surface.replace(/<seg type="x-small">([^<>]*)<\/seg>/g,'$1')}));
@@ -204,4 +230,4 @@ if(require.main===module){
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }
 
-module.exports={prepare,sourcePassage};
+module.exports={prepare,sourcePassage,genesisPrimaryWitness};
