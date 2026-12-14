@@ -19,6 +19,10 @@ function sourcePassage(context){
   const {bookId,chapter,verse}=context;
   // The KJV and Hebrew witnesses divide these passages at different points.
   // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='ezekiel'){
+    if(chapter===20&&verse>=45)return {...context,chapter:21,verse:verse-44};
+    if(chapter===21)return {...context,verse:verse+5};
+  }
   if(bookId==='genesis'){
     if(chapter===31&&verse===55)return {...context,chapter:32,verse:1};
     if(chapter===32)return {...context,verse:verse+1};
