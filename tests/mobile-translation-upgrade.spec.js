@@ -116,7 +116,8 @@ for(const previous of [
   {version:117,commit:'800a7b59a8e6d298534050b18b6cda078fc3284c',assets:52},
   {version:118,commit:'b0c44a41c729b639cc81167b341684d7a440520f',assets:52},
   {version:119,commit:'2297bfba984d5ee297b582324d55b524d186240e',assets:52},
-  {version:120,commit:'c33a8dabae3035fe1568878e746552010c7bd2fd',assets:52}
+  {version:120,commit:'c33a8dabae3035fe1568878e746552010c7bd2fd',assets:52},
+  {version:121,commit:'a4145bba91d1a523126dcfc7582f20a3d99fbe33',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -225,7 +226,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
   if(previous.version>=118){
-    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
+    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
     expect(normalizeSource(current[alignmentPath])).not.toBe(normalizeSource(prior[alignmentPath]));
     expect(normalizeSource(Buffer.from(worker))).not.toBe(normalizeSource(prior['/sw.js']));
     for(const chapter of [1,35,50]){
@@ -235,6 +236,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
       else expect(normalizeSource(fs.readFileSync(path.join(root,file)))).toBe(normalizeSource(accepted));
     }
   }
+  if(previous.version===121){for(const chapter of [1,78,119,150]){const file='data/word-study/alignment/kjv-reviewed/psalms/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).toBe(normalizeSource(accepted));}for(const chapter of [1,10,31,52]){const file='data/word-study/alignment/kjv-reviewed/jeremiah/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));}}
   if(previous.version===120){for(const chapter of [1,21,48]){const file='data/word-study/alignment/kjv-reviewed/ezekiel/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).toBe(normalizeSource(accepted));}for(const chapter of [1,78,119,150]){const file='data/word-study/alignment/kjv-reviewed/psalms/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));}}
   if(previous.version===119){for(const chapter of [1,21,48]){const file='data/word-study/alignment/kjv-reviewed/ezekiel/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));}}
   if(previous.version>=99){
