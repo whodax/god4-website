@@ -1,3 +1,5 @@
+> Historical pause record. Shell 120 has since completed engineering verification and development publication; see the [final report](shell-120-word-study.md). Physical Android checks and independent human review retain their separately documented status.
+
 # Shell 120 — resumable Ezekiel checkpoint
 
 Continue from accepted Shell 119 documentation `e3313264137f4e0dc5ab40a11100b2b4b638b7d9`, runtime `2297bfba984d5ee297b582324d55b524d186240e`. Both Shell 119 physical Android checks are owner-confirmed passed in PR #131; do not repeat them.
@@ -29,3 +31,7 @@ Research session `91368` completed successfully; pipeline exit 0. Source audit: 
 ## Resumed adjudication and compiled checkpoint
 
 The earlier open-case counts above describe the first pause only. All 1,273 verses have now been adjudicated and compiled: 37,904 eligible occurrences, 36,840 literal correspondences, 1,064 implicit or interpretive occurrences and zero unresolved. All 133 source reading cases have dispositions; 71 selected traditional forms are guarded separately. Final repeated-word and bare-object-marker audits have zero unresolved candidates. All 679 accepted prior chapter hashes and all 729 reproducible compiler outputs verify. Engineering browser and hosted verification remains pending at this checkpoint; no independent human approval is claimed. See the final Shell 120 report for publication status.
+
+## Verified development closeout
+
+Runtime `c33a8dabae3035fe1568878e746552010c7bd2fd` is published at https://e6ee391c.god4-us.pages.dev/#companion. All 894 selected local cases have passing final results (one initial setup timeout has a passing unchanged focused rerun; its cause remains unconfirmed), with 104 hosted cases, 631 unit checks and 15,889 matching hosted bodies. Startup remains 282,532 decoded bytes under the unchanged 290,914 ceiling. The final report documents source evidence, preserved coverage, production gates and the only two new physical Android checks. No subsequent Shell is started.

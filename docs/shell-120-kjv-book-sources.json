@@ -72,7 +72,7 @@
   "alternateReadings": {
     "count": 71,
     "sourceCases": 133,
-    "architecture": "Separately guarded virtual traditional-reading records. Book, translation, original-language edition, full primary tuple and witness length must match; written source tuples remain unchanged.",
+    "architecture": "Separately guarded virtual traditional-reading records. Exact KJV book, chapter, verse, selected English spans, source tuple and witness length must match; the full catalog lookup additionally checks the complete authoritative installed witness. Written source tuples remain unchanged.",
     "records": {
       "ezekiel:1:8": [
         {
