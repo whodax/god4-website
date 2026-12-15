@@ -25,3 +25,7 @@ Scope remains Ezekiel only: 48 chapters, 1,273 verses, 37,904 eligible occurrenc
 7. Keep PR #131 open/draft and Issue #132's independent human linguistic review and 73 historical regression failures as production-release requirements. Request at most two new Shell 120 Android checks after verified publication.
 
 Research session `91368` completed successfully; pipeline exit 0. Source audit: `.shell-111/shell120/verify-source-boundaries.cjs`. Focused unit evidence: `.shell-111/shell120/source-unit.log`. Installed browser path, compiler base, deployment allowlist, diagnostics and all prior functionality remain unchanged.
+
+## Resumed adjudication and compiled checkpoint
+
+The earlier open-case counts above describe the first pause only. All 1,273 verses have now been adjudicated and compiled: 37,904 eligible occurrences, 36,840 literal correspondences, 1,064 implicit or interpretive occurrences and zero unresolved. All 133 source reading cases have dispositions; 71 selected traditional forms are guarded separately. Final repeated-word and bare-object-marker audits have zero unresolved candidates. All 679 accepted prior chapter hashes and all 729 reproducible compiler outputs verify. Engineering browser and hosted verification remains pending at this checkpoint; no independent human approval is claimed. See the final Shell 120 report for publication status.

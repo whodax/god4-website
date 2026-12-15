@@ -114,7 +114,8 @@ for(const previous of [
   {version:115,commit:'2713fc4b68e45dc693cbd6ff71ef46a0bb012949',assets:52},
   {version:116,commit:'953a8a24c9bb1e06a77915facf520f5b5bf769c0',assets:52},
   {version:117,commit:'800a7b59a8e6d298534050b18b6cda078fc3284c',assets:52},
-  {version:118,commit:'b0c44a41c729b639cc81167b341684d7a440520f',assets:52}
+  {version:118,commit:'b0c44a41c729b639cc81167b341684d7a440520f',assets:52},
+  {version:119,commit:'2297bfba984d5ee297b582324d55b524d186240e',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -218,20 +219,22 @@ test('the new shell preserves activation, Bible caches and the exact required as
       .toBe(digest(/\.(?:png|woff2)$/.test(fileFor(asset))?prior54(asset):Buffer.from(normalizeSource(prior54(asset)))));
   }
   function prior54(asset){return execFileSync('git',['show',production54+':'+fileFor(asset)],{cwd:root});}
-  for(const asset of previous.version>=118?[]:previous.version>=99?[alignmentPath]:previous.version>=91?[alignmentPath,"/js/word-study/controller.js"]:previous.version>=80?[alignmentPath,"/js/word-study/controller.js","/css/companion.css"]:previous.version>=77?[alignmentPath]:previous.version>=75?[alignmentPath,'/js/word-study/controller.js']:previous.version===74?[alignmentPath,'/css/companion.css']:previous.version>=72?[lexiconProviderPath,'/js/word-study/controller.js']:previous.version===71?[alignmentPath]:previous.version===70?['/','/js/word-study/controller.js','/css/companion.css']:previous.version===69?[alignmentPath,dictionaryPath,'/js/word-study/controller.js','/css/companion.css']:previous.version===68?[alignmentPath,dictionaryPath,'/js/word-study/controller.js']:previous.version===67?['/js/word-study/controller.js']:previous.version>=65?[alignmentPath,dictionaryPath]:previous.version===64?Object.keys(wordStudyPins):previous.version===63?['/css/layout.css']:previous.version>=59?['/']:previous.version===58?['/','/css/components.css','/js/app.js']:previous.version===56?Object.keys(narrationPins):previous.version===55?['/','/js/app.js']:previous.version===54?['/','/css/layout.css','/js/app.js']:previous.version===53?['/','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js','/js/word-study/controller.js']:['/','/css/companion.css','/js/bible/reader.js','/js/bible/speech.js','/js/bible/cloud-tts.js','/js/storage/user-data.js',...(previous.version>=44?[runtimePath]:[])]){
+  for(const asset of previous.version>=99?[alignmentPath]:previous.version>=91?[alignmentPath,"/js/word-study/controller.js"]:previous.version>=80?[alignmentPath,"/js/word-study/controller.js","/css/companion.css"]:previous.version>=77?[alignmentPath]:previous.version>=75?[alignmentPath,'/js/word-study/controller.js']:previous.version===74?[alignmentPath,'/css/companion.css']:previous.version>=72?[lexiconProviderPath,'/js/word-study/controller.js']:previous.version===71?[alignmentPath]:previous.version===70?['/','/js/word-study/controller.js','/css/companion.css']:previous.version===69?[alignmentPath,dictionaryPath,'/js/word-study/controller.js','/css/companion.css']:previous.version===68?[alignmentPath,dictionaryPath,'/js/word-study/controller.js']:previous.version===67?['/js/word-study/controller.js']:previous.version>=65?[alignmentPath,dictionaryPath]:previous.version===64?Object.keys(wordStudyPins):previous.version===63?['/css/layout.css']:previous.version>=59?['/']:previous.version===58?['/','/css/components.css','/js/app.js']:previous.version===56?Object.keys(narrationPins):previous.version===55?['/','/js/app.js']:previous.version===54?['/','/css/layout.css','/js/app.js']:previous.version===53?['/','/css/components.css','/js/app.js','/css/companion.css','/js/bible/reader.js',runtimePath,'/js/bible/speech.js','/js/bible/compare.js','/js/word-study/controller.js']:['/','/css/companion.css','/js/bible/reader.js','/js/bible/speech.js','/js/bible/cloud-tts.js','/js/storage/user-data.js',...(previous.version>=44?[runtimePath]:[])]){
     const replacement=current[asset]??fs.readFileSync(path.join(root,fileFor(asset)));
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
-  if(previous.version===118){
-    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(currentAlignmentDigest);
-    expect(normalizeSource(current[alignmentPath])).toBe(normalizeSource(prior[alignmentPath]));
+  if(previous.version>=118){
+    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe('571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
+    expect(normalizeSource(current[alignmentPath])).not.toBe(normalizeSource(prior[alignmentPath]));
     expect(normalizeSource(Buffer.from(worker))).not.toBe(normalizeSource(prior['/sw.js']));
     for(const chapter of [1,35,50]){
       const file='data/word-study/alignment/kjv-reviewed/genesis/'+chapter+'.json';
       const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});
-      expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));
+      if(previous.version===118)expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));
+      else expect(normalizeSource(fs.readFileSync(path.join(root,file)))).toBe(normalizeSource(accepted));
     }
   }
+  if(previous.version===119){for(const chapter of [1,21,48]){const file='data/word-study/alignment/kjv-reviewed/ezekiel/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));}}
   if(previous.version>=99){
     const controller='/js/word-study/controller.js';
     const priorController=previous.version>=118?'ed8df439cf12153153140cfd336c8afe7663aabb147d35fe6fffe543ce1f89e1':previous.version>=117?'f3354ffe9c1bff27dd13e39994bfc590d711f16f9a11cde589692120cea38bc6':previous.version>=116?'cecfcd3978370391dbcde9d77aebcbe9b0df6a5c39d792635552be7e8231a905':previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':

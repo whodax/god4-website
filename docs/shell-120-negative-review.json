@@ -1,0 +1,392 @@
+{
+  "names": [
+    {
+      "ref": "21:9",
+      "ordinal": 9,
+      "word": "LORD",
+      "positions": [
+        6
+      ],
+      "source": [
+        [
+          "אֲדֹנָ֑/י",
+          "H136"
+        ]
+      ],
+      "disposition": "No is the proper city name, not an English negative."
+    }
+  ],
+  "negatives": [
+    {
+      "ref": "12:24",
+      "ordinal": 9,
+      "word": "nor",
+      "positions": [
+        7
+      ],
+      "source": [
+        [
+          "וּ/מִקְסַ֣ם",
+          "H4738",
+          "HC/Ncmsc"
+        ]
+      ],
+      "explanation": "Nor renders the coordinating prefix within the scope of the earlier negative.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "14:16",
+      "ordinal": 17,
+      "word": "neither",
+      "positions": [
+        9
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "Neither renders if in the negative oath formula: the oath solemnly denies delivering sons.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "14:16",
+      "ordinal": 19,
+      "word": "nor",
+      "positions": [
+        11
+      ],
+      "source": [
+        [
+          "וְ/אִם",
+          "H518",
+          "HC/C"
+        ]
+      ],
+      "explanation": "Nor renders the coordinated second if in the same negative oath formula.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "14:18",
+      "ordinal": 19,
+      "word": "nor",
+      "positions": [
+        12
+      ],
+      "source": [
+        [
+          "וּ/בָנ֑וֹת",
+          "H1323",
+          "HC/Ncfpa"
+        ]
+      ],
+      "explanation": "Connects daughters as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “deliver neither sons nor daughters but they only shall be delivered”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "14:20",
+      "ordinal": 18,
+      "word": "neither",
+      "positions": [
+        9
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "Neither renders the first if in the oath formula denying rescue of a son.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "14:20",
+      "ordinal": 20,
+      "word": "nor",
+      "positions": [
+        11
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "Nor renders the second if in the oath formula denying rescue of a daughter.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "16:48",
+      "ordinal": 11,
+      "word": "not",
+      "positions": [
+        5
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "Not renders if in the negative oath formula, solemnly denying that Sodom acted as Jerusalem did.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "16:48",
+      "ordinal": 14,
+      "word": "nor",
+      "positions": [
+        10
+      ],
+      "source": [
+        [
+          "וּ/בְנוֹתֶ֑י/הָ",
+          "H1323",
+          "HC/Ncfpc/Sp3fs"
+        ]
+      ],
+      "explanation": "Connects daughters as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “not done she nor her daughters as thou hast done thou”.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "16:51",
+      "ordinal": 0,
+      "word": "Neither",
+      "positions": [
+        0
+      ],
+      "source": [
+        [
+          "וְ/שֹׁ֣מְר֔וֹן",
+          "H8111",
+          "HC/Np"
+        ]
+      ],
+      "explanation": "Connects Samaria as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “Neither hath Samaria committed half of thy sins”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "20:3",
+      "ordinal": 34,
+      "word": "not",
+      "positions": [
+        18
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "Not renders if in the negative oath formula, denying that God will allow consultation.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "20:31",
+      "ordinal": 48,
+      "word": "not",
+      "positions": [
+        21
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "Not renders if in the negative oath formula, denying consultation.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "29:11",
+      "ordinal": 8,
+      "word": "nor",
+      "positions": [
+        5
+      ],
+      "source": [
+        [
+          "וְ/רֶ֥גֶל",
+          "H7272",
+          "HC/Ncfsc"
+        ]
+      ],
+      "explanation": "Connects foot as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “pass through it nor foot of beast shall pass through it”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "30:14",
+      "ordinal": 17,
+      "word": "No",
+      "positions": [
+        8
+      ],
+      "source": [
+        [
+          "בְּ/נֹֽא",
+          "H4996",
+          "HR/Np"
+        ]
+      ],
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "30:15",
+      "ordinal": 20,
+      "word": "No",
+      "positions": [
+        9
+      ],
+      "source": [
+        [
+          "נֹֽא",
+          "H4996",
+          "HNp"
+        ]
+      ],
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "30:16",
+      "ordinal": 13,
+      "word": "No",
+      "positions": [
+        6
+      ],
+      "source": [
+        [
+          "וְ/נֹ֖א",
+          "H4996",
+          "HC/Np"
+        ]
+      ],
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "32:13",
+      "ordinal": 23,
+      "word": "nor",
+      "positions": [
+        12
+      ],
+      "source": [
+        [
+          "וּ/פַרְס֥וֹת",
+          "H6541",
+          "HC/Ncfpc"
+        ]
+      ],
+      "explanation": "Connects hoofs as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “them any more nor the hoofs of beasts trouble them”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "33:11",
+      "ordinal": 12,
+      "word": "no",
+      "positions": [
+        7
+      ],
+      "source": [
+        [
+          "אִם",
+          "H518",
+          "HC"
+        ]
+      ],
+      "explanation": "No renders if in the negative oath formula, solemnly denying delight in the wicked person’s death.",
+      "disposition": "Oath or conditional construction rendered by an English negative; no invented independent negative particle."
+    },
+    {
+      "ref": "34:28",
+      "ordinal": 11,
+      "word": "neither",
+      "positions": [
+        5
+      ],
+      "source": [
+        [
+          "וְ/חַיַּ֥ת",
+          "H2416",
+          "HC/Ncfsc"
+        ]
+      ],
+      "explanation": "Connects beast as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “to the heathen neither shall the beast of the land devour”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "43:7",
+      "ordinal": 50,
+      "word": "nor",
+      "positions": [
+        26
+      ],
+      "source": [
+        [
+          "וּ/מַלְכֵי/הֶם֙",
+          "H4428",
+          "HC/Ncmpc/Sp3mp"
+        ]
+      ],
+      "explanation": "Connects kings as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “defile neither they nor their kings by their whoredom nor by”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "43:7",
+      "ordinal": 56,
+      "word": "nor",
+      "positions": [
+        28
+      ],
+      "source": [
+        [
+          "וּ/בְ/פִגְרֵ֥י",
+          "H6297",
+          "HC/R/Ncmpc"
+        ]
+      ],
+      "explanation": "Connects carcases as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “by their whoredom nor by the carcases of their kings in”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "44:9",
+      "ordinal": 10,
+      "word": "nor",
+      "positions": [
+        9
+      ],
+      "source": [
+        [
+          "וְ/עֶ֣רֶל",
+          "H6189",
+          "HC/Aamsc"
+        ]
+      ],
+      "explanation": "Connects uncircumcised as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “uncircumcised in heart nor uncircumcised in flesh shall enter into my”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    },
+    {
+      "ref": "44:22",
+      "ordinal": 9,
+      "word": "nor",
+      "positions": [
+        1
+      ],
+      "source": [
+        [
+          "וּ/גְרוּשָׁ֔ה",
+          "H1644",
+          "HC/Vqsfsa"
+        ]
+      ],
+      "explanation": "Connects put as an alternative in this English list; the Hebrew expression carries the coordinating prefix. Here: “wives a widow nor her that is put away but they”.",
+      "disposition": "Coordinating prefix inherits the negative force of the local clause; source prefix and clause context checked."
+    }
+  ]
+}
