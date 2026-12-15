@@ -19,6 +19,8 @@ function sourcePassage(context){
   const {bookId,chapter,verse}=context;
   // The KJV and Hebrew witnesses divide these passages at different points.
   // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='jeremiah'&&chapter===9)return verse===1?
+    {...context,chapter:8,verse:23}:{...context,verse:verse-1};
   if(bookId==='psalms'){
     const mapped=require('../docs/shell-121-psalms-witness-segments.json').mapping[chapter+':'+verse];
     assert.ok(mapped,'Unverified Psalms comparison boundary');
