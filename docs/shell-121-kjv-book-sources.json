@@ -1661,13 +1661,16 @@
       ]
     }
   },
-  "reviewStatus": "Partial engineering research checkpoint. No new Psalms runtime catalog published. Independent qualified human linguistic review outstanding as a production-release requirement, not a development blocker.",
+  "reviewStatus": "All 150 Psalms compiled and runtime-inventory adjudicated with zero unresolved eligible occurrences. Automated engineering verification is distinct from linguistic accuracy verification. Qualified independent human linguistic review remains an outstanding production-release requirement and does not block continued development.",
   "historicalRegressionFailures": 73,
   "uncertainties": [
     "Poetic and musical technical terms retain qualified senses; no exact ancient performance instruction is claimed.",
     "KJV Psalm 22:16 they pierced is not fabricated as a verb in the installed like a lion reading.",
     "Psalm 40:6 opened is the KJV interpretation of dug in the ears image; no body word is imported from a different witness.",
-    "Psalm 139:16 keeps the written negative rather than substituting traditional to him; temporal and unformed-substance interpretations are distinguished."
+    "Psalm 139:16 keeps the written negative rather than substituting traditional to him; temporal and unformed-substance interpretations are distinguished.",
+    "Installed morphology and lexical identifiers can disagree with comparison glosses or the KJV construal. Such cases retain the pinned tuple and an explicit qualification; no source annotation is silently rewritten.",
+    "Implicit words and interpretive or different-reading English constructions do not acquire fabricated Hebrew gold correspondences.",
+    "The KJV negative readings in conditional oath formulas are explained as idioms, not relabeled as ordinary written negative particles."
   ],
   "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded.",
   "traditionalReadingDispositions": [
