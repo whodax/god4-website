@@ -12249,6 +12249,13 @@
       }
     },
     "2:12": {
+      "2": {
+        "owners": [
+          1
+        ],
+        "definition": "Son follows the KJV’s royal-heir reading of bar, supported by the installed H1248 lexeme. This is not the ordinary Hebrew ben used in verse 7. The Aramaic-related son interpretation and the alternative Hebrew purity or sincere-homage interpretation are disputed; neither is presented as independently settled, and the installed Hebrew language label remains unchanged.",
+        "evidence": "Pinned MorphHB H1248; public-domain Strong explanation royal heir; JPS 1917 comparison; NET Psalm 2:12 translator note https://classic.net.bible.org/verse.php?book=Psa&chapter=2&verse=12"
+      },
       "25": {
         "owners": [
           12
@@ -33226,7 +33233,12 @@
           "positions": [
             1
           ],
-          "method": "existing"
+          "method": "passage-specific editorial review: Pinned MorphHB H1248; public-domain Strong explanation royal heir; JPS 1917 comparison; NET Psalm 2:12 translator note https://classic.net.bible.org/verse.php?book=Psa&chapter=2&verse=12",
+          "owners": [
+            1
+          ],
+          "definition": "Son follows the KJV’s royal-heir reading of bar, supported by the installed H1248 lexeme. This is not the ordinary Hebrew ben used in verse 7. The Aramaic-related son interpretation and the alternative Hebrew purity or sincere-homage interpretation are disputed; neither is presented as independently settled, and the installed Hebrew language label remains unchanged.",
+          "evidence": "Pinned MorphHB H1248; public-domain Strong explanation royal heir; JPS 1917 comparison; NET Psalm 2:12 translator note https://classic.net.bible.org/verse.php?book=Psa&chapter=2&verse=12"
         },
         {
           "ordinal": 3,
@@ -33440,7 +33452,7 @@
           "method": "uniqueSource"
         }
       ],
-      "changed": 18
+      "changed": 19
     },
     "3:1": {
       "sourceRef": "3:1[0:6];3:2[0:7]",

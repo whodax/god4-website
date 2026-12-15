@@ -2354,5 +2354,21 @@
       "reason": "His hosts are God’s heavenly armies or assembled heavenly company, called to praise him. The traditional noun is plural; the written noun is singular.",
       "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
     }
+  ],
+  "additionalReadingQualifications": [
+    {
+      "reference": "psalms 2:12",
+      "englishOrdinal": 2,
+      "primaryPosition": 1,
+      "primaryLexeme": "H1248",
+      "status": "KJV royal-heir correspondence retained; disputed son/purity interpretation qualified",
+      "evidence": [
+        "Pinned MorphHB/WLC tuple",
+        "Public-domain Strong H1248 royal-heir explanation",
+        "Pinned JPS 1917 comparison",
+        "https://classic.net.bible.org/verse.php?book=Psa&chapter=2&verse=12"
+      ],
+      "independentHumanApproval": false
+    }
   ]
 }

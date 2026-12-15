@@ -411,7 +411,7 @@ Witness SHA-256: `ecd5918d144c2508566983c86cbc15a7f97bab7922f3db3eb49a1cdab9cdd8
 |---|---|---|---|
 | 0 | Kiss | 0 | Kiss renders kiss in the expression “Kiss”. |
 | 1 | the | 1 | Identifies the particular person, object or class named in the linked expression. Here the source expression is son. |
-| 2 | Son | 1 | Son renders son in the expression “the Son”. |
+| 2 | Son | 1 | Son follows the KJV’s royal-heir reading of bar, supported by the installed H1248 lexeme. This is not the ordinary Hebrew ben used in verse 7. The Aramaic-related son interpretation and the alternative Hebrew purity or sincere-homage interpretation are disputed; neither is presented as independently settled, and the installed Hebrew language label remains unchanged. |
 | 3 | lest | 2 | lest renders lest in the expression “lest”. |
 | 4 | he | 3 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he should be angry. |
 | 5 | be | 3 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is he should be angry. |
