@@ -19,6 +19,11 @@ function sourcePassage(context){
   const {bookId,chapter,verse}=context;
   // The KJV and Hebrew witnesses divide these passages at different points.
   // The ordered native-token check remains authoritative for each comparison.
+  if(bookId==='psalms'){
+    const mapped=require('../docs/shell-121-psalms-witness-segments.json').mapping[chapter+':'+verse];
+    assert.ok(mapped,'Unverified Psalms comparison boundary');
+    const [c,v]=mapped.split(':').map(Number);return {...context,chapter:c,verse:v};
+  }
   if(bookId==='ezekiel'){
     if(chapter===20&&verse>=45)return {...context,chapter:21,verse:verse-44};
     if(chapter===21)return {...context,verse:verse+5};
@@ -121,6 +126,13 @@ function genesisPrimaryWitness(ref,records){
   return {positions,records:positions.map((position,tokenIndex)=>({...records[position],tokenIndex}))};
 }
 
+function psalmsWitnessProjection(ref,records){
+  const projection=require('../docs/shell-121-psalms-witness-segments.json').projections[ref];
+  if(!projection)return null;
+  assert.deepEqual(records.map(n=>[n.surface,n.strongsNumber,n.morphology,n.language]),projection.installed,'Psalms segmented witness drift '+ref);
+  return projection;
+}
+
 async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
   const rank=rankedBooks.indexOf(book)+1;
   assert.ok(rank,'Pass a KJV Old Testament book ID');
@@ -195,6 +207,28 @@ async function prepare(book,oetDirectory,syntaxDirectory,reviewDirectory){
       const x=nativeSyntax('20:42',first),y=nativeSyntax('21:1',second);
       if(x?.ref==='20:42'&&y?.ref==='21:1')syntax={ref:'20:42;21:1',positions:[...x.positions,...y.positions],nodes:[...x.nodes,...y.nodes.map(node=>({...node,positions:node.positions.map(p=>p+22),parts:node.parts.map(([role,positions])=>[role,positions.map(p=>p+22)])}))]};
     }
+    if(book==='psalms'){
+      const projection=psalmsWitnessProjection(ref,records);
+      if(projection){
+        assert.deepEqual(records.map(n=>[n.surface,n.strongsNumber,n.morphology,n.language]),projection.installed,'Psalms segmented witness drift '+ref);
+        const terms=[],groups=[],positions=Array(records.length).fill(null),nodes=[],oetRefs=[],syntaxRefs=[];
+        for(const seg of projection.segments){
+          const [sc,sv]=seg.source.split(':').map(Number);
+          const full=seg.sourceWitness.map(([surface,strongsNumber,morphology,language],tokenIndex)=>({surface,strongsNumber,morphology,language,tokenIndex,status:'authoritative'}));
+          assert.deepEqual(full.slice(seg.start,seg.end).map(n=>[n.surface,n.strongsNumber,n.morphology,n.language]),projection.installed.slice(seg.installedStart,seg.installedStart+seg.end-seg.start),'Psalms projected tuple drift '+ref);
+          const a=oet.forVerse({bookId:book,chapter:sc,verse:sv},full),b=nativeSyntax(seg.source,full),shift=seg.installedStart-seg.start;
+          if(a){const selected=a.groups.filter(g=>g.positions.every(i=>i>=seg.start&&i<seg.end)),ids=new Set(selected.flatMap(g=>g.indices)),offset=terms.length;terms.push(...a.terms.map((t,i)=>ids.has(i)?t:null));groups.push(...selected.map(g=>({...g,positions:g.positions.map(i=>i+shift),indices:g.indices.map(i=>i+offset)})));oetRefs.push(a.ref+'['+seg.start+':'+seg.end+']');}
+          if(b){for(let i=seg.start;i<seg.end;i++)positions[i+shift]=b.positions[i];nodes.push(...b.nodes.filter(n=>n.positions.every(i=>i>=seg.start&&i<seg.end)).map(n=>({...n,positions:n.positions.map(i=>i+shift),parts:n.parts.map(([role,ps])=>[role,ps.map(i=>i+shift)])})));syntaxRefs.push(b.ref+'['+seg.start+':'+seg.end+']');}
+        }
+        positioned=groups.length?{terms,groups,ref:oetRefs.join(';')}:null;
+        syntax=syntaxRefs.length?{positions,nodes,ref:syntaxRefs.join(';')}:null;
+      }
+      if(chapter===80&&verse===13){
+        assert.deepEqual(records[2]&&[records[2].surface,records[2].strongsNumber,records[2].morphology,records[2].language],['מִ/יָּ֑<seg type="x-suspended">עַ</seg>ר','H3293','HR/Ncmsa','hebrew'],'Psalm 80 suspended-letter annotation changed');
+        const plain=records.map(n=>({...n,surface:n.surface.replace(/<seg type="x-suspended">([^<>]*)<\/seg>/g,'$1')}));
+        positioned=oet.forVerse(source,plain);syntax=nativeSyntax(source.chapter+':'+source.verse,plain);
+      }
+    }
     const comparison=positioned&&{ref:positioned.ref,terms:positioned.terms,groups:positioned.groups};
     const chapterRows=packet.chapters[chapter]??={};
     chapterRows[verse]={verseText,fingerprint:fingerprint(verseText,records),reader,
@@ -234,4 +268,4 @@ if(require.main===module){
   }).catch(error=>{console.error(error);process.exitCode=1;});
 }
 
-module.exports={prepare,sourcePassage,genesisPrimaryWitness};
+module.exports={prepare,sourcePassage,genesisPrimaryWitness,psalmsWitnessProjection};

@@ -1,0 +1,2355 @@
+{
+  "acceptedBaseline": {
+    "acceptedRuntime": "c33a8dabae3035fe1568878e746552010c7bd2fd",
+    "acceptedDocumentation": "62af4924c3ec0a684aca6409f9d916ef05f3b619",
+    "acceptance": "Both Shell 120 Android checks owner-confirmed passed in PR #131; do not repeat.",
+    "scope": {
+      "books": [
+        "psalms"
+      ],
+      "chapters": 150,
+      "verses": 2461,
+      "eligible": 41453,
+      "previouslyUnresolved": 24698
+    },
+    "localDiagnostic": {
+      "file": "tests/word-study-kjv-scopes.spec.js",
+      "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+    },
+    "releaseRequirements": {
+      "independentHumanLinguisticReview": "Outstanding production-release requirement, not a development blocker",
+      "historicalRegressionFailures": 73
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Ps.xml": "6692de26dcf8e96ee62ae1875402d88f16a97d98fdf4053f6b6e0df45f10b455"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "psalms.json": "7fe4be51ef98f5c552ad17e9ba2848069647b77f9d151c4f18e8f70aa425c180"
+  },
+  "versification": {
+    "psalms": "All 150 full chapter concatenations and 2,461 Reader verse witnesses verified against the pinned Hebrew primary source, including numbered headings and the suspended-letter annotation. The exact map has 925 changed first-source references and 65 split/combined Reader witnesses; Psalm 13:5–6 projects disjoint slices of Hebrew 13:6. No Scripture or installed source tuple is rewritten."
+  },
+  "comparisonCoverage": {
+    "psalms": {
+      "verses": 2461,
+      "withPositionedOetEvidence": 2460,
+      "withPositionedMaculaEvidence": 2396,
+      "note": "Counts indicate available positioned evidence, not independent human approval or proof that every lexical gloss follows the written rather than a traditional reading."
+    }
+  },
+  "alternateReadings": {
+    "count": 41,
+    "sourceCases": 68,
+    "architecture": "Exact selected English spans, primary tuple and witness length guard each traditional form. Written source tuples remain unchanged; numbering and combined-heading positions are explicitly mapped.",
+    "records": {
+      "psalms:9:12": [
+        {
+          "id": "wlc-psalms-9-12-8-0-qere",
+          "position": 8,
+          "length": 9,
+          "installed": [
+            "עניים",
+            "H6041",
+            "HAampa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֲנָוִֽים",
+            "H6035",
+            "HAampa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              92,
+              98,
+              "humble"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L1343",
+            "revision": "9:12; source Ps.9.13, Masoretic qere, MorphHB 19y7z",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:9:18": [
+        {
+          "id": "wlc-psalms-9-18-6-0-qere",
+          "position": 6,
+          "length": 9,
+          "installed": [
+            "ענוים",
+            "H6035",
+            "HAampa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֲ֝נִיִּ֗ים",
+            "H6041",
+            "HAampa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              67,
+              71,
+              "poor"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L1408",
+            "revision": "9:18; source Ps.9.19, Masoretic qere, MorphHB 19twL",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:10:5": [
+        {
+          "id": "wlc-psalms-10-5-1-0-qere",
+          "position": 1,
+          "length": 11,
+          "installed": [
+            "דרכ/ו",
+            "H1870",
+            "HNcbsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "דְרָכָ֨י/ו",
+            "H1870",
+            "HNcbpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "His"
+            ],
+            [
+              4,
+              8,
+              "ways"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L1485",
+            "revision": "10:5; source Ps.10.5, Masoretic qere, MorphHB 19Fkx",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:10:10": [
+        {
+          "id": "wlc-psalms-10-10-0-0-qere",
+          "position": 0,
+          "length": 5,
+          "installed": [
+            "ו/דכה",
+            "H1794",
+            "HC/Vqq3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִדְכֶּ֥ה",
+            "H1794",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              2,
+              "He"
+            ],
+            [
+              3,
+              12,
+              "croucheth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L1543",
+            "revision": "10:10; source Ps.10.10, Masoretic qere, MorphHB 19GV7",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:10:12": [
+        {
+          "id": "wlc-psalms-10-12-7-0-qere",
+          "position": 7,
+          "length": 8,
+          "installed": [
+            "עניים",
+            "H6041",
+            "HAampa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֲנָוִֽים",
+            "H6035",
+            "HAampa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              57,
+              63,
+              "humble"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L1560",
+            "revision": "10:12; source Ps.10.12, Masoretic qere, MorphHB 19zbA",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:11:1": [
+        {
+          "id": "wlc-psalms-11-1-7-0-qere",
+          "position": 7,
+          "length": 10,
+          "installed": [
+            "נודו",
+            "H5110",
+            "HVqv2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "נ֝֗וּדִי",
+            "H5110",
+            "HVqv2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              94,
+              98,
+              "Flee"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L1639",
+            "revision": "11:1; source Ps.11.1, Masoretic qere, MorphHB 195pP",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:17:11": [
+        {
+          "id": "wlc-psalms-17-11-2-0-qere",
+          "position": 2,
+          "length": 7,
+          "installed": [
+            "סבבו/ני",
+            "H5437",
+            "HVqp3cp/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "סְבָב֑וּ/נוּ",
+            "H5437",
+            "HVqp3cp/Sp1cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              4,
+              "They"
+            ],
+            [
+              5,
+              9,
+              "have"
+            ],
+            [
+              14,
+              23,
+              "compassed"
+            ],
+            [
+              24,
+              26,
+              "us"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L2237",
+            "revision": "17:11; source Ps.17.11, Masoretic qere, MorphHB 19dV3",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:18:50": [
+        {
+          "id": "wlc-psalms-18-50-0-0-qere",
+          "position": 0,
+          "length": 10,
+          "installed": [
+            "מגדל",
+            "H1431",
+            "HVprmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "מַגְדִּיל֮",
+            "H1431",
+            "HVhrmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              5,
+              "Great"
+            ],
+            [
+              18,
+              24,
+              "giveth"
+            ],
+            [
+              25,
+              27,
+              "he"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L2794",
+            "revision": "18:50; source Ps.18.51, Masoretic qere, MorphHB 19F23",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:24:6": [
+        {
+          "id": "wlc-psalms-24-6-2-0-qere",
+          "position": 2,
+          "length": 7,
+          "installed": [
+            "דרש/ו",
+            "H1875",
+            "HVqrmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "דֹּרְשָׁ֑י/ו",
+            "H1875",
+            "HVqrmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              28,
+              32,
+              "them"
+            ],
+            [
+              33,
+              37,
+              "that"
+            ],
+            [
+              38,
+              42,
+              "seek"
+            ],
+            [
+              43,
+              46,
+              "him"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L3654",
+            "revision": "24:6; source Ps.24.6, Masoretic qere, MorphHB 195e6",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:30:3": [
+        {
+          "id": "wlc-psalms-30-3-6-0-qere",
+          "position": 6,
+          "length": 8,
+          "installed": [
+            "מ/יורדי",
+            "H3381",
+            "HR/Vqrmpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/יָּֽרְדִ/י",
+            "H3381",
+            "HR/Vqc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              83,
+              84,
+              "I"
+            ],
+            [
+              85,
+              91,
+              "should"
+            ],
+            [
+              96,
+              98,
+              "go"
+            ],
+            [
+              99,
+              103,
+              "down"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L4402",
+            "revision": "30:3; source Ps.30.4, Masoretic qere, MorphHB 192Bh",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:41:2": [
+        {
+          "id": "wlc-psalms-41-2-3-0-qere",
+          "position": 3,
+          "length": 9,
+          "installed": [
+            "יאשר",
+            "H833",
+            "HTi",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֻשַּׁ֣ר",
+            "H833",
+            "HC/VPq3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              54,
+              56,
+              "he"
+            ],
+            [
+              57,
+              62,
+              "shall"
+            ],
+            [
+              63,
+              65,
+              "be"
+            ],
+            [
+              66,
+              73,
+              "blessed"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L6684",
+            "revision": "41:2; source Ps.41.3, Masoretic qere, MorphHB 19P34",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:49:14": [
+        {
+          "id": "wlc-psalms-49-14-9-0-qere",
+          "position": 9,
+          "length": 14,
+          "installed": [
+            "ו/ציר/ם",
+            "H6736",
+            "HC/Ncmsc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ֭/צוּרָ/ם",
+            "H6697",
+            "HC/Ncmsc/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              131,
+              136,
+              "their"
+            ],
+            [
+              137,
+              143,
+              "beauty"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L8015",
+            "revision": "49:14; source Ps.49.15, Masoretic qere, MorphHB 19T67",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:51:2": [
+        {
+          "id": "wlc-psalms-51-2-0-0-qere",
+          "position": 0,
+          "length": 5,
+          "installed": [
+            "הרבה",
+            "H7235",
+            "HVha",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֶ֭רֶב",
+            "H7235",
+            "HVhv2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              8,
+              17,
+              "throughly"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L8319",
+            "revision": "51:2; source Ps.51.4, Masoretic qere, MorphHB 19M4p",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:54:5": [
+        {
+          "id": "wlc-psalms-54-5-0-0-qere",
+          "position": 0,
+          "length": 5,
+          "installed": [
+            "ישוב",
+            "H7725",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יָשִׁ֣יב",
+            "H7725",
+            "HVhi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              2,
+              "He"
+            ],
+            [
+              3,
+              8,
+              "shall"
+            ],
+            [
+              9,
+              15,
+              "reward"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L8767",
+            "revision": "54:5; source Ps.54.7, Masoretic qere, MorphHB 19imY",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:55:15": [
+        {
+          "id": "wlc-psalms-55-15-0-0-qere",
+          "position": 0,
+          "length": 9,
+          "installed": [
+            "ישימות",
+            "H3451",
+            "HNcfpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "יַשִּׁ֤י",
+            "H5377",
+            "HVhj3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "Let"
+            ],
+            [
+              10,
+              15,
+              "seize"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L8938",
+            "revision": "55:15; source Ps.55.16, Masoretic qere, MorphHB 19LQP",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-psalms-55-15-0-1-qere",
+          "position": 0,
+          "length": 9,
+          "installed": [
+            "ישימות",
+            "H3451",
+            "HNcfpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "מָ֨וֶת",
+            "H4194",
+            "HNcmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              4,
+              9,
+              "death"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L8938",
+            "revision": "55:15; source Ps.55.16, Masoretic qere, MorphHB 19aiP",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:56:6": [
+        {
+          "id": "wlc-psalms-56-6-1-0-qere",
+          "position": 1,
+          "length": 8,
+          "installed": [
+            "יצפינו",
+            "H6845",
+            "HVhi3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִצְפּ֗וֹנוּ",
+            "H6845",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              33,
+              37,
+              "they"
+            ],
+            [
+              38,
+              42,
+              "hide"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L9111",
+            "revision": "56:6; source Ps.56.7, Masoretic qere, MorphHB 19Djm",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:58:7": [
+        {
+          "id": "wlc-psalms-58-7-6-0-qere",
+          "position": 6,
+          "length": 9,
+          "installed": [
+            "חצ/ו",
+            "H2671",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חִ֝צָּ֗י/ו",
+            "H2671",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              91,
+              94,
+              "his"
+            ],
+            [
+              95,
+              101,
+              "arrows"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L9405",
+            "revision": "58:7; source Ps.58.8, Masoretic qere, MorphHB 19oxz",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:59:10": [
+        {
+          "id": "wlc-psalms-59-10-1-0-qere",
+          "position": 1,
+          "length": 6,
+          "installed": [
+            "חסד/ו",
+            "H2617",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חַסְדִּ֣/י",
+            "H2617",
+            "HNcmsc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              11,
+              13,
+              "my"
+            ],
+            [
+              14,
+              19,
+              "mercy"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L9563",
+            "revision": "59:10; source Ps.59.11, Masoretic qere, MorphHB 19CmJ",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:60:5": [
+        {
+          "id": "wlc-psalms-60-5-5-0-qere",
+          "position": 5,
+          "length": 6,
+          "installed": [
+            "ו/ענ/נו",
+            "H6032",
+            "HC/Vqv2ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/עֲנֵֽ/נִי",
+            "H6032",
+            "HC/Vqv2ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              63,
+              66,
+              "and"
+            ],
+            [
+              67,
+              71,
+              "hear"
+            ],
+            [
+              72,
+              74,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L9716",
+            "revision": "60:5; source Ps.60.7, Masoretic qere, MorphHB 19LQV",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:71:12": [
+        {
+          "id": "wlc-psalms-71-12-6-0-qere",
+          "position": 6,
+          "length": 7,
+          "installed": [
+            "חיש/ה",
+            "H2439",
+            "HVqv2ms/Sh",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֽוּשָׁ/ה",
+            "H2363",
+            "HVqv2ms/Sh",
+            "hebrew"
+          ],
+          "words": [
+            [
+              37,
+              41,
+              "make"
+            ],
+            [
+              42,
+              47,
+              "haste"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L11625",
+            "revision": "71:12; source Ps.71.12, Masoretic qere, MorphHB 19RA2",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:71:20": [
+        {
+          "id": "wlc-psalms-71-20-1-0-qere",
+          "position": 1,
+          "length": 11,
+          "installed": [
+            "הראית/נו",
+            "H7200",
+            "HVhp2ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הִרְאִיתַ֨/נִי",
+            "H7200",
+            "HVhp2ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              14,
+              18,
+              "hast"
+            ],
+            [
+              19,
+              25,
+              "shewed"
+            ],
+            [
+              26,
+              28,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L11703",
+            "revision": "71:20; source Ps.71.20, Masoretic qere, MorphHB 19Zc7",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-psalms-71-20-6-0-qere",
+          "position": 6,
+          "length": 11,
+          "installed": [
+            "תחיי/נו",
+            "H2421",
+            "HVpi2ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תְּחַיֵּ֑י/נִי",
+            "H2421",
+            "HVpi2ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              54,
+              59,
+              "shalt"
+            ],
+            [
+              60,
+              67,
+              "quicken"
+            ],
+            [
+              68,
+              70,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L11703",
+            "revision": "71:20; source Ps.71.20, Masoretic qere, MorphHB 19TPj",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:72:17": [
+        {
+          "id": "wlc-psalms-72-17-5-0-qere",
+          "position": 5,
+          "length": 12,
+          "installed": [
+            "ינין",
+            "H5125",
+            "HVhj3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִנּ֪וֹן",
+            "H5125",
+            "HVNj3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              41,
+              46,
+              "shall"
+            ],
+            [
+              47,
+              49,
+              "be"
+            ],
+            [
+              50,
+              59,
+              "continued"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L11902",
+            "revision": "72:17; source Ps.72.17, Masoretic qere, MorphHB 19LfY",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:73:2": [
+        {
+          "id": "wlc-psalms-73-2-2-0-qere",
+          "position": 2,
+          "length": 7,
+          "installed": [
+            "נטוי",
+            "H5186",
+            "HVqsmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "נָטָ֣יוּ",
+            "H5186",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              23,
+              27,
+              "were"
+            ],
+            [
+              35,
+              39,
+              "gone"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L11958",
+            "revision": "73:2; source Ps.73.2, Masoretic qere, MorphHB 19KDJ",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-psalms-73-2-5-0-qere",
+          "position": 5,
+          "length": 7,
+          "installed": [
+            "שפכה",
+            "H8210",
+            "HVQp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "שֻׁפְּכ֥וּ",
+            "H8210",
+            "HVQp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              50,
+              53,
+              "had"
+            ],
+            [
+              64,
+              71,
+              "slipped"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L11958",
+            "revision": "73:2; source Ps.73.2, Masoretic qere, MorphHB 19ATb",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:73:10": [
+        {
+          "id": "wlc-psalms-73-10-1-0-qere",
+          "position": 1,
+          "length": 8,
+          "installed": [
+            "ישיב",
+            "H7725",
+            "HVhi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יָשׁ֣וּב",
+            "H7725",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              21,
+              27,
+              "return"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L12023",
+            "revision": "73:10; source Ps.73.10, Masoretic qere, MorphHB 19h5B",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:74:11": [
+        {
+          "id": "wlc-psalms-74-11-5-0-qere",
+          "position": 5,
+          "length": 7,
+          "installed": [
+            "חוק/ך",
+            "H2706",
+            "HNcmsc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֵֽיקְ/ךָ֣",
+            "H2436",
+            "HNcmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              70,
+              73,
+              "thy"
+            ],
+            [
+              74,
+              79,
+              "bosom"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L12280",
+            "revision": "74:11; source Ps.74.11, Masoretic qere, MorphHB 19ngQ",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:77:11": [
+        {
+          "id": "wlc-psalms-77-11-0-0-qere",
+          "position": 0,
+          "length": 7,
+          "installed": [
+            "אזכיר",
+            "H2142",
+            "HVhi1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֶזְכּ֥וֹר",
+            "H2142",
+            "HVqi1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              1,
+              "I"
+            ],
+            [
+              2,
+              6,
+              "will"
+            ],
+            [
+              7,
+              15,
+              "remember"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L12751",
+            "revision": "77:11; source Ps.77.12, Masoretic qere, MorphHB 19pcc",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:77:19": [
+        {
+          "id": "wlc-psalms-77-19-2-0-qere",
+          "position": 2,
+          "length": 8,
+          "installed": [
+            "ו/שבילי/ך",
+            "H7635",
+            "HC/Ncmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּֽ֭/שְׁבִֽילְ/ךָ",
+            "H7635",
+            "HC/Ncmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              25,
+              28,
+              "and"
+            ],
+            [
+              29,
+              32,
+              "thy"
+            ],
+            [
+              33,
+              37,
+              "path"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L12833",
+            "revision": "77:19; source Ps.77.20, Masoretic qere, MorphHB 19tv5",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:89:17": [
+        {
+          "id": "wlc-psalms-89-17-5-0-qere",
+          "position": 5,
+          "length": 7,
+          "installed": [
+            "תרים",
+            "H7311",
+            "HVhi2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "תָּר֥וּם",
+            "H7311",
+            "HVqi3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              71,
+              76,
+              "shall"
+            ],
+            [
+              77,
+              79,
+              "be"
+            ],
+            [
+              80,
+              87,
+              "exalted"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L15110",
+            "revision": "89:17; source Ps.89.18, Masoretic qere, MorphHB 19JGx",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:102:23": [
+        {
+          "id": "wlc-psalms-102-23-2-0-qere",
+          "position": 2,
+          "length": 5,
+          "installed": [
+            "כח/ו",
+            "H3581",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "כֹּחִ֗/י",
+            "H3581",
+            "HNcmsc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              12,
+              14,
+              "my"
+            ],
+            [
+              15,
+              23,
+              "strength"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L17044",
+            "revision": "102:23; source Ps.102.24, Masoretic qere, MorphHB 19tAh",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:105:28": [
+        {
+          "id": "wlc-psalms-105-28-6-0-qere",
+          "position": 6,
+          "length": 7,
+          "installed": [
+            "דברו/ו",
+            "H1697",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "דְּבָרֽ/וֹ",
+            "H1697",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              66,
+              69,
+              "his"
+            ],
+            [
+              70,
+              74,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L17815",
+            "revision": "105:28; source Ps.105.28, Masoretic qere, MorphHB 19qs9",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:106:45": [
+        {
+          "id": "wlc-psalms-106-45-5-0-qere",
+          "position": 5,
+          "length": 6,
+          "installed": [
+            "חסד/ו",
+            "H2617",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֲסָדָֽי/ו",
+            "H2617",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              84,
+              87,
+              "his"
+            ],
+            [
+              88,
+              95,
+              "mercies"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L18307",
+            "revision": "106:45; source Ps.106.45, Masoretic qere, MorphHB 19kem",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:119:147": [
+        {
+          "id": "wlc-psalms-119-147-3-0-qere",
+          "position": 3,
+          "length": 5,
+          "installed": [
+            "ל/דברי/ך",
+            "H1697",
+            "HR/Ncmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "לִ/דְבָרְ/ךָ֥",
+            "H1697",
+            "HR/Ncmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              59,
+              61,
+              "in"
+            ],
+            [
+              62,
+              65,
+              "thy"
+            ],
+            [
+              66,
+              70,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L21160",
+            "revision": "119:147; source Ps.119.147, Masoretic qere, MorphHB 194RR",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:119:161": [
+        {
+          "id": "wlc-psalms-119-161-3-0-qere",
+          "position": 3,
+          "length": 6,
+          "installed": [
+            "ו/מ/דברי/ך",
+            "H1697",
+            "HC/R/Ncmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ֝/מִ/דְּבָרְ/ךָ֗",
+            "H1697",
+            "HC/R/Ncmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              44,
+              47,
+              "but"
+            ],
+            [
+              73,
+              75,
+              "of"
+            ],
+            [
+              76,
+              79,
+              "thy"
+            ],
+            [
+              80,
+              84,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L21266",
+            "revision": "119:161; source Ps.119.161, Masoretic qere, MorphHB 19ezr",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:140:9": [
+        {
+          "id": "wlc-psalms-140-9-4-0-qere",
+          "position": 4,
+          "length": 5,
+          "installed": [
+            "יכסו/מו",
+            "H3680",
+            "HVpj3mp/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "יְכַסֵּֽ/מוֹ",
+            "H3680",
+            "HVpj3ms/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              50,
+              53,
+              "let"
+            ],
+            [
+              85,
+              90,
+              "cover"
+            ],
+            [
+              91,
+              95,
+              "them"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L23247",
+            "revision": "140:9; source Ps.140.10, Masoretic qere, MorphHB 19RZH",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:140:10": [
+        {
+          "id": "wlc-psalms-140-10-0-0-qere",
+          "position": 0,
+          "length": 8,
+          "installed": [
+            "ימיטו",
+            "H4131",
+            "HVhj3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִמּ֥וֹטוּ",
+            "H4131",
+            "HVNi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "Let"
+            ],
+            [
+              18,
+              22,
+              "fall"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L23256",
+            "revision": "140:10; source Ps.140.11, Masoretic qere, MorphHB 19J2t",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:140:12": [
+        {
+          "id": "wlc-psalms-140-12-0-0-qere",
+          "position": 0,
+          "length": 8,
+          "installed": [
+            "ידעת",
+            "H3045",
+            "HVqp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יָדַ֗עְתִּי",
+            "H3045",
+            "HVqp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              1,
+              "I"
+            ],
+            [
+              2,
+              6,
+              "know"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L23277",
+            "revision": "140:12; source Ps.140.13, Masoretic qere, MorphHB 19cRk",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:145:6": [
+        {
+          "id": "wlc-psalms-145-6-3-0-qere",
+          "position": 3,
+          "length": 5,
+          "installed": [
+            "ו/גדולתי/ך",
+            "H1420",
+            "HC/Ncfpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/גְדוּלָּתְ/ךָ֥",
+            "H1420",
+            "HC/Ncfsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              57,
+              60,
+              "and"
+            ],
+            [
+              76,
+              79,
+              "thy"
+            ],
+            [
+              80,
+              89,
+              "greatness"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L23843",
+            "revision": "145:6; source Ps.145.6, Masoretic qere, MorphHB 19QvT",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "psalms:148:2": [
+        {
+          "id": "wlc-psalms-148-2-5-0-qere",
+          "position": 5,
+          "length": 6,
+          "installed": [
+            "צבא/ו",
+            "H6635",
+            "HNcbsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "צְבָאָֽי/ו",
+            "H6635",
+            "HNcbpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              50,
+              53,
+              "his"
+            ],
+            [
+              54,
+              59,
+              "hosts"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ps.xml#L24253",
+            "revision": "148:2; source Ps.148.2, Masoretic qere, MorphHB 19Hac",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ]
+    }
+  },
+  "reviewStatus": "Partial engineering research checkpoint. No new Psalms runtime catalog published. Independent qualified human linguistic review outstanding as a production-release requirement, not a development blocker.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Poetic and musical technical terms retain qualified senses; no exact ancient performance instruction is claimed.",
+    "KJV Psalm 22:16 they pierced is not fabricated as a verb in the installed like a lion reading.",
+    "Psalm 40:6 opened is the KJV interpretation of dug in the ears image; no body word is imported from a different witness.",
+    "Psalm 139:16 keeps the written negative rather than substituting traditional to him; temporal and unformed-substance interpretations are distinguished."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded.",
+  "traditionalReadingDispositions": [
+    {
+      "index": 0,
+      "ref": "5:8",
+      "pos": 5,
+      "source": "Ps.5.9",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "The same straighten root and imperative person support make straight; retain the written spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 1,
+      "ref": "6:3",
+      "pos": 3,
+      "source": "Ps.6.4",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same second-person masculine singular pronoun; retain the written spelling for but thou.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 2,
+      "ref": "9:12",
+      "pos": 8,
+      "source": "Ps.9.13",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "The humble are the lowly people whose cry God does not forget. This correspondence uses the traditional lowly/meek reading rather than silently replacing the written afflicted form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 3,
+      "ref": "9:18",
+      "pos": 6,
+      "source": "Ps.9.19",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "The poor are the afflicted or needy whose hope will not perish. This selects the traditional afflicted reading, distinct from the written lowly/meek form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 4,
+      "ref": "10:5",
+      "pos": 1,
+      "source": "Ps.10.5",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "His ways means the wicked person’s courses of conduct. The traditional noun is plural and has his as its possessive suffix; the written noun is singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 5,
+      "ref": "10:10",
+      "pos": 0,
+      "source": "Ps.10.10",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "He croucheth describes the wicked person crouching or being crushed low, in the poem’s difficult predatory image. The traditional form is a third-person singular imperfect; the written form differs in conjugation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 6,
+      "ref": "10:10",
+      "pos": 4,
+      "source": "Ps.10.10",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "The KJV poor agrees with the written single noun for the unfortunate, not an invented pair army and afflicted from the traditional two-word reading.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 7,
+      "ref": "10:12",
+      "pos": 7,
+      "source": "Ps.10.12",
+      "sourcePosition": 7,
+      "disposition": "Traditional reading selected",
+      "reason": "The humble are the lowly people whom God is asked not to forget. The traditional lowly/meek reading is distinguished from the written afflicted form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 8,
+      "ref": "11:1",
+      "pos": 7,
+      "source": "Ps.11.1",
+      "sourcePosition": 7,
+      "disposition": "Traditional reading selected",
+      "reason": "Flee is the command quoted by the speaker. The traditional command is feminine singular, agreeing with soul; the written command is plural. The surrounding plural your mountain is preserved separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 9,
+      "ref": "17:11",
+      "pos": 2,
+      "source": "Ps.17.11",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "They have compassed us means the attackers have surrounded the speaker’s company. The traditional verb has an us suffix, distinguished from written me.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 10,
+      "ref": "17:14",
+      "pos": 7,
+      "source": "Ps.17.14",
+      "sourcePosition": 7,
+      "disposition": "Written reading retained",
+      "reason": "The written noun denotes a hidden store or treasure and supports thy hid treasure. The traditional passive participle is documented without replacing this written noun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 11,
+      "ref": "18:50",
+      "pos": 0,
+      "source": "Ps.18.51",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Great deliverance giveth he represents the causative participle he makes great, with deliverances as its object. The traditional Hiphil form is linked separately from the written stem.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 12,
+      "ref": "21:1",
+      "pos": 9,
+      "source": "Ps.21.2",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "Both forms are the same rejoice root and third-person singular imperfect; retain written correspondence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 13,
+      "ref": "24:6",
+      "pos": 2,
+      "source": "Ps.24.6",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "Them that seek him represents a plural participle with him as its object suffix: the people seeking God. The traditional plural is distinct from the written singular form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 14,
+      "ref": "26:2",
+      "pos": 3,
+      "source": "Ps.26.2",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings are the same refine/test imperative; retain written try.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 15,
+      "ref": "30:3",
+      "pos": 6,
+      "source": "Ps.30.4",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "I should go down represents my going down in the traditional infinitive with a first-person singular suffix. The surrounding English purpose and negative interpret being kept alive from descending to the pit.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 16,
+      "ref": "38:20",
+      "pos": 6,
+      "source": "Ps.38.21",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings identify the same pursue/follow infinitive with my as its suffix; retain written follow.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 17,
+      "ref": "39:1",
+      "pos": 1,
+      "source": "Ps.39.1",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "Jeduthun is the same proper name in both spellings; retain the installed spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 18,
+      "ref": "41:2",
+      "pos": 3,
+      "source": "Ps.41.3",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "And he shall be blessed expresses the traditional coordinating prefix and passive singular blessing form. The written record carries a different annotation and is retained separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 19,
+      "ref": "42:8",
+      "pos": 5,
+      "source": "Ps.42.9",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings are the same song noun with a third-person masculine singular suffix; retain written his song.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 20,
+      "ref": "49:14",
+      "pos": 9,
+      "source": "Ps.49.15",
+      "sourcePosition": 9,
+      "disposition": "Traditional reading selected",
+      "reason": "Their beauty is the KJV’s rendering of their form or bodily shape in this account of decay. The traditional noun may elsewhere mean rock or form; this context does not assert that beauty is a separate Hebrew adjective.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 21,
+      "ref": "51:2",
+      "pos": 0,
+      "source": "Ps.51.4",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Throughly renders make much, used with wash as a request to wash abundantly or thoroughly. The traditional imperative supplies the intensifying construction, not a separately written adverb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 22,
+      "ref": "54:5",
+      "pos": 0,
+      "source": "Ps.54.7",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "He shall reward means he will cause evil to return upon the enemies. The traditional causative return verb is distinguished from the written noncausative form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 23,
+      "ref": "55:15",
+      "pos": 0,
+      "source": "Ps.55.16",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Let seize expresses the traditional jussive verb for death overtaking or seizing the enemies. The written word is a different noun; the following traditional death word is shown separately. Death is the separate noun in the traditional two-word reading let death seize. It is not a second primary word in the written one-word record.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 24,
+      "ref": "56:6",
+      "pos": 1,
+      "source": "Ps.56.7",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "They hide refers to the attackers concealing themselves while watching the speaker’s steps. The traditional Qal form differs from written Hiphil; the English reflexive is explained without inventing a suffix.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 25,
+      "ref": "58:7",
+      "pos": 6,
+      "source": "Ps.58.8",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "His arrows uses the traditional plural arrow noun with his as its suffix. The written noun is singular; the image concerns the attacker’s arrows becoming ineffective.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 26,
+      "ref": "59:10",
+      "pos": 1,
+      "source": "Ps.59.11",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "My mercy means the steadfast favor or faithful love on which the speaker relies in calling God his merciful God. The traditional suffix is my, distinct from written his.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 27,
+      "ref": "59:15",
+      "pos": 1,
+      "source": "Ps.59.16",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "The written Qal wander form supports wander up and down. The traditional causative/iterative reading is documented separately without forcing it into the KJV wording.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 28,
+      "ref": "60:5",
+      "pos": 5,
+      "source": "Ps.60.7",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "And hear me is the request and answer me. The traditional first-person singular object me is distinguished from the written us suffix.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 29,
+      "ref": "66:7",
+      "pos": 8,
+      "source": "Ps.66.7",
+      "sourcePosition": 8,
+      "disposition": "Written reading retained",
+      "reason": "The written causative rise verb supports exalt in the English reflexive construction. Themselves is an English reflexive explanation, not an invented Hebrew suffix; the traditional intransitive reading is documented.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 30,
+      "ref": "71:12",
+      "pos": 6,
+      "source": "Ps.71.12",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "Make haste asks God to hurry to the speaker’s help. The traditional reading identifies the hurry root H2363, separately from the differently annotated written root.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 31,
+      "ref": "71:20",
+      "pos": 1,
+      "source": "Ps.71.20",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "Thou hast shewed me means you have made me experience many severe troubles. The traditional verb has me as its object, distinct from written us.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 32,
+      "ref": "71:20",
+      "pos": 6,
+      "source": "Ps.71.20",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "Shalt quicken me means you will restore me to life or revive me. The traditional object is me, distinguished from written us; the later bring me up expression remains separate.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 33,
+      "ref": "72:17",
+      "pos": 5,
+      "source": "Ps.72.17",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "Shall be continued means the king’s name will be perpetuated, described with a rare verb related to propagation or lasting posterity. The traditional passive form is distinguished from written causative morphology.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 34,
+      "ref": "73:2",
+      "pos": 2,
+      "source": "Ps.73.2",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "Were gone means the speaker’s feet had almost turned aside. The traditional perfect is plural, agreeing with feet, rather than the written participial form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 35,
+      "ref": "73:2",
+      "pos": 5,
+      "source": "Ps.73.2",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "Had slipped portrays the speaker’s steps as nearly poured out or made unstable. The traditional passive perfect is plural, distinguished from the written feminine singular annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 36,
+      "ref": "73:10",
+      "pos": 1,
+      "source": "Ps.73.10",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "Return describes the people turning back hither. The traditional Qal form expresses returning, whereas the written causative would describe causing a return.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 37,
+      "ref": "73:16",
+      "pos": 4,
+      "source": "Ps.73.16",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "English it can represent either grammatical gender. The installed feminine singular pronoun is retained, with the traditional masculine form recorded rather than harmonizing source gender.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 38,
+      "ref": "74:6",
+      "pos": 0,
+      "source": "Ps.74.6",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both forms are now with a coordinating prefix; retain the written spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 39,
+      "ref": "74:11",
+      "pos": 5,
+      "source": "Ps.74.11",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "Thy bosom means the fold or breast area from which God is asked to draw his hand. The traditional bosom noun is distinguished from the written statute noun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 40,
+      "ref": "77:1",
+      "pos": 2,
+      "source": "Ps.77.1",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms are the same proper name Jeduthun; retain the installed spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 41,
+      "ref": "77:11",
+      "pos": 0,
+      "source": "Ps.77.12",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "I will remember means the speaker will recall the LORD’s works. The traditional Qal verb is distinguished from written Hiphil, which can express making remembered or commemorating.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 42,
+      "ref": "77:19",
+      "pos": 2,
+      "source": "Ps.77.20",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "And thy path refers to God’s track through the great waters. The traditional noun is singular and bears thy; the written form is plural.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 43,
+      "ref": "79:10",
+      "pos": 6,
+      "source": "Ps.79.10",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify nations/heathen with the same preposition/article and plural noun; retain written correspondence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 44,
+      "ref": "85:1",
+      "pos": 8,
+      "source": "Ps.85.2",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings identify the same captivity/restoration-of-fortunes noun; retain written correspondence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 45,
+      "ref": "89:17",
+      "pos": 5,
+      "source": "Ps.89.18",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "Shall be exalted renders the traditional feminine singular rise/be high verb, with horn as its subject. Horn is a poetic image of strength or honor; the written form addresses you as one who exalts.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 46,
+      "ref": "89:28",
+      "pos": 1,
+      "source": "Ps.89.29",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "The forms differ in vocalization but retain the same keep/guard root and first-person singular imperfect; retain written keep.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 47,
+      "ref": "90:8",
+      "pos": 0,
+      "source": "Ps.90.8",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both forms have the same set/place root and second-person singular perfect; retain written Thou hast set.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 48,
+      "ref": "92:15",
+      "pos": 6,
+      "source": "Ps.92.16",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "The same unrighteousness noun and final he remain in both readings; the KJV negative predicate does not require changing the installed noun annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 49,
+      "ref": "100:3",
+      "pos": 7,
+      "source": "Ps.100.3",
+      "sourcePosition": 7,
+      "disposition": "Written reading retained",
+      "reason": "The KJV and not we ourselves follows the written negative lo. The traditional lo meaning to him is documented, not substituted for the KJV negative.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 50,
+      "ref": "101:5",
+      "pos": 0,
+      "source": "Ps.101.5",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings have the same slander participle; retain the written form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 51,
+      "ref": "102:23",
+      "pos": 2,
+      "source": "Ps.102.24",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "My strength is the speaker’s vigor weakened in the course of life. The traditional first-person suffix is distinguished from written his.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 52,
+      "ref": "105:18",
+      "pos": 2,
+      "source": "Ps.105.18",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "KJV feet agrees with the written dual feet, not the traditional singular foot. Retain the installed dual and possessive suffix.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 53,
+      "ref": "105:28",
+      "pos": 6,
+      "source": "Ps.105.28",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "His word is the command of God in the account of darkness over Egypt. The traditional noun is singular; the written form is plural.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 54,
+      "ref": "106:45",
+      "pos": 5,
+      "source": "Ps.106.45",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "His mercies are the many acts or expressions of God’s faithful kindness that move him to relent. The traditional noun is plural, distinct from written singular kindness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 55,
+      "ref": "119:79",
+      "pos": 3,
+      "source": "Ps.119.79",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "The written perfect they have known supports the KJV relative expression those that have known. The traditional participle those knowing is recorded without changing the installed verbal annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 56,
+      "ref": "119:147",
+      "pos": 3,
+      "source": "Ps.119.147",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "In thy word expresses the object of the speaker’s hope: your promise. The traditional noun is singular and carries your; the attached to/for preposition is rendered in with the English hope construction.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 57,
+      "ref": "119:161",
+      "pos": 3,
+      "source": "Ps.119.161",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "But of thy word represents the traditional coordinating and from prefixes with your word in the singular. English of introduces what causes the speaker’s heart to tremble in awe.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 58,
+      "ref": "126:4",
+      "pos": 3,
+      "source": "Ps.126.4",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings have the same captivity/restoration noun and our suffix; retain the installed form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 59,
+      "ref": "129:3",
+      "pos": 5,
+      "source": "Ps.129.3",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "KJV furrows agrees with the written plural; retain it rather than changing to the traditional singular furrow.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 60,
+      "ref": "139:6",
+      "pos": 0,
+      "source": "Ps.139.6",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "The same wonderful adjective and feminine singular morphology support the KJV wording; retain the installed spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 61,
+      "ref": "139:16",
+      "pos": 9,
+      "source": "Ps.139.16",
+      "sourcePosition": 9,
+      "disposition": "Written reading retained",
+      "reason": "KJV none follows the written negative, while the traditional reading to him is different. Preserve the written negative; the surrounding account of days and unformed substance needs its own contextual explanations.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 62,
+      "ref": "140:9",
+      "pos": 4,
+      "source": "Ps.140.10",
+      "sourcePosition": 4,
+      "disposition": "Traditional reading selected",
+      "reason": "Let cover them is the wish that the mischief of the enemies’ lips cover those enemies. The traditional covering verb is singular, with them as its object, fitting the singular subject mischief.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 63,
+      "ref": "140:10",
+      "pos": 0,
+      "source": "Ps.140.11",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Let fall expresses the wish that burning coals fall upon the enemies. The traditional verb is passive/intransitive, distinguished from the written causative make fall.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 64,
+      "ref": "140:12",
+      "pos": 0,
+      "source": "Ps.140.13",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "I know is the speaker’s declaration of confidence that the LORD will uphold the afflicted. The traditional verb is first-person singular, distinct from written you know.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 65,
+      "ref": "145:6",
+      "pos": 3,
+      "source": "Ps.145.6",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "And thy greatness names the greatness of God that the speaker will declare. The traditional noun is singular with your as its suffix, distinguished from written plural great deeds.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 66,
+      "ref": "147:19",
+      "pos": 1,
+      "source": "Ps.147.19",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "KJV his word agrees with the written singular noun. The traditional plural his words is recorded separately, not substituted.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 67,
+      "ref": "148:2",
+      "pos": 5,
+      "source": "Ps.148.2",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "His hosts are God’s heavenly armies or assembled heavenly company, called to praise him. The traditional noun is plural; the written noun is singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    }
+  ]
+}
