@@ -95,5 +95,7 @@
   "historicalRegressionFailures": 73,
   "deferred": {
     "furtherBooks": "Outside Shell 121 scope"
-  }
+  },
+  "apiWorkerHardeningRoutingSeoManifestConfigurationUnchanged": true,
+  "runtimeDataChangesRestrictedToPsalmsTwoIndexesAndAttributionNotice": true
 }
