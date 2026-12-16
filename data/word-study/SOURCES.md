@@ -5,6 +5,7 @@ GOD4.us adapts alignment coordinates to each Reader translation, preserves the n
 - [KJV reviewed correspondence and whole-book explanations](alignment/kjv-reviewed/NOTICE.md)
 - [KJV contextual senses](alignment/kjv-context/NOTICE.md)
 - [WEB correspondence](alignment/web/NOTICE.md)
+- [Versioned chapter-package pilot and retained component attribution](chapter-packages/v1/NOTICE.md)
 - [Shared translation corpus](alignment/corpus/NOTICE.md)
 - [Translation-specific edition plans](alignment/editions/NOTICE.md)
 - [CrossWire KJV and Robinson Textus Receptus](alignment/kjv-tr/NOTICE.md)

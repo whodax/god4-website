@@ -117,7 +117,8 @@ for(const previous of [
   {version:118,commit:'b0c44a41c729b639cc81167b341684d7a440520f',assets:52},
   {version:119,commit:'2297bfba984d5ee297b582324d55b524d186240e',assets:52},
   {version:120,commit:'c33a8dabae3035fe1568878e746552010c7bd2fd',assets:52},
-  {version:121,commit:'a4145bba91d1a523126dcfc7582f20a3d99fbe33',assets:52}
+  {version:121,commit:'a4145bba91d1a523126dcfc7582f20a3d99fbe33',assets:52},
+  {version:122,commit:'190971d4d720aca8c71c72c3ea8300082255c348',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -152,6 +153,7 @@ if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pix
 test('the new shell preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
   let normalized=worker.replace(/\r\n/g,'\n').replace("'"+currentShellRevision+"'","'compact-reader-"+previous.version+"'")
+  if(previous.version<123)normalized=normalized.replace(/^const CHAPTER_PACKAGE_(?:INDEX|RESOURCE) = .*\n/gm,'').replace(',CHAPTER_PACKAGE_INDEX','').replace('CHAPTER_PACKAGE_RESOURCE.test(url.pathname)||','');
   if(previous.version<104) normalized=normalized
     .replace(/^const KJV_CONTEXT_RESOURCE = .*\n/m,'')
     .replace('KJV_CONTEXT_RESOURCE.test(url.pathname)||','');
@@ -226,7 +228,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
   if(previous.version>=118){
-    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
+    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=122?'5b8434cef713ee2cf9ae83f4dd51404741aeb723ac509dcc80eac2614dd87e6d':previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
     expect(normalizeSource(current[alignmentPath])).not.toBe(normalizeSource(prior[alignmentPath]));
     expect(normalizeSource(Buffer.from(worker))).not.toBe(normalizeSource(prior['/sw.js']));
     for(const chapter of [1,35,50]){

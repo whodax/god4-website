@@ -290,8 +290,9 @@ function projectGroups(source, verseText, groups, mapping) {
   return {mode:mapping.mode,alignments,taggedWords:new Set(destinationWords.flatMap((word,index)=>starts.has(word.index)?[index]:[]))};
 }
 
-function provider() {
+function provider(onRead) {
   const context = vm.createContext({BibleCanon:canon, async fetch(url) {
+    onRead?.(url.replace(/^\//,''));
     const file = path.join(root, url);
     return {ok:fs.existsSync(file), json:async () => JSON.parse(fs.readFileSync(file,'utf8'))};
   }});

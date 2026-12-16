@@ -31,9 +31,10 @@ function supplied(text,id){
   return id==='kjv'?[...text.matchAll(/\[[^\]]*\]/g)].map(word=>[word.index,word.index+word[0].length]):[];
 }
 
-function runtime(inputCode,researchBase,contextCatalog){
-  const realm=vm.createContext({BibleCanon:canon,AbortController,setTimeout,clearTimeout,atob:value=>Buffer.from(value,'base64').toString('latin1'),async fetch(file){
+function runtime(inputCode,researchBase,contextCatalog,options={}){
+  const realm=vm.createContext({BibleCanon:canon,AbortController,setTimeout,clearTimeout,crypto:require('node:crypto').webcrypto,TextEncoder,atob:value=>Buffer.from(value,'base64').toString('latin1'),async fetch(file){
     const relative=file.replace(/^\//,'');
+    options.onRead?.(relative);
     const reviewed=researchBase&&relative.startsWith(base)&&/^kjv-(?:reviewed|catalog-route)\//.test(relative.slice(base.length));
     const contextPrefix=base+'kjv-context/';
     const filename=contextCatalog&&relative.startsWith(contextPrefix)?path.join(contextCatalog,relative.slice(contextPrefix.length)):
@@ -86,7 +87,7 @@ function reportEthiopian(){
   return {...total,unit:'displayed lines, including prose entries',books};
 }
 
-async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,definitionBaselineContext,reviewCatalog,contextCatalog,reviewCode,kjvBooks,inspectKjvVerse}={}){
+async function run({includeCorpus=true,includeExtensions=true,includeContinuations=true,includeGrowth=true,includeCompletion=true,includeKjvExpansion=true,includeKjvAdvancement=true,includeKjvConvergence=true,includeKjvCorpusCompletion=true,includeKjvAnchored=true,includeKjvMorphology=true,includeKjvPhrases=true,includeKjvResidual=true,includeKjvScopes=true,includeKjvScopeExpansion=true,includeKjvReview=true,definitionBaseline=null,definitionBaselineStage=93,definitionBaselineCatalog,definitionBaselineContext,reviewCatalog,contextCatalog,reviewCode,kjvBooks,inspectKjvVerse,chapterSelection,inspectVerse}={}){
   const engine=runtime(reviewCode,reviewCatalog,contextCatalog), lookup=provider(), definitions=dictionary();
   const baselineDefinitions=definitionBaseline?runtime(definitionBaseline,definitionBaselineCatalog,definitionBaselineContext):null;
   const baselineSources=new Map(baselineDefinitions?Object.entries(engine.sourceIdentities)
@@ -138,16 +139,19 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
   }
   for(const {id,file,variable} of editionList){
     if(kjvBooks&&id!=='kjv') continue;
+    if(chapterSelection&&![...chapterSelection].some(x=>x.startsWith(id+':')))continue;
     const text=loadBibleLibrary(file,variable), result={...counts(),books:{}};
     const wordForms=Object.fromEntries(Object.keys(priority).map(form=>[form,{eligible:0,verified:0,linkedContext:0,definition:null}]));
     const examples=new Map();
     const kjvForms=completion&&id==='kjv'?new Map():null;
     for(const book of canon.order(id)){
       if(kjvBooks&&!kjvBooks.has(book)) continue;
+      if(chapterSelection&&![...chapterSelection].some(x=>x.startsWith(id+':'+book+':')))continue;
       const metrics=counts(),chapters={};
       for(const [label,data] of Object.entries(text[book]||{})){
         if(!Array.isArray(data?.verses)) continue;
         const chapter=Number(label),summary=counts();
+        if(chapterSelection&&!chapterSelection.has([id,book,chapter].join(':')))continue;
         const primaryFile=base+'kjv/'+book+'/'+chapter+'.json';
         const primary= id==='kjv'&&fs.existsSync(repo(primaryFile))?read(primaryFile):{};
         const residualVerses=residual?.[id]?.[book]?.[chapter];
@@ -172,7 +176,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             row.eligible++;
             kjvForms.set(word.term,row);
           }
-          const inspect=id==='kjv'&&inspectKjvVerse;
+          const inspect=(id==='kjv'&&inspectKjvVerse)||inspectVerse;
           if(!inspect&&!inline.has(key(context))&&!primary[verse]&&!(id==='web'&&indexes.web[book]?.includes(chapter))&&
             !(id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse))&&
             !indexes.editions[id]?.[book]?.[chapter]?.includes(verse)&&!corpus?.[id]?.[book]?.[chapter]?.includes(verse)&&
@@ -180,7 +184,13 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             !extensions?.[id]?.[book]?.[chapter]?.includes(verse)&&!continuation?.[id]?.[book]?.[chapter]?.includes(verse)&&
             !growth?.[id]?.[book]?.[chapter]?.includes(verse)&&!completion?.[id]?.[book]?.[chapter]?.includes(verse)&&!kjvExpansion?.[id]?.[book]?.[chapter]?.includes(verse)&&!advancement?.[id]?.[book]?.[chapter]?.includes(verse)&&!convergence?.[id]?.[book]?.[chapter]?.includes(verse)&&!corpusCompletion?.[id]?.[book]?.[chapter]?.includes(verse)&&!anchored?.[id]?.[book]?.[chapter]?.includes(verse)&&!morphological?.[id]?.[book]?.[chapter]?.includes(verse)&&!phrases?.[id]?.[book]?.[chapter]?.includes(verse)&&!residualVerses?.includes(verse)&&!scopesVerses?.includes(verse)&&!scopeExpansionVerses?.includes(verse)&&!reviewedVerses?.includes(verse)) continue;
           let {records}=await lookup.lookupVerse(context);
-          let resolved=engine.lookup(context,records);
+          const primaryRecords=records;
+          let resolved;
+          if(engine.resolveBase){
+            const base=await engine.resolveBase({...context,alignmentTextVerified:true},{records},{includeCorpus});
+            records=base.records;resolved=base.alignment;
+          }else{
+          resolved=engine.lookup(context,records);
           if(resolved?.status!=='available'&&id==='kjv'&&indexes['kjv-tr'][book]?.[chapter]?.includes(verse)){
             const alternate=await engine.lookupKjvWitness(context);
             if(alternate?.records){records=alternate.records;resolved=alternate.alignment;}
@@ -194,6 +204,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
           if(resolved?.status!=='available'&&id==='kjv'&&scrivener?.[book]?.[chapter]?.includes(verse)){
             const alternate=await engine.lookupScrivenerWitness(context);
             if(alternate?.records){records=alternate.records;resolved=alternate.alignment;}
+          }
           }
           if(extensions?.[id]?.[book]?.[chapter]?.includes(verse)){
             const supplement=await engine.lookupExtension(context,records,resolved);
@@ -383,7 +394,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             resolved=reviewed.alignment;
             records=reviewed.records;
           }
-          if(inspect) inspect(context,records,resolved,eligible,beforeDefinitions);
+          if(inspect) await inspect(context,records,resolved,eligible,beforeDefinitions,{records:primaryRecords});
           if(resolved?.status!=='available') continue;
           let matched=0;
           for(const word of eligible){

@@ -298,7 +298,7 @@ var WordStudyController = (function createWordStudyController(){
     if(context.translationId==='kjv') loadAlignment().then(function(){
       if(!current()||readyAlignmentApi===fallbackAlignmentApi) return;
       if(alignmentApi!==readyAlignmentApi) activeContext=contextWithAlignment(word,activeContext);
-      if(activeContext.alignmentTextVerified) alignmentApi.prepareCompletion?.(activeContext);
+      if(activeContext.alignmentTextVerified && !alignmentApi.packagePilotEnabled?.()) alignmentApi.prepareCompletion?.(activeContext);
     });
     clearOriginalLanguage();
     setPanelState('loading', context, {});
@@ -323,120 +323,22 @@ var WordStudyController = (function createWordStudyController(){
         }
         if(alignmentApi !== readyAlignmentApi) activeContext = contextWithAlignment(word, activeContext);
         var study = activeContext;
-        if(study.alignmentTextVerified) alignmentApi.prefetchRoutedChapters?.(study);
-        var verified = study.alignmentTextVerified && alignmentApi.lookup(study, result.records);
-        if(study.alignmentTextVerified && verified?.status !== 'available' && alignmentApi.lookupChapter){
-          var primary = alignmentApi.lookupChapter(study, result.records);
-          var alternate = !result.records[0]?.source?.startsWith('Textus Receptus,') && alignmentApi.lookupKjvWitness?.(study);
-          if(primary) verified = await primary;
-          if(verified?.status !== 'available' && alternate){
-            var witness = await alternate;
-            if(witness){
-              result = witness;
-              verified = witness.alignment;
-            }
-          }
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && verified?.status !== 'available'){
-          var candidates = await Promise.all([
-            alignmentApi.lookupEdition?.(study,result.records),
-            alignmentApi.lookupCorpus?.(study,result.records),
-            !result.records[0]?.source?.startsWith('Textus Receptus,') && alignmentApi.lookupScrivenerWitness?.(study)
-          ]);
-          verified = candidates[0] || candidates[1];
-          if(!verified && candidates[2]){
-            result=candidates[2];
-            verified=result.alignment;
-          }
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupExtension){
-          var supplemental = await alignmentApi.lookupExtension(study,result.records,verified);
-          if(supplemental){
-            result=supplemental;
-            verified=supplemental.alignment;
-          }
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupContinuation){
-          var continuation=await alignmentApi.lookupContinuation(study,result.records,verified);
-          if(continuation){result=continuation;verified=continuation.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupGrowth){
-          var growth=await alignmentApi.lookupGrowth(study,result.records,verified);
-          if(growth){result=growth;verified=growth.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupCompletion){
-          var completion=await alignmentApi.lookupCompletion(study,result.records,verified);
-          if(completion){result=completion;verified=completion.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvExpansion){
-          var kjvExpansion=await alignmentApi.lookupKjvExpansion(study,result.records,verified);
-          if(kjvExpansion){result=kjvExpansion;verified=kjvExpansion.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvAdvancement){
-          var advancement=await alignmentApi.lookupKjvAdvancement(study,result.records,verified);
-          if(advancement){result=advancement;verified=advancement.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvConvergence){
-          var convergence=await alignmentApi.lookupKjvConvergence(study,result.records,verified);
-          if(convergence){result=convergence;verified=convergence.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvCorpusCompletion){
-          var completion=await alignmentApi.lookupKjvCorpusCompletion(study,result.records,verified);
-          if(completion){result=completion;verified=completion.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvAnchored){
-          var anchored=await alignmentApi.lookupKjvAnchored(study,result.records,verified);
-          if(anchored){result=anchored;verified=anchored.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvMorphology){
-          var morphological=await alignmentApi.lookupKjvMorphology(study,result.records,verified);
-          if(morphological){result=morphological;verified=morphological.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvPhrases){
-          var phrase=await alignmentApi.lookupKjvPhrases(study,result.records,verified);
-          if(phrase){result=phrase;verified=phrase.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvResidual){
-          var residual=await alignmentApi.lookupKjvResidual(study,result.records,verified);
-          if(residual){result=residual;verified=residual.alignment;}
-        }
-        if(!current()) return;
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvScopes){
-          var scopes=await alignmentApi.lookupKjvScopes(study,result.records,verified);
-          if(scopes){result=scopes;verified=scopes.alignment;}
-        }
-        if(study.alignmentTextVerified && alignmentApi.lookupKjvScopeExpansion){
-          var scopeExpansion=await alignmentApi.lookupKjvScopeExpansion(study,result.records,verified);
-          if(scopeExpansion){result=scopeExpansion;verified=scopeExpansion.alignment;}
-        }
-        if(!current() || originalRenderedProvisionally && inspectingOriginalLanguage()) return;
-        if(study.alignmentTextVerified) verified=alignmentApi.refineKjv?.(study,result.records,verified)||verified;
-        if(study.alignmentTextVerified&&alignmentApi.lookupKjvReview){
-          var review=await alignmentApi.lookupKjvReview(study,result.records,verified);
-          if(review){result=review;verified=review.alignment;}
-        }
-        if(!current() || originalRenderedProvisionally && inspectingOriginalLanguage()) return;
+        if(study.alignmentTextVerified && !alignmentApi.packagePilotEnabled?.()) alignmentApi.prefetchRoutedChapters?.(study);
+        var resolution = alignmentApi.resolveVerse && await alignmentApi.resolveVerse(study,result,{current:function(){
+          return current() && !(originalRenderedProvisionally && inspectingOriginalLanguage());
+        }});
+        if(!current() || !resolution || originalRenderedProvisionally && inspectingOriginalLanguage()) return;
+        result=resolution;
+        var verified=resolution.alignment;
         renderOriginalLanguage(result, verified);
-        var definition = alignmentApi.contextualDefinition?.(study,result.records,activeAlignment)||
+        var packagedMeaning=result.packageExplanations?.[study.englishStart+':'+study.englishEnd];
+        var definition = result.packageExplanations ? packagedMeaning?.definition : alignmentApi.contextualDefinition?.(study,result.records,activeAlignment)||
           alignmentApi.contextualGrammar?.(study,result.records,activeAlignment)||
           alignmentApi.contextualImplicit?.(study,result.records,activeAlignment);
         if(definition){
           contextualDefinition = true;
           setPanelState('available',study,definition);
-        }else{
+        }else if(!result.packageExplanations){
           alignmentApi.lookupKjvContext?.(study,result.records,activeAlignment)?.then(function(contextual){
             if(!current()||!contextual)return;
             contextualDefinition = true;

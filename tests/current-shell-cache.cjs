@@ -1,11 +1,11 @@
 'use strict';
 
 // The active runtime may advance while upgrade tests retain many historical workers.
-const currentShellVersion=122;
+const currentShellVersion=123;
 const currentShellRevision='compact-reader-'+currentShellVersion;
 const currentShellCache='god4-shell-'+currentShellRevision;
-const currentAlignmentDigest="5b8434cef713ee2cf9ae83f4dd51404741aeb723ac509dcc80eac2614dd87e6d";
-const currentControllerDigest="ed8df439cf12153153140cfd336c8afe7663aabb147d35fe6fffe543ce1f89e1";
+const currentAlignmentDigest="4e1d2b29ce7bc294fe75a9a93cbd417fb0f6ab53c1554859566612f1680bb8e3";
+const currentControllerDigest="4706a6da5233db622b7492641eeaf4ff1d135c781d2acf8691036c42a9c853d3";
 const currentLoaderDigest='8c96818ff96d7d374314e8b6d221053d0fb1360a691eef837955cc430f78443d';
 
 const currentHomepageDigest="3ec51a847662687a36d52682b0cd1d6d83a21cad24f7cb65519c837fd21a2fd9";
