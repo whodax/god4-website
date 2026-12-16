@@ -131,5 +131,15 @@
     "allOtherRuntimeFieldsIdentical": true,
     "sourcePositionsUnchanged": true,
     "coverageCountsUnchanged": true
+  },
+  "finalRuntime": "190971d4d720aca8c71c72c3ea8300082255c348",
+  "counterVerification": {
+    "eligible": 41456,
+    "literal": 40350,
+    "implicitOrInterpretive": 1106,
+    "contextualDefinitions": 20527,
+    "unresolved": 0,
+    "definitionCountChange": 0,
+    "evidenceSha256": "f99d41c8883b5eeca6a3b9a956cca0f9cd6c18f25473534c76f13a9cd6799636"
   }
 }
