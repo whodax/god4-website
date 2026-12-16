@@ -613,6 +613,20 @@
         "The article identifies the noun or noun phrase as definite in this expression.",
         "Passage-specific contextual clarification checked against the exact installed source and the local clause construction; independent human review remains outstanding."
       ]
+    ],
+    "52:34": [
+      [
+        9,
+        "verb",
+        "To transfer objects in their possession to other humans as a free gift or in exchange for something else.",
+        "Passage-specific contextual clarification checked against the exact installed source and the local clause construction; independent human review remains outstanding."
+      ],
+      [
+        13,
+        "noun",
+        "The ruler of the kingdom named next.",
+        "Passage-specific contextual clarification checked against the exact installed source and the local clause construction; independent human review remains outstanding."
+      ]
     ]
   },
   "verifiedDisputes": {
@@ -251412,7 +251426,7 @@
           "7",
           "2",
           "whole expression",
-          "continual renders of continuity in the expression “continual”."
+          "Continual describes a regular, continuing food allowance for Jehoiachin, supplied day by day."
         ],
         [
           "8",
@@ -251423,8 +251437,8 @@
         [
           "9",
           "3",
-          "verb",
-          "To transfer objects in their possession to other humans as a free gift or in exchange for something else."
+          "whole expression",
+          "The allowance was provided to Jehoiachin by the king of Babylon. The Hebrew verb is passive: it was given."
         ],
         [
           "10",
@@ -251447,8 +251461,8 @@
         [
           "13",
           "6",
-          "noun",
-          "The ruler of the kingdom named next."
+          "whole expression",
+          "The king of Babylon, who provided Jehoiachin with his regular allowance."
         ],
         [
           "14",
@@ -251484,13 +251498,13 @@
           "19",
           "8",
           "whole expression",
-          "portion renders a matter in the expression “a portion”."
+          "The allotted daily ration. The Hebrew expression literally speaks of the matter of a day in its day, meaning the provision due each day."
         ],
         [
           "20",
           "11",
           "whole expression",
-          "until renders until in the expression “until”."
+          "Marks the endpoint of the continuing provision: the day of Jehoiachin’s death."
         ],
         [
           "21",
@@ -251502,7 +251516,7 @@
           "22",
           "12",
           "whole expression",
-          "day renders the day in the expression “the day”."
+          "The time of Jehoiachin’s death, which ends the period of the allowance."
         ],
         [
           "23",
@@ -251520,7 +251534,7 @@
           "25",
           "13",
           "whole expression",
-          "death renders his death his in the expression “of his death”."
+          "Jehoiachin’s death. The suffix on the Hebrew noun means his, referring to the released Judean king."
         ],
         [
           "26",
@@ -251538,7 +251552,7 @@
           "28",
           "15",
           "whole expression",
-          "days renders the days in the expression “days”."
+          "The days of Jehoiachin’s remaining lifetime, during which the allowance continued."
         ],
         [
           "29",
@@ -251556,7 +251570,7 @@
           "31",
           "16",
           "whole expression",
-          "life renders his life his in the expression “of his life”."
+          "Jehoiachin’s life. The suffix means his; the provision lasted throughout his remaining lifetime."
         ]
       ]
     }

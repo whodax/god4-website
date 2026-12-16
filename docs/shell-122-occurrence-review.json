@@ -3,7 +3,7 @@
   "book": "jeremiah",
   "initialOutstanding": 23020,
   "finalDraftOpen": 0,
-  "overrideBoundsPassed": 3488,
+  "overrideBoundsPassed": 3497,
   "audits": {
     "repeatedOwnership": {
       "initialCandidateGroups": 72,
@@ -25502,11 +25502,32 @@
         "owners": [],
         "definition": "There introduces the English passive provision clause without an independent there word."
       },
+      "7": {
+        "owners": [
+          2
+        ],
+        "definition": "Continual describes a regular, continuing food allowance for Jehoiachin, supplied day by day.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
       "8": {
         "owners": [
           1
         ],
         "definition": "Diet is the second food-allowance noun, qualified by continuity and distinct from the opening allowance."
+      },
+      "9": {
+        "owners": [
+          3
+        ],
+        "definition": "The allowance was provided to Jehoiachin by the king of Babylon. The Hebrew verb is passive: it was given.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
+      "13": {
+        "owners": [
+          6
+        ],
+        "definition": "The king of Babylon, who provided Jehoiachin with his regular allowance.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
       },
       "16": {
         "owners": [
@@ -25519,6 +25540,48 @@
           9
         ],
         "definition": "Day is the first day noun in the daily-portion formula, distinct from the later day of death."
+      },
+      "19": {
+        "owners": [
+          8
+        ],
+        "definition": "The allotted daily ration. The Hebrew expression literally speaks of the matter of a day in its day, meaning the provision due each day.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
+      "20": {
+        "owners": [
+          11
+        ],
+        "definition": "Marks the endpoint of the continuing provision: the day of Jehoiachin’s death.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
+      "22": {
+        "owners": [
+          12
+        ],
+        "definition": "The time of Jehoiachin’s death, which ends the period of the allowance.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
+      "25": {
+        "owners": [
+          13
+        ],
+        "definition": "Jehoiachin’s death. The suffix on the Hebrew noun means his, referring to the released Judean king.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
+      "28": {
+        "owners": [
+          15
+        ],
+        "definition": "The days of Jehoiachin’s remaining lifetime, during which the allowance continued.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
+      },
+      "31": {
+        "owners": [
+          16
+        ],
+        "definition": "Jehoiachin’s life. The suffix means his; the provision lasted throughout his remaining lifetime.",
+        "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
       }
     },
     "12:4": {
@@ -378446,7 +378509,12 @@
           "positions": [
             2
           ],
-          "method": "corpusSuggestion"
+          "method": "corpusSuggestion",
+          "owners": [
+            2
+          ],
+          "definition": "Continual describes a regular, continuing food allowance for Jehoiachin, supplied day by day.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 8,
@@ -378466,7 +378534,12 @@
           "positions": [
             3
           ],
-          "method": "existing"
+          "method": "existing",
+          "owners": [
+            3
+          ],
+          "definition": "The allowance was provided to Jehoiachin by the king of Babylon. The Hebrew verb is passive: it was given.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 10,
@@ -378496,7 +378569,12 @@
           "positions": [
             6
           ],
-          "method": "existing"
+          "method": "existing",
+          "owners": [
+            6
+          ],
+          "definition": "The king of Babylon, who provided Jehoiachin with his regular allowance.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 14,
@@ -378552,7 +378630,12 @@
           "positions": [
             8
           ],
-          "method": "existing"
+          "method": "existing",
+          "owners": [
+            8
+          ],
+          "definition": "The allotted daily ration. The Hebrew expression literally speaks of the matter of a day in its day, meaning the provision due each day.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 20,
@@ -378560,7 +378643,12 @@
           "positions": [
             11
           ],
-          "method": "existing"
+          "method": "existing",
+          "owners": [
+            11
+          ],
+          "definition": "Marks the endpoint of the continuing provision: the day of Jehoiachin’s death.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 21,
@@ -378576,7 +378664,12 @@
           "positions": [
             12
           ],
-          "method": "sourceWindow"
+          "method": "sourceWindow",
+          "owners": [
+            12
+          ],
+          "definition": "The time of Jehoiachin’s death, which ends the period of the allowance.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 23,
@@ -378600,7 +378693,12 @@
           "positions": [
             13
           ],
-          "method": "existing"
+          "method": "existing",
+          "owners": [
+            13
+          ],
+          "definition": "Jehoiachin’s death. The suffix on the Hebrew noun means his, referring to the released Judean king.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 26,
@@ -378624,7 +378722,12 @@
           "positions": [
             15
           ],
-          "method": "sourceWindow"
+          "method": "sourceWindow",
+          "owners": [
+            15
+          ],
+          "definition": "The days of Jehoiachin’s remaining lifetime, during which the allowance continued.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         },
         {
           "ordinal": 29,
@@ -378648,10 +378751,15 @@
           "positions": [
             16
           ],
-          "method": "existing"
+          "method": "existing",
+          "owners": [
+            16
+          ],
+          "definition": "Jehoiachin’s life. The suffix means his; the provision lasted throughout his remaining lifetime.",
+          "evidence": "Closeout wording correction from Jeremiah 52:31–34; unchanged pinned MorphHB tuple and OET/MACULA source positions. Removes duplicated possessive glosses and explains the daily-ration idiom and passive provision verb in context; independent human review remains outstanding."
         }
       ],
-      "changed": 16
+      "changed": 22
     }
   }
 }

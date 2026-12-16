@@ -1997,32 +1997,36 @@ Witness SHA-256: `fc6a6be04a440b7458e39bf1829604e108109e0fc811bab0518e321a979c38
 | 4 | there | - | There introduces the English passive provision clause without an independent there word. |
 | 5 | was | 3 | Forms the English predication or verbal construction represented by the linked Hebrew expression. Here the source expression is it was given. |
 | 6 | a | - | English article; identified noun has no separate Hebrew article. |
-| 7 | continual | 2 | continual renders of continuity in the expression “continual”. |
+| 7 | continual | 2 | Continual describes a regular, continuing food allowance for Jehoiachin, supplied day by day. |
 | 8 | diet | 1 | Diet is the second food-allowance noun, qualified by continuity and distinct from the opening allowance. |
-| 9 | given | 3 | To transfer objects in their possession to other humans as a free gift or in exchange for something else. |
+| 9 | given | 3 | The allowance was provided to Jehoiachin by the king of Babylon. The Hebrew verb is passive: it was given. |
 | 10 | him | 4 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to him. |
 | 11 | of | 5 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is from with. |
 | 12 | the | - | “The” marks “king of Babylon” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article. |
-| 13 | king | 6 | The ruler of the kingdom named next. |
+| 13 | king | 6 | The king of Babylon, who provided Jehoiachin with his regular allowance. |
 | 14 | of | 7 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Babylon. |
 | 15 | Babylon | 7 | Babylon as the political realm to which the ruler or officers named in this expression belong. |
 | 16 | every | 10 | Every gives the distributive force of in its day in the repeated day idiom; it is not the later all-days quantifier. |
 | 17 | day | 9 | Day is the first day noun in the daily-portion formula, distinct from the later day of death. |
 | 18 | a | 8 | Introduces one person, object or instance in the following expression. Here the source expression is a matter. |
-| 19 | portion | 8 | portion renders a matter in the expression “a portion”. |
-| 20 | until | 11 | until renders until in the expression “until”. |
+| 19 | portion | 8 | The allotted daily ration. The Hebrew expression literally speaks of the matter of a day in its day, meaning the provision due each day. |
+| 20 | until | 11 | Marks the endpoint of the continuing provision: the day of Jehoiachin’s death. |
 | 21 | the | 12 | Identifies the particular person, object or class named in the linked expression. Here the source expression is the day. |
-| 22 | day | 12 | day renders the day in the expression “the day”. |
+| 22 | day | 12 | The time of Jehoiachin’s death, which ends the period of the allowance. |
 | 23 | of | 13 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is his death his. |
 | 24 | his | 13 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is his death his. |
-| 25 | death | 13 | death renders his death his in the expression “of his death”. |
+| 25 | death | 13 | Jehoiachin’s death. The suffix on the Hebrew noun means his, referring to the released Judean king. |
 | 26 | all | 14 | The entire period named after this word, with every part of the time included. |
 | 27 | the | 14 | Identifies the particular person, object or class named in the linked expression. Here the source expression is all. |
-| 28 | days | 15 | days renders the days in the expression “days”. |
+| 28 | days | 15 | The days of Jehoiachin’s remaining lifetime, during which the allowance continued. |
 | 29 | of | 16 | Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is his life his. |
 | 30 | his | 16 | Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is his life his. |
-| 31 | life | 16 | life renders his life his in the expression “of his life”. |
+| 31 | life | 16 | Jehoiachin’s life. The suffix means his; the provision lasted throughout his remaining lifetime. |
 
 Ownership correction: `["17","12","17","9"]`. Passage-specific English occurrence review against the exact installed Hebrew sequence, MACULA morphology and OET clause order; see the occurrence evidence for jeremiah 52:34.
+
+Contextual correction at English ordinal 9: previous wording “To transfer objects in their possession to other humans as a free gift or in exchange for something else.”. Passage-specific contextual clarification checked against the exact installed source and the local clause construction; independent human review remains outstanding.
+
+Contextual correction at English ordinal 13: previous wording “The ruler of the kingdom named next.”. Passage-specific contextual clarification checked against the exact installed source and the local clause construction; independent human review remains outstanding.
 
 Source evidence: [Shell 122 source ledger](../../shell-122-kjv-book-sources.json). Review log: [independent linguistic review process](../README.md).
