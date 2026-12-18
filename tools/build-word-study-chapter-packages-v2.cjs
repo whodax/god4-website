@@ -8,7 +8,7 @@ function compact(data){
  function pack(v){if(typeof v==='string'&&(counts.get(v)||0)>1){if(!ids.has(v)){ids.set(v,table.length);table.push(v);}return {$text:ids.get(v)};}if(Array.isArray(v))return v.map(pack);if(v&&typeof v==='object')return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,pack(x)]));return v;}
  return {schema:'god4.chapter-package-compact',version:2,textTable:table,payload:pack(payload)};
 }
-async function run(check=false){
+async function run(check=false,reportFile='docs/shell-124-package-build.json'){
  const start=Date.now(),snapshot=await build({snapshot:true}),files={},indexes={},metrics=[];
  snapshot.sourceManifest['tools/build-word-study-chapter-packages-v2.cjs']=hash(fs.readFileSync(__filename,'utf8').replace(/\r\n/g,'\n'));
  const sourceHash=hash(snapshot.sourceManifest),buildId=hash({format:2,sources:snapshot.sourceManifest,parent:snapshot.index.build});
@@ -28,7 +28,7 @@ async function run(check=false){
   for(const file of old)if(!Object.hasOwn(files,file)){const resolved=path.resolve(file);assert.ok(resolved.startsWith(path.resolve(base)+path.sep)&&/\/[1-9]\d*-[a-f0-9]{16}\.json$/.test(file));fs.unlinkSync(resolved);}
  }
  const report={schema:2,build:buildId,packages:metrics,packageCount:metrics.length,outputFiles:Object.keys(files).length+1,noticeFiles:1,editionIndexes:Object.keys(indexes).length,provenanceFiles:1,totals:metrics.reduce((a,m)=>{for(const k of ['decodedBytes','gzipBytes','brotliBytes','baselineMaterializationBytes'])a[k]=(a[k]||0)+m[k];return a;},{}),indexDecodedBytes:Object.entries(files).filter(([f])=>f.endsWith('/index.json')).reduce((n,[,b])=>n+Buffer.byteLength(b),0),largestPackageBytes:Math.max(...metrics.map(m=>m.decodedBytes)),durationMs:Date.now()-start,legacyV1FilesChanged:false,deterministicCheck:check};
- if(!check)fs.writeFileSync('docs/shell-124-package-build.json',JSON.stringify(report,null,2)+'\n');console.log({check,packages:metrics.length,decoded:report.totals.decodedBytes,uncompacted:report.totals.baselineMaterializationBytes,index:report.indexDecodedBytes,ms:report.durationMs});return report;
+ if(!check)fs.writeFileSync(reportFile,JSON.stringify(report,null,2)+'\n');console.log({check,packages:metrics.length,decoded:report.totals.decodedBytes,uncompacted:report.totals.baselineMaterializationBytes,index:report.indexDecodedBytes,ms:report.durationMs});return report;
 }
-if(require.main===module)run(process.argv.includes('--check')).catch(e=>{console.error(e);process.exitCode=1});
+if(require.main===module)run(process.argv.includes('--check'),process.argv.find(a=>a.startsWith('--report='))?.slice(9)).catch(e=>{console.error(e);process.exitCode=1});
 module.exports={run,compact,base};
