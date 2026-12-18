@@ -1,0 +1,28 @@
+{
+  "freshMixedLogicalCacheBytes": {
+    "shell123Package": 1074765,
+    "shell124Package": 933924,
+    "shell125Package": 933928,
+    "shell125Legacy": 973026
+  },
+  "ruthLogicalCacheBytes": {
+    "legacy": 262645,
+    "package": 303652,
+    "difference": 41007
+  },
+  "migrationLogicalCacheBytes": {
+    "accepted124": 274054,
+    "offline125BeforeNewData": 274054,
+    "new125Committed": 541083,
+    "explicitPrevious124": 541083
+  },
+  "identifiableRetainedPriorRuthBodyBytes": 21174,
+  "priorEditionIndexBytes": 1581,
+  "qualification": "Logical decoded CacheStorage bytes, not physical disk use. New Ruth meanings increase decoded/cache material while requests and encoded download decrease. Previous Philemon/native data continues supporting retained passages; migrated and fresh cache footprints must not be conflated.",
+  "cacheContractUnchanged": {
+    "entryAdmissionLimit": 32,
+    "byteAdmissionLimit": 4194304,
+    "bodyBeforePointer": true,
+    "noLegacyDeletion": true
+  }
+}
