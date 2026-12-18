@@ -1,0 +1,51 @@
+{
+  "supportedProcedure": "Online legacy preparation followed by worker rollback; retained Reader and warmed legacy studies verified offline",
+  "unpreparedPackageOnlyOfflineDowngradeSupported": false,
+  "unpreparedFailure": "Shell 122 cannot consume a package-only cached WEB correspondence. This is a representation compatibility limitation, not a cleared intermittent failure.",
+  "procedure": [
+    "While online, disable the pilot and visit affected chapters with the legacy resolver to populate its cache.",
+    "Accept the prior worker; verify retained translations and warmed studies before going offline."
+  ],
+  "stats": {
+    "startTime": "2026-12-16T22:23:46.399Z",
+    "duration": 22345.279,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "phases": {
+    "initial122": {
+      "requests": 103,
+      "decodedBytes": 10896708,
+      "shellRequests": 90,
+      "shellBytes": 1877662
+    },
+    "upgrade123": {
+      "requests": 61,
+      "decodedBytes": 2212858,
+      "shellRequests": 56,
+      "shellBytes": 1464741
+    },
+    "rollbackPreparation": {
+      "requests": 11,
+      "decodedBytes": 795246,
+      "shellRequests": 1,
+      "shellBytes": 32372
+    },
+    "rollback122": {
+      "requests": 66,
+      "decodedBytes": 1951415,
+      "shellRequests": 56,
+      "shellBytes": 1442998
+    }
+  },
+  "rollbackShellCache": {
+    "entries": 52,
+    "logicalDecodedBytes": 1350979
+  },
+  "compression": "Local fixture responses uncompressed; bytes exclude HTTP headers.",
+  "traceLogSha256": "24e6d63171c1c3c52586dab82357b2f29772218e8cce6a3d588904c7b45d1894",
+  "additionalHostedFilesForRollback": 0,
+  "retainedLegacyRepresentation": true
+}

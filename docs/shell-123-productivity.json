@@ -259,5 +259,22 @@
   "unresolvedPilotOccurrences": 5011,
   "ambiguousOccurrenceCount": null,
   "ambiguityQualification": "Unresolved is not synonymous with linguistically ambiguous. No new human-adjudicated ambiguity labels exist.",
-  "durationMs": 1344
+  "durationMs": 1344,
+  "timeMeasurement": {
+    "instrumentedWindowStart": "2026-12-16T21:30:19.895Z",
+    "sourceImplementationLastEdit": "2026-12-16T22:21:20.778Z",
+    "sourceImplementationWindowMs": 3060883.1247558594,
+    "qualification": "Wall-clock implementation window includes interleaved verification and analysis; active coding and human reviewer minutes were not separately timed. Test-command durations overlap this window and must not be summed as human effort.",
+    "compilerMs": 6508,
+    "initialAllUnitMs": 123734.4996,
+    "focusedUnitMs": 672.2222,
+    "selectedBrowserMs": 327418.10500000004,
+    "preparedRollbackMs": 22345.279
+  },
+  "structuralControls": {
+    "validIdentityAndSpecialCases": 16,
+    "knownInvalidMutationsRejected": 23,
+    "falseAcceptsInThoseMutations": 0,
+    "qualification": "Engineering identity/schema controls, not a linguistic error estimate."
+  }
 }
