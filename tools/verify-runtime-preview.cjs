@@ -4,7 +4,7 @@ const {createHash}=require('node:crypto');
 const [origin,output]=process.argv.slice(2);
 if(!/^https:\/\/[a-f0-9]{8}\.god4-us\.pages\.dev$/.test(origin)||!output)throw Error('Expected immutable development preview and report path');
 const manifest=JSON.parse(fs.readFileSync('.shell-111/runtime-manifest.json','utf8'));
-const files=Object.keys(manifest.sha256).filter(file=>!['_headers','_routes.json','404.html'].includes(file));
+const files=Object.keys(manifest.sha256).filter(file=>!['_headers','_routes.json'].includes(file));
 let next=0,matched=0;const failures=[];
 async function request(file){
   const route=file==='index.html'?'':file.endsWith('/index.html')?file.slice(0,-10):file.endsWith('.html')?file.slice(0,-5):file;

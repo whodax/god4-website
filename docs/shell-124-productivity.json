@@ -91,13 +91,24 @@
   },
   "timing": {
     "instrumentedResearchStartUtc": "2026-12-18T18:39:41.246Z",
-    "lastRuntimeSourceEditUtc": "2026-12-18T19:24:33.750Z",
+    "lastRuntimeSourceEditUtc": "2026-12-18T19:34:55.095Z",
     "sourceCompileMs": 113,
-    "packageCompileMs": 12283,
+    "packageCompileMs": 10456,
     "webInventoryMs": 12456,
     "qualification": "Observed wall-clock boundaries include interleaved research, coding and verification. Active human coding/reviewer time and a historical acceleration factor are unmeasured."
   },
   "usage": "Starting, checkpoint and ending observations remain exclusively in the existing private ledger. Subscription allowance and purchased credit consumption are independent; no public financial rates.",
   "ruthExpansion": false,
-  "ruthDisposition": "Deferred: independent accuracy scoring remains unavailable and this milestone prioritizes a complete Philemon plus verified migration/cache behavior."
+  "ruthDisposition": "Deferred: independent accuracy scoring remains unavailable and this milestone prioritizes a complete Philemon plus verified migration/cache behavior.",
+  "verificationEffort": {
+    "broadUnitMs": 160181.145,
+    "focusedUnitMs": 7464.1858,
+    "selectedBrowserMatrixMs": 364294.674,
+    "correctedFixtureMs": 14455.972,
+    "cacheAndWitnessMs": 30888.904,
+    "migrationMs": 20076.512,
+    "hostedPilotMs": 107415.582,
+    "kjvFingerprintMs": 168480,
+    "qualification": "Command wall-clock durations can overlap development or other checks; do not sum them as active human or reviewer time. Independent reviewer effort remains unmeasured."
+  }
 }
