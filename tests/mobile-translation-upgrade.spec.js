@@ -118,7 +118,8 @@ for(const previous of [
   {version:119,commit:'2297bfba984d5ee297b582324d55b524d186240e',assets:52},
   {version:120,commit:'c33a8dabae3035fe1568878e746552010c7bd2fd',assets:52},
   {version:121,commit:'a4145bba91d1a523126dcfc7582f20a3d99fbe33',assets:52},
-  {version:122,commit:'190971d4d720aca8c71c72c3ea8300082255c348',assets:52}
+  {version:122,commit:'190971d4d720aca8c71c72c3ea8300082255c348',assets:52},
+  {version:123,commit:'48046121ce75d259111c9a6f803b1bb2c1603b00',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -153,6 +154,7 @@ if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pix
 test('the new shell preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
   let normalized=worker.replace(/\r\n/g,'\n').replace("'"+currentShellRevision+"'","'compact-reader-"+previous.version+"'")
+  if(previous.version<124)normalized=normalized.replace('web-reviewed|','');
   if(previous.version<123)normalized=normalized.replace(/^const CHAPTER_PACKAGE_(?:INDEX|RESOURCE) = .*\n/gm,'').replace(',CHAPTER_PACKAGE_INDEX','').replace('CHAPTER_PACKAGE_RESOURCE.test(url.pathname)||','');
   if(previous.version<104) normalized=normalized
     .replace(/^const KJV_CONTEXT_RESOURCE = .*\n/m,'')
@@ -228,7 +230,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
   if(previous.version>=118){
-    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=122?'5b8434cef713ee2cf9ae83f4dd51404741aeb723ac509dcc80eac2614dd87e6d':previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
+    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=123?'4e1d2b29ce7bc294fe75a9a93cbd417fb0f6ab53c1554859566612f1680bb8e3':previous.version>=122?'5b8434cef713ee2cf9ae83f4dd51404741aeb723ac509dcc80eac2614dd87e6d':previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
     expect(normalizeSource(current[alignmentPath])).not.toBe(normalizeSource(prior[alignmentPath]));
     expect(normalizeSource(Buffer.from(worker))).not.toBe(normalizeSource(prior['/sw.js']));
     for(const chapter of [1,35,50]){
@@ -243,7 +245,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
   if(previous.version===119){for(const chapter of [1,21,48]){const file='data/word-study/alignment/kjv-reviewed/ezekiel/'+chapter+'.json';const accepted=execFileSync('git',['show',previous.commit+':'+file],{cwd:root});expect(normalizeSource(fs.readFileSync(path.join(root,file)))).not.toBe(normalizeSource(accepted));}}
   if(previous.version>=99){
     const controller='/js/word-study/controller.js';
-    const priorController=previous.version>=118?'ed8df439cf12153153140cfd336c8afe7663aabb147d35fe6fffe543ce1f89e1':previous.version>=117?'f3354ffe9c1bff27dd13e39994bfc590d711f16f9a11cde589692120cea38bc6':previous.version>=116?'cecfcd3978370391dbcde9d77aebcbe9b0df6a5c39d792635552be7e8231a905':previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
+    const priorController=previous.version>=123?'4706a6da5233db622b7492641eeaf4ff1d135c781d2acf8691036c42a9c853d3':previous.version>=118?'ed8df439cf12153153140cfd336c8afe7663aabb147d35fe6fffe543ce1f89e1':previous.version>=117?'f3354ffe9c1bff27dd13e39994bfc590d711f16f9a11cde589692120cea38bc6':previous.version>=116?'cecfcd3978370391dbcde9d77aebcbe9b0df6a5c39d792635552be7e8231a905':previous.version>=110?'aed05bd302ee61ac65a8e0f9f979f272dfe29fae5f573226a829dff77c4fc8c5':previous.version>=107?'6cac1f74efd17f2457fe559d1b2a6ae1725703129aaf368d5c51e85405483366':previous.version>=104?'4b8d708356aa916831ac455956d18fa4b746704c59fb6ea4a3367ecce43d46bc':
       '64a9a3b2d47dbfd0822b087b32b4e8c575811a45587d1752122525c2f6f28526';
     expect(digest(Buffer.from(normalizeSource(prior[controller])))).toBe(priorController);
     expect(digest(Buffer.from(normalizeSource(current[controller])))).toBe(currentControllerDigest);

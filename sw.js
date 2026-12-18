@@ -2,7 +2,7 @@
 importScripts('/js/bible/translation-manifest.js', '/js/pwa/translation-cache-protocol.js');
 
 const CACHE_PREFIX = 'god4-shell-';
-const SHELL_CACHE = CACHE_PREFIX + 'compact-reader-123';
+const SHELL_CACHE = CACHE_PREFIX + 'compact-reader-124';
 const PREVIOUS_SHELL_CACHE = CACHE_PREFIX + 'compact-reader-24';
 const VENDOR_PATH = '/js/vendor/supabase-js-2.117.0.min.js';
 const VENDOR_CACHE_PREFIX = 'god4-auth-vendor-';
@@ -294,7 +294,7 @@ self.addEventListener('fetch', function(event){
   if(isPrivateOrCloudflareRequest(request, url)) return;
   // Word Study runtime route begins
   if(url.origin === self.location.origin && !url.search && (CHAPTER_PACKAGE_RESOURCE.test(url.pathname)||url.pathname===KJV_CATALOG_ROUTE||KJV_REVIEW_RESOURCE.test(url.pathname)||KJV_CONTEXT_RESOURCE.test(url.pathname)||
-    /^\/data\/word-study\/(?:alignment\/(?:(?:web|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/index|(?:web|kjv|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/[a-z0-9-]+\/[1-9]\d*)|original-language\/[a-z0-9-]+\/[1-9]\d*|original-language-variants\/[a-z0-9-]+-\d+-\d+)\.json$/.test(url.pathname))){
+    /^\/data\/word-study\/(?:alignment\/(?:(?:web|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/index|(?:web-reviewed|web|kjv|kjv-tr|editions|corpus|kjv-scrivener|extensions|continuations|growth|kjv-completion|kjv-expansion|kjv-advancement|kjv-convergence|kjv-corpus-completion|kjv-anchored|kjv-morphology|kjv-phrases|kjv-residual|kjv-scopes|kjv-scope-expansion)\/[a-z0-9-]+\/[1-9]\d*)|original-language\/[a-z0-9-]+\/[1-9]\d*|original-language-variants\/[a-z0-9-]+-\d+-\d+)\.json$/.test(url.pathname))){
     event.respondWith(wordStudyData(request));
     return;
   }

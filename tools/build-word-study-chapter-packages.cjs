@@ -14,7 +14,7 @@ async function explain(engine,context,result,word){
  let classification=!word.eligible?'supplied':original.length?'literal':implicit?/interpret/i.test(implicit.partOfSpeech||'')?'interpretive':/implicit/i.test(implicit.partOfSpeech||'')?'implicit':'implicit-or-interpretive':'unresolved';
  return {eligible:word.eligible,classification,original,definition:definition||null,channel,implicitType:implicit?.partOfSpeech||null};
 }
-async function build({check=false}={}){
+async function build({check=false,snapshot=false}={}){
  const started=Date.now(),inputs=new Set(),trace=[];
  const onRead=p=>{if(fs.existsSync(path.join(root,p)))inputs.add(p)};
  const engine=runtime(null,null,path.join(root,'data/word-study/alignment/kjv-context'),{onRead}),original=provider(onRead),libraries=new Map(),packages=[];
@@ -57,6 +57,7 @@ async function build({check=false}={}){
   metrics.push({key,verses:Object.keys(data.verses).length,eligible,literal,implicitOrInterpretive:implicit,unresolved,decodedBytes:Buffer.byteLength(body),gzipBytes:zlib.gzipSync(body).length,brotliBytes:zlib.brotliCompressSync(body).length,sha256:digest});
  }
  files[base+'index.json']=JSON.stringify(index)+'\n';
+ if(snapshot)return {packages,index,metrics,sourceManifest,buildDurationMs:Date.now()-started};
  if(check){for(const[p,body]of Object.entries(files))assert.equal(read(p).toString('utf8'),body,p+' differs');}
  else{
   const prior=fs.existsSync(path.join(root,base+'index.json'))?JSON.parse(read(base+'index.json')):null;

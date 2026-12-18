@@ -394,6 +394,7 @@ async function run({includeCorpus=true,includeExtensions=true,includeContinuatio
             resolved=reviewed.alignment;
             records=reviewed.records;
           }
+          if(id==='web'&&engine.lookupWebReview){const reviewed=await engine.lookupWebReview({...context,alignmentTextVerified:true},records);if(reviewed){records=reviewed.records;resolved=reviewed.alignment;}}
           if(inspect) await inspect(context,records,resolved,eligible,beforeDefinitions,{records:primaryRecords});
           if(resolved?.status!=='available') continue;
           let matched=0;

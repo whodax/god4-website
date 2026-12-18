@@ -5825,6 +5825,7 @@
   }
 
   function contextualImplicit(study,records,alignment){
+    if(study.translationId==='web'&&alignment?.webReviewed)return webReviewedMeaning(study,alignment,'implicit');
     if(study.translationId!=='kjv'||!study.alignmentTextVerified||alignment?.status!=='available') return null;
     var notes=alignment.reviewNotes?.concat(adjudicationEntry(study,records,kjvImplicitNotes)||[])||adjudicationEntry(study,records,kjvImplicitNotes);
     if(!notes) return null;
@@ -5835,6 +5836,7 @@
   }
 
   function contextualGrammar(study,records,alignment){
+    if(study.translationId==='web'&&alignment?.webReviewed)return webReviewedMeaning(study,alignment,'grammar');
     if(study.translationId!=='kjv'||!Number.isInteger(study.englishStart)||
       study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord)return null;
     var bookMeaning=reviewedBookMeaning(study,records,alignment);
@@ -6186,6 +6188,7 @@
   }
 
   function contextualDefinition(study, records, alignment){
+    if(study.translationId==='web'&&alignment?.webReviewed)return webReviewedMeaning(study,alignment,'definition');
     if(alignment?.status !== 'available') return null;
     var bookMeaning=reviewedBookMeaning(study,records,alignment);
     if(bookMeaning)return bookMeaning.source.startsWith('Scripture grammar')?null:bookMeaning;
@@ -6332,12 +6335,43 @@
     })) return kjvDefinitionFallback(study,records,alignment);
     return {partOfSpeech:partOfSpeech,definition:sense[1],source:'Scripture context · ' + sense[2] + ' (' + sense[0] + ')'};
   }
+  // WEB-specific authoring data is deliberately isolated from KJV English coordinates.
+  async function lookupWebReview(study,records){
+    if(study.translationId!=='web'||study.bookId!=='philemon'||study.chapter!==1||!study.alignmentTextVerified)return null;
+    var data=await loadChapter('/data/word-study/alignment/web-reviewed/philemon/1.json'),row=data?.verses?.[study.verse];
+    if(data?.schema!=='god4.web-reviewed'||data.version!==1||data.edition!=='web'||!row||row.text!==study.verseText||
+      row.inputFingerprint!==await packageDigest(JSON.stringify(packageCanonical(records))))return null;
+    if(row.adjacent?.length){
+      var native=await loadChapter('/data/word-study/original-language/philemon/1.json');
+      if(await packageDigest(JSON.stringify(packageCanonical(native)))!==data.nativeChapterFingerprint)return null;
+    }
+    var expanded=records.concat(row.adjacent||[]),groups=row.groups.map(function(g){return {english:g[0].map(function(s){return {start:s[0],end:s[1]};}),original:g[1]};});
+    var entry={status:'verified',source:data.source,translationId:study.translationId,bookId:study.bookId,chapter:study.chapter,
+      verse:study.verse,englishText:row.text,originalTokens:expanded,groups:groups};
+    if(!valid(entry,study,expanded))return null;
+    return {status:'available',records:expanded,alignment:{status:'available',groups:groups,source:data.source,webReviewed:true,webMeanings:row.meanings,reviewNotes:row.implicit,webNativeFingerprint:row.adjacent?.length?data.nativeChapterFingerprint:undefined}};
+  }
+  function webReviewedMeaning(study,alignment,kind){
+    if(!study.alignmentTextVerified||study.verseText.slice(study.englishStart,study.englishEnd)!==study.displayWord)return null;
+    var selected={start:study.englishStart,end:study.englishEnd},owners=[...new Set(matchingGroups(alignment,selected).flatMap(function(g){return g.original;}))].sort(function(a,b){return a-b;});
+    if(kind==='implicit'){
+      var note=alignment.reviewNotes?.find(function(n){return n[0]===selected.start&&n[1]===selected.end;});
+      return note&&!owners.length?{partOfSpeech:note[2],definition:note[3],source:'Scripture context · WEB explicit implicit/interpretive disposition'}:null;
+    }
+    var meaning=alignment.webMeanings?.find(function(m){return m[0]===selected.start&&m[1]===selected.end;});
+    return meaning&&packageSame(meaning[2],owners)&&Boolean(meaning[5])===(kind==='grammar')?
+      {partOfSpeech:meaning[3],definition:meaning[4],source:meaning[6]}:null;
+  }
+  async function packageDigest(value){
+    var digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value));
+    return Array.from(new Uint8Array(digest),function(b){return b.toString(16).padStart(2,'0');}).join('');
+  }
   // Bounded, opt-in Shell 123 materialization pilot. No startup requests.
   var packageProviderRevision='efbd127b21cebfbf724ae76ce6573af9bc5e2e5abcad7da987800c9a6b6b42ec';
   var packageIndexRequest,packageRequests=new Map();
   var packageRoot='/data/word-study/chapter-packages/v1/';
   function packagePilotEnabled(){
-    return typeof location!=='undefined'&&new URLSearchParams(location.search).get('study-packages')==='123';
+    return typeof location!=='undefined'&&['123','124'].includes(new URLSearchParams(location.search).get('study-packages'));
   }
   function packageCanonical(value){
     if(Array.isArray(value))return value.map(packageCanonical);
@@ -6404,7 +6438,13 @@
     if(!/^[a-f0-9]{64}$/.test(expected||''))return null;
     var digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(packageCanonical(records))));
     var actual=Array.from(new Uint8Array(digest),function(b){return b.toString(16).padStart(2,'0');}).join('');
-    return expected===actual?validateChapterPackage(data,study,records,index):null;
+    if(expected!==actual)return null;
+    var valid=validateChapterPackage(data,study,records,index);
+    if(valid?.alignment?.webNativeFingerprint){
+      var native=await loadChapter('/data/word-study/original-language/'+study.bookId+'/'+study.chapter+'.json');
+      if(await packageDigest(JSON.stringify(packageCanonical(native)))!==valid.alignment.webNativeFingerprint)return null;
+    }
+    return valid;
     }catch(error){return null;}
   }
   async function lookupChapterPackage(study,result){
@@ -6441,12 +6481,111 @@
     return valid||unavailable();
   }
 
+  function decodeCompactPackage(data,records,verse){
+    if(data?.schema!=='god4.chapter-package-compact'||data.version!==2||!Array.isArray(data.textTable)||data.textTable.some(function(t){return typeof t!=='string';}))return null;
+    function unpack(v,depth){
+      if(depth>40)throw Error('Package nesting');
+      if(Array.isArray(v))return v.map(function(x){return unpack(x,depth+1);});
+      if(v&&typeof v==='object'){
+        if(Object.keys(v).length===1&&Number.isInteger(v.$text)){if(typeof data.textTable[v.$text]!=='string')throw Error('Text reference');return data.textTable[v.$text];}
+        return Object.fromEntries(Object.entries(v).map(function(row){return [row[0],unpack(row[1],depth+1)];}));
+      }
+      return v;
+    }
+    try{var expanded=unpack(data.payload,0);if(!expanded?.verses?.[verse])return null;expanded.verses[verse].inputWitness=packageWitness(records);return expanded;}catch{return null;}
+  }
+  var compactIndexRequests=new Map(),compactIndexExpectedBuilds=new Map(),compactPackageRequests=new Map();
+  var compactRoot='/data/word-study/chapter-packages/v2/',compactCache='god4-word-study-packages-v2';
+  async function compactCached(path){
+    try{return await (await caches.open(compactCache)).match(path);}catch{return null;}
+  }
+  function compactIndexValid(index,edition){
+    return index?.schema==='god4.chapter-index'&&index.version===2&&index.edition===edition&&index.contract===1&&
+      index.providerRevision===packageProviderRevision&&/^[a-f0-9]{64}$/.test(index.build||'')&&index.packages&&typeof index.packages==='object';
+  }
+  async function compactCommit(indexPath,index,bodyPath,body,expectedBuild){
+    // Body first, pointer last. Failed/quota-limited writes preserve the previous readable generation.
+    if(typeof navigator==='undefined'||!navigator.locks?.request)return false;
+    try{return await navigator.locks.request('god4-word-study-packages-v2',async function(){
+      var cache=await caches.open(compactCache),keys=await cache.keys(),bytes=0;
+      var previous=await cache.match(indexPath),old=previous&&await previous.clone().json();
+      if(old&&old.build!==expectedBuild&&old.build!==index.build)return false;
+      var existing=await cache.match(bodyPath);
+      if(old?.build===index.build&&existing)return true;
+      for(var key of keys)bytes+=(await (await cache.match(key)).arrayBuffer()).byteLength;
+      var indexBytes=new TextEncoder().encode(JSON.stringify(index)).length;
+      if(keys.length+(existing?0:1)+(previous?0:1)+(old&&old.build!==index.build?1:0)>32||
+        bytes+(existing?0:new TextEncoder().encode(body).length)+indexBytes*2>4*1024*1024)return false;
+      await cache.put(bodyPath,new Response(body,{headers:{'content-type':'application/json'}}));
+      if(previous&&old.build!==index.build)await cache.put(indexPath+'?snapshot=previous',previous);
+      await cache.put(indexPath,new Response(JSON.stringify(index),{headers:{'content-type':'application/json'}}));
+      return true;
+    });}catch{return false;}
+  }
+  async function lookupCompactPackage(study,result){
+    var unavailable=function(){return Object.assign({},result,{alignment:null,packageExplanations:{},packageStatus:'unavailable'});};
+    if(!study.alignmentTextVerified)return unavailable();
+    if(!['web','kjv','dra'].includes(study.translationId))return undefined;
+    var indexPath=compactRoot+study.translationId+'/index.json',key=[study.translationId,study.bookId,study.chapter].join(':'),previous=new URLSearchParams(location.search).get('study-recovery')==='previous';
+    var cached=await compactCached(indexPath+(previous?'?snapshot=previous':'')),oldIndex;
+    try{oldIndex=cached&&await cached.json();}catch{}
+    var index=oldIndex,networkFailure=false;
+    if(!previous){
+      if(!compactIndexRequests.has(indexPath)){compactIndexExpectedBuilds.set(indexPath,oldIndex?.build);compactIndexRequests.set(indexPath,requestJson(indexPath).catch(function(){compactIndexRequests.delete(indexPath);return null;}));}
+      index=await compactIndexRequests.get(indexPath);networkFailure=!index;
+      if(!index)index=oldIndex;
+    }
+    if(!index&&networkFailure){
+      var legacy=await lookupChapterPackage(study,result);
+      return legacy===undefined?undefined:legacy&&legacy.packageStatus==='verified'?Object.assign({},legacy,{packageRecovery:'accepted-v1-snapshot'}):unavailable();
+    }
+    if(!compactIndexValid(index,study.translationId))return unavailable();
+    if(!index.packages[key])return undefined;
+    async function load(candidate,offlineOnly){
+      if(!compactIndexValid(candidate,study.translationId))return null;
+      var entry=candidate.packages[key];
+      if(!entry||!entry.path?.startsWith(compactRoot+study.translationId+'/'+study.bookId+'/')||
+        !/\/[1-9]\d*-[a-f0-9]{16}\.json$/.test(entry.path)||entry.path.includes('..')||
+        !/^[a-f0-9]{64}$/.test(entry.sha256)||!Number.isInteger(entry.bytes)||entry.bytes<1||entry.bytes>4*1024*1024)return null;
+      var requestKey=candidate.build+':'+entry.sha256;
+      if(!compactPackageRequests.has(requestKey)){
+        var pending=(async function(){
+          var body,response;
+          if(!offlineOnly){var abort=new AbortController(),timer=setTimeout(function(){abort.abort();},5000);try{response=await fetch(entry.path,{signal:abort.signal});if(response.ok)body=await response.text();}catch{}finally{clearTimeout(timer);}}
+          if(body===undefined){response=await compactCached(entry.path);if(response)body=await response.text();}
+          if(body===undefined)return {missing:true};
+          if(new TextEncoder().encode(body).length!==entry.bytes||await packageDigest(body)!==entry.sha256)return {invalid:true};
+          return {body:body,data:JSON.parse(body)};
+        })().catch(function(){return {invalid:true};});
+        compactPackageRequests.set(requestKey,pending);if(compactPackageRequests.size>4)compactPackageRequests.delete(compactPackageRequests.keys().next().value);
+      }
+      var request=compactPackageRequests.get(requestKey);compactPackageRequests.delete(requestKey);compactPackageRequests.set(requestKey,request);
+      var loaded=await request;
+      if(loaded.missing){if(compactPackageRequests.get(requestKey)===request)compactPackageRequests.delete(requestKey);return {missing:true};}
+      if(loaded.invalid){if(compactPackageRequests.get(requestKey)===request)compactPackageRequests.delete(requestKey);return null;}
+      if(!loaded.expandedBase)loaded.expandedBase=decodeCompactPackage(loaded.data,result.records,study.verse);
+      var base=loaded.expandedBase,packed=base?.verses?.[study.verse];
+      // Decode the chapter once, but keep each concurrent witness check's tuple header private.
+      var expanded=packed&&Object.assign({},base,{verses:Object.assign({},base.verses,{[study.verse]:Object.assign({},packed,{inputWitness:packageWitness(result.records)})})});
+      var valid=expanded&&await verifyChapterPackage(expanded,study,result.records,candidate);
+      if(!valid)return null;
+      if(!offlineOnly)await compactCommit(indexPath,candidate,entry.path,loaded.body,compactIndexExpectedBuilds.get(indexPath));
+      return Object.assign({},valid,{packageFormat:2});
+    }
+    var resolved=await load(index,previous);
+    if(resolved?.missing&&oldIndex&&oldIndex.build!==index.build){
+      resolved=await load(oldIndex,true);
+      if(resolved&&!resolved.missing)return Object.assign({},resolved,{packageRecovery:'previous-committed-v2'});
+    }
+    return resolved&&!resolved.missing?Object.assign({},resolved,previous?{packageRecovery:'explicit-previous-v2'}:{}):unavailable();
+  }
+
   // Shared browser/audit/compiler contract. Never infer ownership from lexical identity.
   var resolverStages = Object.freeze(['lookupExtension','lookupContinuation','lookupGrowth','lookupCompletion',
     'lookupKjvExpansion','lookupKjvAdvancement','lookupKjvConvergence','lookupKjvCorpusCompletion',
     'lookupKjvAnchored','lookupKjvMorphology','lookupKjvPhrases','lookupKjvResidual','lookupKjvScopes','lookupKjvScopeExpansion']);
   var resolverContract = Object.freeze({version:1,base:Object.freeze(['inline','primaryChapter','robinson','edition','corpus','scrivener']),
-    supplements:resolverStages,final:Object.freeze(['refineKjv','lookupKjvReview']),text:'exact edition-specific Reader text',witness:'ordered authoritative tuples'});
+    supplements:resolverStages,final:Object.freeze(['refineKjv','lookupKjvReview','lookupWebReview']),text:'exact edition-specific Reader text',witness:'ordered authoritative tuples'});
   async function resolveBase(study,result,options){
     options=options||{};
     var api=this,current=options.current||function(){return true;};
@@ -6478,7 +6617,7 @@
     options=options||{};
     var api=this,current=options.current||function(){return true;};
     if(!options.legacy&&packagePilotEnabled()){
-      var packaged=await lookupChapterPackage(study,result);
+      var packaged=await (new URLSearchParams(location.search).get('study-packages')==='124'?lookupCompactPackage(study,result):lookupChapterPackage(study,result));
       if(!current())return null;
       if(packaged!==undefined)return packaged;
     }
@@ -6497,9 +6636,12 @@
     var review=await api.lookupKjvReview?.(study,result.records,verified);
     if(!current())return null;
     if(review){result=review;verified=review.alignment;}
+    var webReview=await lookupWebReview(study,result.records);
+    if(!current())return null;
+    if(webReview){result=webReview;verified=webReview.alignment;}
     return Object.assign({},result,{alignment:verified});
   }
 
-  return {createProvider:createProvider,packagePilotEnabled:packagePilotEnabled,verifyChapterPackage:verifyChapterPackage,packageWitness:packageWitness,validateChapterPackage:validateChapterPackage,packageProviderRevision:packageProviderRevision,resolverContract:resolverContract,resolveBase:resolveBase,resolveVerse:resolveVerse, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider,lookupWebReview:lookupWebReview,decodeCompactPackage:decodeCompactPackage,packagePilotEnabled:packagePilotEnabled,verifyChapterPackage:verifyChapterPackage,packageWitness:packageWitness,validateChapterPackage:validateChapterPackage,packageProviderRevision:packageProviderRevision,resolverContract:resolverContract,resolveBase:resolveBase,resolveVerse:resolveVerse, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, reviewedHebrewWitness:reviewedHebrewWitness, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, contextualOwner:contextualOwner, lookupKjvContext:lookupKjvContext, lookup:createProvider(reviewedCatalog).lookup};
 }));
