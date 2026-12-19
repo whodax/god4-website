@@ -1,0 +1,47 @@
+{
+  "milestone": "Shell 127",
+  "newlyResolved": 22685,
+  "target": 50000,
+  "targetMet": false,
+  "newCompleteBooks": [],
+  "booksWithNewOccurrences": 62,
+  "changedChapters": 1178,
+  "changedVerses": 11438,
+  "newContextualDefinitions": 7987,
+  "newGrammarExplanations": 14698,
+  "newImplicit": 0,
+  "newInterpretive": 0,
+  "qualifiedEngineeringOccurrences": 22685,
+  "withheldUniqueProposalOccurrences": 58568,
+  "rawCandidateOccurrences": 111648,
+  "rawConflictingEnglishMemberships": 12,
+  "qualifiedControlOwnership": {
+    "proposals": 284,
+    "exact": 277,
+    "subset": 7,
+    "incompatible": 0,
+    "unlinkedAcceptedControl": 0,
+    "details": []
+  },
+  "rawControlOwnership": {
+    "exact": 395,
+    "subset": 15,
+    "incompatible": 18,
+    "unlinkedAccepted": 21
+  },
+  "frozenCases": 276,
+  "frozenOccurrences": 747,
+  "qualifiedFrozenOccurrences": 22,
+  "independentHumanApprovals": 0,
+  "linguisticErrorRate": null,
+  "machineDurationsMs": {
+    "sourceProcessing": 306070,
+    "qualification": 109500,
+    "incrementalCompilation": 53079,
+    "compactPackageBuild": 398954,
+    "exhaustivePackageParity": 286338,
+    "kjvReconciliation": 142548
+  },
+  "timeQualification": "Process durations may overlap. Active development time, qualified reviewer effort and end-to-end linguistic speedup are not inferred from these timings.",
+  "privateUsage": "Observations recorded privately using the existing procedure; no account financial information included."
+}
