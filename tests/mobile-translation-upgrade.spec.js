@@ -120,7 +120,8 @@ for(const previous of [
   {version:121,commit:'a4145bba91d1a523126dcfc7582f20a3d99fbe33',assets:52},
   {version:122,commit:'190971d4d720aca8c71c72c3ea8300082255c348',assets:52},
   {version:123,commit:'48046121ce75d259111c9a6f803b1bb2c1603b00',assets:52},
-  {version:124,commit:'8ad5012028683ae8c843757dcff162ec10e15371',assets:52}
+  {version:124,commit:'8ad5012028683ae8c843757dcff162ec10e15371',assets:52},
+  {version:125,commit:'db4e0c5d161d2bf6277c1aa02dc853863fdb8cc3',assets:52}
 ])test.describe(`installed cache ${previous.version}`,()=>{
 const baseline=previous.commit;
 const oldCache='god4-shell-compact-reader-'+previous.version,newCache=currentShellCache;
@@ -155,6 +156,7 @@ if(previous.version>=52)test.use({userAgent:'Mozilla/5.0 (Linux; Android 14; Pix
 test('the new shell preserves activation, Bible caches and the exact required assets',()=>{
   const worker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
   let normalized=worker.replace(/\r\n/g,'\n').replace("'"+currentShellRevision+"'","'compact-reader-"+previous.version+"'")
+  if(previous.version<126)normalized=normalized.replaceAll('(?:web-reviewed|web|kjv-tr|editions','(?:web|kjv-tr|editions');
   if(previous.version<124)normalized=normalized.replace('web-reviewed|','');
   if(previous.version<123)normalized=normalized.replace(/^const CHAPTER_PACKAGE_(?:INDEX|RESOURCE) = .*\n/gm,'').replace(',CHAPTER_PACKAGE_INDEX','').replace('CHAPTER_PACKAGE_RESOURCE.test(url.pathname)||','');
   if(previous.version<104) normalized=normalized
@@ -231,7 +233,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     expect(normalizeSource(replacement),asset+' must deliver the accepted release').not.toBe(normalizeSource(prior[asset]));
   }
   if(previous.version>=118){
-    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=124?'ef3fb942b8aa6866d4269ab9b661685fa838230893e697e0be63f49bcb55167c':previous.version>=123?'4e1d2b29ce7bc294fe75a9a93cbd417fb0f6ab53c1554859566612f1680bb8e3':previous.version>=122?'5b8434cef713ee2cf9ae83f4dd51404741aeb723ac509dcc80eac2614dd87e6d':previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
+    expect(digest(Buffer.from(normalizeSource(prior[alignmentPath])))).toBe(previous.version>=125?'adbf50acb92180aef6f62a274862809d30f7749feadf0e27198f40a72910f95b':previous.version>=124?'ef3fb942b8aa6866d4269ab9b661685fa838230893e697e0be63f49bcb55167c':previous.version>=123?'4e1d2b29ce7bc294fe75a9a93cbd417fb0f6ab53c1554859566612f1680bb8e3':previous.version>=122?'5b8434cef713ee2cf9ae83f4dd51404741aeb723ac509dcc80eac2614dd87e6d':previous.version>=121?'898af0785282f7926b9135b6c42b7380ba719bf57018a9120126946cb5020285':previous.version>=120?'88685dd51d302f8cb64110595465ae2e79de5f6f8e0b9de1ff2f64013055eec2':'571c66c769b4bd06342bc4ccf9b27bcb8d205c9974db66c8c831fb9b5b976c52');
     expect(normalizeSource(current[alignmentPath])).not.toBe(normalizeSource(prior[alignmentPath]));
     expect(normalizeSource(Buffer.from(worker))).not.toBe(normalizeSource(prior['/sw.js']));
     for(const chapter of [1,35,50]){

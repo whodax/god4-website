@@ -22,7 +22,9 @@ async function build({check=false,snapshot=false}={}){
  moduleFiles.forEach(p=>inputs.add(p));
  const notices=fs.readdirSync(path.join(root,'data/word-study/alignment')).flatMap(d=>{const p='data/word-study/alignment/'+d+'/NOTICE.md';return fs.existsSync(path.join(root,p))?[p]:[]});
  notices.push('data/word-study/SOURCES.md');notices.forEach(p=>inputs.add(p));
- for(const selected of profile.selection){
+ const selection=profile.selection.slice(),approvedPath='data/word-study/alignment/web-reviewed/index.json';
+ if(snapshot&&fs.existsSync(path.join(root,approvedPath))){inputs.add(approvedPath);const approved=JSON.parse(read(approvedPath));assert.equal(approved.schema,'god4.web-adjudications-index');assert.equal(approved.version,1);assert.equal(approved.edition,'web');for(const key of Object.keys(approved.chapters)){const[bookId,c]=key.split(':'),chapter=Number(c);assert.ok(canon.order('web').includes(bookId)&&Number.isSafeInteger(chapter)&&chapter>0);if(!selection.some(s=>s.edition==='web'&&s.bookId===bookId&&s.chapter===chapter))selection.push({edition:'web',bookId,chapter,role:'source-backed engineering batch'});}}
+ for(const selected of selection){
   const {edition,bookId,chapter}=selected;
   if(!libraries.has(edition)){libraries.set(edition,loadBibleLibrary(edition+'.js',edition+'Library'));inputs.add('js/bible/'+edition+'.js');}
   const verses=libraries.get(edition)[bookId]?.[chapter]?.verses;assert.ok(Array.isArray(verses),JSON.stringify(selected));

@@ -1,0 +1,79 @@
+{
+  "milestone": "Shell 126",
+  "newlyResolved": 27363,
+  "sourceEngineOccurrences": 26448,
+  "newExplicitExceptionOccurrences": 915,
+  "allExplicitExceptionOccurrences": 917,
+  "newlyCompletedBooks": [
+    "obadiah",
+    "2-john"
+  ],
+  "booksWithNewOccurrences": 64,
+  "corpus": {
+    "books": 66,
+    "chapters": 1189,
+    "verses": 31098,
+    "eligible": 752223,
+    "remainingUnresolved": 717726
+  },
+  "delta": {
+    "literal": 27276,
+    "implicit": 73,
+    "interpretive": 14,
+    "contextualDefinitions": 17292,
+    "grammarExplanations": 9991
+  },
+  "sourceCounts": {
+    "distinctNonconflictingCandidateOccurrencesIncludingPriorCoverage": 91790,
+    "definitionBackedNewBeforeQualification": 73059,
+    "qualifiedEngineeringOccurrences": 26485,
+    "qualifiedReplacedByExplicitWholeBookReview": 37,
+    "withheldExceptionOccurrences": 61869,
+    "exceptionReasons": {
+      "tautological-or-generic-donor-explanation": 41511,
+      "missing-contextual-definition": 12948,
+      "unexpressed-preposition-review": 1326,
+      "proper-name-context-review": 4503,
+      "edition-specific-or-archaic-explanation": 120,
+      "definition-part-of-speech-review": 228,
+      "case-sensitive-context-review": 14,
+      "source-correspondence-conflict": 5,
+      "unverified-function-feature": 958,
+      "unexpressed-article-review": 256
+    },
+    "uniqueSourceConflicts": 5,
+    "rawConflictingProposalMemberships": 6
+  },
+  "candidateQualificationRateAmongNewProposed": 0.29976005613780926,
+  "bulkDefinitionChannels": {
+    "contextualGrammar": 9544,
+    "contextualDefinition": 12434,
+    "lookupKjvContext": 4470
+  },
+  "machineDurationsMs": {
+    "wholeCorpusSourceProcessing": 158529,
+    "replayFirstPositionedRun": 175052,
+    "qualifiedCompilation": 24950,
+    "compactBuild": 317066,
+    "kjvReconciliation": 161774,
+    "allPackageParity": 243702,
+    "focusedUnits": 13600.4571,
+    "initialBrowser": 532172.713,
+    "correctedAssertions": 36062.340000000004,
+    "offlineCorrection": 19077.053
+  },
+  "effortQualification": "Command durations may overlap and exclude research/adjudication, orchestration and reviewer effort. They are not summed as active engineering time or a promised linguistic-authoring speed. The milestone produced 27363 new engineering resolutions; end-to-end speedup and independent linguistic error rates remain unmeasured.",
+  "qualifiedIndependentHumanApprovals": 0,
+  "qualifiedHumanErrorRate": null,
+  "activeAuthoringTime": null,
+  "independentReviewerTime": null,
+  "acceptedControls": "shell-126-accepted-controls.json",
+  "frozenSample": {
+    "verses": 276,
+    "occurrences": 747,
+    "qualifiedCandidates": 43,
+    "independentLabels": 0,
+    "preDevelopmentBlindGold": false
+  },
+  "privateUsage": "Existing private procedure used; account and financial records excluded from public reports."
+}

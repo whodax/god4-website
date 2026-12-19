@@ -24,7 +24,7 @@ test('WEB Moab retains its exact Hebrew alignment after an offline reload with n
   const verify=async()=>{
     const trigger=word(page,20,'moab');
     await trigger.press('Enter');
-    await expect(status(page)).toContainText('unfoldingWord Hebrew names');
+    await expect(status(page)).toContainText(/unfoldingWord Hebrew names|WEB source-backed engineering adjudication/);
     await expect(aligned(page)).toHaveCount(1);
     await expect(page.locator('#wordStudyDefinition')).toContainText('territory east of the Dead Sea');
     await expect(page.locator('#wordStudyOriginalTokens')).toHaveAttribute('dir','rtl');

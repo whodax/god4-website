@@ -6337,8 +6337,14 @@
   }
   // WEB-specific authoring data is deliberately isolated from KJV English coordinates.
   async function lookupWebReview(study,records){
-    if(study.translationId!=='web'||!(study.bookId==='philemon'&&study.chapter===1||study.bookId==='ruth'&&study.chapter>=1&&study.chapter<=4)||!study.alignmentTextVerified)return null;
+    if(study.translationId!=='web'||!study.alignmentTextVerified)return null;
+    var published,manual=study.bookId==='philemon'&&study.chapter===1||study.bookId==='ruth'&&study.chapter>=1&&study.chapter<=4;
+    if(!manual){var index=await loadChapter('/data/word-study/alignment/web-reviewed/index.json');
+      if(index?.schema!=='god4.web-adjudications-index'||index.version!==1||index.edition!=='web')return null;
+      published=index.chapters?.[study.bookId+':'+study.chapter];
+      if(published?.path!=='/data/word-study/alignment/web-reviewed/'+study.bookId+'/'+study.chapter+'.json')return null;}
     var data=await loadChapter('/data/word-study/alignment/web-reviewed/'+study.bookId+'/'+study.chapter+'.json'),row=data?.verses?.[study.verse];
+    if(published&&await packageDigest(JSON.stringify(packageCanonical(data)))!==published.semanticSha256)return null;
     if(data?.schema!=='god4.web-reviewed'||data.version!==1||data.edition!=='web'||data.bookId!==study.bookId||data.chapter!==study.chapter||!row||row.text!==study.verseText||
       row.inputFingerprint!==await packageDigest(JSON.stringify(packageCanonical(records))))return null;
     if(row.adjacent?.length){
@@ -6371,7 +6377,7 @@
   var packageIndexRequest,packageRequests=new Map();
   var packageRoot='/data/word-study/chapter-packages/v1/';
   function packagePilotEnabled(){
-    return typeof location!=='undefined'&&['123','124','125'].includes(new URLSearchParams(location.search).get('study-packages'));
+    return typeof location!=='undefined'&&['123','124','125','126'].includes(new URLSearchParams(location.search).get('study-packages'));
   }
   function packageCanonical(value){
     if(Array.isArray(value))return value.map(packageCanonical);

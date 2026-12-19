@@ -1,0 +1,132 @@
+{
+  "focusedUnits": {
+    "cases": 264,
+    "passed": 264,
+    "failed": 0,
+    "durationMs": 13600.4571,
+    "sha256": "1f9329cfc031fb7e205f073c5c4ad6d97b2c59bad1c665431e03892e93815092"
+  },
+  "newUnitsAfterSpanCorrection": {
+    "cases": 58,
+    "passed": 58,
+    "failed": 0,
+    "durationMs": 11882.1352,
+    "sha256": "c12c5abcdf529f2c58ce3c8dbfaa894c857a32d91bad0b4722087f6e51245e69"
+  },
+  "initialNewUnits": {
+    "cases": 58,
+    "passed": 57,
+    "failed": 1,
+    "durationMs": 1834.0686,
+    "sha256": "0e2847fd31382c3f4bb8c873ee7c3add5670a9abb7325dc7b29520c35d37796a"
+  },
+  "initialCacheRouteUnits": {
+    "cases": 51,
+    "passed": 50,
+    "failed": 1,
+    "durationMs": 32726.1089,
+    "sha256": "29193f0c6c8ff19bb96a5c9e56d7acc8059340cc16c0ec1f145c8f27fa2af71a"
+  },
+  "finalCacheRouteUnits": {
+    "cases": 1,
+    "passed": 1,
+    "failed": 0,
+    "durationMs": 296.9801,
+    "sha256": "ae956732f9615ae5d911d134c6402ddb28546e2a948cf6c7da0276ce36f9b50d"
+  },
+  "initialBrowserMatrix": {
+    "startTime": "2026-12-19T03:40:08.407Z",
+    "duration": 532172.713,
+    "expected": 67,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0,
+    "sha256": "7f0c1ed6c49c7134c8d399524f4b04ec696596739f1886a077925e75d2bc26f4"
+  },
+  "correctedAssertions": {
+    "startTime": "2026-12-19T03:49:21.252Z",
+    "duration": 36062.340000000004,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "sha256": "e9667b198d57c33d68084269fa27727f7804149bb2f85d66e0d24f6d50ab538f"
+  },
+  "offlineRoutingCorrection": {
+    "startTime": "2026-12-19T03:51:18.157Z",
+    "duration": 19077.053,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "527d8e9401273e6cb8e13cd2c0d4d7b07f7cbf10077de3a3167ce875484921b9"
+  },
+  "uniqueFocusedUnitCases": 265,
+  "uniqueSupportedBrowserCases": 70,
+  "qualification": "264/264 consolidated units before the worker route correction, followed by a 51-case route/source/cache recheck (50 passed; the new test selected the wrong routing-regex declaration), then the corrected route test passed 1/1. The union contains 265 supported unit cases. Initial browser matrix 67/70; two corrected assertions passed on focused rerun, one genuine offline route bug then passed in the final two-case recheck. This is not a single 70/70 invocation. The initial mixed-KJV symptom remains an unknown-cause production diagnostic.",
+  "allPackageParity": {
+    "packages": 1182,
+    "verses": 31143,
+    "occurrences": 753931,
+    "graphDifferences": 0,
+    "explanationDifferences": 0,
+    "qualifiedHumanApproval": false,
+    "durationMs": 243702
+  },
+  "kjvResolution": "shell-126-kjv-resolver-parity.json",
+  "newWebResolvedOccurrences": 27363,
+  "physicalAndroidChecksPending": 2,
+  "initialFindings": [
+    {
+      "area": "source dataset",
+      "finding": "WEB USFM God and earth Strong tags both identify heavens",
+      "action": "Exclude the archive as ownership evidence; preserve counterexamples and unmeasured corpus error rate"
+    },
+    {
+      "area": "candidate sense",
+      "finding": "KJV Jacob biography is unsuitable for national referent in Amos 7:5",
+      "action": "Withhold context-sensitive proper-name donor reuse; preserve accepted KJV and track evidence-based correction separately"
+    },
+    {
+      "area": "source graph import",
+      "finding": "Supplied or partial English tokens and nonidentical whole witnesses rejected initial attempts",
+      "action": "Block affected source components; reuse existing conservative all-optimal positional anchors without rewriting witnesses"
+    },
+    {
+      "area": "candidate grammar",
+      "finding": "Initial control comparison had 22 ownership differences across 226 qualified cases, including 15 unexpressed-function-word cases and 7 headword/phrase subsets",
+      "action": "Withhold articles/prepositions without actual native features. Final 205 controls: 198 exact, seven narrower subsets, zero incompatible; controls informed rules and are not an independent error estimate"
+    },
+    {
+      "area": "new unit assertion",
+      "finding": "Assumed every inherited English group covered one word",
+      "action": "Check exact word boundaries while preserving valid multiword spans; 58/58 corrected new units"
+    },
+    {
+      "area": "new browser assertion",
+      "finding": "Expected one Greek owner for elder; accepted exception decision owns the article/noun phrase",
+      "action": "Assert both actual positions; focused parity case passes"
+    },
+    {
+      "area": "accepted browser label",
+      "finding": "Moab expected the old chapter source label although preserved ownership and definition are now in the reviewed batch",
+      "action": "Accept the evidenced batch provenance label while retaining gold, definition, direction, offline and focus assertions"
+    },
+    {
+      "area": "offline routing",
+      "finding": "Reviewed chapter route existed but the new reviewed index was not handled by the Word Study cache route",
+      "action": "Add reviewed index to worker routing; focused offline and upgrade checks plus a negative-route unit verify correction"
+    },
+    {
+      "area": "first-run mixed KJV selection",
+      "finding": "Warm Jeremiah 10:11 heavens selection failed in initial combined case; original cause remains unconfirmed",
+      "action": "Retain separate production diagnostic; focused corrected case and all standalone Jeremiah ownership controls pass"
+    },
+    {
+      "area": "orchestration",
+      "finding": "Several PowerShell nested-quote commands failed before running their edits; Cloudflare read returned expired-session HTTP 401",
+      "action": "Use file-based scripts/native text replacement; refresh the existing session via normal read-only Wrangler listing. No new authorization or permissions."
+    }
+  ],
+  "productionGates": "shell-126-production-gates.json"
+}
