@@ -1,0 +1,1835 @@
+{
+  "bibliography": {
+    "grammar": "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.21.html",
+    "participles": "https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.22.html",
+    "crossWire": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=KJV",
+    "scrivener": "https://github.com/honza/textus-receptus/tree/2bac2dae4a0961c84d6d544a40cbef8b8d8c4e32"
+  },
+  "syntax": {
+    "hebrews:3:3": {
+      "english": "92d8633318e545638631f3f064d5e58963cf491bcd9dd65a59e7f5ab0679accb",
+      "witness": "b1b30f518413e3d669d07aaf472a84c72c9ac05b9ee11145842fdafc4ee8de64",
+      "groups": [
+        [
+          "For",
+          [
+            1
+          ]
+        ],
+        [
+          "more",
+          [
+            0
+          ],
+          "more glory"
+        ],
+        [
+          "more",
+          [
+            9
+          ],
+          "more honour"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb3.pdf"
+    },
+    "hebrews:3:6": {
+      "english": "6899e2aeb7c3ac135bf134198431517b45a3a0a47bd0a6876b160c1ad61334cb",
+      "witness": "092b452f1267459683935820e86bd9c6d8e8d095754969168ed95489bf4abc13",
+      "groups": [
+        [
+          "if",
+          [
+            12
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb3.pdf"
+    },
+    "hebrews:3:14": {
+      "english": "824fb88cf5b45a2cf28b31324cc9fb6d2220f23231777d903e5113738c321d62",
+      "witness": "fd3f61d41dfc094bc4cb4f92fcc3d0b6f25c9ed16e4500764f2c224a2e24e171",
+      "groups": [
+        [
+          "if",
+          [
+            5
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb3.pdf"
+    },
+    "hebrews:6:3": {
+      "english": "324fcda3dd884db5889d61c283d62233e7d32577884207170d6262e82967d240",
+      "witness": "7d37d85feb7aeba29dfd04bdca6d78114def60af86f354d79e05f243c0363ad7",
+      "groups": [
+        [
+          "if",
+          [
+            3
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb6.pdf"
+    },
+    "hebrews:7:23": {
+      "english": "6c8f1948bb4e0ac055684570e582bde7f2dcfabf20ebd4e268ac50e864b086ae",
+      "witness": "d466b4a6514f918dd5a258e76ad5dd28bb67fc19671272db6f9b510aad0c62ec",
+      "groups": [
+        [
+          "many",
+          [
+            3
+          ],
+          "many priests"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb7.pdf"
+    },
+    "hebrews:9:6": {
+      "english": "ca8a898f88263190d9e46536a1224a410372db5448d0e662b8fd69fc1f65891d",
+      "witness": "65d540b59dafd034f4842c4b004c51190fd5bbf8f9cca4844b5c4e790ff1365e",
+      "groups": [
+        [
+          "always",
+          [
+            9,
+            10
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb9.pdf"
+    },
+    "hebrews:9:8": {
+      "english": "a93e5112305fcc11d31476c6863d6b5665607b66b717b60f056dacbf684bd8b4",
+      "witness": "46e489854eff9d6a904ccd3952dbbb3c55356e03f55c02498867fbf01fe95b5b",
+      "groups": [
+        [
+          "that",
+          [
+            7
+          ],
+          "signifying, that"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb9.pdf",
+      "reason": "Accusative subject and perfect passive infinitive form the content of the Holy Spirit’s signifying.",
+      "grammatical": [
+        0
+      ]
+    },
+    "hebrews:9:16": {
+      "english": "6a8c832ecb8202e690ac7deca5d4c13963446f6855cce615064ea9e0f5ca6b2b",
+      "witness": "f1f9a51428dd812fc1714583a9b03c20d7f4b6dfc856f8e746cbd75aedfa844a",
+      "groups": [
+        [
+          "there must",
+          [
+            4
+          ]
+        ],
+        [
+          "of necessity",
+          [
+            4
+          ]
+        ],
+        [
+          "be",
+          [
+            5
+          ],
+          "of necessity be"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb9.pdf",
+      "reason": "Anankē governs pheresthai with thanaton as its accusative subject. The English also is an unassigned connective.",
+      "join": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "hebrews:10:13": {
+      "english": "a15711932346aa28dc5981cda570a61a6f3f8646ceca536e9bec54228c8cb096",
+      "witness": "a33412062ae1fbf8d3339ef233c195f3736ce4d6e9b45dfd98fa14dbd6762756",
+      "groups": [
+        [
+          "From henceforth",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb10.pdf"
+    },
+    "hebrews:10:37": {
+      "english": "de5d1959c16ff9a7dde9ceeff3658c6faa00c3377b8f6a40ed1c029eaa43bb84",
+      "witness": "0872556aa76b7409b9b7eccc89b8519081715daf033b80fa293b215586c1730c",
+      "groups": [
+        [
+          "a little while",
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb10.pdf"
+    },
+    "hebrews:11:4": {
+      "english": "bd7fbe0e055a09de61472b25f2bfc8f72a8134a6ba5965f546d9d33ed7f15cc2",
+      "witness": "f7e8b12d92929bf633454e60ad66090600cef2edd25bee3c4723affeb1cd58e7",
+      "groups": [
+        [
+          "more excellent",
+          [
+            1
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb11.pdf"
+    },
+    "hebrews:11:23": {
+      "english": "a7810be49ceddbe6d85960017e6af08dbc7e79f5d239fd0ecb3e2e74a8714b67",
+      "witness": "87e634082a8ec2e9c105f24b5636c3d682724d9de801f108fee850f11dbd69a0",
+      "groups": [
+        [
+          "three months",
+          [
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb11.pdf"
+    },
+    "hebrews:11:39": {
+      "english": "402f685ad135a4c9bc602b0998368495ce6c9a9f1b18405178e147bf2b06709d",
+      "witness": "3f77384996aabf9cd78a6c5481bc38071b8e45367017bcda533b6ad3a7e5b237",
+      "groups": [
+        [
+          "And",
+          [
+            0
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb11.pdf"
+    },
+    "hebrews:11:40": {
+      "english": "cae7f5419d5db1daf2839ced715ab902e4eb877943495e78da422ed4bdb97826",
+      "witness": "7b894180bc5cfcd9142e2f6c1c7940e1e335049c6873743e2aed9ddc0e2117ab",
+      "groups": [
+        [
+          "they",
+          [
+            11
+          ],
+          "that they without us"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb11.pdf",
+      "grammatical": [
+        0
+      ]
+    },
+    "hebrews:12:19": {
+      "english": "daa8eeb7b6fa7c2d574d3420f1872f17aedd70b1891b3d3364e475892bce6283",
+      "witness": "255cc4d13e2a9293f3ec51144125c15825439c0d624222a4b1055081999f8da0",
+      "groups": [
+        [
+          "any more",
+          [
+            11
+          ],
+          "any more"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb12.pdf",
+      "reason": "In context the passive of prostithēmi means to add further speech. The later English phrase retains the already verified verbal owner.",
+      "grammatical": [
+        0
+      ]
+    },
+    "hebrews:13:15": {
+      "english": "4bc227bc504fa4338914b8961ea7bc6883e3b0a29e64e7b6fda39c1b1acad0e0",
+      "witness": "1344f05c7844675055c2991236fa7994625c38dc0d2761f1853b15e29d48410e",
+      "groups": [
+        [
+          "continually",
+          [
+            6,
+            7
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/heb13.pdf"
+    },
+    "romans:1:4": {
+      "english": "1fdc4d25c420c7d19bfa087f1ca7dbd2d90a1b65643df773b93b62da5317432b",
+      "witness": "a7f9284a273ef2c6d71c3abb04234f3a20638dac7e0e1306fdcca4b3f8916490",
+      "groups": [
+        [
+          "And declared",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          "with",
+          [
+            4
+          ],
+          "with power"
+        ],
+        [
+          "from the dead",
+          [
+            11
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom1.pdf"
+    },
+    "romans:1:13": {
+      "english": "ee192fae246a6b1f253ee64417dc469b264b4c645265c43598e437033d50101c",
+      "witness": "057dbf2957040215f142486b1d03d7e0f7a18a3ba6ba61ff093a4ea6ae279cf7",
+      "groups": [
+        [
+          "some",
+          [
+            18
+          ],
+          "some fruit"
+        ],
+        [
+          "fruit",
+          [
+            19
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom1.pdf"
+    },
+    "romans:2:27": {
+      "english": "ded080ee78f2a9a9422bddd58cf666501ba712b2f89e2a43b89f0d266be9dfd8",
+      "witness": "7a2b9e8dcecc7c41966c24c8b4f2a98573b2249adc3579d609631f490c099c72",
+      "groups": [
+        [
+          "which is",
+          [
+            2
+          ],
+          "which is by nature"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom2.pdf",
+      "reason": "The definite article governs the prepositional modifier within the noun phrase, rendered with an English relative clause.",
+      "grammatical": [
+        0
+      ]
+    },
+    "romans:3:26": {
+      "english": "ff9d5aed3a01dfcad257b7b64ac54842e8bfd79e7a6b3aa8da1ffc72f5c30e91",
+      "witness": "4202def84fe5c9c126d0240d84c9edca2cf2568d46ccb5fbddbbef10086b4b56",
+      "groups": [
+        [
+          "To",
+          [
+            5
+          ],
+          "To declare"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom3.pdf"
+    },
+    "romans:4:1": {
+      "english": "da8e347ed857d262a23b0d11303bfbacf95c742f983045793253d162defd34aa",
+      "witness": "3f821daa2f8801f9be95a662b371254dff851211e5540d08e1f23475e328882d",
+      "groups": [
+        [
+          "that",
+          [
+            7
+          ],
+          "then that Abraham"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom4.pdf",
+      "reason": "Accusative subject Abraham and perfect infinitive eurekenai make up the indirect question rendered as a finite English clause.",
+      "grammatical": [
+        0
+      ]
+    },
+    "romans:4:12": {
+      "english": "a5c8dea288ab5f8468f5ac1318726333e5c4ea61561f851f3c9a2579dbb1a62e",
+      "witness": "47912fd162facdb6cfc0c2c624738c2c7e0f86c449d48b14283b8b8074dc5324",
+      "groups": [
+        [
+          "of that faith",
+          [
+            14,
+            15
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom4.pdf"
+    },
+    "romans:4:19": {
+      "english": "9a1231c77326dfdfc9e4511171016e5db60650e3ad3131f8980359d5fc534ebc",
+      "witness": "25b4de63257031fdeafb1f186daf3e20ea0d0dbb6278480667f4021ca5496b1b",
+      "groups": [
+        [
+          "when he was",
+          [
+            14
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom4.pdf"
+    },
+    "romans:6:5": {
+      "english": "aa0365fbe4ea5e6a6c5eef12ddd6142a85e8ea7320e7d100f52aa4cb6d1ae9bd",
+      "witness": "6578828826907fe276f338c909212a483511c91d76828c9fcd942a1314b6d355",
+      "groups": [
+        [
+          "of",
+          [
+            12
+          ],
+          "of [his] resurrection"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom6.pdf",
+      "reason": "The genitive of anastasis expresses the relation to the ellipted likeness. The intervening KJV supplied words remain excluded.",
+      "grammatical": [
+        0
+      ]
+    },
+    "romans:7:1": {
+      "english": "c3e44e95b1955c01a5608d620edc6d84485433cf4b84f90184f49a4f1cc2960b",
+      "witness": "9a94c06d759b48e66a412c60850cbbe412efd457409dc86578ccb8ff708af16c",
+      "groups": [
+        [
+          "I",
+          [
+            6
+          ],
+          "for I speak",
+          "speak",
+          "for I speak"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom7.pdf"
+    },
+    "romans:8:30": {
+      "english": "07a9f9816341b58f862c79980eb4d7f441c3e68b5d335ce9fe3c3edfe940a5a8",
+      "witness": "69001de0ca2951f9b8c446a7db539fd8ff1715aeee6db17298644f1a74ee0d29",
+      "groups": [
+        [
+          "he",
+          [
+            5
+          ],
+          "he also called:",
+          "called",
+          "he also called:"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom8.pdf"
+    },
+    "romans:10:3": {
+      "english": "b7a1b6a5973e15d3bdf2a7a62fc94a65de370f9051ac4c888f31c05cabd84a7e",
+      "witness": "b0bfa9eb71b1eb41514f852559d599125132d91e344fad61eb83f195d4189c0d",
+      "groups": [
+        [
+          "they",
+          [
+            0
+          ],
+          "For they being ignorant",
+          "being ignorant of",
+          "For they being ignorant of"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom10.pdf",
+      "reason": "Nominative plural participle has the same subject as the third-person plural finite predicate. The KJV puts the subject at the head of the participial clause."
+    },
+    "romans:11:10": {
+      "english": "2c16a6fd0a307425aa986374983dd714ba002bed653900f8a7ee298dc360ce7c",
+      "witness": "235324bc0702db5c5642ef0d36e74ff775d049be6d69430f435e0a5d6b7a87ed",
+      "groups": [
+        [
+          "alway",
+          [
+            11,
+            12
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom11.pdf"
+    },
+    "romans:16:5": {
+      "english": "16d754e62718068cee49a33dcac292f9915c396c405f5f97f2062a117a4a58d7",
+      "witness": "7f4ec88627da5c2258afb62987acb6c557d91acdc492563745c49646b1d36e9d",
+      "groups": [
+        [
+          "my",
+          [
+            10
+          ],
+          "my wellbeloved Epaenetus"
+        ],
+        [
+          "wellbeloved",
+          [
+            8,
+            9
+          ]
+        ],
+        [
+          "Epaenetus",
+          [
+            7
+          ]
+        ],
+        [
+          "who",
+          [
+            11
+          ],
+          "who is the firstfruits"
+        ],
+        [
+          "is",
+          [
+            12
+          ],
+          "who is the firstfruits"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom16.pdf"
+    },
+    "acts:1:13": {
+      "english": "f389f86c679a978381b72074c162d7b1c93b3078c8431b51eb205ae8bc28e4dc",
+      "witness": "8eebf49edb5d6e6cc40dd410fdd4dac598f8c6ca4af5f632756b1698e5e1c1f9",
+      "groups": [
+        [
+          "of Alphaeus",
+          [
+            26
+          ]
+        ],
+        [
+          "and",
+          [
+            27
+          ],
+          "and Simon"
+        ],
+        [
+          "Simon",
+          [
+            28
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act1.pdf"
+    },
+    "acts:2:33": {
+      "english": "d4d94b447b2b5ff6b09ea3c6e6755c8e444af660fb00184167c56067e9cd63e2",
+      "witness": "d3b2aab05a475debf9fbc2332b32b9ad7847bbfbd43a6de23746ca133d0a0ac0",
+      "groups": [
+        [
+          "he hath",
+          [
+            16
+          ],
+          "he hath shed forth",
+          "shed forth",
+          "he hath shed forth"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act2.pdf"
+    },
+    "acts:4:5": {
+      "english": "13a0c2f4663299167d29ba45014a8a41f86fcf54095077271a38eb579efdcd97",
+      "witness": "efb6b04fb33d69aeccaca41d73fb4a8129366f6d7ba76a8a5d868109e70ff2b6",
+      "groups": [
+        [
+          "scribes",
+          [
+            12
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act4.pdf"
+    },
+    "acts:4:6": {
+      "english": "89d8fc107296ec3daa7cf724a31c7e21a05bc356858e706fb3b9386791bfed81",
+      "witness": "d7aa9d297335d3c32dce6918d5a549e3a7db36c7bb8d2588f15ea2c19bd64083",
+      "groups": [
+        [
+          "And",
+          [
+            0
+          ],
+          "And Annas"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act4.pdf"
+    },
+    "acts:4:7": {
+      "english": "8bdd9cddf095693a54a84f530469d0632e888e96666492d727873c59db2c87e0",
+      "witness": "1249597624b30422e4a44f28feafbfb076cec53cb9a050619de97186b1779ac9",
+      "groups": [
+        [
+          "when they had set",
+          [
+            1
+          ]
+        ],
+        [
+          "them",
+          [
+            2
+          ],
+          "set them in"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act4.pdf",
+      "reason": "Accusative autous is the object of the aorist participle. The participle’s nominative plural encodes the subject of the English temporal clause.",
+      "remove": [
+        [
+          [
+            [
+              4,
+              8
+            ],
+            [
+              14,
+              21
+            ]
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            [
+              9,
+              13
+            ]
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "acts:4:17": {
+      "english": "adaed42ee751bcba0d7036b7c1be79080a5add623124ee0c7bbb7e9754cdf796",
+      "witness": "802e28c6fa864bc04efa91f0f3c52e38e90e293c16d7f03eaca41496a5137f79",
+      "groups": [
+        [
+          "further",
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act4.pdf"
+    },
+    "acts:4:22": {
+      "english": "81f7942ca494ebac7c210c7a905a5f652b7cddd2c0505dd009cdc3809981c56a",
+      "witness": "34c51b07b9f0fff36f634d4c77aec1a206ce522fc52981f1cef0299842605a9a",
+      "groups": [
+        [
+          "above",
+          [
+            3
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act4.pdf"
+    },
+    "acts:7:4": {
+      "english": "7295ddf6676206cc854843e840d4731b5722fc75c4943fc012b61f7f0790a89b",
+      "witness": "f656ab2663618a0fdef397628d9898bdaef47095cecdbbbec164ab191c18b568",
+      "groups": [
+        [
+          "of the Chaldæans",
+          [
+            4
+          ]
+        ],
+        [
+          "dwelt",
+          [
+            5
+          ],
+          "dwelt in Charran"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act7.pdf"
+    },
+    "acts:7:26": {
+      "english": "4257266c598ee72d9968e8f5f87fa57c85f86836dcd16389cc0916ac1b688bab",
+      "witness": "40b3d03bc02730567fdd148e4086755f121109a00c7c87f1bbdb472e2fad3095",
+      "groups": [
+        [
+          "And",
+          [
+            1
+          ],
+          "And the next"
+        ],
+        [
+          "the next",
+          [
+            0,
+            2
+          ],
+          "the next day"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act7.pdf"
+    },
+    "acts:7:36": {
+      "english": "c476d325801aac87f7640bfd1cdf4d5433f53a1858f4ec25c23e472c78f473cf",
+      "witness": "1c77e4680b82b604242149ed55f98e04c0cc52d7c0c646a91e62979a4ead3ad5",
+      "groups": [
+        [
+          "Red",
+          [
+            12
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act7.pdf"
+    },
+    "acts:8:13": {
+      "english": "8f77a7a37b8cc9159f77fd55a98bc3c292d5def58da3f520274e38cd7d826e27",
+      "witness": "66d661b7bad461cd2932541bf2e8ae10281a6a78a6c5dc68d187364ec97d4752",
+      "groups": [
+        [
+          "wondered",
+          [
+            18
+          ]
+        ],
+        [
+          "the miracles",
+          [
+            14
+          ]
+        ],
+        [
+          "and",
+          [
+            15
+          ],
+          "miracles and signs"
+        ],
+        [
+          "signs",
+          [
+            16
+          ]
+        ],
+        [
+          "which were done",
+          [
+            17
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act8.pdf",
+      "reason": "The ordinary installed clause after beholding has a changed noun order compared with Scrivener. The standalone English connective before wondered is withheld."
+    },
+    "acts:8:19": {
+      "english": "8948c346c53d9280c7d1f65320180b28bb74abed8bdea775031d859b24d8e326",
+      "witness": "fd6fd761881ddfa18e6c6c55ceee037d78ec10d7f32294e891ff67d183651021",
+      "groups": [
+        [
+          "on whomsoever",
+          [
+            7,
+            8
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act8.pdf"
+    },
+    "acts:8:27": {
+      "english": "08e382965abb605301471ed298671158ca41dcd6f1cd530edc2d9c17c712b1f3",
+      "witness": "a864fad03a2e457bda22f77a46a302daecfd856718b0633685b0b95fe0f7faa4",
+      "groups": [
+        [
+          "the charge",
+          [
+            15
+          ],
+          "the charge of"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act8.pdf",
+      "reason": "Epi with the genitive after eimi describes being over or in charge of the treasure.",
+      "grammatical": [
+        0
+      ]
+    },
+    "acts:9:33": {
+      "english": "cfed8e0abe1fd58379bc745b53d505ce4a259acc18ec5bcad3a6531742702505",
+      "witness": "6805365242d8d8b4eb9ffddea981aac3e0b9a9376778e67c46734c5bc3a1477c",
+      "groups": [
+        [
+          "man",
+          [
+            3
+          ],
+          "certain man named"
+        ],
+        [
+          "named",
+          [
+            6
+          ]
+        ],
+        [
+          "Æneas",
+          [
+            5
+          ]
+        ],
+        [
+          "which",
+          [
+            13
+          ],
+          "which had kept"
+        ],
+        [
+          "had kept",
+          [
+            10
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act9.pdf",
+      "reason": "The exact ligature is preserved. The idiomatic possessive his has no corresponding native possessive. The relative pronoun introduces the description of Æneas."
+    },
+    "acts:9:34": {
+      "english": "28727b93f625b7ac54a605a736336aa36cf988be974da4561c48e076406d2443",
+      "witness": "e44be6f72a8a8845a1e4f465139a2657b4449ce46e90478ffb1c92eb5659bf3c",
+      "groups": [
+        [
+          "unto him",
+          [
+            2
+          ]
+        ],
+        [
+          "Æneas",
+          [
+            5
+          ]
+        ],
+        [
+          "Jesus",
+          [
+            8
+          ]
+        ],
+        [
+          "Christ",
+          [
+            9,
+            10
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act9.pdf"
+    },
+    "acts:10:2": {
+      "english": "cc70ad9339d4d99479491ff179a890b7f34d6bbf5052edd1c17ab95f58098621",
+      "witness": "7de58e5b593ad13275bb642e07217a1706a0a1971c9b8860c8e4cc1ac573126e",
+      "groups": [
+        [
+          "to God",
+          [
+            18,
+            19
+          ]
+        ],
+        [
+          "alway",
+          [
+            20,
+            21
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act10.pdf"
+    },
+    "acts:10:23": {
+      "english": "3ad480466bd846159eb6922ec77330f8db23ff7c320690fcff48887440dcd650",
+      "witness": "da097841b843348ad16ab576c29cf7acbb8392eb5513de9487bb98e1ccc18ca0",
+      "groups": [
+        [
+          "Joppa",
+          [
+            18
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act10.pdf"
+    },
+    "acts:11:12": {
+      "english": "a5b898a97c2ccfa54081a3011188389627cc8e12ef9e02744c4dcd6557f88147",
+      "witness": "eeeef4aa28383202c299dba5972625368dd59cee6d019f31ad34b252bac8e7af",
+      "groups": [
+        [
+          "And",
+          [
+            1
+          ],
+          "And the Spirit"
+        ],
+        [
+          "the Spirit",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "bade",
+          [
+            0
+          ]
+        ],
+        [
+          "me",
+          [
+            2
+          ],
+          "bade me"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act11.pdf"
+    },
+    "acts:11:28": {
+      "english": "e6053dbec90007a7d036d7267f7e2a1ba395b15eb1c4412a3951e6f1e5a7bb3c",
+      "witness": "d031d2c3b502f9a3a87c46ab34683862a51aafc9a4f2670a0471d2c8551a2d54",
+      "groups": [
+        [
+          "by",
+          [
+            8
+          ],
+          "by the Spirit"
+        ],
+        [
+          "the Spirit",
+          [
+            9,
+            10
+          ]
+        ],
+        [
+          "that there should",
+          [
+            13
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act11.pdf"
+    },
+    "acts:12:20": {
+      "english": "7f31cd9a99e0fe7d492327b6e9ffe57a43f694bf0efe9bb91d0e5e2f2fc6f125",
+      "witness": "1e51e0cf02139a5c1d7b7b9a594e8b1a24fc5793154ca1b1af303a17e9c362c9",
+      "groups": [
+        [
+          "Sidon",
+          [
+            7
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act12.pdf"
+    },
+    "acts:12:22": {
+      "english": "61e5879f2aa3d3c6fd0d22899662b576d05f471f160fa21b363527105b9d1c02",
+      "witness": "a638a132d2bc2d86553a8758097fabd31a13c7691a1dc125aad7fcebb4bb6aa4",
+      "groups": [
+        [
+          "the voice",
+          [
+            4
+          ]
+        ],
+        [
+          "of a god",
+          [
+            5
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act12.pdf"
+    },
+    "acts:12:23": {
+      "english": "fa4ce356b2a037c76d616a4b55955e77e48a0c254975359d04e03bcacdc04cd5",
+      "witness": "11952f4fa6f576714b1181502712a4a8f45fd6da4cb9f26bbc9109dea7655620",
+      "groups": [
+        [
+          "the glory",
+          [
+            10
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act12.pdf"
+    },
+    "acts:13:31": {
+      "english": "e77b391e4cdccf648c23bf146db59bb9d39a68996232c697a8ea9f9647fc52d4",
+      "witness": "33ba7b5c137662f8af595bdafe6bc0f3b17788783904bc627a6d99771c741838",
+      "groups": [
+        [
+          "many",
+          [
+            4
+          ],
+          "many days"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act13.pdf"
+    },
+    "acts:14:17": {
+      "english": "ad79846978f5d46d88fb192df44a48b4bcafc10acf01f9a36ac8f41933523fc3",
+      "witness": "c8a9a7ba7bb2cd0a8742d70d6973d84b3e460f56d9fc79ce6441f5d7c3dbcced",
+      "groups": [
+        [
+          "seasons",
+          [
+            11
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act14.pdf"
+    },
+    "acts:15:22": {
+      "english": "0bd29caaeccaf1807390a80377478f576b4d64b7a5d68c503012babf8743b58d",
+      "witness": "15b1fdc10ffe0ab8b9c01f77fde74a4fdae8b512d594f1b7d259c84db9932829",
+      "groups": [
+        [
+          "Paul",
+          [
+            19
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act15.pdf"
+    },
+    "acts:15:28": {
+      "english": "30056458e0876b20ca730daae55da524f101b4457244f1946dd0e6002a1ac9d7",
+      "witness": "325c01af66bf6d9439b0600a669a999f37abc300d31b44351ba8a0dc6076f638",
+      "groups": [
+        [
+          "greater",
+          [
+            8
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act15.pdf"
+    },
+    "acts:16:12": {
+      "english": "4b0351ac2d020ab85b91c2920c22dea59c48290a8c2507c71d35c514dff5846a",
+      "witness": "8659af036f8740b69029213e7c36c13a59dddb0a8a27c9f0164b4cabcc3a86c0",
+      "groups": [
+        [
+          "Philippi",
+          [
+            3
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act16.pdf"
+    },
+    "acts:18:20": {
+      "english": "4b6749fa4c3d17a0c5e24f6a19080cc107daa9aaac4b2671fb32cceb783edacd",
+      "witness": "f60194db5bc0ba8265e3858340d86af2ef00bb23e70f73b9c6f94f6006b3f1db",
+      "groups": [
+        [
+          "longer",
+          [
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act18.pdf"
+    },
+    "acts:19:27": {
+      "english": "f14760cf1d21a9ecb8b02f4186d9b3800207d9df732d33485d08a850d93e0ed7",
+      "witness": "30aef0ba6b07fbde020213e6053344caedc005e662b92485b1eefb4e8e8dfcee",
+      "groups": [
+        [
+          "temple",
+          [
+            17
+          ]
+        ],
+        [
+          "Diana",
+          [
+            18
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act19.pdf"
+    },
+    "acts:19:32": {
+      "english": "9f00d34c89b6c46237526ce3637a9a862c62c7617c406e01d4cca00b1471b64c",
+      "witness": "319050e59e16fc38e96692146cc2f926e156e9fcc7dc7780b62b54dad6d815a5",
+      "groups": [
+        [
+          "the more part",
+          [
+            13
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act19.pdf"
+    },
+    "acts:20:6": {
+      "english": "9550ebb70989beb018fccdff0b810cb90854db773a856d685fc5edf23ebbd4d4",
+      "witness": "e0372dfd3cf37219501a3a34e6c0c7c8a536781e9297f6170f6ed46c2013af38",
+      "groups": [
+        [
+          "Philippi",
+          [
+            9
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act20.pdf"
+    },
+    "revelation:1:9": {
+      "english": "06f2cc432d102ce28a277845ac350c279f30fba13d5d41b64734d6d576a1e1d2",
+      "witness": "e1638ed1d8ab9e584c326fb78b0537027c1c8f8bab9be9b7ee4c1a7637b67a90",
+      "groups": [
+        [
+          "who",
+          [
+            2
+          ],
+          "who also am"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev1.pdf",
+      "grammatical": [
+        0
+      ]
+    },
+    "revelation:1:12": {
+      "english": "a4ff5b6b3f335f8296c94e87a771c5203819904ac3181d0e44838ad69ba8c01f",
+      "witness": "696bd9acf975a3c4ee261936db28067c1c07b9010ee72c89b204ecacaeaee01d",
+      "groups": [
+        [
+          "golden",
+          [
+            15
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev1.pdf"
+    },
+    "revelation:1:16": {
+      "english": "9a4f7efae8765e77ac79a62764583cf57c10389e2e27ff7dfae5fe8b23c63764",
+      "witness": "ffabd08ffad44c14c81e6e8f795e138d6357115f4f168c40bc2a49efb13c0f7f",
+      "groups": [
+        [
+          "twoedged",
+          [
+            15
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev1.pdf"
+    },
+    "revelation:2:19": {
+      "english": "3a462d8588ae3f1129322654f2b579b863e3c936cfc32fce7b340941b2844d45",
+      "witness": "1350a9c8b5aa3b39079d265162c703cda53c0f8b1aed53ffe10f6bda7198c169",
+      "groups": [
+        [
+          "service",
+          [
+            11,
+            12
+          ]
+        ],
+        [
+          "faith",
+          [
+            8,
+            9
+          ]
+        ],
+        [
+          "and",
+          [
+            20
+          ],
+          "and the last"
+        ],
+        [
+          "more",
+          [
+            23
+          ],
+          "more than the first"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev2.pdf"
+    },
+    "revelation:3:4": {
+      "english": "fc551825530de71addce2ac2a1b4a612a9cb56cf874b053b650aff792e76f4e7",
+      "witness": "9a3aac93952174fa242b8338e00ab04d7e3261ea86432515956a00e650c52e6d",
+      "groups": [
+        [
+          "Thou hast",
+          [
+            2
+          ]
+        ],
+        [
+          "a few",
+          [
+            1
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev3.pdf"
+    },
+    "revelation:4:3": {
+      "english": "e67710124e58856d82831e33656850c74d677b5165fb1c9534f2b36a244865fa",
+      "witness": "c3465f44d9bd9119fdc72ccb3a3b6ad0359c230de3cad2a6b3c3a99a100d56dd",
+      "groups": [
+        [
+          "like unto",
+          [
+            15
+          ],
+          "like unto an emerald"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev4.pdf"
+    },
+    "revelation:4:5": {
+      "english": "39be3cc512c49c4be84503aae64799b68bb80fe13a35564281b6fec0a0e096fd",
+      "witness": "223c61366bbab3f74054c06e2053c282beb029292966e122d1e32bbcdd04339b",
+      "groups": [
+        [
+          "and thunderings and voices",
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        [
+          "and",
+          [
+            10
+          ],
+          "and [there were] seven lamps"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev4.pdf",
+      "reason": "Two common conjunctions are kept in a complete group with both nouns because the source editions reverse their order."
+    },
+    "revelation:4:9": {
+      "english": "3fe77684b8fd769d132d6f0ac5e9f2ac287d0994941e2ca6622bcd684b0895c2",
+      "witness": "7381f472a67e9b5eaefad182409036329724660c8201b9d22fc1e56b5541a449",
+      "groups": [
+        [
+          "give",
+          [
+            2
+          ],
+          "beasts give glory"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev4.pdf"
+    },
+    "revelation:4:10": {
+      "english": "b6ccda80f26981f8253a754c68202a781dcab01ab5a72494b455a93fcc073007",
+      "witness": "74fe6919cba6403660c786c1ddc0a26323972d95b396ef165392dc4b4d9acdb6",
+      "groups": [
+        [
+          "worship",
+          [
+            12
+          ]
+        ],
+        [
+          "cast",
+          [
+            21
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev4.pdf"
+    },
+    "revelation:6:5": {
+      "english": "1bffe72ba0cd3afe0c2ac317eafe51a77c9d4d3b24091b5e6878f1b373395dae",
+      "witness": "ac7587bd24a2103407e77e0aff2ede885cd2d12a196a52b37ae9d987105fd027",
+      "groups": [
+        [
+          "the third seal",
+          [
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          "And",
+          [
+            15
+          ],
+          "And I beheld"
+        ],
+        [
+          "and",
+          [
+            17
+          ],
+          "and lo a black horse"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev6.pdf"
+    },
+    "revelation:6:12": {
+      "english": "3b58124e12b14aa174c24c8769f8755ff79c2086bf4ad3700c15375b55f65787",
+      "witness": "02911292ca010c63406519531ca60b3acefa363391547da3f06ed84498495b99",
+      "groups": [
+        [
+          "became",
+          [
+            16
+          ],
+          "became black"
+        ],
+        [
+          "black",
+          [
+            15
+          ],
+          "black as sackcloth"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev6.pdf"
+    },
+    "revelation:7:2": {
+      "english": "7578a4d4fc0bc13da4357395ae34f516e14d9274fa0b9b909b4bf18b0ae9c61c",
+      "witness": "9c51dd97e053616e50a9cfaa72510d84dbc6845e4694f77173412aed44bed7d9",
+      "groups": [
+        [
+          "ascending",
+          [
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev7.pdf"
+    },
+    "revelation:7:3": {
+      "english": "e3b253b8ab53ec6ad15bfe7c8132110be5149cd3e533f5f7f802eeaeaf4ea438",
+      "witness": "bffc7e180e59614a1a529e1eec6dd5e3e11c5bafdc168d58bf9fa0574e626540",
+      "groups": [
+        [
+          "we have sealed",
+          [
+            13
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev7.pdf"
+    },
+    "revelation:8:3": {
+      "english": "7baf40fd6dfa1609ef22bc00b89ed271e31fc0ce4746e0b5cbdc97c6bea5af2c",
+      "witness": "dc940cb745209d207fd63ce1db2567bc5e095b5ca7e14fb3c8f32b85825cf443",
+      "groups": [
+        [
+          "the altar",
+          [
+            7,
+            8
+          ],
+          "at the altar"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev8.pdf"
+    },
+    "revelation:8:7": {
+      "english": "3d566b14c1bad7cff4983b4dfe091fd034a713710c46e74b94cd3ff918fa7cd7",
+      "witness": "18bbd9aa08bc7af21efb7d62e5fa1a2f23d2d7e06789c1d4c10e8add24d02cae",
+      "groups": [
+        [
+          "and the third part",
+          [
+            23,
+            24,
+            25
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev8.pdf"
+    },
+    "revelation:9:16": {
+      "english": "5e3951a311864869b5eb1c64d8ce116038e80d337b6bee51525a33331e29a775",
+      "witness": "9e6b2c83c0994762fc49a04f719d15030db26698acbbdcbff58cb0ea0ce50422",
+      "groups": [
+        [
+          "hundred",
+          [
+            6,
+            7,
+            8
+          ],
+          "two hundred thousand thousand"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev9.pdf",
+      "reason": "Two myriads of myriads is two hundred million. Hundred participates in the entire numerical expression.",
+      "grammatical": [
+        0
+      ]
+    },
+    "revelation:11:2": {
+      "english": "a8585cdb7edd9fa2e75b14ad9c59a407c50a0b2ff507ce0c8f9fde2e58539275",
+      "witness": "ce22f300fe27bd66c200a7577a1e6bd306b3197265c4d934281d1a4a44fde27a",
+      "groups": [
+        [
+          "without",
+          [
+            4
+          ],
+          "without the temple"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev11.pdf"
+    },
+    "revelation:11:14": {
+      "english": "fba007c5f0641482060645056b389a512301e886f83812b9b4cf27d24ef3aa10",
+      "witness": "1a32ed5576f79c697eb102d2e5d85399512c90e7731010778e2b42ab55b62164",
+      "groups": [
+        [
+          "behold",
+          [
+            9
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev11.pdf"
+    },
+    "revelation:13:3": {
+      "english": "44bfdbf36b2bfe32bdd37e5f75e802e8fed6bea66d381649b2555f03ed28d452",
+      "witness": "8c5c1114f1d56c907ef70d162097235f568527100ab6407f98000cfa772b44c4",
+      "groups": [
+        [
+          "and",
+          [
+            17
+          ],
+          "and all the world"
+        ],
+        [
+          "all",
+          [
+            19
+          ],
+          "all the world"
+        ],
+        [
+          "the world",
+          [
+            20,
+            21
+          ]
+        ],
+        [
+          "wondered",
+          [
+            18
+          ]
+        ],
+        [
+          "after",
+          [
+            22
+          ],
+          "after the beast"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev13.pdf"
+    },
+    "revelation:14:13": {
+      "english": "8a5b79e0ea0bcb70e150ed53f154fbc1718fb37c8d68bf55f2915492e219c6c5",
+      "witness": "9ac990ca73f22fa5441b8c696e6970b4102354788f6f2fc44ce7422a6df12d7b",
+      "groups": [
+        [
+          "from henceforth",
+          [
+            15,
+            16
+          ]
+        ],
+        [
+          "Yea",
+          [
+            18
+          ]
+        ],
+        [
+          "saith",
+          [
+            17
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev14.pdf"
+    },
+    "revelation:17:13": {
+      "english": "b71e33f36bee40c7b6ebfa9b396ab7f7c16645c8fd3044732c49ee9c5ff08c02",
+      "witness": "ed18d774b53f992f623efd2b370db74ff8e15ead41a3c1756fbbf955da2bdc6d",
+      "groups": [
+        [
+          "have",
+          [
+            2
+          ],
+          "have one mind"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev17.pdf"
+    },
+    "revelation:18:2": {
+      "english": "c562a797fef988949e84137b18659c62ebd9d0123f0709a4cfe9589acccf796e",
+      "witness": "0157695863b8e8014f960320053d33d7f77e2ffeb96d1d631176dacb9204e84c",
+      "groups": [
+        [
+          "is fallen",
+          [
+            5
+          ],
+          "Babylon the great is fallen"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev18.pdf",
+      "reason": "The installed text has the first occurrence of e-pesen. Scrivener independently has a second occurrence, positioned and labeled separately."
+    },
+    "revelation:19:16": {
+      "english": "bb51755f75c6d7a256a7a06c958cbca493c3bd6fb4a848000b8d95a6ca6b8a0f",
+      "witness": "fd65ba62535499595491096567928a6a1078de286e097df040eed61d46b8ba47",
+      "groups": [
+        [
+          "a name",
+          [
+            10
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev19.pdf"
+    },
+    "revelation:19:20": {
+      "english": "9142ddffa5ae50a66f6896e523ec4809cc960a3957cfaa3e3cb87f061924f621",
+      "witness": "d5cff405a1530ea51afe14690152d4bcd9ee63db98f3c2760a6ab11f54f13346",
+      "groups": [
+        [
+          "brimstone",
+          [
+            42
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev19.pdf"
+    },
+    "revelation:20:6": {
+      "english": "7d87f78a2c8f0ca5776e910ff3d68c108e9e3ab528dc94af7a658bb9da852760",
+      "witness": "2262c846bd223a16c6b2671be664fa5c9ff3dbba13041d65d79ad71929013e7b",
+      "groups": [
+        [
+          "the second death",
+          [
+            13,
+            14,
+            15
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev20.pdf"
+    },
+    "revelation:21:24": {
+      "english": "81a0a96eab049a8441ccb31b621bef196c193d1919f257f99269239739380d90",
+      "witness": "850d1c4a10a07bebe43779dd4007bd8065da6994e6c97759686eb7249cba6587",
+      "groups": [
+        [
+          "shall walk",
+          [
+            9
+          ]
+        ],
+        [
+          "do bring",
+          [
+            15
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev21.pdf"
+    },
+    "revelation:22:1": {
+      "english": "c39c8fa9857183f090350e58759a6ae305743d93204b79fb5e9ba553a7ec4136",
+      "witness": "808637b9323848477e29fdbe194b4cf0b4aabc7a1bc6eb0eee390d95553f0a48",
+      "groups": [
+        [
+          "a",
+          [
+            3
+          ],
+          "a pure river"
+        ],
+        [
+          "pure",
+          [
+            4
+          ],
+          "pure river"
+        ],
+        [
+          "river",
+          [
+            3
+          ],
+          "pure river"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev22.pdf",
+      "reason": "Potamon is expressed as the indefinite noun phrase a river, with the adjective pure independently positioned between the English spans.",
+      "join": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "adjacent": {
+    "romans:1:3": {
+      "english": "6dd73f3fc960e6ed2f7fcc4177b2d84058a1dfcf5c314d77a457c48405a3c911",
+      "witness": "8004b6c9c371d748bc3cdea6c214a088ff0fb96271a522b605fa605f8568cf43",
+      "verse": 4,
+      "target": "a7f9284a273ef2c6d71c3abb04234f3a20638dac7e0e1306fdcca4b3f8916490",
+      "groups": [
+        [
+          "Jesus",
+          [
+            12
+          ]
+        ],
+        [
+          "Christ",
+          [
+            13
+          ]
+        ],
+        [
+          "our",
+          [
+            16
+          ]
+        ],
+        [
+          "Lord",
+          [
+            14,
+            15
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom1.pdf"
+    },
+    "romans:1:9": {
+      "english": "9c4e8b63a10a569009d54a72558174e67fe3df129be3b6afb7de78dc6e698b3f",
+      "witness": "078ed94883b1740575b4d7f746142eb1376fa0d845297073e6668ab71737833f",
+      "verse": 10,
+      "target": "1bd64f4359a22a2b5ce91ce92f3bde78ae5f6281cc7bc7fa61c79736f38cff6c",
+      "groups": [
+        [
+          "always",
+          [
+            0
+          ]
+        ],
+        [
+          "in",
+          [
+            1
+          ],
+          "in my prayers"
+        ],
+        [
+          "my",
+          [
+            4
+          ],
+          "my prayers"
+        ],
+        [
+          "prayers",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom1.pdf"
+    },
+    "romans:3:25": {
+      "english": "197cf09f52919a925f81f74b526f30948286bff3b54e35f7b0f79e701ff3887e",
+      "witness": "077c1d0c5f43d44c188e56b431199859be666538d94c75819876075718921488",
+      "verse": 26,
+      "target": "4202def84fe5c9c126d0240d84c9edca2cf2568d46ccb5fbddbbef10086b4b56",
+      "groups": [
+        [
+          "through",
+          [
+            0
+          ],
+          "through the forbearance"
+        ],
+        [
+          "the",
+          [
+            1
+          ],
+          "the forbearance"
+        ],
+        [
+          "forbearance",
+          [
+            2
+          ]
+        ],
+        [
+          "of God",
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom3.pdf"
+    },
+    "acts:4:6": {
+      "english": "89d8fc107296ec3daa7cf724a31c7e21a05bc356858e706fb3b9386791bfed81",
+      "witness": "d7aa9d297335d3c32dce6918d5a549e3a7db36c7bb8d2588f15ea2c19bd64083",
+      "verse": 5,
+      "target": "efb6b04fb33d69aeccaca41d73fb4a8129366f6d7ba76a8a5d868109e70ff2b6",
+      "groups": [
+        [
+          "were gathered together",
+          [
+            5
+          ]
+        ],
+        [
+          "at",
+          [
+            13
+          ],
+          "at Jerusalem"
+        ],
+        [
+          "Jerusalem",
+          [
+            14
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act4.pdf"
+    }
+  },
+  "variants": {
+    "acts:9:35": {
+      "english": "dfb0e915b4c730012f138d1b467c8f0baa4a20403bd2f4acc07f3b77bd95410a",
+      "witness": "ec665c06a00f0214a7f3e60e21e97f26df37ba1567cdd40b5b21d149c700ac35",
+      "alternate": "b358a637975351389561e6fa555827e9ec0e6e5b93ac08cd806e2d2f79f45386",
+      "groups": [
+        [
+          "Saron",
+          [
+            8,
+            9
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/act9.pdf"
+    },
+    "revelation:11:13": {
+      "english": "409c3389b7a8bdb7caa8281a5cfd3f3a418c0a738e5505a56f02e1f8b1ccd18e",
+      "witness": "429fecbb5079d200af07ba9e7db30798cb8ae7f72670a1999f6b0d794ba3bb2b",
+      "alternate": "73ef52fe79f638b2ed04950ec4a13debbab0c69fc6c858701603fe1fceb9e1e9",
+      "groups": [
+        [
+          "hour",
+          [
+            4
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev11.pdf"
+    },
+    "revelation:15:3": {
+      "english": "033922324a40a0f89cbb810647a03731bcde7bb94dfc9a16d6f4a5a40e38cb71",
+      "witness": "08fec76b878320491c05182ea71718c7956f11a4ca98ad28df18a79c93b76177",
+      "alternate": "57504ff006ca2cd1a84beab07d9e94120219d35d95080584f351fa93a3e59a29",
+      "groups": [
+        [
+          "of saints",
+          [
+            34,
+            35
+          ]
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev15.pdf"
+    },
+    "revelation:18:2": {
+      "english": "c562a797fef988949e84137b18659c62ebd9d0123f0709a4cfe9589acccf796e",
+      "witness": "0157695863b8e8014f960320053d33d7f77e2ffeb96d1d631176dacb9204e84c",
+      "alternate": "36b0fda9fca395f6ff8e1bbef708ff95a907ad07fd4a50315a72142ac1040691",
+      "groups": [
+        [
+          "is fallen",
+          [
+            8
+          ],
+          "is fallen, and is become"
+        ]
+      ],
+      "source": "https://www.scripture4all.org/OnlineInterlinear/NTpdf/rev18.pdf"
+    }
+  }
+}

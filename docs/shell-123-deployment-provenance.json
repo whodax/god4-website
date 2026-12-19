@@ -1,0 +1,14 @@
+{
+  "deploymentId": "bb5d475f-c69a-4851-9645-e496284a826b",
+  "environment": "preview",
+  "url": "https://bb5d475f.god4-us.pages.dev",
+  "createdOn": "2026-12-16T22:32:25.009292Z",
+  "trigger": "ad_hoc",
+  "metadata": {
+    "branch": "feature/word-study-genesis-alignment",
+    "commit_dirty": true,
+    "commit_hash": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+    "commit_message": "Add shared Word Study resolution contract and bounded chapter-package pilot [skip ci]"
+  },
+  "retrieval": "Existing Wrangler OAuth session; GET deployment metadata and result.files; no raw credentials/environment saved"
+}

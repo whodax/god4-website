@@ -1,0 +1,1164 @@
+{
+  "status": "Engineering reconciliation; independent qualified human linguistic review outstanding",
+  "classification": "Literal means a verified source ownership group, including explicitly qualified translations; implicit/interpretive means an explanation without fabricated gold. Contextual definitions overlap coverage counts and are not added to them. Historical explanation types are reported as stored, without inventing a retrospective semantic split.",
+  "books": [
+    {
+      "id": "genesis",
+      "testament": "old",
+      "chapters": 50,
+      "verses": 1533,
+      "eligible": 37060,
+      "literal": 36322,
+      "implicitOrInterpretive": 738,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 405,
+        "grammar": 126,
+        "English article": 205,
+        "indefinite article": 2
+      },
+      "contextualDefinitions": 18214
+    },
+    {
+      "id": "exodus",
+      "testament": "old",
+      "chapters": 40,
+      "verses": 1213,
+      "eligible": 31539,
+      "literal": 30682,
+      "implicitOrInterpretive": 857,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 287,
+        "English infinitive marker": 2,
+        "English article": 391,
+        "grammar": 173,
+        "indefinite article": 4
+      },
+      "contextualDefinitions": 15272
+    },
+    {
+      "id": "leviticus",
+      "testament": "old",
+      "chapters": 27,
+      "verses": 859,
+      "eligible": 23463,
+      "literal": 22728,
+      "implicitOrInterpretive": 735,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 271,
+        "grammar": 169,
+        "whole expression": 292,
+        "indefinite article": 3
+      },
+      "contextualDefinitions": 10148
+    },
+    {
+      "id": "numbers",
+      "testament": "old",
+      "chapters": 36,
+      "verses": 1288,
+      "eligible": 31832,
+      "literal": 30925,
+      "implicitOrInterpretive": 907,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 430,
+        "whole expression": 253,
+        "grammar": 221,
+        "English infinitive marker": 1,
+        "indefinite article": 1,
+        "implicit rendering": 1
+      },
+      "contextualDefinitions": 15823
+    },
+    {
+      "id": "deuteronomy",
+      "testament": "old",
+      "chapters": 34,
+      "verses": 959,
+      "eligible": 27420,
+      "literal": 26748,
+      "implicitOrInterpretive": 672,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "grammar": 90,
+        "English article": 412,
+        "whole expression": 167,
+        "indefinite article": 2,
+        "English infinitive marker": 1
+      },
+      "contextualDefinitions": 12856
+    },
+    {
+      "id": "joshua",
+      "testament": "old",
+      "chapters": 24,
+      "verses": 658,
+      "eligible": 18346,
+      "literal": 17985,
+      "implicitOrInterpretive": 361,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 194,
+        "English implicit construction": 130,
+        "article": 36,
+        "indefinite article": 1
+      },
+      "contextualDefinitions": 12800
+    },
+    {
+      "id": "judges",
+      "testament": "old",
+      "chapters": 21,
+      "verses": 618,
+      "eligible": 18410,
+      "literal": 17855,
+      "implicitOrInterpretive": 555,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 332,
+        "English article": 169,
+        "grammar": 39,
+        "article": 14,
+        "indefinite article": 1
+      },
+      "contextualDefinitions": 8601
+    },
+    {
+      "id": "ruth",
+      "testament": "old",
+      "chapters": 4,
+      "verses": 85,
+      "eligible": 2485,
+      "literal": 2441,
+      "implicitOrInterpretive": 44,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 13,
+        "preposition": 12,
+        "article": 8,
+        "conjunction": 10,
+        "interjection": 1
+      },
+      "contextualDefinitions": 1800
+    },
+    {
+      "id": "1-samuel",
+      "testament": "old",
+      "chapters": 31,
+      "verses": 810,
+      "eligible": 24173,
+      "literal": 23606,
+      "implicitOrInterpretive": 567,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 234,
+        "whole expression": 242,
+        "grammar": 88,
+        "English infinitive marker": 2,
+        "indefinite article": 1
+      },
+      "contextualDefinitions": 12194
+    },
+    {
+      "id": "2-samuel",
+      "testament": "old",
+      "chapters": 24,
+      "verses": 695,
+      "eligible": 19920,
+      "literal": 19623,
+      "implicitOrInterpretive": 297,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 121,
+        "English article": 126,
+        "grammar": 43,
+        "indefinite article": 5,
+        "article": 2
+      },
+      "contextualDefinitions": 9851
+    },
+    {
+      "id": "1-kings",
+      "testament": "old",
+      "chapters": 22,
+      "verses": 816,
+      "eligible": 23708,
+      "literal": 23125,
+      "implicitOrInterpretive": 583,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 279,
+        "whole expression": 205,
+        "grammar": 94,
+        "English infinitive marker": 1,
+        "indefinite article": 4
+      },
+      "contextualDefinitions": 11570
+    },
+    {
+      "id": "2-kings",
+      "testament": "old",
+      "chapters": 25,
+      "verses": 719,
+      "eligible": 22765,
+      "literal": 22190,
+      "implicitOrInterpretive": 575,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 238,
+        "English article": 267,
+        "grammar": 69,
+        "indefinite article": 1
+      },
+      "contextualDefinitions": 10951
+    },
+    {
+      "id": "1-chronicles",
+      "testament": "old",
+      "chapters": 29,
+      "verses": 942,
+      "eligible": 19465,
+      "literal": 18953,
+      "implicitOrInterpretive": 512,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 242,
+        "English article": 171,
+        "grammar": 90,
+        "indefinite article": 7,
+        "article": 2
+      },
+      "contextualDefinitions": 9924
+    },
+    {
+      "id": "2-chronicles",
+      "testament": "old",
+      "chapters": 36,
+      "verses": 822,
+      "eligible": 25194,
+      "literal": 24610,
+      "implicitOrInterpretive": 584,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 319,
+        "whole expression": 162,
+        "grammar": 96,
+        "indefinite article": 6,
+        "English infinitive marker": 1
+      },
+      "contextualDefinitions": 12788
+    },
+    {
+      "id": "ezra",
+      "testament": "old",
+      "chapters": 10,
+      "verses": 280,
+      "eligible": 7208,
+      "literal": 7123,
+      "implicitOrInterpretive": 85,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 59,
+        "English implicit construction": 9,
+        "article": 5,
+        "indefinite article": 1,
+        "conjunction": 2,
+        "verb auxiliary": 1,
+        "pronoun": 2,
+        "preposition": 2,
+        "grammar": 2,
+        "pronoun or clause marker": 2
+      },
+      "contextualDefinitions": 5458
+    },
+    {
+      "id": "nehemiah",
+      "testament": "old",
+      "chapters": 13,
+      "verses": 406,
+      "eligible": 10127,
+      "literal": 10026,
+      "implicitOrInterpretive": 101,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "conjunction": 7,
+        "pronoun": 4,
+        "grammar": 4,
+        "preposition": 20,
+        "English article": 34,
+        "textual expression": 5,
+        "article": 14,
+        "indefinite article": 1,
+        "verb": 1,
+        "adjective": 1,
+        "interjection": 4,
+        "pronoun or clause marker": 3,
+        "adverb": 3
+      },
+      "contextualDefinitions": 7513
+    },
+    {
+      "id": "esther",
+      "testament": "old",
+      "chapters": 10,
+      "verses": 167,
+      "eligible": 5469,
+      "literal": 5459,
+      "implicitOrInterpretive": 10,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 4,
+        "grammar": 6
+      },
+      "contextualDefinitions": 4430
+    },
+    {
+      "id": "job",
+      "testament": "old",
+      "chapters": 42,
+      "verses": 1070,
+      "eligible": 17104,
+      "literal": 16879,
+      "implicitOrInterpretive": 225,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 29,
+        "article": 13,
+        "English implicit construction": 112,
+        "English presentational subject": 1,
+        "textual expression": 15,
+        "indefinite article": 2,
+        "whole expression": 8,
+        "noun": 10,
+        "English infinitive marker": 3,
+        "verb phrase": 19,
+        "noun phrase": 10,
+        "adjective": 1,
+        "pronoun": 2
+      },
+      "contextualDefinitions": 12608
+    },
+    {
+      "id": "psalms",
+      "testament": "old",
+      "chapters": 150,
+      "verses": 2461,
+      "eligible": 41453,
+      "literal": 40249,
+      "implicitOrInterpretive": 1204,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 283,
+        "grammar": 295,
+        "whole expression": 621,
+        "indefinite article": 2,
+        "implicit rendering": 1,
+        "English infinitive marker": 2
+      },
+      "contextualDefinitions": 21275
+    },
+    {
+      "id": "proverbs",
+      "testament": "old",
+      "chapters": 31,
+      "verses": 915,
+      "eligible": 13992,
+      "literal": 13712,
+      "implicitOrInterpretive": 280,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 88,
+        "article": 49,
+        "preposition": 15,
+        "pronoun": 7,
+        "indefinite article": 7,
+        "interjection": 3,
+        "conjunction": 1,
+        "textual expression": 20,
+        "English implicit construction": 88,
+        "English infinitive marker": 2
+      },
+      "contextualDefinitions": 10648
+    },
+    {
+      "id": "ecclesiastes",
+      "testament": "old",
+      "chapters": 12,
+      "verses": 222,
+      "eligible": 5224,
+      "literal": 5197,
+      "implicitOrInterpretive": 27,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "pronoun or clause marker": 2,
+        "preposition": 2,
+        "English article": 9,
+        "conjunction": 2,
+        "grammar": 11,
+        "English infinitive marker": 1
+      },
+      "contextualDefinitions": 3837
+    },
+    {
+      "id": "song-of-solomon",
+      "testament": "old",
+      "chapters": 8,
+      "verses": 117,
+      "eligible": 2453,
+      "literal": 2437,
+      "implicitOrInterpretive": 16,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "preposition": 4,
+        "interjection": 2,
+        "English article": 4,
+        "adverb": 3,
+        "conjunction": 2,
+        "pronoun": 1
+      },
+      "contextualDefinitions": 2035
+    },
+    {
+      "id": "isaiah",
+      "testament": "old",
+      "chapters": 66,
+      "verses": 1292,
+      "eligible": 35559,
+      "literal": 34440,
+      "implicitOrInterpretive": 1119,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 321,
+        "grammar": 360,
+        "whole expression": 437,
+        "English infinitive marker": 1
+      },
+      "contextualDefinitions": 17965
+    },
+    {
+      "id": "jeremiah",
+      "testament": "old",
+      "chapters": 52,
+      "verses": 1364,
+      "eligible": 41456,
+      "literal": 40350,
+      "implicitOrInterpretive": 1106,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 417,
+        "grammar": 207,
+        "whole expression": 473,
+        "indefinite article": 4,
+        "English infinitive marker": 5
+      },
+      "contextualDefinitions": 20527
+    },
+    {
+      "id": "lamentations",
+      "testament": "old",
+      "chapters": 5,
+      "verses": 154,
+      "eligible": 3254,
+      "literal": 3223,
+      "implicitOrInterpretive": 31,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 18,
+        "preposition": 4,
+        "conjunction": 2,
+        "grammar": 3,
+        "noun phrase": 3,
+        "pronoun": 1
+      },
+      "contextualDefinitions": 2458
+    },
+    {
+      "id": "ezekiel",
+      "testament": "old",
+      "chapters": 48,
+      "verses": 1273,
+      "eligible": 37904,
+      "literal": 36840,
+      "implicitOrInterpretive": 1064,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "whole expression": 506,
+        "English article": 285,
+        "grammar": 269,
+        "indefinite article": 2,
+        "English infinitive marker": 2
+      },
+      "contextualDefinitions": 18538
+    },
+    {
+      "id": "daniel",
+      "testament": "old",
+      "chapters": 12,
+      "verses": 357,
+      "eligible": 11246,
+      "literal": 11225,
+      "implicitOrInterpretive": 21,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "grammar": 4,
+        "English article": 16,
+        "English infinitive marker": 1
+      },
+      "contextualDefinitions": 9343
+    },
+    {
+      "id": "hosea",
+      "testament": "old",
+      "chapters": 14,
+      "verses": 197,
+      "eligible": 4953,
+      "literal": 4894,
+      "implicitOrInterpretive": 59,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 46,
+        "preposition": 5,
+        "article": 1,
+        "conjunction": 1,
+        "pronoun": 1,
+        "grammar": 2,
+        "noun": 1,
+        "indefinite article": 1,
+        "textual expression": 1
+      },
+      "contextualDefinitions": 3478
+    },
+    {
+      "id": "joel",
+      "testament": "old",
+      "chapters": 3,
+      "verses": 73,
+      "eligible": 1990,
+      "literal": 1942,
+      "implicitOrInterpretive": 48,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 18,
+        "adverb": 2,
+        "preposition": 6,
+        "article": 14,
+        "interjection": 4,
+        "pronoun": 2,
+        "verb phrase": 2
+      },
+      "contextualDefinitions": 1605
+    },
+    {
+      "id": "amos",
+      "testament": "old",
+      "chapters": 9,
+      "verses": 146,
+      "eligible": 4088,
+      "literal": 4032,
+      "implicitOrInterpretive": 56,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 47,
+        "English infinitive marker": 1,
+        "preposition": 3,
+        "article": 1,
+        "grammar": 2,
+        "textual expression": 2
+      },
+      "contextualDefinitions": 3065
+    },
+    {
+      "id": "obadiah",
+      "testament": "old",
+      "chapters": 1,
+      "verses": 21,
+      "eligible": 637,
+      "literal": 581,
+      "implicitOrInterpretive": 56,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 7,
+        "article": 28,
+        "linking verb": 1,
+        "relative construction": 5,
+        "relative marker": 3,
+        "direction and article": 2,
+        "pronoun": 2,
+        "conjunction": 1,
+        "verb": 1,
+        "preposition": 3,
+        "adverb": 1,
+        "existential marker": 2
+      },
+      "contextualDefinitions": 250
+    },
+    {
+      "id": "jonah",
+      "testament": "old",
+      "chapters": 4,
+      "verses": 48,
+      "eligible": 1289,
+      "literal": 1230,
+      "implicitOrInterpretive": 59,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 10,
+        "article": 31,
+        "English implicit construction": 18
+      },
+      "contextualDefinitions": 869
+    },
+    {
+      "id": "micah",
+      "testament": "old",
+      "chapters": 7,
+      "verses": 105,
+      "eligible": 3036,
+      "literal": 2989,
+      "implicitOrInterpretive": 47,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 30,
+        "interjection": 2,
+        "article": 2,
+        "possessive": 2,
+        "preposition": 5,
+        "indefinite article": 1,
+        "conjunction": 2,
+        "verb auxiliary": 1,
+        "demonstrative": 1,
+        "adjective": 1
+      },
+      "contextualDefinitions": 2180
+    },
+    {
+      "id": "nahum",
+      "testament": "old",
+      "chapters": 3,
+      "verses": 47,
+      "eligible": 1218,
+      "literal": 1142,
+      "implicitOrInterpretive": 76,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "article": 56,
+        "verb": 1,
+        "English article": 5,
+        "implicit expression": 6,
+        "verb auxiliary": 1,
+        "existential expression": 4,
+        "relative marker": 1,
+        "direction marker": 1,
+        "preposition": 1
+      },
+      "contextualDefinitions": 619
+    },
+    {
+      "id": "habakkuk",
+      "testament": "old",
+      "chapters": 3,
+      "verses": 56,
+      "eligible": 1400,
+      "literal": 1311,
+      "implicitOrInterpretive": 89,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English implicit construction": 23,
+        "article": 60,
+        "English article": 6
+      },
+      "contextualDefinitions": 942
+    },
+    {
+      "id": "zephaniah",
+      "testament": "old",
+      "chapters": 3,
+      "verses": 53,
+      "eligible": 1555,
+      "literal": 1457,
+      "implicitOrInterpretive": 98,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "article": 77,
+        "English article": 15,
+        "English implicit construction": 6
+      },
+      "contextualDefinitions": 1088
+    },
+    {
+      "id": "haggai",
+      "testament": "old",
+      "chapters": 2,
+      "verses": 38,
+      "eligible": 1082,
+      "literal": 995,
+      "implicitOrInterpretive": 87,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "article": 49,
+        "English article": 20,
+        "clause marker": 3,
+        "vocative marker": 2,
+        "implicit expression": 2,
+        "pronoun": 2,
+        "existential marker": 2,
+        "direction marker": 1,
+        "verb auxiliary": 1,
+        "preposition": 3,
+        "source marker": 2
+      },
+      "contextualDefinitions": 497
+    },
+    {
+      "id": "zechariah",
+      "testament": "old",
+      "chapters": 14,
+      "verses": 211,
+      "eligible": 6224,
+      "literal": 6025,
+      "implicitOrInterpretive": 199,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 91,
+        "article": 60,
+        "English implicit construction": 48
+      },
+      "contextualDefinitions": 4488
+    },
+    {
+      "id": "malachi",
+      "testament": "old",
+      "chapters": 4,
+      "verses": 55,
+      "eligible": 1708,
+      "literal": 1646,
+      "implicitOrInterpretive": 62,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English article": 19,
+        "article": 23,
+        "preposition": 10,
+        "pronoun": 4,
+        "verb auxiliary": 1,
+        "conjunction": 2,
+        "demonstrative": 1,
+        "adverb": 1,
+        "possessive": 1
+      },
+      "contextualDefinitions": 1294
+    },
+    {
+      "id": "matthew",
+      "testament": "new",
+      "chapters": 28,
+      "verses": 1071,
+      "eligible": 23229,
+      "literal": 23226,
+      "implicitOrInterpretive": 3,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "clause connector": 2,
+        "emphasis": 1
+      },
+      "contextualDefinitions": 1984
+    },
+    {
+      "id": "mark",
+      "testament": "new",
+      "chapters": 16,
+      "verses": 678,
+      "eligible": 14884,
+      "literal": 14875,
+      "implicitOrInterpretive": 9,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "clause connector": 3,
+        "implied possessor": 1,
+        "English question form": 3,
+        "implied source": 2
+      },
+      "contextualDefinitions": 1087
+    },
+    {
+      "id": "luke",
+      "testament": "new",
+      "chapters": 24,
+      "verses": 1151,
+      "eligible": 25367,
+      "literal": 25353,
+      "implicitOrInterpretive": 14,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "implied object": 2,
+        "number connector": 1,
+        "clause connector": 4,
+        "implied action": 1,
+        "implied recipient": 1,
+        "English question form": 1,
+        "English emphasis": 1,
+        "implied space": 1,
+        "English relative clause": 2
+      },
+      "contextualDefinitions": 1815
+    },
+    {
+      "id": "john",
+      "testament": "new",
+      "chapters": 21,
+      "verses": 879,
+      "eligible": 18819,
+      "literal": 18805,
+      "implicitOrInterpretive": 14,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "clause connector": 5,
+        "implied object": 1,
+        "English idiom": 1,
+        "English subject marker": 1,
+        "implied identification": 2,
+        "English clause connector": 1,
+        "implied verb": 1,
+        "number connector": 2
+      },
+      "contextualDefinitions": 1415
+    },
+    {
+      "id": "acts",
+      "testament": "new",
+      "chapters": 28,
+      "verses": 1007,
+      "eligible": 23809,
+      "literal": 23786,
+      "implicitOrInterpretive": 23,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English subject marker": 1,
+        "clause connector": 10,
+        "English time expression": 1,
+        "English question form": 1,
+        "implied relationship": 1,
+        "implied destination": 1,
+        "implied possessor": 1,
+        "English idiom": 1,
+        "implied noun": 1,
+        "English clause connector": 2,
+        "implied recipient": 2,
+        "English time emphasis": 1
+      },
+      "contextualDefinitions": 1728
+    },
+    {
+      "id": "romans",
+      "testament": "new",
+      "chapters": 16,
+      "verses": 433,
+      "eligible": 9124,
+      "literal": 9124,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 670
+    },
+    {
+      "id": "1-corinthians",
+      "testament": "new",
+      "chapters": 16,
+      "verses": 437,
+      "eligible": 9139,
+      "literal": 9137,
+      "implicitOrInterpretive": 2,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "clause connector": 1,
+        "implied speaker": 1
+      },
+      "contextualDefinitions": 543
+    },
+    {
+      "id": "2-corinthians",
+      "testament": "new",
+      "chapters": 13,
+      "verses": 257,
+      "eligible": 5785,
+      "literal": 5785,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 325
+    },
+    {
+      "id": "galatians",
+      "testament": "new",
+      "chapters": 6,
+      "verses": 149,
+      "eligible": 3000,
+      "literal": 3000,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 273
+    },
+    {
+      "id": "ephesians",
+      "testament": "new",
+      "chapters": 6,
+      "verses": 155,
+      "eligible": 2964,
+      "literal": 2964,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 266
+    },
+    {
+      "id": "philippians",
+      "testament": "new",
+      "chapters": 4,
+      "verses": 104,
+      "eligible": 2116,
+      "literal": 2116,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 193
+    },
+    {
+      "id": "colossians",
+      "testament": "new",
+      "chapters": 4,
+      "verses": 95,
+      "eligible": 1917,
+      "literal": 1917,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 159
+    },
+    {
+      "id": "1-thessalonians",
+      "testament": "new",
+      "chapters": 5,
+      "verses": 89,
+      "eligible": 1797,
+      "literal": 1797,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 166
+    },
+    {
+      "id": "2-thessalonians",
+      "testament": "new",
+      "chapters": 3,
+      "verses": 47,
+      "eligible": 996,
+      "literal": 996,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 97
+    },
+    {
+      "id": "1-timothy",
+      "testament": "new",
+      "chapters": 6,
+      "verses": 113,
+      "eligible": 2192,
+      "literal": 2192,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 188
+    },
+    {
+      "id": "2-timothy",
+      "testament": "new",
+      "chapters": 4,
+      "verses": 83,
+      "eligible": 1627,
+      "literal": 1625,
+      "implicitOrInterpretive": 2,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "implied recipient": 2
+      },
+      "contextualDefinitions": 143
+    },
+    {
+      "id": "titus",
+      "testament": "new",
+      "chapters": 3,
+      "verses": 46,
+      "eligible": 875,
+      "literal": 875,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 91
+    },
+    {
+      "id": "philemon",
+      "testament": "new",
+      "chapters": 1,
+      "verses": 25,
+      "eligible": 423,
+      "literal": 422,
+      "implicitOrInterpretive": 1,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "contrast marker": 1
+      },
+      "contextualDefinitions": 48
+    },
+    {
+      "id": "hebrews",
+      "testament": "new",
+      "chapters": 13,
+      "verses": 303,
+      "eligible": 6693,
+      "literal": 6688,
+      "implicitOrInterpretive": 5,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "clause connector": 4,
+        "inference marker": 1
+      },
+      "contextualDefinitions": 386
+    },
+    {
+      "id": "james",
+      "testament": "new",
+      "chapters": 5,
+      "verses": 108,
+      "eligible": 2250,
+      "literal": 2250,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 127
+    },
+    {
+      "id": "1-peter",
+      "testament": "new",
+      "chapters": 5,
+      "verses": 105,
+      "eligible": 2371,
+      "literal": 2371,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 177
+    },
+    {
+      "id": "2-peter",
+      "testament": "new",
+      "chapters": 3,
+      "verses": 61,
+      "eligible": 1504,
+      "literal": 1504,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 106
+    },
+    {
+      "id": "1-john",
+      "testament": "new",
+      "chapters": 5,
+      "verses": 105,
+      "eligible": 2476,
+      "literal": 2476,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 183
+    },
+    {
+      "id": "2-john",
+      "testament": "new",
+      "chapters": 1,
+      "verses": 13,
+      "eligible": 295,
+      "literal": 295,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 33
+    },
+    {
+      "id": "3-john",
+      "testament": "new",
+      "chapters": 1,
+      "verses": 14,
+      "eligible": 289,
+      "literal": 289,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 20
+    },
+    {
+      "id": "jude",
+      "testament": "new",
+      "chapters": 1,
+      "verses": 25,
+      "eligible": 598,
+      "literal": 598,
+      "implicitOrInterpretive": 0,
+      "unresolved": 0,
+      "recordedExplanationTypes": {},
+      "contextualDefinitions": 48
+    },
+    {
+      "id": "revelation",
+      "testament": "new",
+      "chapters": 22,
+      "verses": 404,
+      "eligible": 11767,
+      "literal": 11759,
+      "implicitOrInterpretive": 8,
+      "unresolved": 0,
+      "recordedExplanationTypes": {
+        "English relative clause": 3,
+        "English subject marker": 2,
+        "clause connector": 1,
+        "English emphasis": 1,
+        "English coordination": 1
+      },
+      "contextualDefinitions": 710
+    }
+  ],
+  "totals": {
+    "chapters": 1189,
+    "verses": 31102,
+    "eligible": 763715,
+    "literal": 749422,
+    "implicitOrInterpretive": 14293,
+    "contextualDefinitions": 332783,
+    "unresolved": 0
+  },
+  "testaments": {
+    "old": {
+      "chapters": 929,
+      "verses": 23145,
+      "eligible": 587409,
+      "literal": 573197,
+      "implicitOrInterpretive": 14212,
+      "contextualDefinitions": 319802,
+      "unresolved": 0
+    },
+    "new": {
+      "chapters": 260,
+      "verses": 7957,
+      "eligible": 176306,
+      "literal": 176225,
+      "implicitOrInterpretive": 81,
+      "contextualDefinitions": 12981,
+      "unresolved": 0
+    }
+  },
+  "contextualDefinitionMethod": "Linked contextual-definition counter with the actual lazy KJV context catalog enabled; implicit explanations and grammar are reported separately. Counts overlap literal coverage and are not added to eligible occurrences."
+}

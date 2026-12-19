@@ -1,0 +1,2280 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "lamentations",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "How doth the city sit solitary, [that was] full of people! [how] is she become as a widow! she [that was] great among the nations, [and] princess among the provinces, [how] is she become tributary!"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H349",
+        "language": "hebrew",
+        "lemma": "אֵיךְ",
+        "transliteration": "ʼêyk",
+        "pronunciation": "ake",
+        "partOfSpeech": null,
+        "definition": "how? or how!; also where",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "אֵיכָ֣ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3427",
+        "language": "hebrew",
+        "lemma": "יָשַׁב",
+        "transliteration": "yâshab",
+        "pronunciation": "yaw-shab'",
+        "partOfSpeech": null,
+        "definition": "properly, to sit down (specifically as judge. in ambush, in quiet); by implication, to dwell, to remain; causatively, to settle, to marry",
+        "morphology": "HVqp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "יָשְׁבָ֣ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H910",
+        "language": "hebrew",
+        "lemma": "בָּדָד",
+        "transliteration": "bâdâd",
+        "pronunciation": "baw-dawd'",
+        "partOfSpeech": null,
+        "definition": "separate; adverb, separately",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "בָדָ֗ד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5892",
+        "language": "hebrew",
+        "lemma": "עִיר",
+        "transliteration": "ʻîyr",
+        "pronunciation": "eer",
+        "partOfSpeech": null,
+        "definition": "a city (a place guarded by waking or a watch) in the widest sense (even of a mere encampment or post)",
+        "morphology": "HTd/Ncfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "הָ/עִיר֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7227",
+        "language": "hebrew",
+        "lemma": "רַב",
+        "transliteration": "rab",
+        "pronunciation": "rab",
+        "partOfSpeech": null,
+        "definition": "abundant (in quantity, size, age, number, rank, quality)",
+        "morphology": "HAafsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "רַבָּ֣תִי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5971",
+        "language": "hebrew",
+        "lemma": "עַם",
+        "transliteration": "ʻam",
+        "pronunciation": "am",
+        "partOfSpeech": null,
+        "definition": "a people (as a congregated unit); specifically, a tribe (as those of Israel); hence (collectively) troops or attendants; figuratively, a flock",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "עָ֔ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HVqp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "הָיְתָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H490",
+        "language": "hebrew",
+        "lemma": "אַלְמָנָה",
+        "transliteration": "ʼalmânâh",
+        "pronunciation": "al-maw-naw'",
+        "partOfSpeech": null,
+        "definition": "a widow; also a desolate place",
+        "morphology": "HR/Ncfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 7,
+        "surface": "כְּ/אַלְמָנָ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7227",
+        "language": "hebrew",
+        "lemma": "רַב",
+        "transliteration": "rab",
+        "pronunciation": "rab",
+        "partOfSpeech": null,
+        "definition": "abundant (in quantity, size, age, number, rank, quality)",
+        "morphology": "HAafsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 8,
+        "surface": "רַּבָּ֣תִי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1471",
+        "language": "hebrew",
+        "lemma": "גּוֹי",
+        "transliteration": "gôwy",
+        "pronunciation": "go'-ee",
+        "partOfSpeech": null,
+        "definition": "a foreign nation; hence, a Gentile; also (figuratively) a troop of animals, or a flight of locusts",
+        "morphology": "HRd/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 9,
+        "surface": "בַ/גּוֹיִ֗ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8282",
+        "language": "hebrew",
+        "lemma": "שָׂרָה",
+        "transliteration": "sârâh",
+        "pronunciation": "saw-raw'",
+        "partOfSpeech": null,
+        "definition": "a mistress, i.e. female noble",
+        "morphology": "HNcfsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 10,
+        "surface": "שָׂרָ֨תִי֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4082",
+        "language": "hebrew",
+        "lemma": "מְדִינָה",
+        "transliteration": "mᵉdîynâh",
+        "pronunciation": "med-ee-naw'",
+        "partOfSpeech": null,
+        "definition": "properly, a judgeship, i.e. jurisdiction; by implication, a district (as ruled by a judge); generally, a region",
+        "morphology": "HRd/Ncfpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 11,
+        "surface": "בַּ/מְּדִינ֔וֹת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HVqp3fs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 12,
+        "surface": "הָיְתָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4522",
+        "language": "hebrew",
+        "lemma": "מַס",
+        "transliteration": "maç",
+        "pronunciation": "mas",
+        "partOfSpeech": null,
+        "definition": "properly, a burden (as causing to faint), i.e. a tax in the form of forced labor",
+        "morphology": "HR/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 13,
+        "surface": "לָ/מַֽס"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "how",
+        "displayWord": "How",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "interjection",
+          "definition": "Expresses astonishment and grief at Jerusalem’s reversal.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "doth",
+        "displayWord": "doth",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Remains or sits in its present condition.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Jerusalem, pictured as a woman who has been left alone.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "term": "city",
+        "displayWord": "city",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Jerusalem, pictured as a woman who has been left alone.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "term": "sit",
+        "displayWord": "sit",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV Cambridge Paragraph Bible spans checked against independent Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Remains or sits in its present condition.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "term": "solitary",
+        "displayWord": "solitary",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The state of being apart from significant others.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "term": "full",
+        "displayWord": "full",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Once populous and prominent because of its many residents.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 48,
+        "end": 50,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Of the residents who once filled the city.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "term": "people",
+        "displayWord": "people",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Of the residents who once filled the city.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 65,
+        "end": 67,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has come to be in the condition described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 68,
+        "end": 71,
+        "term": "she",
+        "displayWord": "she",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has come to be in the condition described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 78,
+        "term": "become",
+        "displayWord": "become",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has come to be in the condition described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 81,
+        "term": "as",
+        "displayWord": "as",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Like a woman bereaved and left without former support.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Like a woman bereaved and left without former support.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "term": "widow",
+        "displayWord": "widow",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Like a woman bereaved and left without former support.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 91,
+        "end": 94,
+        "term": "she",
+        "displayWord": "she",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The city that formerly held an important position.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 111,
+        "term": "great",
+        "displayWord": "great",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "State in which deities, humans, or towns have a high status or authority.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "term": "among",
+        "displayWord": "among",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the foreign peoples who knew its former standing.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 118,
+        "end": 121,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the foreign peoples who knew its former standing.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "term": "nations",
+        "displayWord": "nations",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the foreign peoples who knew its former standing.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 137,
+        "end": 145,
+        "term": "princess",
+        "displayWord": "princess",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A woman of rank.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 146,
+        "end": 151,
+        "term": "among",
+        "displayWord": "among",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the surrounding districts that once recognized its rule.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 152,
+        "end": 155,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+          "source": "Scripture grammar · Hebrew"
+        }
+      },
+      {
+        "start": 156,
+        "end": 165,
+        "term": "provinces",
+        "displayWord": "provinces",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the surrounding districts that once recognized its rule.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 173,
+        "end": 175,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has come to be in the condition described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 176,
+        "end": 179,
+        "term": "she",
+        "displayWord": "she",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has come to be in the condition described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 180,
+        "end": 186,
+        "term": "become",
+        "displayWord": "become",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has come to be in the condition described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 187,
+        "end": 196,
+        "term": "tributary",
+        "displayWord": "tributary",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Subject to compulsory labor or tribute under another power.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-109-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "lamentations",
+      "chapter": 3,
+      "verse": 34,
+      "verseText": "To crush under his feet all the prisoners of the earth,"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1792",
+        "language": "hebrew",
+        "lemma": "דָּכָא",
+        "transliteration": "dâkâʼ",
+        "pronunciation": "daw-kaw'",
+        "partOfSpeech": null,
+        "definition": "to crumble; transitively, to bruise (literally or figuratively)",
+        "morphology": "HR/Vpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 3,
+        "verse": 34,
+        "tokenIndex": 0,
+        "surface": "לְ/דַכֵּא֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8478",
+        "language": "hebrew",
+        "lemma": "תַּחַת",
+        "transliteration": "tachath",
+        "pronunciation": "takh'-ath",
+        "partOfSpeech": null,
+        "definition": "the bottom (as depressed); only adverbially, below (often with prepositional prefix underneath), in lieu of, etc.",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 3,
+        "verse": 34,
+        "tokenIndex": 1,
+        "surface": "תַּ֣חַת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7272",
+        "language": "hebrew",
+        "lemma": "רֶגֶל",
+        "transliteration": "regel",
+        "pronunciation": "reh'-gel",
+        "partOfSpeech": null,
+        "definition": "a foot (as used in walking); by implication, a step; by euphemistically the pudenda",
+        "morphology": "HNcfdc/Sp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 3,
+        "verse": 34,
+        "tokenIndex": 2,
+        "surface": "רַגְלָ֔י/ו"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 3,
+        "verse": 34,
+        "tokenIndex": 3,
+        "surface": "כֹּ֖ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H615",
+        "language": "hebrew",
+        "lemma": "אָסִיר",
+        "transliteration": "ʼâçîyr",
+        "pronunciation": "aw-sere'",
+        "partOfSpeech": null,
+        "definition": "bound, i.e. a captive",
+        "morphology": "HNcmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 3,
+        "verse": 34,
+        "tokenIndex": 4,
+        "surface": "אֲסִ֥ירֵי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H776",
+        "language": "hebrew",
+        "lemma": "אֶרֶץ",
+        "transliteration": "ʼerets",
+        "pronunciation": "eh'-rets",
+        "partOfSpeech": null,
+        "definition": "the earth (at large, or partitively a land)",
+        "morphology": "HNcbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 3,
+        "verse": 34,
+        "tokenIndex": 5,
+        "surface": "אָֽרֶץ"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "to",
+        "displayWord": "To",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "To trample or break the prisoners by force.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 3,
+        "end": 8,
+        "term": "crush",
+        "displayWord": "crush",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Causative action by which an object is deformed or pulverized by exerting heavy pressure on it.",
+          "source": "Scripture context · UBS semantic dictionary · OET evidence"
+        }
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "term": "under",
+        "displayWord": "under",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Beneath the part of the body named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "term": "his",
+        "displayWord": "his",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and unfoldingWord native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feet of the person pictured trampling prisoners.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "term": "feet",
+        "displayWord": "feet",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-phrases/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV phrase and unfoldingWord native positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feet of the person pictured trampling prisoners.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 24,
+        "end": 27,
+        "term": "all",
+        "displayWord": "all",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "numeral",
+          "definition": "Every one of the people being held prisoner.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 28,
+        "end": 31,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people held captive in the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "term": "prisoners",
+        "displayWord": "prisoners",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people held captive in the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people held captive in the land.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The land where people are held or oppressed.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "term": "earth",
+        "displayWord": "earth",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The earth as opposed to the sky. It is sometimes used in a more specific sense to denote part of the earth, such as the dry land as opposed to the sea, or a specific region, area, country, or plot of land.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-109-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "lamentations",
+      "chapter": 4,
+      "verse": 1,
+      "verseText": "How is the gold become dim! [how] is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H349",
+        "language": "hebrew",
+        "lemma": "אֵיךְ",
+        "transliteration": "ʼêyk",
+        "pronunciation": "ake",
+        "partOfSpeech": null,
+        "definition": "how? or how!; also where",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "אֵיכָה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6004",
+        "language": "hebrew",
+        "lemma": "עָמַם",
+        "transliteration": "ʻâmam",
+        "pronunciation": "aw-mam'",
+        "partOfSpeech": null,
+        "definition": "to associate; by implication, to overshadow (by huddling together)",
+        "morphology": "HVHi3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "יוּעַ֣ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2091",
+        "language": "hebrew",
+        "lemma": "זָהָב",
+        "transliteration": "zâhâb",
+        "pronunciation": "zaw-hawb'",
+        "partOfSpeech": null,
+        "definition": "gold, figuratively, something gold-colored (i.e. yellow), as oil, a clear sky",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "זָהָ֔ב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8132",
+        "language": "hebrew",
+        "lemma": "שָׁנָא",
+        "transliteration": "shânâʼ",
+        "pronunciation": "shaw-naw'",
+        "partOfSpeech": null,
+        "definition": "to alter",
+        "morphology": "HVqi3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "יִשְׁנֶ֖א"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3800",
+        "language": "hebrew",
+        "lemma": "כֶּתֶם",
+        "transliteration": "kethem",
+        "pronunciation": "keh'-them",
+        "partOfSpeech": null,
+        "definition": "properly, something carved out, i.e. ore; hence, gold (pure as originally mined)",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "הַ/כֶּ֣תֶם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2896",
+        "language": "hebrew",
+        "lemma": "טוֹב",
+        "transliteration": "ṭôwb",
+        "pronunciation": "tobe",
+        "partOfSpeech": null,
+        "definition": "good (as an adjective) in the widest sense; used likewise as a noun, both in the masculine and the feminine, the singular and the plural (good, a good or good thing, a good man or woman; the good, goods or good things, good men or women), also as an adverb (well)",
+        "morphology": "HTd/Aamsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "הַ/טּ֑וֹב"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8210",
+        "language": "hebrew",
+        "lemma": "שָׁפַךְ",
+        "transliteration": "shâphak",
+        "pronunciation": "shaw-fak'",
+        "partOfSpeech": null,
+        "definition": "to spill forth (blood, a libation, liquid metal; or even a solid, i.e. to mound up); also (figuratively) to expend (life, soul, complaint, money, etc.); intensively, to sprawl out",
+        "morphology": "HVti3fp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "תִּשְׁתַּפֵּ֨כְנָה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H68",
+        "language": "hebrew",
+        "lemma": "אֶבֶן",
+        "transliteration": "ʼeben",
+        "pronunciation": "eh'-ben",
+        "partOfSpeech": null,
+        "definition": "a stone",
+        "morphology": "HNcfpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 7,
+        "surface": "אַבְנֵי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6944",
+        "language": "hebrew",
+        "lemma": "קֹדֶשׁ",
+        "transliteration": "qôdesh",
+        "pronunciation": "ko'-desh",
+        "partOfSpeech": null,
+        "definition": "a sacred place or thing; rarely abstract, sanctity",
+        "morphology": "HNcmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 8,
+        "surface": "קֹ֔דֶשׁ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7218",
+        "language": "hebrew",
+        "lemma": "רֹאשׁ",
+        "transliteration": "rôʼsh",
+        "pronunciation": "roshe",
+        "partOfSpeech": null,
+        "definition": "the head (as most easily shaken), whether literal or figurative (in many applications, of place, time, rank, itc.)",
+        "morphology": "HR/Ncmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 9,
+        "surface": "בְּ/רֹ֖אשׁ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3605",
+        "language": "hebrew",
+        "lemma": "כֹּל",
+        "transliteration": "kôl",
+        "pronunciation": "kole",
+        "partOfSpeech": null,
+        "definition": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 10,
+        "surface": "כָּל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2351",
+        "language": "hebrew",
+        "lemma": "חוּץ",
+        "transliteration": "chûwts",
+        "pronunciation": "khoots",
+        "partOfSpeech": null,
+        "definition": "properly, separate by awall, i.e. outside, outdoors",
+        "morphology": "HNcmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 4,
+        "verse": 1,
+        "tokenIndex": 11,
+        "surface": "חוּצֽוֹת"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "how",
+        "displayWord": "How",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "interjection",
+          "definition": "Expresses surprise and grief that the gold has lost its appearance.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has lost its brightness and become tarnished.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The gold whose loss of brightness opens the poem.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "gold",
+        "displayWord": "gold",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The gold whose loss of brightness opens the poem.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "term": "become",
+        "displayWord": "become",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has lost its brightness and become tarnished.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 23,
+        "end": 26,
+        "term": "dim",
+        "displayWord": "dim",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has lost its brightness and become tarnished.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 36,
+        "term": "is",
+        "displayWord": "is",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has altered or lost its former appearance.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The gold described in the second line.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 41,
+        "end": 45,
+        "term": "most",
+        "displayWord": "most",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Refined or exceptionally pure in quality.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "term": "fine",
+        "displayWord": "fine",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adjective",
+          "definition": "Refined or exceptionally pure in quality.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "term": "gold",
+        "displayWord": "gold",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The gold described in the second line.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 56,
+        "end": 63,
+        "term": "changed",
+        "displayWord": "changed",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Has altered or lost its former appearance.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 65,
+        "end": 68,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The stones belonging to the place set apart.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 69,
+        "end": 75,
+        "term": "stones",
+        "displayWord": "stones",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-residual/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and STEP Bible native position and gloss"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The stones belonging to the place set apart.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 76,
+        "end": 78,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-residual/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV scope and STEP Bible native position and gloss"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The stones belonging to the place set apart.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 79,
+        "end": 82,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The holy place, identified as the sanctuary in the KJV.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "term": "sanctuary",
+        "displayWord": "sanctuary",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The holy place, identified as the sanctuary in the KJV.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 96,
+        "term": "are",
+        "displayWord": "are",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Are scattered as if tipped out and left lying there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 97,
+        "end": 103,
+        "term": "poured",
+        "displayWord": "poured",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Are scattered as if tipped out and left lying there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 104,
+        "end": 107,
+        "term": "out",
+        "displayWord": "out",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Are scattered as if tipped out and left lying there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 108,
+        "end": 110,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "At the head or entrance of the places named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 111,
+        "end": 114,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "At the head or entrance of the places named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 115,
+        "end": 118,
+        "term": "top",
+        "displayWord": "top",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "At the head or entrance of the places named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 119,
+        "end": 121,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "At the head or entrance of the places named next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 122,
+        "end": 127,
+        "term": "every",
+        "displayWord": "every",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "numeral",
+          "definition": "Each one of the public ways described.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 128,
+        "end": 134,
+        "term": "street",
+        "displayWord": "street",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Area outside of living quarters. It is used as thoroughfare.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-109-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "lamentations",
+      "chapter": 5,
+      "verse": 22,
+      "verseText": "But thou hast utterly rejected us; thou art very wroth against us."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3588",
+        "language": "hebrew",
+        "lemma": "כִּי",
+        "transliteration": "kîy",
+        "pronunciation": "kee",
+        "partOfSpeech": null,
+        "definition": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 0,
+        "surface": "כִּ֚י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H518",
+        "language": "hebrew",
+        "lemma": "אִם",
+        "transliteration": "ʼim",
+        "pronunciation": "eem",
+        "partOfSpeech": null,
+        "definition": "used very widely as demonstrative, lo!; interrogative, whether?; or conditional, if, although; also Oh that!, when; hence, as a negative, not",
+        "morphology": "HC",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 1,
+        "surface": "אִם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3988",
+        "language": "hebrew",
+        "lemma": "מָאַס",
+        "transliteration": "mâʼaç",
+        "pronunciation": "maw-as'",
+        "partOfSpeech": null,
+        "definition": "to spurn; also (intransitively) to disappear",
+        "morphology": "HVqa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 2,
+        "surface": "מָאֹ֣ס"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3988",
+        "language": "hebrew",
+        "lemma": "מָאַס",
+        "transliteration": "mâʼaç",
+        "pronunciation": "maw-as'",
+        "partOfSpeech": null,
+        "definition": "to spurn; also (intransitively) to disappear",
+        "morphology": "HVqp2ms/Sp1cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 3,
+        "surface": "מְאַסְתָּ֔/נוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7107",
+        "language": "hebrew",
+        "lemma": "קָצַף",
+        "transliteration": "qâtsaph",
+        "pronunciation": "kaw-tsaf'",
+        "partOfSpeech": null,
+        "definition": "to crack off, i.e. (figuratively) burst out in rage",
+        "morphology": "HVqp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 4,
+        "surface": "קָצַ֥פְתָּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR/Sp1cp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 5,
+        "surface": "עָלֵ֖י/נוּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5704",
+        "language": "hebrew",
+        "lemma": "עַד",
+        "transliteration": "ʻad",
+        "pronunciation": "ad",
+        "partOfSpeech": null,
+        "definition": "as far (or long, or much) as, whether of space (even unto) or time (during, while, until) or degree (equally with)",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 6,
+        "surface": "עַד"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3966",
+        "language": "hebrew",
+        "lemma": "מְאֹד",
+        "transliteration": "mᵉʼôd",
+        "pronunciation": "meh-ode'",
+        "partOfSpeech": null,
+        "definition": "properly, vehemence, i.e. (with or without preposition) vehemently; by implication, wholly, speedily, etc. (often with other words as an intensive or superlative; especially when repeated)",
+        "morphology": "HD",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "lamentations",
+        "chapter": 5,
+        "verse": 22,
+        "tokenIndex": 7,
+        "surface": "מְאֹֽד"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "but",
+        "displayWord": "But",
+        "owners": [
+          0,
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified correspondence for the whole phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Introduces the troubling possibility that the rejection continues.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You have turned us away, with the people addressing God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 9,
+        "end": 13,
+        "term": "hast",
+        "displayWord": "hast",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You have turned us away, with the people addressing God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "term": "utterly",
+        "displayWord": "utterly",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Completely, emphasized by the repeated Hebrew verb.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "term": "rejected",
+        "displayWord": "rejected",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You have turned us away, with the people addressing God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "us",
+        "displayWord": "us",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You have turned us away, with the people addressing God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "term": "thou",
+        "displayWord": "thou",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are angry, speaking to the Lord.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "term": "art",
+        "displayWord": "art",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are angry, speaking to the Lord.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "term": "very",
+        "displayWord": "very",
+        "owners": [
+          6,
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified correspondence for the whole phrase"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "To an extreme degree or very greatly.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "term": "wroth",
+        "displayWord": "wroth",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "You are angry, speaking to the Lord.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 55,
+        "end": 62,
+        "term": "against",
+        "displayWord": "against",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Directed against the people speaking.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 63,
+        "end": 65,
+        "term": "us",
+        "displayWord": "us",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Directed against the people speaking.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-109-kjv-book-sources.json"
+  }
+]

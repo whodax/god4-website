@@ -1,0 +1,53 @@
+{
+  "runtime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+  "limit": 20000,
+  "limitSource": "https://developers.cloudflare.com/pages/platform/limits/",
+  "outputFilesIncludingControls": 15906,
+  "controlFiles": 2,
+  "staticAssets": 15904,
+  "effectiveBuildMargin": 4094,
+  "staticAssetMargin": 4096,
+  "baselineIncludingControls": 15892,
+  "baselineEffectiveMargin": 4108,
+  "baselineStaticAssets": 15890,
+  "baselineLegacyAlignmentJsonBytes": 167436685,
+  "priorReportProseDiscrepancyBytes": 518,
+  "pilotAdditionalFiles": 14,
+  "pilotAdditionalDecodedBytes": 2114985,
+  "legacyAlignmentJsonFiles": 13425,
+  "legacyAlignmentJsonDecodedBytes": 167436685,
+  "largestAsset": {
+    "file": "js/bible/dra.js",
+    "bytes": 4761720
+  },
+  "largestPackageBytes": 725074,
+  "packagePayloads": {
+    "decodedBytes": 2099553,
+    "gzipBytes": 294673,
+    "brotliBytes": 206861,
+    "indexDecodedBytes": 13465
+  },
+  "runtimeBuildDurationMs": 153168,
+  "packageBuildDurationMs": 6508,
+  "replacement": {
+    "implemented": false,
+    "currentCoexistence": "Bounded 12-package pilot plus one index and one notice; legacy retained for default behavior and rollback",
+    "isolatedLegacyBlockedBrowserTestPassed": true,
+    "fullNineChapterPackages": 10846,
+    "assumedEditionIndexes": 9,
+    "otherBaselineAssets": 2465,
+    "newNotice": 1,
+    "projectedStaticAssets": 13321,
+    "projectedIncludingControls": 13323,
+    "projectedEffectiveMargin": 6677,
+    "extraGlobalRouterIfNeeded": 1,
+    "assumptions": "Remove all 13,425 alignment JSON representations only after edition-complete parity and rollback preparation/migration are proven. Preserve individual source notices and witness assets. No future payload guarantee.",
+    "cleanRouteScenario": {
+      "additionalChapterDocuments": 10846,
+      "projectedOutputs": 24169,
+      "fitsCurrentGuard": false
+    }
+  },
+  "hostingUpgrade": false,
+  "r2": false
+}

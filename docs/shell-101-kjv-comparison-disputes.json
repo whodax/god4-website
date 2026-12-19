@@ -1,0 +1,7716 @@
+{
+  "source": "Shell 101 initial positioned comparison (reproduced)",
+  "sourceSha256": "1a372aa94a8767cbd7ed80ba97cb8c1cf30499e86407182736f08b559414e206",
+  "conflicts": [
+    {
+      "bookId": "genesis",
+      "chapter": 2,
+      "verse": 5,
+      "spans": [
+        [
+          149,
+          152
+        ],
+        [
+          153,
+          158
+        ]
+      ],
+      "positions": [
+        17
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "the earth",
+      "witness": [
+        [
+          "הָ/אָ֔רֶץ",
+          "H776",
+          "HTd/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 3,
+      "verse": 7,
+      "spans": [
+        [
+          39,
+          42
+        ],
+        [
+          43,
+          47
+        ],
+        [
+          48,
+          52
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "and they knew",
+      "witness": [
+        [
+          "וַ/יֵּ֣דְע֔וּ",
+          "H3045",
+          "HC/Vqw3mp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 3,
+      "verse": 11,
+      "spans": [
+        [
+          51,
+          55
+        ],
+        [
+          56,
+          60
+        ],
+        [
+          61,
+          66
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "Hast thou eaten",
+      "witness": [
+        [
+          "אָכָֽלְתָּ",
+          "H398",
+          "HVqp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 4,
+      "verse": 10,
+      "spans": [
+        [
+          38,
+          43
+        ],
+        [
+          44,
+          46
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "voice of",
+      "witness": [
+        [
+          "ק֚וֹל",
+          "H6963",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 11,
+      "verse": 31,
+      "spans": [
+        [
+          15,
+          20
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "Abram",
+      "witness": [
+        [
+          "אַבְרָ֣ם",
+          "H87",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 14,
+      "verse": 1,
+      "spans": [
+        [
+          44,
+          48
+        ],
+        [
+          49,
+          51
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 14,
+      "verse": 1,
+      "spans": [
+        [
+          67,
+          71
+        ],
+        [
+          72,
+          74
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 14,
+      "verse": 1,
+      "spans": [
+        [
+          97,
+          101
+        ],
+        [
+          102,
+          104
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 20,
+      "verse": 2,
+      "spans": [
+        [
+          70,
+          74
+        ],
+        [
+          75,
+          77
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 24,
+      "verse": 15,
+      "spans": [
+        [
+          107,
+          110
+        ],
+        [
+          111,
+          113
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "son of",
+      "witness": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 24,
+      "verse": 59,
+      "spans": [
+        [
+          19,
+          26
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "Rebekah",
+      "witness": [
+        [
+          "רִבְקָ֥ה",
+          "H7259",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 28,
+      "verse": 5,
+      "spans": [
+        [
+          65,
+          68
+        ],
+        [
+          69,
+          71
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "son of",
+      "witness": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 29,
+      "verse": 18,
+      "spans": [
+        [
+          34,
+          35
+        ],
+        [
+          36,
+          40
+        ],
+        [
+          41,
+          46
+        ],
+        [
+          47,
+          51
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "I will serve thee",
+      "witness": [
+        [
+          "אֶֽעֱבָדְ/ךָ֙",
+          "H5647",
+          "HVqi1cs/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 30,
+      "verse": 21,
+      "spans": [
+        [
+          47,
+          50
+        ],
+        [
+          51,
+          55
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "her name",
+      "witness": [
+        [
+          "שְׁמָ֖/הּ",
+          "H8034",
+          "HNcmsc/Sp3fs",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 30,
+      "verse": 21,
+      "spans": [
+        [
+          51,
+          55
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "name",
+      "witness": [
+        [
+          "שְׁמָ֖/הּ",
+          "H8034",
+          "HNcmsc/Sp3fs",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 3,
+      "spans": [
+        [
+          49,
+          52
+        ],
+        [
+          53,
+          57
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "his name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 3,
+      "spans": [
+        [
+          53,
+          57
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 4,
+      "spans": [
+        [
+          56,
+          59
+        ],
+        [
+          60,
+          64
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "his name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 4,
+      "spans": [
+        [
+          60,
+          64
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 5,
+      "spans": [
+        [
+          56,
+          59
+        ],
+        [
+          60,
+          64
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "his name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 5,
+      "spans": [
+        [
+          60,
+          64
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 38,
+      "verse": 28,
+      "spans": [
+        [
+          112,
+          115
+        ],
+        [
+          116,
+          120
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "his hand",
+      "witness": [
+        [
+          "יָד֤/וֹ",
+          "H3027",
+          "HNcbsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 44,
+      "verse": 2,
+      "spans": [
+        [
+          20,
+          26
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "silver",
+      "witness": [
+        [
+          "הַ/כֶּ֗סֶף",
+          "H3701",
+          "HTd/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 44,
+      "verse": 8,
+      "spans": [
+        [
+          159,
+          165
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "ult",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "silver",
+      "witness": [
+        [
+          "כֶּ֖סֶף",
+          "H3701",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 49,
+      "verse": 2,
+      "spans": [
+        [
+          41,
+          45
+        ],
+        [
+          46,
+          48
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "sons of",
+      "witness": [
+        [
+          "בְּנֵ֣י",
+          "H1121",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 50,
+      "verse": 2,
+      "spans": [
+        [
+          75,
+          78
+        ],
+        [
+          79,
+          89
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "the physicians",
+      "witness": [
+        [
+          "הָ/רֹפְאִ֖ים",
+          "H7495",
+          "HTd/Vqrmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 2,
+      "verse": 15,
+      "spans": [
+        [
+          64,
+          69
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Moses",
+      "witness": [
+        [
+          "מֹשֶׁ֑ה",
+          "H4872",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 3,
+      "verse": 14,
+      "spans": [
+        [
+          41,
+          44
+        ],
+        [
+          45,
+          47
+        ],
+        [
+          48,
+          52
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "and he said",
+      "witness": [
+        [
+          "וַ/יֹּ֗אמֶר",
+          "H559",
+          "HC/Vqw3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 6,
+      "verse": 11,
+      "spans": [
+        [
+          26,
+          30
+        ],
+        [
+          31,
+          33
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 6,
+      "verse": 13,
+      "spans": [
+        [
+          115,
+          119
+        ],
+        [
+          120,
+          122
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 6,
+      "verse": 23,
+      "spans": [
+        [
+          29,
+          37
+        ],
+        [
+          38,
+          40
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "daughter of",
+      "witness": [
+        [
+          "בַּת",
+          "H1323",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 6,
+      "verse": 29,
+      "spans": [
+        [
+          81,
+          85
+        ],
+        [
+          86,
+          88
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 14,
+      "verse": 8,
+      "spans": [
+        [
+          43,
+          47
+        ],
+        [
+          48,
+          50
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 15,
+      "verse": 9,
+      "spans": [
+        [
+          126,
+          131
+        ],
+        [
+          133,
+          135
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "sword my",
+      "witness": [
+        [
+          "חַרְבִּ֔/י",
+          "H2719",
+          "HNcfsc/Sp1cs",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 25,
+      "verse": 18,
+      "spans": [
+        [
+          95,
+          99
+        ],
+        [
+          100,
+          102
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "ends of",
+      "witness": [
+        [
+          "קְצ֥וֹת",
+          "H7098",
+          "HNcbpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 30,
+      "verse": 28,
+      "spans": [
+        [
+          8,
+          13
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "altar of",
+      "witness": [
+        [
+          "מִזְבַּ֥ח",
+          "H4196",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 32,
+      "verse": 30,
+      "spans": [
+        [
+          83,
+          84
+        ],
+        [
+          91,
+          94
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a sin",
+      "witness": [
+        [
+          "חֲטָאָ֣ה",
+          "H2401",
+          "HNcfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 33,
+      "verse": 17,
+      "spans": [
+        [
+          118,
+          121
+        ],
+        [
+          122,
+          123
+        ],
+        [
+          124,
+          128
+        ],
+        [
+          129,
+          133
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "and I know thee",
+      "witness": [
+        [
+          "וָ/אֵדָעֲ/ךָ֖",
+          "H3045",
+          "HC/Vqw1cs/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 33,
+      "verse": 17,
+      "spans": [
+        [
+          122,
+          123
+        ],
+        [
+          124,
+          128
+        ],
+        [
+          129,
+          133
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "I know thee",
+      "witness": [
+        [
+          "וָ/אֵדָעֲ/ךָ֖",
+          "H3045",
+          "HC/Vqw1cs/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 34,
+      "verse": 23,
+      "spans": [
+        [
+          79,
+          82
+        ],
+        [
+          83,
+          85
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֥י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 37,
+      "verse": 7,
+      "spans": [
+        [
+          86,
+          90
+        ],
+        [
+          91,
+          93
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "ends of",
+      "witness": [
+        [
+          "קְצ֥וֹת",
+          "H7098",
+          "HNcbpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 38,
+      "verse": 5,
+      "spans": [
+        [
+          12,
+          16
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "four",
+      "witness": [
+        [
+          "בְּ/אַרְבַּ֥ע",
+          "H702",
+          "HR/Acfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 39,
+      "verse": 16,
+      "spans": [
+        [
+          44,
+          48
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "clear",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "gold",
+      "witness": [
+        [
+          "זָהָ֔ב",
+          "H2091",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 39,
+      "verse": 16,
+      "spans": [
+        [
+          40,
+          43
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "two",
+      "witness": [
+        [
+          "שְׁתֵּי֙",
+          "H8147",
+          "HAcfdc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 40,
+      "verse": 24,
+      "spans": [
+        [
+          91,
+          95
+        ],
+        [
+          96,
+          98
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "side of",
+      "witness": [
+        [
+          "יֶ֥רֶךְ",
+          "H3409",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "leviticus",
+      "chapter": 20,
+      "verse": 17,
+      "spans": [
+        [
+          24,
+          27
+        ],
+        [
+          28,
+          34
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "his sister",
+      "witness": [
+        [
+          "אֲחֹת֡/וֹ",
+          "H269",
+          "HNcfsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 3,
+      "verse": 6,
+      "spans": [
+        [
+          10,
+          15
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-tagged",
+      "english": "tribe",
+      "witness": [
+        [
+          "מַטֵּ֣ה",
+          "H4294",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 7,
+      "verse": 84,
+      "spans": [
+        [
+          133,
+          139
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "silver",
+      "witness": [
+        [
+          "כֶּ֜סֶף",
+          "H3701",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 8,
+      "verse": 6,
+      "spans": [
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          16
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "the Levites",
+      "witness": [
+        [
+          "הַ/לְוִיִּ֔ם",
+          "H3881",
+          "HTd/Ngmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 8,
+      "verse": 6,
+      "spans": [
+        [
+          9,
+          16
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "asv",
+        "step",
+        "clear"
+      ],
+      "method": "sequence-tagged",
+      "english": "Levites",
+      "witness": [
+        [
+          "הַ/לְוִיִּ֔ם",
+          "H3881",
+          "HTd/Ngmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 22,
+      "verse": 10,
+      "spans": [
+        [
+          51,
+          55
+        ],
+        [
+          56,
+          58
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 31,
+      "verse": 12,
+      "spans": [
+        [
+          170,
+          176
+        ],
+        [
+          177,
+          179
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "plains of",
+      "witness": [
+        [
+          "עַֽרְבֹ֣ת",
+          "H6160",
+          "HNcfpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "verse": 26,
+      "spans": [
+        [
+          67,
+          71
+        ],
+        [
+          72,
+          74
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "verse": 6,
+      "spans": [
+        [
+          52,
+          56
+        ],
+        [
+          57,
+          59
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "verse": 11,
+      "spans": [
+        [
+          12,
+          16
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "verse": 14,
+      "spans": [
+        [
+          9,
+          12
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "son of",
+      "witness": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "verse": 25,
+      "spans": [
+        [
+          48,
+          53
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "forty",
+      "witness": [
+        [
+          "אַרְבָּעִ֥ים",
+          "H705",
+          "HAcbpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "verse": 8,
+      "spans": [
+        [
+          48,
+          49
+        ],
+        [
+          57,
+          61
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a hand",
+      "witness": [
+        [
+          "בְּ/יָ֤ד",
+          "H3027",
+          "HR/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "verse": 8,
+      "spans": [
+        [
+          43,
+          47
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          57,
+          61
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "with a hand",
+      "witness": [
+        [
+          "בְּ/יָ֤ד",
+          "H3027",
+          "HR/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "verse": 19,
+      "spans": [
+        [
+          74,
+          80
+        ],
+        [
+          81,
+          84
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "before you",
+      "witness": [
+        [
+          "לְ/פָנֶ֔י/ךָ",
+          "H6440",
+          "HR/Ncbpc/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 10,
+      "verse": 33,
+      "spans": [
+        [
+          11,
+          15
+        ],
+        [
+          16,
+          18
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 11,
+      "verse": 4,
+      "spans": [
+        [
+          133,
+          139
+        ],
+        [
+          140,
+          143
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "horses and",
+      "witness": [
+        [
+          "וְ/ס֥וּס",
+          "H5483",
+          "HC/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 12,
+      "verse": 4,
+      "spans": [
+        [
+          20,
+          24
+        ],
+        [
+          25,
+          27
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 12,
+      "verse": 5,
+      "spans": [
+        [
+          156,
+          160
+        ],
+        [
+          161,
+          163
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 13,
+      "verse": 27,
+      "spans": [
+        [
+          105,
+          109
+        ],
+        [
+          110,
+          112
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 20,
+      "verse": 6,
+      "spans": [
+        [
+          243,
+          246
+        ],
+        [
+          247,
+          251
+        ]
+      ],
+      "positions": [
+        25
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "the city",
+      "witness": [
+        [
+          "הָ/עִ֖יר",
+          "H5892",
+          "HTd/Ncfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joshua",
+      "chapter": 24,
+      "verse": 9,
+      "spans": [
+        [
+          30,
+          34
+        ],
+        [
+          35,
+          37
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "judges",
+      "chapter": 3,
+      "verse": 17,
+      "spans": [
+        [
+          38,
+          42
+        ],
+        [
+          43,
+          45
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "judges",
+      "chapter": 4,
+      "verse": 2,
+      "spans": [
+        [
+          46,
+          50
+        ],
+        [
+          51,
+          53
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "judges",
+      "chapter": 4,
+      "verse": 17,
+      "spans": [
+        [
+          127,
+          131
+        ],
+        [
+          132,
+          134
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "judges",
+      "chapter": 11,
+      "verse": 25,
+      "spans": [
+        [
+          66,
+          70
+        ],
+        [
+          71,
+          73
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "judges",
+      "chapter": 16,
+      "verse": 23,
+      "spans": [
+        [
+          70,
+          71
+        ],
+        [
+          78,
+          87
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a sacrifice",
+      "witness": [
+        [
+          "זֶֽבַח",
+          "H2077",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ruth",
+      "chapter": 4,
+      "verse": 19,
+      "spans": [
+        [
+          26,
+          29
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Ram",
+      "witness": [
+        [
+          "רָ֔ם",
+          "H7410",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ruth",
+      "chapter": 4,
+      "verse": 21,
+      "spans": [
+        [
+          27,
+          31
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Boaz",
+      "witness": [
+        [
+          "בֹּ֔עַז",
+          "H1162",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-samuel",
+      "chapter": 4,
+      "verse": 17,
+      "spans": [
+        [
+          101,
+          102
+        ],
+        [
+          109,
+          118
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a slaughter",
+      "witness": [
+        [
+          "מַגֵּפָ֥ה",
+          "H4046",
+          "HNcfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-samuel",
+      "chapter": 27,
+      "verse": 2,
+      "spans": [
+        [
+          113,
+          117
+        ],
+        [
+          118,
+          120
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-samuel",
+      "chapter": 28,
+      "verse": 12,
+      "spans": [
+        [
+          46,
+          47
+        ],
+        [
+          53,
+          58
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a voice",
+      "witness": [
+        [
+          "בְּ/ק֣וֹל",
+          "H6963",
+          "HR/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 1,
+      "verse": 24,
+      "spans": [
+        [
+          3,
+          12
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "daughters of",
+      "witness": [
+        [
+          "בְּנוֹת֙",
+          "H1323",
+          "HNcfpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 5,
+      "verse": 7,
+      "spans": [
+        [
+          67,
+          71
+        ],
+        [
+          72,
+          74
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "city of",
+      "witness": [
+        [
+          "עִ֥יר",
+          "H5892",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 5,
+      "verse": 11,
+      "spans": [
+        [
+          10,
+          14
+        ],
+        [
+          15,
+          17
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 8,
+      "verse": 5,
+      "spans": [
+        [
+          59,
+          63
+        ],
+        [
+          64,
+          66
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 8,
+      "verse": 9,
+      "spans": [
+        [
+          9,
+          13
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 8,
+      "verse": 12,
+      "spans": [
+        [
+          137,
+          141
+        ],
+        [
+          142,
+          144
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 9,
+      "verse": 7,
+      "spans": [
+        [
+          147,
+          150
+        ],
+        [
+          151,
+          157
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "thy father",
+      "witness": [
+        [
+          "אָבִ֑י/ךָ",
+          "H1",
+          "HNcmsc/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 12,
+      "verse": 7,
+      "spans": [
+        [
+          83,
+          91
+        ],
+        [
+          92,
+          96
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "anointed thee",
+      "witness": [
+        [
+          "מְשַׁחְתִּ֤י/ךָֽ",
+          "H4886",
+          "HVqp1cs/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 12,
+      "verse": 25,
+      "spans": [
+        [
+          61,
+          64
+        ],
+        [
+          65,
+          69
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "his name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 12,
+      "verse": 25,
+      "spans": [
+        [
+          65,
+          69
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "name",
+      "witness": [
+        [
+          "שְׁמ֖/וֹ",
+          "H8034",
+          "HNcmsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 13,
+      "verse": 35,
+      "spans": [
+        [
+          22,
+          25
+        ],
+        [
+          26,
+          30
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "the king",
+      "witness": [
+        [
+          "הַ/מֶּ֔לֶךְ",
+          "H4428",
+          "HTd/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 13,
+      "verse": 36,
+      "spans": [
+        [
+          140,
+          143
+        ],
+        [
+          144,
+          148
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "the king",
+      "witness": [
+        [
+          "הַ/מֶּ֨לֶךְ֙",
+          "H4428",
+          "HTd/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 14,
+      "verse": 16,
+      "spans": [
+        [
+          103,
+          105
+        ],
+        [
+          106,
+          109
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "my son",
+      "witness": [
+        [
+          "בְּנִ/י֙",
+          "H1121",
+          "HNcmsc/Sp1cs",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 14,
+      "verse": 16,
+      "spans": [
+        [
+          106,
+          109
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "asv",
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-tagged",
+      "english": "son",
+      "witness": [
+        [
+          "בְּנִ/י֙",
+          "H1121",
+          "HNcmsc/Sp1cs",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 17,
+      "verse": 21,
+      "spans": [
+        [
+          126,
+          131
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "ult",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "David",
+      "witness": [
+        [
+          "דָּוִ֗ד",
+          "H1732",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 18,
+      "verse": 29,
+      "spans": [
+        [
+          120,
+          127
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "berean",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "servant",
+      "witness": [
+        [
+          "עֶ֨בֶד",
+          "H5650",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 21,
+      "verse": 14,
+      "spans": [
+        [
+          8,
+          13
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "bones of",
+      "witness": [
+        [
+          "עַצְמוֹת",
+          "H6106",
+          "HNcfpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-samuel",
+      "chapter": 23,
+      "verse": 10,
+      "spans": [
+        [
+          66,
+          69
+        ],
+        [
+          70,
+          74
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "his hand",
+      "witness": [
+        [
+          "יָד/וֹ֙",
+          "H3027",
+          "HNcbsc/Sp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 3,
+      "verse": 1,
+      "spans": [
+        [
+          39,
+          43
+        ],
+        [
+          44,
+          46
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 3,
+      "verse": 6,
+      "spans": [
+        [
+          148,
+          151
+        ],
+        [
+          152,
+          154
+        ],
+        [
+          155,
+          166
+        ],
+        [
+          167,
+          169
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "and in uprightness of",
+      "witness": [
+        [
+          "וּ/בְ/יִשְׁרַ֥ת",
+          "H3483",
+          "HC/R/Ncfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 3,
+      "verse": 28,
+      "spans": [
+        [
+          112,
+          118
+        ],
+        [
+          119,
+          121
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "wisdom of",
+      "witness": [
+        [
+          "חָכְמַ֧ת",
+          "H2451",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 8,
+      "verse": 15,
+      "spans": [
+        [
+          35,
+          38
+        ],
+        [
+          39,
+          41
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 8,
+      "verse": 20,
+      "spans": [
+        [
+          117,
+          123
+        ],
+        [
+          124,
+          126
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "throne of",
+      "witness": [
+        [
+          "כִּסֵּ֣א",
+          "H3678",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 9,
+      "verse": 10,
+      "spans": [
+        [
+          75,
+          78
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "two",
+      "witness": [
+        [
+          "שְׁנֵ֣י",
+          "H8147",
+          "HAcmdc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 9,
+      "verse": 15,
+      "spans": [
+        [
+          138,
+          142
+        ],
+        [
+          143,
+          145
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "wall of",
+      "witness": [
+        [
+          "חוֹמַ֣ת",
+          "H2346",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 9,
+      "verse": 16,
+      "spans": [
+        [
+          14,
+          18
+        ],
+        [
+          19,
+          21
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 11,
+      "verse": 23,
+      "spans": [
+        [
+          105,
+          109
+        ],
+        [
+          110,
+          112
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 12,
+      "verse": 23,
+      "spans": [
+        [
+          41,
+          45
+        ],
+        [
+          46,
+          48
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 15,
+      "verse": 16,
+      "spans": [
+        [
+          41,
+          45
+        ],
+        [
+          46,
+          48
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 15,
+      "verse": 19,
+      "spans": [
+        [
+          179,
+          183
+        ],
+        [
+          184,
+          186
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 15,
+      "verse": 32,
+      "spans": [
+        [
+          41,
+          45
+        ],
+        [
+          46,
+          48
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 20,
+      "verse": 13,
+      "spans": [
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          33
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a prophet",
+      "witness": [
+        [
+          "נָבִ֣יא",
+          "H5030",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-kings",
+      "chapter": 21,
+      "verse": 1,
+      "spans": [
+        [
+          136,
+          140
+        ],
+        [
+          141,
+          143
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֖לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 7,
+      "verse": 17,
+      "spans": [
+        [
+          151,
+          154
+        ],
+        [
+          155,
+          157
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "man of",
+      "witness": [
+        [
+          "אִ֣ישׁ",
+          "H376",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 8,
+      "verse": 26,
+      "spans": [
+        [
+          160,
+          164
+        ],
+        [
+          165,
+          167
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 9,
+      "verse": 16,
+      "spans": [
+        [
+          81,
+          85
+        ],
+        [
+          86,
+          88
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 14,
+      "verse": 8,
+      "spans": [
+        [
+          74,
+          78
+        ],
+        [
+          79,
+          81
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 16,
+      "verse": 1,
+      "spans": [
+        [
+          76,
+          80
+        ],
+        [
+          81,
+          83
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 16,
+      "verse": 5,
+      "spans": [
+        [
+          35,
+          38
+        ],
+        [
+          39,
+          41
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "son of",
+      "witness": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 17,
+      "verse": 3,
+      "spans": [
+        [
+          32,
+          36
+        ],
+        [
+          37,
+          39
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 17,
+      "verse": 7,
+      "spans": [
+        [
+          167,
+          171
+        ],
+        [
+          172,
+          174
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 18,
+      "verse": 9,
+      "spans": [
+        [
+          96,
+          99
+        ],
+        [
+          100,
+          102
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "son of",
+      "witness": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 18,
+      "verse": 10,
+      "spans": [
+        [
+          117,
+          121
+        ],
+        [
+          122,
+          124
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 19,
+      "verse": 20,
+      "spans": [
+        [
+          74,
+          77
+        ],
+        [
+          78,
+          80
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 19,
+      "verse": 20,
+      "spans": [
+        [
+          145,
+          149
+        ],
+        [
+          150,
+          152
+        ]
+      ],
+      "positions": [
+        17
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 19,
+      "verse": 36,
+      "spans": [
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          22
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 20,
+      "verse": 12,
+      "spans": [
+        [
+          51,
+          55
+        ],
+        [
+          56,
+          58
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 21,
+      "verse": 3,
+      "spans": [
+        [
+          143,
+          147
+        ],
+        [
+          148,
+          150
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 21,
+      "verse": 5,
+      "spans": [
+        [
+          58,
+          64
+        ],
+        [
+          65,
+          67
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "courts of",
+      "witness": [
+        [
+          "חַצְר֥וֹת",
+          "H2691",
+          "HNcbpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 21,
+      "verse": 11,
+      "spans": [
+        [
+          17,
+          21
+        ],
+        [
+          22,
+          24
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 23,
+      "verse": 13,
+      "spans": [
+        [
+          222,
+          233
+        ],
+        [
+          234,
+          236
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "abomination of",
+      "witness": [
+        [
+          "שִׁקֻּ֣ץ",
+          "H8251",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 24,
+      "verse": 1,
+      "spans": [
+        [
+          27,
+          31
+        ],
+        [
+          32,
+          34
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 24,
+      "verse": 11,
+      "spans": [
+        [
+          19,
+          23
+        ],
+        [
+          24,
+          26
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 25,
+      "verse": 1,
+      "spans": [
+        [
+          127,
+          131
+        ],
+        [
+          132,
+          134
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 25,
+      "verse": 22,
+      "spans": [
+        [
+          80,
+          84
+        ],
+        [
+          85,
+          87
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 25,
+      "verse": 25,
+      "spans": [
+        [
+          81,
+          84
+        ],
+        [
+          85,
+          87
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "son of",
+      "witness": [
+        [
+          "בֶּן",
+          "H1121",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 2,
+      "verse": 31,
+      "spans": [
+        [
+          81,
+          88
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "Sheshan",
+      "witness": [
+        [
+          "שֵׁשָׁ֔ן",
+          "H8348",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 2,
+      "verse": 36,
+      "spans": [
+        [
+          28,
+          34
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Nathan",
+      "witness": [
+        [
+          "נָתָ֔ן",
+          "H5416",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 2,
+      "verse": 37,
+      "spans": [
+        [
+          28,
+          34
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Ephlal",
+      "witness": [
+        [
+          "אֶפְלָ֔ל",
+          "H654",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 2,
+      "verse": 38,
+      "spans": [
+        [
+          25,
+          29
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Jehu",
+      "witness": [
+        [
+          "יֵה֔וּא",
+          "H3058",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 3,
+      "verse": 2,
+      "spans": [
+        [
+          61,
+          65
+        ],
+        [
+          66,
+          68
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 4,
+      "verse": 27,
+      "spans": [
+        [
+          23,
+          27
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "sons",
+      "witness": [
+        [
+          "בָּנִ֨ים",
+          "H1121",
+          "HNcmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 9,
+      "verse": 42,
+      "spans": [
+        [
+          26,
+          31
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Jarah",
+      "witness": [
+        [
+          "יַעְרָ֔ה",
+          "H3294",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 24,
+      "verse": 20,
+      "spans": [
+        [
+          93,
+          100
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "Shubael",
+      "witness": [
+        [
+          "שֽׁוּבָאֵ֔ל",
+          "H7619",
+          "HNp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 29,
+      "verse": 27,
+      "spans": [
+        [
+          66,
+          71
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "berean",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "years",
+      "witness": [
+        [
+          "שָׁנָ֑ה",
+          "H8141",
+          "HNcfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 6,
+      "verse": 4,
+      "spans": [
+        [
+          35,
+          38
+        ],
+        [
+          39,
+          41
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 6,
+      "verse": 10,
+      "spans": [
+        [
+          132,
+          138
+        ],
+        [
+          139,
+          141
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "throne of",
+      "witness": [
+        [
+          "כִּסֵּ֣א",
+          "H3678",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 6,
+      "verse": 11,
+      "spans": [
+        [
+          91,
+          99
+        ],
+        [
+          100,
+          102
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "children of",
+      "witness": [
+        [
+          "בְּנֵ֥י",
+          "H1121",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 9,
+      "verse": 1,
+      "spans": [
+        [
+          58,
+          61
+        ],
+        [
+          62,
+          66
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "she came",
+      "witness": [
+        [
+          "וַ/תָּב֣וֹא",
+          "H935",
+          "HC/Vqw3fs",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 9,
+      "verse": 17,
+      "spans": [
+        [
+          23,
+          24
+        ],
+        [
+          31,
+          37
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a throne",
+      "witness": [
+        [
+          "כִּסֵּא",
+          "H3678",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 16,
+      "verse": 3,
+      "spans": [
+        [
+          165,
+          169
+        ],
+        [
+          170,
+          172
+        ]
+      ],
+      "positions": [
+        17
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 21,
+      "verse": 2,
+      "spans": [
+        [
+          164,
+          168
+        ],
+        [
+          169,
+          171
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 21,
+      "verse": 12,
+      "spans": [
+        [
+          201,
+          205
+        ],
+        [
+          206,
+          208
+        ]
+      ],
+      "positions": [
+        21
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 25,
+      "verse": 20,
+      "spans": [
+        [
+          141,
+          145
+        ],
+        [
+          146,
+          148
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "gods of",
+      "witness": [
+        [
+          "אֱלֹהֵ֥י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 28,
+      "verse": 6,
+      "spans": [
+        [
+          152,
+          155
+        ],
+        [
+          156,
+          158
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֥י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 28,
+      "verse": 19,
+      "spans": [
+        [
+          47,
+          51
+        ],
+        [
+          52,
+          54
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 29,
+      "verse": 27,
+      "spans": [
+        [
+          200,
+          204
+        ],
+        [
+          205,
+          207
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 30,
+      "verse": 24,
+      "spans": [
+        [
+          13,
+          17
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 30,
+      "verse": 26,
+      "spans": [
+        [
+          84,
+          88
+        ],
+        [
+          89,
+          91
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 32,
+      "verse": 1,
+      "spans": [
+        [
+          63,
+          67
+        ],
+        [
+          68,
+          70
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 32,
+      "verse": 10,
+      "spans": [
+        [
+          23,
+          27
+        ],
+        [
+          28,
+          30
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 34,
+      "verse": 12,
+      "spans": [
+        [
+          130,
+          139
+        ],
+        [
+          140,
+          143
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "Zechariah and",
+      "witness": [
+        [
+          "וּ/זְכַרְיָ֧ה",
+          "H2148",
+          "HC/Np",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 35,
+      "verse": 20,
+      "spans": [
+        [
+          59,
+          63
+        ],
+        [
+          64,
+          66
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 36,
+      "verse": 6,
+      "spans": [
+        [
+          35,
+          39
+        ],
+        [
+          40,
+          42
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 36,
+      "verse": 22,
+      "spans": [
+        [
+          154,
+          160
+        ],
+        [
+          161,
+          163
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "spirit of",
+      "witness": [
+        [
+          "ר֨וּחַ֙",
+          "H7307",
+          "HNcbsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezra",
+      "chapter": 1,
+      "verse": 8,
+      "spans": [
+        [
+          21,
+          25
+        ],
+        [
+          26,
+          28
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezra",
+      "chapter": 3,
+      "verse": 10,
+      "spans": [
+        [
+          219,
+          223
+        ],
+        [
+          224,
+          226
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezra",
+      "chapter": 7,
+      "verse": 1,
+      "spans": [
+        [
+          51,
+          55
+        ],
+        [
+          56,
+          58
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "nehemiah",
+      "chapter": 1,
+      "verse": 5,
+      "spans": [
+        [
+          40,
+          46
+        ],
+        [
+          48,
+          51
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "heaven the",
+      "witness": [
+        [
+          "הַ/שָּׁמַ֔יִם",
+          "H8064",
+          "HTd/Ncmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "nehemiah",
+      "chapter": 8,
+      "verse": 18,
+      "spans": [
+        [
+          124,
+          128
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "days",
+      "witness": [
+        [
+          "יָמִ֔ים",
+          "H3117",
+          "HNcmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "esther",
+      "chapter": 2,
+      "verse": 18,
+      "spans": [
+        [
+          99,
+          101
+        ],
+        [
+          102,
+          106
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "he made",
+      "witness": [
+        [
+          "עָשָׂ֔ה",
+          "H6213",
+          "HVqp3ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "esther",
+      "chapter": 9,
+      "verse": 30,
+      "spans": [
+        [
+          121,
+          126
+        ],
+        [
+          127,
+          129
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "words of",
+      "witness": [
+        [
+          "דִּבְרֵ֥י",
+          "H1697",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "job",
+      "chapter": 30,
+      "verse": 16,
+      "spans": [
+        [
+          43,
+          47
+        ],
+        [
+          48,
+          50
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "days of",
+      "witness": [
+        [
+          "יְמֵי",
+          "H3117",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 43,
+      "verse": 4,
+      "spans": [
+        [
+          33,
+          36
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "God",
+      "witness": [
+        [
+          "אֱלֹהִ֗ים",
+          "H430",
+          "HNcmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 48,
+      "verse": 7,
+      "spans": [
+        [
+          18,
+          23
+        ],
+        [
+          24,
+          26
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "ships of",
+      "witness": [
+        [
+          "אֳנִיּ֥וֹת",
+          "H591",
+          "HNcfpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 79,
+      "verse": 9,
+      "spans": [
+        [
+          11,
+          14
+        ],
+        [
+          15,
+          17
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹ֘הֵ֤י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 79,
+      "verse": 13,
+      "spans": [
+        [
+          17,
+          20
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "and sheep of",
+      "witness": [
+        [
+          "וְ/צֹ֥אן",
+          "H6629",
+          "HC/Ncbsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 85,
+      "verse": 4,
+      "spans": [
+        [
+          11,
+          14
+        ],
+        [
+          15,
+          17
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 90,
+      "verse": 3,
+      "spans": [
+        [
+          45,
+          51
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "Return",
+      "witness": [
+        [
+          "שׁ֣וּבוּ",
+          "H7725",
+          "HVqv2mp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 95,
+      "verse": 3,
+      "spans": [
+        [
+          35,
+          36
+        ],
+        [
+          43,
+          47
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a King",
+      "witness": [
+        [
+          "וּ/מֶ֥לֶךְ",
+          "H4428",
+          "HC/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "psalms",
+      "chapter": 136,
+      "verse": 20,
+      "spans": [
+        [
+          11,
+          15
+        ],
+        [
+          16,
+          18
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          42,
+          46
+        ],
+        [
+          47,
+          49
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֝֗לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 12,
+      "verse": 8,
+      "spans": [
+        [
+          25,
+          34
+        ],
+        [
+          35,
+          37
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "according to",
+      "witness": [
+        [
+          "לְֽ/פִי",
+          "H6310",
+          "HR/Ncmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 16,
+      "verse": 14,
+      "spans": [
+        [
+          53,
+          54
+        ],
+        [
+          60,
+          63
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a man",
+      "witness": [
+        [
+          "וְ/אִ֖ישׁ",
+          "H376",
+          "HC/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 25,
+      "verse": 1,
+      "spans": [
+        [
+          64,
+          68
+        ],
+        [
+          69,
+          71
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 25,
+      "verse": 11,
+      "spans": [
+        [
+          30,
+          36
+        ],
+        [
+          37,
+          39
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "apples of",
+      "witness": [
+        [
+          "תַּפּוּחֵ֣י",
+          "H8598",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ecclesiastes",
+      "chapter": 1,
+      "verse": 7,
+      "spans": [
+        [
+          24,
+          27
+        ],
+        [
+          28,
+          31
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "berean",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "the sea",
+      "witness": [
+        [
+          "הַ/יָּ֔ם",
+          "H3220",
+          "HTd/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "song-of-solomon",
+      "chapter": 1,
+      "verse": 5,
+      "spans": [
+        [
+          31,
+          40
+        ],
+        [
+          41,
+          43
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "daughters of",
+      "witness": [
+        [
+          "בְּנ֖וֹת",
+          "H1323",
+          "HNcfpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 5,
+      "verse": 8,
+      "spans": [
+        [
+          60,
+          65
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "berean",
+        "clear",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "field",
+      "witness": [
+        [
+          "שָׂדֶ֥ה",
+          "H7704",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 36,
+      "verse": 13,
+      "spans": [
+        [
+          95,
+          100
+        ],
+        [
+          101,
+          103
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "words of",
+      "witness": [
+        [
+          "דִּבְרֵ֛י",
+          "H1697",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 36,
+      "verse": 13,
+      "spans": [
+        [
+          124,
+          128
+        ],
+        [
+          129,
+          131
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 37,
+      "verse": 21,
+      "spans": [
+        [
+          76,
+          79
+        ],
+        [
+          80,
+          82
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 37,
+      "verse": 21,
+      "spans": [
+        [
+          142,
+          146
+        ],
+        [
+          147,
+          149
+        ]
+      ],
+      "positions": [
+        17
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 37,
+      "verse": 37,
+      "spans": [
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          22
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 38,
+      "verse": 9,
+      "spans": [
+        [
+          24,
+          28
+        ],
+        [
+          29,
+          31
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 39,
+      "verse": 1,
+      "spans": [
+        [
+          51,
+          55
+        ],
+        [
+          56,
+          58
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "isaiah",
+      "chapter": 49,
+      "verse": 2,
+      "spans": [
+        [
+          31,
+          32
+        ],
+        [
+          39,
+          44
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a sword",
+      "witness": [
+        [
+          "כְּ/חֶ֣רֶב",
+          "H2719",
+          "HR/Ncfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 1,
+      "verse": 2,
+      "spans": [
+        [
+          72,
+          76
+        ],
+        [
+          77,
+          79
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 4,
+      "verse": 11,
+      "spans": [
+        [
+          122,
+          130
+        ],
+        [
+          131,
+          133
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "daughter of",
+      "witness": [
+        [
+          "בַּת",
+          "H1323",
+          "HNcfsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 22,
+      "verse": 11,
+      "spans": [
+        [
+          59,
+          63
+        ],
+        [
+          64,
+          66
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 22,
+      "verse": 18,
+      "spans": [
+        [
+          69,
+          73
+        ],
+        [
+          74,
+          76
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 22,
+      "verse": 24,
+      "spans": [
+        [
+          64,
+          68
+        ],
+        [
+          69,
+          71
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 22,
+      "verse": 30,
+      "spans": [
+        [
+          149,
+          155
+        ],
+        [
+          156,
+          158
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "throne of",
+      "witness": [
+        [
+          "כִּסֵּ֣א",
+          "H3678",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 25,
+      "verse": 19,
+      "spans": [
+        [
+          8,
+          12
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 26,
+      "verse": 1,
+      "spans": [
+        [
+          61,
+          65
+        ],
+        [
+          66,
+          68
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 27,
+      "verse": 1,
+      "spans": [
+        [
+          61,
+          65
+        ],
+        [
+          66,
+          68
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 28,
+      "verse": 14,
+      "spans": [
+        [
+          150,
+          154
+        ],
+        [
+          155,
+          157
+        ]
+      ],
+      "positions": [
+        18
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 31,
+      "verse": 31,
+      "spans": [
+        [
+          56,
+          57
+        ],
+        [
+          62,
+          70
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a covenant",
+      "witness": [
+        [
+          "בְּרִ֥ית",
+          "H1285",
+          "HNcfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 32,
+      "verse": 14,
+      "spans": [
+        [
+          34,
+          37
+        ],
+        [
+          38,
+          40
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "God of",
+      "witness": [
+        [
+          "אֱלֹהֵ֣י",
+          "H430",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 34,
+      "verse": 1,
+      "spans": [
+        [
+          69,
+          73
+        ],
+        [
+          74,
+          76
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 34,
+      "verse": 6,
+      "spans": [
+        [
+          62,
+          66
+        ],
+        [
+          67,
+          69
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 35,
+      "verse": 1,
+      "spans": [
+        [
+          91,
+          95
+        ],
+        [
+          96,
+          98
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 36,
+      "verse": 1,
+      "spans": [
+        [
+          70,
+          74
+        ],
+        [
+          75,
+          77
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 36,
+      "verse": 9,
+      "spans": [
+        [
+          69,
+          73
+        ],
+        [
+          74,
+          76
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 36,
+      "verse": 30,
+      "spans": [
+        [
+          43,
+          47
+        ],
+        [
+          48,
+          50
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 36,
+      "verse": 32,
+      "spans": [
+        [
+          173,
+          177
+        ],
+        [
+          178,
+          180
+        ]
+      ],
+      "positions": [
+        21
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 39,
+      "verse": 5,
+      "spans": [
+        [
+          159,
+          163
+        ],
+        [
+          164,
+          166
+        ]
+      ],
+      "positions": [
+        14
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 46,
+      "verse": 17,
+      "spans": [
+        [
+          28,
+          32
+        ],
+        [
+          33,
+          35
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 49,
+      "verse": 34,
+      "spans": [
+        [
+          110,
+          114
+        ],
+        [
+          115,
+          117
+        ]
+      ],
+      "positions": [
+        12
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 50,
+      "verse": 41,
+      "spans": [
+        [
+          48,
+          49
+        ],
+        [
+          56,
+          62
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a nation",
+      "witness": [
+        [
+          "וְ/ג֤וֹי",
+          "H1471",
+          "HC/Ncmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          195,
+          202
+        ],
+        [
+          203,
+          205
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "visions of",
+      "witness": [
+        [
+          "מַרְא֥וֹת",
+          "H4759",
+          "HNcfpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 3,
+      "verse": 17,
+      "spans": [
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "I have made thee",
+      "witness": [
+        [
+          "נְתַתִּ֖י/ךָ",
+          "H5414",
+          "HVqp1cs/Sp2ms",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 11,
+      "verse": 19,
+      "spans": [
+        [
+          47,
+          48
+        ],
+        [
+          53,
+          59
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a spirit",
+      "witness": [
+        [
+          "וְ/ר֥וּחַ",
+          "H7307",
+          "HC/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 12,
+      "verse": 24,
+      "spans": [
+        [
+          80,
+          85
+        ],
+        [
+          86,
+          88
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "house of",
+      "witness": [
+        [
+          "בֵּ֥ית",
+          "H1004",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 14,
+      "verse": 6,
+      "spans": [
+        [
+          116,
+          120
+        ],
+        [
+          121,
+          125
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "turn away",
+      "witness": [
+        [
+          "הָשִׁ֥יבוּ",
+          "H7725",
+          "HVhv2mp",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 19,
+      "verse": 1,
+      "spans": [
+        [
+          44,
+          51
+        ],
+        [
+          52,
+          54
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "princes of",
+      "witness": [
+        [
+          "נְשִׂיאֵ֖י",
+          "H5387",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 33,
+      "verse": 2,
+      "spans": [
+        [
+          135,
+          136
+        ],
+        [
+          137,
+          140
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a man",
+      "witness": [
+        [
+          "אִ֤ישׁ",
+          "H376",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 33,
+      "verse": 24,
+      "spans": [
+        [
+          72,
+          78
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-repeated",
+      "english": "saying",
+      "witness": [
+        [
+          "לֵ/אמֹ֔ר",
+          "H559",
+          "HR/Vqc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 36,
+      "verse": 1,
+      "spans": [
+        [
+          41,
+          50
+        ],
+        [
+          51,
+          53
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "clear"
+      ],
+      "method": "sequence-repeated",
+      "english": "mountains of",
+      "witness": [
+        [
+          "הָרֵ֣י",
+          "H2022",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 36,
+      "verse": 26,
+      "spans": [
+        [
+          38,
+          39
+        ],
+        [
+          44,
+          50
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a spirit",
+      "witness": [
+        [
+          "וְ/ר֥וּחַ",
+          "H7307",
+          "HC/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "ezekiel",
+      "chapter": 46,
+      "verse": 1,
+      "spans": [
+        [
+          29,
+          33
+        ],
+        [
+          34,
+          36
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "gate of",
+      "witness": [
+        [
+          "שַׁ֜עַר",
+          "H8179",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          44,
+          48
+        ],
+        [
+          49,
+          51
+        ]
+      ],
+      "positions": [
+        4
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          78,
+          82
+        ],
+        [
+          83,
+          85
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 1,
+      "verse": 2,
+      "spans": [
+        [
+          28,
+          32
+        ],
+        [
+          33,
+          35
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 9,
+      "verse": 15,
+      "spans": [
+        [
+          90,
+          91
+        ],
+        [
+          99,
+          103
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a hand",
+      "witness": [
+        [
+          "בְּ/יָ֣ד",
+          "H3027",
+          "HR/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 9,
+      "verse": 15,
+      "spans": [
+        [
+          85,
+          89
+        ],
+        [
+          90,
+          91
+        ],
+        [
+          99,
+          103
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "with a hand",
+      "witness": [
+        [
+          "בְּ/יָ֣ד",
+          "H3027",
+          "HR/Ncbsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 10,
+      "verse": 1,
+      "spans": [
+        [
+          27,
+          31
+        ],
+        [
+          32,
+          34
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֣לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "hosea",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          176,
+          180
+        ],
+        [
+          181,
+          183
+        ]
+      ],
+      "positions": [
+        19
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-repeated",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "hosea",
+      "chapter": 3,
+      "verse": 5,
+      "spans": [
+        [
+          153,
+          157
+        ]
+      ],
+      "positions": [
+        17
+      ],
+      "sources": [
+        "clear",
+        "asv",
+        "step"
+      ],
+      "method": "sequence-tagged",
+      "english": "days",
+      "witness": [
+        [
+          "הַ/יָּמִֽים",
+          "H3117",
+          "HTd/Ncmpa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "hosea",
+      "chapter": 5,
+      "verse": 9,
+      "spans": [
+        [
+          48,
+          53
+        ],
+        [
+          54,
+          57
+        ],
+        [
+          58,
+          64
+        ],
+        [
+          65,
+          67
+        ]
+      ],
+      "positions": [
+        5
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "among the tribes of",
+      "witness": [
+        [
+          "בְּ/שִׁבְטֵי֙",
+          "H7626",
+          "HR/Ncmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "joel",
+      "chapter": 2,
+      "verse": 2,
+      "spans": [
+        [
+          118,
+          119
+        ],
+        [
+          126,
+          132
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "sources": [
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "a people",
+      "witness": [
+        [
+          "עַ֚ם",
+          "H5971",
+          "HNcmsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "amos",
+      "chapter": 5,
+      "verse": 1,
+      "spans": [
+        [
+          71,
+          76
+        ],
+        [
+          77,
+          79
+        ]
+      ],
+      "positions": [
+        9
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "house of",
+      "witness": [
+        [
+          "בֵּ֥ית",
+          "H1004",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "amos",
+      "chapter": 7,
+      "verse": 10,
+      "spans": [
+        [
+          52,
+          56
+        ],
+        [
+          57,
+          59
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "amos",
+      "chapter": 9,
+      "verse": 9,
+      "spans": [
+        [
+          45,
+          50
+        ],
+        [
+          51,
+          53
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "house of",
+      "witness": [
+        [
+          "בֵּ֣ית",
+          "H1004",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "micah",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          100,
+          105
+        ],
+        [
+          106,
+          108
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "sources": [
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "kings of",
+      "witness": [
+        [
+          "מַלְכֵ֣י",
+          "H4428",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "zephaniah",
+      "chapter": 1,
+      "verse": 1,
+      "spans": [
+        [
+          165,
+          169
+        ],
+        [
+          170,
+          172
+        ]
+      ],
+      "positions": [
+        18
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶ֥לֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "zephaniah",
+      "chapter": 1,
+      "verse": 4,
+      "spans": [
+        [
+          112,
+          119
+        ],
+        [
+          120,
+          122
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "sources": [
+        "step",
+        "clear"
+      ],
+      "method": "sequence-scope",
+      "english": "remnant of",
+      "witness": [
+        [
+          "שְׁאָ֣ר",
+          "H7605",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "zechariah",
+      "chapter": 5,
+      "verse": 9,
+      "spans": [
+        [
+          179,
+          182
+        ],
+        [
+          183,
+          188
+        ]
+      ],
+      "positions": [
+        15
+      ],
+      "sources": [
+        "step",
+        "asv"
+      ],
+      "method": "sequence-scope",
+      "english": "the ephah",
+      "witness": [
+        [
+          "הָ֣/אֵיפָ֔ה",
+          "H374",
+          "HTd/Ncfsa",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "zechariah",
+      "chapter": 14,
+      "verse": 5,
+      "spans": [
+        [
+          192,
+          196
+        ],
+        [
+          197,
+          199
+        ]
+      ],
+      "positions": [
+        16
+      ],
+      "sources": [
+        "step"
+      ],
+      "method": "sequence-scope",
+      "english": "king of",
+      "witness": [
+        [
+          "מֶֽלֶךְ",
+          "H4428",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    },
+    {
+      "bookId": "zechariah",
+      "chapter": 14,
+      "verse": 10,
+      "spans": [
+        [
+          60,
+          65
+        ],
+        [
+          66,
+          68
+        ]
+      ],
+      "positions": [
+        6
+      ],
+      "sources": [
+        "step",
+        "ult"
+      ],
+      "method": "sequence-scope",
+      "english": "south of",
+      "witness": [
+        [
+          "נֶ֖גֶב",
+          "H5045",
+          "HNcmsc",
+          "hebrew"
+        ]
+      ]
+    }
+  ]
+}

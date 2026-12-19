@@ -1,0 +1,4058 @@
+{
+  "acceptedBaseline": {
+    "acceptedRuntime": "2297bfba984d5ee297b582324d55b524d186240e",
+    "acceptedDocumentation": "e3313264137f4e0dc5ab40a11100b2b4b638b7d9",
+    "acceptance": "Both Shell 119 Android checks owner-confirmed passed in PR #131; do not repeat.",
+    "scope": {
+      "books": [
+        "ezekiel"
+      ],
+      "chapters": 48,
+      "verses": 1273,
+      "eligible": 37904,
+      "previouslyUnresolved": 21949
+    },
+    "localDiagnostic": {
+      "file": "tests/word-study-kjv-scopes.spec.js",
+      "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+    },
+    "releaseRequirements": {
+      "independentHumanLinguisticReview": "Outstanding production-release requirement, not a development blocker",
+      "historicalRegressionFailures": 73
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Ezek.xml": "bb91485c3117f86404b936b526371ac05d6f1d89abe3926a599f2c30e77c9d93"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "ezekiel.json": "b3d48aa060821dda3f9adf7eefe9e8624d5b5ff906f0e77017bcce651dbac697"
+  },
+  "versification": {
+    "ezekiel": [
+      "KJV 20:45–49 = Hebrew 21:1–5; KJV 21:1–32 = Hebrew 21:6–37. All 1,273 full installed tuples match the pinned mapped Hebrew primary witness. No Scripture text or source tuple is changed."
+    ]
+  },
+  "comparisonCoverage": {
+    "ezekiel": {
+      "verses": 1273,
+      "positionedOet": 1273,
+      "positionedMacula": 1168
+    }
+  },
+  "alternateReadings": {
+    "count": 71,
+    "sourceCases": 133,
+    "architecture": "Separately guarded virtual traditional-reading records. Exact KJV book, chapter, verse, selected English spans, source tuple and witness length must match; the full catalog lookup additionally checks the complete authoritative installed witness. Written source tuples remain unchanged.",
+    "records": {
+      "ezekiel:1:8": [
+        {
+          "id": "wlc-ezekiel-1-8-0-0-qere",
+          "position": 0,
+          "length": 10,
+          "installed": [
+            "ו/יד/ו",
+            "H3027",
+            "HC/Ncbdc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וִ/ידֵ֣י",
+            "H3027",
+            "HC/Ncbdc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              19,
+              24,
+              "hands"
+            ],
+            [
+              25,
+              27,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L416",
+            "revision": "1:8; source 1:8, Masoretic qere, MorphHB 26NPq",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:3:15": [
+        {
+          "id": "wlc-ezekiel-3-15-9-0-qere",
+          "position": 9,
+          "length": 19,
+          "installed": [
+            "ו/אשר",
+            "H834",
+            "HC/Tr",
+            "hebrew"
+          ],
+          "alternate": [
+            "וָֽ/אֵשֵׁ֔ב",
+            "H3427",
+            "HC/Vqw1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              85,
+              88,
+              "and"
+            ],
+            [
+              89,
+              90,
+              "I"
+            ],
+            [
+              91,
+              94,
+              "sat"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L1084",
+            "revision": "3:15; source 3:15, Masoretic qere, MorphHB 26H82",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:7:21": [
+        {
+          "id": "wlc-ezekiel-7-21-7-0-qere",
+          "position": 7,
+          "length": 8,
+          "installed": [
+            "ו/חלל/ה",
+            "H2490",
+            "HC/Vpq3ms/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/חִלְּלֽוּ/הוּ",
+            "H2490",
+            "HC/Vpq3cp/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              107,
+              110,
+              "and"
+            ],
+            [
+              111,
+              115,
+              "they"
+            ],
+            [
+              116,
+              121,
+              "shall"
+            ],
+            [
+              122,
+              129,
+              "pollute"
+            ],
+            [
+              130,
+              132,
+              "it"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L2360",
+            "revision": "7:21; source 7:21, Masoretic qere, MorphHB 26W6k",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:8:6": [
+        {
+          "id": "wlc-ezekiel-8-6-6-0-qere",
+          "position": 6,
+          "length": 23,
+          "installed": [
+            "מ/הם",
+            null,
+            "HR/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מָ֣ה",
+            "H4100",
+            "HTi",
+            "hebrew"
+          ],
+          "words": [
+            [
+              52,
+              56,
+              "what"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L2545",
+            "revision": "8:6; source 8:6, Masoretic qere, MorphHB 26vua",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-8-6-6-1-qere",
+          "position": 6,
+          "length": 23,
+          "installed": [
+            "מ/הם",
+            null,
+            "HR/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֵ֣ם",
+            "H1992",
+            "HPp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              57,
+              61,
+              "they"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L2545",
+            "revision": "8:6; source 8:6, Masoretic qere, MorphHB 26v3n",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:9:5": [
+        {
+          "id": "wlc-ezekiel-9-5-7-0-qere",
+          "position": 7,
+          "length": 12,
+          "installed": [
+            "על",
+            "H5921",
+            "HR",
+            "hebrew"
+          ],
+          "alternate": [
+            "אַל",
+            "H408",
+            "HTn",
+            "hebrew"
+          ],
+          "words": [
+            [
+              92,
+              95,
+              "not"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L2853",
+            "revision": "9:5; source 9:5, Masoretic qere, MorphHB 262XE",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-9-5-9-0-qere",
+          "position": 9,
+          "length": 12,
+          "installed": [
+            "עיני/כם",
+            "H5869",
+            "HNcbdc/Sp2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֵינְ/כֶ֖ם",
+            "H5869",
+            "HNcbsc/Sp2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              96,
+              100,
+              "your"
+            ],
+            [
+              101,
+              104,
+              "eye"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L2853",
+            "revision": "9:5; source 9:5, Masoretic qere, MorphHB 26hLv",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:12:14": [
+        {
+          "id": "wlc-ezekiel-12-14-3-0-qere",
+          "position": 3,
+          "length": 12,
+          "installed": [
+            "עזר/ה",
+            "H5828",
+            "HNcmsc/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֶזְר֛/וֹ",
+            "H5828",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              65,
+              69,
+              "help"
+            ],
+            [
+              70,
+              73,
+              "him"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L3853",
+            "revision": "12:14; source 12:14, Masoretic qere, MorphHB 26MUZ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:14:4": [
+        {
+          "id": "wlc-ezekiel-14-4-31-0-qere",
+          "position": 31,
+          "length": 34,
+          "installed": [
+            "ב/ה",
+            null,
+            "HR/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "בָ֖א",
+            "H935",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              267,
+              273,
+              "cometh"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L4475",
+            "revision": "14:4; source 14:4, Masoretic qere, MorphHB 26Hme",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:16:20": [
+        {
+          "id": "wlc-ezekiel-16-20-12-0-qere",
+          "position": 12,
+          "length": 13,
+          "installed": [
+            "מ/תזנת/ך",
+            "H8457",
+            "HR/Ncfsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/תַּזְנוּתָֽיִ/ךְ",
+            "H8457",
+            "HR/Ncfpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              153,
+              156,
+              "thy"
+            ],
+            [
+              157,
+              166,
+              "whoredoms"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L5205",
+            "revision": "16:20; source 16:20, Masoretic qere, MorphHB 26R79",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:16:25": [
+        {
+          "id": "wlc-ezekiel-16-25-16-0-qere",
+          "position": 16,
+          "length": 17,
+          "installed": [
+            "תזנת/ך",
+            "H8457",
+            "HNcfsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "תַּזְנוּתָֽיִ/ךְ",
+            "H8457",
+            "HNcfpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              167,
+              170,
+              "thy"
+            ],
+            [
+              171,
+              180,
+              "whoredoms"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L5260",
+            "revision": "16:25; source 16:25, Masoretic qere, MorphHB 26fn2",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:16:51": [
+        {
+          "id": "wlc-ezekiel-16-51-11-0-qere",
+          "position": 11,
+          "length": 16,
+          "installed": [
+            "אחות/ך",
+            "H269",
+            "HNcfsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֲחוֹתַ֔יִ/ךְ",
+            "H269",
+            "HNcfpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              128,
+              131,
+              "thy"
+            ],
+            [
+              132,
+              139,
+              "sisters"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L5623",
+            "revision": "16:51; source 16:51, Masoretic qere, MorphHB 26kjj",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:16:59": [
+        {
+          "id": "wlc-ezekiel-16-59-5-0-qere",
+          "position": 5,
+          "length": 14,
+          "installed": [
+            "ו/עשית",
+            "H6213",
+            "HC/Vqq2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/עָשִׂ֥יתִי",
+            "H6213",
+            "HC/Vqq1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              29,
+              30,
+              "I"
+            ],
+            [
+              31,
+              35,
+              "will"
+            ],
+            [
+              36,
+              40,
+              "even"
+            ],
+            [
+              41,
+              45,
+              "deal"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L5732",
+            "revision": "16:59; source 16:59, Masoretic qere, MorphHB 26iDE",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:17:21": [
+        {
+          "id": "wlc-ezekiel-17-21-2-0-qere",
+          "position": 2,
+          "length": 16,
+          "installed": [
+            "מברח/ו",
+            "H4015",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִבְרָחָ֤י/ו",
+            "H4015",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              8,
+              11,
+              "his"
+            ],
+            [
+              12,
+              21,
+              "fugitives"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L6111",
+            "revision": "17:21; source 17:21, Masoretic qere, MorphHB 26yyS",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:18:20": [
+        {
+          "id": "wlc-ezekiel-18-20-19-0-qere",
+          "position": 19,
+          "length": 22,
+          "installed": [
+            "רשע",
+            "H7563",
+            "HAamsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הָ/רָשָׁ֖ע",
+            "H7563",
+            "HTd/Aamsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              219,
+              222,
+              "the"
+            ],
+            [
+              223,
+              229,
+              "wicked"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L6477",
+            "revision": "18:20; source 18:20, Masoretic qere, MorphHB 26vf3",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:18:21": [
+        {
+          "id": "wlc-ezekiel-18-21-4-0-qere",
+          "position": 4,
+          "length": 18,
+          "installed": [
+            "חטאת/ו",
+            "H2403",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חַטֹּאתָי/ו֙",
+            "H2403",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              37,
+              40,
+              "his"
+            ],
+            [
+              41,
+              45,
+              "sins"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L6502",
+            "revision": "18:21; source 18:21, Masoretic qere, MorphHB 26cUS",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:21:23": [
+        {
+          "id": "wlc-ezekiel-21-23-2-0-qere",
+          "position": 2,
+          "length": 12,
+          "installed": [
+            "כ/קסום",
+            "H7080",
+            "HR/Vqc",
+            "hebrew"
+          ],
+          "alternate": [
+            "כִּ/קְסָם",
+            "H7080",
+            "HR/Ncmsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              26,
+              28,
+              "as"
+            ],
+            [
+              37,
+              47,
+              "divination"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L8004",
+            "revision": "21:23; source 21:28, Masoretic qere, MorphHB 26MeU",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:23:42": [
+        {
+          "id": "wlc-ezekiel-23-42-9-0-qere",
+          "position": 9,
+          "length": 19,
+          "installed": [
+            "סובאים",
+            "H5433",
+            "HVqrmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "סָבָאִ֖ים",
+            "H5433",
+            "HNcmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              108,
+              115,
+              "Sabeans"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L9147",
+            "revision": "23:42; source 23:42, Masoretic qere, MorphHB 26B9g",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:23:43": [
+        {
+          "id": "wlc-ezekiel-23-43-4-0-qere",
+          "position": 4,
+          "length": 7,
+          "installed": [
+            "יזנה",
+            "H2181",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִזְנ֥וּ",
+            "H2181",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              51,
+              55,
+              "Will"
+            ],
+            [
+              56,
+              60,
+              "they"
+            ],
+            [
+              65,
+              71,
+              "commit"
+            ],
+            [
+              72,
+              81,
+              "whoredoms"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L9165",
+            "revision": "23:43; source 23:43, Masoretic qere, MorphHB 26CLp",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:24:2": [
+        {
+          "id": "wlc-ezekiel-24-2-2-0-qere",
+          "position": 2,
+          "length": 19,
+          "installed": [
+            "כתוב",
+            "H3789",
+            "HVqa",
+            "hebrew"
+          ],
+          "alternate": [
+            "כְּתָב",
+            "H3789",
+            "HVqv2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              12,
+              17,
+              "write"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L9272",
+            "revision": "24:2; source 24:2, Masoretic qere, MorphHB 26MW7",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:25:7": [
+        {
+          "id": "wlc-ezekiel-25-7-7-0-qere",
+          "position": 7,
+          "length": 20,
+          "installed": [
+            "ל/בג",
+            "H897",
+            "HR/Ncmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "לְ/בַז֙",
+            "H957",
+            "HR/Ncmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              80,
+              83,
+              "for"
+            ],
+            [
+              86,
+              91,
+              "spoil"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L9741",
+            "revision": "25:7; source 25:7, Masoretic qere, MorphHB 269n6",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:32:31": [
+        {
+          "id": "wlc-ezekiel-32-31-6-0-qere",
+          "position": 6,
+          "length": 15,
+          "installed": [
+            "המונ/ה",
+            "H1995",
+            "HNcmsc/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֲמוֹנ֑/וֹ",
+            "H1995",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              56,
+              59,
+              "his"
+            ],
+            [
+              60,
+              69,
+              "multitude"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L12516",
+            "revision": "32:31; source 32:31, Masoretic qere, MorphHB 26ZQ8",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:32:32": [
+        {
+          "id": "wlc-ezekiel-32-32-3-0-qere",
+          "position": 3,
+          "length": 18,
+          "installed": [
+            "חתית/ו",
+            "H2851",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חִתִּיתִ֖/י",
+            "H2851",
+            "HNcfsc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              18,
+              20,
+              "my"
+            ],
+            [
+              21,
+              27,
+              "terror"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L12529",
+            "revision": "32:32; source 32:32, Masoretic qere, MorphHB 26DaS",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:33:13": [
+        {
+          "id": "wlc-ezekiel-33-13-11-0-qere",
+          "position": 11,
+          "length": 19,
+          "installed": [
+            "צדקת/ו",
+            "H6666",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "צִדְקֹתָי/ו֙",
+            "H6666",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              127,
+              130,
+              "his"
+            ],
+            [
+              131,
+              146,
+              "righteousnesses"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L12756",
+            "revision": "33:13; source 33:13, Masoretic qere, MorphHB 26Aca",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:33:16": [
+        {
+          "id": "wlc-ezekiel-33-16-1-0-qere",
+          "position": 1,
+          "length": 12,
+          "installed": [
+            "חטאת/ו",
+            "H2403",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חַטֹּאתָי/ו֙",
+            "H2403",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              8,
+              11,
+              "his"
+            ],
+            [
+              12,
+              16,
+              "sins"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L12801",
+            "revision": "33:16; source 33:16, Masoretic qere, MorphHB 26WA2",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:35:9": [
+        {
+          "id": "wlc-ezekiel-35-9-5-0-qere",
+          "position": 5,
+          "length": 10,
+          "installed": [
+            "תישבנה",
+            "H3427",
+            "HVqi3fp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תָשֹׁ֑בְנָה",
+            "H7725",
+            "HVqi3fp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              65,
+              71,
+              "return"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L13643",
+            "revision": "35:9; source 35:9, Masoretic qere, MorphHB 26hWa",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:35:12": [
+        {
+          "id": "wlc-ezekiel-35-12-14-0-qere",
+          "position": 14,
+          "length": 18,
+          "installed": [
+            "שממה",
+            "H8074",
+            "HVqp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָׁמֵ֑מוּ",
+            "H8074",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              150,
+              154,
+              "They"
+            ],
+            [
+              155,
+              158,
+              "are"
+            ],
+            [
+              159,
+              163,
+              "laid"
+            ],
+            [
+              164,
+              172,
+              "desolate"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L13686",
+            "revision": "35:12; source 35:12, Masoretic qere, MorphHB 26T82",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:36:13": [
+        {
+          "id": "wlc-ezekiel-36-13-11-0-qere",
+          "position": 11,
+          "length": 13,
+          "installed": [
+            "גוי/ך",
+            "H1471",
+            "HNcmsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "גּוֹיַ֖יִ/ךְ",
+            "H1471",
+            "HNcmpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              100,
+              103,
+              "thy"
+            ],
+            [
+              104,
+              111,
+              "nations"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L13958",
+            "revision": "36:13; source 36:13, Masoretic qere, MorphHB 26Lz9",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:36:14": [
+        {
+          "id": "wlc-ezekiel-36-14-5-0-qere",
+          "position": 5,
+          "length": 12,
+          "installed": [
+            "ו/גוי/ך",
+            "H1471",
+            "HC/Ncmsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/גוֹיַ֖יִ/ךְ",
+            "H1471",
+            "HC/Ncmpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              57,
+              60,
+              "thy"
+            ],
+            [
+              61,
+              68,
+              "nations"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L13973",
+            "revision": "36:14; source 36:14, Masoretic qere, MorphHB 26AKC",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-36-14-7-0-qere",
+          "position": 7,
+          "length": 12,
+          "installed": [
+            "תכשלי",
+            "H3782",
+            "HVpi2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "תְשַׁכְּלִי",
+            "H7921",
+            "HVpi2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              49,
+              56,
+              "bereave"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L13973",
+            "revision": "36:14; source 36:14, Masoretic qere, MorphHB 26d88",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:36:15": [
+        {
+          "id": "wlc-ezekiel-36-15-11-0-qere",
+          "position": 11,
+          "length": 18,
+          "installed": [
+            "ו/גוי/ך",
+            "H1471",
+            "HC/Ncmsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/גוֹיַ֨יִ/ךְ֙",
+            "H1471",
+            "HC/Ncmpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              164,
+              167,
+              "thy"
+            ],
+            [
+              168,
+              175,
+              "nations"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L13985",
+            "revision": "36:15; source 36:15, Masoretic qere, MorphHB 26oZZ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:37:16": [
+        {
+          "id": "wlc-ezekiel-37-16-12-0-qere",
+          "position": 12,
+          "length": 25,
+          "installed": [
+            "חבר/ו",
+            "H2270",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֲבֵרָ֑י/ו",
+            "H2270",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              109,
+              112,
+              "his"
+            ],
+            [
+              113,
+              123,
+              "companions"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L14560",
+            "revision": "37:16; source 37:16, Masoretic qere, MorphHB 26HZ4",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-37-16-24-0-qere",
+          "position": 24,
+          "length": 25,
+          "installed": [
+            "חבר/ו",
+            "H2270",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֲבֵרָֽי/ו",
+            "H2270",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              237,
+              240,
+              "his"
+            ],
+            [
+              241,
+              251,
+              "companions"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L14560",
+            "revision": "37:16; source 37:16, Masoretic qere, MorphHB 26uQs",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:37:19": [
+        {
+          "id": "wlc-ezekiel-37-19-17-0-qere",
+          "position": 17,
+          "length": 30,
+          "installed": [
+            "חבר/ו",
+            "H2270",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חֲבֵרָ֑י/ו",
+            "H2270",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              141,
+              144,
+              "his"
+            ],
+            [
+              145,
+              152,
+              "fellows"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L14608",
+            "revision": "37:19; source 37:19, Masoretic qere, MorphHB 263Qd",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:37:22": [
+        {
+          "id": "wlc-ezekiel-37-22-13-0-qere",
+          "position": 13,
+          "length": 23,
+          "installed": [
+            "יהיה",
+            "H1961",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִֽהְיוּ",
+            "H1961",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              118,
+              122,
+              "they"
+            ],
+            [
+              123,
+              128,
+              "shall"
+            ],
+            [
+              129,
+              131,
+              "be"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L14666",
+            "revision": "37:22; source 37:22, Masoretic qere, MorphHB 26Rnv",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:9": [
+        {
+          "id": "wlc-ezekiel-40-9-6-0-qere",
+          "position": 6,
+          "length": 12,
+          "installed": [
+            "ו/איל/ו",
+            "H352",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵילָ֖י/ו",
+            "H352",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              54,
+              57,
+              "and"
+            ],
+            [
+              62,
+              67,
+              "posts"
+            ],
+            [
+              68,
+              75,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15791",
+            "revision": "40:9; source 40:9, Masoretic qere, MorphHB 26M6J",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:21": [
+        {
+          "id": "wlc-ezekiel-40-21-0-0-qere",
+          "position": 0,
+          "length": 18,
+          "installed": [
+            "ו/תא/ו",
+            "H8372",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/תָאָ֗י/ו",
+            "H8372",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              8,
+              14,
+              "little"
+            ],
+            [
+              15,
+              23,
+              "chambers"
+            ],
+            [
+              24,
+              31,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15962",
+            "revision": "40:21; source 40:21, Masoretic qere, MorphHB 26iyu",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-21-5-0-qere",
+          "position": 5,
+          "length": 18,
+          "installed": [
+            "ו/איל/ו",
+            "H352",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵילָ֤י/ו",
+            "H352",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              82,
+              85,
+              "and"
+            ],
+            [
+              90,
+              95,
+              "posts"
+            ],
+            [
+              96,
+              103,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15962",
+            "revision": "40:21; source 40:21, Masoretic qere, MorphHB 26BpP",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-21-6-0-qere",
+          "position": 6,
+          "length": 18,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽלַמָּי/ו֙",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              104,
+              107,
+              "and"
+            ],
+            [
+              112,
+              118,
+              "arches"
+            ],
+            [
+              119,
+              126,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15962",
+            "revision": "40:21; source 40:21, Masoretic qere, MorphHB 26QeB",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:22": [
+        {
+          "id": "wlc-ezekiel-40-22-0-0-qere",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "ו/חלונ/ו",
+            "H2474",
+            "HC/Ncbsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/חַלּוֹנָ֤י/ו",
+            "H2474",
+            "HC/Ncbpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              4,
+              9,
+              "their"
+            ],
+            [
+              10,
+              17,
+              "windows"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15982",
+            "revision": "40:22; source 40:22, Masoretic qere, MorphHB 26ff8",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-22-1-0-qere",
+          "position": 1,
+          "length": 15,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽלַמָּי/ו֙",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              19,
+              22,
+              "and"
+            ],
+            [
+              23,
+              28,
+              "their"
+            ],
+            [
+              29,
+              35,
+              "arches"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15982",
+            "revision": "40:22; source 40:22, Masoretic qere, MorphHB 26Qr5",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-22-2-0-qere",
+          "position": 2,
+          "length": 15,
+          "installed": [
+            "ו/תמר/ו",
+            "H8561",
+            "HC/Ncfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/תִ֣מֹרָ֔י/ו",
+            "H8561",
+            "HC/Ncfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              37,
+              40,
+              "and"
+            ],
+            [
+              41,
+              46,
+              "their"
+            ],
+            [
+              47,
+              51,
+              "palm"
+            ],
+            [
+              52,
+              57,
+              "trees"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15982",
+            "revision": "40:22; source 40:22, Masoretic qere, MorphHB 266Qc",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-22-13-0-qere",
+          "position": 13,
+          "length": 15,
+          "installed": [
+            "ו/אילמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽילַמָּ֖י/ו",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              167,
+              170,
+              "and"
+            ],
+            [
+              175,
+              181,
+              "arches"
+            ],
+            [
+              182,
+              189,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L15982",
+            "revision": "40:22; source 40:22, Masoretic qere, MorphHB 26pEU",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:24": [
+        {
+          "id": "wlc-ezekiel-40-24-8-0-qere",
+          "position": 8,
+          "length": 12,
+          "installed": [
+            "איל/ו",
+            "H352",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵילָי/ו֙",
+            "H352",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              99,
+              104,
+              "posts"
+            ],
+            [
+              105,
+              112,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16012",
+            "revision": "40:24; source 40:24, Masoretic qere, MorphHB 26APL",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-24-9-0-qere",
+          "position": 9,
+          "length": 12,
+          "installed": [
+            "ו/אילמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵ֣ילַמָּ֔י/ו",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              113,
+              116,
+              "and"
+            ],
+            [
+              121,
+              127,
+              "arches"
+            ],
+            [
+              128,
+              135,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16012",
+            "revision": "40:24; source 40:24, Masoretic qere, MorphHB 2615v",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:25": [
+        {
+          "id": "wlc-ezekiel-40-25-2-0-qere",
+          "position": 2,
+          "length": 14,
+          "installed": [
+            "ו/ל/אילמ/ו",
+            "H361",
+            "HC/R/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/לְ/אֵֽילַמָּי/ו֙",
+            "H361",
+            "HC/R/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              31,
+              34,
+              "and"
+            ],
+            [
+              35,
+              37,
+              "in"
+            ],
+            [
+              42,
+              48,
+              "arches"
+            ],
+            [
+              49,
+              56,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16025",
+            "revision": "40:25; source 40:25, Masoretic qere, MorphHB 26Hoy",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:26": [
+        {
+          "id": "wlc-ezekiel-40-26-3-0-qere",
+          "position": 3,
+          "length": 13,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽלַמָּ֖י/ו",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              45,
+              48,
+              "and"
+            ],
+            [
+              53,
+              59,
+              "arches"
+            ],
+            [
+              60,
+              67,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16042",
+            "revision": "40:26; source 40:26, Masoretic qere, MorphHB 26xLM",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-26-12-0-qere",
+          "position": 12,
+          "length": 13,
+          "installed": [
+            "איל/ו",
+            "H352",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵילָֽי/ו",
+            "H352",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              164,
+              169,
+              "posts"
+            ],
+            [
+              170,
+              177,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16042",
+            "revision": "40:26; source 40:26, Masoretic qere, MorphHB 26mqh",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:29": [
+        {
+          "id": "wlc-ezekiel-40-29-0-0-qere",
+          "position": 0,
+          "length": 17,
+          "installed": [
+            "ו/תא/ו",
+            "H8372",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/תָאָ֞י/ו",
+            "H8372",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              8,
+              14,
+              "little"
+            ],
+            [
+              15,
+              23,
+              "chambers"
+            ],
+            [
+              24,
+              31,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16082",
+            "revision": "40:29; source 40:29, Masoretic qere, MorphHB 26KCZ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-29-1-0-qere",
+          "position": 1,
+          "length": 17,
+          "installed": [
+            "ו/איל/ו",
+            "H352",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵילָ֤י/ו",
+            "H352",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              33,
+              36,
+              "and"
+            ],
+            [
+              41,
+              46,
+              "posts"
+            ],
+            [
+              47,
+              54,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16082",
+            "revision": "40:29; source 40:29, Masoretic qere, MorphHB 26pi8",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-29-2-0-qere",
+          "position": 2,
+          "length": 17,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽלַמָּי/ו֙",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              56,
+              59,
+              "and"
+            ],
+            [
+              64,
+              70,
+              "arches"
+            ],
+            [
+              71,
+              78,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16082",
+            "revision": "40:29; source 40:29, Masoretic qere, MorphHB 26cGB",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-29-7-0-qere",
+          "position": 7,
+          "length": 17,
+          "installed": [
+            "ו/ל/אלמ/ו",
+            "H361",
+            "HC/R/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/לְ/אֵלַמָּ֖י/ו",
+            "H361",
+            "HC/R/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              140,
+              143,
+              "and"
+            ],
+            [
+              144,
+              146,
+              "in"
+            ],
+            [
+              151,
+              157,
+              "arches"
+            ],
+            [
+              158,
+              165,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16082",
+            "revision": "40:29; source 40:29, Masoretic qere, MorphHB 2615j",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:31": [
+        {
+          "id": "wlc-ezekiel-40-31-6-0-qere",
+          "position": 6,
+          "length": 10,
+          "installed": [
+            "איל/ו",
+            "H352",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵילָ֑י/ו",
+            "H352",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              85,
+              90,
+              "posts"
+            ],
+            [
+              91,
+              98,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16115",
+            "revision": "40:31; source 40:31, Masoretic qere, MorphHB 26KVs",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:33": [
+        {
+          "id": "wlc-ezekiel-40-33-0-0-qere",
+          "position": 0,
+          "length": 17,
+          "installed": [
+            "ו/תא/ו",
+            "H8372",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/תָאָ֞י/ו",
+            "H8372",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              8,
+              14,
+              "little"
+            ],
+            [
+              15,
+              23,
+              "chambers"
+            ],
+            [
+              24,
+              31,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16137",
+            "revision": "40:33; source 40:33, Masoretic qere, MorphHB 26kL5",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-33-1-0-qere",
+          "position": 1,
+          "length": 17,
+          "installed": [
+            "ו/אל/ו",
+            "H352",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵלָ֤י/ו",
+            "H352",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              33,
+              36,
+              "and"
+            ],
+            [
+              41,
+              46,
+              "posts"
+            ],
+            [
+              47,
+              54,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16137",
+            "revision": "40:33; source 40:33, Masoretic qere, MorphHB 26pEE",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-33-2-0-qere",
+          "position": 2,
+          "length": 17,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽלַמָּי/ו֙",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              56,
+              59,
+              "and"
+            ],
+            [
+              64,
+              70,
+              "arches"
+            ],
+            [
+              71,
+              78,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16137",
+            "revision": "40:33; source 40:33, Masoretic qere, MorphHB 266kc",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-33-7-0-qere",
+          "position": 7,
+          "length": 17,
+          "installed": [
+            "ו/ל/אלמ/ו",
+            "H361",
+            "HC/R/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/לְ/אֵלַמָּ֖י/ו",
+            "H361",
+            "HC/R/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              149,
+              152,
+              "and"
+            ],
+            [
+              153,
+              155,
+              "in"
+            ],
+            [
+              160,
+              166,
+              "arches"
+            ],
+            [
+              167,
+              174,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16137",
+            "revision": "40:33; source 40:33, Masoretic qere, MorphHB 26JTd",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:34": [
+        {
+          "id": "wlc-ezekiel-40-34-0-0-qere",
+          "position": 0,
+          "length": 11,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵלַמָּ֗י/ו",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              8,
+              14,
+              "arches"
+            ],
+            [
+              15,
+              22,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16157",
+            "revision": "40:34; source 40:34, Masoretic qere, MorphHB 26JSR",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-34-5-0-qere",
+          "position": 5,
+          "length": 11,
+          "installed": [
+            "אל/ו",
+            "H352",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵלָ֖י/ו",
+            "H352",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              87,
+              92,
+              "posts"
+            ],
+            [
+              93,
+              100,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16157",
+            "revision": "40:34; source 40:34, Masoretic qere, MorphHB 26HTu",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:36": [
+        {
+          "id": "wlc-ezekiel-40-36-0-0-qere",
+          "position": 0,
+          "length": 14,
+          "installed": [
+            "תא/ו",
+            "H8372",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "תָּאָי/ו֙",
+            "H8372",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              4,
+              10,
+              "little"
+            ],
+            [
+              11,
+              19,
+              "chambers"
+            ],
+            [
+              20,
+              27,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16177",
+            "revision": "40:36; source 40:36, Masoretic qere, MorphHB 26QQV",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-36-1-0-qere",
+          "position": 1,
+          "length": 14,
+          "installed": [
+            "אל/ו",
+            "H352",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵלָ֣י/ו",
+            "H352",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              33,
+              38,
+              "posts"
+            ],
+            [
+              39,
+              46,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16177",
+            "revision": "40:36; source 40:36, Masoretic qere, MorphHB 26Rqg",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-36-2-0-qere",
+          "position": 2,
+          "length": 14,
+          "installed": [
+            "ו/אלמ/ו",
+            "H361",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵֽלַמָּ֔י/ו",
+            "H361",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              48,
+              51,
+              "and"
+            ],
+            [
+              56,
+              62,
+              "arches"
+            ],
+            [
+              63,
+              70,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16177",
+            "revision": "40:36; source 40:36, Masoretic qere, MorphHB 26SXR",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:40:37": [
+        {
+          "id": "wlc-ezekiel-40-37-0-0-qere",
+          "position": 0,
+          "length": 11,
+          "installed": [
+            "ו/איל/ו",
+            "H352",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אֵילָ֗י/ו",
+            "H352",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              8,
+              13,
+              "posts"
+            ],
+            [
+              14,
+              21,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16194",
+            "revision": "40:37; source 40:37, Masoretic qere, MorphHB 26a4E",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-ezekiel-40-37-5-0-qere",
+          "position": 5,
+          "length": 11,
+          "installed": [
+            "איל/ו",
+            "H352",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵילָ֖י/ו",
+            "H352",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              84,
+              89,
+              "posts"
+            ],
+            [
+              90,
+              97,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L16194",
+            "revision": "40:37; source 40:37, Masoretic qere, MorphHB 26tt3",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:42:14": [
+        {
+          "id": "wlc-ezekiel-42-14-17-0-qere",
+          "position": 17,
+          "length": 24,
+          "installed": [
+            "ילבשו",
+            "H3847",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/לָבְשׁוּ֙",
+            "H3847",
+            "HC/Vqq3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              185,
+              188,
+              "and"
+            ],
+            [
+              189,
+              194,
+              "shall"
+            ],
+            [
+              195,
+              198,
+              "put"
+            ],
+            [
+              199,
+              201,
+              "on"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L17006",
+            "revision": "42:14; source 42:14, Masoretic qere, MorphHB 26EEg",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:42:16": [
+        {
+          "id": "wlc-ezekiel-42-16-6-0-qere",
+          "position": 6,
+          "length": 11,
+          "installed": [
+            "אמות",
+            "H520",
+            "HNcfpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "מֵא֥וֹת",
+            "H3967",
+            "HAcbpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              56,
+              63,
+              "hundred"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L17044",
+            "revision": "42:16; source 42:16, Masoretic qere, MorphHB 26T6b",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:43:11": [
+        {
+          "id": "wlc-ezekiel-43-11-16-0-qere",
+          "position": 16,
+          "length": 32,
+          "installed": [
+            "צורת/י",
+            "H6699",
+            "HNcfpc/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "צ֨וּרֹתָ֤י/ו",
+            "H6699",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              236,
+              241,
+              "forms"
+            ],
+            [
+              242,
+              249,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L17255",
+            "revision": "43:11; source 43:11, Masoretic qere, MorphHB 26eP8",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:44:24": [
+        {
+          "id": "wlc-ezekiel-44-24-4-0-qere",
+          "position": 4,
+          "length": 17,
+          "installed": [
+            "ל/שפט",
+            "H8199",
+            "HR/Vqc",
+            "hebrew"
+          ],
+          "alternate": [
+            "לְ/מִשְׁפָּ֔ט",
+            "H4941",
+            "HR/Ncmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              36,
+              38,
+              "in"
+            ],
+            [
+              39,
+              47,
+              "judgment"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L17905",
+            "revision": "44:24; source 44:24, Masoretic qere, MorphHB 26h9i",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:46:9": [
+        {
+          "id": "wlc-ezekiel-46-9-32-0-qere",
+          "position": 32,
+          "length": 33,
+          "installed": [
+            "יצאו",
+            "H3318",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "יֵצֵֽא",
+            "H3318",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              346,
+              351,
+              "shall"
+            ],
+            [
+              352,
+              354,
+              "go"
+            ],
+            [
+              355,
+              360,
+              "forth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L18530",
+            "revision": "46:9; source 46:9, Masoretic qere, MorphHB 26CHT",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:46:19": [
+        {
+          "id": "wlc-ezekiel-46-19-16-0-qere",
+          "position": 16,
+          "length": 18,
+          "installed": [
+            "ב/ירכת/ם",
+            "H3411",
+            "HR/Ncfsc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "בַּ/יַּרְכָתַ֖יִם",
+            "H3411",
+            "HRd/Ncfda",
+            "hebrew"
+          ],
+          "words": [
+            [
+              179,
+              181,
+              "on"
+            ],
+            [
+              182,
+              185,
+              "the"
+            ],
+            [
+              186,
+              189,
+              "two"
+            ],
+            [
+              190,
+              195,
+              "sides"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L18707",
+            "revision": "46:19; source 46:19, Masoretic qere, MorphHB 26rgN",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "ezekiel:48:14": [
+        {
+          "id": "wlc-ezekiel-48-14-6-0-qere",
+          "position": 6,
+          "length": 12,
+          "installed": [
+            "יעבור",
+            "H5674",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יַעֲבִ֖יר",
+            "H5674",
+            "HVhi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              53,
+              61,
+              "alienate"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezek.xml#L19380",
+            "revision": "48:14; source 48:14, Masoretic qere, MorphHB 26pDo",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    }
+  },
+  "reviewStatus": "Engineering source verification and occurrence adjudication; qualified independent human linguistic review outstanding as a production-release requirement, not a development blocker. No independent human approval is claimed.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Rare terms, gemstone and animal identifications, architectural features and difficult poetry retain qualified contextual explanations.",
+    "7:7,10 morning represents a difficult doom/turn-of-fate expression; 16:12 forehead corresponds to nose; 27:24 cedar represents a firm/secured adjective, not the ordinary cedar-tree noun.",
+    "18:10 the like, 19:7 desolate palaces, 22:16 take thine inheritance, 24:12 with lies, 27:19 going to and fro, 27:25 did sing of, 28:23 be judged, 36:5 cast out, 39:2 but the sixth part and 47:15 as men go receive qualified interpretive explanations without fabricated primary links.",
+    "42:9 apparatus repartitions two written words; the accepted primary positions remain distinct. 43:11 repeated forms use their own written or traditional positions. 43:26 consecrate represents fill its hand; themselves has no invented plural reflexive link.",
+    "Source morphology is preserved even where the contextual English construal differs. OET, MACULA and JPS comparison is engineering evidence, not independent human approval."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded.",
+  "traditionalReadingDispositions": [
+    {
+      "index": 0,
+      "ref": "1:8",
+      "pos": 0,
+      "source": "Ezek.1.8",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV hands of a man agrees with the traditional bare construct hands, rather than the written his hands form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 1,
+      "ref": "3:15",
+      "pos": 9,
+      "source": "Ezek.3.15",
+      "disposition": "Traditional reading selected",
+      "reason": "The English and I sat explicitly agrees with the traditional sitting verb.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 2,
+      "ref": "4:6",
+      "pos": 6,
+      "source": "Ezek.4.6",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both right-side adjective forms express the same local direction; retain the written form and its original lemma annotation.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 3,
+      "ref": "4:15",
+      "pos": 6,
+      "source": "Ezek.4.15",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The dung noun has identical lemma and morphology in both forms; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 4,
+      "ref": "6:3",
+      "pos": 14,
+      "source": "Ezek.6.3",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The valleys expression has identical lexical and grammatical analysis; the spelling difference does not require a new alignment.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 5,
+      "ref": "7:2",
+      "pos": 13,
+      "source": "Ezek.7.2",
+      "disposition": "Written or compatible reading retained",
+      "reason": "English four does not express the differing Hebrew gender/state annotation; retain the written numeral and document the traditional alternative.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 6,
+      "ref": "7:21",
+      "pos": 7,
+      "source": "Ezek.7.21",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural they matches the traditional plural polluting verb.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 7,
+      "ref": "8:6",
+      "pos": 6,
+      "source": "Ezek.8.6",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV what they follows the two distinct traditional words, not the written from-them expression.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 8,
+      "ref": "9:4",
+      "pos": 2,
+      "source": "Ezek.9.4",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The unto-him preposition and suffix agree in both written and traditional forms; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 9,
+      "ref": "9:5",
+      "pos": 7,
+      "source": "Ezek.9.5",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV prohibition requires traditional not, not the written upon preposition.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 10,
+      "ref": "9:5",
+      "pos": 9,
+      "source": "Ezek.9.5",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV singular eye agrees with the traditional singular noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 11,
+      "ref": "9:11",
+      "pos": 11,
+      "source": "Ezek.9.11",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV as directly corresponds to the written comparative-relative expression; no unexpressed all is invented from the expanded traditional form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 12,
+      "ref": "12:14",
+      "pos": 3,
+      "source": "Ezek.12.14",
+      "disposition": "Traditional reading selected",
+      "reason": "English him refers to the male ruler and agrees with the traditional masculine possessive suffix.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 13,
+      "ref": "14:4",
+      "pos": 31,
+      "source": "Ezek.14.4",
+      "disposition": "Traditional reading selected",
+      "reason": "The final cometh is the traditional verb; the earlier coming occurrence is a different source position.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 14,
+      "ref": "14:14",
+      "pos": 6,
+      "source": "Ezek.14.14",
+      "disposition": "Written or compatible reading retained",
+      "reason": "KJV Daniel is compatible with the shared personal-name lemma. The written Danel spelling and traditional Daniel spelling are preserved as a distinction; spelling alone does not settle scholarly debate over identity.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 15,
+      "ref": "14:20",
+      "pos": 1,
+      "source": "Ezek.14.20",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The repeated name has the same written/traditional distinction as 14:14. Retain the written personal-name correspondence without claiming that orthography establishes historical identity.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 16,
+      "ref": "16:13",
+      "pos": 4,
+      "source": "Ezek.16.13",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Retain the written fine-linen noun, which directly fits the clothing context. The traditional form shares the linen lemma but is tagged as a numeral in the source; no six correspondence is fabricated.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 17,
+      "ref": "16:13",
+      "pos": 10,
+      "source": "Ezek.16.13",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated as second-person feminine eating, matching thou didst eat; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 18,
+      "ref": "16:18",
+      "pos": 7,
+      "source": "Ezek.16.18",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms express second-person feminine setting or giving, matching thou hast set; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 19,
+      "ref": "16:20",
+      "pos": 12,
+      "source": "Ezek.16.20",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural whoredoms agrees with the traditional plural noun; retain the written singular alongside it.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 20,
+      "ref": "16:22",
+      "pos": 5,
+      "source": "Ezek.16.22",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine remembering, matching thou hast not remembered; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 21,
+      "ref": "16:25",
+      "pos": 16,
+      "source": "Ezek.16.25",
+      "disposition": "Traditional reading selected",
+      "reason": "The traditional plural matches whoredoms; preserve the written singular separately.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 22,
+      "ref": "16:31",
+      "pos": 6,
+      "source": "Ezek.16.31",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine making, matching makest in this clause; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 23,
+      "ref": "16:31",
+      "pos": 10,
+      "source": "Ezek.16.31",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine being, matching hast not been; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 24,
+      "ref": "16:43",
+      "pos": 3,
+      "source": "Ezek.16.43",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine remembering, matching thou hast not remembered; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 25,
+      "ref": "16:43",
+      "pos": 21,
+      "source": "Ezek.16.43",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine doing, matching the final thou shalt not commit clause; retain the written form and distinguish the KJV’s prospective construal from Hebrew completed-form morphology.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 26,
+      "ref": "16:47",
+      "pos": 4,
+      "source": "Ezek.16.47",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine doing, matching done; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 27,
+      "ref": "16:51",
+      "pos": 11,
+      "source": "Ezek.16.51",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV sisters refers to two other cities and matches the traditional plural, not the written singular.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 28,
+      "ref": "16:51",
+      "pos": 15,
+      "source": "Ezek.16.51",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine doing, matching thou hast done; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 29,
+      "ref": "16:53",
+      "pos": 4,
+      "source": "Ezek.16.53",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms of captivity have the same lemma and construct morphology; retain the written spelling at the first occurrence.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 30,
+      "ref": "16:53",
+      "pos": 8,
+      "source": "Ezek.16.53",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms of captivity have the same lemma and construct morphology; retain the distinct second occurrence at its actual source position.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 31,
+      "ref": "16:53",
+      "pos": 11,
+      "source": "Ezek.16.53",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms of the coordinated captivity expression share lemma and morphology; retain this distinct occurrence.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 32,
+      "ref": "16:59",
+      "pos": 5,
+      "source": "Ezek.16.59",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV I will deal follows the traditional first-person verb, not the written second-person form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 33,
+      "ref": "17:21",
+      "pos": 2,
+      "source": "Ezek.17.21",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV fugitives is plural and follows the traditional plural noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 34,
+      "ref": "18:20",
+      "pos": 19,
+      "source": "Ezek.18.20",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV the wicked matches the traditional article plus adjective; the written adjective is retained separately.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 35,
+      "ref": "18:21",
+      "pos": 4,
+      "source": "Ezek.18.21",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV his sins matches the traditional plural noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 36,
+      "ref": "18:24",
+      "pos": 13,
+      "source": "Ezek.18.24",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The second KJV righteousness is a singular abstract noun compatible with the written singular. The traditional plural righteous deeds is documented without substituting it.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 37,
+      "ref": "18:28",
+      "pos": 1,
+      "source": "Ezek.18.28",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms share the exact returning-verb morphology and lemma; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 38,
+      "ref": "21:23",
+      "pos": 2,
+      "source": "Ezek.21.28",
+      "disposition": "Traditional reading selected",
+      "reason": "The English divination noun matches the traditional nominal analysis, distinguished from the written infinitive; the comparison prefix is retained.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 39,
+      "ref": "22:18",
+      "pos": 6,
+      "source": "Ezek.22.18",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both dross forms share lemma and morphology; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 40,
+      "ref": "23:14",
+      "pos": 9,
+      "source": "Ezek.23.14",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both Chaldean forms share lemma and ethnic-plural morphology; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 41,
+      "ref": "23:16",
+      "pos": 0,
+      "source": "Ezek.23.16",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The traditional form adds a paragogic ending to the same third-person feminine narrative verb; English she doted does not require replacement of the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 42,
+      "ref": "23:42",
+      "pos": 9,
+      "source": "Ezek.23.42",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV ethnic interpretation Sabeans is uncertain; the traditional noun can mean drinkers or drunkards. No different ethnic lemma is invented.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 43,
+      "ref": "23:43",
+      "pos": 3,
+      "source": "Ezek.23.43",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both now forms have the same adverbial lemma and morphology; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 44,
+      "ref": "23:43",
+      "pos": 4,
+      "source": "Ezek.23.43",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural they follows the traditional plural prostitution verb, not the written singular.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 45,
+      "ref": "24:2",
+      "pos": 2,
+      "source": "Ezek.24.2",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV command write matches the traditional imperative; the written infinitive absolute is documented, not relabeled.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 46,
+      "ref": "25:7",
+      "pos": 7,
+      "source": "Ezek.25.7",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV spoil follows the traditional plunder noun rather than the written food or portion lemma.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 47,
+      "ref": "25:9",
+      "pos": 15,
+      "source": "Ezek.25.9",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both Kiriathaim forms share the same place-name lemma and directional ending; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 48,
+      "ref": "27:3",
+      "pos": 2,
+      "source": "Ezek.27.3",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated as a feminine dwelling participle with the article, matching the address to Tyre; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 49,
+      "ref": "27:6",
+      "pos": 10,
+      "source": "Ezek.27.6",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both Chittim forms share the ethnic-plural lemma and morphology; retain the written form without imposing a new geographic identification.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 50,
+      "ref": "27:15",
+      "pos": 9,
+      "source": "Ezek.27.15",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both ebony forms share lemma and morphology; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 51,
+      "ref": "28:3",
+      "pos": 3,
+      "source": "Ezek.28.3",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The Daniel/Danel name distinction is the same as 14:14 and 14:20. Retain the shared written-name correspondence without claiming that orthography settles identity.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 52,
+      "ref": "29:4",
+      "pos": 1,
+      "source": "Ezek.29.4",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both hooks forms share lemma and plural morphology; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 53,
+      "ref": "29:7",
+      "pos": 2,
+      "source": "Ezek.29.7",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV thy hand matches the written possessive suffix; retain it rather than substituting the traditional the hand form, which lacks that suffix.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 54,
+      "ref": "30:16",
+      "pos": 4,
+      "source": "Ezek.30.16",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both pain or writhing verbs share the same lemma and third-person feminine imperfect analysis; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 55,
+      "ref": "31:5",
+      "pos": 10,
+      "source": "Ezek.31.5",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both boughs forms are annotated as plural with a masculine possessive suffix; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 56,
+      "ref": "32:31",
+      "pos": 6,
+      "source": "Ezek.32.31",
+      "disposition": "Traditional reading selected",
+      "reason": "His multitude refers to Pharaoh and matches the traditional masculine suffix rather than the written feminine suffix.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 57,
+      "ref": "32:32",
+      "pos": 3,
+      "source": "Ezek.32.32",
+      "disposition": "Traditional reading selected",
+      "reason": "God’s my terror matches the traditional first-person possessive suffix rather than the written third-person suffix.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 58,
+      "ref": "33:13",
+      "pos": 11,
+      "source": "Ezek.33.13",
+      "disposition": "Traditional reading selected",
+      "reason": "The second English righteousnesses is plural and matches the traditional plural righteous acts; the earlier singular occurrence remains distinct.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 59,
+      "ref": "33:16",
+      "pos": 1,
+      "source": "Ezek.33.16",
+      "disposition": "Traditional reading selected",
+      "reason": "His sins agrees with the traditional plural rather than the written singular sin noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 60,
+      "ref": "35:9",
+      "pos": 5,
+      "source": "Ezek.35.9",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV return follows the traditional return verb, not the written dwell verb.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 61,
+      "ref": "35:12",
+      "pos": 14,
+      "source": "Ezek.35.12",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV they are laid desolate refers to plural mountains and matches the traditional plural verb.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 62,
+      "ref": "36:13",
+      "pos": 9,
+      "source": "Ezek.36.13",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms are annotated second-person feminine thou, addressed to the land; retain the written pronoun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 63,
+      "ref": "36:13",
+      "pos": 11,
+      "source": "Ezek.36.13",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural nations matches the traditional plural noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 64,
+      "ref": "36:14",
+      "pos": 5,
+      "source": "Ezek.36.14",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural nations matches the traditional plural noun in this repeated assurance.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 65,
+      "ref": "36:14",
+      "pos": 7,
+      "source": "Ezek.36.14",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV bereave matches the traditional bereavement verb rather than the written stumbling verb.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 66,
+      "ref": "36:15",
+      "pos": 11,
+      "source": "Ezek.36.15",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural nations matches the traditional plural noun; the later cause to fall verb remains the written stumbling verb and is not replaced.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 67,
+      "ref": "37:16",
+      "pos": 12,
+      "source": "Ezek.37.16",
+      "disposition": "Traditional reading selected",
+      "reason": "The first his companions is traditional plural, referring to Judah’s companions.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 68,
+      "ref": "37:16",
+      "pos": 12,
+      "source": "Ezek.37.16",
+      "disposition": "Traditional reading selected",
+      "reason": "The second his companions is traditional plural at a separate source position, referring to Joseph’s companions.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 69,
+      "ref": "37:19",
+      "pos": 17,
+      "source": "Ezek.37.19",
+      "disposition": "Traditional reading selected",
+      "reason": "The plural fellows matches the traditional plural companion noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 70,
+      "ref": "37:22",
+      "pos": 13,
+      "source": "Ezek.37.22",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV they shall be matches the traditional plural verb rather than the written singular.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 71,
+      "ref": "39:25",
+      "pos": 8,
+      "source": "Ezek.39.25",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both captivity forms share the same lemma and morphology; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 72,
+      "ref": "40:6",
+      "pos": 8,
+      "source": "Ezek.40.6",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both stair forms are annotated plural with the same possessive suffix; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 73,
+      "ref": "40:9",
+      "pos": 6,
+      "source": "Ezek.40.9",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural posts matches the traditional plural architectural noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 74,
+      "ref": "40:15",
+      "pos": 3,
+      "source": "Ezek.40.15",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both entrance forms share lemma and morphology; retain the written spelling and the contextual architectural sense.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 75,
+      "ref": "40:21",
+      "pos": 0,
+      "source": "Ezek.40.21",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV little chambers is plural and matches the traditional plural guardroom noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 76,
+      "ref": "40:21",
+      "pos": 5,
+      "source": "Ezek.40.21",
+      "disposition": "Traditional reading selected",
+      "reason": "The plural posts matches the traditional plural supports, not the written singular.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 77,
+      "ref": "40:21",
+      "pos": 6,
+      "source": "Ezek.40.21",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 78,
+      "ref": "40:22",
+      "pos": 0,
+      "source": "Ezek.40.22",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural windows matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 79,
+      "ref": "40:22",
+      "pos": 1,
+      "source": "Ezek.40.22",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 80,
+      "ref": "40:22",
+      "pos": 2,
+      "source": "Ezek.40.22",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural palms matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 81,
+      "ref": "40:22",
+      "pos": 13,
+      "source": "Ezek.40.22",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 82,
+      "ref": "40:24",
+      "pos": 8,
+      "source": "Ezek.40.24",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural posts matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 83,
+      "ref": "40:24",
+      "pos": 9,
+      "source": "Ezek.40.24",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 84,
+      "ref": "40:25",
+      "pos": 2,
+      "source": "Ezek.40.25",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 85,
+      "ref": "40:26",
+      "pos": 2,
+      "source": "Ezek.40.26",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV go up expresses ascent as an action, compatible with the written singular ascent noun and its possessive suffix. Retain it; the traditional plural ascents is recorded without inventing a separate going verb.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 86,
+      "ref": "40:26",
+      "pos": 3,
+      "source": "Ezek.40.26",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 87,
+      "ref": "40:26",
+      "pos": 12,
+      "source": "Ezek.40.26",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural posts matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 88,
+      "ref": "40:29",
+      "pos": 0,
+      "source": "Ezek.40.29",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural chambers matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 89,
+      "ref": "40:29",
+      "pos": 1,
+      "source": "Ezek.40.29",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural posts matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 90,
+      "ref": "40:29",
+      "pos": 2,
+      "source": "Ezek.40.29",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 91,
+      "ref": "40:29",
+      "pos": 7,
+      "source": "Ezek.40.29",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural arches matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 92,
+      "ref": "40:31",
+      "pos": 6,
+      "source": "Ezek.40.31",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural posts matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 93,
+      "ref": "40:31",
+      "pos": 9,
+      "source": "Ezek.40.31",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV going up is compatible with the written singular ascent expression. Retain the written form rather than imposing the traditional plural ascents.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 94,
+      "ref": "40:33",
+      "pos": 0,
+      "source": "Ezek.40.33",
+      "disposition": "Traditional reading selected",
+      "reason": "The English plural chambers matches the traditional plural form at this exact source position; written singular and traditional plural remain distinct. Architectural interpretation is explicitly qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 95,
+      "ref": "40:33",
+      "pos": 1,
+      "source": "Ezek.40.33",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural posts matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 96,
+      "ref": "40:33",
+      "pos": 2,
+      "source": "Ezek.40.33",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural arches matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 97,
+      "ref": "40:33",
+      "pos": 7,
+      "source": "Ezek.40.33",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural arches matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 98,
+      "ref": "40:34",
+      "pos": 0,
+      "source": "Ezek.40.34",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural arches matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 99,
+      "ref": "40:34",
+      "pos": 5,
+      "source": "Ezek.40.34",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural posts matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 100,
+      "ref": "40:34",
+      "pos": 10,
+      "source": "Ezek.40.34",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV going up is compatible with the written singular ascent expression; retain it and document the traditional plural.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 101,
+      "ref": "40:36",
+      "pos": 0,
+      "source": "Ezek.40.36",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural chambers matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 102,
+      "ref": "40:36",
+      "pos": 1,
+      "source": "Ezek.40.36",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural posts matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 103,
+      "ref": "40:36",
+      "pos": 2,
+      "source": "Ezek.40.36",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural arches matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 104,
+      "ref": "40:37",
+      "pos": 0,
+      "source": "Ezek.40.37",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural posts matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 105,
+      "ref": "40:37",
+      "pos": 5,
+      "source": "Ezek.40.37",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV plural posts matches the traditional plural at this distinct source position, with architectural interpretation qualified.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 106,
+      "ref": "40:37",
+      "pos": 10,
+      "source": "Ezek.40.37",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The repeated KJV going up is compatible with the written singular ascent expression; retain it rather than inventing a number distinction in English.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 107,
+      "ref": "41:8",
+      "pos": 5,
+      "source": "Ezek.41.8",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both foundation nouns denote the architectural base and have the same plural construct grammar. Retain the written lemma annotation and document the alternate lexical form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 108,
+      "ref": "41:15",
+      "pos": 9,
+      "source": "Ezek.41.15",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both readings have the same Strong identifier and plural construct/suffix grammar but different homograph labels. The KJV galleries is an architectural interpretation whose exact referent is uncertain; retain the written form without claiming a certain reconstruction.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 109,
+      "ref": "42:9",
+      "pos": 1,
+      "source": "Ezek.42.9",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The written conjunction/from/under expression at native 0 and chamber noun at native 1 already convey and from under these chambers. The traditional note repartitions the first two words and adds the chamber article; no extra preposition is fabricated at native 1.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 110,
+      "ref": "42:9",
+      "pos": 3,
+      "source": "Ezek.42.9",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The written entry noun directly supports the KJV entry. Retain it rather than substituting the traditional coming/bringing form with a different lemma.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 111,
+      "ref": "42:14",
+      "pos": 17,
+      "source": "Ezek.42.14",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV and shall put on agrees with the traditional coordinated clothing predicate; its grammar differs from the written uncoordinated imperfect.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 112,
+      "ref": "42:16",
+      "pos": 6,
+      "source": "Ezek.42.16",
+      "disposition": "Traditional reading selected",
+      "reason": "The KJV hundred follows the traditional numeral, not the written cubits noun.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 113,
+      "ref": "43:11",
+      "pos": 16,
+      "source": "Ezek.43.11",
+      "disposition": "Traditional reading selected",
+      "reason": "The second forms thereof follows the traditional third-person suffix referring to the house, not the written my forms expression.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 114,
+      "ref": "43:11",
+      "pos": 18,
+      "source": "Ezek.43.11",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both laws forms have the same plural construct and possessive morphology; retain the written form at this separate occurrence.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 115,
+      "ref": "43:16",
+      "pos": 0,
+      "source": "Ezek.43.16",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both altar-hearth forms share lemma and morphology; retain the written spelling and distinguish this hearth surface from a claim that the entire altar has no other dimensions.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 116,
+      "ref": "43:26",
+      "pos": 8,
+      "source": "Ezek.43.26",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both forms retain the same source morphology despite different spelling. The KJV consecrate themselves is an interpretation of fill its hand, with the altar as a possible referent; no plural reflexive source pronoun is invented.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 117,
+      "ref": "44:5",
+      "pos": 22,
+      "source": "Ezek.44.5",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both laws forms share lemma and morphology; retain the written form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 118,
+      "ref": "44:24",
+      "pos": 4,
+      "source": "Ezek.44.24",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV judgment matches the traditional judgment noun; the written infinitive to judge remains separately documented.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 119,
+      "ref": "44:24",
+      "pos": 6,
+      "source": "Ezek.44.24",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The written coordinated plural judging verb supports the KJV and they shall judge in this prospective legal setting. Retain the conjunction and distinguish the written completed-form annotation from the traditional imperfect; no new gold is required.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 120,
+      "ref": "45:3",
+      "pos": 5,
+      "source": "Ezek.45.3",
+      "disposition": "Written or compatible reading retained",
+      "reason": "English five does not distinguish Hebrew numeral gender. Retain the written form and document the traditional masculine alternative.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 121,
+      "ref": "45:5",
+      "pos": 7,
+      "source": "Ezek.45.5",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV future possession construction is compatible with the written prospective be verb and the separate Levite possession relation. Retain it rather than adding the traditional conjunction where English does not separately require it.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 122,
+      "ref": "46:9",
+      "pos": 32,
+      "source": "Ezek.46.9",
+      "disposition": "Traditional reading selected",
+      "reason": "The final KJV he-goes-forth construction follows the traditional singular, distinct from the written plural and from earlier exit predicates.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 123,
+      "ref": "46:15",
+      "pos": 0,
+      "source": "Ezek.46.15",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The KJV prospective plural preparing is compatible with the written consecutive verb in these ritual instructions. Retain the written form and document the traditional imperfect, without pretending that the written form is an unrelated action.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 124,
+      "ref": "46:19",
+      "pos": 16,
+      "source": "Ezek.46.19",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV two sides follows the traditional dual rear-parts noun. Its topographic interpretation is uncertain and is not reduced to an invented standalone two numeral.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 125,
+      "ref": "47:8",
+      "pos": 16,
+      "source": "Ezek.47.8",
+      "disposition": "Written or compatible reading retained",
+      "reason": "Both healed forms share lemma and passive plural consecutive morphology; retain the written spelling.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 126,
+      "ref": "47:10",
+      "pos": 1,
+      "source": "Ezek.47.10",
+      "disposition": "Written or compatible reading retained",
+      "reason": "KJV shall stand directly fits the written prospective plural verb. Retain it; the traditional completed-form verb is documented without relabeling its morphology as an imperfect.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 127,
+      "ref": "47:11",
+      "pos": 0,
+      "source": "Ezek.47.11",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The written and traditional swamp forms have identical lemma and installed morphology despite different visible spelling. Retain the source annotation and explain the KJV plural miry places contextually; do not silently alter grammatical metadata.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 128,
+      "ref": "47:12",
+      "pos": 24,
+      "source": "Ezek.47.12",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The written and traditional be forms share the installed plural morphology despite a visible spelling difference. Retain the annotation and distinguish English collective fruit from the plural Hebrew construal.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 129,
+      "ref": "48:14",
+      "pos": 6,
+      "source": "Ezek.48.14",
+      "disposition": "Traditional reading selected",
+      "reason": "KJV alienate matches the traditional causative transfer verb, with its singular impersonal subject preserved.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 130,
+      "ref": "48:15",
+      "pos": 16,
+      "source": "Ezek.48.15",
+      "disposition": "Written or compatible reading retained",
+      "reason": "English thereof does not express the Hebrew gender difference. Retain the written feminine suffix and document the traditional masculine alternative.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 131,
+      "ref": "48:18",
+      "pos": 16,
+      "source": "Ezek.48.18",
+      "disposition": "Written or compatible reading retained",
+      "reason": "English increase thereof does not express the differing possessive gender. Retain the written feminine suffix and document the traditional masculine form.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    },
+    {
+      "index": 132,
+      "ref": "48:21",
+      "pos": 34,
+      "source": "Ezek.48.21",
+      "disposition": "Written or compatible reading retained",
+      "reason": "The final English thereof does not express the differing possessive gender. Retain the written feminine suffix and document the traditional masculine alternative.",
+      "method": "Source-backed contextual editorial adjudication; independent human review outstanding"
+    }
+  ]
+}

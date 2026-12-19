@@ -1,0 +1,34 @@
+{
+  "acceptedRuntime": "190971d4d720aca8c71c72c3ea8300082255c348",
+  "acceptedDocumentation": "44c7ba833756b3c5a569d2c32ffe6db02c266866",
+  "protectedPaths": [
+    "js/bible",
+    "data/word-study/alignment",
+    "data/word-study/original-language",
+    "data/ethiopian-readings",
+    "js/ethiopian",
+    "css",
+    "index.html",
+    "functions",
+    "workers",
+    "tools/runtime-sources",
+    "downloads"
+  ],
+  "protectedRuntimeFilesChanged": [],
+  "kjvBooks": 66,
+  "kjvEligible": 763715,
+  "kjvUnresolved": 0,
+  "readerTranslations": 9,
+  "ethiopianBooks": 86,
+  "sourceTextDesignNarrationAndAcceptedCorrespondencesUnchanged": true,
+  "pilotCoverageExpansion": false,
+  "newlyResolvedOccurrences": 0,
+  "localDiagnostic": {
+    "path": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "preserved": true,
+    "excludedFromCommit": true
+  },
+  "shell122PhysicalAcceptance": "Both final checks passed per owner; not repeated.",
+  "productionGates": "docs/shell-123-production-gates.json"
+}

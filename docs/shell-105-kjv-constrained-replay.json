@@ -1,0 +1,1987 @@
+{
+  "case": "KJV Exodus 7:1 LORD on a constrained connection",
+  "expected": {
+    "reference": "Exodus 7:1",
+    "native": "Hebrew, token 2",
+    "definition": "contains YHWH",
+    "reverseEnglish": "LORD",
+    "focusReturn": "selected LORD"
+  },
+  "consolidated": {
+    "exitCode": 1,
+    "passed": 788,
+    "failed": 1,
+    "workers": 1,
+    "minutes": 36.4,
+    "failedAssertion": "Hebrew token 2 gold at 5000 ms",
+    "snapshot": "Correct verse and English selection, with the definition present and no visible native entries. The failed run did not capture a request trace."
+  },
+  "isolated": {
+    "exitCode": 0,
+    "workers": 1,
+    "passed": 3,
+    "cold": [
+      {
+        "ms": 3471.5999999940395,
+        "requests": 10,
+        "decoded": 300153
+      },
+      {
+        "ms": 3418.7000000029802,
+        "requests": 10,
+        "decoded": 300153
+      },
+      {
+        "ms": 3408.7999999970198,
+        "requests": 10,
+        "decoded": 300153
+      }
+    ],
+    "warm": [
+      {
+        "ms": 174.69999998807907,
+        "requests": 10,
+        "decoded": 300153
+      },
+      {
+        "ms": 181.69999998807907,
+        "requests": 10,
+        "decoded": 300153
+      },
+      {
+        "ms": 144.30000001192093,
+        "requests": 10,
+        "decoded": 300153
+      }
+    ]
+  },
+  "profile": {
+    "baseline": "f800e7eb6af117c33d6619a2566fdb03700956bf",
+    "rounds": 4,
+    "profiles": [
+      {
+        "name": "constrained",
+        "book": "exodus",
+        "chapter": 7,
+        "verse": 1,
+        "word": "lord",
+        "owner": "Hebrew, token 2",
+        "throttle": true
+      }
+    ],
+    "conditions": {
+      "viewport": [
+        320,
+        844
+      ],
+      "constrainedMs": 120,
+      "bytesPerSecond": 800000,
+      "assertionMs": 5000,
+      "interleaved": true
+    },
+    "rows": [
+      {
+        "profile": "constrained",
+        "repeat": 0,
+        "build": "shell104",
+        "cold": {
+          "native": 2944.1,
+          "gold": 2944.1,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2932.6,
+                2933.6
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2936,
+                2937.1
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -916.3,
+              "response": -878.2,
+              "end": -877.9,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 8,
+              "response": 128.9,
+              "end": 146.6,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 148.2,
+              "response": 268.9,
+              "end": 291.9,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 294.2,
+              "response": 415.2,
+              "end": 441.6,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 444.1,
+              "response": 564.8,
+              "end": 591.9,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 593.9,
+              "response": 714.9,
+              "end": 758,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 759.9,
+              "response": 880.9,
+              "end": 942,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 944.2,
+              "response": 1065.1,
+              "end": 2148.3,
+              "bytes": 423519,
+              "encoded": 423519,
+              "transferred": 423819,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 950,
+              "response": 1070.9,
+              "end": 2179.7,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2175.1,
+              "response": 2295.8,
+              "end": 2479.4,
+              "bytes": 89760,
+              "encoded": 89760,
+              "transferred": 90060,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2185.7,
+              "response": 2306.7,
+              "end": 2377.3,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2186.3,
+              "response": 2307.5,
+              "end": 2428.7,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2431.3,
+              "response": 2552.2,
+              "end": 2594.4,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2481,
+              "response": 2601.7,
+              "end": 2701.9,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2481.2,
+              "response": 2602.4,
+              "end": 2685.9,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2481.3,
+              "response": 2602.5,
+              "end": 2701,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2481.6,
+              "response": 2602.9,
+              "end": 2730.5,
+              "bytes": 29513,
+              "encoded": 29513,
+              "transferred": 29813,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2596.8,
+              "response": 2717.5,
+              "end": 2745.2,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2746.9,
+              "response": 2867.9,
+              "end": 2928.6,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 16.75,
+          "renderer:V8.CompileIgnition": 4.74,
+          "renderer:V8.CompileIgnitionFinalization": 1.14,
+          "renderer:V8.Compile": 0.06,
+          "renderer:V8.CompileScript": 0.2,
+          "renderer:V8.CompileStreamedScript": 0.35,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 15.94,
+          "alignment:v8.compile": 0.38,
+          "alignment:v8.run": 15.46
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 0,
+        "build": "shell105",
+        "cold": {
+          "native": 2939.1,
+          "gold": 2939.1,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2929.5,
+                2930.3
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2932,
+                2933
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -653.4,
+              "response": -620.7,
+              "end": -620.5,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 6.8,
+              "response": 127.6,
+              "end": 154.2,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 156.8,
+              "response": 277.5,
+              "end": 304.5,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 306.1,
+              "response": 427,
+              "end": 441.6,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 443.4,
+              "response": 564.4,
+              "end": 588.1,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 589.7,
+              "response": 710.4,
+              "end": 755.1,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 757,
+              "response": 877.7,
+              "end": 938.5,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 940.4,
+              "response": 1061.1,
+              "end": 2141.6,
+              "bytes": 424527,
+              "encoded": 424527,
+              "transferred": 424827,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 947.1,
+              "response": 1068,
+              "end": 2175.8,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2158.4,
+              "response": 2279.2,
+              "end": 2508.9,
+              "bytes": 111608,
+              "encoded": 111608,
+              "transferred": 111908,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2182.3,
+              "response": 2303.3,
+              "end": 2373.8,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2183,
+              "response": 2303.8,
+              "end": 2424,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2426.2,
+              "response": 2546.8,
+              "end": 2591,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2510.8,
+              "response": 2631.9,
+              "end": 2743.6,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2511.2,
+              "response": 2632.6,
+              "end": 2729,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2511.3,
+              "response": 2633.2,
+              "end": 2713.1,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2511.7,
+              "response": 2633.4,
+              "end": 2774.8,
+              "bytes": 29671,
+              "encoded": 29671,
+              "transferred": 29971,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2592.7,
+              "response": 2713.3,
+              "end": 2759.2,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2760.9,
+              "response": 2881.9,
+              "end": 2925.4,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 13.9,
+          "renderer:V8.CompileIgnition": 3.48,
+          "renderer:V8.CompileIgnitionFinalization": 0.42,
+          "renderer:V8.Compile": 0.06,
+          "renderer:V8.CompileScript": 0.19,
+          "renderer:V8.CompileStreamedScript": 0.24,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 9.49,
+          "alignment:v8.compile": 0.12,
+          "alignment:v8.run": 9.32
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 1,
+        "build": "shell105",
+        "cold": {
+          "native": 2971.8,
+          "gold": 2971.8,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2964.1,
+                2964.7
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2965.9,
+                2966.8
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -601.4,
+              "response": -573.1,
+              "end": -572.9,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 7.3,
+              "response": 128.1,
+              "end": 158.9,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 161.6,
+              "response": 282.7,
+              "end": 308.3,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 310,
+              "response": 430.8,
+              "end": 458.1,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 459.6,
+              "response": 580.4,
+              "end": 608.4,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 612.9,
+              "response": 733.7,
+              "end": 775.3,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 776.8,
+              "response": 897.7,
+              "end": 958.7,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 960.9,
+              "response": 1081.8,
+              "end": 2177.2,
+              "bytes": 424527,
+              "encoded": 424527,
+              "transferred": 424827,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 967.4,
+              "response": 1088.5,
+              "end": 2204.4,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2196.4,
+              "response": 2317.4,
+              "end": 2543.9,
+              "bytes": 111608,
+              "encoded": 111608,
+              "transferred": 111908,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2213,
+              "response": 2334.1,
+              "end": 2409.3,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2213.8,
+              "response": 2334.7,
+              "end": 2460.6,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2462.5,
+              "response": 2583.1,
+              "end": 2627.5,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2545.5,
+              "response": 2666.2,
+              "end": 2777.8,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2545.6,
+              "response": 2666.6,
+              "end": 2761,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2545.9,
+              "response": 2667.1,
+              "end": 2761.2,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2546.2,
+              "response": 2667.3,
+              "end": 2799,
+              "bytes": 29671,
+              "encoded": 29671,
+              "transferred": 29971,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2629.4,
+              "response": 2750,
+              "end": 2795.9,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2797.4,
+              "response": 2918,
+              "end": 2961.4,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 14.64,
+          "renderer:V8.CompileIgnition": 3.68,
+          "renderer:V8.CompileIgnitionFinalization": 0.58,
+          "renderer:V8.Compile": 0.07,
+          "renderer:V8.CompileScript": 0.25,
+          "renderer:V8.CompileStreamedScript": 0.23,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.02,
+          "alignment:EvaluateScript": 10.69,
+          "alignment:v8.compile": 0.14,
+          "alignment:v8.run": 10.44
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 1,
+        "build": "shell104",
+        "cold": {
+          "native": 2956.8,
+          "gold": 2956.9,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2945.6,
+                2946.4
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2948,
+                2949.4
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -654.7,
+              "response": -627.8,
+              "end": -627.2,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 8.3,
+              "response": 129.2,
+              "end": 147.1,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 148.5,
+              "response": 269,
+              "end": 303.7,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 305.5,
+              "response": 426.7,
+              "end": 443.8,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 445.6,
+              "response": 566.9,
+              "end": 585.8,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 589.1,
+              "response": 710.9,
+              "end": 756.8,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 760.6,
+              "response": 882.1,
+              "end": 940.6,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 943.1,
+              "response": 1063.9,
+              "end": 2139.9,
+              "bytes": 423519,
+              "encoded": 423519,
+              "transferred": 423819,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 948.7,
+              "response": 1069.6,
+              "end": 2189.2,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2155.4,
+              "response": 2276,
+              "end": 2473.1,
+              "bytes": 89760,
+              "encoded": 89760,
+              "transferred": 90060,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2194.5,
+              "response": 2315.3,
+              "end": 2389.6,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2195,
+              "response": 2315.7,
+              "end": 2439.7,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2441.9,
+              "response": 2563,
+              "end": 2607,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2475.2,
+              "response": 2596.4,
+              "end": 2707.8,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2475.4,
+              "response": 2597.1,
+              "end": 2691.1,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2475.7,
+              "response": 2597.2,
+              "end": 2691.4,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2475.9,
+              "response": 2597.6,
+              "end": 2724.4,
+              "bytes": 29513,
+              "encoded": 29513,
+              "transferred": 29813,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2609.5,
+              "response": 2730.4,
+              "end": 2756.8,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2758.3,
+              "response": 2878.9,
+              "end": 2941.9,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 14.17,
+          "renderer:V8.CompileIgnition": 3.51,
+          "renderer:V8.CompileIgnitionFinalization": 0.54,
+          "renderer:V8.Compile": 0.13,
+          "renderer:V8.CompileScript": 0.46,
+          "renderer:V8.CompileStreamedScript": 0.28,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 8.82,
+          "alignment:v8.compile": 0.14,
+          "alignment:v8.run": 8.63
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 2,
+        "build": "shell104",
+        "cold": {
+          "native": 2930.1,
+          "gold": 2930.2,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2920,
+                2921
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2922.8,
+                2923.9
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -650,
+              "response": -615.5,
+              "end": -615.2,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 6.4,
+              "response": 127.3,
+              "end": 145.7,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 148.2,
+              "response": 269.3,
+              "end": 292.7,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 294.3,
+              "response": 415.1,
+              "end": 443.9,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 445.7,
+              "response": 566.5,
+              "end": 594.1,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 595.6,
+              "response": 716.3,
+              "end": 763.2,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 764.7,
+              "response": 885.5,
+              "end": 945.4,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 947.8,
+              "response": 1069,
+              "end": 2145,
+              "bytes": 423519,
+              "encoded": 423519,
+              "transferred": 423819,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 954.4,
+              "response": 1075.4,
+              "end": 2178.4,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2160.6,
+              "response": 2281.3,
+              "end": 2481.1,
+              "bytes": 89760,
+              "encoded": 89760,
+              "transferred": 90060,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2183.8,
+              "response": 2304.7,
+              "end": 2363.6,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2184.3,
+              "response": 2305.2,
+              "end": 2431.2,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2433.3,
+              "response": 2553.9,
+              "end": 2599.5,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2483.5,
+              "response": 2604.3,
+              "end": 2713.5,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2483.8,
+              "response": 2604.7,
+              "end": 2697,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2484.1,
+              "response": 2605.4,
+              "end": 2697.2,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2484.3,
+              "response": 2605.7,
+              "end": 2730.2,
+              "bytes": 29513,
+              "encoded": 29513,
+              "transferred": 29813,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2601.3,
+              "response": 2721.9,
+              "end": 2746.9,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2748.4,
+              "response": 2869,
+              "end": 2916.3,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 13.76,
+          "renderer:V8.CompileIgnition": 3.42,
+          "renderer:V8.CompileIgnitionFinalization": 0.44,
+          "renderer:V8.Compile": 0.05,
+          "renderer:V8.CompileScript": 0.24,
+          "renderer:V8.CompileStreamedScript": 0.22,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 8.84,
+          "alignment:v8.compile": 0.15,
+          "alignment:v8.run": 8.64
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 2,
+        "build": "shell105",
+        "cold": {
+          "native": 2934,
+          "gold": 2934.1,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2925.2,
+                2926
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2927.5,
+                2928.4
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -612.3,
+              "response": -587.3,
+              "end": -586.9,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 7.3,
+              "response": 127.9,
+              "end": 151.5,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 152.9,
+              "response": 273.4,
+              "end": 302.3,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 304.2,
+              "response": 425,
+              "end": 454.1,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 455.8,
+              "response": 576.6,
+              "end": 603.6,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 606.7,
+              "response": 727.5,
+              "end": 771.8,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 773.4,
+              "response": 894.3,
+              "end": 939.5,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 942,
+              "response": 1062.8,
+              "end": 2139,
+              "bytes": 424527,
+              "encoded": 424527,
+              "transferred": 424827,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 947.6,
+              "response": 1068.3,
+              "end": 2171.7,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2154.4,
+              "response": 2275,
+              "end": 2505.3,
+              "bytes": 111608,
+              "encoded": 111608,
+              "transferred": 111908,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2176.6,
+              "response": 2297.5,
+              "end": 2370.6,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2176.9,
+              "response": 2297.9,
+              "end": 2422.5,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2431.9,
+              "response": 2553.5,
+              "end": 2591.5,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2507.7,
+              "response": 2628.6,
+              "end": 2738.8,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2507.9,
+              "response": 2629.5,
+              "end": 2720.6,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2508.1,
+              "response": 2629.6,
+              "end": 2720.8,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2508.3,
+              "response": 2630.1,
+              "end": 2757.3,
+              "bytes": 29671,
+              "encoded": 29671,
+              "transferred": 29971,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2593.2,
+              "response": 2713.7,
+              "end": 2754.2,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2755.6,
+              "response": 2876.2,
+              "end": 2922.3,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 12.76,
+          "renderer:V8.CompileIgnition": 3.66,
+          "renderer:V8.CompileIgnitionFinalization": 0.49,
+          "renderer:V8.Compile": 0.06,
+          "renderer:V8.CompileScript": 0.15,
+          "renderer:V8.CompileStreamedScript": 0.17,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 9.12,
+          "alignment:v8.compile": 0.11,
+          "alignment:v8.run": 8.97
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 3,
+        "build": "shell105",
+        "cold": {
+          "native": 2926.1,
+          "gold": 2926.1,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2918,
+                2918.6
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2919.9,
+                2920.8
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -631.6,
+              "response": -606.2,
+              "end": -606,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 8,
+              "response": 129,
+              "end": 145.9,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 147.8,
+              "response": 268.7,
+              "end": 293.6,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 295.7,
+              "response": 416.5,
+              "end": 444.7,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 446.3,
+              "response": 567.2,
+              "end": 594.5,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 596.1,
+              "response": 717,
+              "end": 764,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 766.1,
+              "response": 886.9,
+              "end": 936.5,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 939.8,
+              "response": 1060.6,
+              "end": 2116.2,
+              "bytes": 424527,
+              "encoded": 424527,
+              "transferred": 424827,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 946.3,
+              "response": 1067.2,
+              "end": 2180.5,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2130.3,
+              "response": 2251.1,
+              "end": 2481,
+              "bytes": 111608,
+              "encoded": 111608,
+              "transferred": 111908,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2185.2,
+              "response": 2305.9,
+              "end": 2380.7,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2185.6,
+              "response": 2306.3,
+              "end": 2430.4,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2432.5,
+              "response": 2553.2,
+              "end": 2597.2,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2482.7,
+              "response": 2603.4,
+              "end": 2714.1,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2482.8,
+              "response": 2603.9,
+              "end": 2697.5,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2482.9,
+              "response": 2603.9,
+              "end": 2697.6,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2483.1,
+              "response": 2604.3,
+              "end": 2730.8,
+              "bytes": 29671,
+              "encoded": 29671,
+              "transferred": 29971,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2598.9,
+              "response": 2719.5,
+              "end": 2749.8,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2750.9,
+              "response": 2871.5,
+              "end": 2914.9,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 12.12,
+          "renderer:V8.CompileIgnition": 3.17,
+          "renderer:V8.CompileIgnitionFinalization": 0.41,
+          "renderer:V8.Compile": 0.06,
+          "renderer:V8.CompileScript": 0.38,
+          "renderer:V8.CompileStreamedScript": 0.2,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 7.87,
+          "alignment:v8.compile": 0.1,
+          "alignment:v8.run": 7.72
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      },
+      {
+        "profile": "constrained",
+        "repeat": 3,
+        "build": "shell104",
+        "cold": {
+          "native": 2957.9,
+          "gold": 2957.9,
+          "definition": null,
+          "tools": {
+            "lookupKjvReview": [
+              [
+                2948.9,
+                2949.7
+              ]
+            ],
+            "contextualDefinition": [
+              [
+                2951.4,
+                2952.3
+              ]
+            ]
+          },
+          "resources": [
+            {
+              "path": "/js/word-study/loader.js",
+              "begin": -650.2,
+              "response": -617.4,
+              "end": -617.2,
+              "bytes": 7768,
+              "encoded": 7768,
+              "transferred": 8068,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/provider.js",
+              "begin": 6.8,
+              "response": 127.5,
+              "end": 142.5,
+              "bytes": 2609,
+              "encoded": 2609,
+              "transferred": 2909,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/original-language-provider.js",
+              "begin": 144,
+              "response": 264.9,
+              "end": 303.9,
+              "bytes": 11878,
+              "encoded": 11878,
+              "transferred": 12178,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/local-provider.js",
+              "begin": 305.1,
+              "response": 425.7,
+              "end": 443.4,
+              "bytes": 1426,
+              "encoded": 1426,
+              "transferred": 1726,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/sense-selector.js",
+              "begin": 445.2,
+              "response": 566.3,
+              "end": 594.2,
+              "bytes": 7437,
+              "encoded": 7437,
+              "transferred": 7737,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/dictionary-provider.js",
+              "begin": 597.2,
+              "response": 717.9,
+              "end": 760.9,
+              "bytes": 19372,
+              "encoded": 19372,
+              "transferred": 19672,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/controller.js",
+              "begin": 762.4,
+              "response": 883.1,
+              "end": 945.7,
+              "bytes": 29394,
+              "encoded": 29394,
+              "transferred": 29694,
+              "serviceWorker": false
+            },
+            {
+              "path": "/js/word-study/alignment.js",
+              "begin": 948.2,
+              "response": 1069.3,
+              "end": 2149.9,
+              "bytes": 423519,
+              "encoded": 423519,
+              "transferred": 423819,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/original-language/exodus/7.json",
+              "begin": 954.4,
+              "response": 1075.5,
+              "end": 2195.2,
+              "bytes": 450435,
+              "encoded": 450435,
+              "transferred": 450735,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+              "begin": 2167.6,
+              "response": 2288.2,
+              "end": 2480.8,
+              "bytes": 89760,
+              "encoded": 89760,
+              "transferred": 90060,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/editions/index.json",
+              "begin": 2199.4,
+              "response": 2320,
+              "end": 2395.3,
+              "bytes": 13890,
+              "encoded": 13890,
+              "transferred": 14190,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/corpus/index.json",
+              "begin": 2199.6,
+              "response": 2320.3,
+              "end": 2445.9,
+              "bytes": 36378,
+              "encoded": 36378,
+              "transferred": 36678,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/extensions/index.json",
+              "begin": 2447.9,
+              "response": 2568.5,
+              "end": 2612.1,
+              "bytes": 24398,
+              "encoded": 24398,
+              "transferred": 24698,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-morphology/exodus/7.json",
+              "begin": 2483.1,
+              "response": 2603.8,
+              "end": 2712.2,
+              "bytes": 20774,
+              "encoded": 20774,
+              "transferred": 21074,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scopes/exodus/7.json",
+              "begin": 2483.3,
+              "response": 2604.8,
+              "end": 2695.5,
+              "bytes": 15054,
+              "encoded": 15054,
+              "transferred": 15354,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-scope-expansion/exodus/7.json",
+              "begin": 2483.5,
+              "response": 2605,
+              "end": 2695.6,
+              "bytes": 14533,
+              "encoded": 14533,
+              "transferred": 14833,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/kjv-reviewed/exodus/7.json",
+              "begin": 2483.7,
+              "response": 2605.8,
+              "end": 2728.7,
+              "bytes": 29513,
+              "encoded": 29513,
+              "transferred": 29813,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/continuations/index.json",
+              "begin": 2614.1,
+              "response": 2734.8,
+              "end": 2763.2,
+              "bytes": 7316,
+              "encoded": 7316,
+              "transferred": 7616,
+              "serviceWorker": false
+            },
+            {
+              "path": "/data/word-study/alignment/growth/index.json",
+              "begin": 2765.3,
+              "response": 2886.1,
+              "end": 2945.7,
+              "bytes": 26531,
+              "encoded": 26531,
+              "transferred": 26831,
+              "serviceWorker": false
+            }
+          ]
+        },
+        "trace": {
+          "renderer:V8.CompileCode": 13.29,
+          "renderer:V8.CompileIgnition": 3.37,
+          "renderer:V8.CompileIgnitionFinalization": 0.79,
+          "renderer:V8.Compile": 0.05,
+          "renderer:V8.CompileScript": 0.24,
+          "renderer:V8.CompileStreamedScript": 0.18,
+          "alignment:ClassicPendingScript::NotifyFinished": 0.01,
+          "alignment:EvaluateScript": 9.42,
+          "alignment:v8.compile": 0.13,
+          "alignment:v8.run": 9.25
+        },
+        "eager": 0,
+        "dropped": [],
+        "worker": {
+          "controlled": false,
+          "active": "activated"
+        }
+      }
+    ],
+    "failures": [],
+    "exitCode": 0,
+    "byBuild": {
+      "shell104": {
+        "samples": 4,
+        "medianGoldMs": 2951,
+        "minGoldMs": 2930,
+        "maxGoldMs": 2958,
+        "nativeFirstMs": [
+          2944.1,
+          2956.8,
+          2930.1,
+          2957.9
+        ],
+        "droppedWordStudyRequests": []
+      },
+      "shell105": {
+        "samples": 4,
+        "medianGoldMs": 2937,
+        "minGoldMs": 2926,
+        "maxGoldMs": 2972,
+        "nativeFirstMs": [
+          2939.1,
+          2971.8,
+          2934,
+          2926.1
+        ],
+        "droppedWordStudyRequests": []
+      }
+    }
+  }
+}

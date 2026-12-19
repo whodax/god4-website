@@ -1,0 +1,25 @@
+{
+  "freshMixedLogicalCacheBytes": {
+    "shell125Package": 933928,
+    "shell126Package": 1175638,
+    "shell126Legacy": 1222643
+  },
+  "newWholeBookLogicalCacheBytes": {
+    "legacy": 564892,
+    "package": 633387
+  },
+  "migrationLogicalBytes": {
+    "accepted125": 288591,
+    "offline126BeforeNewData": 288591,
+    "new126Committed": 634506,
+    "explicitPrevious125": 634506
+  },
+  "indexDecodedBytes": 228077,
+  "qualification": "Logical decoded CacheStorage bytes, not physical disk occupancy. New corpus-wide indexes and coverage can increase cache use despite compact encoding. Unchanged 32-entry / 4 MiB package admission; warmed retention is bounded, not indefinite.",
+  "cacheContractUnchanged": {
+    "entryAdmissionLimit": 32,
+    "byteAdmissionLimit": 4194304,
+    "bodyBeforePointer": true,
+    "noLegacyDeletion": true
+  }
+}

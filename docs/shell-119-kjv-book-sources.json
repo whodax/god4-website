@@ -1,0 +1,686 @@
+{
+  "acceptedBaseline": {
+    "acceptedRuntime": "b0c44a41c729b639cc81167b341684d7a440520f",
+    "acceptedDocumentation": "e54c28cb675a33fdb2210bc313bee1a5959b1086",
+    "acceptance": "Both Shell 118 Android checks owner-confirmed passed in PR #131; do not repeat.",
+    "scope": {
+      "books": [
+        "genesis"
+      ],
+      "chapters": 50,
+      "verses": 1533,
+      "eligible": 37060,
+      "previouslyUnresolved": 17432
+    },
+    "localDiagnostic": {
+      "file": "tests/word-study-kjv-scopes.spec.js",
+      "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+    },
+    "releaseRequirements": {
+      "independentQualifiedHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+      "historicalRegressionFailures": 73
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Gen.xml": "9642d8ee109bca6b5e0ab9af3b2ca5727ad7a19aeebb774e9713b91832e2f6ab"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "genesis.json": "4763fdd4cf40a8d62921f3a871c73f0b56fd69ed3b1a9a7e136afc2bc29cc7ae"
+  },
+  "versification": {
+    "genesis": [
+      "KJV 31:55 = Hebrew 32:1. KJV 32:1–32 = Hebrew 32:2–33. All 1,533 full installed legacy sequences, including their preserved inline apparatus words, match the pinned source.",
+      "Comparison-only primary projection removes 17 inline apparatus words in 15 verses, verifies the complete installed tuple first, and maps source positions back to the unchanged Reader witness. No source word or language is rewritten."
+    ]
+  },
+  "comparisonCoverage": {
+    "genesis": {
+      "verses": 1533,
+      "positionedOet": 1533,
+      "positionedMacula": 1463
+    }
+  },
+  "alternateReadings": {
+    "count": 17,
+    "sourceCases": 16,
+    "verses": 15,
+    "architecture": "Previously accepted Genesis witness already includes the apparatus words inline. Selected readings reference their exact installed positions; no virtual records or new runtime registry entries are added.",
+    "records": {},
+    "projection": "shell-119-genesis-witness-projection.json"
+  },
+  "reviewStatus": "Engineering source verification and occurrence adjudication; qualified independent human linguistic review outstanding as a production-release requirement, not a development blocker. No independent human approval is claimed.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Genesis 25:7 regroups the age total into English 60+15 versus Hebrew 70+5; the complete shared quantity is linked, never a fabricated 60=70 equivalence.",
+    "Genesis 25:15 KJV Hadar differs from installed Hadad; the occurrence has an explicit interpretive/textual explanation without invented Hadar gold.",
+    "Genesis 31:47 preserves the two Aramaic words Jegar-sahadutha and distinguishes them from the Hebrew name Galeed.",
+    "Rare words, plant identification, poetic images, 36:24 mules/hot springs and 49:10 Shiloh retain qualified interpretations.",
+    "Source morphology annotations are preserved even where contextual English construal differs; uncertainties are stated per occurrence.",
+    "OET, MACULA and JPS comparisons are source evidence, not independent human linguistic approval."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded.",
+  "traditionalReadingDispositions": [
+    {
+      "book": "Gen",
+      "ref": "Gen.8.17",
+      "position": 13,
+      "installed": {
+        "surface": "הוצא",
+        "strongsNumber": "H3318",
+        "morphology": "HVhv2ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3318",
+        "morph": "HVhv2ms",
+        "id": "01Pdv",
+        "tokenIndex": 13,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הַיְצֵ֣א",
+          "strongsNumber": "H3318",
+          "morphology": "HVhv2ms",
+          "language": "hebrew",
+          "lemma": "3318",
+          "morph": "HVhv2ms",
+          "id": "01S7t"
+        }
+      ],
+      "line": 3040,
+      "reader": "8:17",
+      "installedWrittenPosition": 13,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        14
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.13.3",
+      "position": 11,
+      "installed": {
+        "surface": "אהל/ה",
+        "strongsNumber": "H168",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "168",
+        "morph": "HNcmsc/Sp3ms",
+        "id": "0188E",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "אָֽהֳל/וֹ֙",
+          "strongsNumber": "H168",
+          "morphology": "HNcmsc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "168",
+          "n": "0.1.0",
+          "morph": "HNcmsc/Sp3ms",
+          "id": "01Gdj"
+        }
+      ],
+      "line": 4506,
+      "reader": "13:3",
+      "installedWrittenPosition": 11,
+      "disposition": "Compatible written lexical and grammatical reading retained",
+      "selectedInstalledPositions": [],
+      "explanation": "Written and traditional forms share the lemma and grammatical interpretation. Retain the accepted correspondence while documenting the orthographic difference."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.14.2",
+      "position": 15,
+      "installed": {
+        "surface": "צביים",
+        "strongsNumber": "H6636",
+        "morphology": "HNp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6636",
+        "morph": "HNp",
+        "id": "01gUj",
+        "tokenIndex": 15,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "צְבוֹיִ֔ים",
+          "strongsNumber": "H6636",
+          "morphology": "HNp",
+          "language": "hebrew",
+          "lemma": "6636",
+          "n": "0.1",
+          "morph": "HNp",
+          "id": "01kJL"
+        }
+      ],
+      "line": 4737,
+      "reader": "14:2",
+      "installedWrittenPosition": 15,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        16
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.14.8",
+      "position": 8,
+      "installed": {
+        "surface": "צביים",
+        "strongsNumber": "H6636",
+        "morphology": "HNp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6636",
+        "morph": "HNp",
+        "id": "01UUW",
+        "tokenIndex": 8,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "צְבוֹיִ֔ם",
+          "strongsNumber": "H6636",
+          "morphology": "HNp",
+          "language": "hebrew",
+          "lemma": "6636",
+          "n": "1.1",
+          "morph": "HNp",
+          "id": "01Jqs"
+        }
+      ],
+      "line": 4823,
+      "reader": "14:8",
+      "installedWrittenPosition": 8,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        9
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.24.33",
+      "position": 0,
+      "installed": {
+        "surface": "ו/יישם",
+        "strongsNumber": "H3455",
+        "morphology": "HC/VQw3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/3455",
+        "morph": "HC/VQw3ms",
+        "id": "01vCf",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וַ/יּוּשַׂ֤ם",
+          "strongsNumber": "H7760",
+          "morphology": "HC/VHw3ms",
+          "language": "hebrew",
+          "lemma": "c/7760 a",
+          "morph": "HC/VHw3ms",
+          "id": "01SiU"
+        }
+      ],
+      "line": 8760,
+      "reader": "24:33",
+      "installedWrittenPosition": 0,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        1
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.25.23",
+      "position": 4,
+      "installed": {
+        "surface": "גיים",
+        "strongsNumber": "H1471",
+        "morphology": "HNcmpa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "1471 a",
+        "morph": "HNcmpa",
+        "id": "01ptA",
+        "tokenIndex": 4,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "גוֹיִם֙",
+          "strongsNumber": "H1471",
+          "morphology": "HNcmpa",
+          "language": "hebrew",
+          "lemma": "1471 a",
+          "n": "1.2.0",
+          "morph": "HNcmpa",
+          "id": "01eWf"
+        }
+      ],
+      "line": 9502,
+      "reader": "25:23",
+      "installedWrittenPosition": 4,
+      "disposition": "Compatible written lexical and grammatical reading retained",
+      "selectedInstalledPositions": [],
+      "explanation": "Written and traditional forms share the lemma and grammatical interpretation. Retain the accepted correspondence while documenting the orthographic difference."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.27.3",
+      "position": 10,
+      "installed": {
+        "surface": "צידה",
+        "strongsNumber": "H6720",
+        "morphology": "HNcbsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6720",
+        "morph": "HNcbsa",
+        "id": "01dHk",
+        "tokenIndex": 10,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "צָֽיִד",
+          "strongsNumber": "H6720",
+          "morphology": "HNcbsa",
+          "language": "hebrew",
+          "lemma": "6720",
+          "n": "0",
+          "morph": "HNcbsa",
+          "id": "01ydd"
+        }
+      ],
+      "line": 10177,
+      "reader": "27:3",
+      "installedWrittenPosition": 10,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        11
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.27.29",
+      "position": 2,
+      "installed": {
+        "surface": "ו/ישתחו",
+        "strongsNumber": "H7812",
+        "morphology": "HC/Vvj3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/7812",
+        "morph": "HC/Vvj3ms",
+        "id": "01MA8",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וְ/יִֽשְׁתַּחֲו֤וּ",
+          "strongsNumber": "H7812",
+          "morphology": "HC/Vvj3mp",
+          "language": "hebrew",
+          "lemma": "c/7812",
+          "morph": "HC/Vvj3mp",
+          "id": "01DTM"
+        }
+      ],
+      "line": 10515,
+      "reader": "27:29",
+      "installedWrittenPosition": 2,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        3
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.30.11",
+      "position": 2,
+      "installed": {
+        "surface": "ב/גד",
+        "strongsNumber": "H1409",
+        "morphology": "HR/Ncmsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "b/1409",
+        "morph": "HR/Ncmsa",
+        "id": "01VG3",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "בָּ֣א",
+          "strongsNumber": "H935",
+          "morphology": "HVqrmsa",
+          "language": "hebrew",
+          "lemma": "935",
+          "morph": "HVqrmsa",
+          "id": "01Q3H"
+        },
+        {
+          "surface": "גָ֑ד",
+          "strongsNumber": "H1409",
+          "morphology": "HNcmsa",
+          "language": "hebrew",
+          "lemma": "1409",
+          "n": "1",
+          "morph": "HNcmsa",
+          "id": "01gKG"
+        }
+      ],
+      "line": 11743,
+      "reader": "30:11",
+      "installedWrittenPosition": 2,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        3,
+        4
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.36.5",
+      "position": 3,
+      "installed": {
+        "surface": "יעיש",
+        "strongsNumber": "H3274",
+        "morphology": "HNp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3274",
+        "morph": "HNp",
+        "id": "019bv",
+        "tokenIndex": 3,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "יְע֥וּשׁ",
+          "strongsNumber": "H3266",
+          "morphology": "HNp",
+          "language": "hebrew",
+          "lemma": "3266",
+          "morph": "HNp",
+          "id": "01PEh"
+        }
+      ],
+      "line": 14582,
+      "reader": "36:5",
+      "installedWrittenPosition": 3,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        4
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.36.14",
+      "position": 13,
+      "installed": {
+        "surface": "יעיש",
+        "strongsNumber": "H3274",
+        "morphology": "HNp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3274",
+        "morph": "HNp",
+        "id": "01WTG",
+        "tokenIndex": 13,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "יְע֥וּשׁ",
+          "strongsNumber": "H3266",
+          "morphology": "HNp",
+          "language": "hebrew",
+          "lemma": "3266",
+          "morph": "HNp",
+          "id": "019PN"
+        }
+      ],
+      "line": 14706,
+      "reader": "36:14",
+      "installedWrittenPosition": 13,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        14
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.39.20",
+      "position": 10,
+      "installed": {
+        "surface": "אסורי",
+        "strongsNumber": "H631",
+        "morphology": "HVqsmpc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "631",
+        "morph": "HVqsmpc",
+        "id": "01Mbg",
+        "tokenIndex": 10,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "אֲסִירֵ֥י",
+          "strongsNumber": "H615",
+          "morphology": "HNcmpc",
+          "language": "hebrew",
+          "lemma": "615",
+          "morph": "HNcmpc",
+          "id": "01qVE"
+        }
+      ],
+      "line": 16280,
+      "reader": "39:20",
+      "installedWrittenPosition": 10,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        11
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.43.28",
+      "position": 7,
+      "installed": {
+        "surface": "ו/ישתחו",
+        "strongsNumber": "H7812",
+        "morphology": "HC/Vvw3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/7812",
+        "morph": "HC/Vvw3ms",
+        "id": "01v7J",
+        "tokenIndex": 7,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וַ/יִּֽשְׁתַּחֲוּֽוּ",
+          "strongsNumber": "H7812",
+          "morphology": "HC/Vvw3mp",
+          "language": "hebrew",
+          "lemma": "c/7812",
+          "n": "0",
+          "morph": "HC/Vvw3mp",
+          "id": "01UGx"
+        }
+      ],
+      "line": 18393,
+      "reader": "43:28",
+      "installedWrittenPosition": 7,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        8
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.49.10",
+      "position": 10,
+      "installed": {
+        "surface": "שילה",
+        "strongsNumber": "H7886",
+        "morphology": "HNp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "7886",
+        "morph": "HNp",
+        "id": "01qXR",
+        "tokenIndex": 10,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "שִׁיל֔וֹ",
+          "strongsNumber": "H7886",
+          "morphology": "HNp",
+          "language": "hebrew",
+          "lemma": "7886",
+          "n": "0.1",
+          "morph": "HNp",
+          "id": "01KU3"
+        }
+      ],
+      "line": 20754,
+      "reader": "49:10",
+      "installedWrittenPosition": 10,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        11
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.49.11",
+      "position": 2,
+      "installed": {
+        "surface": "עיר/ה",
+        "strongsNumber": "H5895",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5895",
+        "morph": "HNcmsc/Sp3ms",
+        "id": "017zp",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "עִיר֔/וֹ",
+          "strongsNumber": "H5895",
+          "morphology": "HNcmsc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "5895",
+          "n": "1.1",
+          "morph": "HNcmsc/Sp3ms",
+          "id": "01BN1"
+        }
+      ],
+      "line": 20768,
+      "reader": "49:11",
+      "installedWrittenPosition": 2,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        3
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    },
+    {
+      "book": "Gen",
+      "ref": "Gen.49.11",
+      "position": 11,
+      "installed": {
+        "surface": "סות/ה",
+        "strongsNumber": "H5497",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5497",
+        "morph": "HNcmsc/Sp3ms",
+        "id": "0186h",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "סוּתֽ/וֹ",
+          "strongsNumber": "H5497",
+          "morphology": "HNcmsc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "5497",
+          "n": "0",
+          "morph": "HNcmsc/Sp3ms",
+          "id": "01Chx"
+        }
+      ],
+      "line": 20768,
+      "reader": "49:11",
+      "installedWrittenPosition": 12,
+      "disposition": "Traditional inline reading selected",
+      "selectedInstalledPositions": [
+        13
+      ],
+      "explanation": "The exact traditional forms already in the accepted witness are linked. Ambiguity and contextual interpretation are documented per English occurrence."
+    }
+  ]
+}

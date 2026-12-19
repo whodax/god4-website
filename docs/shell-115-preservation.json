@@ -1,0 +1,90 @@
+{
+  "acceptedRuntime": "0ca5a0d80a5b44f83b7ef540ab25e862713ea662",
+  "acceptedDocumentation": "ad2faecdd332352b7cadaea95b74988f7de08eed",
+  "ownerConfirmedPhysicalAcceptance": [
+    "111",
+    "112",
+    "113",
+    "114"
+  ],
+  "shell114Record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7466929411",
+  "shell114ChecksRepeated": false,
+  "editions": {
+    "web": {
+      "eligible": 752223,
+      "verified": 4254,
+      "definitions": 24
+    },
+    "asv": {
+      "eligible": 783821,
+      "verified": 8934,
+      "definitions": 37
+    },
+    "kjv": {
+      "eligible": 763715,
+      "verified": 575285,
+      "definitions": 171767
+    },
+    "ylt": {
+      "eligible": 786940,
+      "verified": 1101,
+      "definitions": 4
+    },
+    "dby": {
+      "eligible": 774598,
+      "verified": 2862,
+      "definitions": 13
+    },
+    "webster": {
+      "eligible": 788005,
+      "verified": 33716,
+      "definitions": 255
+    },
+    "rv": {
+      "eligible": 791291,
+      "verified": 10978,
+      "definitions": 43
+    },
+    "gnv": {
+      "eligible": 783934,
+      "verified": 1207,
+      "definitions": 6
+    },
+    "dra": {
+      "eligible": 889787,
+      "verified": 2424,
+      "definitions": 22
+    }
+  },
+  "ethiopianBooks": 86,
+  "oldTestament": {
+    "eligible": 587409,
+    "literal": 399060,
+    "implicit": 8734,
+    "unresolved": 179615,
+    "definitions": 188763
+  },
+  "newTestament": {
+    "eligible": 176306,
+    "literal": 176225
+  },
+  "newTestamentImplicit": 81,
+  "previouslyCompletedShardChecksums": 312,
+  "unchangedOtherRankedBookRows": 36,
+  "completedBooks": 29,
+  "completedChapters": 386,
+  "completedVerses": 10130,
+  "sourceScriptureDesignReaderUnchanged": true,
+  "preservedLocalModification": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "excludedFromCommit": true
+  },
+  "compilerBase": {
+    "revision": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+    "immutableSnapshot": ".shell-111/shell114/compiler-base",
+    "integrityGuardsPreserved": true
+  },
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "historicalRegressionFailures": 73
+}

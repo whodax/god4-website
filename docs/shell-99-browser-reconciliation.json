@@ -1,0 +1,581 @@
+{
+  "original": {
+    "passed": 611,
+    "failed": 63,
+    "exitCode": 1
+  },
+  "reconciled": 63,
+  "files": {
+    "reader-empty-verse.spec.js": {
+      "failed": 20,
+      "cause": "Local favicon and Google Fonts test dependencies"
+    },
+    "word-study-compact.spec.js": {
+      "failed": 27,
+      "cause": "Native-only layout fixture depended on real catalog availability"
+    },
+    "word-study-alignment.spec.js": {
+      "failed": 1,
+      "cause": "Accepted Hebrew scope and panel phrase segmentation"
+    },
+    "word-study-expansion.spec.js": {
+      "failed": 1,
+      "cause": "Accepted Scrivener alignment"
+    },
+    "word-study-extensions.spec.js": {
+      "failed": 4,
+      "cause": "Alignment request contention after premature route fallback, or browser deadline"
+    },
+    "word-study-kjv-advancement.spec.js": {
+      "failed": 1,
+      "cause": "Catalog requests changed from individual to combined routing"
+    },
+    "word-study-kjv-convergence.spec.js": {
+      "failed": 1,
+      "cause": "Catalog requests changed from individual to combined routing"
+    },
+    "word-study-kjv-corpus-completion.spec.js": {
+      "failed": 1,
+      "cause": "Catalog requests changed from individual to combined routing"
+    },
+    "word-study-kjv-expansion.spec.js": {
+      "failed": 2,
+      "cause": "Catalog requests changed from individual to combined routing"
+    },
+    "word-study-sense-selector.spec.js": {
+      "failed": 4,
+      "cause": "Legacy dictionary fixture selected the accepted modern source or exact English-usage entry"
+    },
+    "word-study-verse-context.spec.js": {
+      "failed": 1,
+      "cause": "Browser test deadline in the two-worker run"
+    }
+  },
+  "cases": [
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "web Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "asv Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "rv Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "kjv Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "ylt Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "dby Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "webster Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "gnv Romans 16 renders/selects only original nonempty coordinates",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "setReaderVerse rejects WEB empty 16:25 and clears selection without redirecting",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "selectReaderVerse rejects WEB empty 16:25 and clears selection without redirecting",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "navigateReaderToPassage rejects WEB empty 16:25 and clears selection without redirecting",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "stale selector request for an empty coordinate clears the selection",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "restored WEB Romans 16:25 state keeps the chapter and clears the saved verse",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "asv previous/next traverses 23 ↔ 25 without offering empty 24",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "rv previous/next traverses 23 ↔ 25 without offering empty 24",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "WEB last readable verse 24 disables next and leaves the chapter unchanged",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "synthetic whitespace slots disappear while surrounding text and later coordinates remain intact",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "translation switch clears KJV selected 24 when ASV 24 has no text",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "all-empty chapter keeps heading but creates no verse buttons, word targets or destinations",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "reader-empty-verse.spec.js",
+      "title": "retained WEB renders without empty placeholders using cached Reader 26 offline",
+      "passedReplay": [
+        "shell99-reader-empty-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "desktop › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "desktop › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-alignment.spec.js",
+      "title": "KJV canonical offsets preserve supplied wording and punctuation in genesis 1:2",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "desktop › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "desktop fullscreen › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "desktop fullscreen › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "desktop fullscreen › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "mobile › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "mobile › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "mobile › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "mobile fullscreen › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "mobile fullscreen › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "mobile fullscreen › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "narrow › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "narrow › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "narrow › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "narrow fullscreen › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "narrow fullscreen › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "narrow fullscreen › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-expansion.spec.js",
+      "title": "Bible-wide Word Study opens kjv revelation 22:21",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log",
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% equivalent › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% equivalent › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% equivalent › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% narrow equivalent › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-extensions.spec.js",
+      "title": "Shell 85 distinguishes both occurrences of king’s in KJV Acts 12:20",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% narrow equivalent › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-extensions.spec.js",
+      "title": "Shell 85 Ephesians keeps its accepted manuscript label and Shell 86 links the adjacent phrase",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% narrow equivalent › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-extensions.spec.js",
+      "title": "Shell 86 Matthew indirect question maps all three selected words to one local Greek token",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% fullscreen equivalent › kjv isaiah 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% fullscreen equivalent › kjv isaiah 64:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-extensions.spec.js",
+      "title": "Shell 88 explains KJV prevent and conversation as passage meanings",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-compact.spec.js",
+      "title": "200% fullscreen equivalent › web john 1:1 compacts context without hiding words",
+      "passedReplay": [
+        "shell99-browser-fixtures-replay.log"
+      ],
+      "finalPassingRun": "shell99-closeout-compact.log"
+    },
+    {
+      "file": "word-study-kjv-advancement.spec.js",
+      "title": "Shell 90 alternate clause is lazy, bidirectional and available after an offline reload",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-kjv-convergence.spec.js",
+      "title": "3 John uses the alternate Scrivener conjunction and retains its Greek highlight offline",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-kjv-corpus-completion.spec.js",
+      "title": "1 John 2:5 preserves both pronoun distinctions and the repair after offline reload",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-kjv-expansion.spec.js",
+      "title": "Shell 89 KJV uses a lazy Hebrew chapter, preserves dark-mode focus and works offline",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-kjv-expansion.spec.js",
+      "title": "Shell 89 links tabernacle to its KJV passage definition without leaking evidence into WEB",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-sense-selector.spec.js",
+      "title": "Word Study blocks unsupported real WEB delight promotion",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-sense-selector.spec.js",
+      "title": "Word Study blocks unsupported real ASV delight promotion",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-sense-selector.spec.js",
+      "title": "Word Study blocks unsupported real KJV mortify promotion",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-sense-selector.spec.js",
+      "title": "Word Study selection retains exact/possessive fallback and does not refetch an already loaded shard",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    },
+    {
+      "file": "word-study-verse-context.spec.js",
+      "title": "desktop: john keeps the selected verse with original tokens and late definitions do not move focus or scroll",
+      "passedReplay": [
+        "shell99-final-affected.log"
+      ],
+      "finalPassingRun": "shell99-closeout-browser.log"
+    }
+  ],
+  "consolidated": {
+    "passed": 218,
+    "failed": 0,
+    "exitCodes": [
+      0,
+      0
+    ],
+    "workersPerRun": 1,
+    "originalFailuresReplayed": 63,
+    "runs": [
+      {
+        "suite": "Core and previously failing cases",
+        "passed": 191
+      },
+      {
+        "suite": "Compact keyboard and reflow cases",
+        "passed": 27
+      }
+    ]
+  }
+}

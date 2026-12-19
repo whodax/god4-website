@@ -1,0 +1,120 @@
+{
+  "preview": "https://6e84c804.god4-us.pages.dev",
+  "runtime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+  "chromium": {
+    "startTime": "2026-12-07T02:37:12.266Z",
+    "duration": 56886.697,
+    "expected": 29,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "exitCode": 0
+  },
+  "bodies": {
+    "preview": "https://6e84c804.god4-us.pages.dev",
+    "runtime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+    "checked": 15889,
+    "matched": 15889,
+    "failures": [],
+    "manifestSha256": "9ac6d0e8c541a0ef924eb07b0d1cfb3a71cfad4e210c2606438a34cbee38bafd",
+    "robots": "noindex",
+    "exposure": [
+      {
+        "route": "/tools/build-runtime.cjs",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/tools/build-kjv-catalog-route.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/tests/word-study-alignment.unit.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/docs/shell-110-word-study.md",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/workers/tts-rate-limit/worker.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/functions/api/tts.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/package.json",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/wrangler.toml",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/.git/config",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/does-not-exist",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/api/tts",
+        "status": 405,
+        "bytes": 21,
+        "custom404": false,
+        "json": true
+      }
+    ]
+  },
+  "cloudflare": {
+    "project": "god4-us",
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "sharedBuildOutput": "",
+    "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "root": "",
+    "versionedOutput": "./dist",
+    "sharedDefaultRestored": true
+  },
+  "capacity": "shell-115-capacity.json",
+  "performance": "shell-115-preview-performance.json",
+  "historicalRegressionFailures": 73,
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "physicalAcceptance": {
+    "shell114": "Both checks passed; not repeated",
+    "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7466929411",
+    "shell115": "Two new physical Android checks outstanding"
+  }
+}

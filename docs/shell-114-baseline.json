@@ -1,0 +1,16 @@
+{
+  "acceptedRuntime": "640ed6814c960cf7acd7d73afc8e427b8d887fc1",
+  "acceptedDocumentation": "6718087ff2e08d920dfee8b799715b85536a56a4",
+  "ownerAcceptance": "Owner confirmed physical Android acceptance of Shells 111, 112 and 113 on December 6, 2026",
+  "startup": {
+    "before": 290882,
+    "after": 282532,
+    "ceiling": 290914,
+    "saved": 8350,
+    "headroom": 8382
+  },
+  "localModification": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  }
+}

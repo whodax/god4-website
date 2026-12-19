@@ -1,0 +1,14 @@
+{
+  "baseline": "44c7ba833756b3c5a569d2c32ffe6db02c266866",
+  "runtime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+  "filesScanned": 39,
+  "redactedFindings": [],
+  "method": "Targeted credential-pattern scan of changed tracked files; matched values are never emitted. Not a complete-history scan or security certification.",
+  "compilerSha256": "ea036467e89f037dd6d32c82eaa05c0d1b5553d915341bb1c1f6c1f002b0c001",
+  "providerSha256": "7eeae6c169310f61df961a78aa93f940cb3fdca17f19cd7df0da37594737463b",
+  "closeoutScan": {
+    "filesScanned": 30,
+    "redactedFindings": [],
+    "method": "Targeted credential-pattern scan of the staged closeout reports, packets and review tools. Private ledger, local auth helpers and owner diagnostics were excluded from staging; no full-history certification."
+  }
+}

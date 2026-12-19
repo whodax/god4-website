@@ -1,0 +1,24 @@
+{
+  "uniqueCases": 639,
+  "existingCasesPassed": 635,
+  "newCasesPassed": 4,
+  "initialFullRun": {
+    "passed": 638,
+    "failed": 1,
+    "sha256": "40f077f04082a82429d945345b71d34ba1a14d612bbaab8ed94eafc697872638"
+  },
+  "finalFocusedRun": {
+    "passed": 4,
+    "failed": 0,
+    "sha256": "b652bd0ca8a115437d1e963fff6171ce5ab8b047c6e5cf3a6f0c55ec151bfdaf"
+  },
+  "correction": "The new Aramaic fixture initially expected the say lemma at native position 0; the pinned source places thus at 0 and say at 1. The fixture was corrected to source position 1 and all four new tests passed. Runtime data and prior tests were unchanged.",
+  "finalFixtureSha256": "4455740bc1847f2bd3e8cc932be6697461c07e6da11c33f907d31cf5a9d4febc",
+  "historicalFullSuiteFailuresStillTracked": 73,
+  "closeoutFocusedRun": {
+    "passed": 4,
+    "failed": 0,
+    "sha256": "926c122f6281b5e3bce003a82f1ffaac5598d07a366c9723e5d5a9bd403eda71",
+    "runtime": "190971d4d720aca8c71c72c3ea8300082255c348"
+  }
+}

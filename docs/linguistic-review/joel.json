@@ -1,0 +1,2217 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "joel",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The word of the LORD that came to Joel the son of Pethuel."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1697",
+        "language": "hebrew",
+        "lemma": "דָּבָר",
+        "transliteration": "dâbâr",
+        "pronunciation": "daw-baw'",
+        "partOfSpeech": null,
+        "definition": "a word; by implication, a matter (as spoken of) or thing; adverbially, a cause",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "דְּבַר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "יְהוָה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "אֲשֶׁ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1961",
+        "language": "hebrew",
+        "lemma": "הָיָה",
+        "transliteration": "hâyâh",
+        "pronunciation": "haw-yaw",
+        "partOfSpeech": null,
+        "definition": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
+        "morphology": "HVqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "הָיָ֔ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H413",
+        "language": "hebrew",
+        "lemma": "אֵל",
+        "transliteration": "ʼêl",
+        "pronunciation": "ale",
+        "partOfSpeech": null,
+        "definition": "near, with or among; often in general, to",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "אֶל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3100",
+        "language": "hebrew",
+        "lemma": "יוֹאֵל",
+        "transliteration": "Yôwʼêl",
+        "pronunciation": "yo-ale'",
+        "partOfSpeech": null,
+        "definition": "Joel, the name of twelve Israelites",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 5,
+        "surface": "יוֹאֵ֖ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1121",
+        "language": "hebrew",
+        "lemma": "בֵּן",
+        "transliteration": "bên",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+        "morphology": "HNcmsc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 6,
+        "surface": "בֶּן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6602",
+        "language": "hebrew",
+        "lemma": "פְּתוּאֵל",
+        "transliteration": "Pᵉthûwʼêl",
+        "pronunciation": "peth-oo-ale'",
+        "partOfSpeech": null,
+        "definition": "Pethuel, an Israelite",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 7,
+        "surface": "פְּתוּאֵֽל"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic message Joel received from God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "word",
+        "displayWord": "word",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The message spoken by YHWH. The passage describes its delivery or calls people to hear it.",
+          "source": "Scripture context · Hebrew dabar (H1697)"
+        }
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic message Joel received from God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "The KJV uses “the” with its title “LORD.” The Hebrew here uses the personal name YHWH without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scope-expansion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV divine name confirmed at the exact Hebrew position"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "YHWH, Israel’s God. The preceding expression identifies something or someone by its relationship to him.",
+          "source": "Scripture context · Hebrew YHWH (H3068)"
+        }
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "Links the message with how Joel received it.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "term": "came",
+        "displayWord": "came",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Was given or made known to Joel.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Introduces the person who received the message.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "term": "joel",
+        "displayWord": "Joel",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV, Clear.Bible and unfoldingWord Hebrew alignment and names (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet identified as a child of Pethuel.",
+          "source": "Scripture context · STEP Bible"
+        }
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "English article",
+          "definition": "“The” marks “son of Pethuel” as definite. The Hebrew makes the expression definite through the name at the end of the phrase, without a separate article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 43,
+        "end": 46,
+        "term": "son",
+        "displayWord": "son",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A son or male descendant identified by his relationship to Pethuel.",
+          "source": "Scripture context · Hebrew ben (H1121)"
+        }
+      },
+      {
+        "start": 47,
+        "end": 49,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Pethuel, Joel’s father.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "term": "pethuel",
+        "displayWord": "Pethuel",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-completion/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV English tags with corroborated Hebrew and Aramaic positions"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Pethuel, Joel’s father.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "joel",
+      "chapter": 2,
+      "verse": 17,
+      "verseText": "Let the priests, the ministers of the LORD, weep between the porch and the altar, and let them say, Spare thy people, O LORD, and give not thine heritage to reproach, that the heathen should rule over them: wherefore should they say among the people, Where [is] their God?"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H996",
+        "language": "hebrew",
+        "lemma": "בֵּין",
+        "transliteration": "bêyn",
+        "pronunciation": "bane",
+        "partOfSpeech": null,
+        "definition": "between (repeated before each noun, often with other particles); also as a conjunction, either...or",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 0,
+        "surface": "בֵּ֤ין"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H197",
+        "language": "hebrew",
+        "lemma": "אוּלָם",
+        "transliteration": "ʼûwlâm",
+        "pronunciation": "oo-lawm'",
+        "partOfSpeech": null,
+        "definition": "a vestibule (as bound to the building)",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 1,
+        "surface": "הָ/אוּלָם֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4196",
+        "language": "hebrew",
+        "lemma": "מִזְבֵּחַ",
+        "transliteration": "mizbêach",
+        "pronunciation": "miz-bay'-akh",
+        "partOfSpeech": null,
+        "definition": "an altar",
+        "morphology": "HC/Rd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 2,
+        "surface": "וְ/לַ/מִּזְבֵּ֔חַ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1058",
+        "language": "hebrew",
+        "lemma": "בָּכָה",
+        "transliteration": "bâkâh",
+        "pronunciation": "baw-kaw'",
+        "partOfSpeech": null,
+        "definition": "to weep; generally to bemoan",
+        "morphology": "HVqj3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 3,
+        "surface": "יִבְכּוּ֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3548",
+        "language": "hebrew",
+        "lemma": "כֹּהֵן",
+        "transliteration": "kôhên",
+        "pronunciation": "ko-hane'",
+        "partOfSpeech": null,
+        "definition": "literally one officiating, a priest; also (by courtesy) an acting priest (although a layman)",
+        "morphology": "HTd/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 4,
+        "surface": "הַ/כֹּ֣הֲנִ֔ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H8334",
+        "language": "hebrew",
+        "lemma": "שָׁרַת",
+        "transliteration": "shârath",
+        "pronunciation": "shaw-rath'",
+        "partOfSpeech": null,
+        "definition": "to attend as a menial or worshipper; figuratively, to contribute to",
+        "morphology": "HVprmpc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 5,
+        "surface": "מְשָׁרְתֵ֖י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 6,
+        "surface": "יְהוָ֑ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HC/Vqi3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 7,
+        "surface": "וְֽ/יֹאמְר֞וּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2347",
+        "language": "hebrew",
+        "lemma": "חוּס",
+        "transliteration": "chûwç",
+        "pronunciation": "khoos",
+        "partOfSpeech": null,
+        "definition": "properly, to cover, i.e. (figuratively) to compassionate",
+        "morphology": "HVqv2ms/Sh",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 8,
+        "surface": "ח֧וּסָ/ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 9,
+        "surface": "יְהוָ֣ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HR",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 10,
+        "surface": "עַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5971",
+        "language": "hebrew",
+        "lemma": "עַם",
+        "transliteration": "ʻam",
+        "pronunciation": "am",
+        "partOfSpeech": null,
+        "definition": "a people (as a congregated unit); specifically, a tribe (as those of Israel); hence (collectively) troops or attendants; figuratively, a flock",
+        "morphology": "HNcmsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 11,
+        "surface": "עַמֶּ֗/ךָ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H408",
+        "language": "hebrew",
+        "lemma": "אַל",
+        "transliteration": "ʼal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "not (the qualified negation, used as a deprecative); once (Job 24:25) as a noun, nothing",
+        "morphology": "HC/Tn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 12,
+        "surface": "וְ/אַל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5414",
+        "language": "hebrew",
+        "lemma": "נָתַן",
+        "transliteration": "nâthan",
+        "pronunciation": "naw-than'",
+        "partOfSpeech": null,
+        "definition": "to give, used with greatest latitude of application (put, make, etc.)",
+        "morphology": "HVqj2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 13,
+        "surface": "תִּתֵּ֨ן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5159",
+        "language": "hebrew",
+        "lemma": "נַחֲלָה",
+        "transliteration": "nachălâh",
+        "pronunciation": "nakh-al-aw'",
+        "partOfSpeech": null,
+        "definition": "properly, something inherited, i.e. (abstractly) occupancy, or (concretely) an heirloom; generally an estate, patrimony or portion",
+        "morphology": "HNcfsc/Sp2ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 14,
+        "surface": "נַחֲלָתְ/ךָ֤"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2781",
+        "language": "hebrew",
+        "lemma": "חֶרְפָּה",
+        "transliteration": "cherpâh",
+        "pronunciation": "kher-paw'",
+        "partOfSpeech": null,
+        "definition": "contumely, disgrace, the pudenda",
+        "morphology": "HR/Ncfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 15,
+        "surface": "לְ/חֶרְפָּה֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4910",
+        "language": "hebrew",
+        "lemma": "מָשַׁל",
+        "transliteration": "mâshal",
+        "pronunciation": "maw-shal'",
+        "partOfSpeech": null,
+        "definition": "to rule",
+        "morphology": "HR/Vqc",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 16,
+        "surface": "לִ/מְשָׁל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": null,
+        "language": "hebrew",
+        "lemma": "b",
+        "transliteration": null,
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": null,
+        "morphology": "HR/Sp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 17,
+        "surface": "בָּ֣/ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1471",
+        "language": "hebrew",
+        "lemma": "גּוֹי",
+        "transliteration": "gôwy",
+        "pronunciation": "go'-ee",
+        "partOfSpeech": null,
+        "definition": "a foreign nation; hence, a Gentile; also (figuratively) a troop of animals, or a flight of locusts",
+        "morphology": "HNcmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 18,
+        "surface": "גּוֹיִ֔ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4100",
+        "language": "hebrew",
+        "lemma": "מָה",
+        "transliteration": "mâh",
+        "pronunciation": "maw",
+        "partOfSpeech": null,
+        "definition": "properly, interrogative what? (including how? why? when?); but also exclamation, what! (including how!), or indefinitely what (including whatever, and even relatively, that which); often used with prefixes in various adverbial or conjunctive senses",
+        "morphology": "HR/Ti",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 19,
+        "surface": "לָ֚/מָּה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H559",
+        "language": "hebrew",
+        "lemma": "אָמַר",
+        "transliteration": "ʼâmar",
+        "pronunciation": "aw-mar'",
+        "partOfSpeech": null,
+        "definition": "to say (used with great latitude)",
+        "morphology": "HVqi3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 20,
+        "surface": "יֹאמְר֣וּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5971",
+        "language": "hebrew",
+        "lemma": "עַם",
+        "transliteration": "ʻam",
+        "pronunciation": "am",
+        "partOfSpeech": null,
+        "definition": "a people (as a congregated unit); specifically, a tribe (as those of Israel); hence (collectively) troops or attendants; figuratively, a flock",
+        "morphology": "HRd/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 21,
+        "surface": "בָֽ/עַמִּ֔ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H346",
+        "language": "hebrew",
+        "lemma": "אַיֵּה",
+        "transliteration": "ʼayêh",
+        "pronunciation": "ah-yay'",
+        "partOfSpeech": null,
+        "definition": "where?",
+        "morphology": "HTi",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 22,
+        "surface": "אַיֵּ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H430",
+        "language": "hebrew",
+        "lemma": "אֱלֹהִים",
+        "transliteration": "ʼĕlôhîym",
+        "pronunciation": "el-o-heem'",
+        "partOfSpeech": null,
+        "definition": "gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative",
+        "morphology": "HNcmpc/Sp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 2,
+        "verse": 17,
+        "tokenIndex": 23,
+        "surface": "אֱלֹהֵי/הֶֽם"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "let",
+        "displayWord": "Let",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Calls on the priests to shed tears.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The priests responsible for worship at the temple.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "term": "priests",
+        "displayWord": "priests",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "A priest responsible for the worship duties described in the passage.",
+          "source": "Scripture context · Hebrew kohen (H3548)"
+        }
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people in the service of the one named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "term": "ministers",
+        "displayWord": "ministers",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people in the service of the one named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people in the service of the one named next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 34,
+        "end": 37,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English uses an article with the divine title.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "YHWH, whom the priests serve.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "term": "weep",
+        "displayWord": "weep",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Calls on the priests to shed tears.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 56,
+        "term": "between",
+        "displayWord": "between",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Identifies two places between which the priests are to stand.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 57,
+        "end": 60,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The entrance porch of the temple.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "term": "porch",
+        "displayWord": "porch",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The entrance porch of the temple.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 67,
+        "end": 70,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the place where offerings are presented.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 71,
+        "end": 74,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+          "source": "Scripture grammar · Hebrew"
+        }
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "term": "altar",
+        "displayWord": "altar",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "And the place where offerings are presented.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 82,
+        "end": 85,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic syntactic position"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces what the priests are to pray.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 86,
+        "end": 89,
+        "term": "let",
+        "displayWord": "let",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces what the priests are to pray.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "term": "them",
+        "displayWord": "them",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces what the priests are to pray.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 95,
+        "end": 98,
+        "term": "say",
+        "displayWord": "say",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "speech formula",
+          "definition": "Introduces what the priests are to pray.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "term": "spare",
+        "displayWord": "Spare",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Show compassion to the people being threatened.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 106,
+        "end": 109,
+        "term": "thy",
+        "displayWord": "thy",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people who belong to the LORD.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "term": "people",
+        "displayWord": "people",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The community or group identified by the describing word before it.",
+          "source": "Scripture context · Hebrew am (H5971)"
+        }
+      },
+      {
+        "start": 118,
+        "end": 119,
+        "term": "o",
+        "displayWord": "O",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "interjection",
+          "definition": "English uses a separate word of direct address in the prayer.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 120,
+        "end": 124,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "The personal name of the God of Israel, shown as “LORD” in this verse.",
+          "source": "Scripture context · Open English Translation evidence"
+        }
+      },
+      {
+        "start": 126,
+        "end": 129,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Adds a plea that God not do the action that follows.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "term": "give",
+        "displayWord": "give",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Make or hand over, an outcome the priests ask God to prevent.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 135,
+        "end": 138,
+        "term": "not",
+        "displayWord": "not",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "conjunction",
+          "definition": "Adds a plea that God not do the action that follows.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 139,
+        "end": 144,
+        "term": "thine",
+        "displayWord": "thine",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people the LORD claims as his possession.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 145,
+        "end": 153,
+        "term": "heritage",
+        "displayWord": "heritage",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The people the LORD claims as his possession.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 154,
+        "end": 156,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Into shame and public scorn.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 157,
+        "end": 165,
+        "term": "reproach",
+        "displayWord": "reproach",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Into shame and public scorn.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces the threatened outcome of foreign domination, also read as making the people a byword.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 172,
+        "end": 175,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Foreign nations who could take power or mock the people.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 176,
+        "end": 183,
+        "term": "heathen",
+        "displayWord": "heathen",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Foreign nations who could take power or mock the people.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 184,
+        "end": 190,
+        "term": "should",
+        "displayWord": "should",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces the threatened outcome of foreign domination, also read as making the people a byword.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 191,
+        "end": 195,
+        "term": "rule",
+        "displayWord": "rule",
+        "owners": [
+          16
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Introduces the threatened outcome of foreign domination, also read as making the people a byword.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 196,
+        "end": 200,
+        "term": "over",
+        "displayWord": "over",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Over or against the LORD’s people.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "term": "them",
+        "displayWord": "them",
+        "owners": [
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Over or against the LORD’s people.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 207,
+        "end": 216,
+        "term": "wherefore",
+        "displayWord": "wherefore",
+        "owners": [
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Asks why the nations should be able to raise the question that follows.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 217,
+        "end": 223,
+        "term": "should",
+        "displayWord": "should",
+        "owners": [
+          20
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The nations might speak in mockery.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 224,
+        "end": 228,
+        "term": "they",
+        "displayWord": "they",
+        "owners": [
+          20
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The nations might speak in mockery.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 229,
+        "end": 232,
+        "term": "say",
+        "displayWord": "say",
+        "owners": [
+          20
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The nations might speak in mockery.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 233,
+        "end": 238,
+        "term": "among",
+        "displayWord": "among",
+        "owners": [
+          21
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the surrounding peoples.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 239,
+        "end": 242,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          21
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the surrounding peoples.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 243,
+        "end": 249,
+        "term": "people",
+        "displayWord": "people",
+        "owners": [
+          21
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "Among the surrounding peoples.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 251,
+        "end": 256,
+        "term": "where",
+        "displayWord": "Where",
+        "owners": [
+          22
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Asks where the LORD is when his people are in trouble.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 262,
+        "end": 267,
+        "term": "their",
+        "displayWord": "their",
+        "owners": [
+          23
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The God the people of Judah worship.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 268,
+        "end": 271,
+        "term": "god",
+        "displayWord": "God",
+        "owners": [
+          23
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "God, described by his relationship to the person or community in view.",
+          "source": "Scripture context · Hebrew elohim (H430)"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "joel",
+      "chapter": 3,
+      "verse": 21,
+      "verseText": "For I will cleanse their blood [that] I have not cleansed: for the LORD dwelleth in Zion."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5352",
+        "language": "hebrew",
+        "lemma": "נָקָה",
+        "transliteration": "nâqâh",
+        "pronunciation": "naw-kaw'",
+        "partOfSpeech": null,
+        "definition": "to be (or make) clean (literally or figuratively); by implication (in an adverse sense) to be bare, i.e. extirpated",
+        "morphology": "HC/Vpq1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 0,
+        "surface": "וְ/נִקֵּ֖יתִי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1818",
+        "language": "hebrew",
+        "lemma": "דָּם",
+        "transliteration": "dâm",
+        "pronunciation": "dawm",
+        "partOfSpeech": null,
+        "definition": "blood (as that which when shed causes death) of man or an animal; by analogy, the juice of the grape; figuratively (especially in the plural) bloodshed (i.e. drops of blood)",
+        "morphology": "HNcmsc/Sp3mp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 1,
+        "surface": "דָּמָ֣/ם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3808",
+        "language": "hebrew",
+        "lemma": "לֹא",
+        "transliteration": "lôʼ",
+        "pronunciation": "lo",
+        "partOfSpeech": null,
+        "definition": "not (the simple or abs. negation); by implication, no; often used with other particles",
+        "morphology": "HTn",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 2,
+        "surface": "לֹֽא"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5352",
+        "language": "hebrew",
+        "lemma": "נָקָה",
+        "transliteration": "nâqâh",
+        "pronunciation": "naw-kaw'",
+        "partOfSpeech": null,
+        "definition": "to be (or make) clean (literally or figuratively); by implication (in an adverse sense) to be bare, i.e. extirpated",
+        "morphology": "HVpp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 3,
+        "surface": "נִקֵּ֑יתִי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3068",
+        "language": "hebrew",
+        "lemma": "יְהֹוָה",
+        "transliteration": "Yᵉhôvâh",
+        "pronunciation": "yeh-ho-vaw'",
+        "partOfSpeech": null,
+        "definition": "Jehovah, Jewish national name of God",
+        "morphology": "HC/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 4,
+        "surface": "וַֽ/יהוָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7931",
+        "language": "hebrew",
+        "lemma": "שָׁכַן",
+        "transliteration": "shâkan",
+        "pronunciation": "shaw-kan'",
+        "partOfSpeech": null,
+        "definition": "to reside or permanently stay (literally or figuratively)",
+        "morphology": "HVqrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 5,
+        "surface": "שֹׁכֵ֥ן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H6726",
+        "language": "hebrew",
+        "lemma": "צִיּוֹן",
+        "transliteration": "Tsîyôwn",
+        "pronunciation": "tsee-yone'",
+        "partOfSpeech": null,
+        "definition": "Tsijon (as a permanent capital), a mountain of Jerusalem",
+        "morphology": "HR/Np",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "joel",
+        "chapter": 3,
+        "verse": 21,
+        "tokenIndex": 6,
+        "surface": "בְּ/צִיּֽוֹן"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "for",
+        "displayWord": "For",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD will clear the blood in the KJV wording, read here as dealing with bloodguilt or avenging the deaths.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD will clear the blood in the KJV wording, read here as dealing with bloodguilt or avenging the deaths.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "term": "will",
+        "displayWord": "will",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD will clear the blood in the KJV wording, read here as dealing with bloodguilt or avenging the deaths.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "term": "cleanse",
+        "displayWord": "cleanse",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD will clear the blood in the KJV wording, read here as dealing with bloodguilt or avenging the deaths.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "term": "their",
+        "displayWord": "their",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The blood of the people killed, and the issue of guilt for those deaths.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "term": "blood",
+        "displayWord": "blood",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The blood of the people killed, and the issue of guilt for those deaths.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "term": "i",
+        "displayWord": "I",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD had previously left the deaths undealt with, an action denied by not.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "term": "have",
+        "displayWord": "have",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD had previously left the deaths undealt with, an action denied by not.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "term": "not",
+        "displayWord": "not",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "adverb",
+          "definition": "Denies that the matter had already been cleared.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "term": "cleansed",
+        "displayWord": "cleansed",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "The LORD had previously left the deaths undealt with, an action denied by not.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 59,
+        "end": 62,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And YHWH, whose presence explains the promise.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 63,
+        "end": 66,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English uses an article with the divine title.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "And YHWH, whose presence explains the promise.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 72,
+        "end": 80,
+        "term": "dwelleth",
+        "displayWord": "dwelleth",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Makes his home or lives permanently.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 81,
+        "end": 83,
+        "term": "in",
+        "displayWord": "in",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "In Zion, the place of the LORD’s presence.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "term": "zion",
+        "displayWord": "Zion",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "Zion, the place associated with Jerusalem in this passage.",
+          "source": "Scripture context · Hebrew zion (H6726)"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-108-kjv-book-sources.json"
+  }
+]

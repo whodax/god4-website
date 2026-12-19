@@ -6,12 +6,13 @@ const {loadBibleLibrary} = require('../tools/audit-word-study-coverage');
 const root = path.resolve(__dirname, '..');
 let bible;
 test.beforeAll(() => { bible = loadBibleLibrary('web.js', 'webLibrary'); });
-function runtime(withSelector = true, blocked = false){
+function runtime(withSelector = true, blocked = false, legacyFallback = false){
   const requests = [];
   const realm = vm.createContext({fetch:async url => {
     requests.push(url);
     const file = path.join(root, url.replace(/^\//, ''));
-    return {ok:!blocked && fs.existsSync(file), json:async () => JSON.parse(fs.readFileSync(file, 'utf8'))};
+    const available=!blocked&&!(legacyFallback&&url.startsWith('/data/word-study/modern/'))&&fs.existsSync(file);
+    return {ok:available, json:async () => JSON.parse(fs.readFileSync(file, 'utf8'))};
   }});
   for(const file of ['provider.js', 'local-provider.js'].concat(withSelector ? ['sense-selector.js'] : []).concat(['dictionary-provider.js'])){
     vm.runInContext(fs.readFileSync(path.join(root, 'js/word-study', file), 'utf8'), realm);
@@ -61,6 +62,10 @@ for(const [word, shard, book, chapter, index, ambiguous] of [
     expect(current.requests).toEqual(previous.requests);
     expect(result.senseSelection.selectedIndex).toBe(index);
     expect(result.senseSelection.ambiguous).toBe(ambiguous);
+    if(word === 'God'){
+      expect(result.relatedWords).toEqual([]);
+      expect(baseline.definition).toBe(result.definition);
+    }
   });
 }
 
@@ -126,7 +131,7 @@ for(const [translation, file, variable, word, shard, book, chapter, verse] of [
     const selected = pure(candidates, context);
     expect(selected).toMatchObject({selectedIndex:0,ambiguous:true,confidence:0});
     if(word === 'mortify') expect(selected.reasons).toContain('promotion-without-corroboration');
-    const current = runtime(), previous = runtime(false);
+    const current = runtime(true,false,true), previous = runtime(false,false,true);
     const result = await current.realm.WordStudyProvider.lookup(context);
     const original = await previous.realm.WordStudyProvider.lookup(context);
     expect(result.definition).toBe(candidates[0].text);
@@ -212,15 +217,16 @@ test('Word Study selector ignores unaligned original-language metadata and handl
 });
 
 test('Word Study selection retains exact/possessive fallback and does not refetch an already loaded shard', async () => {
-  const current=runtime(); const context=verseContext('king','genesis',14);
+  const current=runtime(true,false,true); const context=verseContext('king','genesis',14);
   await current.realm.WordStudyProvider.lookup(context);
   const before=current.requests.slice();
   const cached=await current.realm.WordStudyProvider.lookup({...context,verseText:'The hammer struck metal plates in the frame of wood.'});
   expect(cached.definition).toBe(entry('king','ki').definitions[0].text);
   expect(current.requests).toEqual(before);
   const inflected=await current.realm.WordStudyProvider.lookup({...context,lookupTerm:"king's",displayWord:"king's"});
-  expect(inflected.definition).toBe(entry('king','ki').definitions[1].text);
-  expect(inflected.definitions).toEqual(entry('king','ki').definitions);
+  expect(inflected).toMatchObject({status:'available',partOfSpeech:'possessive',source:'English usage',
+    definition:'Belonging to or associated with a king, as in the king’s house.'});
+  expect(current.requests).toEqual(before);
 });
 
 test('Word Study dictionary failure retains the existing local fallback without selector network calls', async () => {
@@ -230,7 +236,7 @@ test('Word Study dictionary failure retains the existing local fallback without 
   expect(current.requests).toEqual(previous.requests);
 });
 
-for(const [displayWord, chapter, expectedStart] of [['king',14,'A chief ruler; a sovereign;'], ['God',1,'The Supreme Being;']]){
+for(const [displayWord, chapter, expectedStart] of [['king',14,'A chief ruler or sovereign.'], ['God',1,'The Supreme Being.']]){
   test(`Word Study Reader displays the selected ${displayWord} sense through unchanged panel controls`, async ({page}) => {
     const errors=[]; page.on('pageerror', error => errors.push(error.message));
     await page.goto('/');

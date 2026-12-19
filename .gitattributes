@@ -1,4 +1,22 @@
-# Preserve the reviewed Romans shard bytes across checkouts on every platform.
-data/word-study/original-language/romans/*.json -text
-# Preserve the deterministic Isaiah publication manifest checksums on Windows.
-data/word-study/original-language/isaiah/*.json -text
+# Preserve the original-language publication checksums across platforms.
+data/word-study/original-language/*/*.json -text
+data/word-study/alignment/kjv/*/*.json -text
+data/word-study/alignment/web/**/*.json -text
+data/word-study/alignment/kjv-tr/**/*.json -text
+data/word-study/alignment/editions/**/*.json -text
+data/word-study/alignment/corpus/**/*.json -text
+data/word-study/alignment/kjv-scrivener/**/*.json -text
+data/word-study/alignment/extensions/**/*.json -text
+data/word-study/alignment/continuations/**/*.json -text
+data/word-study/alignment/growth/**/*.json -text
+data/word-study/alignment/kjv-completion/**/*.json -text
+data/word-study/alignment/kjv-expansion/**/*.json -text
+data/word-study/alignment/kjv-advancement/**/*.json -text
+data/word-study/alignment/kjv-convergence/**/*.json -text
+data/word-study/alignment/kjv-corpus-completion/**/*.json -text
+data/word-study/alignment/kjv-anchored/**/*.json -text
+data/word-study/alignment/kjv-morphology/**/*.json -text
+data/word-study/alignment/kjv-phrases/**/*.json -text
+data/word-study/alignment/kjv-residual/**/*.json -text
+data/word-study/alignment/kjv-scopes/**/*.json -text
+data/word-study/alignment/kjv-scope-expansion/**/*.json -text

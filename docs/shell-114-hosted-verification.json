@@ -1,0 +1,146 @@
+{
+  "runtime": "0ca5a0d80a5b44f83b7ef540ab25e862713ea662",
+  "preview": "https://1dfa5394.god4-us.pages.dev",
+  "wrangler": {
+    "version": "4.113.0",
+    "branch": "feature/word-study-genesis-alignment",
+    "deployExitCode": 0,
+    "productionDeployment": false,
+    "staticAssets": 15890
+  },
+  "bodies": {
+    "preview": "https://1dfa5394.god4-us.pages.dev",
+    "runtime": "0ca5a0d80a5b44f83b7ef540ab25e862713ea662",
+    "checked": 15889,
+    "matched": 15889,
+    "failures": [],
+    "manifestSha256": "ac75bfcb24c0a62054533faa6d564a286def5ac7695bf2ef98cb2ef6b794797f",
+    "robots": "noindex",
+    "exposure": [
+      {
+        "route": "/tools/build-runtime.cjs",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/tools/build-kjv-catalog-route.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/tests/word-study-alignment.unit.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/docs/shell-110-word-study.md",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/workers/tts-rate-limit/worker.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/functions/api/tts.js",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/package.json",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/wrangler.toml",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/.git/config",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/does-not-exist",
+        "status": 404,
+        "bytes": 403,
+        "custom404": true,
+        "json": false
+      },
+      {
+        "route": "/api/tts",
+        "status": 405,
+        "bytes": 21,
+        "custom404": false,
+        "json": true
+      }
+    ],
+    "exitCode": 0
+  },
+  "chromium": {
+    "startTime": "2026-12-06T21:40:50.337Z",
+    "duration": 40898.796,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "exitCode": 0,
+    "scope": "14 Shell 114 cases and 3 accepted Shell 113 preservation cases; includes offline reloads, alternate readings, repeated words, reverse highlighting and focus return."
+  },
+  "cloudflare": {
+    "before": {
+      "project": "god4-us",
+      "productionBranch": "main",
+      "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+      "sharedBuildOutput": "dist",
+      "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+      "root": "",
+      "versionedOutput": "./dist",
+      "sharedDefaultRestored": false
+    },
+    "after": {
+      "project": "god4-us",
+      "productionBranch": "main",
+      "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+      "sharedBuildOutput": "",
+      "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+      "root": "",
+      "versionedOutput": "./dist",
+      "sharedDefaultRestored": true
+    },
+    "restoration": {
+      "sharedBuildOutput": "",
+      "restored": true,
+      "buildCommandPreserved": true,
+      "rootPreserved": true,
+      "productionBranch": "main",
+      "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+      "permissionsChanged": false,
+      "versionedOutput": "./dist"
+    }
+  },
+  "performance": "shell-114-preview-performance.json",
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "historicalRegressionFailures": 73,
+  "physicalAndroid": "Two Shell 114 checks outstanding; owner confirmed Shells 111, 112 and 113 passed."
+}

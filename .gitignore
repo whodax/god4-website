@@ -1,5 +1,8 @@
 
 node_modules/
+dist/
+.shell-111/
+.wrangler/
 test-results/
 playwright-report/
 .DS_Store

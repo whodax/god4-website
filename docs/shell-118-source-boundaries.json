@@ -1,0 +1,160 @@
+{
+  "book": "isaiah",
+  "checked": 1292,
+  "numberedRemaps": [
+    {
+      "reader": "9:1",
+      "source": "8:23"
+    },
+    {
+      "reader": "9:2",
+      "source": "9:1"
+    },
+    {
+      "reader": "9:3",
+      "source": "9:2"
+    },
+    {
+      "reader": "9:4",
+      "source": "9:3"
+    },
+    {
+      "reader": "9:5",
+      "source": "9:4"
+    },
+    {
+      "reader": "9:6",
+      "source": "9:5"
+    },
+    {
+      "reader": "9:7",
+      "source": "9:6"
+    },
+    {
+      "reader": "9:8",
+      "source": "9:7"
+    },
+    {
+      "reader": "9:9",
+      "source": "9:8"
+    },
+    {
+      "reader": "9:10",
+      "source": "9:9"
+    },
+    {
+      "reader": "9:11",
+      "source": "9:10"
+    },
+    {
+      "reader": "9:12",
+      "source": "9:11"
+    },
+    {
+      "reader": "9:13",
+      "source": "9:12"
+    },
+    {
+      "reader": "9:14",
+      "source": "9:13"
+    },
+    {
+      "reader": "9:15",
+      "source": "9:14"
+    },
+    {
+      "reader": "9:16",
+      "source": "9:15"
+    },
+    {
+      "reader": "9:17",
+      "source": "9:16"
+    },
+    {
+      "reader": "9:18",
+      "source": "9:17"
+    },
+    {
+      "reader": "9:19",
+      "source": "9:18"
+    },
+    {
+      "reader": "9:20",
+      "source": "9:19"
+    },
+    {
+      "reader": "9:21",
+      "source": "9:20"
+    },
+    {
+      "reader": "64:1",
+      "source": "63:19"
+    },
+    {
+      "reader": "64:2",
+      "source": "64:1"
+    },
+    {
+      "reader": "64:3",
+      "source": "64:2"
+    },
+    {
+      "reader": "64:4",
+      "source": "64:3"
+    },
+    {
+      "reader": "64:5",
+      "source": "64:4"
+    },
+    {
+      "reader": "64:6",
+      "source": "64:5"
+    },
+    {
+      "reader": "64:7",
+      "source": "64:6"
+    },
+    {
+      "reader": "64:8",
+      "source": "64:7"
+    },
+    {
+      "reader": "64:9",
+      "source": "64:8"
+    },
+    {
+      "reader": "64:10",
+      "source": "64:9"
+    },
+    {
+      "reader": "64:11",
+      "source": "64:10"
+    },
+    {
+      "reader": "64:12",
+      "source": "64:11"
+    }
+  ],
+  "slices": [
+    {
+      "reader": "63:19",
+      "source": "63:19",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "reader": "64:1",
+      "source": "63:19",
+      "start": 9,
+      "end": 16
+    }
+  ],
+  "annotationComparisons": [
+    {
+      "reader": "44:14",
+      "position": 11,
+      "type": "WLC small-letter markup normalized for comparison only; raw witness unchanged"
+    }
+  ],
+  "unchangedPrimaryWitness": true
+}

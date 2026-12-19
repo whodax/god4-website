@@ -1,0 +1,77 @@
+{
+  "runtime": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4",
+  "freeLimit": 20000,
+  "baselineCloudflareUpload": 16455,
+  "runableReported": 16451,
+  "deployedStaticAssets": 15889,
+  "controlFiles": 2,
+  "outputFiles": 15891,
+  "remaining": 4111,
+  "utilizationPercent": 79.445,
+  "savedOutputVerification": {
+    "files": 15891,
+    "directManifestMatches": 15890,
+    "canonicalGitAndHostedLicenseMatches": 1,
+    "note": "The saved Windows output has CRLF in the extensionless license; its LF-normalized bytes match both the canonical Git source and current hosted body, as in the original hosted verification."
+  },
+  "alignment": {
+    "files": 13425,
+    "chapterShards": 13403,
+    "otherJson": 22,
+    "bookPackages": 1024,
+    "decodedBytes": 92026693
+  },
+  "bookPackagingExperiment": {
+    "assets": 3510,
+    "remaining": 16490,
+    "implemented": false
+  },
+  "nineTranslationProjection": {
+    "editions": [
+      {
+        "id": "web",
+        "chapters": 1189
+      },
+      {
+        "id": "asv",
+        "chapters": 1189
+      },
+      {
+        "id": "kjv",
+        "chapters": 1189
+      },
+      {
+        "id": "ylt",
+        "chapters": 1189
+      },
+      {
+        "id": "dby",
+        "chapters": 1189
+      },
+      {
+        "id": "webster",
+        "chapters": 1189
+      },
+      {
+        "id": "rv",
+        "chapters": 1189
+      },
+      {
+        "id": "gnv",
+        "chapters": 1189
+      },
+      {
+        "id": "dra",
+        "chapters": 1334
+      }
+    ],
+    "chapterPackages": 10846,
+    "editionIndexes": 9,
+    "otherAssetsAssumedUnchanged": 2464,
+    "projectedAssets": 13319,
+    "remaining": 6681,
+    "assumptions": "Replace all existing alignment JSON with one materialized final representation per translation chapter and one edition index. Retain exact witness IDs, native positions, source evidence and contextual explanations. Hold the other current assets constant. Not current coverage or a measured payload/performance guarantee; ancillary growth consumes headroom.",
+    "implemented": false
+  },
+  "hostingUpgrade": false
+}

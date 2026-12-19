@@ -1,0 +1,565 @@
+{
+  "revision": "115830822e155b5cce71f902481aa9092fa9670e",
+  "provenanceRevision": "96d0a2295d1729c589ac6df67b56d0e88e4defe8",
+  "candidateLicense": "CC0-1.0",
+  "editionLicense": "Public domain",
+  "edition": "KJV Cambridge Paragraph Bible (eng_cpb)",
+  "books": {
+    "GEN": {
+      "usfmFile": "02-GENengkjvcpb.usfm",
+      "part": "GEN_e03d4562",
+      "patches": [
+        "GEN-44.json"
+      ],
+      "fingerprint": "e03d45622ca1e4641cc17393bea6ebf10534a31e99387fb5bd2c32c58f83a67f"
+    },
+    "EXO": {
+      "usfmFile": "03-EXOengkjvcpb.usfm",
+      "part": "EXO_69cde7ae",
+      "patches": [
+        "EXO-33.json"
+      ],
+      "fingerprint": "69cde7aeffd5e2bf561480bcaf4aca953800044c25d77f268c6842c7a5649e81"
+    },
+    "LEV": {
+      "usfmFile": "04-LEVengkjvcpb.usfm",
+      "part": "LEV_7fcc979a",
+      "patches": [
+        "LEV-24.json"
+      ],
+      "fingerprint": "7fcc979af76215fa907f2c01a7177d0ec01d3301e9cc906f605fe7815ae89c9e"
+    },
+    "NUM": {
+      "usfmFile": "05-NUMengkjvcpb.usfm",
+      "part": "NUM_8d98e46e",
+      "patches": [
+        "NUM-19.json",
+        "NUM-23.json"
+      ],
+      "fingerprint": "8d98e46e219d4f0ffa09f7d99cd7e700f9a441ada1c93ca02e526f751adee0ad"
+    },
+    "DEU": {
+      "usfmFile": "06-DEUengkjvcpb.usfm",
+      "part": "DEU_2e8bb881",
+      "patches": [
+        "DEU-12.json",
+        "DEU-15.json",
+        "DEU-16.json",
+        "DEU-28.json",
+        "DEU-33.json",
+        "DEU-7.json",
+        "DEU-9.json"
+      ],
+      "fingerprint": "2e8bb88160e73909006461577f61c6f833959ca052452e072e905f5ee8bffa3e"
+    },
+    "JOS": {
+      "usfmFile": "07-JOSengkjvcpb.usfm",
+      "part": "JOS_f7a52e53",
+      "patches": [],
+      "fingerprint": "f7a52e532ec57c11b0471a370be009d0ae74973fd5d7a889c7cc6fe7fb832c27"
+    },
+    "JDG": {
+      "usfmFile": "08-JDGengkjvcpb.usfm",
+      "part": "JDG_d8d31d0d",
+      "patches": [],
+      "fingerprint": "d8d31d0d9a9cf010c9fd3f57f9539fec0df3d46b23eb941db29a6b2b0838e957"
+    },
+    "RUT": {
+      "usfmFile": "09-RUTengkjvcpb.usfm",
+      "part": "RUT_1b44fe22",
+      "patches": [],
+      "fingerprint": "1b44fe22cc04a38de32ebf27ee10388dbf54d5f9c48eaf60daaefbbf2ed047be"
+    },
+    "1SA": {
+      "usfmFile": "10-1SAengkjvcpb.usfm",
+      "part": "1SA_dcd25dbb",
+      "patches": [
+        "1SA-16.json",
+        "1SA-3.json"
+      ],
+      "fingerprint": "dcd25dbbed1501082943a0720aa9f3db483afcd8ec12bc79b564e0709efa46c7"
+    },
+    "2SA": {
+      "usfmFile": "11-2SAengkjvcpb.usfm",
+      "part": "2SA_42b9ffee",
+      "patches": [],
+      "fingerprint": "42b9ffee18ab3df2b525020c8a67286842f7a13e84be6d4656ec3feed91749d8"
+    },
+    "1KI": {
+      "usfmFile": "12-1KIengkjvcpb.usfm",
+      "part": "1KI_925c9cfc",
+      "patches": [
+        "1KI-10.json",
+        "1KI-13.json",
+        "1KI-15.json",
+        "1KI-2.json"
+      ],
+      "fingerprint": "925c9cfcadfb4e58f71dd8388248faf71385c8d7f2a7fc9358cde2905fd6198d"
+    },
+    "2KI": {
+      "usfmFile": "13-2KIengkjvcpb.usfm",
+      "part": "2KI_e4ee2987",
+      "patches": [
+        "2KI-12.json",
+        "2KI-13.json",
+        "2KI-14.json",
+        "2KI-18.json",
+        "2KI-21.json",
+        "2KI-23.json"
+      ],
+      "fingerprint": "e4ee2987eda26059b151c39a46fdca9b55f6fa622995cb94c3d5010d48f0cd1e"
+    },
+    "1CH": {
+      "usfmFile": "14-1CHengkjvcpb.usfm",
+      "part": "1CH_67397f89",
+      "patches": [],
+      "fingerprint": "67397f89a1dd1934b29fe055cc438406db371b4ef5bb11d802a173453474d37a"
+    },
+    "2CH": {
+      "usfmFile": "15-2CHengkjvcpb.usfm",
+      "part": "2CH_73d0cfe6",
+      "patches": [
+        "2CH-16.json",
+        "2CH-17.json",
+        "2CH-18.json",
+        "2CH-2.json",
+        "2CH-3.json",
+        "2CH-9.json"
+      ],
+      "fingerprint": "73d0cfe6c33a49b449a04dbf72892046c3997069371446c8378458015de61e8d"
+    },
+    "EZR": {
+      "usfmFile": "16-EZRengkjvcpb.usfm",
+      "part": "EZR_6583d044",
+      "patches": [],
+      "fingerprint": "6583d044c464df0dbdc867a4665c41af306fc4a1538b5d4a7c28feb1cd4535e1"
+    },
+    "NEH": {
+      "usfmFile": "17-NEHengkjvcpb.usfm",
+      "part": "NEH_a8cd7a73",
+      "patches": [
+        "NEH-12.json",
+        "NEH-9.json"
+      ],
+      "fingerprint": "a8cd7a73de7eb97d5c1d0b6d23948452929a571c285ab367d5b5997268df7f6d"
+    },
+    "EST": {
+      "usfmFile": "18-ESTengkjvcpb.usfm",
+      "part": "EST_f1d95828",
+      "patches": [
+        "EST-10.json",
+        "EST-5.json",
+        "EST-8.json"
+      ],
+      "fingerprint": "f1d95828d68fc22942626146da5fb020c0f080f2144e9f9e789bb6182fb321bf"
+    },
+    "JOB": {
+      "usfmFile": "19-JOBengkjvcpb.usfm",
+      "part": "JOB_45ec2681",
+      "patches": [],
+      "fingerprint": "45ec2681aa0b959b11b8e3f938acf3c84f2335c0f54266c51ab1c2d39c794f0e"
+    },
+    "PSA": {
+      "usfmFile": "20-PSAengkjvcpb.usfm",
+      "part": "PSA_1e804e59",
+      "patches": [
+        "PSA-109.json",
+        "PSA-129.json"
+      ],
+      "fingerprint": "1e804e594aba076a42b95bcc2d672cd0884d99a31b159c3074728fdec1460287"
+    },
+    "PRO": {
+      "usfmFile": "21-PROengkjvcpb.usfm",
+      "part": "PRO_34b62eef",
+      "patches": [
+        "PRO-25.json"
+      ],
+      "fingerprint": "34b62eef0452e7e48c1c6176a6a4709f3b5d4b3bd99738c47a7c6a282b9d2327"
+    },
+    "ECC": {
+      "usfmFile": "22-ECCengkjvcpb.usfm",
+      "part": "ECC_2ac846c0",
+      "patches": [
+        "ECC-2.json",
+        "ECC-3.json"
+      ],
+      "fingerprint": "2ac846c0629b5bb486e65e9caa4dac1ec7713f86d139823e6e10ec1adff50533"
+    },
+    "SNG": {
+      "usfmFile": "23-SNGengkjvcpb.usfm",
+      "part": "SNG_e103999e",
+      "patches": [
+        "SNG-3.json"
+      ],
+      "fingerprint": "e103999e2beca7e285b23e6e0f584962a0aed1c9d8d7b320373be3d7a2961d61"
+    },
+    "ISA": {
+      "usfmFile": "24-ISAengkjvcpb.usfm",
+      "part": "ISA_b0c32808",
+      "patches": [
+        "ISA-36.json",
+        "ISA-37.json"
+      ],
+      "fingerprint": "b0c3280851c030479bc68e6a98dac5652e241ebf1e7eba60cc8703d1d3fca490"
+    },
+    "JER": {
+      "usfmFile": "25-JERengkjvcpb.usfm",
+      "part": "JER_5d5f02b0",
+      "patches": [],
+      "fingerprint": "5d5f02b0a773b6fe73bcd7b440aefcd53b799c7f47ead04ded148ae1a6a98659"
+    },
+    "LAM": {
+      "usfmFile": "26-LAMengkjvcpb.usfm",
+      "part": "LAM_8770adc6",
+      "patches": [],
+      "fingerprint": "8770adc602c0bc827d247325f327fafe3b6357b3ce5edf941e25b1525b99ace1"
+    },
+    "EZK": {
+      "usfmFile": "27-EZKengkjvcpb.usfm",
+      "part": "EZK_0114b426",
+      "patches": [
+        "EZK-13.json",
+        "EZK-40.json",
+        "EZK-47.json",
+        "EZK-8.json"
+      ],
+      "fingerprint": "0114b426ccad7b19391ee19ed32536db270ba3b07e147c6b70665b556072da24"
+    },
+    "DAN": {
+      "usfmFile": "28-DANengkjvcpb.usfm",
+      "part": "DAN_d5418ae0",
+      "patches": [
+        "DAN-9.json"
+      ],
+      "fingerprint": "d5418ae025ace493acfa16ae5f7c7599dac26e5194a4d085d6fb5298bdef7ac2"
+    },
+    "HOS": {
+      "usfmFile": "29-HOSengkjvcpb.usfm",
+      "part": "HOS_a8667f72",
+      "patches": [
+        "HOS-2.json"
+      ],
+      "fingerprint": "a8667f7217c4c6c15756ddb7e461691d42ef805a15546cdcedb6ba6304ef69e8"
+    },
+    "JOL": {
+      "usfmFile": "30-JOLengkjvcpb.usfm",
+      "part": "JOL_ca6386db",
+      "patches": [],
+      "fingerprint": "ca6386db23f4e9fedf50746f9c5fcc4204fffe5bc181cc1191c498b8541eba0b"
+    },
+    "AMO": {
+      "usfmFile": "31-AMOengkjvcpb.usfm",
+      "part": "AMO_6a06dc5d",
+      "patches": [],
+      "fingerprint": "6a06dc5dc41e4bfc0a34778690f49f4ac9bf3c4cd1870fe5f0614a82f960f2c2"
+    },
+    "OBA": {
+      "usfmFile": "32-OBAengkjvcpb.usfm",
+      "part": "OBA_126b0ba0",
+      "patches": [],
+      "fingerprint": "126b0ba00a62530b101a5e582f946bd0ebdd76457e113c33dda308389eafd3b9"
+    },
+    "JON": {
+      "usfmFile": "33-JONengkjvcpb.usfm",
+      "part": "JON_ccaa6724",
+      "patches": [],
+      "fingerprint": "ccaa6724c9aa29f8b1baf47230ec45c59893f2deb66b2bc1214c6f4bc20b7823"
+    },
+    "MIC": {
+      "usfmFile": "34-MICengkjvcpb.usfm",
+      "part": "MIC_cbc0a4a7",
+      "patches": [],
+      "fingerprint": "cbc0a4a7ac97f34eef76e4a28e5c12783b69d45eaa6f19ae8c254b2fbf26e5ec"
+    },
+    "NAM": {
+      "usfmFile": "35-NAMengkjvcpb.usfm",
+      "part": "NAM_b6982b4e",
+      "patches": [],
+      "fingerprint": "b6982b4eccbc57c95c962d150f69dd477a6cdce0cbdf91c45e14e727fb9a7fcd"
+    },
+    "HAB": {
+      "usfmFile": "36-HABengkjvcpb.usfm",
+      "part": "HAB_caf748ab",
+      "patches": [],
+      "fingerprint": "caf748abd3f6a84c057940a7945496a345cdfdabb4d8b7daf74782926981ad78"
+    },
+    "ZEP": {
+      "usfmFile": "37-ZEPengkjvcpb.usfm",
+      "part": "ZEP_ff87d81a",
+      "patches": [],
+      "fingerprint": "ff87d81ad61cfece7744b4163ab66d231bf64d0f69204ea4f583a2ec31028947"
+    },
+    "HAG": {
+      "usfmFile": "38-HAGengkjvcpb.usfm",
+      "part": "HAG_cfd6657f",
+      "patches": [],
+      "fingerprint": "cfd6657f153e5f061fd3c8d7f828829fd22858ca350cd2b7b854aa16c5775775"
+    },
+    "ZEC": {
+      "usfmFile": "39-ZECengkjvcpb.usfm",
+      "part": "ZEC_9a7b28c5",
+      "patches": [
+        "ZEC-14.json"
+      ],
+      "fingerprint": "9a7b28c5cab221f5d69bb655db1ccded6b9f530beb7a5c724049b767f259a70f"
+    },
+    "MAL": {
+      "usfmFile": "40-MALengkjvcpb.usfm",
+      "part": "MAL_dee01d0c",
+      "patches": [],
+      "fingerprint": "dee01d0c67a57d313f24504ab6fdafc06dc57334d34ef0a48e0608e806baee1c"
+    }
+  },
+  "files": {
+    "manifest.json": "5c8003e593921e944ddb92cd2a97f718c5ff7af1140c5182a7a885d33a122f8c",
+    "tokenize.mjs": "ab333dee83cac25ef4e92938218bd928636726e75401f1c376282b7887b7c87d",
+    "_source.json": "8e066c421715bb86add5576ff3eefd488e36154d266143297a60b11d2804f2ad",
+    "_versification_eng+3JN1-14+REV12-17.json": "0b38e7008641aa40401d9c3e2b6530b90fc6c50f0d0e7ab55f694e10655f2d1a",
+    "engkjvcpb_usfm.zip": "62a1ee0f996a20523663c37e3c7afbc1bb01443488049f32a8178393ac52831b",
+    "GEN_e03d4562.json": "b569203a9d4ba7f2c4dc440eae5e66bbbca7cddb3406f4a02cb6ff2b77f8ae34",
+    "GEN_e03d4562.meta.json": "3a06e5ef82edb68588fe8834f28b7b69bb9c6d8591a808a0683e5335360df1c1",
+    "GEN_keys.json": "6f9804a3a5460d25bf361c80d2abdae98a3f587652155a80f502c4e2b9bd4672",
+    "GEN_lexemes.json": "ebb7b94233d3eec57b9b9b6d11b1a61b171a80107f5f5855a7f4740f78443a26",
+    "helloao/GEN-44.json": "970148ff71643dfd5d7bbaadb4b1b149785e0230aa9f9bac41c7d00bf21f98da",
+    "usfm/02-GENengkjvcpb.usfm": "87f92685928649a8c969cb43856b240800414b07b04648f015df036ebf7f868e",
+    "EXO_69cde7ae.json": "46d1a5c4ebedb91cb0f346805ba0c4dc626ad86865bbdf25c401c9e0d83938ec",
+    "EXO_69cde7ae.meta.json": "649c27667a67f8d4497a93dc4709a9914052656e6943a9532adc6b7b3fb4d0d5",
+    "EXO_keys.json": "e1fcfc748a0001d54893838a29232d11a9e90cd2445f4e9341b383c24674b9ad",
+    "EXO_lexemes.json": "b96018ba0012df47aa707a518a6e392cafdacdda2dd196a66af66d720f057ddb",
+    "helloao/EXO-33.json": "ec81d6acef5c7d31176cc1faa4003e5fbcf9104ec1dae9af974e6a8f75d69616",
+    "usfm/03-EXOengkjvcpb.usfm": "e6691648ab5f5ef4bfd8dee8a1ec6a849aef5fa122f797becc411a9c8e993a1a",
+    "LEV_7fcc979a.json": "9315398baa4ec551d300684a7db17ba09459cfddbe83a8752322005cdd47df85",
+    "LEV_7fcc979a.meta.json": "3cf7d12967c53617e1332cdc723515f012216f7b6b9e5047f4bb7faeda9a3d7f",
+    "LEV_keys.json": "88f551e2f3e97878bc138de5502e0a1625ab966c1a1585df56127aad0ed5aab4",
+    "LEV_lexemes.json": "20d44f3b9b787d7b51eb24941c8d75d115ada92d4ca2a51082f3806ed4b51ac8",
+    "helloao/LEV-24.json": "10d08a088f913409866f76ceb035aea7c8c0d62acb69a039516e6e60474e9e90",
+    "usfm/04-LEVengkjvcpb.usfm": "0e8187e4f0c0ff6565f29c6d909a624fc0f56c970d27e52dfa59372e9e66fff3",
+    "NUM_8d98e46e.json": "a2815feaa01ad3a7365b32d1b8045ffe3f9709181266206268fb70d2b7451757",
+    "NUM_8d98e46e.meta.json": "99821ae05562d5959ccd89106806f2b30907b801eb42b1ca5cd77b22480f5a24",
+    "NUM_keys.json": "7791d2c5e9f14b56ef5581a40ae5d8b8988513edc6e7277872f75f63789a9462",
+    "NUM_lexemes.json": "76c98b0b4dd540dc0094cbcd8e5b68b59f732f7880555f00d4277e712658bf54",
+    "helloao/NUM-19.json": "6d1da85fe613be6a4b03ff22f91ec781814566b393c95fc1950153b4c8d644fb",
+    "helloao/NUM-23.json": "c34a6324ef1f17d113523bb16bd82d81fe2237d027748d7447927ba811e8341d",
+    "usfm/05-NUMengkjvcpb.usfm": "0ea737e8ea21c4edcb980018e88536cdaa9b52644f43bff82ade49f4e4e2a4a6",
+    "DEU_2e8bb881.json": "bb3074c03950f22775f9fd6a7760de305031f7ab4c713d7c0f015473cec1dd17",
+    "DEU_2e8bb881.meta.json": "b30795056d1dda35296df4d2c47f2dbebfe2d0b5c98f313a136ae6c6b4c86036",
+    "DEU_keys.json": "c15422883a19dcb49e4f1a346b04f5dbf4d460ecfe22fa3421288227cd17c1e3",
+    "DEU_lexemes.json": "bb9cb278940a78afd9c41462a3ff64bbc0a60b32e6f4b6ae506193cff2d07606",
+    "helloao/DEU-12.json": "c325c32206fcce448e959200de0cf2e573b2e0ac822e6fc618f4d131c61211e9",
+    "helloao/DEU-15.json": "c4bcf829ccd0e1059a89fdb5d90ee4c33aefa5c445225772a80c7117f7278dfa",
+    "helloao/DEU-16.json": "4df8d556259d4bfe6cd25b7ebaa808e7eec2f812ae152199ffa127b6d22c960b",
+    "helloao/DEU-28.json": "388fad23db8eea760a6a98e7c0b87dc80fb1e3cc852faa30a88aa11b633b826e",
+    "helloao/DEU-33.json": "5c94fa7bc219063f7d056f2b68cc1caed937c2fe7ba9b0319fd133ddeb2c9c9e",
+    "helloao/DEU-7.json": "bc91d391c46e8594994916d9204e8df03fd0383c720c555a5417ad6acb957d28",
+    "helloao/DEU-9.json": "e86d7819094012888a2965a7ec62db04bdafd28e570f93f0798e6a0856e16543",
+    "usfm/06-DEUengkjvcpb.usfm": "3fd324d0209a69d5e22003e578d2a6760833f2c99ce16b7cedd58fb93fa553c7",
+    "JOS_f7a52e53.json": "b03cd337c1d15d477e36bc4c840accf019a0c478663beb8e2fefe759e0fea99a",
+    "JOS_f7a52e53.meta.json": "8dd6e07545835aeb8bd8703207f40a6cd3a2a9252bee6adf5fcb713a325172a8",
+    "JOS_keys.json": "ce160109c85dfa6918667ca31703a8f5311271bc577d6b6d9dcb9a6792741cbc",
+    "JOS_lexemes.json": "2574874e647b239bb66babe98a0d46cadee5d71a7949f6c36bb440a196f3b8b5",
+    "usfm/07-JOSengkjvcpb.usfm": "a55b0affcf7411a6505f54ac525ae75d8a6c13f82699e96c66ee584d4ef07a4e",
+    "JDG_d8d31d0d.json": "7eb6602f2ec4193c14b86cf4fe3df7c0803aeb297c9f829dad3464f420faf517",
+    "JDG_d8d31d0d.meta.json": "4d672ca364c17ed8e86cd024cef3163d59a76cc259cc804d64e857a4c6e055eb",
+    "JDG_keys.json": "fa203cdc987c428b515a311ad067f24ed7a61ef3dd3cecdbabeb45d2c812b77b",
+    "JDG_lexemes.json": "d74df86dc1b75411f88b08d37ed6076b9af3df8a0d27eeeffc192d5064514022",
+    "usfm/08-JDGengkjvcpb.usfm": "1ca6eee297325378512078ddebba64fb165ecbe690c040ef7ef041bda6e00b6f",
+    "RUT_1b44fe22.json": "f0eb1d21227063ff62bb77c4772509832bdbfd9363e579139e5868d244affe0f",
+    "RUT_1b44fe22.meta.json": "e648c00f4a8bb78e4e2bb83f7a6af7a5606c2b20dfbb568f9e4f41671b31b9b7",
+    "RUT_keys.json": "fb61c67c34486721728422f99165aaf30ff880a43862fb67bc5ff838bb62b5df",
+    "RUT_lexemes.json": "e45b53bdc8c9064f4fbffce746fd929423cc563e98ca048a2868a4894e86c560",
+    "usfm/09-RUTengkjvcpb.usfm": "b7b5ea5ea768cbaf119282c3ab6c2abf87e06a27c9043a8cd68e112753406cdc",
+    "1SA_dcd25dbb.json": "074a4bf1e9fddb4299f80fa550e29b2b9615932f48a3384c5124dac0b3daff4a",
+    "1SA_dcd25dbb.meta.json": "d95f5b419fcc67222b9208194776fcd5823c053f844bb8b576a67dc5bcd85e26",
+    "1SA_keys.json": "bf221f71934e0fb6cfe8f2bc970c95b694cde0a3f2609d60883d9fc76941f553",
+    "1SA_lexemes.json": "1f1b9b0db2b6905967091734e5aa4db51d6829ae3c688549be99e782c15311e9",
+    "helloao/1SA-16.json": "f2d7b06898f754a357d8faaa67f9ce58db63840bf7737e1126226fc275528408",
+    "helloao/1SA-3.json": "1237f057f818085665a40216cdc2cc4ea0ed822fa0317dc28776f0fdeebe2bab",
+    "usfm/10-1SAengkjvcpb.usfm": "39cde5860cf85e6df005d4dbea219e8e340a56bf46fdd8c1dfadbc79d88f6914",
+    "2SA_42b9ffee.json": "1dd69a8c4d11daef3dd5d87c3916ea4ea0b484a8590cb58802e55fa7ecceb0c4",
+    "2SA_42b9ffee.meta.json": "7f14c7f9c7a309b3b94618cf1ef13faa3b77940bdc24c871766057970fb144ed",
+    "2SA_keys.json": "82c029513943de4993a388392057525608fa73d2db6b65e14b0aefbc6c835087",
+    "2SA_lexemes.json": "862a9e5198fd6e1b6c434078ea120db34a8f1c971bd949069953aa21d6781469",
+    "usfm/11-2SAengkjvcpb.usfm": "a070d90eba597b8246437189a69a987672b2777aa24236ab862a99547a0d1184",
+    "1KI_925c9cfc.json": "2a852bb2cbc9b77972b22e5edfd1ca0b2f8739fc2093b4e90629bfc16b5ce53e",
+    "1KI_925c9cfc.meta.json": "68187400d278e7d805e7b141fbfe393b6173b0b8a7d2dba924113856fdc301e9",
+    "1KI_keys.json": "92e358f88b6837a574ce014fac065941333a02f6f8a23d9b2777a60ef7277c4a",
+    "1KI_lexemes.json": "181d014ec290939b401ff872ae7d5db680cf8ee1fe74856c299a9f6e8a391fad",
+    "helloao/1KI-10.json": "2cdb5f7c97804649b5f79502ce087267856ab769b608cf913d6f727b08743a63",
+    "helloao/1KI-13.json": "d5ed08bb9765148cf1599c7c89df7fb3b6112859689e4c23314e8fedcc9bae19",
+    "helloao/1KI-15.json": "6c6bac2f25e4c898a811ae85e7c25017c1573d5a03f9b298a8ad605eeaa9caec",
+    "helloao/1KI-2.json": "102f4ed1c119be04543f5bf3dc4e3fe88232f20bcc72220677389039cd69be25",
+    "usfm/12-1KIengkjvcpb.usfm": "a2fa7cc95499fa7210a601d26f7e2acc790e2ebb1ccc27bd9d25926078684eb5",
+    "2KI_e4ee2987.json": "2b64c3a9324166293e11395e75a2987c3d90917739b4bb0e4950a87332b6bc4a",
+    "2KI_e4ee2987.meta.json": "6f799337948d591a693cb35e4786d7950527a7dd45ba1732ba7c45f6db4d6f5c",
+    "2KI_keys.json": "0071da55a2ce4f27639e2d3e057be60bd773bf4b59bfc63a9e2116852ba4133d",
+    "2KI_lexemes.json": "117db9649a4f21e02c59a426602f0210be0d40404efc13842e903e20344451cb",
+    "helloao/2KI-12.json": "945e5f6a812d1d56bb8560857595b6a3a08ae8e8a9819f76ea74c68195018cbd",
+    "helloao/2KI-13.json": "b6ce15f076414ca5e1f7b0b887ee34e3a0193a6c72f838c0d86f51d8ead65ce2",
+    "helloao/2KI-14.json": "ad9e1db2405e72078b1da6ac2e18e1ee2a414e3274dd3c2385853f3d5186d254",
+    "helloao/2KI-18.json": "bcca464b38b6c6bf072276c3e8ff7a203df6054c8bf157caba61fdf19851e16d",
+    "helloao/2KI-21.json": "4ee1d71106630511b4f073ee51ff690c872a9dde0d02ca85ec64db4f6393e0ba",
+    "helloao/2KI-23.json": "852dd6bc6a301e8bb468d772321001fd16babd198a9c3752985682da33fbe63a",
+    "usfm/13-2KIengkjvcpb.usfm": "820b9fcdfd8bff808dca6eecc742c33f6345c698be923b8b823bc0dfcdb439b7",
+    "1CH_67397f89.json": "2cba72239ad0025c10796d6193963beac7e87f25911f6c278f598fe91a27a49e",
+    "1CH_67397f89.meta.json": "00e84ab4e471df300560f0ceddd8f6faae5752ab0b92446dbdd2b511c2ff3b65",
+    "1CH_keys.json": "f7e81ea99c78d73eeefa36badd45a5a8e9cc717cf0427508ce4c6f1d735245ad",
+    "1CH_lexemes.json": "6e4ddf9efa4534b42b0d378dd54d8c8a330fb0aae0984b4c9ad2337ecca6f4d9",
+    "usfm/14-1CHengkjvcpb.usfm": "9df41094e30236d318b8a5948067bb1da3f5ef8765c8e021e727beea0dfaf3c1",
+    "2CH_73d0cfe6.json": "397951d324645643ec501a38b980df4bf6c85e054e6ad88560eb553e6689c843",
+    "2CH_73d0cfe6.meta.json": "363c89fd2d802b23bcb55de44d9a0c8bd3f39d1a88f7bbc5e50d0d4d743c650b",
+    "2CH_keys.json": "cfd61fcaab8bf8c4fc690e9994478e57206d8d08d1f18a95d9016648c640c814",
+    "2CH_lexemes.json": "e4d261a592fb7962ece81e6ed85747014c950ae24ee00e321c7476e7e61c6297",
+    "helloao/2CH-16.json": "dbac590da46a57c3182ea7999ebb28ee330649a2913c08321c3b6e7c08d64dd9",
+    "helloao/2CH-17.json": "b65b88ca66c3f673645c83d832cccfd9acec0037655f05ccfa87181839e13fa9",
+    "helloao/2CH-18.json": "4cc311b7d2f6c39d0b0fbf2cbadfbb22d640d9a3ede86880cfca61a04250e290",
+    "helloao/2CH-2.json": "4f88dfe58b0f0fd9d1785af13dd21826130ed8b8037760754a40b792e324223e",
+    "helloao/2CH-3.json": "2e71a0f51ffbdfdee2133118d8b1d7f1218d88209dc37a74cdc38a263eef2a3f",
+    "helloao/2CH-9.json": "a301972ec46de947f21c7b614ad342d5532ef61163bdaf1994a7c2132dfdb2c2",
+    "usfm/15-2CHengkjvcpb.usfm": "52aad5a6828df6c806df01b11b784cf56718c5bc0a329783d480cfe5f7dcea4f",
+    "EZR_6583d044.json": "41bc86d46387c05b3838679c5422eac2a70c901ccacfaa36b494a43fa8131cfb",
+    "EZR_6583d044.meta.json": "8b104eb41a65cfd7f70446321a587ad3470285cfd465650abfb0fcec7f96b125",
+    "EZR_keys.json": "3be13df27b9faae6c60fc7c407d8097d1a275062fee4c68d57588380f79a6d2d",
+    "EZR_lexemes.json": "1f30217bad4b1acff4ca38025aff295640433dd3d37d75fa50eca4f0e22be0ab",
+    "usfm/16-EZRengkjvcpb.usfm": "0895ce7b0a83bcd8a954016873c85da2838b10188998e7af20dcfff2b9268e2f",
+    "NEH_a8cd7a73.json": "332a1a359b83a2f791e689bbcfe757aa3025b4ddce1410e4eb4af186c0536b2c",
+    "NEH_a8cd7a73.meta.json": "cd3dd0b552f31e3edacbeb3eec8afc83106252071d5822ed6260550e7be968f5",
+    "NEH_keys.json": "49491a5c12606b6dd583c4a03bb7769140319050a69c025ea62ce1bceef733b7",
+    "NEH_lexemes.json": "8dc5b51d94c792cddfcf02b3c781d3dc601c5cbc34b57bb273e21ce2adf399e6",
+    "helloao/NEH-12.json": "559cf72b21803792384aa1badb42755a410a94ec4adc4f6d7ba88b1a2fcffe00",
+    "helloao/NEH-9.json": "7ff2e7aed7fe632237144ce0f9db225e7a51e3f96db90286e8e5f49064174d90",
+    "usfm/17-NEHengkjvcpb.usfm": "bf6b11b8d05d4e172f6373b5e8aae7e2d394385c809264ef2f13fa03b840ad00",
+    "EST_f1d95828.json": "1dae6f82c5f074f482676280dfe3cb079baff87bcf4ebc1ccf434a2fcc2a69cc",
+    "EST_f1d95828.meta.json": "56decfaec92e149a2c2f80286b115ad7d09a80f88272b7c3722ce460c69a7225",
+    "EST_keys.json": "4afac617612e9f44da450072d5fd90a1488f69df770a3be7e245fef86173e0a0",
+    "EST_lexemes.json": "4b5b8f204eb4c2afa4ae61b6a4900ff570612bb10bbc53c63a546073c1589e26",
+    "helloao/EST-10.json": "36cd01743c8107bc514b9af0014e192cd4621cfbc9abcd5e25fa13e4ba2760e7",
+    "helloao/EST-5.json": "717fd1a210136474d9b203a9a0e44d448b7d57ab89e036f1e50fb4ecabc8d61b",
+    "helloao/EST-8.json": "ce8018a21ac3a91f677a8b794fc12e6eceba09c687c51c8140f1d0b386387e5a",
+    "usfm/18-ESTengkjvcpb.usfm": "e9c75429d849982facc2ac3a0ac7d5fe4ab1fcc2f3352fe144895b903dbf8796",
+    "JOB_45ec2681.json": "403008d82f95ce94f6fe85897a620e636129094da0d667b10c38511a129dffbd",
+    "JOB_45ec2681.meta.json": "62b42f9e6ce9be2ec215387c829a9773da5141fa8543254d8b6af61726ba4cfd",
+    "JOB_keys.json": "f9075366a9c2292671c64d11fa5a8a36cf3ed22f748d61d15927cf70deacf8ce",
+    "JOB_lexemes.json": "3c64c1b05c8ffcba4f7544023afec824f52e62cdccce61cbd3aef0938cf953c4",
+    "usfm/19-JOBengkjvcpb.usfm": "b47705c8d6670df29e942a0002336f7a37a3930828b152a42051a387604ad711",
+    "PSA_1e804e59.json": "c77bdaf1782ec38f3a9b1e3bb2ca1bdaee61f97492ca2144102c5fa615e7d278",
+    "PSA_1e804e59.meta.json": "7c305f05b1d390303501dc07f025b624267c68b9dee69d9554961963d6e3a1ef",
+    "PSA_keys.json": "040b94721f3cd5e863a9f2ea3e2e84d890e8affa86f0fce4f102286cbb07711a",
+    "PSA_lexemes.json": "e552ed7821542ed3b5dd3af0ec0dd16d758a2253f17e472c6db0ae7badce3a10",
+    "helloao/PSA-109.json": "038e76138139d756825cd93e075ad215fe881c3b52a97f0bf754a017449664f4",
+    "helloao/PSA-129.json": "f3f4c1859afb64e8952d915ac175c41ab8784e8c8a78d284a762201b042e3225",
+    "usfm/20-PSAengkjvcpb.usfm": "9049cdbc980251f8652a8b5e87e57d5280127691a8024381068868666ae5627c",
+    "PRO_34b62eef.json": "345afe2b11a27e3c2f7557087aed49a0633f3b2c06802e01c0a269cd828e2441",
+    "PRO_34b62eef.meta.json": "33cf39d29dc3c8a2d1f3cf9dbc999522ed1ab0ea828b6c0cfafeae48f72a531b",
+    "PRO_keys.json": "b03e68947d14ffcef5ebdbb14414688d01720912de3ee890448a163515dbcf61",
+    "PRO_lexemes.json": "e35ffcc59b33f7b354ec71fd9bf58a04f23f1c366319dc05db6069c5be375f17",
+    "helloao/PRO-25.json": "8596baf0fa098a2800a5291504035a2cdc931b71c345c420d8bb3bbd625c3752",
+    "usfm/21-PROengkjvcpb.usfm": "af836fdd396f2fdf16dd866447abd85a19ed5fcc68d624620abd4b5aa950f4a0",
+    "ECC_2ac846c0.json": "371b37cb0d150627d8ee0257563a725c1137081fb4783fde42e72a47cf1ae26e",
+    "ECC_2ac846c0.meta.json": "e1cb14475e0a217de74c336fec35565ccd353d3321b1ef45ce98da3bc049a6ea",
+    "ECC_keys.json": "e913a2dfec8e97251316ffd84dca74e20fe5a905d20f6ed45a43b87c32a0c2be",
+    "ECC_lexemes.json": "d8826cecfd27cbbde350683fd5954cd5465ac3d018e4b122c5c43f3411bd1fc5",
+    "helloao/ECC-2.json": "be3f8c8a602babd5eb07c174b424f86d09bce3fe32920381bec0f24ab3fb13c8",
+    "helloao/ECC-3.json": "1501b11f319301c8c56a646c78f067e2d8eb138c762abf55cde8ad1f31bcdce8",
+    "usfm/22-ECCengkjvcpb.usfm": "1361865bb06bb662e2eae397b35969995acf23eddcf671cd0dfd517756cd1c27",
+    "SNG_e103999e.json": "dc12b78c9536a59a4918137709185a56f9bb57bf3f60611ef83f35c3eaba9e10",
+    "SNG_e103999e.meta.json": "4999aa4282025c1b5212a8cf1f90005c08417bf8cb23ffb12486482e4a201b49",
+    "SNG_keys.json": "1c6de1e60614b6bff988c1b7234dbd04c261147c0372749e94f13dd22c5713b1",
+    "SNG_lexemes.json": "9598374ab3d7c1185221e14a7b06356eff0f89e17bb3c14337cb12bc8aa227dc",
+    "helloao/SNG-3.json": "5e9ac1f742b869129d2b92d450f060865938ee9e23cf2eda4ecbbaed6cc79e5c",
+    "usfm/23-SNGengkjvcpb.usfm": "08502c08c34247b2b353127f8989bf28336eb3c8e37ab39095fc8611007780a1",
+    "ISA_b0c32808.json": "3db9205db5aac38358a982f9cf8bea4c85d5f8ec3f6ad03d209ce628fc8701dc",
+    "ISA_b0c32808.meta.json": "edd16d4084a8a57a9d54ef43e7fefa7bef3070e21715c0d7a0a63ccfee7b9cbb",
+    "ISA_keys.json": "0da6fbc646246e8155ce9eedcef52e5cc54f8ea03ce292880edfe6bd7ec9c776",
+    "ISA_lexemes.json": "b428b8fe409912d83b5e8c0be26006e49ae7a1a4bd7ff7999f4e6b8868b24417",
+    "helloao/ISA-36.json": "dc5406da7c197b2a6092e603442c2c2b5f1b39bf630d32be51dbfa587a37fbd1",
+    "helloao/ISA-37.json": "205d0aef27d272d7460f544de030293730dc596f6de6c81c674a73615960ae97",
+    "usfm/24-ISAengkjvcpb.usfm": "bb11de5cee46351bf5432a851130154a5dd4060eff6ade690664d6b47f953b11",
+    "JER_5d5f02b0.json": "9dfa31af985ea24f306c78e932de15d9378034723ef807e8a67a4acabe8c72d5",
+    "JER_5d5f02b0.meta.json": "692aea76937980c43ad7bcac38e1f3080600acfd5d0ac872e47d49f295b0d31f",
+    "JER_keys.json": "fd0bef2e7202342039bbba6ce3eb65998f7cbf2eaf1d7a5868a200977082ea7f",
+    "JER_lexemes.json": "d76ab78f8fbecf1f84c602e901986bd2f2fe14f69dc4c637e451d2b57f3f2fbb",
+    "usfm/25-JERengkjvcpb.usfm": "720916ab3f8772e831ecad5be7fcfbf11b3c16e079ae4644efa3d66b07465f99",
+    "LAM_8770adc6.json": "8db58a91ec099e8cc6f3bc4eb8110dfbf69a8a420cc013b484e0082366a9892e",
+    "LAM_8770adc6.meta.json": "0c8393c515dbd4bdb437b88e807d60c249e76b5cb83d50d9c648ebc0f398e7c5",
+    "LAM_keys.json": "a09d71390ecf81e0a44eebdc7bf4d120220a8cdbefab7ec6e0e943789f6a3dab",
+    "LAM_lexemes.json": "2d3dd0661b08473dcc7c1f879fe7ecfdcde51241d6bb90f098f095d951ee02f0",
+    "usfm/26-LAMengkjvcpb.usfm": "f35e31d54bce1b8e7564ee8925fcdc1e0003da62f80c760cef2206b136317e01",
+    "EZK_0114b426.json": "4d4a178dbc9cc40504ffdaefca4e23c25fdc3ad64f69bada5a406c9484e486c2",
+    "EZK_0114b426.meta.json": "e2646f6931ea7cd2b9e47e51a038573fb27deb4c6c86af9392fcad6cb9c3f61d",
+    "EZK_keys.json": "389eca2618d30a980947f5fde33e87f4d692fa5d317664a59b396eae01db9326",
+    "EZK_lexemes.json": "2a053e9f1e386ba20ce724174a5622d8d0659f86f9974372bb19d9f21d295eaa",
+    "helloao/EZK-13.json": "a40d8798f6480161a3041f79d5be6fac70f2c43cf49da4ec793892c001184e7b",
+    "helloao/EZK-40.json": "02df2af0bd5d5479fd02865f6f7391da53cbc7d2406ed551ae9f28f33ef35ff1",
+    "helloao/EZK-47.json": "359fc8d712b4aebc9ef2d0373090437c8350b28425979a8a55f343c64f07f7e0",
+    "helloao/EZK-8.json": "16134b2a9fa17993f7b20b913de2f3d8f812966d98ae5ee00d5a86f38f9a36f1",
+    "usfm/27-EZKengkjvcpb.usfm": "a2532a8c396ca9e76e474cbca25e866f374b7b6a2c24c0ac25a9f67cc0673294",
+    "DAN_d5418ae0.json": "0d7350b8c49c074fb527a6f8ac573323f9fe419c9f8f69f0dcca11b9d589c17a",
+    "DAN_d5418ae0.meta.json": "cf69569c92952640853bd46c8d68938a35d46d99e46eb688072bc7618c8c5a3c",
+    "DAN_keys.json": "9941672142d7ec2438407e50ca8d8010e934e00ae048abe9e219d54eeabdc70e",
+    "DAN_lexemes.json": "095279385f0986f98986ab3df57f208891293148dd74e43d563c3f08f660eb37",
+    "helloao/DAN-9.json": "e91d8728a1fd6352b1718e243780ee1ba44370f72904d23c59077ebe4afeb613",
+    "usfm/28-DANengkjvcpb.usfm": "c09f44b92c737fc6daef67928cfab4e1e1e9c798f95f46177ada9b9178b7d1e7",
+    "HOS_a8667f72.json": "4d4c7351cfa1dd37faaf968d2be72a39a00637e38b818c302c07c4ababe6e9d4",
+    "HOS_a8667f72.meta.json": "fd164e965091e1fd1fd7b057ad616e683ef84d4f6e1df8f6131f5e6072109dfd",
+    "HOS_keys.json": "fad1a77f8e0ead13927b70f21aa86b90a8368dd786c4a2b04aa22bc6b3746745",
+    "HOS_lexemes.json": "76553487af3fa573d8a8cd8e27dbd14947e9411838b4b093ba8bb8da232061bc",
+    "helloao/HOS-2.json": "d55f6338e0ae47536845c99dcaf3b179239887129aee675f99fdc3f3e98c49e6",
+    "usfm/29-HOSengkjvcpb.usfm": "d8a37b5d4ca78b16277bcb8dcc12268f20ed59f01272695d24de911951dcc054",
+    "JOL_ca6386db.json": "14d79407aef81b4fe0a7f1fb92b2d57a092ec2dd7aab7a6935a95b526ade0d69",
+    "JOL_ca6386db.meta.json": "fd90b8d69158739f04b041649939c277eb02d45d8f50704765d5fecdd10f3605",
+    "JOL_keys.json": "91edf876cc87c5ca05e27b6d826f4a4e1bef97bd47dfb97317045d1119162f88",
+    "JOL_lexemes.json": "2a6a3f210b42f662cadda52e28a5c2d5d525786fb593595847020c817fc092ae",
+    "usfm/30-JOLengkjvcpb.usfm": "c5e6712908dc1e78f940798016451f25801817251283aaf3346cc8f7eee09708",
+    "AMO_6a06dc5d.json": "fbb8b99952f18a67e92f5ec18c1d0437af8179fe8049d3138844ec60de7f537d",
+    "AMO_6a06dc5d.meta.json": "0a1b65032e6c9943d95e13fc59527c19e24889327727c3c79c67b85fe6490390",
+    "AMO_keys.json": "b2d9078f6586ca2420cfdbccfa5f5cf45166e72d2d9fa1bb60b299215ced9c27",
+    "AMO_lexemes.json": "50dd80d8954b9a95ec9041573c0500c36ffaf8890ef7a2ae3f1c33d8783867f4",
+    "usfm/31-AMOengkjvcpb.usfm": "03f32ab5e2efbeee9d096a4b5c7345b111273d8eb758ec88216f550646742a6b",
+    "OBA_126b0ba0.json": "85900933f12717b119ae0cf961e2eb53f4175405245205cf3e2cd0d164dc6903",
+    "OBA_126b0ba0.meta.json": "5dd265d8970bd5f0a28ea1fbb19bc53c3e90bcbe8a3cade3a5406015eef1ef6e",
+    "OBA_keys.json": "4ec1bc690cde022ad0f15a0130cfe546b6d6bc9cd56bb2244452c08e1b1fb978",
+    "OBA_lexemes.json": "8b60a46d2d4f04e582e29bd9342ca56f16f4267122c52b539ac4973fdebab281",
+    "usfm/32-OBAengkjvcpb.usfm": "f3a8c0843bfdda7831bd982ac1d1e0c0734f85f702058b0f32c646e10646985a",
+    "JON_ccaa6724.json": "ed84fa1a88f4b7d2243a4cedb9e6b468e7e4b9de67d8aaf2b057436ccf784711",
+    "JON_ccaa6724.meta.json": "03d74a823ca2319d42e415f9e6457e050662dbe03bdbe4c0889d59d06e8e195a",
+    "JON_keys.json": "9d25b2e6e92751daec32fccc48e39538de767d79ac2283413be19985b7be452c",
+    "JON_lexemes.json": "2aa42c5d79ecb84ef7ae10f4313705643ef026e2b7873217bb24cdb421263f0c",
+    "usfm/33-JONengkjvcpb.usfm": "b74e5ccf57ab74001945eca0365b57e7e181f0a2503b96612c98b226d46bfe94",
+    "MIC_cbc0a4a7.json": "f773eb5b8fd7a709bbdef9f9b5fbb6be6a19db43b0fadd888aacf44451e2c0dc",
+    "MIC_cbc0a4a7.meta.json": "e81cbcdf55df47c2f6e479787757c8727fb014e3084df41b33fb7c36cb9c63ca",
+    "MIC_keys.json": "585f2e2941588920e79af3055113c00d68916bd0f6f451ecc5b9104eb0edeb65",
+    "MIC_lexemes.json": "c93773d7767f5fe7364150b14a6f2dc1288c5dd74c5f8d918afe4631497448a7",
+    "usfm/34-MICengkjvcpb.usfm": "2fc81cab821bfc5b57da10e1aa3b19a66ae1256d031daf72c66ff8fbeaa5a83d",
+    "NAM_b6982b4e.json": "ead1585b4229949434c58c641817bdb6e919109da1243277f66c07c9e809a61b",
+    "NAM_b6982b4e.meta.json": "82699a37ef048789391066fff52373ff9845406a42134667d75fd0cce6bf3a56",
+    "NAM_keys.json": "a5d64d8b7d65578f926789b9190736477852a09929ac06face43636b041b3065",
+    "NAM_lexemes.json": "9cf6dfe8d58c483a5ad9807c4a83aeeb73a8ac7fa488656075e96e3fdff8ae0d",
+    "usfm/35-NAMengkjvcpb.usfm": "1f2c1c45ca02355177c9cacbeceab915ddfc65262c98dd96167185258cb9c33d",
+    "HAB_caf748ab.json": "7fecaaa541f6e7193ab2aef68c0dd1987bdd7b46155627f2a2138df9c6651d1e",
+    "HAB_caf748ab.meta.json": "8fdb6a72b17c4bdfcd0173d9bf6be9a3bd169bc6acb8dd7a05653d3ff0d53fd1",
+    "HAB_keys.json": "a7dda3545de0f0f80fb1af795b143b9afd9cd7424c26392e1b2e24b260188eac",
+    "HAB_lexemes.json": "73ca4e3ba370f816bc449d442519f67eaf72faa975e42528b065180229ac6f74",
+    "usfm/36-HABengkjvcpb.usfm": "2d46753ee108a916b0bdf9ac1c5f8d9abfddadfca5630b5416b5614c1efc36b4",
+    "ZEP_ff87d81a.json": "7e1efe3bf74a08643c19199de185e5334ba79043f7d89d11297d8c10dda98fd5",
+    "ZEP_ff87d81a.meta.json": "260b7b1ebe3eaa2c6fbcd3141cfc8bc281368576d81bddd2c86c108eb1047c49",
+    "ZEP_keys.json": "6cda97caa3b35337faf6c29638a9b0dba0cdb5de6c294682fc4fb607081449eb",
+    "ZEP_lexemes.json": "2554d4a57fa6e8d16d33b2265d5ee726f15b2a17b9471fe69bf07d51b743a204",
+    "usfm/37-ZEPengkjvcpb.usfm": "d44d13f8e4b8dca733e9b5d0784703514bad64455cff3c97e8cec538be455f17",
+    "HAG_cfd6657f.json": "cd54e56552da2101196a10503c3d3c934e7af2064eea32b154aaf9c8cbc07d99",
+    "HAG_cfd6657f.meta.json": "ad7b5418757de8198e124038ad9f2d2fcf30c1c4d2daf65ffdee3eef6b284843",
+    "HAG_keys.json": "2ce57f7e73a8f113799dbb8e90f0684b3ad8f510fea4dfabceafebdc71644f81",
+    "HAG_lexemes.json": "ea14f1d91d7dbb17d742be84bad06444d9d276943bd98555d7e243f81b957232",
+    "usfm/38-HAGengkjvcpb.usfm": "cc18a81dda45f71bcce0ebef1c3dd2c22c65fecb345ddd6bb3a3b1e1df833ec6",
+    "ZEC_9a7b28c5.json": "bcd29d6c209b09afc9f3d77f3f61e6242a5ef4df42419d22a20bee2e8914f8eb",
+    "ZEC_9a7b28c5.meta.json": "8b11893611c34681bf151d9768b7b2a258330083fc03098b6ad86bd5aa8f3651",
+    "ZEC_keys.json": "4312fabbf331515a0cda8aa00f9dee79079bda7f0c63b6028fec2ea018506f1c",
+    "ZEC_lexemes.json": "433756ceed409a33ff327955ae30b487e0c7b1a5af938da35a4f231a1ad8bbee",
+    "helloao/ZEC-14.json": "d54e806f9bb724802b8a2e29b1333c52c098dce15a4a252a106363b25ad7984d",
+    "usfm/39-ZECengkjvcpb.usfm": "efb764dd3c7161a63fde7532dfe303f4e294490f202ea81776288e0877b04747",
+    "MAL_dee01d0c.json": "7b5ea3fc8f2ad7151bcba99a6d71f311686c7233f639dbc8a3147edeaef90d87",
+    "MAL_dee01d0c.meta.json": "a743186fa1ded1c273e420e95e3f652ae4447afbf03a11df5635e69887dafcb3",
+    "MAL_keys.json": "3e3398ee754abc3cdfff19c3397189f7aaf1432fca8ded0f2985a3a1b9d13b84",
+    "MAL_lexemes.json": "6930b7f0fd1d63617bfafdd4df0b7ec876342da06957d74bd2c6d978ff889421",
+    "usfm/40-MALengkjvcpb.usfm": "f34e3d201b916f8534321c056c568620a9d0088acf19ab4d47eb52b0a5da6b6e"
+  }
+}

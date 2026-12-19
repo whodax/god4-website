@@ -1,0 +1,31 @@
+{
+  "runtime": "3a0b3a807d18797a046f634904f4d596e79383c1",
+  "outputFilesIncludingControls": 18271,
+  "controlFiles": 2,
+  "deployableStaticAssets": 18269,
+  "effectiveBuildGuardMargin": 1729,
+  "staticAssetMargin": 1731,
+  "addedOutputsSinceShell125": 2342,
+  "currentLegacyAlignmentJsonFiles": 14602,
+  "retainedV1Files": 14,
+  "boundedV2Files": 1187,
+  "otherStaticAssets": 2466,
+  "allNineEditionChapterCount": 10846,
+  "replacementScenario": {
+    "staticAssets": 13324,
+    "outputFilesIncludingControls": 13326,
+    "effectiveMargin": 6674,
+    "assumptions": "Conditional only: replace all legacy alignment JSON and v1 JSON with 10846 chapter bodies, nine edition indexes, one provenance and one notice, retaining native witnesses/component notices and other required assets. No retirement or deletion implemented; recovery and linguistic gates remain."
+  },
+  "allNineIndefiniteCoexistenceOutputs": 27941,
+  "largestStaticAsset": {
+    "path": "js/bible/dra.js",
+    "bytes": 4761720
+  },
+  "largestPackageBytes": 553646,
+  "buildDurationMs": 268536,
+  "guard": 20000,
+  "paidHosting": false,
+  "r2": false,
+  "limitEvidence": "https://developers.cloudflare.com/pages/platform/limits/"
+}

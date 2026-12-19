@@ -1,0 +1,964 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "matthew",
+      "chapter": 1,
+      "verse": 6,
+      "verseText": "And Jesse begat David the king; and David the king begat Solomon of her [that had been the wife] of Urias;"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 0,
+        "surface": "ιεσσαι",
+        "strongsNumber": "G2421",
+        "morphology": "N-PRI",
+        "lemma": "Ἰεσσαί",
+        "transliteration": "Iessaí",
+        "pronunciation": null,
+        "definition": "Jessæ (i.e. Jishai), an Israelite",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 1,
+        "surface": "δε",
+        "strongsNumber": "G1161",
+        "morphology": "CONJ",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "definition": "but, and, etc.",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 2,
+        "surface": "εγεννησεν",
+        "strongsNumber": "G1080",
+        "morphology": "V-AAI-3S",
+        "lemma": "γεννάω",
+        "transliteration": "gennáō",
+        "pronunciation": null,
+        "definition": "to procreate (properly, of the father, but by extension of the mother); figuratively, to regenerate",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 3,
+        "surface": "τον",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 4,
+        "surface": "δαβιδ",
+        "strongsNumber": "G1138",
+        "morphology": "N-PRI",
+        "lemma": "Δαβίδ",
+        "transliteration": "Dabíd",
+        "pronunciation": null,
+        "definition": "Dabid (i.e. David), the Israelite king",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 5,
+        "surface": "τον",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 6,
+        "surface": "βασιλεα",
+        "strongsNumber": "G935",
+        "morphology": "N-ASM",
+        "lemma": "βασιλεύς",
+        "transliteration": "basileús",
+        "pronunciation": null,
+        "definition": "a sovereign (abstractly, relatively, or figuratively)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 7,
+        "surface": "δαβιδ",
+        "strongsNumber": "G1138",
+        "morphology": "N-PRI",
+        "lemma": "Δαβίδ",
+        "transliteration": "Dabíd",
+        "pronunciation": null,
+        "definition": "Dabid (i.e. David), the Israelite king",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 8,
+        "surface": "δε",
+        "strongsNumber": "G1161",
+        "morphology": "CONJ",
+        "lemma": "δέ",
+        "transliteration": "dé",
+        "pronunciation": null,
+        "definition": "but, and, etc.",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 9,
+        "surface": "ο",
+        "strongsNumber": "G3588",
+        "morphology": "T-NSM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 10,
+        "surface": "βασιλευς",
+        "strongsNumber": "G935",
+        "morphology": "N-NSM",
+        "lemma": "βασιλεύς",
+        "transliteration": "basileús",
+        "pronunciation": null,
+        "definition": "a sovereign (abstractly, relatively, or figuratively)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 11,
+        "surface": "εγεννησεν",
+        "strongsNumber": "G1080",
+        "morphology": "V-AAI-3S",
+        "lemma": "γεννάω",
+        "transliteration": "gennáō",
+        "pronunciation": null,
+        "definition": "to procreate (properly, of the father, but by extension of the mother); figuratively, to regenerate",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 12,
+        "surface": "τον",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 13,
+        "surface": "σολομωντα",
+        "strongsNumber": "G4672",
+        "morphology": "N-ASM",
+        "lemma": "Σολομών",
+        "transliteration": "Solomṓn",
+        "pronunciation": null,
+        "definition": "Solomon (i.e. Shelomoh), the son of David",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 14,
+        "surface": "εκ",
+        "strongsNumber": "G1537",
+        "morphology": "PREP",
+        "lemma": "ἐκ",
+        "transliteration": "ek",
+        "pronunciation": null,
+        "definition": "literal or figurative; direct or remote)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 15,
+        "surface": "της",
+        "strongsNumber": "G3588",
+        "morphology": "T-GSF",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 16,
+        "surface": "του",
+        "strongsNumber": "G3588",
+        "morphology": "T-GSM",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "partOfSpeech": null
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "source": "Textus Receptus, Maurice A. Robinson's parsed edition (33af6e9361f8db0afd353714d05c75f44e5555b9)",
+        "bookId": "matthew",
+        "chapter": 1,
+        "verse": 6,
+        "tokenIndex": 17,
+        "surface": "ουριου",
+        "strongsNumber": "G3774",
+        "morphology": "N-GSM",
+        "lemma": "Οὐρίας",
+        "transliteration": "Ourías",
+        "pronunciation": null,
+        "definition": "Urias (i.e. Urijah), a Hittite",
+        "partOfSpeech": null
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "and",
+        "displayWord": "And",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "And",
+          "definition": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+          "partOfSpeech": "conjunction",
+          "definitions": [
+            {
+              "text": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "In order to; -- used instead of the infinitival to, especially after try, come, go. At least to try and teach the erring soul. Milton.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "It is sometimes, in old songs, a mere expletive. When that I was and a little tiny boy. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "If; though. See An, conj. [Obs.] Chaucer. As they will set an house on fire, and it were but to roast their eggs. Bacon. And so forth, and others; and the rest; and similar things; and other things or ingredients. The abbreviation, etc. (et cetera), or &c., is usually read and so forth.",
+              "partOfSpeech": "conjunction"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 4,
+        "end": 9,
+        "term": "jesse",
+        "displayWord": "Jesse",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A david's father identified as a child of Obed from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "term": "begat",
+        "displayWord": "begat",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Became the father of the person named next in this genealogy.",
+          "source": "Scripture context · Greek gennao (G1080)"
+        }
+      },
+      {
+        "start": 16,
+        "end": 21,
+        "term": "david",
+        "displayWord": "David",
+        "owners": [
+          3,
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "unavailable",
+          "word": "David",
+          "message": "Definition not available yet."
+        }
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          5,
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "term": "king",
+        "displayWord": "king",
+        "owners": [
+          5,
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "king",
+          "definition": "a male sovereign; ruler of a kingdom. a very wealthy or powerful businessperson. preeminence in a particular category or group or field.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 32,
+        "end": 35,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "and",
+          "definition": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+          "partOfSpeech": "conjunction",
+          "definitions": [
+            {
+              "text": "A particle which expresses the relation of connection or addition. It is used to conjoin a word with a word, a clause with a clause, or a sentence with a sentence. women,\" that is, two very different sorts of women. (b) By a rhetorical figure, notions, one of which is modificatory of the other, are connected by and; as, \"the tediousness and process of my travel,\" that is, the tedious process, etc.; \"thy fair and outward character,\" that is, thy outwardly fair character, Schmidt's Shak. Lex.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "In order to; -- used instead of the infinitival to, especially after try, come, go. At least to try and teach the erring soul. Milton.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "It is sometimes, in old songs, a mere expletive. When that I was and a little tiny boy. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "If; though. See An, conj. [Obs.] Chaucer. As they will set an house on fire, and it were but to roast their eggs. Bacon. And so forth, and others; and the rest; and similar things; and other things or ingredients. The abbreviation, etc. (et cetera), or &c., is usually read and so forth.",
+              "partOfSpeech": "conjunction"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "term": "david",
+        "displayWord": "David",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A king identified as a child of Jesse and Nahash from the tribe of Judah.",
+          "source": "Scripture context · STEP Bible"
+        }
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "the",
+          "definition": "See Thee. [Obs.] Chaucer. Milton.",
+          "partOfSpeech": "verb",
+          "definitions": [
+            {
+              "text": "See Thee. [Obs.] Chaucer. Milton.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "text": "A word placed before nouns to limit or individualize their meaning. form of that. When placed before adjectives and participles, it converts them into abstract nouns; as, the sublime and the beautiful. Burke. The is used regularly before many proper names, as of rivers, oceans, ships, etc.; as, the Nile, the Atlantic, the Great Eastern, the West Indies, The Hague. The with an epithet or ordinal number often follows a proper name; as, Alexander the Great; Napoleon the Third. The may be employed to individualize a particular kind or species; as, the grasshopper shall be a burden. Eccl. xii. 5.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "By that; by how much; by so much; on that account; -- used before comparatives; as, the longer we continue in sin, the more difficult it is to reform. \"Yet not the more cease I.\" Milton. So much the rather thou, Celestial Light, Shine inward, and the mind through all her powers Irradiate. Milton.",
+              "partOfSpeech": "adverb"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "obsolete-label:-1.5",
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "term": "king",
+        "displayWord": "king",
+        "owners": [
+          9,
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "king",
+          "definition": "a male sovereign; ruler of a kingdom. a very wealthy or powerful businessperson. preeminence in a particular category or group or field.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "term": "begat",
+        "displayWord": "begat",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb",
+          "definition": "Became the father of the person named next in this genealogy.",
+          "source": "Scripture context · Greek gennao (G1080)"
+        }
+      },
+      {
+        "start": 57,
+        "end": 64,
+        "term": "solomon",
+        "displayWord": "Solomon",
+        "owners": [
+          12,
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "Solomon",
+          "definition": "One of the kings of Israel, noted for his superior wisdom and magnificent reign; hence, a very wise man. plant of the genus Polygonatum, having simple erect or curving stems rising from thick and knotted rootstocks, and with white or greenish nodding flowers. The commonest European species is Polygonatum multiflorum. P. biflorum and P. giganteum are common in the Eastern United States. See Illust. of Rootstock. False Solomon's seal (Bot.), any plant of the liliaceous genus Smilacina having small whitish flowers in terminal racemes or panicles.",
+          "partOfSpeech": "noun",
+          "definitions": [
+            {
+              "text": "One of the kings of Israel, noted for his superior wisdom and magnificent reign; hence, a very wise man. plant of the genus Polygonatum, having simple erect or curving stems rising from thick and knotted rootstocks, and with white or greenish nodding flowers. The commonest European species is Polygonatum multiflorum. P. biflorum and P. giganteum are common in the Eastern United States. See Illust. of Rootstock. False Solomon's seal (Bot.), any plant of the liliaceous genus Smilacina having small whitish flowers in terminal racemes or panicles.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "context-overlap:+1.25",
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 65,
+        "end": 67,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          14
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "of",
+          "definition": "In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as:",
+          "partOfSpeech": "preposition",
+          "definitions": [
+            {
+              "text": "In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as:",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting that from which anything proceeds; indicating origin, source, descent, and the like; as, he is of a race of kings; he is of noble blood. That holy thing which shall be born of thee shall be called the Son of God. Luke i. 35. I have received of the Lord that which also I delivered unto you. 1 Cor. xi. 23.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting possession or ownership, or the relation of subject to attribute; as, the apartment of the consul: the power of the king; a man of courage; the gate of heaven. \"Poor of spirit.\" Macaulay.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting the material of which anything is composed, or that which it contains; as, a throne of gold; a sword of steel; a wreath of mist; a cup of water.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting part of an aggregate or whole; belonging to a number or quantity mentioned; out of; from amongst; as, of this little he had some to spare; some of the mines were unproductive; most of the company. It is of the Lord's mercies that we are not consumed. Lam. iii. 22. It is a duty to communicate of those blessings we have received. Franklin.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting that by which a person or thing is actuated or impelled; also, the source of a purpose or action; as, they went of their own will; no body can move of itself; he did it of necessity. For it was of the Lord to harden their hearts. Josh. xi. 20.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting reference to a thing; about; concerning; relating to; as, to boast of one's achievements. Knew you of this fair work Shak.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting nearness or distance, either in space or time; from; as, within a league of the town; within an hour of the appointed time.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting identity or equivalence; -- used with a name or appellation, and equivalent to the relation of apposition; as, the continent of America; the city of Rome; the Island of Cuba.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting the agent, or person by whom, or thing by which, anything is, or is done; by. And told to her of [by] some. Chaucer. He taught in their synagogues, being glorified of all. Luke iv. 15. [Jesus] being forty days tempted of the devil. Luke iv. 1, 2. nearly obsolete.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting relation to place or time; belonging to, or connected with; as, men of Athens; the people of the Middle Ages; in the days of Herod.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting passage from one state to another; from. [Obs.] \"O miserable of happy.\" Milton.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "During; in the course of. Not be seen to wink of all the day. Shak. My custom always of the afternoon. Shak. of God\" may mean, our love for God, or God's love for us. in off, the same word differently written for distinction. But this radical sense disappears in most of its application; as, a man of genius; a man of rare endowments; a fossil of a red color, or of an hexagonal figure; he lost all hope of relief; an affair of the cabinet; he is a man of decayed fortune; what is the price of corn In these and similar phrases, of denotes property or possession, or a relation of some sort involving connection. These applications, however all proceeded from the same primary sense. That which proceeds from, or is produced by, a person or thing, either has had, or still has, a close connection with the same; and hence the word was applied to cases of mere connection, not involving at all the idea of separation. Of consequence, of importance, value, or influence. spontaneously. Why, knows not Montague, that of itself England is safe, if true within itself Shak.",
+              "partOfSpeech": "preposition"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 68,
+        "end": 71,
+        "term": "her",
+        "displayWord": "her",
+        "owners": [
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "her",
+          "definition": "The form of the objective and the possessive case of the personal pronoun she; as, I saw her with her purse out. in agrees is not given, but implied. \"And what his fortune wanted, hers could mend.\" Dryden.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "The form of the objective and the possessive case of the personal pronoun she; as, I saw her with her purse out. in agrees is not given, but implied. \"And what his fortune wanted, hers could mend.\" Dryden.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "Of them; their. [Obs.] Piers Plowman. On here bare knees adown they fall. Chaucer.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [
+            "I",
+            "I myself",
+            "alter",
+            "alter ego",
+            "alterum",
+            "better self",
+            "ego",
+            "ethical self",
+            "female",
+            "female being",
+            "he",
+            "herself"
+          ],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 97,
+        "end": 99,
+        "term": "of",
+        "displayWord": "of",
+        "owners": [
+          16,
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "of",
+          "definition": "In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as:",
+          "partOfSpeech": "preposition",
+          "definitions": [
+            {
+              "text": "In a general sense, from, or out from; proceeding from; belonging to; relating to; concerning; -- used in a variety of applications; as:",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting that from which anything proceeds; indicating origin, source, descent, and the like; as, he is of a race of kings; he is of noble blood. That holy thing which shall be born of thee shall be called the Son of God. Luke i. 35. I have received of the Lord that which also I delivered unto you. 1 Cor. xi. 23.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting possession or ownership, or the relation of subject to attribute; as, the apartment of the consul: the power of the king; a man of courage; the gate of heaven. \"Poor of spirit.\" Macaulay.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting the material of which anything is composed, or that which it contains; as, a throne of gold; a sword of steel; a wreath of mist; a cup of water.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting part of an aggregate or whole; belonging to a number or quantity mentioned; out of; from amongst; as, of this little he had some to spare; some of the mines were unproductive; most of the company. It is of the Lord's mercies that we are not consumed. Lam. iii. 22. It is a duty to communicate of those blessings we have received. Franklin.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting that by which a person or thing is actuated or impelled; also, the source of a purpose or action; as, they went of their own will; no body can move of itself; he did it of necessity. For it was of the Lord to harden their hearts. Josh. xi. 20.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting reference to a thing; about; concerning; relating to; as, to boast of one's achievements. Knew you of this fair work Shak.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting nearness or distance, either in space or time; from; as, within a league of the town; within an hour of the appointed time.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting identity or equivalence; -- used with a name or appellation, and equivalent to the relation of apposition; as, the continent of America; the city of Rome; the Island of Cuba.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting the agent, or person by whom, or thing by which, anything is, or is done; by. And told to her of [by] some. Chaucer. He taught in their synagogues, being glorified of all. Luke iv. 15. [Jesus] being forty days tempted of the devil. Luke iv. 1, 2. nearly obsolete.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting relation to place or time; belonging to, or connected with; as, men of Athens; the people of the Middle Ages; in the days of Herod.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Denoting passage from one state to another; from. [Obs.] \"O miserable of happy.\" Milton.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "During; in the course of. Not be seen to wink of all the day. Shak. My custom always of the afternoon. Shak. of God\" may mean, our love for God, or God's love for us. in off, the same word differently written for distinction. But this radical sense disappears in most of its application; as, a man of genius; a man of rare endowments; a fossil of a red color, or of an hexagonal figure; he lost all hope of relief; an affair of the cabinet; he is a man of decayed fortune; what is the price of corn In these and similar phrases, of denotes property or possession, or a relation of some sort involving connection. These applications, however all proceeded from the same primary sense. That which proceeds from, or is produced by, a person or thing, either has had, or still has, a close connection with the same; and hence the word was applied to cases of mere connection, not involving at all the idea of separation. Of consequence, of importance, value, or influence. spontaneously. Why, knows not Montague, that of itself England is safe, if true within itself Shak.",
+              "partOfSpeech": "preposition"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "term": "urias",
+        "displayWord": "Urias",
+        "owners": [
+          16,
+          17
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-tr/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV CrossWire and Robinson's Textus Receptus"
+        ],
+        "explanation": {
+          "status": "unavailable",
+          "word": "Urias",
+          "message": "Definition not available yet."
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-99-kjv-adjudication.md"
+  }
+]

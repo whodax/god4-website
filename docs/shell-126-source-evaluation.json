@@ -1,0 +1,36 @@
+{
+  "url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+  "sha256": "c19b1388f8b53cf4511b92734d83bd4a388bd628b7095a80ca1845e84703cfb1",
+  "archiveEntries": 72,
+  "usfmFiles": 68,
+  "alignmentMilestones": 0,
+  "strongAttributes": 683872,
+  "license": "Public domain WEB text; trademark conditions retained; metadata quality is a separate question",
+  "counterexamples": [
+    {
+      "passage": "Genesis 1:1",
+      "english": "God",
+      "archiveStrong": "H8064",
+      "installedNativeIdentity": "H430",
+      "disposition": "confirmed mismatched lexical identity"
+    },
+    {
+      "passage": "Genesis 1:1",
+      "english": "earth",
+      "archiveStrong": "H8064",
+      "installedNativeIdentity": "H776",
+      "disposition": "confirmed mismatched lexical identity"
+    }
+  ],
+  "ownershipDecision": "Excluded as ownership evidence",
+  "errorRate": null,
+  "errorRateQualification": "Counterexamples do not measure the corpus error rate",
+  "threeJohn": {
+    "archiveVerseCount": 14,
+    "archiveLastVerse": 14,
+    "archiveVerse14Text": "but I hope to see you soon. Then we will speak face to face. Peace be to you. The friends greet you. Greet the friends by name.",
+    "installedVerseCount": 14,
+    "installedVerse14Text": "but I hope to see you soon. Then we will speak face to face.",
+    "finding": "Greeting paragraph is present under source verse 14, absent from installed Reader verse 14; original cause unconfirmed. Not a source verse-15 claim. Reader text preserved; reconciliation outstanding."
+  }
+}

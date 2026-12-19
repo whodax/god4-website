@@ -1,0 +1,1517 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "habakkuk",
+      "chapter": 1,
+      "verse": 1,
+      "verseText": "The burden which Habakkuk the prophet did see."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H4853",
+        "language": "hebrew",
+        "lemma": "מַשָּׂא",
+        "transliteration": "massâʼ",
+        "pronunciation": "mas-saw'",
+        "partOfSpeech": null,
+        "definition": "a burden; specifically, tribute, or (abstractly) porterage; figuratively, an utterance, chiefly adoom, especially singing; mental, desire",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 0,
+        "surface": "הַ/מַּשָׂא֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H834",
+        "language": "hebrew",
+        "lemma": "אֲשֶׁר",
+        "transliteration": "ʼăsher",
+        "pronunciation": "ash-er'",
+        "partOfSpeech": null,
+        "definition": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+        "morphology": "HTr",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 1,
+        "surface": "אֲשֶׁ֣ר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2372",
+        "language": "hebrew",
+        "lemma": "חָזָה",
+        "transliteration": "châzâh",
+        "pronunciation": "khaw-zaw'",
+        "partOfSpeech": null,
+        "definition": "to gaze at; mentally to perceive, contemplate (with pleasure); specifically, to have avision of",
+        "morphology": "HVqp3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 2,
+        "surface": "חָזָ֔ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2265",
+        "language": "hebrew",
+        "lemma": "חֲבַקּוּק",
+        "transliteration": "Chăbaqqûwq",
+        "pronunciation": "khab-ak-kook'",
+        "partOfSpeech": null,
+        "definition": "Chabakkuk, the prophet",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 3,
+        "surface": "חֲבַקּ֖וּק"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5030",
+        "language": "hebrew",
+        "lemma": "נָבִיא",
+        "transliteration": "nâbîyʼ",
+        "pronunciation": "naw-bee'",
+        "partOfSpeech": null,
+        "definition": "a prophet or (generally) inspired man",
+        "morphology": "HTd/Ncmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 1,
+        "verse": 1,
+        "tokenIndex": 4,
+        "surface": "הַ/נָּבִֽיא"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+          "source": "Scripture grammar · Hebrew"
+        }
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "term": "burden",
+        "displayWord": "burden",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophetic message or oracle received by Habakkuk.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "term": "which",
+        "displayWord": "which",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun or clause marker",
+          "definition": "Introduces how Habakkuk received the message.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "term": "habakkuk",
+        "displayWord": "Habakkuk",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "A prophet from the time of the Divided Monarchy.",
+          "source": "Scripture context · STEP Bible"
+        }
+      },
+      {
+        "start": 26,
+        "end": 29,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The prophet who received and reports the message.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "term": "prophet",
+        "displayWord": "prophet",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/corpus/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire KJV with Clear.Bible and unfoldingWord Hebrew positions (Hebrew witness)"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "Male person speaking on behalf of a deity.",
+          "source": "Scripture context · UBS semantic dictionary"
+        }
+      },
+      {
+        "start": 38,
+        "end": 41,
+        "term": "did",
+        "displayWord": "did",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Received or saw the message in a vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "term": "see",
+        "displayWord": "see",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "Received or saw the message in a vision.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-107-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "habakkuk",
+      "chapter": 2,
+      "verse": 12,
+      "verseText": "Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1945",
+        "language": "hebrew",
+        "lemma": "הוֹי",
+        "transliteration": "hôwy",
+        "pronunciation": "hoh'ee",
+        "partOfSpeech": null,
+        "definition": "oh!",
+        "morphology": "HTj",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 0,
+        "surface": "ה֛וֹי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1129",
+        "language": "hebrew",
+        "lemma": "בָּנָה",
+        "transliteration": "bânâh",
+        "pronunciation": "baw-naw'",
+        "partOfSpeech": null,
+        "definition": "to build (literally and figuratively)",
+        "morphology": "HVqrmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 1,
+        "surface": "בֹּנֶ֥ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5892",
+        "language": "hebrew",
+        "lemma": "עִיר",
+        "transliteration": "ʻîyr",
+        "pronunciation": "eer",
+        "partOfSpeech": null,
+        "definition": "a city (a place guarded by waking or a watch) in the widest sense (even of a mere encampment or post)",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 2,
+        "surface": "עִ֖יר"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1818",
+        "language": "hebrew",
+        "lemma": "דָּם",
+        "transliteration": "dâm",
+        "pronunciation": "dawm",
+        "partOfSpeech": null,
+        "definition": "blood (as that which when shed causes death) of man or an animal; by analogy, the juice of the grape; figuratively (especially in the plural) bloodshed (i.e. drops of blood)",
+        "morphology": "HR/Ncmpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 3,
+        "surface": "בְּ/דָמִ֑ים"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3559",
+        "language": "hebrew",
+        "lemma": "כּוּן",
+        "transliteration": "kûwn",
+        "pronunciation": "koon",
+        "partOfSpeech": null,
+        "definition": "properly, to be erect (i.e. stand perpendicular); hence (causatively) to set up, in a great variety of applications, whether literal (establish, fix, prepare, apply), or figurative (appoint, render sure, proper or prosperous)",
+        "morphology": "HC/Voq3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 4,
+        "surface": "וְ/כוֹנֵ֥ן"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7151",
+        "language": "hebrew",
+        "lemma": "קִרְיָה",
+        "transliteration": "qiryâh",
+        "pronunciation": "kir-yaw'",
+        "partOfSpeech": null,
+        "definition": "building; a city",
+        "morphology": "HNcfsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 5,
+        "surface": "קִרְיָ֖ה"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5766",
+        "language": "hebrew",
+        "lemma": "עֶוֶל",
+        "transliteration": "ʻevel",
+        "pronunciation": "eh'-vel",
+        "partOfSpeech": null,
+        "definition": "(moral) evil",
+        "morphology": "HR/Ncbsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 2,
+        "verse": 12,
+        "tokenIndex": 6,
+        "surface": "בְּ/עַוְלָֽה"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "woe",
+        "displayWord": "Woe",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "interjection",
+          "definition": "Announces judgment against the builder described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "interjection",
+          "definition": "Announces judgment against the builder described next.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "term": "him",
+        "displayWord": "him",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The person who constructs a settlement.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The person who constructs a settlement.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "term": "buildeth",
+        "displayWord": "buildeth",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "pronoun",
+          "definition": "The person who constructs a settlement.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces a settlement with a, while Hebrew uses a bare noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "term": "town",
+        "displayWord": "town",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The settlement built by a violent ruler.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "term": "with",
+        "displayWord": "with",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "By means of killing and shedding blood.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "term": "blood",
+        "displayWord": "blood",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "By means of killing and shedding blood.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 44,
+        "end": 47,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And sets up or founds a city.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "term": "stablisheth",
+        "displayWord": "stablisheth",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And sets up or founds a city.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 60,
+        "end": 61,
+        "term": "a",
+        "displayWord": "a",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces a city with a, while Hebrew has a bare noun.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "term": "city",
+        "displayWord": "city",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic clause scope and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun",
+          "definition": "The city founded through wrongdoing.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 67,
+        "end": 69,
+        "term": "by",
+        "displayWord": "by",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "By means of injustice and harmful conduct.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 70,
+        "end": 78,
+        "term": "iniquity",
+        "displayWord": "iniquity",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "By means of injustice and harmful conduct.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-107-kjv-book-sources.json"
+  },
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "habakkuk",
+      "chapter": 3,
+      "verse": 19,
+      "verseText": "The LORD God [is] my strength, and he will make my feet like hinds’ [feet], and he will make me to walk upon mine high places. To the chief singer on my stringed instruments."
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "H3069",
+        "language": "hebrew",
+        "lemma": "יְהֹוִה",
+        "transliteration": "Yᵉhôvih",
+        "pronunciation": "yeh-ho-vee'",
+        "partOfSpeech": null,
+        "definition": "{YHWH}",
+        "morphology": "HNp",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 0,
+        "surface": "יְהוִ֤הּ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H136",
+        "language": "hebrew",
+        "lemma": "אֲדֹנָי",
+        "transliteration": "ʼĂdônây",
+        "pronunciation": "ad-o-noy'",
+        "partOfSpeech": null,
+        "definition": "the Lord (used as a proper name of God only)",
+        "morphology": "HNcmpc/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 1,
+        "surface": "אֲדֹנָ/י֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H2428",
+        "language": "hebrew",
+        "lemma": "חַיִל",
+        "transliteration": "chayil",
+        "pronunciation": "khah'-yil",
+        "partOfSpeech": null,
+        "definition": "probably a force, whether of men, means or other resources; an army, wealth, virtue, valor, strength",
+        "morphology": "HNcmsc/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 2,
+        "surface": "חֵילִ֔/י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7760",
+        "language": "hebrew",
+        "lemma": "שׂוּם",
+        "transliteration": "sûwm",
+        "pronunciation": "soom",
+        "partOfSpeech": null,
+        "definition": "to put (used in a great variety of applications, literal, figurative, inferentially, and elliptically)",
+        "morphology": "HC/Vqw3ms",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 3,
+        "surface": "וַ/יָּ֤שֶׂם"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H7272",
+        "language": "hebrew",
+        "lemma": "רֶגֶל",
+        "transliteration": "regel",
+        "pronunciation": "reh'-gel",
+        "partOfSpeech": null,
+        "definition": "a foot (as used in walking); by implication, a step; by euphemistically the pudenda",
+        "morphology": "HNcfdc/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 4,
+        "surface": "רַגְלַ/י֙"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H355",
+        "language": "hebrew",
+        "lemma": "אַיָּלָה",
+        "transliteration": "ʼayâlâh",
+        "pronunciation": "ah-yaw-law'",
+        "partOfSpeech": null,
+        "definition": "a doe or female deer",
+        "morphology": "HRd/Ncfpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 5,
+        "surface": "כָּֽ/אַיָּל֔וֹת"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5921",
+        "language": "hebrew",
+        "lemma": "עַל",
+        "transliteration": "ʻal",
+        "pronunciation": "al",
+        "partOfSpeech": null,
+        "definition": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+        "morphology": "HC/R",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 6,
+        "surface": "וְ/עַ֥ל"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1116",
+        "language": "hebrew",
+        "lemma": "בָּמָה",
+        "transliteration": "bâmâh",
+        "pronunciation": "bam-maw'",
+        "partOfSpeech": null,
+        "definition": "an elevation",
+        "morphology": "HNcfpc/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 7,
+        "surface": "בָּמוֹתַ֖/י"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H1869",
+        "language": "hebrew",
+        "lemma": "דָּרַךְ",
+        "transliteration": "dârak",
+        "pronunciation": "daw-rak'",
+        "partOfSpeech": null,
+        "definition": "to tread; by implication, to walk; also to string abow (by treading on it in bending)",
+        "morphology": "HVhi3ms/Sp1cs",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 8,
+        "surface": "יַדְרִכֵ֑/נִי"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5329",
+        "language": "hebrew",
+        "lemma": "נָצַח",
+        "transliteration": "nâtsach",
+        "pronunciation": "naw-tsakh'",
+        "partOfSpeech": null,
+        "definition": "properly, to glitter from afar, i.e. to be eminent (as a superintendent, especially of the Temple services and its music); to be permanent",
+        "morphology": "HRd/Vprmsa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 9,
+        "surface": "לַ/מְנַצֵּ֖חַ"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "H5058",
+        "language": "hebrew",
+        "lemma": "נְגִינָה",
+        "transliteration": "nᵉgîynâh",
+        "pronunciation": "neg-ee-naw'",
+        "partOfSpeech": null,
+        "definition": "properly, instrumental music; by implication, a stringed instrument; by extension, a poem set to music; specifically, an epigram",
+        "morphology": "HR/Ncfpa",
+        "source": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0), revision 3d15126fb1ef74867fc1434be1942e837932691f; Westminster Leningrad Codex public domain; James Strong, A Concise Dictionary of the Words in the Hebrew Bible, Hunt & Eaton, 1894; electronic editing by David Instone-Brewer and David Troidl; Strong work declared public domain in Open Scriptures StrongHebrewG.xml, selected ID/headword/transliteration/pronunciation/explanation fields only, revision 0acd2f251c2d35ff8db2dece4e0593979d3ac223; TWOT and other lexical fields excluded; adapted with KJV verse numbering and without variant notes. License https://creativecommons.org/licenses/by/4.0/",
+        "bookId": "habakkuk",
+        "chapter": 3,
+        "verse": 19,
+        "tokenIndex": 10,
+        "surface": "בִּ/נְגִינוֹתָֽי"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "the",
+        "displayWord": "The",
+        "owners": [],
+        "evidence": [],
+        "evidenceTitles": [],
+        "explanation": {
+          "partOfSpeech": "article",
+          "definition": "English introduces the divine title with an article.",
+          "source": "Scripture context · KJV implicit rendering"
+        }
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "term": "lord",
+        "displayWord": "LORD",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "YHWH, the source of Habakkuk’s strength.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "term": "god",
+        "displayWord": "God",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "proper noun",
+          "definition": "God addressed by the title Lord or Sovereign.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "term": "my",
+        "displayWord": "my",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with verified Hebrew or Aramaic sequence and morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The strength Habakkuk receives from God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "term": "strength",
+        "displayWord": "strength",
+        "owners": [
+          2
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The strength Habakkuk receives from God.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And God equips Habakkuk for secure footing.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And God equips Habakkuk for secure footing.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "term": "will",
+        "displayWord": "will",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And God equips Habakkuk for secure footing.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "term": "make",
+        "displayWord": "make",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "And God equips Habakkuk for secure footing.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 48,
+        "end": 50,
+        "term": "my",
+        "displayWord": "my",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feet of Habakkuk, compared with those of deer.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "term": "feet",
+        "displayWord": "feet",
+        "owners": [
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "The feet of Habakkuk, compared with those of deer.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "term": "like",
+        "displayWord": "like",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with independently positioned Hebrew or Aramaic evidence including the Open English Translation"
+        ],
+        "explanation": {
+          "partOfSpeech": "whole expression",
+          "definition": "Like female deer, which move surely across difficult ground.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "term": "hinds",
+        "displayWord": "hinds",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "whole expression",
+          "definition": "Like female deer, which move surely across difficult ground.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 76,
+        "end": 79,
+        "term": "and",
+        "displayWord": "and",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "And on the high ground described next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 80,
+        "end": 82,
+        "term": "he",
+        "displayWord": "he",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "God will enable Habakkuk to tread there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "term": "will",
+        "displayWord": "will",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "God will enable Habakkuk to tread there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "term": "make",
+        "displayWord": "make",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "God will enable Habakkuk to tread there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 93,
+        "end": 95,
+        "term": "me",
+        "displayWord": "me",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "God will enable Habakkuk to tread there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 96,
+        "end": 98,
+        "term": "to",
+        "displayWord": "to",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "God will enable Habakkuk to tread there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 99,
+        "end": 103,
+        "term": "walk",
+        "displayWord": "walk",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "verb phrase",
+          "definition": "God will enable Habakkuk to tread there.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "term": "upon",
+        "displayWord": "upon",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "And on the high ground described next.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "term": "mine",
+        "displayWord": "mine",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Habakkuk’s high ground, pictured as terrain God enables him to cross.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "term": "high",
+        "displayWord": "high",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Habakkuk’s high ground, pictured as terrain God enables him to cross.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "term": "places",
+        "displayWord": "places",
+        "owners": [
+          7
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "noun phrase",
+          "definition": "Habakkuk’s high ground, pictured as terrain God enables him to cross.",
+          "source": "Scripture context · Hebrew book review"
+        }
+      },
+      {
+        "start": 127,
+        "end": 129,
+        "term": "to",
+        "displayWord": "To",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "For the leader responsible for performing the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 130,
+        "end": 133,
+        "term": "the",
+        "displayWord": "the",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "For the leader responsible for performing the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 134,
+        "end": 139,
+        "term": "chief",
+        "displayWord": "chief",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "For the leader responsible for performing the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "term": "singer",
+        "displayWord": "singer",
+        "owners": [
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "For the leader responsible for performing the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 147,
+        "end": 149,
+        "term": "on",
+        "displayWord": "on",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "With the stringed instruments used to accompany the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 150,
+        "end": 152,
+        "term": "my",
+        "displayWord": "my",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-reviewed/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV with passage-specific Hebrew or Aramaic correspondence from whole-book review"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "With the stringed instruments used to accompany the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "term": "stringed",
+        "displayWord": "stringed",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "With the stringed instruments used to accompany the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      },
+      {
+        "start": 162,
+        "end": 173,
+        "term": "instruments",
+        "displayWord": "instruments",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-morphology/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / KJV lexical scope and independently positioned Berean morphology"
+        ],
+        "explanation": {
+          "partOfSpeech": "preposition",
+          "definition": "With the stringed instruments used to accompany the song.",
+          "source": "Scripture grammar · Hebrew book review"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-107-kjv-book-sources.json"
+  }
+]

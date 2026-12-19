@@ -1,3 +1,4 @@
+const {currentShellCache}=require('./current-shell-cache.cjs');
 const {test,expect}=require('@playwright/test');
 const {selectCompareOption}=require('./reader-navigation-test-helper');
 
@@ -89,7 +90,7 @@ for(const mobile of [false,true])test.describe(mobile?'Android-sized':'desktop',
     try{
       await page.reload();await page.evaluate(()=>initializeBibleExperience());await page.evaluate(()=>ReaderTranslationLoader.ensure());
       await compare(page);await exact(page);
-      expect(await page.evaluate(()=>caches.keys())).toContain('god4-shell-compact-reader-64');
+      expect(await page.evaluate(()=>caches.keys())).toContain(currentShellCache);
       expect(await page.evaluate(()=>currentTranslation)).toBe('dra');
     }finally{await context.setOffline(false);}
   });

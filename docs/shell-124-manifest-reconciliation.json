@@ -1,0 +1,77 @@
+{
+  "shell123": {
+    "deploymentId": "bb5d475f-c69a-4851-9645-e496284a826b",
+    "runtime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+    "manifest": "shell-123-manifest.json",
+    "hostedAssets": 15904,
+    "previousVerifiedResponses": 15903,
+    "exactOmittedAsset": "/404.html",
+    "missingUploadedAssets": [],
+    "explanation": "The historical verifier explicitly excluded 404.html alongside the two control files. The asset was uploaded. Its direct URL redirects 308 to /404, which returns HTTP 200 with the committed 403-byte body. The discrepancy is a filtered verification omission, not a missing uploaded asset; the original intent for the exclusion is not established.",
+    "originalRecordUnchanged": true,
+    "combinedVerifiedBodies": 15904,
+    "additional404Check": {
+      "shell": "Shell 123",
+      "path": "/404.html",
+      "redirectStatus": 308,
+      "canonicalPath": "/404",
+      "status": 200,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "committedBodyMatches": true
+    },
+    "commitDirty": true,
+    "historicalDirtyPathLimit": "The flag alone does not identify dirty paths. Recorded owner diagnostics and uncommitted closeout work are consistent with it; a complete contemporaneous dirty-path snapshot is not claimed."
+  },
+  "shell124": {
+    "deploymentId": "8a0cd4b4-8fc6-44b8-96bc-c8da4f94f61b",
+    "runtime": "8ad5012028683ae8c843757dcff162ec10e15371",
+    "environment": "preview",
+    "branch": "feature/word-study-genesis-alignment",
+    "commitDirty": true,
+    "explicitDirtyFlag": true,
+    "manifest": "shell-124-manifest.json",
+    "hostedAssets": 15923,
+    "remoteBlake3Matches": 15923,
+    "remoteBlake3Mismatches": [],
+    "sha256ArtifactMatches": 15923,
+    "committedRuntimeOrBuildInputDifferences": [],
+    "allowlistBuilderUnchanged": true,
+    "normalization": "Versioned build script normalizes text to LF and rewrites shipped notice links to the runtime commit",
+    "additional404Check": {
+      "shell": "Shell 124",
+      "path": "/404.html",
+      "redirectStatus": 308,
+      "canonicalPath": "/404",
+      "status": 200,
+      "bytes": 403,
+      "sha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57",
+      "committedBodyMatches": true
+    },
+    "nodeVersion": "v24.18.0",
+    "wranglerVersion": "4.113.0",
+    "wranglerCliSha256": "0c3133c06298d0d056c3c93b251eb5ee7e37069ac934721cf81d50bda64eb21d",
+    "buildManifestSha256": "575168ac7828d0f3c04d81ae8e735f0424a3f9ab58355cb3f8a7e5708cfe3006",
+    "commitDirtyExplanation": "Whole checkout was dirty and deployment explicitly recorded --commit-dirty=true. Owner diagnostics, local instructions and closeout files are outside the deployment allowlist. Every hosted asset hash matches the dist artifact, and all committed runtime/build inputs match this runtime commit.",
+    "buildEnvironment": {
+      "platform": "win32",
+      "nodeVersion": "v24.18.0",
+      "gitCoreAutocrlf": "true",
+      "gitCoreEol": null
+    }
+  },
+  "retrieval": {
+    "method": "Existing Wrangler OAuth session; read-only Pages deployment GET, result.files",
+    "newCredentials": false,
+    "permissionsExpanded": false,
+    "publicRawEnvironmentOrCredentialDataSaved": false
+  },
+  "hashAlgorithms": {
+    "cloudflare": "BLAKE3(base64(file bytes) + extension), first 32 hex characters",
+    "responseAndArtifact": "SHA-256; distinct from the Cloudflare upload hash"
+  },
+  "sources": [
+    "https://developers.cloudflare.com/api/pages/deployments/methods/get/",
+    "https://developers.cloudflare.com/pages/configuration/api/"
+  ]
+}

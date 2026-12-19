@@ -1,0 +1,201 @@
+{
+  "supported": "Compatible Shell 124 reader: accepted v1 offline recovery, committed v2 use and previous-v2 generation rollback",
+  "unchangedShell122Or123ReadsV2": false,
+  "unchangedOldClientUnderstandsNewPhilemonAdjudication": false,
+  "oldCacheEntries": 5,
+  "oldEntriesPreserved": true,
+  "offlineV1Recovery": "accepted-v1-snapshot",
+  "offlineV2": true,
+  "cacheSnapshots": {
+    "accepted123Mixed": {
+      "entries": 5,
+      "logicalDecodedBytes": 1074765,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/numbers/21.json",
+          "bytes": 575577
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/index.json",
+          "bytes": 13465
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+          "bytes": 73821
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/jeremiah/10.json",
+          "bytes": 37898
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+          "bytes": 374004
+        }
+      ]
+    },
+    "offline124RecoveredV1": {
+      "entries": 5,
+      "logicalDecodedBytes": 1074765,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/numbers/21.json",
+          "bytes": 575577
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/index.json",
+          "bytes": 13465
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+          "bytes": 73821
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/jeremiah/10.json",
+          "bytes": 37898
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+          "bytes": 374004
+        }
+      ]
+    },
+    "coexistingV1AndV2Mixed": {
+      "entries": 9,
+      "logicalDecodedBytes": 1395214,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/index.json",
+          "bytes": 13465
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+          "bytes": 73821
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+          "bytes": 374004
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/numbers/21.json",
+          "bytes": 575577
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/jeremiah/10.json",
+          "bytes": 37898
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/numbers/21-63e7c27e5ba355e5.json",
+          "bytes": 28089
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1581
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/kjv/jeremiah/10-9ec1d4e5315e97b1.json",
+          "bytes": 289551
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/kjv/index.json",
+          "bytes": 1228
+        }
+      ]
+    },
+    "withNewPhilemonOffline": {
+      "entries": 11,
+      "logicalDecodedBytes": 1609890,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/index.json",
+          "bytes": 13465
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+          "bytes": 73821
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+          "bytes": 374004
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/numbers/21.json",
+          "bytes": 575577
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/jeremiah/10.json",
+          "bytes": 37898
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/numbers/21-63e7c27e5ba355e5.json",
+          "bytes": 28089
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/kjv/jeremiah/10-9ec1d4e5315e97b1.json",
+          "bytes": 289551
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/kjv/index.json",
+          "bytes": 1228
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-71185988b92f877e.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1581
+        }
+      ]
+    }
+  },
+  "networkPhases": {
+    "installed123": {
+      "requests": 101,
+      "decodedBytes": 11673720
+    },
+    "update124": {
+      "requests": 56,
+      "decodedBytes": 1461258
+    },
+    "v2-warm": {
+      "requests": 13,
+      "decodedBytes": 1474907
+    }
+  },
+  "sourceReport": "recorded real 123-to-124 migration test",
+  "qualification": "Fresh-cache savings do not imply immediate reduction for migrated users: old data is deliberately retained. Compatible previous-generation rollback is not transparent binary downgrade."
+}
