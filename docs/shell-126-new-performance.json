@@ -1,0 +1,1056 @@
+{
+  "origin": "https://f7014d47.god4-us.pages.dev",
+  "ceiling": 290914,
+  "startup": [],
+  "studies": [
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "obadiah",
+        "chapter": 1,
+        "verse": 10,
+        "word": "jacob"
+      },
+      "coldMilliseconds": 933,
+      "warm": {
+        "samples": [
+          73,
+          36,
+          71,
+          30,
+          32
+        ],
+        "median": 36,
+        "p95": 73
+      },
+      "dataRequests": 10,
+      "decoded": 490599,
+      "encoded": 109464,
+      "transfer": 112464,
+      "resources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/obadiah/1.json",
+          "decoded": 32464,
+          "encoded": 13073,
+          "transfer": 13373,
+          "duration": 34.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 807,
+          "transfer": 1107,
+          "duration": 63.89999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 3856,
+          "transfer": 4156,
+          "duration": 33.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 8078,
+          "transfer": 8378,
+          "duration": 34.59999996423721
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/corpus/obadiah/1.json",
+          "decoded": 2494,
+          "encoded": 906,
+          "transfer": 1206,
+          "duration": 33.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 6222,
+          "transfer": 6522,
+          "duration": 32.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 2141,
+          "transfer": 2441,
+          "duration": 32.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 7018,
+          "transfer": 7318,
+          "duration": 33.59999996423721
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+          "decoded": 235607,
+          "encoded": 50044,
+          "transfer": 50344,
+          "duration": 39.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/obadiah/1.json",
+          "decoded": 109758,
+          "encoded": 17319,
+          "transfer": 17619,
+          "duration": 36.30000001192093
+        }
+      ],
+      "allNewResources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/provider.js",
+          "decoded": 2573,
+          "encoded": 924,
+          "transfer": 1224,
+          "duration": 36.69999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/original-language-provider.js",
+          "decoded": 11674,
+          "encoded": 3540,
+          "transfer": 3840,
+          "duration": 41.19999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/local-provider.js",
+          "decoded": 1384,
+          "encoded": 602,
+          "transfer": 902,
+          "duration": 37.19999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/sense-selector.js",
+          "decoded": 7327,
+          "encoded": 2810,
+          "transfer": 3110,
+          "duration": 38.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/dictionary-provider.js",
+          "decoded": 18818,
+          "encoded": 5754,
+          "transfer": 6054,
+          "duration": 37.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/controller.js",
+          "decoded": 25181,
+          "encoded": 6722,
+          "transfer": 7022,
+          "duration": 34.09999996423721
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/alignment.js",
+          "decoded": 706808,
+          "encoded": 166010,
+          "transfer": 166310,
+          "duration": 53.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/web-common-words.json",
+          "decoded": 67462,
+          "encoded": 21009,
+          "transfer": 21309,
+          "duration": 34.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/obadiah/1.json",
+          "decoded": 32464,
+          "encoded": 13073,
+          "transfer": 13373,
+          "duration": 34.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 807,
+          "transfer": 1107,
+          "duration": 63.89999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 3856,
+          "transfer": 4156,
+          "duration": 33.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 8078,
+          "transfer": 8378,
+          "duration": 34.59999996423721
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/corpus/obadiah/1.json",
+          "decoded": 2494,
+          "encoded": 906,
+          "transfer": 1206,
+          "duration": 33.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 6222,
+          "transfer": 6522,
+          "duration": 32.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 2141,
+          "transfer": 2441,
+          "duration": 32.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 7018,
+          "transfer": 7318,
+          "duration": 33.59999996423721
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+          "decoded": 235607,
+          "encoded": 50044,
+          "transfer": 50344,
+          "duration": 39.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/obadiah/1.json",
+          "decoded": 109758,
+          "encoded": 17319,
+          "transfer": 17619,
+          "duration": 36.30000001192093
+        }
+      ],
+      "totalNewRequests": 18,
+      "totalNewDecodedBytes": 1331826,
+      "totalNewEncodedBytes": 316835,
+      "totalNewTransferBytes": 322235
+    },
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "2-john",
+        "chapter": 1,
+        "verse": 4,
+        "word": "rejoice"
+      },
+      "coldMilliseconds": 915,
+      "warm": {
+        "samples": [
+          58,
+          31,
+          28,
+          29,
+          29
+        ],
+        "median": 29,
+        "p95": 58
+      },
+      "dataRequests": 9,
+      "decoded": 420176,
+      "encoded": 96398,
+      "transfer": 99098,
+      "resources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/2-john/1.json",
+          "decoded": 20299,
+          "encoded": 7815,
+          "transfer": 8115,
+          "duration": 35.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 807,
+          "transfer": 1107,
+          "duration": 35.89999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 3856,
+          "transfer": 4156,
+          "duration": 33.60000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 8078,
+          "transfer": 8378,
+          "duration": 34.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 6222,
+          "transfer": 6522,
+          "duration": 33.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 2141,
+          "transfer": 2441,
+          "duration": 32.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 6976,
+          "transfer": 7276,
+          "duration": 35.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+          "decoded": 235607,
+          "encoded": 50044,
+          "transfer": 50344,
+          "duration": 40
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/2-john/1.json",
+          "decoded": 53994,
+          "encoded": 10459,
+          "transfer": 10759,
+          "duration": 36.30000001192093
+        }
+      ],
+      "allNewResources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/provider.js",
+          "decoded": 2573,
+          "encoded": 924,
+          "transfer": 1224,
+          "duration": 37
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/original-language-provider.js",
+          "decoded": 11674,
+          "encoded": 3540,
+          "transfer": 3840,
+          "duration": 50.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/local-provider.js",
+          "decoded": 1384,
+          "encoded": 602,
+          "transfer": 902,
+          "duration": 48
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/sense-selector.js",
+          "decoded": 7327,
+          "encoded": 2810,
+          "transfer": 3110,
+          "duration": 35.69999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/dictionary-provider.js",
+          "decoded": 18818,
+          "encoded": 5754,
+          "transfer": 6054,
+          "duration": 40.40000003576279
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/controller.js",
+          "decoded": 25181,
+          "encoded": 6722,
+          "transfer": 7022,
+          "duration": 41.19999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/alignment.js",
+          "decoded": 706808,
+          "encoded": 165950,
+          "transfer": 166250,
+          "duration": 52.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/web-common-words.json",
+          "decoded": 67462,
+          "encoded": 20943,
+          "transfer": 21243,
+          "duration": 38.19999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/2-john/1.json",
+          "decoded": 20299,
+          "encoded": 7815,
+          "transfer": 8115,
+          "duration": 35.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 807,
+          "transfer": 1107,
+          "duration": 35.89999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 3856,
+          "transfer": 4156,
+          "duration": 33.60000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 8078,
+          "transfer": 8378,
+          "duration": 34.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 6222,
+          "transfer": 6522,
+          "duration": 33.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 2141,
+          "transfer": 2441,
+          "duration": 32.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 6976,
+          "transfer": 7276,
+          "duration": 35.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+          "decoded": 235607,
+          "encoded": 50044,
+          "transfer": 50344,
+          "duration": 40
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/alignment/web-reviewed/2-john/1.json",
+          "decoded": 53994,
+          "encoded": 10459,
+          "transfer": 10759,
+          "duration": 36.30000001192093
+        }
+      ],
+      "totalNewRequests": 17,
+      "totalNewDecodedBytes": 1261403,
+      "totalNewEncodedBytes": 303643,
+      "totalNewTransferBytes": 308743
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "obadiah",
+        "chapter": 1,
+        "verse": 10,
+        "word": "jacob"
+      },
+      "coldMilliseconds": 398,
+      "warm": {
+        "samples": [
+          97,
+          124,
+          65,
+          56,
+          117
+        ],
+        "median": 97,
+        "p95": 124
+      },
+      "dataRequests": 3,
+      "decoded": 493182,
+      "encoded": 99495,
+      "transfer": 100395,
+      "resources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/obadiah/1.json",
+          "decoded": 32464,
+          "encoded": 12988,
+          "transfer": 13288,
+          "duration": 36.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+          "decoded": 226009,
+          "encoded": 58461,
+          "transfer": 58761,
+          "duration": 39.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/obadiah/1-604ed7a81bdafd1c.json",
+          "decoded": 234709,
+          "encoded": 28046,
+          "transfer": 28346,
+          "duration": 38
+        }
+      ],
+      "allNewResources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/provider.js",
+          "decoded": 2573,
+          "encoded": 924,
+          "transfer": 1224,
+          "duration": 36.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/original-language-provider.js",
+          "decoded": 11674,
+          "encoded": 3540,
+          "transfer": 3840,
+          "duration": 37.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/local-provider.js",
+          "decoded": 1384,
+          "encoded": 602,
+          "transfer": 902,
+          "duration": 37.39999997615814
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/sense-selector.js",
+          "decoded": 7327,
+          "encoded": 2810,
+          "transfer": 3110,
+          "duration": 38.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/dictionary-provider.js",
+          "decoded": 18818,
+          "encoded": 5758,
+          "transfer": 6058,
+          "duration": 38.69999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/controller.js",
+          "decoded": 25181,
+          "encoded": 6722,
+          "transfer": 7022,
+          "duration": 43.90000003576279
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/alignment.js",
+          "decoded": 706808,
+          "encoded": 165690,
+          "transfer": 165990,
+          "duration": 55.40000003576279
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/web-common-words.json",
+          "decoded": 67462,
+          "encoded": 20943,
+          "transfer": 21243,
+          "duration": 38.19999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/obadiah/1.json",
+          "decoded": 32464,
+          "encoded": 12988,
+          "transfer": 13288,
+          "duration": 36.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+          "decoded": 226009,
+          "encoded": 58461,
+          "transfer": 58761,
+          "duration": 39.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/obadiah/1-604ed7a81bdafd1c.json",
+          "decoded": 234709,
+          "encoded": 28046,
+          "transfer": 28346,
+          "duration": 38
+        }
+      ],
+      "totalNewRequests": 11,
+      "totalNewDecodedBytes": 1334409,
+      "totalNewEncodedBytes": 306484,
+      "totalNewTransferBytes": 309784
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "2-john",
+        "chapter": 1,
+        "verse": 4,
+        "word": "rejoice"
+      },
+      "coldMilliseconds": 375,
+      "warm": {
+        "samples": [
+          64,
+          117,
+          61,
+          74,
+          53
+        ],
+        "median": 64,
+        "p95": 117
+      },
+      "dataRequests": 3,
+      "decoded": 366215,
+      "encoded": 83415,
+      "transfer": 84315,
+      "resources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/2-john/1.json",
+          "decoded": 20299,
+          "encoded": 7815,
+          "transfer": 8115,
+          "duration": 66.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+          "decoded": 226009,
+          "encoded": 58513,
+          "transfer": 58813,
+          "duration": 43.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/2-john/1-c48a069b18fa02f4.json",
+          "decoded": 119907,
+          "encoded": 17087,
+          "transfer": 17387,
+          "duration": 36.69999998807907
+        }
+      ],
+      "allNewResources": [
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/provider.js",
+          "decoded": 2573,
+          "encoded": 924,
+          "transfer": 1224,
+          "duration": 40.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/original-language-provider.js",
+          "decoded": 11674,
+          "encoded": 3540,
+          "transfer": 3840,
+          "duration": 37.700000047683716
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/local-provider.js",
+          "decoded": 1384,
+          "encoded": 602,
+          "transfer": 902,
+          "duration": 34.799999952316284
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/sense-selector.js",
+          "decoded": 7327,
+          "encoded": 2810,
+          "transfer": 3110,
+          "duration": 38.10000002384186
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/dictionary-provider.js",
+          "decoded": 18818,
+          "encoded": 5754,
+          "transfer": 6054,
+          "duration": 40.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/controller.js",
+          "decoded": 25181,
+          "encoded": 6722,
+          "transfer": 7022,
+          "duration": 38.69999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/js/word-study/alignment.js",
+          "decoded": 706808,
+          "encoded": 165690,
+          "transfer": 165990,
+          "duration": 72.69999998807907
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/web-common-words.json",
+          "decoded": 67462,
+          "encoded": 21009,
+          "transfer": 21309,
+          "duration": 40.30000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/original-language/2-john/1.json",
+          "decoded": 20299,
+          "encoded": 7815,
+          "transfer": 8115,
+          "duration": 66.5
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+          "decoded": 226009,
+          "encoded": 58513,
+          "transfer": 58813,
+          "duration": 43.80000001192093
+        },
+        {
+          "name": "https://f7014d47.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/2-john/1-c48a069b18fa02f4.json",
+          "decoded": 119907,
+          "encoded": 17087,
+          "transfer": 17387,
+          "duration": 36.69999998807907
+        }
+      ],
+      "totalNewRequests": 11,
+      "totalNewDecodedBytes": 1207442,
+      "totalNewEncodedBytes": 290466,
+      "totalNewTransferBytes": 293766
+    }
+  ],
+  "offline": [
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "obadiah",
+        "chapter": 1,
+        "verse": 10,
+        "word": "jacob"
+      },
+      "samples": [
+        138,
+        40,
+        36
+      ],
+      "median": 40,
+      "p95": 138
+    },
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "2-john",
+        "chapter": 1,
+        "verse": 4,
+        "word": "rejoice"
+      },
+      "samples": [
+        77,
+        19,
+        18
+      ],
+      "median": 19,
+      "p95": 77
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "obadiah",
+        "chapter": 1,
+        "verse": 10,
+        "word": "jacob"
+      },
+      "samples": [
+        181,
+        114,
+        115
+      ],
+      "median": 115,
+      "p95": 181
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "2-john",
+        "chapter": 1,
+        "verse": 4,
+        "word": "rejoice"
+      },
+      "samples": [
+        83,
+        116,
+        61
+      ],
+      "median": 83,
+      "p95": 116
+    }
+  ],
+  "cache": [
+    {
+      "mode": "legacy",
+      "entries": 12,
+      "logicalDecodedBytes": 564892,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/obadiah/1.json",
+          "decodedBytes": 32464
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/index.json",
+          "decodedBytes": 1763
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "decodedBytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "decodedBytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/obadiah/1.json",
+          "decodedBytes": 2494
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "decodedBytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "decodedBytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "decodedBytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web-reviewed/index.json",
+          "decodedBytes": 235607
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web-reviewed/obadiah/1.json",
+          "decodedBytes": 109758
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/2-john/1.json",
+          "decodedBytes": 20299
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web-reviewed/2-john/1.json",
+          "decodedBytes": 53994
+        }
+      ],
+      "storageEstimate": {
+        "quota": 4315525229,
+        "usage": 20557933,
+        "usageDetails": {
+          "caches": 20513022,
+          "serviceWorkerRegistrations": 44911
+        }
+      },
+      "installationRequests": [
+        "/sw.js",
+        "/js/bible/translation-manifest.js",
+        "/js/pwa/translation-cache-protocol.js",
+        "/",
+        "/offline",
+        "/manifest.webmanifest",
+        "/images/icons/icon-192.png",
+        "/images/icons/icon-512.png",
+        "/images/icons/icon-maskable-512.png",
+        "/images/icons/apple-touch-icon.png",
+        "/css/variables.css",
+        "/css/reset.css",
+        "/css/base.css",
+        "/css/layout.css",
+        "/css/components.css",
+        "/css/companion.css",
+        "/css/account.css",
+        "/css/theme.css",
+        "/js/theme.js",
+        "/js/bible/library.js",
+        "/js/bible/translation-manifest.js",
+        "/js/bible/canon.js",
+        "/js/bible/data.js",
+        "/js/bible/translation-loader.js",
+        "/js/storage/local-provider.js",
+        "/js/storage/user-data.js",
+        "/js/bible/speech.js",
+        "/js/bible/cloud-tts.js",
+        "/js/word-study/loader.js",
+        "/js/word-study/provider.js",
+        "/js/word-study/original-language-provider.js",
+        "/js/word-study/local-provider.js",
+        "/js/word-study/sense-selector.js",
+        "/js/word-study/dictionary-provider.js",
+        "/js/word-study/controller.js",
+        "/js/word-study/alignment.js",
+        "/js/bible/reader.js",
+        "/js/bible/translation-picker.js",
+        "/js/bible/scripture-picker.js",
+        "/js/bible/compare-loader.js",
+        "/js/bible/compare.js",
+        "/js/bible/reading-journey.js",
+        "/js/bible/plans.js",
+        "/js/app.js",
+        "/js/home-commandments.js",
+        "/js/home-discovery.js",
+        "/js/home-discovery-catalog.json",
+        "/js/auth/config.js",
+        "/js/auth/loader.js",
+        "/js/auth/supabase-provider.js",
+        "/js/auth/auth.js",
+        "/js/auth/account-ui.js",
+        "/js/pwa/offline-translations-loader.js",
+        "/js/pwa/offline-translations.js",
+        "/js/pwa/register.js",
+        "/",
+        "/js/bible/web.js",
+        "/js/bible/kjv.js",
+        "/data/word-study/original-language/obadiah/1.json",
+        "/data/word-study/alignment/web/index.json",
+        "/data/word-study/alignment/editions/index.json",
+        "/data/word-study/alignment/corpus/index.json",
+        "/data/word-study/alignment/corpus/obadiah/1.json",
+        "/data/word-study/alignment/extensions/index.json",
+        "/data/word-study/alignment/continuations/index.json",
+        "/data/word-study/alignment/growth/index.json",
+        "/data/word-study/alignment/web-reviewed/index.json",
+        "/data/word-study/alignment/web-reviewed/obadiah/1.json",
+        "/data/word-study/original-language/2-john/1.json",
+        "/data/word-study/alignment/web-reviewed/2-john/1.json",
+        "/",
+        "/data/word-study/original-language/obadiah/1.json",
+        "/data/word-study/alignment/web/index.json",
+        "/data/word-study/alignment/editions/index.json",
+        "/data/word-study/alignment/corpus/index.json",
+        "/data/word-study/alignment/corpus/obadiah/1.json",
+        "/data/word-study/alignment/extensions/index.json",
+        "/data/word-study/alignment/continuations/index.json",
+        "/data/word-study/alignment/growth/index.json",
+        "/data/word-study/alignment/web-reviewed/index.json",
+        "/data/word-study/alignment/web-reviewed/obadiah/1.json",
+        "/data/word-study/original-language/2-john/1.json",
+        "/data/word-study/alignment/web-reviewed/2-john/1.json"
+      ]
+    },
+    {
+      "mode": "package",
+      "entries": 5,
+      "logicalDecodedBytes": 633387,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/obadiah/1.json",
+          "decodedBytes": 32464
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/2-john/1.json",
+          "decodedBytes": 20299
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/obadiah/1-604ed7a81bdafd1c.json",
+          "decodedBytes": 234709
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/2-john/1-c48a069b18fa02f4.json",
+          "decodedBytes": 119907
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "decodedBytes": 226008
+        }
+      ],
+      "storageEstimate": {
+        "quota": 3242059341,
+        "usage": 20833869,
+        "usageDetails": {
+          "caches": 20788958,
+          "serviceWorkerRegistrations": 44911
+        }
+      },
+      "installationRequests": [
+        "/sw.js",
+        "/js/bible/translation-manifest.js",
+        "/js/pwa/translation-cache-protocol.js",
+        "/",
+        "/offline",
+        "/manifest.webmanifest",
+        "/images/icons/icon-192.png",
+        "/images/icons/icon-512.png",
+        "/images/icons/icon-maskable-512.png",
+        "/images/icons/apple-touch-icon.png",
+        "/css/variables.css",
+        "/css/reset.css",
+        "/css/base.css",
+        "/css/layout.css",
+        "/css/components.css",
+        "/css/companion.css",
+        "/css/account.css",
+        "/css/theme.css",
+        "/js/theme.js",
+        "/js/bible/library.js",
+        "/js/bible/translation-manifest.js",
+        "/js/bible/canon.js",
+        "/js/bible/data.js",
+        "/js/bible/translation-loader.js",
+        "/js/storage/local-provider.js",
+        "/js/storage/user-data.js",
+        "/js/bible/speech.js",
+        "/js/bible/cloud-tts.js",
+        "/js/word-study/loader.js",
+        "/js/word-study/provider.js",
+        "/js/word-study/original-language-provider.js",
+        "/js/word-study/local-provider.js",
+        "/js/word-study/sense-selector.js",
+        "/js/word-study/dictionary-provider.js",
+        "/js/word-study/controller.js",
+        "/js/word-study/alignment.js",
+        "/js/bible/reader.js",
+        "/js/bible/translation-picker.js",
+        "/js/bible/scripture-picker.js",
+        "/js/bible/compare-loader.js",
+        "/js/bible/compare.js",
+        "/js/bible/reading-journey.js",
+        "/js/bible/plans.js",
+        "/js/app.js",
+        "/js/home-commandments.js",
+        "/js/home-discovery.js",
+        "/js/home-discovery-catalog.json",
+        "/js/auth/config.js",
+        "/js/auth/loader.js",
+        "/js/auth/supabase-provider.js",
+        "/js/auth/auth.js",
+        "/js/auth/account-ui.js",
+        "/js/pwa/offline-translations-loader.js",
+        "/js/pwa/offline-translations.js",
+        "/js/pwa/register.js",
+        "/",
+        "/js/bible/web.js",
+        "/js/bible/kjv.js",
+        "/data/word-study/original-language/obadiah/1.json",
+        "/data/word-study/original-language/2-john/1.json",
+        "/",
+        "/data/word-study/original-language/obadiah/1.json",
+        "/data/word-study/original-language/2-john/1.json"
+      ]
+    }
+  ],
+  "limitations": "Single-machine Chromium laboratory samples; warm and offline n=5/n=3 per passage. Resource Timing transfer sizes and logical decoded CacheStorage bytes are distinct from physical disk usage. No linguistic approval or physical Android acceptance.",
+  "browserVersion": "151.0.7922.34"
+}

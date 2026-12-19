@@ -126,7 +126,40 @@
       "area": "orchestration",
       "finding": "Several PowerShell nested-quote commands failed before running their edits; Cloudflare read returned expired-session HTTP 401",
       "action": "Use file-based scripts/native text replacement; refresh the existing session via normal read-only Wrangler listing. No new authorization or permissions."
+    },
+    {
+      "area": "development branch push",
+      "finding": "First HTTPS push returned HTTP 408 and did not update the remote head",
+      "action": "Retry with per-command HTTP/1.1 and a bounded 512 MiB request buffer; remote push succeeded without changing credentials or repository configuration"
     }
   ],
-  "productionGates": "shell-126-production-gates.json"
+  "productionGates": "shell-126-production-gates.json",
+  "runtime": "3a0b3a807d18797a046f634904f4d596e79383c1",
+  "targetedStagedSafety": {
+    "files": 2407,
+    "flags": [],
+    "largest": {
+      "file": "docs/linguistic-review/shell-126-new-occurrences.csv",
+      "bytes": 13979310
+    },
+    "ownerDiagnosticExcluded": true,
+    "privateRecordsExcluded": true,
+    "researchCandidatesExcluded": true,
+    "method": "Git cat-file batch of complete staged blobs"
+  },
+  "hostedAssetBodies": {
+    "checked": 18269,
+    "matched": 18269,
+    "failures": 0,
+    "exposureProbes": 47
+  },
+  "hostedBrowser": {
+    "startTime": "2026-12-19T04:11:10.670Z",
+    "duration": 88874.576,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "c1180e1f9c220892d97632a81a88a8bb43e285fdeb6752b8ff250ec449fab969"
+  }
 }
