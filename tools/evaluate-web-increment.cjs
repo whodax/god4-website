@@ -3,7 +3,8 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {tokens}=require('./audit-word-study-corpus'),{provider}=require('./import-web-alignment');
 const {hash,explain}=require('./build-word-study-chapter-packages.cjs');
 async function run(input,output='.shell-111/shell127/evaluation') {
- const baseline=require('./accepted-web-snapshot.cjs').load(),native=provider(),source=JSON.parse(fs.readFileSync(path.join(input,'summary.json')));
+ const native=provider(),source=JSON.parse(fs.readFileSync(path.join(input,'summary.json')));
+ const baseline=require('./accepted-web-snapshot.cjs').load(source.baselineRevision);
  const controls={proposals:0,exact:0,subset:0,incompatible:0,unlinkedAcceptedControl:0,details:[],qualified:{proposals:0,exact:0,subset:0,incompatible:0,unlinkedAcceptedControl:0,details:[]}},review=[],rows=new Map();
  const frozen=JSON.parse(fs.readFileSync('docs/shell-126-frozen-evaluation.json'));
  const totals={accepted:0,withheld:0,reasons:{},rules:{},books:{}};

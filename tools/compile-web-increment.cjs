@@ -8,14 +8,23 @@ const snapshot=require('./accepted-web-snapshot.cjs');
 const {safeOutput}=require('./generate-web-candidates.cjs');
 const preservedBooks=new Set(['ruth','philemon','obadiah','2-john']);
 const prefix=snapshot.prefix;
-async function compile(input,{publish=false,output='.shell-111/shell127/approved-stage'}={}) {
- const started=Date.now(),accepted=snapshot.load(),summary=JSON.parse(fs.readFileSync(path.join(input,'summary.json')));
+async function compile(input,{publish=false,shell=127,output='.shell-111/shell'+shell+'/approved-stage'}={}) {
+ assert.ok([127,128].includes(shell));
+ const started=Date.now(),accepted=snapshot.load(shell===128?snapshot.shell127Revision:snapshot.revision),summary=JSON.parse(fs.readFileSync(path.join(input,'summary.json')));
  assert.equal(summary.baselineRevision,accepted.revision);
+ assert.ok(!summary.controlsOnly,'Control samples cannot be published');
  const web=loadBibleLibrary('web.js','webLibrary'),native=provider(),outputs=new Map(),review=[];
  const index=JSON.parse(accepted.bodies.get(prefix+'index.json'));
- const source={...index.source,revision:'Shell 127 / candidate contract 2; qualified source features and positioned semantic evidence'};
- const report={milestone:'Shell 127',baselineRevision:accepted.revision,published:publish,newlyResolved:0,literal:0,implicit:0,interpretive:0,books:{},preservedAcceptedFiles:accepted.bodies.size,independentHumanApprovals:0};
- const authoringSha256=hash(['tools/compile-web-increment.cjs','tools/enrich-web-candidates.cjs','tools/web-source-grammar.cjs'].map(f=>[f,hash(fs.readFileSync(f,'utf8').replace(/\r\n/g,'\n'))]));
+ const milestone='Shell '+shell;
+ const source={...index.source,revision:shell===128?milestone+' / passage corpus evidence contract 1':
+   'Shell 127 / candidate contract 2; qualified source features and positioned semantic evidence'};
+ const report={milestone,baselineRevision:accepted.revision,published:publish,newlyResolved:0,literal:0,implicit:0,interpretive:0,books:{},preservedAcceptedFiles:accepted.bodies.size,independentHumanApprovals:0};
+ const files=['tools/compile-web-increment.cjs','tools/web-source-grammar.cjs',...(shell===128?[
+   'tools/qualify-web-passage-increment.cjs','tools/web-passage-grammar.cjs','tools/web-passage-proposals.cjs',
+   'tools/build-passage-knowledge.cjs','tools/web-positional-source-adapters.cjs',
+   'tools/web-context-senses.cjs','tools/web-step-corroboration.cjs','tools/augment-web-step-greek.cjs'
+ ]:['tools/enrich-web-candidates.cjs'])];
+ const authoringSha256=hash(files.map(f=>[f,hash(fs.readFileSync(f,'utf8').replace(/\r\n/g,'\n'))]));
  for(const bookId of Object.keys(summary.books)) {
   const file=bookId+'.jsonl',bytes=fs.readFileSync(path.join(input,file));assert.equal(hash(bytes),summary.candidateFiles[file]);
   const counts=report.books[bookId]={newlyResolved:0,chapters:0,verses:0,literal:0,implicit:0,interpretive:0};
@@ -80,9 +89,10 @@ async function compile(input,{publish=false,output='.shell-111/shell127/approved
   }
  }
  report.changedChapterFiles=outputs.size;report.acceptedProposalSha256=hash(review);report.authoringSha256=authoringSha256;report.durationMs=Date.now()-started;
- fs.writeFileSync('.shell-111/shell127/accepted-review.json',JSON.stringify(review)+'\n');
- fs.writeFileSync('docs/shell-127-compilation.json',JSON.stringify(report,null,2)+'\n');
+ fs.writeFileSync('.shell-111/shell'+shell+'/accepted-review.json',JSON.stringify(review)+'\n');
+ fs.writeFileSync('docs/shell-'+shell+'-compilation.json',JSON.stringify(report,null,2)+'\n');
  console.log({published:publish,newlyResolved:report.newlyResolved,chapters:outputs.size,ms:report.durationMs});return report;
 }
-if(require.main===module)compile(process.argv[2],{publish:process.argv.includes('--publish')}).catch(e=>{console.error(e);process.exitCode=1});
+if(require.main===module)compile(process.argv[2],{publish:process.argv.includes('--publish'),
+ shell:Number(process.argv.find(a=>a.startsWith('--shell='))?.slice(8)||127)}).catch(e=>{console.error(e);process.exitCode=1});
 module.exports={compile};

@@ -6383,7 +6383,7 @@
   var packageIndexRequest,packageRequests=new Map();
   var packageRoot='/data/word-study/chapter-packages/v1/';
   function packagePilotEnabled(){
-    return typeof location!=='undefined'&&['123','124','125','126','127'].includes(new URLSearchParams(location.search).get('study-packages'));
+    return typeof location!=='undefined'&&['123','124','125','126','127','128'].includes(new URLSearchParams(location.search).get('study-packages'));
   }
   function packageCanonical(value){
     if(Array.isArray(value))return value.map(packageCanonical);
