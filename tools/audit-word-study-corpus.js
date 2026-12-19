@@ -39,7 +39,8 @@ function runtime(inputCode,researchBase,contextCatalog,options={}){
     const contextPrefix=base+'kjv-context/';
     const filename=contextCatalog&&relative.startsWith(contextPrefix)?path.join(contextCatalog,relative.slice(contextPrefix.length)):
       reviewed?path.join(researchBase,relative.slice(base.length)):repo(relative);
-    return {ok:fs.existsSync(filename),json:async()=>JSON.parse(fs.readFileSync(filename,'utf8'))};
+    const override=options.readAsset?.(relative);
+    return {ok:override===undefined?fs.existsSync(filename):override!==null,json:async()=>JSON.parse(override===undefined?fs.readFileSync(filename,'utf8'):override.toString())};
   }});
   const code=inputCode||fs.readFileSync(repo('js/word-study/alignment.js'),'utf8');
   // Collect coordinate gates from the actual production catalog without exporting them to the Reader.

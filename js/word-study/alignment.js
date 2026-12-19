@@ -6175,8 +6175,14 @@
     var owner=contextualOwner(study,records,alignment);
     if(!owner)return null;
     var {position,record}=owner;
-    return kjvCatalogRoute().then(route=>route&&contextMayExist(study)?
-      loadChapter('/data/word-study/alignment/kjv-context/'+study.bookId+'/'+study.chapter+'.json'):null).then(function(chapter){
+    return kjvCatalogRoute().then(async function(route){
+      if(!route||!contextMayExist(study))return null;
+      if(await extensionContains(kjvReviewCatalog,study)){
+        var combined=await loadChapter(kjvReviewCatalog.base+study.bookId+'/'+study.chapter+'.json');
+        if(combined?.senses&&combined?.verses)return combined;
+      }
+      return loadChapter('/data/word-study/alignment/kjv-context/'+study.bookId+'/'+study.chapter+'.json');
+    }).then(function(chapter){
       var occurrence=chapter?.verses?.[study.verse]?.find(([start,length,native])=>start===study.englishStart&&
         start+length===study.englishEnd&&native===position);
       var sense=occurrence&&chapter.senses?.[occurrence[3]];
@@ -6377,7 +6383,7 @@
   var packageIndexRequest,packageRequests=new Map();
   var packageRoot='/data/word-study/chapter-packages/v1/';
   function packagePilotEnabled(){
-    return typeof location!=='undefined'&&['123','124','125','126'].includes(new URLSearchParams(location.search).get('study-packages'));
+    return typeof location!=='undefined'&&['123','124','125','126','127'].includes(new URLSearchParams(location.search).get('study-packages'));
   }
   function packageCanonical(value){
     if(Array.isArray(value))return value.map(packageCanonical);
@@ -6543,7 +6549,11 @@
     }
     if(!index&&networkFailure){
       var legacy=await lookupChapterPackage(study,result);
-      return legacy===undefined?undefined:legacy&&legacy.packageStatus==='verified'?Object.assign({},legacy,{packageRecovery:'accepted-v1-snapshot'}):unavailable();
+      // A chapter outside the pilot may have a retained, independently verified
+      // legacy graph but no committed package index. Let the normal resolver
+      // validate that graph when both indexes are unavailable. An explicit
+      // invalid index/body still fails closed in the checks below.
+      return legacy?.packageStatus==='verified'?Object.assign({},legacy,{packageRecovery:'accepted-v1-snapshot'}):undefined;
     }
     if(!compactIndexValid(index,study.translationId))return unavailable();
     if(!index.packages[key])return undefined;

@@ -30,4 +30,41 @@ function propose(text,records,sources){const target={text,words:tokens(text)};ta
  const all=[...proposals.values()];for(const c of all)for(const d of all)if(c!==d&&c.english.some(e=>d.english.includes(e))&&!c.english.every((e,i)=>equal(c.edges[i],d.edges[d.english.indexOf(e)]))){c.conflict=true;d.conflict=true;}
  return {proposals:all.sort((a,b)=>a.english[0]-b.english[0]),conflicts,counts};
 }
-module.exports={normalize,graph,components,occurrences,scope,propose,equal,safeDonorGroups};
+function proposeWindows(text,records,sources){
+ const target={text,words:tokens(text)};target.terms=target.words.map(w=>normalize(w.displayWord));const out=[];
+ for(let a=0;a<sources.length;a++)for(let b=a+1;b<sources.length;b++){
+  const left=sources[a],right=sources[b],l=left.graph,r=right.graph;
+  for(const[i,word]of l.words.entries()){
+   const term=l.terms[i],owners=l.edges[i];if(owners.length!==1||l.terms.filter(t=>t===term).length!==1||r.terms.filter(t=>t===term).length!==1||target.terms.filter(t=>t===term).length!==1)continue;
+   const j=r.terms.indexOf(term),n=owners[0],k=target.terms.indexOf(term),record=records[n];
+   if(!equal(owners,r.edges[j])||!record||record.status!=='authoritative'||record.tokenIndex!==n||record.sameVerseAlternate||record.adjacentReference)continue;
+   const start=Math.max(0,Math.min(k-1,target.words.length-3)),end=Math.min(target.words.length-1,start+2),before=k-start,after=end-k;
+   if(end-start<1||i<before||j<before||i+after>=l.words.length||j+after>=r.words.length)continue;
+   const terms=target.terms.slice(start,end+1);if(!equal(terms,l.terms.slice(i-before,i+after+1))||!equal(terms,r.terms.slice(j-before,j+after+1)))continue;
+   const ranges=[[target,start,end],[l,i-before,i+after],[r,j-before,j+after]];
+   if(ranges.some(([g,x,y])=>/[.;?!]/.test(g.text.slice(g.words[x].end,g.words[y].start))))continue;
+   const anchorOffsets=Array.from({length:end-start+1},(_,x)=>x-before).filter(delta=>delta!==0&&l.edges[i+delta].length&&equal(l.edges[i+delta],r.edges[j+delta])&&l.edges[i+delta].some(p=>p!==n)&&l.edges[i+delta].every(p=>records[p]?.status==='authoritative'&&!records[p].sameVerseAlternate&&!records[p].adjacentReference));
+   if(!anchorOffsets.length||!equal(scope(target,k,k),scope(l,i,i))||!equal(scope(target,k,k),scope(r,j,j)))continue;
+   out.push({english:[k],positions:[n],edges:[[n]],phrase:term,evidence:[{sources:[left.id,right.id],witnessModes:[left.witnessMode||'exact',right.witnessMode||'exact'],sourceOrdinals:[[i],[j]],native:[n],scope:scope(target,k,k),rule:'exact-enclosing-english-window-with-distinct-native-anchor',window:terms,anchorOffsets,sourceWindowOrdinals:[Array.from({length:terms.length},(_,x)=>i-before+x),Array.from({length:terms.length},(_,x)=>j-before+x)]}]});
+  }
+ }
+ return out;
+}
+function proposeFrames(text,records,sources,{anchorTerm}={}){
+ if(typeof anchorTerm!=='function')return [];
+ const {forcedPositions}=require('./word-study-positional-growth'),target={text,words:tokens(text)},out=[];target.terms=target.words.map(w=>normalize(w.displayWord));
+ const valid=p=>p.length===1&&records[p[0]]?.status==='authoritative'&&records[p[0]].tokenIndex===p[0]&&!records[p[0]].sameVerseAlternate&&!records[p[0]].adjacentReference;
+ const prepared=sources.map(s=>({...s,pairs:forcedPositions(s.graph.terms,target.terms,(a,b)=>a===b)}));
+ for(let a=0;a<prepared.length;a++)for(let b=a+1;b<prepared.length;b++){
+  const left=prepared[a],right=prepared[b],l=left.graph,r=right.graph,reverse=new Map([...right.pairs].map(([j,k])=>[k,j]));
+  const shared=[];for(const[i,k]of left.pairs){const j=reverse.get(k);if(j!==undefined&&valid(l.edges[i])&&equal(l.edges[i],r.edges[j]))shared.push({i,j,k,n:l.edges[i][0]});}
+  for(const c of shared){const anchors=shared.filter(x=>x.k!==c.k&&Math.abs(x.k-c.k)<=6&&anchorTerm(target.terms[x.k])&&records[x.n].strongsNumber!==records[c.n].strongsNumber),before=anchors.filter(x=>x.k<c.k).at(-1),after=anchors.find(x=>x.k>c.k),leftBoundary=[target.terms.slice(0,c.k),l.terms.slice(0,c.i),r.terms.slice(0,c.j)].every(words=>words.every(w=>!anchorTerm(w))),rightBoundary=[target.terms.slice(c.k+1),l.terms.slice(c.i+1),r.terms.slice(c.j+1)].every(words=>words.every(w=>!anchorTerm(w)));
+   if((!before&&!leftBoundary)||(!after&&!rightBoundary)||(!before&&!after))continue;
+   if(!equal(scope(target,c.k,c.k),scope(l,c.i,c.i))||!equal(scope(target,c.k,c.k),scope(r,c.j,c.j)))continue;
+   out.push({english:[c.k],positions:[c.n],edges:[[c.n]],phrase:target.terms[c.k],evidence:[{sources:[left.id,right.id],witnessModes:[left.witnessMode||'exact',right.witnessMode||'exact'],sourceOrdinals:[[c.i],[c.j]],native:[c.n],scope:scope(target,c.k,c.k),rule:'all-optimal-shared-english-frame-with-distinct-native-anchors',minimumOrderedEnglishAgreement:0.75,anchors:[before,after].filter(Boolean).map(x=>({targetOrdinal:x.k,sourceOrdinals:[x.i,x.j],native:x.n})),leftBoundary,rightBoundary}]});
+  }
+ }
+ return out;
+}
+function mergeProposals(existing,additional){const map=new Map();for(const p of existing.concat(additional)){const key=p.english.join(','),old=map.get(key);if(!old)map.set(key,structuredClone(p));else if(equal(old.edges,p.edges))old.evidence.push(...p.evidence);else{old.conflict=true;old.conflictingEdges=(old.conflictingEdges||[]).concat([p.edges]);}}const result=[...map.values()];for(const p of result)for(const q of result)if(p!==q&&p.english.some((n,i)=>q.english.includes(n)&&(!equal(p.edges[i],q.edges[q.english.indexOf(n)])||q.conflict))){p.conflict=true;q.conflict=true;}return result.sort((a,b)=>a.english[0]-b.english[0]);}
+module.exports={normalize,graph,components,occurrences,scope,propose,proposeWindows,proposeFrames,mergeProposals,equal,safeDonorGroups};

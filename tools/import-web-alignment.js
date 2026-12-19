@@ -172,14 +172,18 @@ function validateVerse(verseText, body, original, records) {
   return positionedVerse(verseText,parsed,original);
 }
 
-function positionedVerse(verseText,parsed,original){
+function positionedVerse(verseText,parsed,original,options={}){
   // Milestone positions come from the independent ordered witness, not English order or Strong's IDs.
-  const nativeOccurrences = indexOccurrences(original, plain);
+  const occurrenceKey=options.nativeOccurrenceKey||plain;
+  const nativeOccurrences = indexOccurrences(original, occurrenceKey);
   const positions = new Map();
   const used = new Set();
   for (const milestone of parsed.milestones) {
-    const index = occurrence(milestone, nativeOccurrences.get(plain(milestone.form)));
-    if (index === undefined || used.has(index)) return fail('ambiguous original occurrence', true);
+    const index = occurrence(milestone, nativeOccurrences.get(occurrenceKey(milestone.form)));
+    // Some USFM producers reopen the same uniquely identified native word for
+    // discontinuous English spans. Reuse is opt-in and never resolves repeated
+    // native forms by first match. Identity checks below apply to every opening.
+    if (index === undefined || (used.has(index) && !(options.allowRepeatedUniqueMilestones && milestone.occurrence === '1' && milestone.occurrences === '1'))) return fail('ambiguous original occurrence', true);
     const token = original[index];
     if (!token.strong || !token.lemma || !token.morph || token.strong !== milestone.strong ||
       plain(token.lemma) !== plain(milestone.lemma) || token.morph !== milestone.morph) {
