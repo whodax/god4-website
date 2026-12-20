@@ -5,6 +5,8 @@ const {functionWords} = require('./web-source-grammar.cjs');
 const {safeInflection} = require('./word-study-kjv-ot-clauses');
 
 const reliablePair = (a,b) => a !== b &&
+  (!([a,b].includes('openbible-asv-greek')) ||
+    [a,b].some(id=>['ult-v92','step-tagnt'].includes(id))) &&
   ![a,b].every(id => ['accepted-kjv','openbible-asv'].includes(id)) &&
   ![a,b].every(id => ['clear-bsb','berean-publisher'].includes(id));
 

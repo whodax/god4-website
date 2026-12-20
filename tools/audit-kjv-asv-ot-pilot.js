@@ -22,11 +22,11 @@ const xml=value=>value.replace(/&(amp|quot|apos|lt|gt|#x[\da-f]+|#\d+);/gi,(_,co
   entities[code]??String.fromCodePoint(code.startsWith('#x')?parseInt(code.slice(2),16):Number(code.slice(1))));
 const attributes=text=>Object.fromEntries([...text.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([,key,value])=>[key,xml(value)]));
 
-function readSource(file){
+function readSource(file,pins=samples){
   const data=fs.readFileSync(file);
   const source=data.toString('utf8').replace(/<note\b[\s\S]*?<\/note>/g,'');
   const code=attributes(/<book\b([^>]+)>/.exec(source)?.[1]||'').code;
-  if(createHash('sha256').update(data).digest('hex')!==samples[code]) throw Error('ASV source digest mismatch for '+file);
+  if(createHash('sha256').update(data).digest('hex')!==pins[code]) throw Error('ASV source digest mismatch for '+file);
   const verses=new Map();
   const targetExtent=new Map();
   for(const match of source.matchAll(/<verse\b([^>]+)\/>([\s\S]*?)(?=<verse\b|<\/usx>)/g)){

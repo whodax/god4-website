@@ -9,7 +9,7 @@ const {tokens}=require('./audit-word-study-corpus');
 // An edge survives only if it belongs to every maximum ordered matching.
 // Position uniqueness by itself is insufficient when the source token might
 // be omitted in an equally good solution.
-function forcedPositions(source,target,matches){
+function forcedPositions(source,target,matches,{minimumShared=0.75}={}){
   const m=source.length,n=target.length;
   if(!m||!n||m*n>65536) return new Map();
   const equal=source.map(a=>Uint8Array.from(target,b=>matches(a,b)?1:0));
@@ -23,7 +23,7 @@ function forcedPositions(source,target,matches){
   }
   const score=forward[m][n],forced=new Map();
   // Require a substantially shared witness, even when a small island matches.
-  if(score<Math.ceil(Math.max(m,n)*0.75)) return forced;
+  if(score<Math.ceil(Math.max(m,n)*minimumShared)) return forced;
   for(let i=0;i<m;i++){
     let destination=-1,canOmit=false;
     for(let j=0;j<=n;j++){

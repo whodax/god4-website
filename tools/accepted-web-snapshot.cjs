@@ -7,6 +7,7 @@ const {hash} = require('./build-word-study-chapter-packages.cjs');
 
 const revision = '3a0b3a807d18797a046f634904f4d596e79383c1';
 const shell127Revision = '188a8406ce22c1b45ffee56b1c861a55fbbe6045';
+const shell128Revision = 'd1d028a24844e96825a8e8f457ee643e75049ee1';
 const prefix = 'data/word-study/alignment/web-reviewed/';
 
 function load(ref = revision, {onRead} = {}) {
@@ -39,4 +40,4 @@ function load(ref = revision, {onRead} = {}) {
   };
 }
 
-module.exports = {load, revision, shell127Revision, prefix};
+module.exports = {load, revision, shell127Revision, shell128Revision, prefix};

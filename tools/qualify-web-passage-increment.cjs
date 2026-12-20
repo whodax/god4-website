@@ -6,7 +6,7 @@ const {tokens} = require('./audit-word-study-corpus');
 const {provider} = require('./import-web-alignment');
 const {hash} = require('./build-word-study-chapter-packages.cjs');
 const {safeOutput} = require('./generate-web-candidates.cjs');
-const {shell127Revision} = require('./accepted-web-snapshot.cjs');
+const {shell127Revision,shell128Revision} = require('./accepted-web-snapshot.cjs');
 const {nativeIdentity} = require('./build-passage-knowledge.cjs');
 const {quality} = require('./web-candidate-qualification.cjs');
 const {functionWords} = require('./web-source-grammar.cjs');
@@ -18,7 +18,7 @@ const {safeInflection} = require('./word-study-kjv-ot-clauses');
 const stepEvidence = require('./web-step-corroboration.cjs');
 const {contextualPattern} = require('./web-context-senses.cjs');
 
-const sourceIds = new Set(['accepted-kjv','ult-v92','clear-bsb','berean-publisher','openbible-asv','oet-literal','step-tahot','step-tagnt','positioned-ubs']);
+const sourceIds = new Set(['accepted-kjv','ult-v92','clear-bsb','berean-publisher','openbible-asv','openbible-asv-greek','oet-literal','step-tahot','step-tagnt','positioned-ubs']);
 const exactCase = /^(?:god|lord|spirit|son|word)$/i;
 const riskySense = /\b(?:Generic term for a supernatural being|thirteenth month)\b/i;
 const normalize = s=>s.toLowerCase().replaceAll('’',"'");
@@ -74,7 +74,7 @@ function definitionFor({word, context, row, position, record, knowledge, positio
   // been located by corroborating source graphs and never inherits KJV offsets.
   const reused=new Map((nativeMatch?.senses||[]).filter(s=>safeRendering(s)&&allowedDefinition(s.definition,[position],row))
     .map(s=>[s.definition.definition,s]));
-  const anchored=proof.some(e=>e.rule&&/window|frame|anchors/.test(e.rule));
+  const anchored=proof.some(e=>e.rule&&/window|frame|anchors|bracketed-optimal-repeated-positions/.test(e.rule));
   if(anchored&&reused.size===1) {
     const sense=[...reused.values()][0];
     return answer({...sense.definition,source:'Scripture context · corroborated same-passage sense',donorChannel:'passageKnowledge'},
@@ -107,13 +107,14 @@ async function run(input,knowledgeRoot,output,{controls=false,onlyBooks=null}={}
   fs.mkdirSync(destination,{recursive:true});
   const source=JSON.parse(fs.readFileSync(path.join(input,'summary.json')));
   const knowledgeIndex=JSON.parse(fs.readFileSync(path.join(knowledgeRoot,'summary.json')));
-  assert.equal(source.acceptedRuntime,shell127Revision);
+  const baselineRevision=source.acceptedRuntime;
+  assert.ok([shell127Revision,shell128Revision].includes(baselineRevision));
   assert.equal(knowledgeIndex.baseline,shell127Revision);
   const semantic=loadEvidence('../shell104-ubs','../shell103-macula-syntax','../shell80-macula-greek-SBLGNT.tsv',{positionedDomains:true});
   const oetSource=readOet('../shell105-oet'), native=provider(),step=stepEvidence.create('..');
-  const summary={baselineRevision:shell127Revision,sourceCandidateSummarySha256:hash({acceptedRuntime:source.acceptedRuntime,
+  const summary={baselineRevision,sourceCandidateSummarySha256:hash({acceptedRuntime:source.acceptedRuntime,
     options:source.options,sourcePins:source.sourcePins,inputs:source.inputs,candidateFiles:source.candidateFiles}),
-    sourcePins:{...source.sourcePins,stepSemantic:step.pins},program:'Shell 128 passage qualification',knowledgeSha256:hash(knowledgeIndex.files),controlsOnly:controls,
+    sourcePins:{...source.sourcePins,stepSemantic:step.pins},program:baselineRevision===shell128Revision?'Shell 129 positional qualification':'Shell 128 passage qualification',knowledgeSha256:hash(knowledgeIndex.files),controlsOnly:controls,
     books:{},accepted:0,withheld:0,implicit:0,channels:{},reasons:{},candidateFiles:{},independentHumanApprovals:0};
   for(const bookId of Object.keys(source.books)) {
     if(onlyBooks&&!onlyBooks.includes(bookId))continue;
@@ -175,7 +176,7 @@ async function run(input,knowledgeRoot,output,{controls=false,onlyBooks=null}={}
           }
         } else reason='multi-owner-phrase-review';
         if(!found){withheld.set(i,{wordOrdinal:i,reason:reason||'no-verified-contextual-definition-or-grammar'});continue;}
-        const id=hash({baselineRevision:shell127Revision,bookId,chapter,verse,text,inputFingerprint:row.inputFingerprint,
+        const id=hash({baselineRevision,bookId,chapter,verse,text,inputFingerprint:row.inputFingerprint,
           wordOrdinal:i,native:found.native,kind:found.kind,definition:found.definition,evidence:found.evidence,sourceEvidence:proof});
         qualified.set(i,{...found,wordOrdinal:i,id,sourceEvidence:proof});withheld.delete(i);
         summary.channels[found.evidence.rule]=(summary.channels[found.evidence.rule]||0)+1;

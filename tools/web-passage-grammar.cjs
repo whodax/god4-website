@@ -44,6 +44,21 @@ function phraseGrammar(row,proposal,index) {
     proof={rule:'positioned-greek-infinitive-marker',part:'infinitive grammar',begin:word.start,end:after.end,
       wording:'“To” introduces the action “'+after.displayWord+'”. Greek expresses that action as the infinitive '+surface+'.'};
   }
+  if(word.term==='in'&&language==='greek'&&strong==='G1722'&&morph==='PREP'&&unbroken(word,after)) {
+    const hasArticle=after.term==='the', nounOrdinal=ordinal+(hasArticle?2:1), noun=words[nounOrdinal];
+    const nounPosition=position+(hasArticle?2:1), head=row.native[nounPosition], article=row.native[position+1];
+    const locations={G4172:['city','town','cities','towns'],G3614:['house','houses'],G3624:['house','houses'],
+      G3485:['temple','temples'],G2411:['temple','temples'],G2048:['wilderness','desert']};
+    if(noun&&/^N-D[SP][MFN]$/.test(head?.[2])&&locations[head[1]]?.includes(noun.term)&&
+      uniqueOwners(row,nounOrdinal).join()===String(nounPosition)&&(!hasArticle||
+        (unbroken(after,noun)&&article?.[1]==='G3588'&&article[2]==='T-'+head[2].slice(2)&&
+          uniqueOwners(row,ordinal+1).join()===String(position+1)))) {
+      proof={rule:'positioned-greek-locative-en',part:'preposition',begin:word.start,end:noun.end,
+        wording:'In “'+row.text.slice(word.start,noun.end)+'”, “'+word.displayWord+
+          '” places the action in the setting named by “'+noun.displayWord+
+          '”. The Greek preposition '+surface+' governs the following dative expression.'};
+    }
+  }
   if(!proof)return null;
   return {kind:'literal',native:[position],definition:{partOfSpeech:proof.part,
     definition:proof.wording,source:'Scripture grammar · verified WEB phrase',

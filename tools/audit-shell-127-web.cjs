@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('fs'),assert=require('assert/strict'),cp=require('child_process'),{run,runtime,tokens}=require('./audit-word-study-corpus'),{loadBibleLibrary}=require('./audit-word-study-coverage'),{hash}=require('./build-word-study-chapter-packages.cjs');
 (async()=>{
- const shell=Number(process.argv[2]||127);assert.ok([127,128].includes(shell));
+ const shell=Number(process.argv[2]||127);assert.ok([127,128,129].includes(shell));
  const started=Date.now(),web=loadBibleLibrary('web.js','webLibrary'),engine=runtime(),selection=new Set(),books={};
  for(const[book,chapters]of Object.entries(web))for(const c of Object.keys(chapters))if(/^[1-9]\d*$/.test(c))selection.add('web:'+book+':'+c);
  await run({chapterSelection:selection,inspectVerse(c,records,alignment,eligible){
@@ -16,6 +16,10 @@ const fs=require('fs'),assert=require('assert/strict'),cp=require('child_process
  const completeBooks=Object.keys(books).filter(id=>books[id].unresolved===0);
  const newCompleteEngineeringBooks=completeBooks.filter(id=>!['philemon','ruth','obadiah','2-john'].includes(id));
  const newlyResolvedOccurrences=JSON.parse(fs.readFileSync('docs/shell-'+shell+'-compilation.json')).newlyResolved;
- if(shell===128)assert.equal(totals.unresolved,695041-newlyResolvedOccurrences);
- fs.writeFileSync('docs/shell-'+shell+'-web-inventory.json',JSON.stringify({edition:'web',books,totals,newlyResolvedOccurrences,completeBooks,newCompleteEngineeringBooks,ruthExpansion:false,qualifiedHumanApproval:false,linguisticAmbiguityCount:null,holdout:{path:frozen,sha256:hash(actual),cases:holdout.holdout.length,signedAdjudications:0,preserved:true},durationMs:Date.now()-started},null,2)+'\n');console.log({books:Object.keys(books).length,totals,newCompleteEngineeringBooks,ms:Date.now()-started});
+ if(shell>=128)assert.equal(totals.unresolved,(shell===129?652211:695041)-newlyResolvedOccurrences);
+ const inventory={edition:'web',books,totals,newlyResolvedOccurrences,completeBooks,newCompleteEngineeringBooks,ruthExpansion:false,qualifiedHumanApproval:false,linguisticAmbiguityCount:null,holdout:{path:frozen,sha256:hash(actual),cases:holdout.holdout.length,signedAdjudications:0,preserved:true},durationMs:Date.now()-started};
+ if(shell===129)inventory.rankedUnfinished=Object.entries(books).filter(([,b])=>b.unresolved)
+  .map(([book,b])=>({book,chapters:b.chapters,verses:b.verses,eligible:b.eligible,unresolved:b.unresolved}))
+  .sort((a,b)=>a.unresolved-b.unresolved||a.book.localeCompare(b.book));
+ fs.writeFileSync('docs/shell-'+shell+'-web-inventory.json',JSON.stringify(inventory,null,2)+'\n');console.log({books:Object.keys(books).length,totals,newCompleteEngineeringBooks,ms:Date.now()-started});
 })().catch(e=>{console.error(e);process.exitCode=1});

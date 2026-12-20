@@ -6,7 +6,7 @@ const {provider}=require('./import-web-alignment');
 const {loadBibleLibrary}=require('./audit-word-study-coverage');
 const {hash}=require('./build-word-study-chapter-packages.cjs');
 const {safeOutput}=require('./generate-web-candidates.cjs');
-const {load,shell127Revision}=require('./accepted-web-snapshot.cjs');
+const {load,shell127Revision,shell128Revision}=require('./accepted-web-snapshot.cjs');
 const {create,glossWindows}=require('./web-step-corroboration.cjs');
 const {sharedGreekFrame}=require('./verified-donor-frame.cjs');
 const {graph,safeDonorGroups,mergeProposals}=require('./web-candidate-engine.cjs');
@@ -14,9 +14,9 @@ const {graph,safeDonorGroups,mergeProposals}=require('./web-candidate-engine.cjs
 async function run(input,output) {
   const start=Date.now(),dest=safeOutput(output);fs.mkdirSync(dest,{recursive:true});
   const candidates=JSON.parse(fs.readFileSync(path.join(input,'summary.json')));
-  assert.equal(candidates.acceptedRuntime,shell127Revision);
+  assert.ok([shell127Revision,shell128Revision].includes(candidates.acceptedRuntime));
   assert.equal(candidates.options.onlyNewTestament,true);
-  const baseline=load(shell127Revision),native=provider(),kjv=loadBibleLibrary('kjv.js','kjvLibrary');
+  const baseline=load(candidates.acceptedRuntime),native=provider(),kjv=loadBibleLibrary('kjv.js','kjvLibrary');
   const step=create('..',{greek:true,hebrew:false,includeEntities:false});
   const stats={sharedPassages:0,rawProposals:0,byBook:{}};
   for(const bookId of Object.keys(candidates.books)) {

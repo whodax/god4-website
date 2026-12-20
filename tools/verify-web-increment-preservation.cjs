@@ -4,8 +4,8 @@ const {runtime,tokens}=require('./audit-word-study-corpus'),{loadBibleLibrary}=r
 const {explain,hash}=require('./build-word-study-chapter-packages.cjs');
 (async()=>{
  const shell=Number(process.argv[2]||127),snapshot=require('./accepted-web-snapshot.cjs');
- assert.ok([127,128].includes(shell));
- const started=Date.now(),accepted=snapshot.load(shell===128?snapshot.shell127Revision:snapshot.revision),current=runtime(),native=provider(),web=loadBibleLibrary('web.js','webLibrary');
+ assert.ok([127,128,129].includes(shell));
+ const started=Date.now(),accepted=snapshot.load(shell===129?snapshot.shell128Revision:shell===128?snapshot.shell127Revision:snapshot.revision),current=runtime(),native=provider(),web=loadBibleLibrary('web.js','webLibrary');
  const report={baselineRevision:accepted.revision,books:0,verses:0,acceptedResolvedOccurrences:0,newlyResolved:0,literal:0,implicit:0,interpretive:0,unresolved:0,differences:[],acceptedWholeBookFilesUnchanged:0};
  for(const bookId of Object.keys(web)) {
   report.books++;
