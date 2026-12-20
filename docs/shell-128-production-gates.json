@@ -1,0 +1,1234 @@
+{
+  "milestone": "Shell 128",
+  "productionApproved": false,
+  "humanLinguisticReview": {
+    "status": "outstanding production-release requirement; continued development allowed",
+    "qualifiedIndependentApprovals": 0,
+    "bookScope": [
+      {
+        "id": "genesis",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "exodus",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "leviticus",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "numbers",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "deuteronomy",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "joshua",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "judges",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "ruth",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-samuel",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-samuel",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-kings",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-kings",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-chronicles",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-chronicles",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "ezra",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "nehemiah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "esther",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "job",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "psalms",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "proverbs",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "ecclesiastes",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "song-of-solomon",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "isaiah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "jeremiah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "lamentations",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "ezekiel",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "daniel",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "hosea",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "joel",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "amos",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "obadiah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "jonah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "micah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "nahum",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "habakkuk",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "zephaniah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "haggai",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "zechariah",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "malachi",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "matthew",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "mark",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "luke",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "john",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "acts",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "romans",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-corinthians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-corinthians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "galatians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "ephesians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "philippians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "colossians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-thessalonians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-thessalonians",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-timothy",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-timothy",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "titus",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "philemon",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "hebrews",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "james",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-peter",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-peter",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "1-john",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "2-john",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "3-john",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "jude",
+        "status": "independent-review-outstanding"
+      },
+      {
+        "id": "revelation",
+        "status": "independent-review-outstanding"
+      }
+    ],
+    "decisionLog": "docs/linguistic-review/decisions.csv",
+    "procedure": "docs/linguistic-review/README.md"
+  },
+  "historicalRegressionFailures": {
+    "status": "open; not cleared by pilot tests",
+    "source": "docs/shell-111-closeout-regression.json",
+    "count": 73,
+    "cases": [
+      {
+        "id": "god4.spec.js||god4.spec.js|Word Study dictionary provider resolves conservative English inflections after exact lookup",
+        "file": "god4.spec.js",
+        "title": "Word Study dictionary provider resolves conservative English inflections after exact lookup",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "god4.spec.js||god4.spec.js|stopped Play and Continue restart at the last spoken verse, including the visible Play button",
+        "file": "god4.spec.js",
+        "title": "stopped Play and Continue restart at the last spoken verse, including the visible Play button",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "god4.spec.js||god4.spec.js|read-aloud resume cursor distinguishes an interrupted verse from a completed verse",
+        "file": "god4.spec.js",
+        "title": "read-aloud resume cursor distinguishes an interrupted verse from a completed verse",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "god4.spec.js||god4.spec.js|Stop during Repeat resumes at the captured pre-Repeat position",
+        "file": "god4.spec.js",
+        "title": "Stop during Repeat resumes at the captured pre-Repeat position",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "god4.spec.js||god4.spec.js|playback skips empty verse placeholders without changing canonical verse numbers",
+        "file": "god4.spec.js",
+        "title": "playback skips empty verse placeholders without changing canonical verse numbers",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "god4.spec.js||god4.spec.js|stopped Play prefers the last spoken verse over an unchanged selected verse",
+        "file": "god4.spec.js",
+        "title": "stopped Play prefers the last spoken verse over an unchanged selected verse",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-android-destinations.spec.js||header-android-destinations.spec.js|320px dark=false: Reader, study and audio destinations reach the actual controls",
+        "file": "header-android-destinations.spec.js",
+        "title": "320px dark=false: Reader, study and audio destinations reach the actual controls",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-android-destinations.spec.js||header-android-destinations.spec.js|320px dark=true: Reader, study and audio destinations reach the actual controls",
+        "file": "header-android-destinations.spec.js",
+        "title": "320px dark=true: Reader, study and audio destinations reach the actual controls",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-android-destinations.spec.js||header-android-destinations.spec.js|390px dark=false: Reader, study and audio destinations reach the actual controls",
+        "file": "header-android-destinations.spec.js",
+        "title": "390px dark=false: Reader, study and audio destinations reach the actual controls",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-android-destinations.spec.js||header-android-destinations.spec.js|390px dark=true: Reader, study and audio destinations reach the actual controls",
+        "file": "header-android-destinations.spec.js",
+        "title": "390px dark=true: Reader, study and audio destinations reach the actual controls",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-android-destinations.spec.js||header-android-destinations.spec.js|430px dark=false: Reader, study and audio destinations reach the actual controls",
+        "file": "header-android-destinations.spec.js",
+        "title": "430px dark=false: Reader, study and audio destinations reach the actual controls",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-android-destinations.spec.js||header-android-destinations.spec.js|430px dark=true: Reader, study and audio destinations reach the actual controls",
+        "file": "header-android-destinations.spec.js",
+        "title": "430px dark=true: Reader, study and audio destinations reach the actual controls",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "header-menu-focus-lifecycle.spec.js||header-menu-focus-lifecycle.spec.js|menu ownership expires on reading gesture so normal auto-hide remains intact",
+        "file": "header-menu-focus-lifecycle.spec.js",
+        "title": "menu ownership expires on reading gesture so normal auto-hide remains intact",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|320px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "320px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|360px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "360px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|390px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "390px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|430px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "430px fullscreen=false: hide and recover Options independently without moving Scripture",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|320px enlarged recovery control and reduced motion fullscreen=false",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "320px enlarged recovery control and reduced motion fullscreen=false",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|360px enlarged recovery control and reduced motion fullscreen=false",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "360px enlarged recovery control and reduced motion fullscreen=false",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|390px enlarged recovery control and reduced motion fullscreen=false",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "390px enlarged recovery control and reduced motion fullscreen=false",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|430px enlarged recovery control and reduced motion fullscreen=false",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "430px enlarged recovery control and reduced motion fullscreen=false",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|desktop stays unchanged; mobile state resets across resize and leaving Reader",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "desktop stays unchanged; mobile state resets across resize and leaving Reader",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|real Chromium touch scrolling and offline playback retain recovery and Saved access",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "real Chromium touch scrolling and offline playback retain recovery and Saved access",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|normal transition keeps geometry stable and zoom gestures do not trigger hiding",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "normal transition keeps geometry stable and zoom gestures do not trigger hiding",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|recovery focuses Options if Read Aloud is unavailable",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "recovery focuses Options if Read Aloud is unavailable",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|preparation stopped within one frame still restores a scroll-hidden toolbar",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "preparation stopped within one frame still restores a scroll-hidden toolbar",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|an unavailable speech module cannot break scrolling or control recovery",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "an unavailable speech module cannot break scrolling or control recovery",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|rapid recovery during a normal fade restores focus before the next Escape",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "rapid recovery during a normal fade restores focus before the next Escape",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-reader-reading-controls.spec.js||mobile-reader-reading-controls.spec.js|floating Play and Stop synchronize during hidden playback, fullscreen=false",
+        "file": "mobile-reader-reading-controls.spec.js",
+        "title": "floating Play and Stop synchronize during hidden playback, fullscreen=false",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-translation-upgrade.spec.js||mobile-translation-upgrade.spec.js|installed cache 46|installed shell 46 waits for acceptance and preserves offline data across tabs at 320px",
+        "file": "mobile-translation-upgrade.spec.js",
+        "title": "installed shell 46 waits for acceptance and preserves offline data across tabs at 320px",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-translation-upgrade.spec.js||mobile-translation-upgrade.spec.js|installed cache 46|installed shell 46 waits for acceptance and preserves offline data across tabs at 390px",
+        "file": "mobile-translation-upgrade.spec.js",
+        "title": "installed shell 46 waits for acceptance and preserves offline data across tabs at 390px",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "mobile-translation-upgrade.spec.js||mobile-translation-upgrade.spec.js|installed cache 46|failed shell-89 installation leaves installed shell 46 usable offline and retries without data loss",
+        "file": "mobile-translation-upgrade.spec.js",
+        "title": "failed shell-89 installation leaves installed shell 46 usable offline and retries without data loss",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return mouse at 1280 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "online Plan return mouse at 1280 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return touch at 1280 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "online Plan return touch at 1280 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return mouse at 1280 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "offline Plan return mouse at 1280 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return touch at 1280 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "offline Plan return touch at 1280 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return mouse at 390 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "online Plan return mouse at 390 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return touch at 390 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "online Plan return touch at 390 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return mouse at 390 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "offline Plan return mouse at 390 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return touch at 390 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "offline Plan return touch at 390 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return mouse at 320 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "online Plan return mouse at 320 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|online Plan return touch at 320 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "online Plan return touch at 320 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return mouse at 320 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "offline Plan return mouse at 320 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "offline-plan-back-pointer.spec.js||offline-plan-back-pointer.spec.js|offline Plan return touch at 320 normal",
+        "file": "offline-plan-back-pointer.spec.js",
+        "title": "offline Plan return touch at 320 normal",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "plan-tab-scroll.spec.js||plan-tab-scroll.spec.js|1280px Plan tab navigation|repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+        "file": "plan-tab-scroll.spec.js",
+        "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "plan-tab-scroll.spec.js||plan-tab-scroll.spec.js|390px Plan tab navigation|repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+        "file": "plan-tab-scroll.spec.js",
+        "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "plan-tab-scroll.spec.js||plan-tab-scroll.spec.js|320px Plan tab navigation|repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+        "file": "plan-tab-scroll.spec.js",
+        "title": "repeated pointer and keyboard switches preserve the Reader anchor and do not leave delayed Plan jumps",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-mobile-sticky-tabs.spec.js||reader-mobile-sticky-tabs.spec.js|mobile sticky Study Desk navigation|no selection restores the previous anchor with reachable tabs",
+        "file": "reader-mobile-sticky-tabs.spec.js",
+        "title": "no selection restores the previous anchor with reachable tabs",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-mobile-sticky-tabs.spec.js||reader-mobile-sticky-tabs.spec.js|mobile sticky Study Desk navigation|keyboard focus, narrow reflow, zoom equivalent and fullscreen remain usable",
+        "file": "reader-mobile-sticky-tabs.spec.js",
+        "title": "keyboard focus, narrow reflow, zoom equivalent and fullscreen remain usable",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|desktop|explicit targets retain focus and positioning",
+        "file": "reader-navigation-scroll.spec.js",
+        "title": "explicit targets retain focus and positioning",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|desktop|pending translation uses the latest chapter and normal motion Search settles at its verse",
+        "file": "reader-navigation-scroll.spec.js",
+        "title": "pending translation uses the latest chapter and normal motion Search settles at its verse",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|mobile|explicit targets retain focus and positioning",
+        "file": "reader-navigation-scroll.spec.js",
+        "title": "explicit targets retain focus and positioning",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-navigation-scroll.spec.js||reader-navigation-scroll.spec.js|mobile|pending translation uses the latest chapter and normal motion Search settles at its verse",
+        "file": "reader-navigation-scroll.spec.js",
+        "title": "pending translation uses the latest chapter and normal motion Search settles at its verse",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-sticky-overlap.spec.js||reader-sticky-overlap.spec.js|desktop 1024px keeps the existing toolbar and Compare reachable",
+        "file": "reader-sticky-overlap.spec.js",
+        "title": "desktop 1024px keeps the existing toolbar and Compare reachable",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-sticky-overlap.spec.js||reader-sticky-overlap.spec.js|desktop 1280px keeps the existing toolbar and Compare reachable",
+        "file": "reader-sticky-overlap.spec.js",
+        "title": "desktop 1280px keeps the existing toolbar and Compare reachable",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-sticky-overlap.spec.js||reader-sticky-overlap.spec.js|desktop 1440px keeps the existing toolbar and Compare reachable",
+        "file": "reader-sticky-overlap.spec.js",
+        "title": "desktop 1440px keeps the existing toolbar and Compare reachable",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|unchanged genesis 24 preserves the reading location through settled Compare",
+        "file": "reader-tab-position.spec.js",
+        "title": "unchanged genesis 24 preserves the reading location through settled Compare",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|unchanged john 1 preserves the reading location through settled Compare",
+        "file": "reader-tab-position.spec.js",
+        "title": "unchanged john 1 preserves the reading location through settled Compare",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|unchanged selected verse is authoritative without gaining focus",
+        "file": "reader-tab-position.spec.js",
+        "title": "unchanged selected verse is authoritative without gaining focus",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|mobile|keyboard tab return restores reading position while preserving tab focus",
+        "file": "reader-tab-position.spec.js",
+        "title": "keyboard tab return restores reading position while preserving tab focus",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|unchanged genesis 24 preserves the reading location through settled Compare",
+        "file": "reader-tab-position.spec.js",
+        "title": "unchanged genesis 24 preserves the reading location through settled Compare",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|unchanged john 1 preserves the reading location through settled Compare",
+        "file": "reader-tab-position.spec.js",
+        "title": "unchanged john 1 preserves the reading location through settled Compare",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "reader-tab-position.spec.js||reader-tab-position.spec.js|desktop|keyboard tab return restores reading position while preserving tab focus",
+        "file": "reader-tab-position.spec.js",
+        "title": "keyboard tab return restores reading position while preserving tab focus",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "romans-original-language.spec.js||romans-original-language.spec.js|Word Study Romans 16:27 discovers published Greek and preserves English and keyboard behavior",
+        "file": "romans-original-language.spec.js",
+        "title": "Word Study Romans 16:27 discovers published Greek and preserves English and keyboard behavior",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1280px with selection null",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 1280px with selection null",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1280px with selection 20",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 1280px with selection 20",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1440px with selection null",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 1440px with selection null",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 1440px with selection 20",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 1440px with selection 20",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 390px with selection null",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 390px with selection null",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 390px with selection 20",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 390px with selection 20",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 320px with selection null",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 320px with selection null",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|fullscreen preserves the visible anchor at 320px with selection 20",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "fullscreen preserves the visible anchor at 320px with selection 20",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      },
+      {
+        "id": "shared-reader-fullscreen.spec.js||shared-reader-fullscreen.spec.js|430px Light: unchanged passage reuses the fullscreen anchor after a theme switch",
+        "file": "shared-reader-fullscreen.spec.js",
+        "title": "430px Light: unchanged passage reuses the fullscreen anchor after a theme switch",
+        "historicalEvidence": {
+          "disposition": "same-assertion-fails-on-accepted-shell-110",
+          "currentStatus": "unexpected",
+          "baselineStatus": "unexpected"
+        },
+        "productionDisposition": "open; case-specific release revalidation and disposition still required"
+      }
+    ]
+  },
+  "shell122FirstRunFailures": {
+    "status": "separate; original causes unconfirmed",
+    "count": 5,
+    "cases": [
+      {
+        "id": "word-study-alignment.spec.js / KJV Acts 8:37 visibly highlights Christ and each word of a Greek phrase",
+        "file": "word-study-alignment.spec.js",
+        "title": "KJV Acts 8:37 visibly highlights Christ and each word of a Greek phrase",
+        "originalCause": "unconfirmed",
+        "focusedRerunsDoNotClearReleaseGate": true
+      },
+      {
+        "id": "word-study-corpus.spec.js / WEB Moab retains its exact Hebrew alignment after an offline reload with no startup alignment fetch",
+        "file": "word-study-corpus.spec.js",
+        "title": "WEB Moab retains its exact Hebrew alignment after an offline reload with no startup alignment fetch",
+        "originalCause": "unconfirmed",
+        "focusedRerunsDoNotClearReleaseGate": true
+      },
+      {
+        "id": "word-study-extensions.spec.js / Shell 85 Ephesians keeps its accepted manuscript label and Shell 86 links the adjacent phrase",
+        "file": "word-study-extensions.spec.js",
+        "title": "Shell 85 Ephesians keeps its accepted manuscript label and Shell 86 links the adjacent phrase",
+        "originalCause": "unconfirmed",
+        "focusedRerunsDoNotClearReleaseGate": true
+      },
+      {
+        "id": "word-study-kjv-anchored.spec.js / Revelation 7:6 preserves the installed numeral and tribal name and the supplied words",
+        "file": "word-study-kjv-anchored.spec.js",
+        "title": "Revelation 7:6 preserves the installed numeral and tribal name and the supplied words",
+        "originalCause": "unconfirmed",
+        "focusedRerunsDoNotClearReleaseGate": true
+      },
+      {
+        "id": "mobile-translation-upgrade.spec.js / installed shell 121 waits for acceptance and preserves offline data across tabs at 320px",
+        "file": "mobile-translation-upgrade.spec.js",
+        "title": "installed shell 121 waits for acceptance and preserves offline data across tabs at 320px",
+        "originalCause": "unconfirmed",
+        "focusedRerunsDoNotClearReleaseGate": true
+      }
+    ]
+  },
+  "shell123AdditionalDiagnostic": {
+    "file": "tests/word-study-dra.spec.js",
+    "title": "dra canonical study isaiah 53:5",
+    "initialSymptom": "30-second Enter action timeout during the first selected browser run",
+    "originalCause": "unconfirmed; concurrency is not an established cause",
+    "notCountedAmongHistorical73OrShell122Five": true
+  },
+  "ownerConfirmedAcceptance": {
+    "shell": 122,
+    "bothAndroidChecksPassed": true,
+    "source": "Owner Shell 123 authorization",
+    "notRepeated": true
+  },
+  "shell123OwnerAcceptance": {
+    "bothAndroidAndTalkBackChecksPassed": true,
+    "source": "https://github.com/whodax/god4-website/pull/131#issuecomment-7849689402",
+    "notRepeated": true
+  },
+  "webPhilemonReview": {
+    "verses": 25,
+    "independentApprovals": 0,
+    "status": "qualified independent review outstanding; engineering development permitted"
+  },
+  "shell124OwnerAcceptance": "Both physical Android and TalkBack checks passed and recorded in PR #131 per owner; not repeated.",
+  "webRuthReview": {
+    "status": "qualified independent Hebrew review outstanding for all 85 verses",
+    "independentApprovals": 0,
+    "packet": "linguistic-review/shell-125-web-ruth.md"
+  },
+  "shell125PhysicalAcceptance": "Unconfirmed per explicit owner Shell 127 instructions; no pass inferred.",
+  "webShell126Review": {
+    "newlyResolved": 27363,
+    "wholeBooks": [
+      "obadiah",
+      "2-john"
+    ],
+    "independentApprovals": 0,
+    "status": "Qualified independent Hebrew, Aramaic and Greek review outstanding; continued engineering development allowed",
+    "packet": "linguistic-review/shell-126-web.md"
+  },
+  "shell126SourceFindings": [
+    {
+      "id": "S126-SEM-001",
+      "status": "withheld from new WEB; accepted KJV correction requires separate review",
+      "passage": "Amos 7:5",
+      "finding": "Jacob biography is inappropriate for national referent"
+    },
+    {
+      "id": "S126-SOURCE-001",
+      "status": "source excluded as ownership evidence",
+      "passage": "Genesis 1:1",
+      "finding": "Public archive Strong tags for God and earth identify heavens"
+    },
+    {
+      "id": "S126-TEXT-001",
+      "status": "source/installed reconciliation outstanding; original cause unconfirmed",
+      "passage": "3 John 1:14",
+      "finding": "Source greeting paragraph absent from installed Reader text"
+    }
+  ],
+  "shell126FirstRunDiagnostic": {
+    "file": "tests/word-study-shell-126.spec.js",
+    "title": "new books and accepted controls survive retained offline reload in off",
+    "initialSymptom": "First matrix stopped at the first warm KJV Jeremiah 10:11 heavens selection with zero gold; snapshot showed the right verse but unexpected selected English offsets.",
+    "originalCause": "unconfirmed; concurrent load is not an established cause",
+    "separateConfirmedBug": "Focused rerun progressed to offline WEB 2 John 1:4 and exposed the unhandled reviewed-index cache route. That route was corrected; it does not by itself explain the earlier KJV warm-selection symptom.",
+    "focusedPassDoesNotClearUnknownOriginalCause": true
+  },
+  "shell126PhysicalAcceptance": "Unconfirmed per explicit owner Shell 127 instructions; no pass inferred.",
+  "shell127Review": {
+    "newlyResolved": 22685,
+    "newWholeBooks": [],
+    "independentApprovals": 0,
+    "status": "Independent qualified linguistic review outstanding; continued engineering development allowed",
+    "packet": "linguistic-review/shell-127-web.md"
+  },
+  "shell127InitialFailures": [
+    {
+      "id": "S127-SEQ-001",
+      "symptom": "One initial compact/legacy Numbers parity unit failure",
+      "confirmedCause": "Focused units started before rebuilding packages after new coverage",
+      "correction": "Rebuilt packages; consolidated units and exhaustive package parity pass"
+    },
+    {
+      "id": "S127-OFF-001",
+      "symptom": "Retained offline Genesis had no gold despite cached native/review/context data",
+      "confirmedCause": "No package index was committed for a chapter outside the pilot; missing indexes prevented independently verified legacy fallback",
+      "correction": "Missing-index fallback corrected; invalid package/index and explicit recovery remain fail-closed; migration and negative units pass"
+    },
+    {
+      "id": "S127-FIXTURE-001",
+      "symptom": "Five recorded cache-upgrade fixture failures before the remaining cases were stopped",
+      "confirmedCause": "current-shell-cache.cjs still expected cache version 126 and its alignment digest after runtime advanced to 127",
+      "correction": "Updated expected version and digest; affected cache suite rerun separately"
+    }
+  ],
+  "shell127OwnerAcceptance": {
+    "bothAndroidAndTalkBackChecksPassed": true,
+    "source": "https://github.com/whodax/god4-website/pull/131#issuecomment-7874038690",
+    "notRepeated": true
+  },
+  "shell128Review": {
+    "newlyResolved": 42830,
+    "status": "Independent qualified linguistic review outstanding",
+    "independentApprovals": 0,
+    "packet": "linguistic-review/shell-128-web.md"
+  }
+}

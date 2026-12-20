@@ -1,0 +1,951 @@
+{
+  "baseline": "188a8406ce22c1b45ffee56b1c861a55fbbe6045",
+  "approvedManifestSha256": "c28e2d8cafb5d7a972eb857b52420f35a5ca76a9504d36ace42b888cafca80d1",
+  "mergedSourceContractSha256": "cc63670551e644cc0873eddb92e944406fda2bc99a8a903450fd463af4d65778",
+  "sourcePins": [
+    {
+      "asv": {
+        "revision": "b6580247af63991b406f02f612f73deca85235ff",
+        "files": {
+          "GEN": "c1251b15dbf5c0935524626d02684cb7f4ab26604efa2583be48e293dee0cdd0",
+          "EXO": "19f5ab231f682d70995c156105de822afe4b5f9ba9200bfab869cbd6662691d8",
+          "LEV": "51f28246a790249eaf516cad8cc076f7ec3761d67179363ea58f16ea56021c09",
+          "NUM": "39c15a970525c3f07199d40306e3eee88f02d67614ea43b66dbcb2e3764682fe",
+          "DEU": "058943c4c157321d3c63ae0d1b3023d49e5c780ce503381bc1d8dd6c70d76d0f",
+          "JOS": "16d1828536062c25b7fa93f240ff4e33d2391ffd2e621410836c8e7627229510",
+          "JDG": "5ac60a9103d22982a556bb3a0ed9b73fd4ec90b9488a41c28612968acbea4682",
+          "RUT": "f1b0cf4578ce08d17b6b05ef62d7ff96b9ab5cb65b9d4426a6cc6a75be046cb0",
+          "1SA": "4c571027384dea2b00eac21373ef6f93eebdaba946b3068bfcd4f1451eb2004c",
+          "2SA": "2fb201802a6ad3ac0032d265e2aea3f80065ae4fdd2f2cee3c869766acd990c9",
+          "1KI": "72e32ee0502e88718a9540810dd36410449390adae437f056886bf717e4c36ba",
+          "2KI": "cafbe2556eb2257e3df7837a21ec7e50777f2196eea2eab285bfd9f6a94d363c",
+          "1CH": "2fc50ae6ec5e1a8b2f091a320b74d4be9303448abfab5cd4511b01fe33fb74ad",
+          "2CH": "1038d9ae1bb2936c412237c15e6b1103753d833c230713b322fd623515f2c66b",
+          "EZR": "3c0ac0357e21cf02ca8800dfe8adcefeb253c5f115db639c384ea3b451abaee2",
+          "NEH": "93eb5935ca3f346346e2df679b92fb2d1cd32947177d1f1961e6d4e95920f450",
+          "EST": "ff910d686268bff9d32e284aaea657ee627649141e7a0854d5ecbfec1a782bc5",
+          "JOB": "9a12bdfd0d3de0064b46b60de7f004685f6a4f75ef017677ac67fad810168afa",
+          "PSA": "be3b5a361cabfc48cf57233f34f3095c3fe9c622462040975f812be4523d324a",
+          "PRO": "224470a3f31d9e6b450b5f8c1ad7423086cbe4185f53c3009206196bc91c9bea",
+          "ECC": "9d84ff1bf0c9ca786727b5245492caaf6dbb12373b0f07b986a87b3b215698b4",
+          "SNG": "fedffa3aa28ec74eb17510599f8a3afd9de3b1d1db3fbd28be26ac4e254a587b",
+          "ISA": "a67c2f8721ed9420bd5a30ac4f378861160262750a1df7eddc0764765778fffb",
+          "JER": "b82ec8265bbbd03a48de00dec1abc3c7f57cfa961df38160dc43e8069f039162",
+          "LAM": "d2fee35004271e11fb9eb1b2189fbb35d32e6896438053cbd33907a73c8207a4",
+          "EZK": "ae55165b5a04bc572af39bd11f37333f69bdbe9a4b15e2d8a75e648e5beadf98",
+          "DAN": "d0cd591b39ff0b851deadde4fa506f5f33d14a3c544b93cff84ec51fed4d1dd5",
+          "HOS": "6395c86fc34b1f62c7fa0e0a05d0578b819a5267fe63da2d0668fe684a7b32a8",
+          "JOL": "9ed8ce253ca792cc3b656433536d457ac919f176a1be6ed2eff87bd47a62fef3",
+          "AMO": "75f47ffc016dd2aa6d7d57a3a3eb1a0c5c07c8c4a2397194e307c840405e5e3f",
+          "OBA": "b24e283d02ff8913a7144bacc4ed6bb1b99c6bb9c1895e4a70350ed7710d55da",
+          "JON": "bbfe336634f370f315ff6634e208fe55c3bb393a2a338c413c9d144c9b69b9c3",
+          "MIC": "7ea39f83b768214902cc9c6565eaf65a429053eabd140d7e6f20bfb37a168a0e",
+          "NAM": "ecf262b10b9f6f0035feca6d9292b29b8e8da59c7d7d154c7b1730a28abe2d68",
+          "HAB": "06ab08ed5fe1d153ead503e435dee1af318b684a4858976660f19d0cb24035d7",
+          "ZEP": "332d47f80a4ccab87fb725a83f49c3e5d969ed94dea9f8ee33ff1af4e2630eef",
+          "HAG": "246dbd1cede4c3b697b9e1e2820470911f6a0d6e9fe320bed29bfde05c789e83",
+          "ZEC": "85dfaac93b0536a8336e2696956d40814be69377c981d41eb7f8c8dce28a263e",
+          "MAL": "157d07705f92ea839f08d79b070eda95a1cdab18cf7bfc9fbbba115c19e70e5a"
+        },
+        "installedEnglishSha256": "f4bf443b27d3036bf62a0de5d175d2d4b956b2250a7bae683e2ff3b722b3cf95",
+        "license": "CC BY 4.0 annotations and public-domain English"
+      },
+      "oet": {
+        "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+        "files": {
+          "LICENSE": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/LICENSE",
+            "bytes": 20139,
+            "gitBlob": "795087c264ddd3059b2ab3945a74d11930e7c10e",
+            "sha256": "2003829cf643d61b00a76088dd31bb11b8029546f24c56b39fd492adb9281483"
+          },
+          "OET-LV_AMO.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_AMO.ESFM",
+            "bytes": 68458,
+            "gitBlob": "62cf96276797fdfb287a8d59b6a8cd0b3a2dac5a",
+            "sha256": "fc282e0c0bd576a559259565c2f0328a34d24dbb9c39255f0c915e4256cece76"
+          },
+          "OET-LV_CH1.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_CH1.ESFM",
+            "bytes": 360290,
+            "gitBlob": "6883deb6b8dfff54def87ec39974f56b61faa2a7",
+            "sha256": "d74eb7abb3cdca19963aaa54882e5365afca39778a035fff62a20173ddcc43a9"
+          },
+          "OET-LV_CH2.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_CH2.ESFM",
+            "bytes": 444145,
+            "gitBlob": "46ea155bac1be098f5e0a09d3dd48c108abd4c61",
+            "sha256": "9217d3fc2fa8ccead39b93bbcffa1351eb4e7795929ad3707077f4933b7a88ea"
+          },
+          "OET-LV_DAN.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_DAN.ESFM",
+            "bytes": 214910,
+            "gitBlob": "17f586f14944c21701d4199767b286d2e51bfde6",
+            "sha256": "acf5efb93aee8193a8b9bd76db942c75b1441e77c5d08c59e6fefdf561312215"
+          },
+          "OET-LV_DEU.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_DEU.ESFM",
+            "bytes": 463901,
+            "gitBlob": "ccccf7920216698c904d6392fd349a881ad88c49",
+            "sha256": "8aec64da96b14430d8137823ecd3c076451ac4c4da86a0eebf0c0d9bb388804e"
+          },
+          "OET-LV_ECC.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ECC.ESFM",
+            "bytes": 95974,
+            "gitBlob": "33bf0d932299954f6748fb2e58ea60cf821c2098",
+            "sha256": "0a98e75fbeeacb14aff75c8d92f2ca2b6ba270f07ce90d64cf2c5556a1755b06"
+          },
+          "OET-LV_EST.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EST.ESFM",
+            "bytes": 98271,
+            "gitBlob": "0dfcdb33c4315a73f6f9856826d2f2dcb8f49927",
+            "sha256": "e529cfece2bff749040c57d3bc6aeb24754e58ebde56cbf8b80fca0c69485635"
+          },
+          "OET-LV_EXO.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EXO.ESFM",
+            "bytes": 515365,
+            "gitBlob": "8daaa08251ca6a9e53f878c03d98ad00ec07c2f3",
+            "sha256": "7dc60c0af15a769ebe1a86b623cc44246e69e216861cb0f27e6d93c351320cbc"
+          },
+          "OET-LV_EZE.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EZE.ESFM",
+            "bytes": 652280,
+            "gitBlob": "d711c859827ffc849dd8bdf716ddee0742eb6aa3",
+            "sha256": "c0c3be62d5da11a922ab9a5cf6e471ef7385269d6f69e12acda413d90b751365"
+          },
+          "OET-LV_EZR.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EZR.ESFM",
+            "bytes": 128617,
+            "gitBlob": "6512b3e76ac7df573b0775811698d1ad9d14875f",
+            "sha256": "03b012a5a61e3c33419e490ad015570ebb2ec7aa55db824246ed8eb3d8f9029c"
+          },
+          "OET-LV_GEN.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_GEN.ESFM",
+            "bytes": 593929,
+            "gitBlob": "006ed9f2a6a0bc5c14253b34f2b9f58be5f33a10",
+            "sha256": "a2e32e50d7322324be2fadeae52cdbfa42aca17f4a0fb33fa0f0c9638111867d"
+          },
+          "OET-LV_HAB.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HAB.ESFM",
+            "bytes": 24423,
+            "gitBlob": "02231e02eb0f571013b358a9425c78d44960e90e",
+            "sha256": "7150e199837cfa5d9725f81519272fb77100346139f80825da4b6e8576637faf"
+          },
+          "OET-LV_HAG.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HAG.ESFM",
+            "bytes": 19282,
+            "gitBlob": "81534b7e6c4ef77b05756423aba66f1f7f403521",
+            "sha256": "126bd2308c36bef39fadb8287293bccbc747edfe7b23c07020182d409bb29758"
+          },
+          "OET-LV_HOS.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HOS.ESFM",
+            "bytes": 86575,
+            "gitBlob": "d308ce067c8cd0f61a524e4fb0ad5efe1a6d50d6",
+            "sha256": "a9cbf42280c311d00de1eec2d5ae5348347ac041623a66ebfd07bcc8195e073f"
+          },
+          "OET-LV_ISA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ISA.ESFM",
+            "bytes": 599409,
+            "gitBlob": "ae5b7215fadd49f5b8d6f49d6a123012e9dc25c7",
+            "sha256": "c55f378daccc79bbf06512fcec6f68c5925b26d47be963089b5785d9f4f7c7a0"
+          },
+          "OET-LV_JDG.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JDG.ESFM",
+            "bytes": 323619,
+            "gitBlob": "1b896df8851208afc60e41768ae3841632837eb4",
+            "sha256": "f83fd5a28cb2cf1142691e355c73ab76185fd92501e846a01030e55d37f06710"
+          },
+          "OET-LV_JER.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JER.ESFM",
+            "bytes": 731912,
+            "gitBlob": "45db50f3a7c86bd4fa5a83e1a3ce5c1407074f2b",
+            "sha256": "22d974e903d32e74acd6a271a7e54b42af5069e9827d061ed398b1961859bb97"
+          },
+          "OET-LV_JNA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JNA.ESFM",
+            "bytes": 22403,
+            "gitBlob": "ba8fe5f36916e1260726535f03d97e044447d664",
+            "sha256": "97feb85859a547ddc9795a7f8cce8de1aff266da074cdda4845561131e265e13"
+          },
+          "OET-LV_JOB.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOB.ESFM",
+            "bytes": 300827,
+            "gitBlob": "3d87668909d799cb29a12f2c45b6acbac2680711",
+            "sha256": "d019df470fc7d9ef8e2ac9270f2b8116f92f7f27da14d25cc6ba02895f0c1b67"
+          },
+          "OET-LV_JOL.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOL.ESFM",
+            "bytes": 34820,
+            "gitBlob": "d1e7e688d5eaabe17cc3a17de2fc176b54d1144f",
+            "sha256": "8402f01c71326ad4af345ccc27346c35c8cc144c2ffaab84f7df383ab0ff2eea"
+          },
+          "OET-LV_JOS.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOS.ESFM",
+            "bytes": 326487,
+            "gitBlob": "b3c890ec313ddb17d8a40d2b0fb396739b630a42",
+            "sha256": "8f3b7c1b4243c51770e123a739ce578f8bc968e811918249795127fa6c98787a"
+          },
+          "OET-LV_KI1.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_KI1.ESFM",
+            "bytes": 419101,
+            "gitBlob": "b1e20c993539cc13a6d54540379fa8d1e6977640",
+            "sha256": "920de46e8c3a75696e072ebebeee52a41cc64f9c99ba6136d24fa73b57deca0d"
+          },
+          "OET-LV_KI2.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_KI2.ESFM",
+            "bytes": 402850,
+            "gitBlob": "4fcffc3099d07d4d73d0ca2ecf43fd1abea1de24",
+            "sha256": "da502939cf35eef3f712ebaf8638681dd40e19fa60fa5b97885d3d7db11420b2"
+          },
+          "OET-LV_LAM.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_LAM.ESFM",
+            "bytes": 60143,
+            "gitBlob": "7b61956bce443987eee19c4edca961393b83a2ad",
+            "sha256": "3f051db99ae9d0cf129e5f759ecc13adb1ca22e8392943b3f2fde2de8b3ba1c0"
+          },
+          "OET-LV_LEV.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_LEV.ESFM",
+            "bytes": 385995,
+            "gitBlob": "4a91b529f48e6bb5cc1f647dd7d22cd2f8330776",
+            "sha256": "60f1e624de368bdd13844fc8e62a722091fa49c1ce842f890da9981e8bed6f21"
+          },
+          "OET-LV_MAL.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_MAL.ESFM",
+            "bytes": 30175,
+            "gitBlob": "7d812888dd4f46d34e0d2a6dafe4488da685d83d",
+            "sha256": "3e7e0db2e82ed0e604b4de3c8febde9f0a329f062f5c545cf12655a12493ff2f"
+          },
+          "OET-LV_MIC.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_MIC.ESFM",
+            "bytes": 51023,
+            "gitBlob": "775882deb62c8a1014b277aa76cd500d56c7b0bc",
+            "sha256": "ece834788c70a78ad6dc2402c791639677f320beab353ad00bb0739059367d24"
+          },
+          "OET-LV_NAH.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NAH.ESFM",
+            "bytes": 21060,
+            "gitBlob": "0b170fbe27d9b18b149c9a961b5ffe9163c6705f",
+            "sha256": "b0a59a48ab228482b5718529860d8b87dbe2e67dc325390a4a46789501b40a50"
+          },
+          "OET-LV_NEH.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NEH.ESFM",
+            "bytes": 181478,
+            "gitBlob": "088f65ab79a57fa171897d97023c37ff966ab64f",
+            "sha256": "cf16221c50086d2cb21ebf9f7eebaa62e6321a4e2492eb2156fdf76e25d8a910"
+          },
+          "OET-LV_NUM.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NUM.ESFM",
+            "bytes": 510439,
+            "gitBlob": "5eb2b7fc1c3e06570256e0247c4606243600195b",
+            "sha256": "a41352cab2313f44d4a14f463de6c81558b1e3e25c14cbc2872f09b39c1cab57"
+          },
+          "OET-LV_OBA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_OBA.ESFM",
+            "bytes": 11282,
+            "gitBlob": "ad1b5ba3b7264f580b0322c4b494a60de410ab8d",
+            "sha256": "2f3e414baa2de50d488ac4f1a773df1837bdee067d6b4eb1b9f71253b55777ae"
+          },
+          "OET-LV_OT_word_table.tsv": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_OT_word_table.tsv",
+            "bytes": 53811648,
+            "gitBlob": "3b9e365167bf16e3b14a7feeba6cdcd3998eb19e",
+            "sha256": "b49cd0d890552494d99447e56d355b576c1f2279fc60b6c35703be09b910dce3"
+          },
+          "OET-LV_PRO.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_PRO.ESFM",
+            "bytes": 257870,
+            "gitBlob": "04839d8b6ac05fde9551fbc336ad589d5bfbdfd6",
+            "sha256": "88e3e2fb09018cc25386bfa5710eee4d15b0bbf7fc9a895a79e5a01e4b82cc16"
+          },
+          "OET-LV_PSA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_PSA.ESFM",
+            "bytes": 749675,
+            "gitBlob": "262a4035ecfdc3703d090301a0c0fe52f9f126d1",
+            "sha256": "812f49de1284e19345eea6d99482d0c662afbcf3d2d7f24d3b576bdf54fa3867"
+          },
+          "OET-LV_RUT.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_RUT.ESFM",
+            "bytes": 45366,
+            "gitBlob": "e35218907efcab58546e273e1c3fde09406656a2",
+            "sha256": "cb7592e06fb7d7d8f3ad5bc5e56d97148c2a1e36b39c42eb241783baa46850ab"
+          },
+          "OET-LV_SA1.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SA1.ESFM",
+            "bytes": 437500,
+            "gitBlob": "e3f7a619083a7bfdaddbb66e0f6d1bc00575dfeb",
+            "sha256": "ad6d2e04cb019b57abee74baa2fde8df39dbf6a5b97cc9046f2274774e0482c9"
+          },
+          "OET-LV_SA2.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SA2.ESFM",
+            "bytes": 362176,
+            "gitBlob": "15d47a63a4d5db45fb327c338de36cbaa37ec529",
+            "sha256": "7cb5918425896ac3c66685331b08e373377a570a9369d2952ee4c344ea96235c"
+          },
+          "OET-LV_SNG.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SNG.ESFM",
+            "bytes": 47380,
+            "gitBlob": "a8b956901f9380b664a014ea88e8d874b8ec5d2f",
+            "sha256": "a3048ea458d1acdea96b6fc5835f61650b0c0d074cb264287470763541be3573"
+          },
+          "OET-LV_ZEC.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ZEC.ESFM",
+            "bytes": 106417,
+            "gitBlob": "9d285f2bec45dda59f94bc9e4b951c3b41884fee",
+            "sha256": "0e30df048a0542d811b1164070fdf02ada0e5afe37ee57ab8325f0f9b427cdf4"
+          },
+          "OET-LV_ZEP.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ZEP.ESFM",
+            "bytes": 27673,
+            "gitBlob": "d1d551dc7089c2616d638a853c767fbdb94c7c61",
+            "sha256": "9fc696de2a1cad83727e96fabf30f2091a61d6c3aa5f423a99e83c569031c915"
+          },
+          "version.json": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/version.json",
+            "bytes": 9404,
+            "gitBlob": "47152a66cee8665955ab4d699aaf76fb64ac3b6c",
+            "sha256": "52f24583bb665500623bf476dd6622393ddb3ed67686cef55e3554ee520d2890"
+          }
+        },
+        "license": "CC BY-SA 4.0"
+      },
+      "ult": {
+        "version": "ULT v92",
+        "revision": "e26603a14749fc3c2c908c2aa08b4367658ccf6c",
+        "archive": "https://git.door43.org/unfoldingWord/en_ult/archive/v92.zip",
+        "archiveSha256": "07151aafda1e40c372934c482411d3b9fc745935d30ebd587124227ff0a2473e",
+        "contentsSha256": "9cb1f6d419b60adfe039c3a5a088a9a77499a91e22ddb9d505317caaa0a0f03f",
+        "license": "CC BY-SA 4.0"
+      },
+      "original": [
+        {
+          "version": "UHB v3.0.0",
+          "revision": "74022f0fed012a3ef169886f595dd98e7b200543",
+          "archive": "https://git.door43.org/unfoldingWord/hbo_uhb/archive/v3.0.0.zip",
+          "archiveSha256": "c4abce7cad1532d9481b289fc3819d8ab0ca01ef41899e205117cd3dc8cac8b5",
+          "contentsSha256": "d4ee137ec5a938251f9454fdfa21d3805e8bc36d00c75a90bd151e216eac2971",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "version": "UGNT v0.34",
+          "revision": "fc95b2b8aad08bb65ab54628ab685413a1139e97",
+          "archive": "https://git.door43.org/unfoldingWord/el-x-koine_ugnt/archive/v0.34.zip",
+          "archiveSha256": "07318be27d0027146a62363c20ffedd0db695d7680f4b32c8ae8bd3020a29d00",
+          "contentsSha256": "3a55bddb383c776dd56a3c7fb3401b2eb523e8611d31ea66aced26840064999e",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "clear": {
+        "revision": "c99bd0ae6946775f932517656308ca19fc706921",
+        "license": "CC BY 4.0 for Clear.Bible alignment data, see source-specific notices for texts",
+        "sha256": {
+          "WLCM-BSB-manual.json": "3a7619681cebe2d0768681215456e9ee4701aef72a82af5fc851b31148aa3c1f",
+          "WLCM-BSB-manual.toml": "2c424d122034675d9814bbb4011b63ebda08b547850b2d4a04f1e5cdf4a93490",
+          "WLCM.tsv": "eec7b7e31b72019a67a74be0718f3b65efe1e88ce85716ddc194c031a3eb17e8",
+          "SBLGNT-BSB-manual.json": "5c94608d672d89c25057c6339176be13e3946634afe125e1539e8c87f2dcb164",
+          "SBLGNT-BSB-manual.toml": "96c3463f0bc07d047a3ab89d3af8ed9df17875c01d06930e581602c17ba81a89",
+          "SBLGNT.tsv": "df632b6b788aece04ac83495a315ac3933d122dca09da849efb1bc17d9c2a0be",
+          "BGNT-BSB-manual.json": "8c8f595d2a3ffa6d9ef75a63b7af55f3095cd254ae86245ff731c96a6a430e7e",
+          "BGNT-BSB-manual.toml": "5cb8175a23f268d6360fdf58d56deaaf5fac2590ae54fecf808be6db2f4bd9e5",
+          "BGNT.tsv": "09ef4a4741eb2bb582f752190140cb540def7a69747c81883230f77ff135ef8d",
+          "ot_BSB.tsv": "f06c76205f30e3e4a95f884a013c2e65a6df2e0acea3435ad3f2d77f71d003da",
+          "nt_BSB.tsv": "d388c73f52361968eb96761098e983699fdd0dd37272b1d701efebd61a5a36df"
+        }
+      },
+      "bereanSha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60",
+      "stepSemantic": {
+        "editions": [
+          "TAHOT",
+          "TAGNT"
+        ],
+        "revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+        "source": "https://github.com/STEPBible/STEPBible-Data",
+        "attribution": "STEP Bible, based on work at Tyndale House Cambridge",
+        "license": "CC BY 4.0",
+        "files": {
+          "Gen-Deu": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+          "Jos-Est": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+          "Job-Sng": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+          "Isa-Mal": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540"
+        },
+        "greekFiles": {
+          "Mat-Jhn": "d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85",
+          "Act-Rev": "122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968"
+        },
+        "tipnr": {
+          "revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+          "sha256": "d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c"
+        }
+      }
+    },
+    {
+      "asv": {
+        "revision": "b6580247af63991b406f02f612f73deca85235ff",
+        "files": {
+          "GEN": "c1251b15dbf5c0935524626d02684cb7f4ab26604efa2583be48e293dee0cdd0",
+          "EXO": "19f5ab231f682d70995c156105de822afe4b5f9ba9200bfab869cbd6662691d8",
+          "LEV": "51f28246a790249eaf516cad8cc076f7ec3761d67179363ea58f16ea56021c09",
+          "NUM": "39c15a970525c3f07199d40306e3eee88f02d67614ea43b66dbcb2e3764682fe",
+          "DEU": "058943c4c157321d3c63ae0d1b3023d49e5c780ce503381bc1d8dd6c70d76d0f",
+          "JOS": "16d1828536062c25b7fa93f240ff4e33d2391ffd2e621410836c8e7627229510",
+          "JDG": "5ac60a9103d22982a556bb3a0ed9b73fd4ec90b9488a41c28612968acbea4682",
+          "RUT": "f1b0cf4578ce08d17b6b05ef62d7ff96b9ab5cb65b9d4426a6cc6a75be046cb0",
+          "1SA": "4c571027384dea2b00eac21373ef6f93eebdaba946b3068bfcd4f1451eb2004c",
+          "2SA": "2fb201802a6ad3ac0032d265e2aea3f80065ae4fdd2f2cee3c869766acd990c9",
+          "1KI": "72e32ee0502e88718a9540810dd36410449390adae437f056886bf717e4c36ba",
+          "2KI": "cafbe2556eb2257e3df7837a21ec7e50777f2196eea2eab285bfd9f6a94d363c",
+          "1CH": "2fc50ae6ec5e1a8b2f091a320b74d4be9303448abfab5cd4511b01fe33fb74ad",
+          "2CH": "1038d9ae1bb2936c412237c15e6b1103753d833c230713b322fd623515f2c66b",
+          "EZR": "3c0ac0357e21cf02ca8800dfe8adcefeb253c5f115db639c384ea3b451abaee2",
+          "NEH": "93eb5935ca3f346346e2df679b92fb2d1cd32947177d1f1961e6d4e95920f450",
+          "EST": "ff910d686268bff9d32e284aaea657ee627649141e7a0854d5ecbfec1a782bc5",
+          "JOB": "9a12bdfd0d3de0064b46b60de7f004685f6a4f75ef017677ac67fad810168afa",
+          "PSA": "be3b5a361cabfc48cf57233f34f3095c3fe9c622462040975f812be4523d324a",
+          "PRO": "224470a3f31d9e6b450b5f8c1ad7423086cbe4185f53c3009206196bc91c9bea",
+          "ECC": "9d84ff1bf0c9ca786727b5245492caaf6dbb12373b0f07b986a87b3b215698b4",
+          "SNG": "fedffa3aa28ec74eb17510599f8a3afd9de3b1d1db3fbd28be26ac4e254a587b",
+          "ISA": "a67c2f8721ed9420bd5a30ac4f378861160262750a1df7eddc0764765778fffb",
+          "JER": "b82ec8265bbbd03a48de00dec1abc3c7f57cfa961df38160dc43e8069f039162",
+          "LAM": "d2fee35004271e11fb9eb1b2189fbb35d32e6896438053cbd33907a73c8207a4",
+          "EZK": "ae55165b5a04bc572af39bd11f37333f69bdbe9a4b15e2d8a75e648e5beadf98",
+          "DAN": "d0cd591b39ff0b851deadde4fa506f5f33d14a3c544b93cff84ec51fed4d1dd5",
+          "HOS": "6395c86fc34b1f62c7fa0e0a05d0578b819a5267fe63da2d0668fe684a7b32a8",
+          "JOL": "9ed8ce253ca792cc3b656433536d457ac919f176a1be6ed2eff87bd47a62fef3",
+          "AMO": "75f47ffc016dd2aa6d7d57a3a3eb1a0c5c07c8c4a2397194e307c840405e5e3f",
+          "OBA": "b24e283d02ff8913a7144bacc4ed6bb1b99c6bb9c1895e4a70350ed7710d55da",
+          "JON": "bbfe336634f370f315ff6634e208fe55c3bb393a2a338c413c9d144c9b69b9c3",
+          "MIC": "7ea39f83b768214902cc9c6565eaf65a429053eabd140d7e6f20bfb37a168a0e",
+          "NAM": "ecf262b10b9f6f0035feca6d9292b29b8e8da59c7d7d154c7b1730a28abe2d68",
+          "HAB": "06ab08ed5fe1d153ead503e435dee1af318b684a4858976660f19d0cb24035d7",
+          "ZEP": "332d47f80a4ccab87fb725a83f49c3e5d969ed94dea9f8ee33ff1af4e2630eef",
+          "HAG": "246dbd1cede4c3b697b9e1e2820470911f6a0d6e9fe320bed29bfde05c789e83",
+          "ZEC": "85dfaac93b0536a8336e2696956d40814be69377c981d41eb7f8c8dce28a263e",
+          "MAL": "157d07705f92ea839f08d79b070eda95a1cdab18cf7bfc9fbbba115c19e70e5a"
+        },
+        "installedEnglishSha256": "f4bf443b27d3036bf62a0de5d175d2d4b956b2250a7bae683e2ff3b722b3cf95",
+        "license": "CC BY 4.0 annotations and public-domain English"
+      },
+      "oet": {
+        "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+        "files": {
+          "LICENSE": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/LICENSE",
+            "bytes": 20139,
+            "gitBlob": "795087c264ddd3059b2ab3945a74d11930e7c10e",
+            "sha256": "2003829cf643d61b00a76088dd31bb11b8029546f24c56b39fd492adb9281483"
+          },
+          "OET-LV_AMO.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_AMO.ESFM",
+            "bytes": 68458,
+            "gitBlob": "62cf96276797fdfb287a8d59b6a8cd0b3a2dac5a",
+            "sha256": "fc282e0c0bd576a559259565c2f0328a34d24dbb9c39255f0c915e4256cece76"
+          },
+          "OET-LV_CH1.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_CH1.ESFM",
+            "bytes": 360290,
+            "gitBlob": "6883deb6b8dfff54def87ec39974f56b61faa2a7",
+            "sha256": "d74eb7abb3cdca19963aaa54882e5365afca39778a035fff62a20173ddcc43a9"
+          },
+          "OET-LV_CH2.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_CH2.ESFM",
+            "bytes": 444145,
+            "gitBlob": "46ea155bac1be098f5e0a09d3dd48c108abd4c61",
+            "sha256": "9217d3fc2fa8ccead39b93bbcffa1351eb4e7795929ad3707077f4933b7a88ea"
+          },
+          "OET-LV_DAN.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_DAN.ESFM",
+            "bytes": 214910,
+            "gitBlob": "17f586f14944c21701d4199767b286d2e51bfde6",
+            "sha256": "acf5efb93aee8193a8b9bd76db942c75b1441e77c5d08c59e6fefdf561312215"
+          },
+          "OET-LV_DEU.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_DEU.ESFM",
+            "bytes": 463901,
+            "gitBlob": "ccccf7920216698c904d6392fd349a881ad88c49",
+            "sha256": "8aec64da96b14430d8137823ecd3c076451ac4c4da86a0eebf0c0d9bb388804e"
+          },
+          "OET-LV_ECC.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ECC.ESFM",
+            "bytes": 95974,
+            "gitBlob": "33bf0d932299954f6748fb2e58ea60cf821c2098",
+            "sha256": "0a98e75fbeeacb14aff75c8d92f2ca2b6ba270f07ce90d64cf2c5556a1755b06"
+          },
+          "OET-LV_EST.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EST.ESFM",
+            "bytes": 98271,
+            "gitBlob": "0dfcdb33c4315a73f6f9856826d2f2dcb8f49927",
+            "sha256": "e529cfece2bff749040c57d3bc6aeb24754e58ebde56cbf8b80fca0c69485635"
+          },
+          "OET-LV_EXO.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EXO.ESFM",
+            "bytes": 515365,
+            "gitBlob": "8daaa08251ca6a9e53f878c03d98ad00ec07c2f3",
+            "sha256": "7dc60c0af15a769ebe1a86b623cc44246e69e216861cb0f27e6d93c351320cbc"
+          },
+          "OET-LV_EZE.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EZE.ESFM",
+            "bytes": 652280,
+            "gitBlob": "d711c859827ffc849dd8bdf716ddee0742eb6aa3",
+            "sha256": "c0c3be62d5da11a922ab9a5cf6e471ef7385269d6f69e12acda413d90b751365"
+          },
+          "OET-LV_EZR.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EZR.ESFM",
+            "bytes": 128617,
+            "gitBlob": "6512b3e76ac7df573b0775811698d1ad9d14875f",
+            "sha256": "03b012a5a61e3c33419e490ad015570ebb2ec7aa55db824246ed8eb3d8f9029c"
+          },
+          "OET-LV_GEN.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_GEN.ESFM",
+            "bytes": 593929,
+            "gitBlob": "006ed9f2a6a0bc5c14253b34f2b9f58be5f33a10",
+            "sha256": "a2e32e50d7322324be2fadeae52cdbfa42aca17f4a0fb33fa0f0c9638111867d"
+          },
+          "OET-LV_HAB.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HAB.ESFM",
+            "bytes": 24423,
+            "gitBlob": "02231e02eb0f571013b358a9425c78d44960e90e",
+            "sha256": "7150e199837cfa5d9725f81519272fb77100346139f80825da4b6e8576637faf"
+          },
+          "OET-LV_HAG.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HAG.ESFM",
+            "bytes": 19282,
+            "gitBlob": "81534b7e6c4ef77b05756423aba66f1f7f403521",
+            "sha256": "126bd2308c36bef39fadb8287293bccbc747edfe7b23c07020182d409bb29758"
+          },
+          "OET-LV_HOS.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HOS.ESFM",
+            "bytes": 86575,
+            "gitBlob": "d308ce067c8cd0f61a524e4fb0ad5efe1a6d50d6",
+            "sha256": "a9cbf42280c311d00de1eec2d5ae5348347ac041623a66ebfd07bcc8195e073f"
+          },
+          "OET-LV_ISA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ISA.ESFM",
+            "bytes": 599409,
+            "gitBlob": "ae5b7215fadd49f5b8d6f49d6a123012e9dc25c7",
+            "sha256": "c55f378daccc79bbf06512fcec6f68c5925b26d47be963089b5785d9f4f7c7a0"
+          },
+          "OET-LV_JDG.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JDG.ESFM",
+            "bytes": 323619,
+            "gitBlob": "1b896df8851208afc60e41768ae3841632837eb4",
+            "sha256": "f83fd5a28cb2cf1142691e355c73ab76185fd92501e846a01030e55d37f06710"
+          },
+          "OET-LV_JER.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JER.ESFM",
+            "bytes": 731912,
+            "gitBlob": "45db50f3a7c86bd4fa5a83e1a3ce5c1407074f2b",
+            "sha256": "22d974e903d32e74acd6a271a7e54b42af5069e9827d061ed398b1961859bb97"
+          },
+          "OET-LV_JNA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JNA.ESFM",
+            "bytes": 22403,
+            "gitBlob": "ba8fe5f36916e1260726535f03d97e044447d664",
+            "sha256": "97feb85859a547ddc9795a7f8cce8de1aff266da074cdda4845561131e265e13"
+          },
+          "OET-LV_JOB.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOB.ESFM",
+            "bytes": 300827,
+            "gitBlob": "3d87668909d799cb29a12f2c45b6acbac2680711",
+            "sha256": "d019df470fc7d9ef8e2ac9270f2b8116f92f7f27da14d25cc6ba02895f0c1b67"
+          },
+          "OET-LV_JOL.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOL.ESFM",
+            "bytes": 34820,
+            "gitBlob": "d1e7e688d5eaabe17cc3a17de2fc176b54d1144f",
+            "sha256": "8402f01c71326ad4af345ccc27346c35c8cc144c2ffaab84f7df383ab0ff2eea"
+          },
+          "OET-LV_JOS.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOS.ESFM",
+            "bytes": 326487,
+            "gitBlob": "b3c890ec313ddb17d8a40d2b0fb396739b630a42",
+            "sha256": "8f3b7c1b4243c51770e123a739ce578f8bc968e811918249795127fa6c98787a"
+          },
+          "OET-LV_KI1.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_KI1.ESFM",
+            "bytes": 419101,
+            "gitBlob": "b1e20c993539cc13a6d54540379fa8d1e6977640",
+            "sha256": "920de46e8c3a75696e072ebebeee52a41cc64f9c99ba6136d24fa73b57deca0d"
+          },
+          "OET-LV_KI2.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_KI2.ESFM",
+            "bytes": 402850,
+            "gitBlob": "4fcffc3099d07d4d73d0ca2ecf43fd1abea1de24",
+            "sha256": "da502939cf35eef3f712ebaf8638681dd40e19fa60fa5b97885d3d7db11420b2"
+          },
+          "OET-LV_LAM.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_LAM.ESFM",
+            "bytes": 60143,
+            "gitBlob": "7b61956bce443987eee19c4edca961393b83a2ad",
+            "sha256": "3f051db99ae9d0cf129e5f759ecc13adb1ca22e8392943b3f2fde2de8b3ba1c0"
+          },
+          "OET-LV_LEV.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_LEV.ESFM",
+            "bytes": 385995,
+            "gitBlob": "4a91b529f48e6bb5cc1f647dd7d22cd2f8330776",
+            "sha256": "60f1e624de368bdd13844fc8e62a722091fa49c1ce842f890da9981e8bed6f21"
+          },
+          "OET-LV_MAL.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_MAL.ESFM",
+            "bytes": 30175,
+            "gitBlob": "7d812888dd4f46d34e0d2a6dafe4488da685d83d",
+            "sha256": "3e7e0db2e82ed0e604b4de3c8febde9f0a329f062f5c545cf12655a12493ff2f"
+          },
+          "OET-LV_MIC.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_MIC.ESFM",
+            "bytes": 51023,
+            "gitBlob": "775882deb62c8a1014b277aa76cd500d56c7b0bc",
+            "sha256": "ece834788c70a78ad6dc2402c791639677f320beab353ad00bb0739059367d24"
+          },
+          "OET-LV_NAH.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NAH.ESFM",
+            "bytes": 21060,
+            "gitBlob": "0b170fbe27d9b18b149c9a961b5ffe9163c6705f",
+            "sha256": "b0a59a48ab228482b5718529860d8b87dbe2e67dc325390a4a46789501b40a50"
+          },
+          "OET-LV_NEH.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NEH.ESFM",
+            "bytes": 181478,
+            "gitBlob": "088f65ab79a57fa171897d97023c37ff966ab64f",
+            "sha256": "cf16221c50086d2cb21ebf9f7eebaa62e6321a4e2492eb2156fdf76e25d8a910"
+          },
+          "OET-LV_NUM.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NUM.ESFM",
+            "bytes": 510439,
+            "gitBlob": "5eb2b7fc1c3e06570256e0247c4606243600195b",
+            "sha256": "a41352cab2313f44d4a14f463de6c81558b1e3e25c14cbc2872f09b39c1cab57"
+          },
+          "OET-LV_OBA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_OBA.ESFM",
+            "bytes": 11282,
+            "gitBlob": "ad1b5ba3b7264f580b0322c4b494a60de410ab8d",
+            "sha256": "2f3e414baa2de50d488ac4f1a773df1837bdee067d6b4eb1b9f71253b55777ae"
+          },
+          "OET-LV_OT_word_table.tsv": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_OT_word_table.tsv",
+            "bytes": 53811648,
+            "gitBlob": "3b9e365167bf16e3b14a7feeba6cdcd3998eb19e",
+            "sha256": "b49cd0d890552494d99447e56d355b576c1f2279fc60b6c35703be09b910dce3"
+          },
+          "OET-LV_PRO.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_PRO.ESFM",
+            "bytes": 257870,
+            "gitBlob": "04839d8b6ac05fde9551fbc336ad589d5bfbdfd6",
+            "sha256": "88e3e2fb09018cc25386bfa5710eee4d15b0bbf7fc9a895a79e5a01e4b82cc16"
+          },
+          "OET-LV_PSA.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_PSA.ESFM",
+            "bytes": 749675,
+            "gitBlob": "262a4035ecfdc3703d090301a0c0fe52f9f126d1",
+            "sha256": "812f49de1284e19345eea6d99482d0c662afbcf3d2d7f24d3b576bdf54fa3867"
+          },
+          "OET-LV_RUT.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_RUT.ESFM",
+            "bytes": 45366,
+            "gitBlob": "e35218907efcab58546e273e1c3fde09406656a2",
+            "sha256": "cb7592e06fb7d7d8f3ad5bc5e56d97148c2a1e36b39c42eb241783baa46850ab"
+          },
+          "OET-LV_SA1.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SA1.ESFM",
+            "bytes": 437500,
+            "gitBlob": "e3f7a619083a7bfdaddbb66e0f6d1bc00575dfeb",
+            "sha256": "ad6d2e04cb019b57abee74baa2fde8df39dbf6a5b97cc9046f2274774e0482c9"
+          },
+          "OET-LV_SA2.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SA2.ESFM",
+            "bytes": 362176,
+            "gitBlob": "15d47a63a4d5db45fb327c338de36cbaa37ec529",
+            "sha256": "7cb5918425896ac3c66685331b08e373377a570a9369d2952ee4c344ea96235c"
+          },
+          "OET-LV_SNG.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SNG.ESFM",
+            "bytes": 47380,
+            "gitBlob": "a8b956901f9380b664a014ea88e8d874b8ec5d2f",
+            "sha256": "a3048ea458d1acdea96b6fc5835f61650b0c0d074cb264287470763541be3573"
+          },
+          "OET-LV_ZEC.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ZEC.ESFM",
+            "bytes": 106417,
+            "gitBlob": "9d285f2bec45dda59f94bc9e4b951c3b41884fee",
+            "sha256": "0e30df048a0542d811b1164070fdf02ada0e5afe37ee57ab8325f0f9b427cdf4"
+          },
+          "OET-LV_ZEP.ESFM": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ZEP.ESFM",
+            "bytes": 27673,
+            "gitBlob": "d1d551dc7089c2616d638a853c767fbdb94c7c61",
+            "sha256": "9fc696de2a1cad83727e96fabf30f2091a61d6c3aa5f423a99e83c569031c915"
+          },
+          "version.json": {
+            "path": "derivedTexts/auto_edited_OT_ESFM/version.json",
+            "bytes": 9404,
+            "gitBlob": "47152a66cee8665955ab4d699aaf76fb64ac3b6c",
+            "sha256": "52f24583bb665500623bf476dd6622393ddb3ed67686cef55e3554ee520d2890"
+          }
+        },
+        "license": "CC BY-SA 4.0"
+      },
+      "ult": {
+        "version": "ULT v92",
+        "revision": "e26603a14749fc3c2c908c2aa08b4367658ccf6c",
+        "archive": "https://git.door43.org/unfoldingWord/en_ult/archive/v92.zip",
+        "archiveSha256": "07151aafda1e40c372934c482411d3b9fc745935d30ebd587124227ff0a2473e",
+        "contentsSha256": "9cb1f6d419b60adfe039c3a5a088a9a77499a91e22ddb9d505317caaa0a0f03f",
+        "license": "CC BY-SA 4.0"
+      },
+      "original": [
+        {
+          "version": "UHB v3.0.0",
+          "revision": "74022f0fed012a3ef169886f595dd98e7b200543",
+          "archive": "https://git.door43.org/unfoldingWord/hbo_uhb/archive/v3.0.0.zip",
+          "archiveSha256": "c4abce7cad1532d9481b289fc3819d8ab0ca01ef41899e205117cd3dc8cac8b5",
+          "contentsSha256": "d4ee137ec5a938251f9454fdfa21d3805e8bc36d00c75a90bd151e216eac2971",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "version": "UGNT v0.34",
+          "revision": "fc95b2b8aad08bb65ab54628ab685413a1139e97",
+          "archive": "https://git.door43.org/unfoldingWord/el-x-koine_ugnt/archive/v0.34.zip",
+          "archiveSha256": "07318be27d0027146a62363c20ffedd0db695d7680f4b32c8ae8bd3020a29d00",
+          "contentsSha256": "3a55bddb383c776dd56a3c7fb3401b2eb523e8611d31ea66aced26840064999e",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "clear": {
+        "revision": "c99bd0ae6946775f932517656308ca19fc706921",
+        "license": "CC BY 4.0 for Clear.Bible alignment data, see source-specific notices for texts",
+        "sha256": {
+          "WLCM-BSB-manual.json": "3a7619681cebe2d0768681215456e9ee4701aef72a82af5fc851b31148aa3c1f",
+          "WLCM-BSB-manual.toml": "2c424d122034675d9814bbb4011b63ebda08b547850b2d4a04f1e5cdf4a93490",
+          "WLCM.tsv": "eec7b7e31b72019a67a74be0718f3b65efe1e88ce85716ddc194c031a3eb17e8",
+          "SBLGNT-BSB-manual.json": "5c94608d672d89c25057c6339176be13e3946634afe125e1539e8c87f2dcb164",
+          "SBLGNT-BSB-manual.toml": "96c3463f0bc07d047a3ab89d3af8ed9df17875c01d06930e581602c17ba81a89",
+          "SBLGNT.tsv": "df632b6b788aece04ac83495a315ac3933d122dca09da849efb1bc17d9c2a0be",
+          "BGNT-BSB-manual.json": "8c8f595d2a3ffa6d9ef75a63b7af55f3095cd254ae86245ff731c96a6a430e7e",
+          "BGNT-BSB-manual.toml": "5cb8175a23f268d6360fdf58d56deaaf5fac2590ae54fecf808be6db2f4bd9e5",
+          "BGNT.tsv": "09ef4a4741eb2bb582f752190140cb540def7a69747c81883230f77ff135ef8d",
+          "ot_BSB.tsv": "f06c76205f30e3e4a95f884a013c2e65a6df2e0acea3435ad3f2d77f71d003da",
+          "nt_BSB.tsv": "d388c73f52361968eb96761098e983699fdd0dd37272b1d701efebd61a5a36df"
+        }
+      },
+      "bereanSha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60",
+      "stepGreek": {
+        "editions": [
+          "TAHOT",
+          "TAGNT"
+        ],
+        "revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+        "source": "https://github.com/STEPBible/STEPBible-Data",
+        "attribution": "STEP Bible, based on work at Tyndale House Cambridge",
+        "license": "CC BY 4.0",
+        "files": {
+          "Gen-Deu": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+          "Jos-Est": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+          "Job-Sng": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+          "Isa-Mal": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540"
+        },
+        "greekFiles": {
+          "Mat-Jhn": "d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85",
+          "Act-Rev": "122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968"
+        }
+      },
+      "stepSemantic": {
+        "editions": [
+          "TAHOT",
+          "TAGNT"
+        ],
+        "revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+        "source": "https://github.com/STEPBible/STEPBible-Data",
+        "attribution": "STEP Bible, based on work at Tyndale House Cambridge",
+        "license": "CC BY 4.0",
+        "files": {
+          "Gen-Deu": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+          "Jos-Est": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+          "Job-Sng": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+          "Isa-Mal": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540"
+        },
+        "greekFiles": {
+          "Mat-Jhn": "d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85",
+          "Act-Rev": "122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968"
+        },
+        "tipnr": {
+          "revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+          "sha256": "d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c"
+        }
+      }
+    }
+  ],
+  "qualifiedChapterResearchShards": {
+    "genesis.jsonl": "27aa1eb6223ab98a46aabdcf3062c22b4ec3898e99d2fbe64ce16cb40fab84fe",
+    "exodus.jsonl": "a7f20444f77101d64e3f5bfb2ab1177090c155203bff76aa912e8a62c7090dec",
+    "leviticus.jsonl": "2a477d4ec2e330d0e2796dbb456c972bbd8846623caa0cc5f98988d2911d8a3d",
+    "numbers.jsonl": "100a0103084cf6815dc33a2153b9d37678ff6762218a5907b1906247e4c0ffa1",
+    "deuteronomy.jsonl": "76aba1c053f4aa9428b563cd6380d3cda13d368c2b21b558d19a8c2b039b8992",
+    "joshua.jsonl": "4eac18e31df41d7a2e6c7e2b12e4cc5f5934f9e51501eb4d7e3b1d0b3bfb2a75",
+    "judges.jsonl": "05c1bffecfcb6d1b9ae31160c7d8981b606ebf081e74995e44ae48baecc417c6",
+    "ruth.jsonl": "dce044764e76fac6638f3449e0a28243ea6dde9f4dd24b80dcb49e406c584219",
+    "1-samuel.jsonl": "d02d8db8abd9f9d2062e340521e90b5e48d3e096fb43691e955b4bde4f2fec79",
+    "2-samuel.jsonl": "5c5b95abc5aa5e3d7eeae62c31566b7eebeb675205273a4161825f51701c1b91",
+    "1-kings.jsonl": "c15b6aa84e25ce9abfb07bf0be7a79b27ebd1bb9981edb673346c150d9c88995",
+    "2-kings.jsonl": "7d4d82644a05080e06a05b8dd3475f2100aa29a3e724c2d47488e12ef521b217",
+    "1-chronicles.jsonl": "05be9b35a78a70d28032a73850b2af68d3fcd3471ef98be68b3c278359430219",
+    "2-chronicles.jsonl": "6f56588965dc09b13f14e61c15f6ec3cfaa3c1e166986038818d9b3a5cbf7409",
+    "ezra.jsonl": "ffad4d2786237406971db9cd1260ccaa149680bbd33b28df4931478eee4fd755",
+    "nehemiah.jsonl": "8e1b759eab63bd7f4a851091ce3da7c2a5a2d6b451e5be7555c0ea3d85302735",
+    "esther.jsonl": "a968e8a8088de873a345ae88ee82e77401b6eee573f141cebd852e340d156b8c",
+    "job.jsonl": "aa915cb902016e09a07367bced18955bfeb4b316379e5b40c08495e3377a6733",
+    "psalms.jsonl": "43132f1b6daed20ec072599a0ac0456b4441ffce28222d8c7ce879eaaf3d3223",
+    "proverbs.jsonl": "54965938bc0629317bb43409760708c7c36a887ab822ebe02e712c29448db1b1",
+    "ecclesiastes.jsonl": "4dda59025179c78b41b75698d8ab754295d7d198de8ac7fa1ffd5d99e5a330cd",
+    "song-of-solomon.jsonl": "066e01d7617c78b5726df512686d14e800f5397ead25d7048094248923b1a54a",
+    "isaiah.jsonl": "c355b81bdbb427ab980d2cd28f5b797a3be1a7a17ef3b56afa89d271074d6740",
+    "jeremiah.jsonl": "1710ee83fbe94325d73a2fc0f32d361f8ad5632c075da399a21258466acdfe32",
+    "lamentations.jsonl": "bba15ebbdbf1d3dcffe20095ec1d03f5c0599e64d0077b1b83044a632c469817",
+    "ezekiel.jsonl": "846d6cd0926807a5d6076c4b52170c11f321ed2405155b3bf2a56471e36b959d",
+    "daniel.jsonl": "04e439e75dfea0cc575051142415318c1458c604191a2723ed5cbc98f902ba79",
+    "hosea.jsonl": "4f4c313cc7f704a547282f61b66393c5682b0deda0cab5b9ceba7748306b62af",
+    "joel.jsonl": "00f26223fa8f70944b449a406d8b8baf450549780e77981f300a137ca4273a98",
+    "amos.jsonl": "fa8353a91f023bf352f91c0914aecedef45b083f5ec1ea00ca43c028388dc9c3",
+    "obadiah.jsonl": "18dbc7fd68c0b44ef8335906b3a89aafb102b995db0288ba53c71336ed8c8a33",
+    "jonah.jsonl": "9eacb475d7d2e3460c10ec1604a4a475b1ecfa3cb2bc7733c9ba2189c933f237",
+    "micah.jsonl": "9b9bc41eb552f73006104127ab1b98f2b5d7962bbc2affc09db69fcaaafceebd",
+    "nahum.jsonl": "4eb563c4efcd990bb47599bbc58a4f23c6c523cb6ac260d890565d2ea0e62ae5",
+    "habakkuk.jsonl": "e80d2a737c206545b26666dabcd7ac83bff64306556dd8da258c648cd13c69e9",
+    "zephaniah.jsonl": "4e0bd0f5a15816d1ec923be839b45e198bcb278cd4d464efb207e374e23f452d",
+    "haggai.jsonl": "027c7baa90cdcb1953acacf2ac5db66c062d0ec99e1cc17e7ff1aad9f6ebe37d",
+    "zechariah.jsonl": "24d844ea819cdab4e537fe75da3260f929060fad6d77114a014265f4111876b6",
+    "malachi.jsonl": "626ea47d8b905b4e97e3fd6bab33888e7cb993b7a1aec0c92b5df7296cd08667",
+    "matthew.jsonl": "895975ae13b742f585ab26602bdc86e4951bfc7e08a0f60ba12e81ffc6c7d09c",
+    "mark.jsonl": "2b0bf1077a3d0e1cdbd76fd1570f55d1ed8495a2d2fd3b6eac1d90fe9ce56484",
+    "luke.jsonl": "573c5e7283cd0ec265b2e9c65c0dd3e060426f0a3272201eae3e891b8b0db486",
+    "john.jsonl": "248d171f1363095c3c22a467f58bf70cc17b315511943f59caee33e52e4310db",
+    "acts.jsonl": "88f4bfff52ef5b54b69ae9613ee3c8cf3ac245ff382b33a1f1e1c8dcf71f5836",
+    "romans.jsonl": "2874846242d49ba0e748a169dbb82cf55b3d9854695213e007d3c885c25ba431",
+    "1-corinthians.jsonl": "38525aa7fa8ec7caf817912a8ad246ec0903e0ece2be151ad05ded39cd51f038",
+    "2-corinthians.jsonl": "220963096c0042fbdbee932ddadb55e5e75a2b610e7458353d0e93d4985a8dbf",
+    "galatians.jsonl": "349f3f0f2a91c38198288acb8714b45e65a58484ef52c7024065ed9db4837c40",
+    "ephesians.jsonl": "1791e7f5b13a0739a809dfc67df376b53e3a424463599689783eda6154fd1edc",
+    "philippians.jsonl": "06827c1cbfd1915694ca7a1ff4a1989190a9380b5cf546a66889907af988ca63",
+    "colossians.jsonl": "d39172844404fcd65d744cb0340b727a19a511966bfcaec53d28f27593aaa34e",
+    "1-thessalonians.jsonl": "e1c322ec4048a85387cfbf422475c576b0f4582032ad1b7e1281efcd6a491462",
+    "2-thessalonians.jsonl": "ea4015584e312a4b3893dc236e750b3b873c779df90485eb037f0925459a4569",
+    "1-timothy.jsonl": "6f69d5ba9e982c51c27ff3182519c95affd7634bf2d4a32a324aba2b002e7e67",
+    "2-timothy.jsonl": "ddd836264ec6a4a7ad7f25bc98453cc4a7c9f12685dc0f2a201ad22ba781a308",
+    "titus.jsonl": "48ffbff030d7d2837aa0d13e3031994ee2b2115b6ea493cb8babd303591305d2",
+    "philemon.jsonl": "b9d8b28057742edfac2f88542f7f69c423f7a5a4c8fa9c46fa6b3d518e96a1f8",
+    "hebrews.jsonl": "2a7313928ea3d89e7fbe893c3c05ce92d7cc63ec40d8a17be9c0422ac8c53f3a",
+    "james.jsonl": "edeac6cc447e00793476b97f8cc6b897c58dd70fd47ac9b0c200e8b9c673af0f",
+    "1-peter.jsonl": "5772bf8919a1969c498d3cb707a6692c217233845bbc621ad9d121a0de2acbb4",
+    "2-peter.jsonl": "1bbb6922b2dd61a21de194dab9eecdddb7e53f0cc543a154836f679fedc0fe55",
+    "1-john.jsonl": "2d6ad38810ae6b7f531e4ff1f490991f783b9d7460a5c6c6bcd3d5ea6f3d02a2",
+    "2-john.jsonl": "27c91a3e5020be7ab65780f04d62e067b1275acaf77777418b52dff1a336b435",
+    "3-john.jsonl": "a5e81d7a867c3527b93c43754ef8d18039a9f3b5342bea443b6bf6ab8aba9ee8",
+    "jude.jsonl": "38162885981addbf36bd41046522b0f17024c3ee4af93cadb2851196040aaa10",
+    "revelation.jsonl": "d1aba65cd39c25880ad97bf84e369450e6794aa1cafcc8eac03eb3ff91d6b18a"
+  },
+  "knowledgeInputSha256": "1c602764e264e048176ce43751172ee7a92f5a8d427aa095f5418243f31fd892",
+  "knowledgeFilesSha256": "05c3f8cf1acbcd43976b1dac5db536a4ea6cf42c459a9bed8d8bcd998e8a3e89",
+  "sourceInputManifestSha256": {
+    "ot": "da7021e6b0de28230eaa84023372af977cec041cf536c6c1d22792057f906cf6",
+    "nt": "798caa08d0695c1bc213d2c8662248f1f57b6ed608aa763c5972d0c50cb34f4b",
+    "ntStep": "5494898ef605146de5c6d75aea6c93506d2f7a9b5348b14d66d9e6c1f2f7ef07"
+  },
+  "sourceCandidateFiles": {
+    "ot": {
+      "genesis.jsonl": "090f94843540792ae673e8c00a243afa27afdf79afa9c49e813c6b24e6c4f9d3",
+      "exodus.jsonl": "776fac99c23a6d31df179779f56259de9bfd98980e3c79f2159c4b7b961236ae",
+      "leviticus.jsonl": "df67414b81debb3d2c959089e94ebe2580b3196b2445f7029fa50733929c5f6c",
+      "numbers.jsonl": "c0826c43dca2c6b36b4dafc02fd9de379f45aaa9104d70e8c91b95eae1632952",
+      "deuteronomy.jsonl": "1d0cfbdbd57c940d3e4f434794997c5e4379fa10886e5ce60519e855b9e2dd37",
+      "joshua.jsonl": "7d68ab7c9688c667af59d94a63cd92112ba57c61b6e570e4c9ecca98caecc7e1",
+      "judges.jsonl": "ae1ce56ae4383af38ca8c95d71fb44e91ef20726f2d53b40a854066b2fee77e9",
+      "ruth.jsonl": "923b8804d01cffd9496b882db4cdc08d351620132de53403f8c4e75e12a0795b",
+      "1-samuel.jsonl": "92294b0576e6b6b333b97cbe91ce9d39a6c983228699e18cc815b4fa189e22b9",
+      "2-samuel.jsonl": "78194ace57f7bfbc035a916ee351bf026b8cd9b84933e75d0dc254c33157551a",
+      "1-kings.jsonl": "4fad68d03c5904c7a1838a7ed90b5321ec7ec1687fefd6a5ce12f072efb37010",
+      "2-kings.jsonl": "a8510d6d593c8156b508c107075e4b74c1f4c70f687ee74b38572fd507a91e46",
+      "1-chronicles.jsonl": "860aff6702c2e28b6f058ced6d0aecd2184399cfc190d1b5474659638dc90068",
+      "2-chronicles.jsonl": "45641e0fbec9c8b82a6dcb964f4eebaa8fa2c7bd26c162205b6611947189dba3",
+      "ezra.jsonl": "adc8b359f0716b7452802c48fbe6f28f2b9cb3f71eb1c97c6a67f99e00ba0b81",
+      "nehemiah.jsonl": "ca8801d987ec37fcab33fd5ef1028f6e32e26fe2db5bb354529315053943d4ea",
+      "esther.jsonl": "62267ab594d263755c5fd1873b9d7e99660b7c1a83010cd76c34c43a66c4faf1",
+      "job.jsonl": "f2e80584d1dfc0f262fddb09fe88864a9eb7ccded0ba683d902f4e98cab1c1f1",
+      "psalms.jsonl": "cf34103e0ab9f04bdc293fd0b10df34d42f66d04dd387abe27d0167cba60b3be",
+      "proverbs.jsonl": "29ba590990d6f1a800cfc125933715665c4212941ec660b053fd2bb9838604b5",
+      "ecclesiastes.jsonl": "17c268c8ac35541343d3fb00abb721242ae9bf1d02deb1d2dfc41df1c68b945b",
+      "song-of-solomon.jsonl": "52824415353272797eaf885d96d7a960cd208daa5c80df484a46348b0251882c",
+      "isaiah.jsonl": "3316c6b2222901945f3fca30a137968dcf5c5cc3a2ebf48f3fb4d8fbfe96b323",
+      "jeremiah.jsonl": "33794b9e90c5cd0e2cc0c10559d3354017f6030fce72ef70732374856f6728f5",
+      "lamentations.jsonl": "2fc1da7db0f705595bcc641ee47ef0af49cebe85d4a00fb0ca492610a68fccd4",
+      "ezekiel.jsonl": "2ddb4ed8c5b71b75659bf2b128e7940e2f54b32daa4033ec170f46b951dc26a3",
+      "daniel.jsonl": "9951da9a85f5ccbdd0c844590aab381a3302369a487091213b790bb3fadfa64f",
+      "hosea.jsonl": "43d9d741066f1c43847c6d322f8cfbbe7b6311ca35e5f30617cd1e7301c16754",
+      "joel.jsonl": "c705c7b94246d297bd3c40b1c469b77ee62db0b2d9cc8aa690cb45779403609f",
+      "amos.jsonl": "c360c23f9bc70f1b461305f2e31dc119ca0f0e0f50a7ab1a228f82529859f68b",
+      "obadiah.jsonl": "e18680c0ad7dc663f601d78ef2f0ea1be1cb4ef696b71081b2e87ddf17fe7693",
+      "jonah.jsonl": "9aae39e3b419b93ae7465dce2e5562ac1da3516fb0a0f8d327529b3a3e122950",
+      "micah.jsonl": "3b26f74469e054957f85050461ef3f12648e7e765fe62e87590511f89e284223",
+      "nahum.jsonl": "cff64fb69a18aa6ab504b229e6e277a17afe1d656b3b033b9bb06343cb2177fb",
+      "habakkuk.jsonl": "6d116d53303f9b7f01e47d25ae025b147887eba9e8c5229429d2313787a10098",
+      "zephaniah.jsonl": "ddaaa07d0f93aa2fff0a0e7553f2dddf9f0d2299a1444f99c0ece13a0d1afd76",
+      "haggai.jsonl": "f7f749e56c67bcab5fec372cadc249ca62379f8df237177773114778cf25fe22",
+      "zechariah.jsonl": "1f575c6b27ee30f6a781886f85ee7fbcf0f9edba50aeea2906114c36ce8636ec",
+      "malachi.jsonl": "8f213047009d8d94cf7844e657f87246994a05de1d17400e175c98c59c998225"
+    },
+    "nt": {
+      "matthew.jsonl": "ad6bbac3d6d052ee5238315d31bdef609be8ab0ae527144ea34ee0cc2440f7f2",
+      "mark.jsonl": "05db6cd28362abf3abeacd6cb7846854e1f62f3128bf47f1b4079198cbbabcdd",
+      "luke.jsonl": "229412987b51005fcd6b5495eb89463f3ffaf1a53807bf3b8697d7d6158dd680",
+      "john.jsonl": "80acfd73e0dd9f77778402e76873003194a7e3e31061ff03cdc5aa40df0653ce",
+      "acts.jsonl": "deb64a21338ed247422c68327da772362d7bb43a4911e58b961290eb1001d6f8",
+      "romans.jsonl": "173a7731051aeb77fcddab11d0c9dd8d8062b7c33e61c4d3f1a55693430d2472",
+      "1-corinthians.jsonl": "998f665165a3c25e017505715ff138da40b822285b43297c7b81b8d4b8814229",
+      "2-corinthians.jsonl": "e499a99ddcef800e55734b4557e761502304c5158e0d5da70cfeea1343886c2c",
+      "galatians.jsonl": "6cb1a53d0b394f86d353e490a7e42043dde280be9fd9c4fb9b4e80a2727027e9",
+      "ephesians.jsonl": "f7fef42b1f20b9ed238e0cbd39ccb86c47ddd36bfe75a57f1734071d2f7a2573",
+      "philippians.jsonl": "6a67af60627ac3ec3cd3e50397f4e6d51bac976992366e6e0264a12617d71fa8",
+      "colossians.jsonl": "988843b2237cd40bdcddb465d21aca758edc67223eade5e264807facf737d5d8",
+      "1-thessalonians.jsonl": "38b1e79927ebb12dabac27c8a8a92a61669184e01b5d97e2b767a8478b5b9521",
+      "2-thessalonians.jsonl": "f9ab8eca4a26eb14b061af2f72839dca9856a0e3900edf4731682b997f2a8011",
+      "1-timothy.jsonl": "524726794995b47e6349f0b9f6db23894b419bdd86c2cde14ccdbb483f79cad9",
+      "2-timothy.jsonl": "c8269ecf4cdc0e1ce3cce1de6a416feb64eb0e8731dec5c670c83059b0e3341f",
+      "titus.jsonl": "c699118867e8d4c926014d15dd792be22011fe39efd3ec991c492e3e501d4c66",
+      "philemon.jsonl": "b021008f7bce9092f334825b6f2accf062b3a3464f9df740740a7f324de65bb4",
+      "hebrews.jsonl": "c9463b0a1a9f8e2b3bd3a6c075e8ced742dbf5ced8a31018ff89fe5b993a4b44",
+      "james.jsonl": "f4d86c7c1ce35e07a99e9e29b74bc0bfbed9e0ed4fc272293cffb629d69bae6b",
+      "1-peter.jsonl": "fd7ddc4fe833e67dc1504f60f00cc1567ff890db49c930a907591fa817d98623",
+      "2-peter.jsonl": "794580a9e255a95210788612fea54a45173c2d363c1f7224c901ddc79ad6637b",
+      "1-john.jsonl": "e98083831f7f2e898c620c79a811439c6f206e6b7ff0423c73bc373f40888b0d",
+      "2-john.jsonl": "ddfb6c8542a963a6e788099393228c29e5ac53a0d9219b5fd3a028f15db7ef1d",
+      "3-john.jsonl": "c0425682facbd9b7c448845e3ccaa7af55bdd2378964f483cbf8edeab9061f15",
+      "jude.jsonl": "5a4dc8c20248a4849c0c8ceae91ac6b8ce5882292bd3d65e06aa5077d50fce1e",
+      "revelation.jsonl": "7aa07f7dd7f3fc39491a00242d5e55ae437d0f2ebffdbed120f7f2151719e778"
+    },
+    "ntStep": {
+      "matthew.jsonl": "2a63dd837272c1e299a6c30b3d21efa7c4a835233d223ecf6e563ca48289da48",
+      "mark.jsonl": "1e75e99e52033fd61df61220f9c580993dc0dd8a1a471d92e87d95b75c679b7b",
+      "luke.jsonl": "76ddc3956f8aed18d1aa0869566d9acafcc43e66cccbe3cf3aa28b754c034bd0",
+      "john.jsonl": "cfbd3526dc4900168ee6d132022835ef612edc9938944419397ba19bc656f0ad",
+      "acts.jsonl": "ac57d0df94e1c5d91f2125425cd2f9ed514b95f2d35473f659275348f157dc9c",
+      "romans.jsonl": "683c0fa56a2dc6eddd5a0decea4febfbcea49a6f50b1ff9367dbe6952fb177e8",
+      "1-corinthians.jsonl": "ba26ea2b322988ec63cd03283540b21df4b983b742d57e3a89f9cc11abf632c4",
+      "2-corinthians.jsonl": "db6e2843484d69f99ed2c5522823da03ff2ef8d3d73d5af32775e60f10296a7e",
+      "galatians.jsonl": "4e72ac5703ea2cfedea739e477726b7d0c062085b5a96a4d3a58bd448f6ef074",
+      "ephesians.jsonl": "667695a173c99b245580c5a92973e3ec65cb9f4623e8d2f8671c29894c2589a6",
+      "philippians.jsonl": "544dc1bf64ec35a34526bb73b6d02f13fcc114712876a3f20913f852ec4583b3",
+      "colossians.jsonl": "14b26cc4a8db470b2547a287c087897bf101ccb54d8b45b0d73c70a5d2eb5103",
+      "1-thessalonians.jsonl": "1ac7fb57f4bfa93e48d4713033381873fa771095208cc5df796b60624c19c2ac",
+      "2-thessalonians.jsonl": "6bbac07334e8e285f50a81801653d061795480cb06104de1917b0be11672cdce",
+      "1-timothy.jsonl": "739f7b6c19af6ec18c5ea540cca4fd7795a7d7be9296d0b5555a4708b428f342",
+      "2-timothy.jsonl": "493199fd613d045453494a8ce3af3678b9ff076db5035422a13e007b0d4b7c1d",
+      "titus.jsonl": "fc2dc91bfa904741a9a59711f64e89eb639c3447e80eeed3164a4d8714a9760a",
+      "philemon.jsonl": "353e27a006f142c277f354a8296ce688ed5b141b948e4c6ff0eeb3862760223e",
+      "hebrews.jsonl": "c10511c98d72f2fe6e47f9e88a0d010fe9242b58935ad4e51937246ab7869b9c",
+      "james.jsonl": "70fca5a0e3f1e1d15b4495fcfa95b5fb5474de1ad14e0bcde363f580b3cee4a2",
+      "1-peter.jsonl": "1260f04ef286f48b990239b35eb795e9604f886d7f645d422242819890298eb9",
+      "2-peter.jsonl": "2653b70fb7f108d46f77f72d1a979fdf27d85d022a668c75062d80f47ee5bf6f",
+      "1-john.jsonl": "924374f4a3cdcab660fe79709662ded0d1b255f6b8aafbc0c2a59eb2afbc8e70",
+      "2-john.jsonl": "ddfb6c8542a963a6e788099393228c29e5ac53a0d9219b5fd3a028f15db7ef1d",
+      "3-john.jsonl": "0e3f859c33e43eaef53b35e3516217dd6068c3727e5773c0f8aa3144a81e384c",
+      "jude.jsonl": "88ed42d89d8ba494aee13cd4f50a526fe8fa79dfd5a1801524697388d085694d",
+      "revelation.jsonl": "379fec290809139c6ea9ea5c089456b64707d1cad9e7cea516c21df594d41a14"
+    }
+  }
+}
