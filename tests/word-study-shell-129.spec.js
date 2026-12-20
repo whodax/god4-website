@@ -1,8 +1,8 @@
 'use strict';
 const {test,expect}=require('@playwright/test');
 
-const repeated={book:'1-kings',chapter:7,verse:15,term:'cubits',start:53,position:'7',definition:/unit of length/i};
-const article={book:'matthew',chapter:3,verse:10,term:'the',start:24,position:'6',definition:/marks the following expression as definite/i};
+const repeated={book:'1-kings',chapter:7,verse:15,term:'cubits',occurrence:0,start:53,position:'7',definition:/unit of length/i};
+const article={book:'matthew',chapter:3,verse:10,term:'the',occurrence:1,start:24,position:'6',definition:/marks the following expression as definite/i};
 
 async function study(page,passage) {
   await page.evaluate(async p=>{
@@ -11,9 +11,9 @@ async function study(page,passage) {
     await navigateReaderToPassage(p.book,p.chapter,p.verse);
   },passage);
   const verse=page.locator('#readerContent [data-verse-number="'+passage.verse+'"]');
-  const word=verse.locator('[data-word-study-start="'+passage.start+'"]');
-  await expect(word).toHaveAttribute('data-word-study-term',passage.term);
+  const word=verse.locator('[data-word-study-term="'+passage.term+'"]').nth(passage.occurrence);
   await word.press('Enter');
+  await expect(word).toHaveAttribute('data-word-study-start',String(passage.start));
   const panel=page.locator('#wordStudyPanel'), gold=page.locator('#wordStudyOriginalTokens [data-aligned="true"]');
   await expect(panel).toHaveAttribute('aria-labelledby','wordStudyHeading');
   await expect(page.locator('#wordStudyHeading')).toBeFocused();

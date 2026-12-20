@@ -29,10 +29,10 @@ test('128 retained WEB data survives 129 upgrade and the previous package is rec
   async function study(book,chapter,verse,term,gold,offset){
     await page.evaluate(async p=>{await initializeBibleExperience();await changeTranslation('web');
       await navigateReaderToPassage(p.book,p.chapter,p.verse);},{book,chapter,verse});
-    const selector='#readerContent [data-verse-number="'+verse+'"] [data-word-study-term="'+term+'"]'+
-      (offset===undefined?'':'[data-word-study-start="'+offset+'"]');
-    await page.locator(selector).first().press('Enter');
+    const word=page.locator('#readerContent [data-verse-number="'+verse+'"] [data-word-study-term="'+term+'"]').first();
+    await word.press('Enter');
     await expect(page.locator('#wordStudyPanel')).toBeVisible();
+    if(offset!==undefined)await expect(word).toHaveAttribute('data-word-study-start',String(offset));
     await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(gold);
     await page.keyboard.press('Escape');
   }

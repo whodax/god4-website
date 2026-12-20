@@ -1,0 +1,727 @@
+{
+  "timingSamples": [
+    {
+      "generation": 127,
+      "origin": "https://38d4a760.god4-us.pages.dev",
+      "browserVersion": "151.0.7922.34",
+      "metrics": {
+        "web:legacy": {
+          "cold": {
+            "samples": [
+              927,
+              877,
+              871,
+              852,
+              859
+            ],
+            "median": 871,
+            "p95": 927
+          },
+          "warm": {
+            "samples": [
+              29,
+              25,
+              44,
+              54,
+              52,
+              41,
+              41,
+              23,
+              45,
+              49,
+              49,
+              34,
+              32,
+              46,
+              45,
+              21,
+              43,
+              20,
+              32,
+              43,
+              25,
+              28,
+              30,
+              42,
+              39
+            ],
+            "median": 41,
+            "p95": 52
+          },
+          "dataRequests": [
+            11,
+            11,
+            11,
+            11,
+            11
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22455,
+              "transfer": 22755,
+              "duration": 51.10000002384186
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22455,
+              "transfer": 22755,
+              "duration": 52.5
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+              "decoded": 238027,
+              "encoded": 50447,
+              "transfer": 50747,
+              "duration": 38.80000001192093
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22455,
+              "transfer": 22755,
+              "duration": 44.200000047683716
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+              "decoded": 238027,
+              "encoded": 50447,
+              "transfer": 50747,
+              "duration": 40.39999997615814
+            }
+          ]
+        },
+        "web:package": {
+          "cold": {
+            "samples": [
+              364,
+              361,
+              361,
+              369,
+              339
+            ],
+            "median": 361,
+            "p95": 369
+          },
+          "warm": {
+            "samples": [
+              56,
+              61,
+              50,
+              68,
+              52,
+              113,
+              81,
+              81,
+              61,
+              49,
+              83,
+              67,
+              53,
+              80,
+              81,
+              53,
+              77,
+              51,
+              67,
+              42,
+              63,
+              50,
+              61,
+              52,
+              72
+            ],
+            "median": 61,
+            "p95": 83
+          },
+          "dataRequests": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+              "decoded": 228353,
+              "encoded": 59283,
+              "transfer": 59583,
+              "duration": 45.89999997615814
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22383,
+              "transfer": 22683,
+              "duration": 61.09999996423721
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+              "decoded": 228353,
+              "encoded": 59226,
+              "transfer": 59526,
+              "duration": 51
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22455,
+              "transfer": 22755,
+              "duration": 40.69999998807907
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+              "decoded": 228353,
+              "encoded": 59226,
+              "transfer": 59526,
+              "duration": 39.39999997615814
+            }
+          ]
+        },
+        "kjv:legacy": {
+          "cold": {
+            "samples": [
+              851,
+              375,
+              358,
+              844,
+              360
+            ],
+            "median": 375,
+            "p95": 851
+          },
+          "warm": {
+            "samples": [
+              20,
+              46,
+              19,
+              22,
+              20,
+              20,
+              44,
+              20,
+              18,
+              31,
+              20,
+              42,
+              21,
+              42,
+              18,
+              26,
+              52,
+              25,
+              54,
+              29,
+              22,
+              20,
+              21,
+              41,
+              24
+            ],
+            "median": 22,
+            "p95": 52
+          },
+          "dataRequests": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+              "decoded": 127927,
+              "encoded": 26650,
+              "transfer": 26950,
+              "duration": 67.19999998807907
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/original-language/jeremiah/10.json",
+              "decoded": 37898,
+              "encoded": 14898,
+              "transfer": 15198,
+              "duration": 38
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/alignment/kjv-catalog-route/index.json",
+              "decoded": 111664,
+              "encoded": 56250,
+              "transfer": 56550,
+              "duration": 41.5
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+              "decoded": 36378,
+              "encoded": 8113,
+              "transfer": 8413,
+              "duration": 53.799999952316284
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+              "decoded": 127927,
+              "encoded": 26583,
+              "transfer": 26883,
+              "duration": 43.39999997615814
+            }
+          ]
+        },
+        "kjv:package": {
+          "cold": {
+            "samples": [
+              334,
+              872,
+              360,
+              366,
+              341
+            ],
+            "median": 360,
+            "p95": 872
+          },
+          "warm": {
+            "samples": [
+              63,
+              63,
+              47,
+              51,
+              44,
+              43,
+              79,
+              78,
+              68,
+              63,
+              41,
+              95,
+              64,
+              63,
+              48,
+              51,
+              49,
+              62,
+              55,
+              53,
+              53,
+              62,
+              44,
+              51,
+              69
+            ],
+            "median": 55,
+            "p95": 79
+          },
+          "dataRequests": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/jeremiah/10-99836a083b03e2e7.json",
+              "decoded": 289551,
+              "encoded": 35561,
+              "transfer": 35861,
+              "duration": 37.69999998807907
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/jeremiah/10-99836a083b03e2e7.json",
+              "decoded": 289551,
+              "encoded": 35497,
+              "transfer": 35797,
+              "duration": 79.29999995231628
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/jeremiah/10-99836a083b03e2e7.json",
+              "decoded": 289551,
+              "encoded": 35497,
+              "transfer": 35797,
+              "duration": 42.200000047683716
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/index.json",
+              "decoded": 1229,
+              "encoded": 567,
+              "transfer": 867,
+              "duration": 36.700000047683716
+            },
+            {
+              "name": "https://38d4a760.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/jeremiah/10-99836a083b03e2e7.json",
+              "decoded": 289551,
+              "encoded": 35596,
+              "transfer": 35896,
+              "duration": 39.39999997615814
+            }
+          ]
+        }
+      }
+    },
+    {
+      "generation": 128,
+      "origin": "https://f09626ea.god4-us.pages.dev",
+      "browserVersion": "151.0.7922.34",
+      "metrics": {
+        "web:legacy": {
+          "cold": {
+            "samples": [
+              926,
+              870,
+              863,
+              902,
+              863
+            ],
+            "median": 870,
+            "p95": 926
+          },
+          "warm": {
+            "samples": [
+              22,
+              22,
+              20,
+              44,
+              48,
+              48,
+              36,
+              34,
+              22,
+              51,
+              24,
+              21,
+              20,
+              44,
+              23,
+              23,
+              21,
+              48,
+              47,
+              44,
+              24,
+              41,
+              43,
+              19,
+              43
+            ],
+            "median": 34,
+            "p95": 48
+          },
+          "dataRequests": [
+            11,
+            11,
+            11,
+            11,
+            11
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+              "decoded": 237981,
+              "encoded": 50426,
+              "transfer": 50726,
+              "duration": 44.59999996423721
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+              "decoded": 1763,
+              "encoded": 807,
+              "transfer": 1107,
+              "duration": 57.10000002384186
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+              "decoded": 1763,
+              "encoded": 807,
+              "transfer": 1107,
+              "duration": 55.10000002384186
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/web-reviewed/index.json",
+              "decoded": 237981,
+              "encoded": 50426,
+              "transfer": 50726,
+              "duration": 39.69999998807907
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22455,
+              "transfer": 22755,
+              "duration": 41
+            }
+          ]
+        },
+        "web:package": {
+          "cold": {
+            "samples": [
+              367,
+              374,
+              363,
+              362,
+              881
+            ],
+            "median": 367,
+            "p95": 881
+          },
+          "warm": {
+            "samples": [
+              56,
+              65,
+              65,
+              66,
+              47,
+              54,
+              63,
+              64,
+              67,
+              62,
+              47,
+              48,
+              47,
+              49,
+              47,
+              58,
+              69,
+              74,
+              57,
+              41,
+              49,
+              56,
+              94,
+              57,
+              98
+            ],
+            "median": 57,
+            "p95": 94
+          },
+          "dataRequests": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+              "decoded": 228484,
+              "encoded": 59195,
+              "transfer": 59495,
+              "duration": 50.59999996423721
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22383,
+              "transfer": 22683,
+              "duration": 47
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22383,
+              "transfer": 22683,
+              "duration": 46.69999998807907
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/original-language/numbers/21.json",
+              "decoded": 575577,
+              "encoded": 22387,
+              "transfer": 22687,
+              "duration": 44.80000001192093
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+              "decoded": 228484,
+              "encoded": 59243,
+              "transfer": 59543,
+              "duration": 48.10000002384186
+            }
+          ]
+        },
+        "kjv:legacy": {
+          "cold": {
+            "samples": [
+              861,
+              341,
+              863,
+              883,
+              895
+            ],
+            "median": 863,
+            "p95": 895
+          },
+          "warm": {
+            "samples": [
+              20,
+              42,
+              21,
+              20,
+              19,
+              41,
+              21,
+              44,
+              20,
+              40,
+              26,
+              32,
+              24,
+              21,
+              32,
+              22,
+              31,
+              48,
+              48,
+              51,
+              33,
+              19,
+              20,
+              33,
+              33
+            ],
+            "median": 31,
+            "p95": 48
+          },
+          "dataRequests": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+              "decoded": 127927,
+              "encoded": 26583,
+              "transfer": 26883,
+              "duration": 50.60000002384186
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/kjv-catalog-route/index.json",
+              "decoded": 111664,
+              "encoded": 56300,
+              "transfer": 56600,
+              "duration": 36.40000003576279
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+              "decoded": 127927,
+              "encoded": 26572,
+              "transfer": 26872,
+              "duration": 44.69999998807907
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+              "decoded": 36378,
+              "encoded": 8113,
+              "transfer": 8413,
+              "duration": 69
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+              "decoded": 7316,
+              "encoded": 2141,
+              "transfer": 2441,
+              "duration": 51.60000002384186
+            }
+          ]
+        },
+        "kjv:package": {
+          "cold": {
+            "samples": [
+              367,
+              364,
+              430,
+              365,
+              363
+            ],
+            "median": 365,
+            "p95": 430
+          },
+          "warm": {
+            "samples": [
+              59,
+              39,
+              57,
+              41,
+              73,
+              47,
+              40,
+              50,
+              79,
+              75,
+              129,
+              83,
+              125,
+              51,
+              51,
+              104,
+              56,
+              99,
+              94,
+              63,
+              85,
+              50,
+              64,
+              82,
+              63
+            ],
+            "median": 63,
+            "p95": 125
+          },
+          "dataRequests": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "mostExpensiveResource": [
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/index.json",
+              "decoded": 1229,
+              "encoded": 567,
+              "transfer": 867,
+              "duration": 37.89999997615814
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/jeremiah/10-ce1b88684b68f4a4.json",
+              "decoded": 289551,
+              "encoded": 35527,
+              "transfer": 35827,
+              "duration": 43.19999998807907
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/chapter-packages/v2/kjv/index.json",
+              "decoded": 1229,
+              "encoded": 567,
+              "transfer": 867,
+              "duration": 37.19999998807907
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/original-language/jeremiah/10.json",
+              "decoded": 37898,
+              "encoded": 14985,
+              "transfer": 15285,
+              "duration": 43.200000047683716
+            },
+            {
+              "name": "https://f09626ea.god4-us.pages.dev/data/word-study/original-language/jeremiah/10.json",
+              "decoded": 37898,
+              "encoded": 14898,
+              "transfer": 15198,
+              "duration": 46.89999997615814
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "coldRuns": 5,
+  "warmSelectionsPerColdContext": 5,
+  "alternatingModeOrder": true,
+  "serviceWorkersBlocked": true,
+  "limitation": "Latency includes Playwright selection and waiting for the first gold token. Measurements cannot isolate CPU and network phases. This experiment uses the accepted previews and does not claim a production interaction metric."
+}
