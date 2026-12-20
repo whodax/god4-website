@@ -1,0 +1,1264 @@
+{
+  "edition": "dra",
+  "witness": "clementine-vulgate-project",
+  "sourceSha256": "5da5f3c07fa6896d4a2b45f5f309c3ece43e554fd059b31b8ae3688bbd182baf",
+  "books": {
+    "2-john": {
+      "1:1": {
+        "latin": "c0d17ee9c1f1bcc0099178945a91965442ce61f36fb7618ef4f08a1d32591991",
+        "english": "d32e517caac37a895161289a2904de470531a8ee8f36f7b03a768064e979ce18"
+      },
+      "1:2": {
+        "latin": "45cdbe8876db2ea40a36345cf405eedbc7bf3af583d4fc82e1cf589edebf30a0",
+        "english": "4797be6a61ae51b4385756d9936674ed76127a0b73b6931c7f48de9ad94fba08"
+      },
+      "1:3": {
+        "latin": "aaf2278cfabe1613e62430b46fc72e25ec961567e1c2e0a48cb361bf74e42e67",
+        "english": "1d1be5c24d277ddd8c3886ff00ee96c25c5fda3ca196ded7c03101e611c939a4"
+      },
+      "1:4": {
+        "latin": "b291c764221d54fdd28fe678ddc89fb31b1c94d25b8edb1027ab377babd29ed8",
+        "english": "d27b42f387a502ed741fe12984c2e95dc210d4f0b46be281aa8084c875eed0d8"
+      },
+      "1:5": {
+        "latin": "20de9894cb43c13a9abc83d26665ce88a6068bc787c6eb891846a7e8e07acda5",
+        "english": "d1389fc49458b22ebe39cf97cdc8477188c047053f2cce5341a278af85d0f14a"
+      },
+      "1:6": {
+        "latin": "65ab53d5dadafd53b059d8c4040d9967ef554b2e393e1c2f9ce29316db22045f",
+        "english": "0e07502947b69ffb54eb7fc0b9f7a50390f1bd8b941865368398b1f3d7341722"
+      },
+      "1:7": {
+        "latin": "570be6559c4f053e453eb93717f91ff8efe2ac4c7a777b8e91d253f73595deea",
+        "english": "48a0f4874704dd5b9adbf84f65b905f3bf8e5c3e73f75bc6210146781f1f751b"
+      },
+      "1:8": {
+        "latin": "56a19fc2ce35708719169d153d7e4c6dcf9baca0146d65fff1dd4e6d54ea80e2",
+        "english": "c317ec70d2f3b225bf3c9211c5d0a3b9f9f332dd0b208fb3a28bb286a32210da"
+      },
+      "1:9": {
+        "latin": "1e4822ebf8772617f300d3e23c352cb43cde0f6f63061d8db1db653050426d4b",
+        "english": "07b5d26e402683874cc348f4c30508566225ea3ae0c9b80bd166c754788640b7"
+      },
+      "1:10": {
+        "latin": "5b89bf63228c96dc926305d47d7558ec648b993d7e401165c81f02270aca8161",
+        "english": "027e2c1d1deec8fb41c345d2e44e38043ea72662783f519803e3e4cb4f512764"
+      },
+      "1:11": {
+        "latin": "93bbadeea0df1f1b3d193b110b43043dea5161f604f0dccee5c27c6d4bf37299",
+        "english": "136741b2596712ef5eebdda6231925e2f753f185886f0612da1473747d59db84"
+      },
+      "1:12": {
+        "latin": "5d50a1fcc4c742f5d64393e74079bdf6e4c0a5c4d75a41f209369d058eeb87df",
+        "english": "a80ee0c7f4f608467f6fa13ca8f8162ccfae5b31e0b378a2673180f3cd49156c"
+      },
+      "1:13": {
+        "latin": "2f74b701067bd977d8049fad015e71f33f64c0ccbd6b8c9849db9e283a1160fa",
+        "english": "b8659b278473e451d87f2b5a940479ac70b48065d965fe0a2040e64672d6f056"
+      }
+    },
+    "3-john": {
+      "1:1": {
+        "latin": "9e085f45dbb37290ab533a0785a34e527d3fe0c2167151658e0ea308d7be03be",
+        "english": "7e1308a8fa03d0ba796fed6facc6ad50fbfb8f1761bbcec658820ef1972bc361"
+      },
+      "1:2": {
+        "latin": "25b17b586c5a5f8f819b65299e67f7a12c0187cbe9b41387fe773e8e32a616e4",
+        "english": "2e1532d1f5362ab55ba07228fa0a2455ff5633d20792ececc4361a9b550cab00"
+      },
+      "1:3": {
+        "latin": "f548361a4a4a00907d0dda68d7784fea690d8325f4eb5ef3178c8663d6006c73",
+        "english": "683840f52e98c50614c8744167803adf28a40342da8302c6dfb392835b31a4a5"
+      },
+      "1:4": {
+        "latin": "283f66846b626f1ba29bc8cc7df0f53c4db3ba2738cc89b3ef0540a782a7f9d2",
+        "english": "973f6c7acc3c0623fc22119fea73265b0ac93003f95086a9242ba2a6822798a2"
+      },
+      "1:5": {
+        "latin": "92fda822b3265c8635e01b663cada85a5aa40f0bc10a97bee559e9e10dd60032",
+        "english": "5cb8436a19ee9064121a088c25dc6248eb5725f1926f137d63ee550a9a0c3cb2"
+      },
+      "1:6": {
+        "latin": "9e264c754abbd693f52c5be9e87b35639807a11ce3e95dbc7df6d38bbee264c8",
+        "english": "6a0c256535be4e328539c3034bf50f4941c7bcc6af465af4edd93bf101c7e6f4"
+      },
+      "1:7": {
+        "latin": "6423fa24eb9a455c7208173b4d20184df9ef0e1b8d84ae521778a3c4e0186a80",
+        "english": "97e6646c724ecc18c115fcb336db369c010ab7d0639896c8c05b4809b4f4d7aa"
+      },
+      "1:8": {
+        "latin": "ef70e231b8ce15f0868b8421abfea54014945c8ca2c436135dd07d74464789f7",
+        "english": "fd246405ec2f86ed3908a6575f553d4102343ded54641e079ee361d96c738fb4"
+      },
+      "1:9": {
+        "latin": "2f2bcf1936c92d62196d330d6743e877efa4575aee08f2e3f0f1e525495d0916",
+        "english": "112a974cff693a750342fd6de1733bd701dca9829a9c339451a11a21aff92ca2"
+      },
+      "1:10": {
+        "latin": "da27415558aed37a4c8f7aa55deff91c9cb32adacf3c5db93be42fba8ce51e9d",
+        "english": "422eeb41f766b321c67fb7a35543c82949a5b7e353739b35412fc25aef140628"
+      },
+      "1:11": {
+        "latin": "3dab93831be28a717b595aba5a2d59b830beca4b7d571a97968dc065abf268df",
+        "english": "f98399dff6ee1bfe4c5c0aed6b783ef53dcc297989d048a58cb87ddafab4b6cf"
+      },
+      "1:12": {
+        "latin": "d54a15a70656c3be1a152be40475596d1ed4c7f224e26c8827b83592a7281518",
+        "english": "2834e1c672b67ba866461741436f66e1ddb354d927d93b31a4606a256e379d0b"
+      },
+      "1:13": {
+        "latin": "af9aba16dc4e06f7a231aab024a58add6e60e6573ee52dc52fe36679117e0004",
+        "english": "2f3318d40016ad3164a13dd72147c8ca01c80380db23c2d1e44ded61d5260702"
+      },
+      "1:14": {
+        "latin": "bbd38ac647ff8fc2c9c1e54a87e7b5c1fc0b7701590386053f841065c0fcadc1",
+        "english": "b3605ed7a359f047bff2e2418825b67bc900753a3cdf355edb4752db544ada8b"
+      }
+    },
+    "philemon": {
+      "1:1": {
+        "latin": "c81653d16fee66b83924816ca90a14e80188556bfcb113fb0bdea0e1588abfe2",
+        "english": "e4015029c2e4e060b2c12713607908822271fe3f19baeddb9fba88a14fdbc26d"
+      },
+      "1:2": {
+        "latin": "c784498121df41e1b3f4e25e6e37b86ce9bd953503c450795eb03f2b7a4cf795",
+        "english": "a782fdb7a7b756d7b34e12406b630a7ec0206a273ceafeee2f76b9977d66f89f"
+      },
+      "1:3": {
+        "latin": "d4ad7e235ec9a1d00ae18de963f052b5b13ea12b7b3d37418a98c80f028aa7f3",
+        "english": "68c67a1c8fe31704908cd8e20f90ef2c61a03e4ba1d5664c8f1595df370f5b36"
+      },
+      "1:4": {
+        "latin": "667b98148762d4f0c7b6c948e125afb63e78fe004d24330851d219fb86eee6e5",
+        "english": "8044dd70c5bfa532a4943ebef20dfaee474909ace588020585011db76a279e6a"
+      },
+      "1:5": {
+        "latin": "aa55797a0b26abd487e92712b9db089fe7a2644b5c594acd590cd101fa21c5dd",
+        "english": "7328cb9f672d9ce41f0f260d19af93be6a9ad2a40208698f3cba7914a4c83ec4"
+      },
+      "1:6": {
+        "latin": "e22093ceec96c9145518d3ae7e60820eaeb692d7964897d21eae1e052addbc79",
+        "english": "4e49f9be2b3d33d974518f470fc0c26abf6c9669f1de535bbb3f69c960e34056"
+      },
+      "1:7": {
+        "latin": "976d48244a2dc1d2a6128c74c3314de7a8f774126234ef6b0cff1b0eef85a399",
+        "english": "c5d8caf4dc07be2abed6113dc4cce50bf7c94462acd792169fe8e3aa2e1efd9a"
+      },
+      "1:8": {
+        "latin": "e4844c0a68253b4e81a6fed9eea35b6b49c5338d83133b652885f174329c673a",
+        "english": "ac2a09242476e89b2feef8242e8d2cce33df4eb21e8450633467a182b1114355"
+      },
+      "1:9": {
+        "latin": "86edc2571d8c1361db62ab710e5f044ff655446d3968973b05a10d48ebd1779e",
+        "english": "dd495654cb5971fcf554774bf525b7973375d3da6420fb64773a3d2f9d2eaf5f"
+      },
+      "1:10": {
+        "latin": "1738a2977728f14533a56eb708b831ef38583f6b79ce85d18061a3f614438729",
+        "english": "9627ccda7562d443d466f4351c2bebd956ece1e0facdef1a880ec06c692d750d"
+      },
+      "1:11": {
+        "latin": "0ba79cd3adb2b9f4d1e633899aa544534b0423f0476c1d80ec294b952ab5130c",
+        "english": "30d21396e1187586bc7af02521f1714fbe2c4c552abbcd407be604b72d2db4f9"
+      },
+      "1:12": {
+        "latin": "cebe4b01403fe5bb931409ae0d70d80755588b6de012cac17fb2202207304352",
+        "english": "b3309dc48ca744db9df070252b0d88d83760e21ad3ddb3e23cd85d627e38a0df"
+      },
+      "1:13": {
+        "latin": "c801ea3a092dce49a11f54070461077990113c5571c3a6ff95c2bfcbacc334aa",
+        "english": "c730590fd1a65d5b31264d07b504924b384f63b664d4875ee18a6ce0c181ef50"
+      },
+      "1:14": {
+        "latin": "9e6846718e9c12d5427d55ac7e2a7112a05d0cb95ab24c4d9d035c9e7b880be7",
+        "english": "0811d6b2f54d4bb52dd43ed546439c3ea72b9d1416e0222d8600df9ce046ef74"
+      },
+      "1:15": {
+        "latin": "06410d73c2aee5707e0b310a9bf2a00fcc0fcb2285c70b17c6c66d8c552ac272",
+        "english": "6ae6673037e6e04b69e90eac7692f2e77e695a2b9e483a71ebdbaaa9283e79fc"
+      },
+      "1:16": {
+        "latin": "87312ac9e4d93f0104836562c5f8387075aa2ab9f7f28f6675b94532dea127d4",
+        "english": "8d76e432b6693168f01af24b3b50804cd3f069bac45d97b08e67041621887f12"
+      },
+      "1:17": {
+        "latin": "0db31920f43f71e40c94a87a3f88d79390cf4a4fb5a688eec75c26911932c4be",
+        "english": "69514395f9c5b46681efd3b0e1007550bb451fdb26e9113721fd43ec6cff5781"
+      },
+      "1:18": {
+        "latin": "c892b06c166e73e25b832b499a374ed93d15caeacd3c1191182e5bac45f9ecb9",
+        "english": "9ff1d3353d933419ce829f4cd9464bd43ca29499e029d3c3a1304f56136c0329"
+      },
+      "1:19": {
+        "latin": "a5dbb19cfa7be251c79e26ed0ac68cbca72d45a330877262f9132da4d1348518",
+        "english": "aa22f55b6a160ced633ea4f9023e6b79a0e139ece78e39a32539f904acdf61eb"
+      },
+      "1:20": {
+        "latin": "42011fde8e6adf4088ebc1760f589f5773d802bac9df9cc798d31bddef16538b",
+        "english": "a0cdb90ba659a83c8c5100404014cf74b06177cad9f9224bf8c12fe0fac040cf"
+      },
+      "1:21": {
+        "latin": "961795c2b043f0c6234a730acc5436da648a10b16a57bc2d7bb77f0c57897625",
+        "english": "d372c9d579af168d01888e29412e2d86db93e88d451275239243fe85f6771d9f"
+      },
+      "1:22": {
+        "latin": "7a36af551ca3652dca08112ed9642611c30495ee38296100d7fd81ce4f8aa9ca",
+        "english": "75441f640ba5a1238540f1def9df02eddc64847fb74c248a4af1a9c7b401f53c"
+      },
+      "1:23": {
+        "latin": "a46b9f3334d082ce08400c4a177baa1e106d41efb35e98d27aee2fd6cab75e56",
+        "english": "b3a97e382483410d025fbc9ba05b7e77d4a4cf380b0eeb310909e183e411e8bc"
+      },
+      "1:24": {
+        "latin": "faf029dc59c8c232496953d7ad7cd15d5e0fc8c81031521157fdc7ca34b0e4fc",
+        "english": "4a31831e332f11e215314756d8bc3ab18a2b73096fc2130a0f7c8ea8da86e578"
+      },
+      "1:25": {
+        "latin": "c6677c094e055a79267aae582e2a93188aff87ed5404de59310385c32b8018a5",
+        "english": "668de5cb4b4cddcd60957456b11d24a05612876667166d42d436f9cde9171a63"
+      }
+    },
+    "jude": {
+      "1:1": {
+        "latin": "62bcccc371a066e9c01df7aca65a6944391c704d4a5d8272394f47a3ddc17868",
+        "english": "bd14a00d41c3de9967c79265297b05c30f3d153c47b776b7df4f1d4cab75f78d"
+      },
+      "1:2": {
+        "latin": "e7f2915d6e922499630a08aa353f05e32a0dff04bd528815fc5226f0ecd3aca8",
+        "english": "56f663ab462c890ee360b615b48aab9511424959de96e253444d9ae0c6bb36c1"
+      },
+      "1:3": {
+        "latin": "1179ea1483dfac4b5e5335560e17ce28aa35051d3e20ef572b44eada2ee1ce6a",
+        "english": "b9c05370cad8dec9ed9c3b748bdd921cf0120b256b2d90082bb8b64ba03f841b"
+      },
+      "1:4": {
+        "latin": "293427df86f3221e83b0b41ea5fd723f71e7fc29b9dc001de2b93bff864f20d7",
+        "english": "52685690803cfbc8d2e766ca2aadb3781c90242c78861a594ed4d48ee281d2f9"
+      },
+      "1:5": {
+        "latin": "8a291d98c09d3052c4bf8edb336c93a8a4635f5752851ffbb31c219d512eea3e",
+        "english": "c2389c9afc76317bf19b0f230b79ce521bb1508441f5a8f6161be4348f0e8b0d"
+      },
+      "1:6": {
+        "latin": "c1e03a80619b24b7995c1459a95c3fd6b18881a1d9326595b990ebb89c433ce3",
+        "english": "010bf9f919b7eee9cd4fe42eb3332a73de978546935fb6de329362002eb1a87a"
+      },
+      "1:7": {
+        "latin": "02c1e0c7b03c86de624c8073080a218802166de975e01fe9fb58a32d1137ff6d",
+        "english": "8e5deca03e2aa7ad02718973b1ba28e184261d12073c091556279c5e2d0c72f3"
+      },
+      "1:8": {
+        "latin": "9f6cd8868dd87b204e7e5ce4ce6450a63c7410e5993cdb284ca873c676091e83",
+        "english": "f1a91f635330a896e87a60a842a7daf600ac0a78db59b9d7236e1c838d86223e"
+      },
+      "1:9": {
+        "latin": "84f67ca0a94d4158d152d705f6531b273f75e5418a646595a150cbab2a9582da",
+        "english": "7269141a1cc459675ab311ae5ac93bfbbc6379eb2564d5a684b6a7bfba120810"
+      },
+      "1:10": {
+        "latin": "4fed0a0dc51739a0baeb0a5ab94a46870bca525da45eb4ffe89cfb53fafbd658",
+        "english": "80cdafd18da69cc9d7be766146e7080a71196f2fe51d74683f7b3e42195ce783"
+      },
+      "1:11": {
+        "latin": "058c0d52a1c042a6457510ab8ab940aae116aa034ead3f155a70d9da7ec9f910",
+        "english": "ff0346419536cb7ddc56314e5e11685c0477f531371114480e972f2fd09cd5b3"
+      },
+      "1:12": {
+        "latin": "c4825ca525724c37cbec794d4d3b281f4ca81a57e93c9e3593ac1087face62b4",
+        "english": "aa3a75dcf47c09a274c995653c54cd99571965ef6a1e65309a30aa40f45a6ad3"
+      },
+      "1:13": {
+        "latin": "8165f13311d4cf2d744b595d7f53c652f9cd52c7c1b2019e340e0f152d038ace",
+        "english": "7115a3ad1610c6ab56ef3ab5671e70aa58391eea0db513a152eada35dade7afe"
+      },
+      "1:14": {
+        "latin": "e84e873a26e1f060bb8cc34708794d904d90a10c8a3b96e3663742ee738f0eff",
+        "english": "b7bc482ca7836a1e5632d1645f0b4d855ba75d058e8b7c8ff7726e0954396887"
+      },
+      "1:15": {
+        "latin": "cd60336ce1e12649c509c7dde9df006e8a962c981c783f89f2ff4922d69783af",
+        "english": "ce5001372df96123946bf9b16ffb07c81cc241f3c735ceda574e620b6f84fbcd"
+      },
+      "1:16": {
+        "latin": "b326c76472a09ddacb2c9d63d4c06ef62b8e6625d0779c01b3955888cb8cd390",
+        "english": "6859492da75bfe4db17c370b1ba363748f9126b8d30b6e110c2765b90a0e0a08"
+      },
+      "1:17": {
+        "latin": "cb0984146f5a358375b5afd08b03bb17d33a532bef9f8ba6c6b3f73c55b9e709",
+        "english": "692e446796468009bf5538dd39dffd051ed6d5b03ad82310a3cabf8afb59e3b3"
+      },
+      "1:18": {
+        "latin": "22b4a3f0671ae0030dde589038c72e67e033df498ed193f6022e69def4082df7",
+        "english": "9b12c6242dfec5ddc4ed1679b2edc14b42a203f6a8e2bb872a432b5e88203332"
+      },
+      "1:19": {
+        "latin": "6b4be7324d4d33e480d489fbab49455299b20f7139fa97ee82c1f086064d8e72",
+        "english": "eb4e11eccc3c1ada15a210c7e689557b87c6fdbb68da0b057365ab1e5d03325d"
+      },
+      "1:20": {
+        "latin": "779e1dec7d7a25d6e3c3263315e55cb2ff48456b598d79d0ff030e0cde38bebf",
+        "english": "537cfbdf82482e661f4fe278f10ca28d8c18d0b0bad8ac1b12d5e54142ea23e5"
+      },
+      "1:21": {
+        "latin": "edd4c205de8ee4694e3b3d0b4c5ca5b0ba5301ebbdd30863772a2afa8de1a8ab",
+        "english": "66615d24fa7ab50cb444a21bc1957b9c78b4c9a8e07836fbf64574215a505de6"
+      },
+      "1:22": {
+        "latin": "8b14f8095082f7f9444a5577d6499ecd06422ce41f7b21db967639ac5a6f7dec",
+        "english": "8c8a0b8d52ba484f501fca629e13cf0e96027008519d034861c0aedc274d2c16"
+      },
+      "1:23": {
+        "latin": "f964e1762f663472cd76d6296ba45ba4930229c56b122de62c8052f180e8959b",
+        "english": "f3fe36f19a65ed1a656a2a6b733728340a6f1b0d56a6c23e420156c12e747438"
+      },
+      "1:24": {
+        "latin": "758c30db953e4de3fa2ac1a033db9e14a816de363cb8856a6a0d949bbc7804d9",
+        "english": "d159a97c6289913136926eb971674e0df446e6c02e29a4cb45254eb595ef4cb7"
+      },
+      "1:25": {
+        "latin": "c6416870025c078c62f827be6718141456bc0c3b0bc2d8fd0ce147c384a3bae9",
+        "english": "1145443bf4053e037fca6eb7981b43bd1f65abc91ad1b446f32d95cdc8a0960c"
+      }
+    },
+    "obadiah": {
+      "1:1": {
+        "latin": "b60849b1bbeddf1b9ce8ad3957ab0c808dd18001a90e3f84ee4f10c48875ce7f",
+        "english": "cad0d4c85f2a0dfbf488a926ececc954b2c0e2db3fe1ec1659e60679408040de"
+      },
+      "1:2": {
+        "latin": "683507eb9b5f12c45e2a41ca7ae2f7d9dcc18c4ae76990a19f3c792a83bd5a29",
+        "english": "2206ef63fb303b729a4e6d38b15f32b97a883814a15244eedd68483a95f90fe5"
+      },
+      "1:3": {
+        "latin": "f90c5846bbf897c7a0a961fde312d942a5d8b8bcc46c63bf2eb807d93abca9f7",
+        "english": "c68813af154c15e6491214e88afa484561470e90cb35789d56ab539bff1b64e0"
+      },
+      "1:4": {
+        "latin": "711531cc25dd32f7e201717aea6524c5fbee4ae28815fab4cffdf08072f98beb",
+        "english": "6a2875f384c6d30854e5afde35225aaeccb9240d32f5bd7b8f67bccd2a014c88"
+      },
+      "1:5": {
+        "latin": "8aebc002f53ee5e5e2c132d7f64d3948327eec4b290f6279eb7c4bcbc20c91d0",
+        "english": "62f2ee73a078c797dfcb27ced2be62d951546c43e44d06047eb7b2f55e1e9802"
+      },
+      "1:6": {
+        "latin": "d767757bd068ab88f438ed1b04534fae3780ef6d2f5f02b52bef64ed42f56986",
+        "english": "f5a0c1734452ab1fa2d692cb51b930c3968f78e6f7c16046dab049d9e51fdaf4"
+      },
+      "1:7": {
+        "latin": "07a5856056505eb708351fa99ea11d9186784f03a085b7b80834c2f53c9780e2",
+        "english": "d081b458794bf5e591a3947589f88dcdede8681884b25ce1e7a76f64681a8422"
+      },
+      "1:8": {
+        "latin": "d1bfe9520375ce993e494e540d5c5f0bbc6aff698e106bccfa97e729e13b1e6a",
+        "english": "353ca1b4a954df0051ebe16a55885ae0cf026a8de3283202419c7a649d17b969"
+      },
+      "1:9": {
+        "latin": "3fb8d64d6cef06f45f2bd5b359237de15b4c82ea35c6af0d16c4fb69f88feb80",
+        "english": "c7ae12d8ec6fe6844005d209cce0d8326243a089adb7b67ed5a56d4603ff58fd"
+      },
+      "1:10": {
+        "latin": "8b4fda6bda5de46dfea5a1e0c73bc65fdb9fd914535a1da6fdbb4b40ef72dcb0",
+        "english": "8638606971493cc31a63c38f1cd3c11e67f73ff625f7027964e73a99616fbb3b"
+      },
+      "1:11": {
+        "latin": "63cc0880620531e5855d48f78f6609372a25fefe722c8c3b1c04f39c341701ba",
+        "english": "981173d08fa6ce05bf09d5d22aba4608360fa46e1bdbedb4c1b21977997418e9"
+      },
+      "1:12": {
+        "latin": "ddf761bca4271dea9ba62428ae33288d1e4c0f68fd3643a07dafce93d03cdfca",
+        "english": "8fb2132b96ce72382ce7aa91829f31f0dbbe6e4417e0c3defc376e8c5c12ec6f"
+      },
+      "1:13": {
+        "latin": "3aeb323cb34efa54683b91ec199fd8ed75481249b0c1afdba3227d53961319cf",
+        "english": "53d74f63a60f41ce3c226546500fa718e60ae934a9e76e8f3ffe8bb3644eb108"
+      },
+      "1:14": {
+        "latin": "dff7e585635368261184eea55a2a30664672a19a2727369b4acb21963697e0b8",
+        "english": "46fa32be56968d0f338998f6f8b8887dadd75f285e27d766acbac3bb8d81b91a"
+      },
+      "1:15": {
+        "latin": "09330b68759c804a492e1ba1925f6de944153564c934e106feb2fda33d82e18f",
+        "english": "04a6eb32dcb9340420e43eafde8f5733716d602b38918a9bcfeef79ef8631bf8"
+      },
+      "1:16": {
+        "latin": "05e5f426b2b05aa1873937ad0ec3b77346a9b28026fa5d5dc338ab0226a22372",
+        "english": "de2b559a487e90a51f5f315943545ae114256b821465e36d0721f9cd8d719866"
+      },
+      "1:17": {
+        "latin": "993024f8ed086d45618099884de6b52a10d5dede77175fde84dd86e1f48b940a",
+        "english": "25485ed9fab651ff6d86ff32958213043bab50ad59f34e2a5a78f11091e81da2"
+      },
+      "1:18": {
+        "latin": "4c4020fed4fc704d2b2909eb07c94273e45fe1e55e0fa76fe19fcca141279a84",
+        "english": "037ce69bf8f7562271375aeeed5ebcba2c9478dbbaf2b74a8930bd51303b5451"
+      },
+      "1:19": {
+        "latin": "dd43b2a4e29c4b78fd70359a70f89b65d75403032f5d9224c2639c85d5e10980",
+        "english": "eb68ec8fa11d1b426811cc79a2b5e21987b399426a307d6b2f30bae55641fc9c"
+      },
+      "1:20": {
+        "latin": "6476c41c61594791774c4a28f36803c5589ee2ae29c9c720450fedef7d16b2e3",
+        "english": "c85d4c916dc74d7d7434dcd2144629d817dd68e3b2577442445e6b7ec2d0a4b3"
+      },
+      "1:21": {
+        "latin": "30941c41ea4b22ebe7690de0dc35ebeadbab39e4613e3a0807b25472c4c057c2",
+        "english": "826b204fbd9b042b932f171c29425b02fa44886a2a52c4da38b9d9a9c8d43176"
+      }
+    },
+    "baruch": {
+      "1:1": {
+        "latin": "8079d6e6c79fddea5bd4607719b5218221bfed1bbad95cc103afe3097bb32b64",
+        "english": "a3b5a5a09152467fb004a8fee5ecbfa82e1841062054ffda1f07070795de1fa4"
+      },
+      "1:2": {
+        "latin": "368b140cc4a0d5639604bbbd72b8a6241a1f1701731a6aa095d95f99089994d7",
+        "english": "679158411889866a2977ff0a17fd262c715c4524be1189c783e5c02ac4020826"
+      },
+      "1:3": {
+        "latin": "3419e170fe6b949e051808f9f1d0992ea80b8c335cc75dfa2b4ab3d810dc225d",
+        "english": "38045cfa93d13936b5c78f94e1405df7d0e5292d2caa2571eaadd6490c25d074"
+      },
+      "1:4": {
+        "latin": "72cf37abe1f4f0b23f516cae7bc8090415212a170f426f2f4a51b99b0e1641cd",
+        "english": "0808a8f35f20743e417b170cda18277cd2e2b28b2297be53915c5a9657f5be21"
+      },
+      "1:5": {
+        "latin": "227513688ed8cf9e3fd5b75527f69a3eac49b7b15c31874295db4ff79b36d0c2",
+        "english": "03dec71141890cd534ee519c08d6b9ae8bd8ac7fd21e55f60fb1b9b98f823132"
+      },
+      "1:6": {
+        "latin": "87d26297467d163d4863835e450f2cb7c5b5749a89fb16af6f06b9cd1bd3bd4c",
+        "english": "f9c32bf9432914e5fe22deff1033532e0068e85b210186980968aff769392cd3"
+      },
+      "1:7": {
+        "latin": "f44dc0fc626a791d16c97d204fcc04a3d33ff1c18875bfbea7380bd9b08860ad",
+        "english": "703e5eed2629257d521d5e4daf1483eba4a88d754407fa928188b82e677571ef"
+      },
+      "1:8": {
+        "latin": "e4df191e49ef1ef8a393e55c91cd6f5d3a5e8e9715d1a876cc7927392ffe958a",
+        "english": "39b1f3a4834b825dd9069d11bf4b2032dbb28ce80bed163998d7658ea81c55a1"
+      },
+      "1:9": {
+        "latin": "33977126efe0536b06eed41ce4ad2a7bd261c5e65c881ed4c32011568d09a88d",
+        "english": "265b62433d894d43e5fe14c65175b46d04595de0c6e3d5160567e08618b638b9"
+      },
+      "1:10": {
+        "latin": "d506c6823d0d8c953335e2e75aefdcc1d85f680685169ba3946ed080797f389d",
+        "english": "ae70d0af9cebb116903f60212ec7312b02a4f7ad0dc62a3df83adaf0ba9d40b4"
+      },
+      "1:11": {
+        "latin": "93a7e73b554a95a0239cd804e396c67d070e9259cbb56418b75f3a0533e2d9b9",
+        "english": "d993eac8a4a9be6e2abcecea01ae61728d3ea5937927fe44b8f60a6da2a724b6"
+      },
+      "1:12": {
+        "latin": "61d64f6c284d97afc41317896e890d776f99e2733caf608155d2cc1f01d14080",
+        "english": "d4a6a957e6ddbbc24151bfdbd770b2c58a90061b871c8af021c1bcbcfa37767b"
+      },
+      "1:13": {
+        "latin": "c6814a4c6a09192e262702c0b5aeac5787e4e2f0f4372975624fe66fa10cef2f",
+        "english": "d505639689d23a4c8686dc0e45ebdeb263d0628706cd1a3e410a7c633125a43f"
+      },
+      "1:14": {
+        "latin": "780fca2d9dbc4541680e52d805554d86209e8ca52d4a11fd5d1b89e127052c24",
+        "english": "2a109b62509931cab1ec60d78fdeef1603c3a391705980f7c4ceaf05a110f406"
+      },
+      "1:15": {
+        "latin": "272c873c406ec25ca5c3b7a9fcf3bb48127227e9295d5c88ed5c31c45f7330f4",
+        "english": "3802fdeaad742ffd40c9884a003e6966403b535478b434665c23d0dc3a72025d"
+      },
+      "1:16": {
+        "latin": "0f5539f6e88b52942523a8f98d4035b7a8b31dc1063ea09d4afeeaa6b2ed3913",
+        "english": "361f47e79a0e60468b83a9dd2274d8bd7e6a8d65fe7d179361361bfd13192acb"
+      },
+      "1:17": {
+        "latin": "1d11add008c0b04b3c447d6547e909d1bbb83b58e7ce531423234dcf28e7ae58",
+        "english": "ef81eca3e439ce7d3dd182b99ca1c2e780e36de8eaa24204a2432535fa28a39c"
+      },
+      "1:18": {
+        "latin": "b79f72afe082d587b8ee14e8ad4fe0861529a3a9d5e0495ab92a9c9633b90c11",
+        "english": "bdd177ffd5c91feeda9bd5155bac11394c0a1a0a52de8db4a1a3388b129b2114"
+      },
+      "1:19": {
+        "latin": "6a11ce20705da8310d2bd269c2178c5e4361b2df39bacf811896c1aed35c858b",
+        "english": "dd8d7863f9d324cc738aca0ca608b610e8ab7ac8302f5a55bb21a5591effadaa"
+      },
+      "1:20": {
+        "latin": "3883eb7a95eb37aa1f7475497b6fa2ebe80f456b3feffcc780b64ce1ccf544a1",
+        "english": "bb38ed29b0345ed623cfeb9182be86d0a68eac0b27d11f2e953e313298e9c420"
+      },
+      "1:21": {
+        "latin": "f463a20db78062461bc8760dee7fd5749948338bc7b8d5b35309959639cc2f35",
+        "english": "43778efce9b772b402578effdc08f2f44b4ed4043583367b29434068c990475c"
+      },
+      "1:22": {
+        "latin": "72290a51520cc926d4649b8e203a5eeb51e1eaba023861fa2105bd23c895eddb",
+        "english": "e23e2aee2b9ec3d4292c88b369d9445d7ba627139164557a3eb4e0cea754c366"
+      },
+      "2:1": {
+        "latin": "1d78de4f42790740635a615fbb770f6b1c2d2602c04685fe7a54b556c065f965",
+        "english": "2cd73c68f4725a6b333ab862cad7d96e1188b638e33001f168434871dbcf7139"
+      },
+      "2:2": {
+        "latin": "f9ecd79eb34dece96981fb71b6be106b2152d06fac4d56fca4be527056bf901e",
+        "english": "543d46ec28fe7aa476e5054885c38c602bf2b7fb044af8a9276db5ff1ecd92a8"
+      },
+      "2:3": {
+        "latin": "cb5be3a002c5dd285b9b496ae11648be3b910cfee66aed1556daf23c37567d48",
+        "english": "b4432c134040e2ad73ea0ff601b1c2b4a96ad277c1044b8819dd825682ac4501"
+      },
+      "2:4": {
+        "latin": "f9a30991f9a7fe144e04b98cc24ad14f22ba114ee86aa1e1adebc5e11db64ec9",
+        "english": "d48be14c0041d6d33cecebb68d71280acd8fa349566e8b84f17eb4269e9fb259"
+      },
+      "2:5": {
+        "latin": "f7bf9e8d1b81b78a91293910b3143b3c2b1292c9d8987e9a7d75697d96a865bf",
+        "english": "f269e405b7d1856d89ae75988b53237fb9928aad7e90b6960dd933c1476dc402"
+      },
+      "2:6": {
+        "latin": "c5c8821fb45f2e18c196b1bf2a86d75d866dd4e0e7bf3ea94e23f0a817979cae",
+        "english": "3e04885fdeea01ec5b332dfff6d0b04a45eacec82fcb9f5965cdbcea220d3e86"
+      },
+      "2:7": {
+        "latin": "8b665f92e181317fdb4a30f8b71e1d2cb2c8d58f28e18eca0140a15ec215a64d",
+        "english": "1900f21e687f668f16960d0daee3d53309bcbb860002d04107b3f110d2c99006"
+      },
+      "2:8": {
+        "latin": "4fb52cc231c2d32df3078019b957b68616384499ab278faba35b5240cd551568",
+        "english": "b1fcc238de5a6014833636644dc63f2160aaed50bc4278c20ef1018247df728f"
+      },
+      "2:9": {
+        "latin": "40c6d160722856e336e3ba96008a16e764fd037d6f82b6dd821fe734d097d124",
+        "english": "b933a0a4a2917366562faca362f15e8afaeecba0d27dda86a0d334c0bf43b230"
+      },
+      "2:10": {
+        "latin": "5e4d129fb2727b685bcefed639860e36d213e40763bba66bd9ae6fba32662d0d",
+        "english": "0c330dba50a81051957b77305a685ff8911cde2f0fea4517f6b62d5954774c7c"
+      },
+      "2:11": {
+        "latin": "a4df8b6627e49860443c7561893577539c87788afc4e06f58467d2d19b0d19b7",
+        "english": "0a39c9696f75af4b7ad8228176795634f1ee3ca5d2d92a6c7a6a772fcb0f12c4"
+      },
+      "2:12": {
+        "latin": "9ea87695d1057f3e293e48ea9283f3c199f3579be2e5ee0a4979fb6f5eccf34c",
+        "english": "1cd7fb998cf7371bbcaf00f8c3540ef23ac5772563394650aa1d95c35b0e0df4"
+      },
+      "2:13": {
+        "latin": "abf46abbc3e0d0b257e2a0df8f8e11a208b6151fd91da2a6eb017a1ae80a8405",
+        "english": "799836d5ae191c6a9440ee481dce8d9ed49a49b195ecdc2a6748a00a3fc2654c"
+      },
+      "2:14": {
+        "latin": "694f1ddbebfe18415b5c5bf0e0f342ed8185e8f8740a103e344a8687361945db",
+        "english": "864b6f9c88ee763f76f17a410aa71b1c4505f0c3c2b2f04ecbd6cda53343035f"
+      },
+      "2:15": {
+        "latin": "ef61581c6851ea32219bc6962f2e965b828f888d65b335760a432add3391cd24",
+        "english": "9381ed2582886b6b4e605cccf0cf40b53ba25712c8a3fac229d05ded0996b17d"
+      },
+      "2:16": {
+        "latin": "b3c3f6bf2b553857fb92a0335d0e44faac00f57581151db0681f104405337401",
+        "english": "df392907776a1efaaa466adfd6ecd43821d6a7da88de7f06fcf9e37777a7e265"
+      },
+      "2:17": {
+        "latin": "af9519887c0c3b0ee0cf3ab37a9959779bb4f64c08916f0554e3262f33588082",
+        "english": "f35db1cdf03890071ea49199a9d763a42e10cb55fd580f917970d95195c3c7d3"
+      },
+      "2:18": {
+        "latin": "7c890276a0f30adb9ce69f92a0547699e3a6639621d5df657150a72bcf9e0ba8",
+        "english": "8167103a9968b2f146f21f6fab925ba6535f64fc2a6b26c9fc02fc8d9db793e4"
+      },
+      "2:19": {
+        "latin": "49f5d4948dd170d7f3a2e34e1242f571b61c90b1f5c1e321f6ef641717af9b10",
+        "english": "4204ac5796da0da8f4165edb7ec6dab30d8bbb47ae754737f13f3926671223be"
+      },
+      "2:20": {
+        "latin": "9eda1eaabd50c222f96281b2e2b7b10541fb8ceb2c50042b5314ad2465016957",
+        "english": "d9b44d0234b69d69e14c93257f096407ce996a80f2613b2f49a1b5c0b95e6995"
+      },
+      "2:21": {
+        "latin": "c4628f807233703621b23cf4334cd9e552e71387a4052bcf6086bc97ea14ffa6",
+        "english": "f26daa715d46821ad0b3ca2c58c78cd8b61d8afd86c8f470e3955ca40f614255"
+      },
+      "2:22": {
+        "latin": "bf7895c7f5015af9f7ae6935956749c13a3a311b74f30ce102895c6dde617872",
+        "english": "7eeae8740083e37ec6b6e86b5b584b14676584c2674d0fafd5a26e4829ddbe47"
+      },
+      "2:23": {
+        "latin": "f577d681e1b7d59d39468de547d2cc253429a3dfea28659d05e5f95e7d6e975c",
+        "english": "176bcd83cbc5c3d1b5537861be9d28b8ef82be755ab5d869e2a801ee24f9bb87"
+      },
+      "2:24": {
+        "latin": "eaa65dfc109a3a3995a331f693598a26d89e26eec4a2cf2c402fbee6173b17ac",
+        "english": "724834997d13947803c8cf9100a6121325661b065d16782ac20361da6be3b4e3"
+      },
+      "2:25": {
+        "latin": "8348f35acc77a9e653bda3c57693fb964f6418a00615a1237cdb86957dc2d216",
+        "english": "d356466db138bfa8824871ca05d403ebb370af1f9374f01a26f60b3aba32287a"
+      },
+      "2:26": {
+        "latin": "7ea396dfad77e60ffbc7bd1eef6c0a42ca72e6dfeab80d0a56f90875bd1a0da1",
+        "english": "f75c7b77ee5ff1825b5224147a6feda200fa7e9d5b2ffee05329aee45ca55cf4"
+      },
+      "2:27": {
+        "latin": "dee787b6023f67ccc98ac2a8f58fa07b5f929cde7381d0bd34786e486c345bba",
+        "english": "e61e123a802b623d8bb461294fe99082ce4a7528183d7e2c3c6c90b7dd97689e"
+      },
+      "2:28": {
+        "latin": "11c4b716dee508c7ae099de9d1f23fdc42111f916edbc809f2d6fe1192a5caaf",
+        "english": "8b4f4859e975ba65c24ea210d33fc8fb438b7a93b13637514ed9f265d29a7799"
+      },
+      "2:29": {
+        "latin": "3692b339a69c3d94932cb0d74da277c14b534c7780b9e97b7c7aa36572e4a174",
+        "english": "62378a5fdd669229dd291cef218e2693f6301e51c48dfbaf7d62c15f43f5b48d"
+      },
+      "2:30": {
+        "latin": "26f6e804b56aef98e63675e7530605732f1d90da21527397cacebef6b71cca62",
+        "english": "57aa877f393acec9ee3a88007021bafd85ba3077795186067fc6f9b37562fc35"
+      },
+      "2:31": {
+        "latin": "0edbc7a9f36977b036c60d54e60bfdd0f2708db7d4fca8dd06fc45aeb46d77a0",
+        "english": "a89090a4873f666cf9c78be33fe8cd7377b40de9f4610cd66e2ed06233105291"
+      },
+      "2:32": {
+        "latin": "19b78bcf9ce79939c55219e0b4cb57679d294702c14e81b8ffbf481d5479def1",
+        "english": "e346e6222bbb3010a4657f6429ffb890c02549767701b604a0866bbc29d382fc"
+      },
+      "2:33": {
+        "latin": "dc72277a990c5f27357d38d8117dd266dd3bfc41ea54696d9fa7399f9a3a3336",
+        "english": "33726a09fe0d066dc689c5d55cb50a06cf9a989c4d7e2a4258307f8674071ae8"
+      },
+      "2:34": {
+        "latin": "9beeef8aab7ec3eadd6ae1b626b782fe9b7795359af1c50b7b641a381b387875",
+        "english": "f7f70b8a823878448009b9ad75f61010d8d2a5274ebef0039ec39664fc1edf9c"
+      },
+      "2:35": {
+        "latin": "e408530e70a1e0688aca52bfbeb07c02c8b58b7e1d81d12b51804d97851a1f38",
+        "english": "bfd46cbb984b61dad6e25905723aa886487a6993936eebfe285e383e20d25366"
+      },
+      "3:1": {
+        "latin": "f03d112e4498a5ecea35809a1764cb69bb8fd81541b4334b65ad4ddea51efc1e",
+        "english": "a6c0f61052dc2905bb360b16b06a2870d7dad1ac17ce4559456c7b1368348f3d"
+      },
+      "3:2": {
+        "latin": "f440546cb9c2b0883d4cc702a250d10beab7690bb7dead88bd897cd0271350c9",
+        "english": "27b7e9839f58aee39780ef84456613e4d2afbd5a7c0d85a964ef109a1b182cac"
+      },
+      "3:3": {
+        "latin": "6562622cbcedd1825da6538dae363589e59ce14c6a498c1f893286cd16cd5fc7",
+        "english": "cc53a3c77360b1195e314eddd9975b5eff9b8af7a7c01a9bafe056c6783bfba1"
+      },
+      "3:4": {
+        "latin": "1d267f44a6ee6dc2e5b2e6f2adff5a26b4887183ae9b4b13f992025956af053c",
+        "english": "153285a7673a808d91e4e1de1a495ac94566a03a7563431100a8240d50c548a3"
+      },
+      "3:5": {
+        "latin": "516ecabb77cf0d073039cbf1cee4d658bfe182439c2725d97d93b66543b0c10a",
+        "english": "92c3da985df0232b904833371fe3c342eae029e0655be8db1bd86ee0c377270b"
+      },
+      "3:6": {
+        "latin": "4bbe3d67fb95f56f1e8644896e6be81ae61c4c801ea46400d8bb73a9a0212a40",
+        "english": "f5da17fffe1fab7dbb1d045cae08d81449001d0e3b7383c05febb9c327f67384"
+      },
+      "3:7": {
+        "latin": "630e1ab237214021249ce56ac999ca538c98f8fbd4f48ebf67fcf131a13bab37",
+        "english": "f2283b66a83369b468c802b273023039f30d5b7b7a99a7d22e7fdf1836dd6c10"
+      },
+      "3:8": {
+        "latin": "4fce1990989f3b81afb68778f6fa0ecfbb1a1eadb4a05572d0bac576e648ec31",
+        "english": "61dc065baa6ef2d0b4707a72ca26d32a33c2316498ee77f63f16edebe7659cf2"
+      },
+      "3:9": {
+        "latin": "84aed2cb47542bfad230f8bff98b06a951240813721140b202d9987184aaa0ad",
+        "english": "8ed5c37bafa1a9e7525449a76bd8f39e4e2a20a941157a056faff0576c67178d"
+      },
+      "3:10": {
+        "latin": "c6c04e39071aeae160539d292af64d889814bc884d65e6963879813df2470c7c",
+        "english": "6a260fee9a0f7ec8fc640706be0a4988f202aac7464852cc3da3c535e0450de6"
+      },
+      "3:11": {
+        "latin": "ab4c381bd1d9747e0aad03189b617c5cc61e7638561eb4437dc96b29b84e7967",
+        "english": "55762caceb256311385770231cea4c27f914d66247bdd3c86b877fe006d74639"
+      },
+      "3:12": {
+        "latin": "34d67b3f82d515b3797745cdd7250e87bf7b2148b1b634053c85abcdf7fb7218",
+        "english": "8175fb4dda5db0b31a83146fae09dccc34ede5c9b55474deebf502af0b0347de"
+      },
+      "3:13": {
+        "latin": "8ca95cd73a95fb331bd9d39b0bced7ce787d9e225b4929b66bdf24f52efd5748",
+        "english": "0fea13d322ac20321030343b2d8abd81d2c2f7a5964a4c79b644d77d93007729"
+      },
+      "3:14": {
+        "latin": "1aa02e1df5498abd07c89ae125e2f5ce76cb72de737c4033cf062240e0082b84",
+        "english": "3936b9d19ebe515c9aa07b08a18695a2fcd2d3a266820f535dacdf6870b4389c"
+      },
+      "3:15": {
+        "latin": "eb60fbb3676bd3e27369e5ae1152042a82327eae2aab96a8c768ce45f4b057f7",
+        "english": "23e85fdf06027a0aec1660b3e1a224fe08a1e3fc9e1bbc6633da7d8552969c46"
+      },
+      "3:16": {
+        "latin": "dd583d582acb623c60fbdfc7d8b8b8acbc06864e4df333465ab2e76980bc1b86",
+        "english": "9301ba17c55fa18c0b8321c49548d5e2d46a9a4028e406b3cb1a95cec8cc6991"
+      },
+      "3:17": {
+        "latin": "8870d8e754d3d3a1ce24801398244111717b1adbb5db3eacb6bb726ea581f566",
+        "english": "99137d6d7d5af8ddcf7a2a822511a65e4325d5c8da96bfd32894232729ad63da"
+      },
+      "3:18": {
+        "latin": "7d735a90b5b1da05bc86bd44f5d4d639fc94378b8298271296b6972043077282",
+        "english": "74461d3553027b651488db7af50f406d0ae91c2f6bc6d1e47ad91e73a768695a"
+      },
+      "3:19": {
+        "latin": "1618a7740bff7da381bcb49497b25dece03513b0e8ba49c6ab45488ddfa47ea7",
+        "english": "ee856f940488cdc2ca74117f7583c07c73398a2da4b4d21bd5eb178bc1c5b40a"
+      },
+      "3:20": {
+        "latin": "0ec042fe70b74e43cd8ac849c28bc0fb829a5280178d7761c702bec31176d433",
+        "english": "28b377554be6729edb6d2284a3f007696fc0f0d0ffbfdd88dac07c8a91e69fda"
+      },
+      "3:21": {
+        "latin": "dbe66fb4b69b4cfaab398c4c6e249ea9675eaaf0d149fce71ff155b8d462a813",
+        "english": "7e7b6eb101e894711f8875a9bbd3e4bf9f5ac65f1e11d86537934e551b520aa6"
+      },
+      "3:22": {
+        "latin": "eec83a2c3762054d90a0819008b1de4a7e22e6847acc70472a30e89fcfa1ddce",
+        "english": "a13e3c97404a191f11044b1eba1c4c1f36dd7524669cbc6259373086781304fc"
+      },
+      "3:23": {
+        "latin": "585b3786756ed20b5a56ebf1866e69f95686e2ee5a4e7ba557a2c31dd714274d",
+        "english": "79967aa5c23f9968545c7635fe76ee830f171fe6434ee99ebe80d8be81e57a1f"
+      },
+      "3:24": {
+        "latin": "9fa372f7a203f70730b126945424133ff25a73b9ac17396718f5797f4acbb719",
+        "english": "60c57ea6b375916da439f3bc79b65a7dab6b9bd4eddb945a360de02a0887eef8"
+      },
+      "3:25": {
+        "latin": "bb97f57f6170e889eed79368af6a4e485a229b964c3c77e92220e8f8d7639386",
+        "english": "649977545343010afe4a6ede2737e86b93b7b6c3c9e54bca338f58062f2913f0"
+      },
+      "3:26": {
+        "latin": "48fd4d9f3de43361134bfd021eed10a59d81f20cb3091d2a08a3d698bd90e29f",
+        "english": "8beab4d30337f47b1c41876654d42f6f4b05a6bc6855ec6d23187643c3335335"
+      },
+      "3:27": {
+        "latin": "143f3a51674a7059fd4f67bd0d1ba77190d336c425f1ff4252a8d45452ff860d",
+        "english": "f2927e7dbce1e4d1cf0fcd8d29d7c7e3a05e00d8bbd8b7fa0102fec875144f61"
+      },
+      "3:28": {
+        "latin": "471efd0ccc6c087e46b928170f31cf6873dc795262a64a09f80fc0de66f988fe",
+        "english": "69cb7730ec2efabc248d65b8d24715b034afe5c48e9cfcec0d1142bc96002e18"
+      },
+      "3:29": {
+        "latin": "520ee0b3d2a35e53f0a4e7f2001b2382aa833efaa40c3c2d867e38417b51e4b0",
+        "english": "cbd1a9ff82b8541ccfeddb2db58fa078e5c6dd0de20d6f0e85dd6e8bc10efd1f"
+      },
+      "3:30": {
+        "latin": "85047626e81fa045b505c1e0ce70d852a9e2412f3b5a1ba2b8eb129a74547f13",
+        "english": "f98d3dca113c48dbbdad820076885f2d490944ef7d59d3e21f12cf3ac4bbe664"
+      },
+      "3:31": {
+        "latin": "cae335a0d388c3a3183b6144b1ca2ccf9be156bc3df59b031b90b449f389f383",
+        "english": "0dd728701e8e501b63397316f215b1e549c6c6a20af6377748631e40f428be4a"
+      },
+      "3:32": {
+        "latin": "ed4d28fd1c224b7117f35b1e8c6d1c7a7440dbd260ef81a266b8bab2534cf778",
+        "english": "8b0b8cd98f2433ff2acd7a4d36d682185f62bd3f6c2e597b9413fa5b7ac1ad76"
+      },
+      "3:33": {
+        "latin": "25e4946cce4d286fe1acf41ecbefded7516192e515106f918e926c510195d160",
+        "english": "b2e1e0c162b66f3e4f108c159b9e03000d27adde17ba956633f9d0356c368668"
+      },
+      "3:34": {
+        "latin": "0d82e076a7fa251fe043be9b5bb500dfa21030834077d0a04ef276fa9ea0f318",
+        "english": "7cf291d502edf4130db1c7a150acbaa088b74cd43c1db5b1fececb4688c26ff5"
+      },
+      "3:35": {
+        "latin": "829c783d52373da301661df5ecfdeae2fd6b235b4f0879b854cee55f739f9b25",
+        "english": "6d4ea74c36d07187a0dd3ae3bc8479d2042e7c9e51d4f0992d1ce53a25d89b9d"
+      },
+      "3:36": {
+        "latin": "125ca6ef310a620434567a0c74f28c14118355fbc4cc38377021b7f5dbc9f10f",
+        "english": "eceba09deb0e3f7b8c2223a87bfebba9f4f08a50c37c52919fc0f3e3a9d3be94"
+      },
+      "3:37": {
+        "latin": "e9367b093d5de3e2393c5b469d1d3b710b3fcd3e1deeddd6aa96057ecd4d63c9",
+        "english": "9f2c35f783b1427c1d9ce5d176112aba8b9e748ae4176f141f5261d17e14696b"
+      },
+      "3:38": {
+        "latin": "af576f4793ba3ef596cca114581a01a81280585ab34d6e21694acc1ebad51952",
+        "english": "8fcc1b742b0bdc7e79ae2ccf805454d3cbd1f38c197e7e24961769377982071d"
+      },
+      "4:1": {
+        "latin": "9dda5dde1abb06de0afef8d2f38e288f6ffb5651ce1acc143dbf6e4af22f513f",
+        "english": "28454f742cbcfb0469f2e7ea2465c79bad82b2fb2ad39ec7438598a79318891f"
+      },
+      "4:2": {
+        "latin": "0e8c91b680530d7c5c3dc025f79302c1d51765d497cb7221bedb46ed20d31193",
+        "english": "d22e94b0430c314600ca354740d9ea3670976203dcae82fb835e9390fe4de6f3"
+      },
+      "4:3": {
+        "latin": "d06af53960c18272256201343e5946f2363b8690b31731f1b4ab6b2d86967d64",
+        "english": "220e2b77b4e6993b417ce6a7584c0cdede1181a422a87dc4f60d3064ac4b2910"
+      },
+      "4:4": {
+        "latin": "3209faac2e92cdd426dc589da3761fa5317330fbefe88dd75fa56bdae0710d6b",
+        "english": "ee48204c62892a2949ae2bddde17adb3ec2398d61dbc871fea26ccc562eaad0e"
+      },
+      "4:5": {
+        "latin": "36cb405908559c3e6de5b7f78af2f8cebb3e90f9008845ae5f0efc1a494766ee",
+        "english": "ff86cce3a2f4adde745068d64b78b1c3b83c97fddedda083a1daa6a37bcdcf68"
+      },
+      "4:6": {
+        "latin": "6f6c0b3371c39bbe31b07e574673a8ecf000fec938bbe2d3614dfc19bf25885f",
+        "english": "1660d60ad8efe911f74debe89da38ca634bb4837a5ffaceba515c67043f8dfe5"
+      },
+      "4:7": {
+        "latin": "e58c3d842153b09b2999b51f7179228b2a68e924c85850584f5bafeb00c9e4c8",
+        "english": "81ce53b93433ee2f7fb035ccb5eab8f3619595eea115704d9684dfd5fe71a205"
+      },
+      "4:8": {
+        "latin": "784f864857139cb2a6259457b777fe5b3fe48b36cf8cea8435610d647f4bf049",
+        "english": "e3e9811b52e2464f4c3b8b02f6c8e117d841ac25647e00224fddfcd8c91ea347"
+      },
+      "4:9": {
+        "latin": "aeb01fd4546b4ab2d6a0dcae438fd73d0bb4f58ec78d343157ee4bab3e028273",
+        "english": "822db34038e26a74a94cc315afe05c58cc0e081ea3b1850a12a13c2f5246ffb6"
+      },
+      "4:10": {
+        "latin": "00e6ea8646fae6b7a9dd8a9f2bd6c2b390172122392bdd605b3ac82063fb082d",
+        "english": "5345ebf440a42110aabbb6055d8c7f7ec25bcb83517738afddb8f1e2e00eed41"
+      },
+      "4:11": {
+        "latin": "a56b3c31d3b2770bc8484e64230663b45e47e9744068564a048110a498375602",
+        "english": "65a7ca6c3d2a6e47cf8048e3b815c132ff340a4c38095ecf9697b1c66495be71"
+      },
+      "4:12": {
+        "latin": "b0b7cb20db71cdc264a1c0221e06bb58a9d450273246d319b708543dd60c20b9",
+        "english": "61fe0babc3c466f04e461f54588df3de545991d133398e3e715dfb5516d7ebbd"
+      },
+      "4:13": {
+        "latin": "427c2ea6bbed0ce6272728f5d1f538caf137239404a5ac4c1fc8da59d4efc3fb",
+        "english": "e13ee11c52c37cfb8600b3d6fd0890e775206c457830119dbd476c70729d7e9a"
+      },
+      "4:14": {
+        "latin": "962dd56680997f9137b1cc47bfe0507c6c6e130feda2c0509b4b8a92a64b218a",
+        "english": "fd301e121b05c6366a125e92e147277534be5eb2da4165bf2052c2fbbbc11440"
+      },
+      "4:15": {
+        "latin": "f25e17691e26b9e25ae0b26179dbdf88167f2205f0ac2cf0699b55aa75a776df",
+        "english": "67ed8f928c7e7cbec110c73b09948d390f1fc7bf90b3828a66f9a9b97af65e78"
+      },
+      "4:16": {
+        "latin": "105017b492b89ce6ad94382f614d3fa507fb65875a2ceae3ae797f99ed5891e5",
+        "english": "32c19ea530c4684b588f42425a9a4ebe161dcda29266926d67d20a9492a750e7"
+      },
+      "4:17": {
+        "latin": "1a3536673bdd70bc875fb2c6d381ab469a2e11e59ddc2d8a505f56114b08dc74",
+        "english": "3141c4c96e3d6d9b0bb3cba4649906718875e505370751a824bc5ab521310d10"
+      },
+      "4:18": {
+        "latin": "4d0a81b1607199df39a0f666456243fd581ce8ae60524e5f9466ded3ca13eda2",
+        "english": "5af023f2b95ed834ca04a8773fc87a42ea102d6963a8adf2d3798c9132ea5c5f"
+      },
+      "4:19": {
+        "latin": "332fc429002048d5a39a3f407843fe27f626c24986f326bf75555982b53feeb9",
+        "english": "25c07d43dffb42a1ecbb109a30b911adfabf7280baaba47262e643a8cfc54409"
+      },
+      "4:20": {
+        "latin": "d806a84f16aa027c71db072e80fe63e34bb71f1b1256faceb56a55099e9bf2f7",
+        "english": "b8aa892f3f8a23f854a9c09a44b406f33d9470bf984409cb9ebfd800b8ea1da3"
+      },
+      "4:21": {
+        "latin": "c4db07a48eec4449142a084a424ce0f0c7861f7f2ddd8a5952a1b87d8131be67",
+        "english": "964130003663f6a9fac47ec81837cbbfd851764b2671dd01227780b57d77056b"
+      },
+      "4:22": {
+        "latin": "999269afa3b75b3ed254dc65f9788d275c422aec636ea490ab5dbe062090c93f",
+        "english": "1a5526cae430065689aa7e5112ce5f761780de0bbff0861f677372639ec635cd"
+      },
+      "4:23": {
+        "latin": "89860098d2b6b795a1c19629fc4a64834bbe91c92e872d01691cf0a800e0254a",
+        "english": "e3f6c53f2c693463bc9b5b736a91abad2793cea3abf11d125f62decd600028f4"
+      },
+      "4:24": {
+        "latin": "f997ea8c1228e067c5f31b98cedf5f474f7259734b84bb9f06fc8cee7d1c953f",
+        "english": "7b020c34d70cc6ae440d4952c150e54462692068c6791b81e513cbd547842037"
+      },
+      "4:25": {
+        "latin": "bb4b3a59e4277c39294a5eb061671409ec4aea29c527915e68dd0d421fa590ce",
+        "english": "01c20c04f1872aa7a750cb9d42597172a8ab711b0a0454d2bb474f268c35fdc7"
+      },
+      "4:26": {
+        "latin": "099c07e65a81db12a043b72207ba4a8376a609552627ed22f4bf58f438f8272e",
+        "english": "f7c93e9b5f4993fe12b29bf7e574aeb32c67a12ef049c9975c2c6902e043c828"
+      },
+      "4:27": {
+        "latin": "bdb5b11fe5d951af6cbdb40f2acf3cd8d0106f30bd174bb48b6b3a20c67bc044",
+        "english": "2d1aa5796060351471ca54dbabaaf46e3ca924ade9d8cadde94ec718146605d5"
+      },
+      "4:28": {
+        "latin": "3d9d0d1d330876add5530e449210ff60f8f0202dbbb1c4f2af9477fe2bd83b10",
+        "english": "a9d07543b304c87e67fb198f314478e70b823b3bbf231836f94bc01a3c62988e"
+      },
+      "4:29": {
+        "latin": "db463b8e9da771ee7f97567dc1531f9c76ec578f773afe032cac911e5cdd07c6",
+        "english": "ca7f968c27f1d60895a4a4816d79776bede59a7dacd2ed407934c9de0b0e48c4"
+      },
+      "4:30": {
+        "latin": "42be96617ca55625bc9ebcd69eafc62ca8aed8814ad56e9a7608049b4efffc3c",
+        "english": "440db4deaef17098d0e2c53a778a4076c3279e74bdbf089c25487844a139edd9"
+      },
+      "4:31": {
+        "latin": "73ea80b95e4ba73e655afd8f834778a8a066689b957ae148fd1d56abcf6d5f8b",
+        "english": "7b792e9b214ccb41ffaecfd198b9f80227b37b8f679e151405dc760a0ec5e40b"
+      },
+      "4:32": {
+        "latin": "ef96111390ff9d184139c17e62dbed66965fb0e724050d235ce5ff600ac05f76",
+        "english": "1079e440aea424c32785858e391b6c7ce66a6977e227bd7b3855ffc8839ffcd9"
+      },
+      "4:33": {
+        "latin": "3791477cad91bfc6164b4d62219d4203fc54fa975b6dbde586782d0799f2b320",
+        "english": "928ecf999f5d636210f8826603ca58bf6378eef935221c4b5c0d77b0f7301f5a"
+      },
+      "4:34": {
+        "latin": "cfa1fbfa068d4d19b9fea5c6675fad71398e6a7a043b33e14c81464c60b233ab",
+        "english": "fa7d16222ab03431553d3ce651475e4747528185bf95a7b989f94b83bf4b81c1"
+      },
+      "4:35": {
+        "latin": "dab815f8a2eae4414f5e0c4d3c6fec81f1f0c6e1afe61446d5f3b0a9fe9fbdf0",
+        "english": "863ef52eee6b11f13230aceac36b9261df143a68be7d053c3d0c9323a51ce756"
+      },
+      "4:36": {
+        "latin": "3f93b9fce14c0c8abda95c04679def320a2ab23d9525e446dcdeb3a96993ef7e",
+        "english": "f6bcfe19401eb7cb1ae3da1e5886bec240179600c32d537bf63afed6add09ee0"
+      },
+      "4:37": {
+        "latin": "b1b9f7f5e9574e2ca5a79df6e8bb3d744219b9c9ffced3448cc3c3f3e9fcbd61",
+        "english": "369fc755ef2d8356f02da061ba5ae40f91b7151207dc92cc1ebd101622a9af6e"
+      },
+      "5:1": {
+        "latin": "3d297120346b1abb99913ddb2d75118aa9d94f6ab2e727c3e63c0bd65d52676a",
+        "english": "c49e72e68ab3fedf18d0d1964dd76cfa16c8e24177345ff55bfd7dbcf620bf85"
+      },
+      "5:2": {
+        "latin": "34fc3e8849840a5f754bcd60ffa2d77f78371f7edd64b866f6a389dd7081a880",
+        "english": "14694f052c7d99f7f14663d3a882b644ded7ce24e29dc369a3521f2e1757f7ee"
+      },
+      "5:3": {
+        "latin": "dcbe0c58014f1a8a37dd794f181a2e824628856ab1038e7d8033174e32345fae",
+        "english": "7ab34c591b4308f1cf8940914f7df3b1ca379aa38460be97b33dba58f64e9ba0"
+      },
+      "5:4": {
+        "latin": "f6caf34d39a271c5e934b1c8192ade1321f685a2dd01f4f44303cdc75f901de4",
+        "english": "1c5667dca295bca9b6642e90d9b58ea53cfd605877698117acca21ca1f820e56"
+      },
+      "5:5": {
+        "latin": "7c76c36549b8a19b424d598fb54b1686a625e2476e28c0b35d90f636969879b0",
+        "english": "0b9192ea16445caf7512a9be889c3e1ced78584ba3aa6359e65d45bfe7e6393a"
+      },
+      "5:6": {
+        "latin": "9c0e6c4b3ca9225e6a05c5e64d648f709da3dca85ba5e2614fe107114242cb25",
+        "english": "863cd924327e65c4b8b883377dcc3d8dd6ca01b80dd3b37ad773805bc20af893"
+      },
+      "5:7": {
+        "latin": "063931cd47522c8255106a8576dab69cf34d3d7514516f968050d6238e5825a2",
+        "english": "00cbf7e452a4f26619a877b6376488f3f215e425a84a4e9f805e919b55a826de"
+      },
+      "5:8": {
+        "latin": "df7b323898dccb0997eaedf704c127dc5c1f6e9163bc6e23fc715d59804bca04",
+        "english": "88b3c238307dc8c93a0a32867f941a014d26925eec054d0b8fae1bd62a745ef9"
+      },
+      "5:9": {
+        "latin": "62dfdeff47c8c29fa986f0465330777b390be7937c207a58c982d88eb3c73fc6",
+        "english": "151da1846692e129057be8abc8d27d5701388ec11d7030182ad7fdc3d5896f8f"
+      },
+      "6:1": {
+        "latin": "a10acdbf3ac5d42ab396f0344e348d0818c7ef2e099a689e0de05450ed7c2fe8",
+        "english": "036ae9c8a9d3c89adf2ba3bee7dafe175ade618bbab77bf7e9bff73397da0f3b"
+      },
+      "6:2": {
+        "latin": "c81cd3f939b32426ae8a1f0d4caa4cc8fb8b2a444467a347fb262b6579e937bf",
+        "english": "aaa14fa834e27035bfccd0081674391f7f033cedb6aba221d5a283e4366449bd"
+      },
+      "6:3": {
+        "latin": "47384e466cffa3be709ea3f7018c8bf4830c52a163e247bc376b281344ab03f9",
+        "english": "983c406516b4c7c4ce29b7bbf3bb3a2a240689d60222e67cee32462a642b5be3"
+      },
+      "6:4": {
+        "latin": "999d1738df75d2cf5f00f2d633e7ed40d4d02d9c87fe12a9319f7005fdd947fd",
+        "english": "82dbe443ab4099e32706ddfce542cd76dbcb9e8b2f64916136dc3fddbcd15919"
+      },
+      "6:5": {
+        "latin": "604a2efb6b5a1d2cebda584245e8a8ac30660b543ae4c823e4fe53f322e290be",
+        "english": "a49f9dd8f02a9e77ad95724758e92e7d7dfde1c1a57493193391f8abae2c2ebf"
+      },
+      "6:6": {
+        "latin": "947e1d4453d56706e674fb044c387a2a361de4ff514f2632bfea888d335b86e1",
+        "english": "2f4d757e58d949c7eeee694acdb1334f4d3158a4091a0317b8574d0ca66ed017"
+      },
+      "6:7": {
+        "latin": "43102b0b83d1e6f4fa75f8b3cc04ef5e12b885b92e3b02fa1cdd7e3bc06ab19d",
+        "english": "4893cde4136cd271cf3a4a7c1af51997f466dcd74cc676438e5032896b2f702c"
+      },
+      "6:8": {
+        "latin": "a33277bebd39b74113c690825e4bf633c5d8200a9c24496435a97966f353bdb8",
+        "english": "4665fbac9aacb0d2ed09967b1ba7ae7cb5fffd67a5827b7b5c08ed1d0e903fb6"
+      },
+      "6:9": {
+        "latin": "747d36380f47d6fb3e11f4efa0c1bae1a698001f27776666e208110814493554",
+        "english": "d76a5287d9b6611c13e4bfd5192bcd94c8c599936a5cbec8cd6ea4809ea3dbba"
+      },
+      "6:10": {
+        "latin": "e15af3b6c43b792bda2b4b74e7d383e206b51ae4d55f72f433cf62bd35adf6f1",
+        "english": "88032135a7ea33942448230faca10d5cbe26996033b5e4def4b95e975c49d0fb"
+      },
+      "6:11": {
+        "latin": "a67ebd87d20f6f7ad7758e54edc8077f7784945c31f7a2fbc10f03e45e8a4566",
+        "english": "2170937507dc1d4da08858478e388bb9dbf14516e519f83aa294b0c69fee0802"
+      },
+      "6:12": {
+        "latin": "3dd6be1cb721da68c82151f104bd59ef9205f5ae4eff28a13efd7d16d3f4c2fe",
+        "english": "c18ef5e71be93603f3ef58c901fa954db158b36f30e7e9aff943ce75212e38a8"
+      },
+      "6:13": {
+        "latin": "3dae813907cded9de268350680dedebc22e28e682be5f2a4e7e490ced29e2a56",
+        "english": "16d8bab84a4570033b4f32c1d097bb9946b469abf40de5137f632fbef68c9324"
+      },
+      "6:14": {
+        "latin": "47eba7995ea4168bc4b61258abcd5348f1e88632ff7922ecee66bc7216b6ffbf",
+        "english": "01505a2d551157ca2f92faa510894c6683f4c8dae6118f63984a75ba996b4a16"
+      },
+      "6:15": {
+        "latin": "c8a85ef5f699dc40dc69ed820c6e689aba7104f4af23d97b7e3cb02f3ae2c0c8",
+        "english": "a9fdab59a8fe8d77e3d4c536697c11249438ec23ab31e4f5c92d0b28c6369eb5"
+      },
+      "6:16": {
+        "latin": "1a76e238a35bff606063c29b38ce17c365b56ab7a205903e1bdf24a0800b3348",
+        "english": "b02d7f5844c64bdfded1c902f98a82a89c7ec12401f5a0dd57e57a0e7fa9392f"
+      },
+      "6:17": {
+        "latin": "2c140ba1d93cadcff940df41178c73d6041ca11588a3ccb398ab9e286c465688",
+        "english": "c43b11dee4667924d8980729dd47f765ac4722876cdcf2897ff914739043b637"
+      },
+      "6:18": {
+        "latin": "289e54f3b21844ec654e746b8640f20d0427735095c0175707be911e5a9b3c28",
+        "english": "88bdc076557a8c020d308af8af2d60ee87f3a4a7cea2ed811645b15805783afd"
+      },
+      "6:19": {
+        "latin": "c76a3d4413d9104696177cf961d95fc2328d621612cd9a569c16f27865e25bdd",
+        "english": "c12c1489e3b9f372c3810329aaa1950eb673f7c153efaa373889ca9cf9693505"
+      },
+      "6:20": {
+        "latin": "d8588089eda7e5a3d75f665b6d88d27b02f03f03feb06f0894abe212d478dc59",
+        "english": "e5904bcdd994ca6e7294a4aeb9ebaf0788f5908e1bbebb67939f34e891d8450d"
+      },
+      "6:21": {
+        "latin": "44b7db0f7b731719e613fdf21db6184c9d6753aff5f1162f759972ed4533a0d5",
+        "english": "a45b974826ee9b32977058c4698714b7baeb42ec4e7f324a5fbf4ae929787d6b"
+      },
+      "6:22": {
+        "latin": "d4044a80ca207c463e4c5ac293e43a51ba9954f08b47646444d9ae7d7c0af045",
+        "english": "29e442dc5b0a542b531f2df8fef832d6d767397eb3dfe9460192a9096613686c"
+      },
+      "6:23": {
+        "latin": "921eebec18aabf8f6d949ccefbea42532086c165706ce303da2a4d3acf5c2e48",
+        "english": "ca87b78965a8425b30fd268ccd4a844540095e28732789269353f04b803dacde"
+      },
+      "6:24": {
+        "latin": "72e67cd9ff906d3300ca15ffdec0290bddebfe28cc970e189f06cabc3a11f688",
+        "english": "1e397c39308783f8369126a716451fd3929824dc3bdbf3f2982414b5017116af"
+      },
+      "6:25": {
+        "latin": "94567e3e2fefdea9fdf49b16de32601f9d1c2ca198e6b79fc841d485ce92a30c",
+        "english": "4183221e1eabbff16321bf9044482d98c018e102f43f3c0d66433a58e7bfca3e"
+      },
+      "6:26": {
+        "latin": "4f177680a449bd280b1830c0c75121a24307335a5b0a304f0a3b3d739c9b07f4",
+        "english": "a18dd93e1938c78f4e4a752baa7e9c98b79c3aa3ccf862c5b84a7d6afe2c6c7c"
+      },
+      "6:27": {
+        "latin": "c008ed733295a1ca419c9d09fc1edc18d8e8f0bb04e88e6c395025b191294ed1",
+        "english": "992e376c5d5e807bfa2da3a98964661b2536d01f4770be154991eacad312192b"
+      },
+      "6:28": {
+        "latin": "7bd0a03289bbf1d9554752517294a1f332ac39ba7f028a56ab4e85a8359ebf7f",
+        "english": "9af4b28fbd09ee008c4c15f3df97c84f2c88cc7867117ff4f912564287574c04"
+      },
+      "6:29": {
+        "latin": "13b79f6e40574c42b27643c7e2282d6260e1ed1636c442b889072d3966706298",
+        "english": "f662e43e9838c047af61688dfc8ca1d844bff159dfad95b19043ae3c49d6df74"
+      },
+      "6:30": {
+        "latin": "816369211ef79c7af2137a9c80a58be8d244e87853695e1ed34b0e08685bafff",
+        "english": "b1a40bc4c4aa05f8edce0c604768c9028a8287a7ed64042c05e40efca45c0675"
+      },
+      "6:31": {
+        "latin": "eb3333a7e7f351020c13c7d1e363840e7caef015f90a9d12caaba5d12c97fcb9",
+        "english": "fe5af806f460cb4465fd4fadf328c596824707791bc109bc73226d945ef186ed"
+      },
+      "6:32": {
+        "latin": "55e90b15b7852dabf5e021377560e83e3d2f5b47c8cae48fbfcc1dd0d9e290ee",
+        "english": "18cb71f172eba4eb58a8e95238f1eb6eeeff5a19d06966bc63b0f128e2611013"
+      },
+      "6:33": {
+        "latin": "4b20bba8d0bf14e61b7ebe549e8d45dfd7059fcf476681a038a2cf68b25d99ec",
+        "english": "9703a88dd16a1fe268ca74b9096959e7c7d807e964a47633f3ff5224b62307d2"
+      },
+      "6:34": {
+        "latin": "3950d2abc3d0cc1188e92665acc8cd5cd8cd6ec412760275187918230b2f5002",
+        "english": "b6e557eaf5ae1b10669a769031a91719aac14552bcdd810702c22844cbb2db2c"
+      },
+      "6:35": {
+        "latin": "10a4eda9bfbdc4df3cbd8f8b9c4ca0035840a37f10ff377bfeb259b50041bc1f",
+        "english": "d5e97e010d5268d20f5d5e391844a7e7ce6b6c1735dc5fd47c124006f6a13fe6"
+      },
+      "6:36": {
+        "latin": "b074c7585e5e9d3969669d16ed28ba19050fb8b25748a1f22dfcd7d5bb167565",
+        "english": "45939c95b746f031e07125e13896523cac443b8bed3c463b2fd6a3a1aa3700d0"
+      },
+      "6:37": {
+        "latin": "ee645ba49a31b0dc1d14ed60f85ba85c9751e688cf3cf3b776741c7a6b18fafd",
+        "english": "8dd6acee0e68cf10d516875ddc60592dfa8eed293e7cbd07d4e9300e8d43b9d2"
+      },
+      "6:38": {
+        "latin": "0f080b59593afe59d2deb2fb520227a041c15f7c066ffa06898e405b8206a8a6",
+        "english": "7f4149a9d64fcaf7e2a816bd76efe41aff105b73afbba63f1791ed860c58b294"
+      },
+      "6:39": {
+        "latin": "f025508717498af529b097c8264a7c3c57da0c813e186557ae6d8e0bd1784bcc",
+        "english": "541f5ab202f5710f99287935bbbd4e762ac659e1f73d63337b9c1592a5b19431"
+      },
+      "6:40": {
+        "latin": "68072deca4b7f650eaea038a6ab11ca616000caf3bf3e56cf2f5234f4125d337",
+        "english": "550a324b27b670148346393ae4254c2a9363260c8bba3cf4bda1c47372114506"
+      },
+      "6:41": {
+        "latin": "83b046b4f77fc76de72ca73c763e8c71354efbd92862935fea975bbaf6165aa2",
+        "english": "74cf6a0a27d4d58390c203ba6bbd96f57f1f13df30e74025a99bf550cce9c661"
+      },
+      "6:42": {
+        "latin": "62e347e6084bf9683fe8dfbcb25796dfa731bed266f4be868064d1f63d67810e",
+        "english": "8e65c9b6167387bdcf449dd486510fb13ae6e2cfc79339fdd242e437a37d363f"
+      },
+      "6:43": {
+        "latin": "be52f8c993b8a148351b99eb9cf78f6bd381c517e83fd2d7d6ad7bba32cad890",
+        "english": "4469d53e0c540caa88c0f9dc6f2d720fcc3df5554265a0c8deaf6fa1d19be916"
+      },
+      "6:44": {
+        "latin": "a3981d299e2b9025a92795f8b34700e677683c9943b437b93bcee8ed822c5440",
+        "english": "b402e5d11f57b24efb0afcc3741b19e3ccfc7765977347a213dea3bb8d749967"
+      },
+      "6:45": {
+        "latin": "f343b92ba685ed731c383a46e9b4f0164cdcb837540fb1afa45b2e93adf1125a",
+        "english": "eaee4445e734592ee8c1832087fab4881d241fd11b2069276c1c169f356362a1"
+      },
+      "6:46": {
+        "latin": "895d92a0f224a85e06169635e014c8e71f52c8ee5ecb7e0223026a56fd07d08c",
+        "english": "01a875ad83d28bc5720dab1f478bfc789d9ca7ec14dfd391a6491febf2620b13"
+      },
+      "6:47": {
+        "latin": "3c7652d2642cf56a45d554c287d02cbb874cf405237b464d870a4b2acd4ca02d",
+        "english": "207cf9d4aa48fb61c8f15eb9e61cde13f2d7536f2c600f2f43948c321bf27c72"
+      },
+      "6:48": {
+        "latin": "333beebd36bdf9711389a0d7bc22a5dba20e27a5ed65f2f91dba9fd481060e42",
+        "english": "96cbe4ac78e23fc16c7c35d5cec7c968a5206cc4cf15d7b89cea5ba358d84bfd"
+      },
+      "6:49": {
+        "latin": "bbfa21e615a448bf9084cf4ce4cba5617dfe1f957ea4a980d664c88a60ba4863",
+        "english": "cfe58b6df58a15909ac25d5ec4bc941927af25dcd4b2637c891b589b7066fc1e"
+      },
+      "6:50": {
+        "latin": "f5f3a9b19a4d76346430ad350d07bbf6d9d7de1e5cc0bd4894a20a961b4ee03b",
+        "english": "c5ab87f3ad1ba7146d47170ed91c24e242296313659c4fb96ea1f34d76032bef"
+      },
+      "6:51": {
+        "latin": "4ed37bb04efcc0dcba15f68cbd0d2674e23eeb7a8b40c197c0d47ca2fff99544",
+        "english": "33baebbac0f1cec27e410b6d4c7b695b530ad19cbc75a51304c8404d0e9a75ed"
+      },
+      "6:52": {
+        "latin": "52758321c36cc8d3a19a34b92291dfbeed74b5dc818ac498b8c622e7c7aaff4f",
+        "english": "7a5f8e203588594dbf968f4a158cd199e9870a8a75ed593c2b52f6ce58d2fbba"
+      },
+      "6:53": {
+        "latin": "f77a458fba8be3b6bd3b13af039ae6ce02f335ecaa6475c81553538d0ac0b361",
+        "english": "6ea4f7143a8ff0053b8641841a5676e8e3c87ae5f314322ad5c51bf002dce7b7"
+      },
+      "6:54": {
+        "latin": "5791650d60397121de0377082d4ea9b99cc2551eecfdc9242378ea715c80f6bc",
+        "english": "fdd301d8657288b7cad9f65091d2b64a6b316fe54e49c73315c8a9c5e5835237"
+      },
+      "6:55": {
+        "latin": "b3c8ea988fada494c2436463b9c973f6cda21eba492b6280f40b73639fd72058",
+        "english": "10d1be5c02d411cb5033fb964044494b7881612492dc5d7ca36990e23dfe1e27"
+      },
+      "6:56": {
+        "latin": "823277e4cc0367e08ead30b7c6c397f5449bd7a7554245a0c7d64061137760e2",
+        "english": "a5924cfbc295c67f3fca26cf9a13e46e2a59aa94fe7b06439a83f01e74d97665"
+      },
+      "6:57": {
+        "latin": "24d887f351ba585156b6d5b0f5dbd3fbc75546cc0f5da75e37a9773d7a33a898",
+        "english": "0d2f957ac2eb9fb9893c21bbaac64167c3b75c8dc0a4e49f865e800d67a2f293"
+      },
+      "6:58": {
+        "latin": "c14b5c229861bef317181d5deb4e1f9906f732dbcbca014d1453c60ea26bb6be",
+        "english": "85f84dd730d674a9569f04ec789de5c1c1eef8dcbf845cb9427c899a2ca351f0"
+      },
+      "6:59": {
+        "latin": "804775647ef183c16c47f8bf2a3b77344dab88b93aa51e2b468f1761b6d68bee",
+        "english": "f4c7e6596b7e966efd5c0ace744f8ebf0a9ed72b6f074d2268edbe3b51bdc059"
+      },
+      "6:60": {
+        "latin": "d5c561d7565a5ed7a90282c51950dea40c256ea0f90df9ee687ec719530f3c40",
+        "english": "0d21ef46bc2a09c81ea4db43f9ed3d64b0f053c7e1768130ba31a2b30b44e305"
+      },
+      "6:61": {
+        "latin": "92adf8b35fd474f1acb05b4a03b71147fc4140c371419831b8bd78d3ab3ac26d",
+        "english": "badd2729de0a7c9242172a070ecc701efafd57faad24f294a8707365ecf30516"
+      },
+      "6:62": {
+        "latin": "bdfafdcc399c5fa6c7dda8475843a76f8322b463b605c389d6a84d5f78fd3ef5",
+        "english": "e3c5e7843d3ad421545283fb4ecf5d1e1102692131f34919ef8a3fe6609dcf17"
+      },
+      "6:63": {
+        "latin": "937758535f391a100a650fc3fdf3d5be79fe1e919c0ed212af2787c54eb5cfb6",
+        "english": "a2946c3c6ccecb0b2afa090935eb8a6fd025cef13b174cc7dacec9bb7955797a"
+      },
+      "6:64": {
+        "latin": "74ac907c4676913ee941c001142b80b8c67796a6ca82a46836c8ef24f6473eb9",
+        "english": "2ef3905d9b0a54ed4513902b2a3f599209456e73169219d52b7db700fd7b283d"
+      },
+      "6:65": {
+        "latin": "f140400a4a20f9f3e520d809c3a7d44c852c692c5ca2c78dc951baf35cc8dc49",
+        "english": "366086341b9378c7e5dd362cea89d6df5d7e8ad46c937ea70e2de2e9e66193ef"
+      },
+      "6:66": {
+        "latin": "74a5c576205e5b487bc3431c16e0db53ebcb9a78e1a572d31c15fb40b2b6da93",
+        "english": "b22a0a9104a0fb58ef2761ae145f336cfca3617ebe248dc3ca21d9df77f40da4"
+      },
+      "6:67": {
+        "latin": "27f48de7bcd008d7b3e69fb59a72b93a27adee8e667a1fcc6749d53449ed2684",
+        "english": "8893a396b4bdd9ff6cf9c0b1154ce3c856a653781afd4a0e955ea8f9a636191c"
+      },
+      "6:68": {
+        "latin": "d1c34530064b5f906d6a4c0e2e24f23fffbbbef76772754ad86eaab20d3dc666",
+        "english": "e76120faecba13f177d6174836de8e2454c0ba3c7358fbc0b97652b1d55b37e9"
+      },
+      "6:69": {
+        "latin": "e90c358c29c58568686093ddf94fa1cd4871d3a3af291629e1ffb2e7eb0b4c67",
+        "english": "0ed4fd0801087af02fd5451b873eaa41f92eaa09131418f8c8b0b67b3049afbd"
+      },
+      "6:70": {
+        "latin": "ff628e6ef21dacacf4f80edcd957ed844df058c6d06d939af1624e047e8461e0",
+        "english": "8819e02bbbde43ff1783ff79a7a49a0b3e6ff489de1643333ff85dde397ff56a"
+      },
+      "6:71": {
+        "latin": "ba04daa97c143bd3e366b456ab64ee9b2dc45f81bacd44941dcb1b8e8a92c725",
+        "english": "e09e2d078d5b222f5ca833d42e377d89cb9c02c527f9cb3ca2e7a1b852b6a38c"
+      },
+      "6:72": {
+        "latin": "973cb713a0b8f58a555b06166b2e7956bda5a39f623d3bf3481ac01f2a34ab7d",
+        "english": "32994f051784cb535a465f25ebf8f9152c952a6999debaf35d137d3c847d9bc4"
+      }
+    }
+  },
+  "witnessManifestSha256": "cd681034fbcd8689008fa12c93d10e3724d89431147165693ddae691b9812c2e"
+}

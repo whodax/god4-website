@@ -1,0 +1,124 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {performance}=require('node:perf_hooks');
+const {loadBibleLibrary}=require('./audit-word-study-coverage');
+const {runtime,tokens}=require('./audit-word-study-corpus');
+const {hash}=require('./build-word-study-chapter-packages.cjs');
+const pins=require('./dra-vulgate-batch-pins.json');
+
+function ordinals(value){
+ if(!value)return [];
+ const out=value.split(',').flatMap(item=>{
+  assert.match(item,/^\d+(?:-\d+)?$/);
+  const [start,end=start]=item.split('-').map(Number);
+  assert.ok(end>=start&&end-start<120);
+  return Array.from({length:end-start+1},(_,i)=>start+i);
+ });
+ assert.equal(new Set(out).size,out.length);
+ return out.sort((a,b)=>a-b);
+}
+
+function decisions(filename){
+ const verses=new Map();
+ let current;
+ for(const [index,raw] of fs.readFileSync(filename,'utf8').trim().split(/\r?\n/).entries()){
+  const line=raw.trim();
+  if(!line||line.startsWith('#'))continue;
+  const heading=/^\[([\w-]+) (\d+):(\d+)\]$/.exec(line);
+  if(heading){
+   const key=heading.slice(1).join(':');
+   assert.ok(!verses.has(key),'Repeated decision verse '+key);
+   current=[];verses.set(key,current);
+  }else{
+   assert.ok(current,'Missing verse header');
+   const fields=line.split('|');
+   assert.equal(fields.length,4,'Decision line '+(index+1));
+   const [english,original,disposition,definition]=fields;
+   assert.ok(['literal','implicit','interpretive'].includes(disposition)&&definition.trim());
+   const positions=ordinals(original);
+   assert.equal(Boolean(positions.length),disposition==='literal','Unlinked explanations must have no Latin gold');
+   current.push({english:ordinals(english),positions,disposition,definition});
+  }
+ }
+ return verses;
+}
+
+function validateVerse(text,witness,annotation,engine){
+ const english=tokens(text),englishOwnership=new Set(),latinOwnership=new Set();
+ const annotations=annotation.map(a=>{
+  assert.ok(a.english.length&&a.english.every(i=>english[i]));
+  assert.ok(a.positions.every(i=>witness.tokens[i]?.i===i&&
+    witness.text.slice(witness.tokens[i].start,witness.tokens[i].end)===witness.tokens[i].surface));
+  for(const i of a.english){assert.ok(!englishOwnership.has(i),'Overlapping English ownership '+i);englishOwnership.add(i);}
+  for(const i of a.positions){assert.ok(!latinOwnership.has(i),'Separate groups claim the same Latin token '+i);latinOwnership.add(i);}
+  return {...a,english:a.english.map(i=>[english[i].start,english[i].end]),
+    rendering:a.english.map(i=>english[i].displayWord).join(' ')};
+ });
+ assert.equal(englishOwnership.size,english.length,'An eligible occurrence lacks an adjudication');
+ const alignment={status:'available',groups:annotations.filter(a=>a.disposition==='literal').map(a=>({
+  english:a.english.map(([start,end])=>({start,end})),original:a.positions
+ }))};
+ for(const a of annotations){
+  for(const [start,end] of a.english){
+   const match=engine.matchingGroups(alignment,{start,end});
+   assert.equal(hash(Array.from(match.flatMap(g=>g.original))),hash(a.positions));
+  }
+  for(const tokenIndex of a.positions){
+   const actual=Array.from(engine.matchingGroups(alignment,{tokenIndex}).flatMap(g=>g.english),s=>[s.start,s.end]);
+   assert.deepEqual(actual,a.english);
+  }
+ }
+ return {text,englishSha256:hash(text),nativeSha256:witness.textSha256,sourceRef:witness.sourceRef,
+  latinText:witness.text,tokens:witness.tokens,annotations};
+}
+
+function compile(root,files){
+ const st=performance.now();
+ const onlyScratch=path.resolve('.shell-111');
+ assert.ok(path.resolve(root).startsWith(onlyScratch+path.sep),'Stage Latin-first work outside deployable assets');
+ const bible=loadBibleLibrary('dra.js','draLibrary'),engine=runtime();
+ const map=new Map(),books=new Set();
+ for(const file of files)for(const [key,item] of decisions(file)){
+  assert.ok(!map.has(key));map.set(key,item);books.add(key.split(':')[0]);
+ }
+ assert.ok(books.size);
+ const reference=JSON.parse(fs.readFileSync(path.join(root,'reference-reconciliation.json')));
+ const bytes=fs.readFileSync(path.join(root,'clementine.jsonl'));
+ assert.equal(reference.sourceSha256,pins.sourceSha256);
+ assert.equal(reference.witnessManifestSha256,pins.witnessManifestSha256);
+ assert.equal(hash(bytes),pins.witnessManifestSha256);
+ const rows=bytes.toString().trim().split('\n').flatMap(line=>{
+  const r=JSON.parse(line);return books.has(r.bookId)?[r]:[];
+ });
+ const report={edition:pins.edition,witness:pins.witness,sourceSha256:pins.sourceSha256,books:{},
+  completedScratchBooks:[],independentHumanApprovals:0,publishedRuntimeOccurrences:0};
+ let seen=0;
+ for(const bookId of books){
+  const result={chapters:{},literal:0,implicit:0,interpretive:0,eligible:0,verses:0,unresolved:0};
+  for(const r of rows.filter(v=>v.bookId===bookId)){
+   const key=r.chapter+':'+r.verse, expected=pins.books[bookId]?.[key], decisions=map.get(bookId+':'+key);
+   const text=bible[bookId]?.[r.chapter]?.verses[r.verse-1];
+   assert.ok(text&&r.matchingReaderAddress&&expected&&decisions,bookId+':'+key);
+   assert.equal(hash(text),expected.english);assert.equal(hash(r.text),expected.latin);
+   let v;
+   try{v=validateVerse(text,r,decisions,engine);}catch(error){throw Error(bookId+':'+key+' '+error.message,{cause:error});}
+   (result.chapters[r.chapter]??={})[r.verse]=v;
+   for(const a of v.annotations){result[a.disposition]+=a.english.length;result.eligible+=a.english.length;}
+   result.verses++;seen++;
+  }
+  assert.equal(result.verses,Object.values(bible[bookId]).filter(v=>Array.isArray(v?.verses)).reduce((n,c)=>n+c.verses.length,0));
+  const {chapters,...counts}=result;
+  const body=JSON.stringify({...result,edition:pins.edition,witness:pins.witness,bookId},null,2)+'\n';
+  fs.writeFileSync(path.join(root,bookId+'-latin-stage.json'),body);
+  report.books[bookId]={...counts,chapters:Object.keys(chapters).length,sha256:hash(body)};
+  report.completedScratchBooks.push(bookId);
+ }
+ assert.equal(seen,map.size);
+ report.elapsedMs=Math.round(performance.now()-st);
+ fs.writeFileSync(path.join(root,'stage-compilation.json'),JSON.stringify(report,null,2)+'\n');
+ console.log(report);
+}
+if(require.main===module)compile(process.argv[2],process.argv.slice(3));
+module.exports={compile,decisions,validateVerse};
