@@ -6,6 +6,9 @@ const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Obje
 const hash=x=>crypto.createHash('sha256').update(typeof x==='string'||Buffer.isBuffer(x)?x:JSON.stringify(canonical(x))).digest('hex');
 const read=p=>fs.readFileSync(path.join(root,p)),normalized=p=>read(p).toString('utf8').replace(/\r\n/g,'\n');
 async function explain(engine,context,result,word){
+ const catholic=word.eligible&&result.catholicExplanations?.[word.start+':'+word.end];
+ if(catholic)return {eligible:true,classification:catholic.classification,original:catholic.original,definition:catholic.definition,
+   channel:'catholicTranslationWitness',implicitType:catholic.classification==='literal'?null:catholic.definition.partOfSpeech};
  const study={...context,displayWord:word.displayWord,englishStart:word.start,englishEnd:word.end,alignmentTextVerified:true};
  const groups=engine.matchingGroups(result.alignment,{start:word.start,end:word.end}),original=[...new Set(groups.flatMap(g=>g.original))].sort((a,b)=>a-b),implicit=engine.contextualImplicit(study,result.records,result.alignment);
  let definition=null,channel=null;

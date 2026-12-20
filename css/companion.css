@@ -143,6 +143,7 @@
   .word-study-verse-row button:hover,.word-study-floating-close:hover{border-color:var(--gold);color:var(--gold);}
   .word-study-floating-close{position:fixed;z-index:8;border-color:var(--gold);box-sizing:border-box;width:56px;padding-inline:4px;}
   /* Reserve a physical right lane for Close even when the Hebrew row runs right to left. */
+  .word-study-witness-row{display:flex;flex-wrap:wrap;gap:8px;width:100%;}
   @media(max-width:900px){.word-study-original-tokens{margin-right:68px;}}
   .word-study-definition{font:18px/1.55 'EB Garamond','EB Garamond Fallback',serif;margin:6px 0;color:var(--ink);}
   .word-study-part-of-speech{font:italic 14px 'EB Garamond','EB Garamond Fallback',serif;margin:4px 0;color:var(--ink-soft);}

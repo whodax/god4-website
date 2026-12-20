@@ -74,7 +74,7 @@ function validateVerse(text,witness,annotation,engine){
   latinText:witness.text,tokens:witness.tokens,annotations};
 }
 
-function compile(root,files){
+function compile(root,files,{allowPartial=false}={}){
  const st=performance.now();
  const onlyScratch=path.resolve('.shell-111');
  assert.ok(path.resolve(root).startsWith(onlyScratch+path.sep),'Stage Latin-first work outside deployable assets');
@@ -99,6 +99,7 @@ function compile(root,files){
   const result={chapters:{},literal:0,implicit:0,interpretive:0,eligible:0,verses:0,unresolved:0};
   for(const r of rows.filter(v=>v.bookId===bookId)){
    const key=r.chapter+':'+r.verse, expected=pins.books[bookId]?.[key], decisions=map.get(bookId+':'+key);
+   if(!decisions&&allowPartial)continue;
    const text=bible[bookId]?.[r.chapter]?.verses[r.verse-1];
    assert.ok(text&&r.matchingReaderAddress&&expected&&decisions,bookId+':'+key);
    assert.equal(hash(text),expected.english);assert.equal(hash(r.text),expected.latin);
@@ -108,17 +109,20 @@ function compile(root,files){
    for(const a of v.annotations){result[a.disposition]+=a.english.length;result.eligible+=a.english.length;}
    result.verses++;seen++;
   }
-  assert.equal(result.verses,Object.values(bible[bookId]).filter(v=>Array.isArray(v?.verses)).reduce((n,c)=>n+c.verses.length,0));
+  const installed=Object.values(bible[bookId]).filter(chapter=>Array.isArray(chapter?.verses));
+  const allVerses=installed.flatMap(chapter=>chapter.verses);
+  if(!allowPartial)assert.equal(result.verses,allVerses.length);
+  result.unresolved=allVerses.reduce((count,text)=>count+tokens(text).length,0)-result.eligible;
   const {chapters,...counts}=result;
   const body=JSON.stringify({...result,edition:pins.edition,witness:pins.witness,bookId},null,2)+'\n';
   fs.writeFileSync(path.join(root,bookId+'-latin-stage.json'),body);
   report.books[bookId]={...counts,chapters:Object.keys(chapters).length,sha256:hash(body)};
-  report.completedScratchBooks.push(bookId);
+  if(!result.unresolved)report.completedScratchBooks.push(bookId);
  }
  assert.equal(seen,map.size);
  report.elapsedMs=Math.round(performance.now()-st);
  fs.writeFileSync(path.join(root,'stage-compilation.json'),JSON.stringify(report,null,2)+'\n');
  console.log(report);
 }
-if(require.main===module)compile(process.argv[2],process.argv.slice(3));
+if(require.main===module)compile(process.argv[2],process.argv.slice(3).filter(arg=>arg!=='--partial'),{allowPartial:process.argv.includes('--partial')});
 module.exports={compile,decisions,validateVerse};

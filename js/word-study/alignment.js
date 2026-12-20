@@ -6383,7 +6383,7 @@
   var packageIndexRequest,packageRequests=new Map();
   var packageRoot='/data/word-study/chapter-packages/v1/';
   function packagePilotEnabled(){
-    return typeof location!=='undefined'&&['123','124','125','126','127','128','129'].includes(new URLSearchParams(location.search).get('study-packages'));
+    return typeof location!=='undefined'&&['123','124','125','126','127','128','129','132'].includes(new URLSearchParams(location.search).get('study-packages'));
   }
   function packageCanonical(value){
     if(Array.isArray(value))return value.map(packageCanonical);
@@ -6596,6 +6596,115 @@
     return resolved&&!resolved.missing?Object.assign({},resolved,previous?{packageRecovery:'explicit-previous-v2'}:{}):unavailable();
   }
 
+  // Catholic packages extend the accepted resolver. Latin is a translation
+  // witness and has no Strong identifier or borrowed Greek/Hebrew ownership.
+  var catholicRoot='/data/word-study/chapter-packages/catholic/', catholicEdition='dra';
+  var catholicPin='5da5f3c07fa6896d4a2b45f5f309c3ece43e554fd059b31b8ae3688bbd182baf';
+  var catholicSource={title:'Clementine Vulgate · Latin translation witness',
+    reference:'/data/word-study/chapter-packages/catholic/NOTICE.md',revision:catholicPin,reviewedBy:'GOD4.us passage adjudication'};
+  function catholicIndexValid(index){
+    return index?.schema==='god4.catholic-index'&&index.version===1&&index.edition===catholicEdition&&
+      index.witness===catholicPin&&/^[a-f0-9]{64}$/.test(index.build||'')&&index.chapters&&typeof index.chapters==='object';
+  }
+  function extendCatholicVerse(data,study,result){
+    if(data?.schema!=='god4.catholic-chapter'||data.version!==1||data.witness!==catholicPin||
+      data.edition!==catholicEdition||data.bookId!==study.bookId||data.chapter!==study.chapter)return null;
+    var row=data.verses?.[study.verse];
+    if(row?.text!==study.verseText||!Array.isArray(row.reference)||row.reference.length!==3||
+      typeof row.latin!=='string'||!Array.isArray(row.words)||!row.words.length||!Array.isArray(row.decisions))return null;
+    var records=result.records||[], old=result.alignment, groups=(old?.groups||[]).slice(), used=new Set(
+      records.map(function(record){return record.panelTokenIndex??record.tokenIndex;}));
+    var next=0, latin=[];
+    for(var i=0;i<row.words.length;i++){
+      var span=row.words[i];
+      if(!Array.isArray(span)||!Number.isInteger(span[0])||!Number.isInteger(span[1])||span[0]<0||
+        span[1]<=span[0]||span[1]>row.latin.length||(i&&span[0]<row.words[i-1][1]))return null;
+      var surface=row.latin.slice(span[0],span[1]);
+      if(!/^[\p{L}\p{M}]+$/u.test(surface))return null;
+      while(used.has(next))next++;
+      latin.push({status:'authoritative',language:'latin',surface:surface,tokenIndex:i,panelTokenIndex:next++,
+        bookId:study.bookId,chapter:study.chapter,verse:study.verse,witnessReference:row.reference.join(' '),source:catholicSource.title});
+    }
+    var seen=new Set(),nativeOwners=new Set(),meanings=Object.create(null);
+    var english=new Set(Array.from(row.text.matchAll(/[A-Za-z0-9]+(?:['’\-][A-Za-z0-9]+)*/g),
+      function(w){return w.index+':'+(w.index+w[0].length);}));
+    for(var decision of row.decisions){
+      if(!Array.isArray(decision)||decision.length!==4)return null;
+      var [spans,positions,kind,definition]=decision;
+      if(!Array.isArray(spans)||!spans.length||!Array.isArray(positions)||!['literal','implicit','interpretive'].includes(kind)||
+        typeof definition!=='string'||!definition.trim()||Boolean(positions.length)!==(kind==='literal'))return null;
+      for(var position of positions){
+        if(!Number.isInteger(position)||!latin[position]||nativeOwners.has(position))return null;
+        nativeOwners.add(position);
+      }
+      for(var pair of spans){
+        if(!Array.isArray(pair)||pair.length!==2)return null;
+        var key=pair[0]+':'+pair[1];
+        if(!english.has(key)||seen.has(key))return null;
+        seen.add(key);
+      }
+      var owners=positions.map(function(position){return latin[position].panelTokenIndex;});
+      if(owners.length)groups.push({english:spans.map(function(pair){return {start:pair[0],end:pair[1]};}),
+        original:owners,source:catholicSource});
+      for(var pair of spans)meanings[pair.join(':')]={classification:kind,original:owners,definition:{
+        partOfSpeech:kind==='literal'?'Latin correspondence':kind==='implicit'?'Implicit English wording':'Interpretive rendering',
+        definition:definition,source:catholicSource.title
+      }};
+    }
+    if(!seen.size||!Object.keys(meanings).length)return null;
+    return Object.assign({},result,{status:'available',records:records.concat(latin),
+      alignment:{status:groups.length?'available':'unavailable',groups:groups,source:old?.source||catholicSource},
+      catholicExplanations:meanings});
+  }
+  async function extendCatholic(study,result,options){
+    if(!result||study.translationId!==catholicEdition||!study.alignmentTextVerified||options.catholic===false||
+      !/^[a-z0-9-]+$/.test(study.bookId)||!Number.isInteger(study.chapter)||study.chapter<1)return result;
+    var indexPath=catholicRoot+'index.json',key=study.bookId+':'+study.chapter;
+    var previous=typeof location!=='undefined'&&new URLSearchParams(location.search).get('study-recovery')==='previous';
+    try{
+      var oldResponse=await compactCached(indexPath+(previous?'?snapshot=previous':'')),old;
+      try{old=oldResponse&&await oldResponse.json();}catch{}
+      if(!previous&&!compactIndexRequests.has(indexPath)){
+        compactIndexExpectedBuilds.set(indexPath,old?.build);
+        compactIndexRequests.set(indexPath,requestJson(indexPath).catch(function(){compactIndexRequests.delete(indexPath);return null;}));
+      }
+      var index=previous?old:(await compactIndexRequests.get(indexPath))||old;
+      if(!catholicIndexValid(index))return result;
+      async function load(candidate,offline){
+        if(!catholicIndexValid(candidate))return null;
+        var entry=candidate.chapters[key],prefix=catholicRoot+study.bookId+'/'+study.chapter+'-';
+        if(!entry||!Number.isInteger(entry.bytes)||entry.bytes<1||entry.bytes>4*1024*1024||
+          !/^[a-f0-9]{64}$/.test(entry.sha256)||entry.path!==prefix+entry.sha256.slice(0,16)+'.json')return null;
+        var id='catholic:'+entry.sha256;
+        if(!compactPackageRequests.has(id)){
+          var pending=(async function(){
+            var response;
+            if(!offline){
+              var abort=new AbortController(),deadline=setTimeout(function(){abort.abort();},5000);
+              try{response=await fetch(entry.path,{signal:abort.signal});}catch{}finally{clearTimeout(deadline);}
+            }
+            if(!response?.ok)response=await compactCached(entry.path);
+            if(!response?.ok)return null;
+            var body=await response.text();
+            if(new TextEncoder().encode(body).length!==entry.bytes||await packageDigest(body)!==entry.sha256)return null;
+            return {body:body,data:JSON.parse(body)};
+          })().catch(function(){return null;});
+          compactPackageRequests.set(id,pending);
+          if(compactPackageRequests.size>4)compactPackageRequests.delete(compactPackageRequests.keys().next().value);
+        }
+        var request=compactPackageRequests.get(id);compactPackageRequests.delete(id);compactPackageRequests.set(id,request);
+        var loaded=await request;
+        if(!loaded){if(compactPackageRequests.get(id)===request)compactPackageRequests.delete(id);return null;}
+        var valid=extendCatholicVerse(loaded.data,study,result);
+        if(valid&&!offline)await compactCommit(indexPath,candidate,entry.path,loaded.body,compactIndexExpectedBuilds.get(indexPath));
+        return valid;
+      }
+      var found=await load(index,previous);
+      if(!found&&!previous&&old?.build!==index.build)found=await load(old,true);
+      return found||result;
+    }catch{return result;}
+  }
+
   // Shared browser/audit/compiler contract. Never infer ownership from lexical identity.
   var resolverStages = Object.freeze(['lookupExtension','lookupContinuation','lookupGrowth','lookupCompletion',
     'lookupKjvExpansion','lookupKjvAdvancement','lookupKjvConvergence','lookupKjvCorpusCompletion',
@@ -6635,7 +6744,7 @@
     if(!options.legacy&&packagePilotEnabled()){
       var packaged=await (new URLSearchParams(location.search).get('study-packages')==='123'?lookupChapterPackage(study,result):lookupCompactPackage(study,result));
       if(!current())return null;
-      if(packaged!==undefined)return packaged;
+      if(packaged!==undefined)return extendCatholic(study,packaged,options);
     }
     if(study.alignmentTextVerified){api.prepareCompletion?.(study);api.prefetchRoutedChapters?.(study);}
     result=await api.resolveBase(study,result,options);
@@ -6655,9 +6764,9 @@
     var webReview=await lookupWebReview(study,result.records);
     if(!current())return null;
     if(webReview){result=webReview;verified=webReview.alignment;}
-    return Object.assign({},result,{alignment:verified});
+    return extendCatholic(study,Object.assign({},result,{alignment:verified}),options);
   }
 
-  return {createProvider:createProvider,lookupWebReview:lookupWebReview,decodeCompactPackage:decodeCompactPackage,packagePilotEnabled:packagePilotEnabled,verifyChapterPackage:verifyChapterPackage,packageWitness:packageWitness,validateChapterPackage:validateChapterPackage,packageProviderRevision:packageProviderRevision,resolverContract:resolverContract,resolveBase:resolveBase,resolveVerse:resolveVerse, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
+  return {createProvider:createProvider,extendCatholicVerse:extendCatholicVerse,lookupWebReview:lookupWebReview,decodeCompactPackage:decodeCompactPackage,packagePilotEnabled:packagePilotEnabled,verifyChapterPackage:verifyChapterPackage,packageWitness:packageWitness,validateChapterPackage:validateChapterPackage,packageProviderRevision:packageProviderRevision,resolverContract:resolverContract,resolveBase:resolveBase,resolveVerse:resolveVerse, matchingGroups:matchingGroups, wordSpans:wordSpans, lookupChapter:lookupChapter, lookupKjvWitness:lookupKjvWitness, lookupEdition:lookupEdition, lookupCorpus:lookupCorpus, lookupScrivenerWitness:lookupScrivenerWitness, lookupExtension:lookupExtension, lookupContinuation:lookupContinuation, lookupGrowth:lookupGrowth, lookupCompletion:lookupCompletion, lookupKjvExpansion:lookupKjvExpansion, lookupKjvAdvancement:lookupKjvAdvancement, lookupKjvConvergence:lookupKjvConvergence, lookupKjvCorpusCompletion:lookupKjvCorpusCompletion, lookupKjvAnchored:lookupKjvAnchored, lookupKjvMorphology:lookupKjvMorphology, lookupKjvPhrases:lookupKjvPhrases, lookupKjvResidual:lookupKjvResidual, lookupKjvScopes:lookupKjvScopes, prepareCompletion:prepareCompletion, hasReviewedVerse:hasReviewedVerse,
     lookupKjvScopeExpansion:lookupKjvScopeExpansion, lookupKjvReview:lookupKjvReview, reviewedHebrewWitness:reviewedHebrewWitness, prefetchRoutedChapters:prefetchRoutedChapters, refineKjv:refineKjv, contextualDefinition:contextualDefinition, contextualGrammar:contextualGrammar, contextualImplicit:contextualImplicit, contextualOwner:contextualOwner, lookupKjvContext:lookupKjvContext, lookup:createProvider(reviewedCatalog).lookup};
 }));

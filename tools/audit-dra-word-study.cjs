@@ -8,14 +8,14 @@ const {provider}=require('./import-web-alignment');
 const {explain,hash}=require('./build-word-study-chapter-packages.cjs');
 const canon=require('../js/bible/canon');
 
-const empty=()=>({chapters:0,verses:0,eligible:0,suppliedExcluded:0,literal:0,implicit:0,
+const empty=()=>({chapters:0,verses:0,eligible:0,suppliedExcluded:0,literal:0,latinLiteral:0,implicit:0,
   interpretive:0,unspecifiedImplicitOrInterpretive:0,unresolved:0,linkedWithContext:0,
   grammar:0,completeVerses:0,witnessAvailableVerses:0,witnessAvailableEligible:0,absentWitnessEligible:0});
 const range=(book,ch,v)=>book==='esther'&&(ch>10||ch===10&&v>=4)?'esther-additions':
   book==='daniel'&&(ch>=13||ch===3&&v>=24&&v<=90)?'daniel-additions':null;
 const sections=['tobit','judith','wisdom','sirach','baruch','1-maccabees','2-maccabees','esther-additions','daniel-additions'];
 
-async function audit(){
+async function audit({catholic=true}={}){
  const started=performance.now(),bible=loadBibleLibrary('dra.js','draLibrary'),engine=runtime(),native=provider();
  const report={edition:'dra',textSha256:hash(fs.readFileSync('js/bible/dra.js','utf8').replace(/\r\n/g,'\n')),
   resolverSha256:hash(fs.readFileSync('js/word-study/alignment.js','utf8').replace(/\r\n/g,'\n')),
@@ -41,7 +41,7 @@ async function audit(){
     const marks=supplied(verseText,'dra'),words=tokens(verseText);
     const special=sections.includes(bookId)?bookId:range(bookId,chapter,verse);
     const counts=special?[metrics,report.specialSections[special]]:[metrics];
-    const input=await native.lookupVerse(c),resolved=await engine.resolveVerse(c,input,{legacy:true});
+    const input=await native.lookupVerse(c),resolved=await engine.resolveVerse(c,input,{legacy:true,catholic});
     const witness=resolved.records.some(r=>r.status==='authoritative');
     const data=packages.get(bookId+':'+chapter);
     let decoded=null;
@@ -49,7 +49,8 @@ async function audit(){
      const inflated=engine.decodeCompactPackage(data,input.records,verse);
      assert.ok(inflated,bookId+':'+chapter+':'+verse);
      decoded=await engine.verifyChapterPackage(inflated,c,input.records,index);
-     assert.ok(decoded);assert.equal(hash(decoded.records),hash(resolved.records));assert.equal(hash(decoded.alignment),hash(resolved.alignment));packagedVerses++;
+     const control=await engine.resolveVerse(c,input,{legacy:true,catholic:false});
+     assert.ok(decoded);assert.equal(hash(decoded.records),hash(control.records));assert.equal(hash(decoded.alignment),hash(control.alignment));packagedVerses++;
     }
     if(witness)for(const language of new Set(resolved.records.map(r=>r.language))){
       report.witnessLanguages[language]=(report.witnessLanguages[language]||0)+1;
@@ -61,11 +62,12 @@ async function audit(){
      if(!eligible){for(const stat of counts)stat.suppliedExcluded++;continue;}
      for(const stat of counts){stat.eligible++;stat[witness?'witnessAvailableEligible':'absentWitnessEligible']++;}
      const result=await explain(engine,c,resolved,{...word,eligible:true});
-     if(decoded){const packed=decoded.packageExplanations[word.start+':'+word.end];
+     if(decoded&&result.channel!=='catholicTranslationWitness'){const packed=decoded.packageExplanations[word.start+':'+word.end];
       if(result.definition||result.implicitType)assert.equal(hash(result),hash(packed));else assert.equal(packed,undefined);}
      const id=result.classification==='implicit-or-interpretive'?'unspecifiedImplicitOrInterpretive':result.classification;
      assert.ok(Object.hasOwn(metrics,id));for(const stat of counts){
-      stat[id]++;if(result.original.length&&result.definition)stat.linkedWithContext++;
+      stat[id]++;if(id==='literal'&&result.channel==='catholicTranslationWitness')stat.latinLiteral++;
+      if(result.original.length&&result.definition)stat.linkedWithContext++;
       if(/grammar/i.test(result.channel??''))stat.grammar++;
      }
      if(id==='unresolved')verseUnresolved++;
@@ -86,7 +88,7 @@ async function audit(){
  report.elapsedMs=Math.round(performance.now()-started);
  return report;
 }
-if(require.main===module)audit().then(report=>{
+if(require.main===module)audit({catholic:!process.argv.includes('--legacy-only')}).then(report=>{
  assert.ok(process.argv[2],'Provide an output filename');
  fs.writeFileSync(process.argv[2],JSON.stringify(report,null,2)+'\n');
  console.log({total:report.total,completeBooks:report.completeBooks,packagedControls:report.packagedControls,
