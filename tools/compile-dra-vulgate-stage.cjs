@@ -7,6 +7,7 @@ const {loadBibleLibrary}=require('./audit-word-study-coverage');
 const {runtime,tokens}=require('./audit-word-study-corpus');
 const {hash}=require('./build-word-study-chapter-packages.cjs');
 const pins=require('./dra-vulgate-batch-pins.json');
+const referenceOverrides=require('./dra-vulgate-reference-overrides.json');
 
 function ordinals(value){
  if(!value)return [];
@@ -45,6 +46,38 @@ function decisions(filename){
  return verses;
 }
 
+function mapWitnessRows(rows){
+ const coordinates=new Map(rows.map(row=>[row.bookId+':'+row.chapter+':'+row.verse,row]));
+ const assigned=new Set();
+ return rows.map(row=>{
+  const key=row.bookId+':'+row.chapter+':'+row.verse,override=referenceOverrides[key];
+  if(!override)return row;
+  assert.ok(override.parts.length&&override.evidence,key);
+  const tokens=[],witnessParts=[];
+  let text='';
+  for(const [address,first,stop] of override.parts){
+   const source=coordinates.get(row.bookId+':'+address);
+   assert.ok(source&&Number.isInteger(first)&&Number.isInteger(stop)&&first>=0&&stop>first&&stop<=source.tokens.length,key);
+   assert.ok(referenceOverrides[row.bookId+':'+address],'A mapped Latin verse cannot also be served at its default Reader address');
+   const originalStart=source.tokens[first].start,originalEnd=source.tokens[stop-1].end;
+   if(text)text+=' ';
+   const offset=text.length-originalStart;
+   text+=source.text.slice(originalStart,originalEnd);
+   witnessParts.push([source.sourceRef,first,stop-first]);
+   for(const token of source.tokens.slice(first,stop)){
+    const owner=row.bookId+':'+address+':'+token.i;
+    assert.ok(!assigned.has(owner),'A displaced Latin token belongs to two Reader verses '+owner);
+    assigned.add(owner);
+    tokens.push({...token,i:tokens.length,start:token.start+offset,end:token.end+offset});
+   }
+  }
+  const parts=witnessParts.map(([ref])=>ref);
+  const [book,chapter,verse]=parts[0],last=parts.at(-1);
+  const sourceRef=parts.length===1?parts[0]:[book,chapter,verse+'–'+(last[1]===chapter?last[2]:last[1]+':'+last[2])];
+  return {...row,sourceRef,witnessParts,text,textSha256:hash(text),tokens};
+ });
+}
+
 function validateVerse(text,witness,annotation,engine){
  const english=tokens(text),englishOwnership=new Set(),latinOwnership=new Set();
  const annotations=annotation.map(a=>{
@@ -71,7 +104,7 @@ function validateVerse(text,witness,annotation,engine){
   }
  }
  return {text,englishSha256:hash(text),nativeSha256:witness.textSha256,sourceRef:witness.sourceRef,
-  latinText:witness.text,tokens:witness.tokens,annotations};
+  latinText:witness.text,tokens:witness.tokens,annotations,...(witness.witnessParts?{witnessParts:witness.witnessParts}:{})};
 }
 
 function compile(root,files,{allowPartial=false}={}){
@@ -89,9 +122,9 @@ function compile(root,files,{allowPartial=false}={}){
  assert.equal(reference.sourceSha256,pins.sourceSha256);
  assert.equal(reference.witnessManifestSha256,pins.witnessManifestSha256);
  assert.equal(hash(bytes),pins.witnessManifestSha256);
- const rows=bytes.toString().trim().split('\n').flatMap(line=>{
+ const rows=mapWitnessRows(bytes.toString().trim().split('\n').flatMap(line=>{
   const r=JSON.parse(line);return books.has(r.bookId)?[r]:[];
- });
+ }));
  const report={edition:pins.edition,witness:pins.witness,sourceSha256:pins.sourceSha256,books:{},
   completedScratchBooks:[],independentHumanApprovals:0,publishedRuntimeOccurrences:0};
  let seen=0;
@@ -103,6 +136,7 @@ function compile(root,files,{allowPartial=false}={}){
    const text=bible[bookId]?.[r.chapter]?.verses[r.verse-1];
    assert.ok(text&&r.matchingReaderAddress&&expected&&decisions,bookId+':'+key);
    assert.equal(hash(text),expected.english);assert.equal(hash(r.text),expected.latin);
+   assert.deepEqual(r.witnessParts,expected.witnessParts);
    let v;
    try{v=validateVerse(text,r,decisions,engine);}catch(error){throw Error(bookId+':'+key+' '+error.message,{cause:error});}
    (result.chapters[r.chapter]??={})[r.verse]=v;
@@ -125,4 +159,4 @@ function compile(root,files,{allowPartial=false}={}){
  console.log(report);
 }
 if(require.main===module)compile(process.argv[2],process.argv.slice(3).filter(arg=>arg!=='--partial'),{allowPartial:process.argv.includes('--partial')});
-module.exports={compile,decisions,validateVerse};
+module.exports={compile,decisions,validateVerse,mapWitnessRows};

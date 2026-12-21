@@ -6383,7 +6383,7 @@
   var packageIndexRequest,packageRequests=new Map();
   var packageRoot='/data/word-study/chapter-packages/v1/';
   function packagePilotEnabled(){
-    return typeof location!=='undefined'&&['123','124','125','126','127','128','129','132'].includes(new URLSearchParams(location.search).get('study-packages'));
+    return typeof location!=='undefined'&&['123','124','125','126','127','128','129','132','133'].includes(new URLSearchParams(location.search).get('study-packages'));
   }
   function packageCanonical(value){
     if(Array.isArray(value))return value.map(packageCanonical);
@@ -6614,7 +6614,19 @@
       typeof row.latin!=='string'||!Array.isArray(row.words)||!row.words.length||!Array.isArray(row.decisions))return null;
     var records=result.records||[], old=result.alignment, groups=(old?.groups||[]).slice(), used=new Set(
       records.map(function(record){return record.panelTokenIndex??record.tokenIndex;}));
-    var next=0, latin=[];
+    var next=0, latin=[], origins=[];
+    if(row.witnessParts!==undefined){
+      if(!Array.isArray(row.witnessParts)||!row.witnessParts.length)return null;
+      for(var part of row.witnessParts){
+        if(!Array.isArray(part)||part.length!==3)return null;
+        var [reference,first,count]=part;
+        if(!Array.isArray(reference)||reference.length!==3||reference[0]!==row.reference[0]||
+          !reference.slice(1).every(function(n){return /^[1-9]\d*$/.test(n);})||
+          !Number.isSafeInteger(first)||first<0||!Number.isSafeInteger(count)||count<1||origins.length+count>row.words.length)return null;
+        for(var local=0;local<count;local++)origins.push({reference:reference.join(' '),position:first+local});
+      }
+      if(origins.length!==row.words.length)return null;
+    }
     for(var i=0;i<row.words.length;i++){
       var span=row.words[i];
       if(!Array.isArray(span)||!Number.isInteger(span[0])||!Number.isInteger(span[1])||span[0]<0||
@@ -6623,7 +6635,8 @@
       if(!/^[\p{L}\p{M}]+$/u.test(surface))return null;
       while(used.has(next))next++;
       latin.push({status:'authoritative',language:'latin',surface:surface,tokenIndex:i,panelTokenIndex:next++,
-        bookId:study.bookId,chapter:study.chapter,verse:study.verse,witnessReference:row.reference.join(' '),source:catholicSource.title});
+        bookId:study.bookId,chapter:study.chapter,verse:study.verse,witnessReference:origins[i]?.reference??row.reference.join(' '),
+        ...(origins[i]?{sourceTokenIndex:origins[i].position}:{}),source:catholicSource.title});
     }
     var seen=new Set(),nativeOwners=new Set(),meanings=Object.create(null);
     var english=new Set(Array.from(row.text.matchAll(/[A-Za-z0-9]+(?:['’\-][A-Za-z0-9]+)*/g),

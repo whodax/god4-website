@@ -160,3 +160,53 @@ for(const height of [300,844])test('Catholic-enabled build stays within startup 
  expect(sample.eager).toBe(0);
  await test.info().attach('startup.json',{body:JSON.stringify(sample),contentType:'application/json'});
 });
+
+test('remapped Catholic spans identify source verses and reverse to the Reader selection',async({page})=>{
+ await page.goto('/');
+ for(const [book,chapter,verse,term,latin,reference] of [
+  ['tobit',7,4,'nephtali','Nephthali','TOB 7 3'],
+  ['esther',11,3,'dream','somnium','EST 11 2'],
+  ['esther',13,1,'letter','epistolæ','EST 12 6']
+ ]){
+  await navigate(page,book,chapter,verse);
+  const word=await openWord(page,verse,term);
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:latin});
+  await expect(gold).toHaveCount(1);
+  await gold.press('Enter');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await expect(page.locator('#wordStudyOriginalDetails')).toContainText(reference);
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+ }
+});
+
+test('Daniel Catholic additions retain bidirectional gold offline',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller))await page.reload();
+ await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('dra')).ok)throw Error('Retain Catholic Bible');});
+ const check=async()=>{
+  await navigate(page,'daniel',3,68);
+  const word=await openWord(page,68,'frosts');
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'pruina'});
+  await expect(gold).toBeVisible();
+  await gold.press('Enter');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await navigate(page,'daniel',13,58);
+  await openWord(page,58,'holm');
+  await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveText(['Sub','prino']);
+  await page.keyboard.press('Escape');
+ };
+ await check();
+ await context.setOffline(true);
+ try{await page.reload();await check();}finally{await context.setOffline(false);}
+});
+
+test('Tobit explains the hand difference without highlighting the other reading',async({page})=>{
+ await page.goto('/');
+ await navigate(page,'tobit',1,1);
+ await openWord(page,1,'right');
+ await expect(page.locator('#wordStudyDefinition')).toContainText('sinistro');
+ await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveCount(0);
+});

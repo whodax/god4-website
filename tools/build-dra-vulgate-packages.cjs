@@ -27,9 +27,11 @@ function build(root,{publish=false}={}){
     const verse=Number(v),expected=pins.books[bookId]?.[n+':'+v];
     assert.equal(String(verse),v);assert.ok(verse>0);
     assert.equal(hash(staged.text),expected.english);assert.equal(hash(staged.latinText),expected.latin);
+    assert.deepEqual(staged.witnessParts,expected.witnessParts);
     const row=data.verses[verse]={text:staged.text,latin:staged.latinText,reference:staged.sourceRef,
      words:staged.tokens.map(token=>[token.start,token.end]),
-     decisions:staged.annotations.map(a=>[a.english,a.positions,a.disposition,a.definition])};
+     decisions:staged.annotations.map(a=>[a.english,a.positions,a.disposition,a.definition]),
+     ...(staged.witnessParts?{witnessParts:staged.witnessParts}:{})};
     const promoted=engine.extendCatholicVerse(data,{translationId:'dra',bookId,chapter,verse,verseText:row.text},{records:[],alignment:null});
     assert.ok(promoted,bookId+':'+n+':'+v);
     for(const [spans,positions,kind,definition] of row.decisions)for(const span of spans){

@@ -1,0 +1,112 @@
+{
+  "tobit:7:3": {
+    "parts": [
+      [
+        "7:3",
+        0,
+        10
+      ]
+    ],
+    "evidence": "Raguel asks the travelers where they come from. Their reply begins after fratres nostri and belongs to Reader 7:4."
+  },
+  "tobit:7:4": {
+    "parts": [
+      [
+        "7:3",
+        10,
+        20
+      ]
+    ],
+    "evidence": "The reply identifies Nephtali and the captivity of Ninive."
+  },
+  "tobit:7:5": {
+    "parts": [
+      [
+        "7:4",
+        0,
+        10
+      ]
+    ],
+    "evidence": "Raguel asks whether they know his brother Tobias and they say that they do."
+  },
+  "tobit:7:6": {
+    "parts": [
+      [
+        "7:5",
+        0,
+        17
+      ]
+    ],
+    "evidence": "The angel tells Raguel that the elder Tobias is the father of the young man."
+  },
+  "tobit:7:7": {
+    "parts": [
+      [
+        "7:6",
+        0,
+        15
+      ],
+      [
+        "7:7",
+        0,
+        13
+      ]
+    ],
+    "evidence": "Raguel embraces Tobias and then blesses him as the son of a good man."
+  },
+  "esther:11:2": {
+    "parts": [
+      [
+        "11:2",
+        0,
+        9
+      ],
+      [
+        "11:2",
+        11,
+        21
+      ]
+    ],
+    "evidence": "The date and genealogy belong to Reader 11:2. The Latin verb and object vidit somnium are assigned to Reader 11:3."
+  },
+  "esther:11:3": {
+    "parts": [
+      [
+        "11:2",
+        9,
+        11
+      ],
+      [
+        "11:3",
+        0,
+        14
+      ]
+    ],
+    "evidence": "The Reader completes the description of Mardochai and then says that he had the dream. The Latin places the predicate in 11:2."
+  },
+  "esther:12:6": {
+    "parts": [
+      [
+        "12:6",
+        0,
+        23
+      ]
+    ],
+    "evidence": "The Reader verse ends with the two eunuchs put to death. The Latin adds a plunder clause with no Reader counterpart and the letter heading assigned to Reader 13:1."
+  },
+  "esther:13:1": {
+    "parts": [
+      [
+        "12:6",
+        29,
+        34
+      ],
+      [
+        "13:1",
+        0,
+        20
+      ]
+    ],
+    "evidence": "The Reader includes the introductory copy-of-the-letter clause from the end of Latin 12:6, followed by the royal address in 13:1."
+  }
+}
