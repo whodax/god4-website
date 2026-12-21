@@ -58,7 +58,7 @@ function mapWitnessRows(rows){
   for(const [address,first,stop] of override.parts){
    const source=coordinates.get(row.bookId+':'+address);
    assert.ok(source&&Number.isInteger(first)&&Number.isInteger(stop)&&first>=0&&stop>first&&stop<=source.tokens.length,key);
-   assert.ok(referenceOverrides[row.bookId+':'+address],'A mapped Latin verse cannot also be served at its default Reader address');
+   assert.ok(!source.matchingReaderAddress||referenceOverrides[row.bookId+':'+address],'A mapped Latin verse cannot also be served at its default Reader address');
    const originalStart=source.tokens[first].start,originalEnd=source.tokens[stop-1].end;
    if(text)text+=' ';
    const offset=text.length-originalStart;
@@ -122,9 +122,10 @@ function compile(root,files,{allowPartial=false}={}){
  assert.equal(reference.sourceSha256,pins.sourceSha256);
  assert.equal(reference.witnessManifestSha256,pins.witnessManifestSha256);
  assert.equal(hash(bytes),pins.witnessManifestSha256);
+ // Map witness positions before limiting output to Reader addresses.
  const rows=mapWitnessRows(bytes.toString().trim().split('\n').flatMap(line=>{
   const r=JSON.parse(line);return books.has(r.bookId)?[r]:[];
- }));
+ })).filter(row=>row.matchingReaderAddress);
  const report={edition:pins.edition,witness:pins.witness,sourceSha256:pins.sourceSha256,books:{},
   completedScratchBooks:[],independentHumanApprovals:0,publishedRuntimeOccurrences:0};
  let seen=0;
@@ -134,7 +135,7 @@ function compile(root,files,{allowPartial=false}={}){
    const key=r.chapter+':'+r.verse, expected=pins.books[bookId]?.[key], decisions=map.get(bookId+':'+key);
    if(!decisions&&allowPartial)continue;
    const text=bible[bookId]?.[r.chapter]?.verses[r.verse-1];
-   assert.ok(text&&r.matchingReaderAddress&&expected&&decisions,bookId+':'+key);
+   assert.ok(text&&expected&&decisions,bookId+':'+key);
    assert.equal(hash(text),expected.english);assert.equal(hash(r.text),expected.latin);
    assert.deepEqual(r.witnessParts,expected.witnessParts);
    let v;

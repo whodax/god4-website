@@ -210,3 +210,73 @@ test('Tobit explains the hand difference without highlighting the other reading'
  await expect(page.locator('#wordStudyDefinition')).toContainText('sinistro');
  await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveCount(0);
 });
+
+test('Judith uses the source-only Clementine address and keeps differing dimensions unlinked',async({page})=>{
+ await page.goto('/');
+ await navigate(page,'judith',4,16);
+ const word=await openWord(page,16,'visit');
+ const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'visitaret'});
+ await expect(gold).toHaveCount(1);
+ await expect(gold).toHaveAccessibleName(/Latin translation witness token visitaret/);
+ await gold.press('Enter');
+ await expect(page.locator('#wordStudyOriginalDetails')).toContainText('JDT 4 17');
+ await expect(word).toHaveAttribute('data-aligned','true');
+ await page.keyboard.press('Escape');
+ await expect(word).toBeFocused();
+ await navigate(page,'judith',1,2);
+ await openWord(page,2,'seventy');
+ await expect(page.locator('#wordStudyDefinition')).toContainText('seventy to height and thirty to width');
+ await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveCount(0);
+});
+
+test('Wisdom distinguishes the variant rendering and retains nearby Latin gold offline',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller))await page.reload();
+ await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('dra')).ok)throw Error('Retain Catholic Bible');});
+ const check=async()=>{
+  await navigate(page,'wisdom',16,19);
+  await openWord(page,19,'fruits');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('nationem');
+  await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  const word=await openWord(page,20,'angels');
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'angelorum'});
+  await expect(gold).toHaveCount(1);
+  await gold.press('Enter');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+ };
+ await check();
+ await context.setOffline(true);
+ try{await page.reload();await check();}finally{await context.setOffline(false);}
+});
+
+test('2 Maccabees lazily loads and reuses the Latin chapter package',async({page})=>{
+ const requests=[];
+ page.on('request',request=>{if(request.url().includes('/chapter-packages/catholic/'))requests.push(request.url());});
+ await page.goto('/');
+ await navigate(page,'2-maccabees',12,43);
+ expect(requests).toHaveLength(0);
+ async function measure(verse,term,latin){
+  const start=performance.now();
+  const word=await openWord(page,verse,term);
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:latin});
+  await expect(gold).toHaveCount(1);
+  const elapsed=Math.round(performance.now()-start);
+  await gold.press('Enter');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+  return elapsed;
+ }
+ const coldMs=await measure(43,'drachms','drachmas');
+ const warmMs=await measure(46,'loosed','solvantur');
+ expect(requests.filter(url=>url.endsWith('/index.json'))).toHaveLength(1);
+ expect(requests.filter(url=>url.includes('/2-maccabees/'))).toHaveLength(1);
+ const resources=await page.evaluate(()=>performance.getEntriesByType('resource').filter(entry=>entry.name.includes('/chapter-packages/catholic/')).map(entry=>({
+  name:new URL(entry.name).pathname,compressed:entry.encodedBodySize,decoded:entry.decodedBodySize
+ })));
+ await test.info().attach('chapter-interaction.json',{body:JSON.stringify({coldMs,warmMs,resources}),contentType:'application/json'});
+});
