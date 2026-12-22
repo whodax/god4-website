@@ -320,3 +320,40 @@ test('Sirach preserves remapped gold and explains a Reader omission without gold
  await expect(page.locator('#wordStudyDefinition')).toContainText('lacks the Latin negative');
  await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveCount(0);
 });
+
+test('Thessalonian verse shift keeps accessible reverse selection after offline reload',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller))await page.reload();
+ await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('dra')).ok)throw Error('Retain Catholic Bible');});
+ const check=async()=>{
+  await navigate(page,'1-thessalonians',4,12);
+  const word=await openWord(page,12,'asleep');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('believers who have died');
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'dormientibus'});
+  await expect(gold).toHaveAccessibleName(/Latin translation witness token dormientibus/);
+  await gold.press('Enter');
+  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('1TH 4 13');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+ };
+ await check();
+ await context.setOffline(true);
+ try{await page.reload();await check();}finally{await context.setOffline(false);}
+});
+
+test('Ephesians repeated clause leaves the second occurrence without Latin gold',async({page})=>{
+ await page.goto('/');
+ await navigate(page,'ephesians',4,19);
+ const first=await openWord(page,19,'uncleanness',0);
+ const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]');
+ await expect(gold.filter({hasText:'immunditiæ'})).toHaveCount(1);
+ await page.keyboard.press('Escape');
+ await expect(first).toBeFocused();
+ const second=await openWord(page,19,'uncleanness',1);
+ await expect(page.locator('#wordStudyDefinition')).toContainText('without a second Latin occurrence');
+ await expect(gold).toHaveCount(0);
+ await page.keyboard.press('Escape');
+ await expect(second).toBeFocused();
+});
