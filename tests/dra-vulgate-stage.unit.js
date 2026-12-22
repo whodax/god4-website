@@ -27,3 +27,16 @@ test('a changed native token span fails exact witness verification',()=>{
  const bad={...witness,tokens:[witness.tokens[0],{...witness.tokens[1],surface:'vitam'}]};
  assert.throws(()=>validateVerse('in the truth',bad,entries,engine));
 });
+
+test('2 Corinthians splits a single Latin verse without inventing a witness address',()=>{
+ const {mapWitnessRows}=require('../tools/compile-dra-vulgate-stage.cjs');
+ const tokens=Array.from({length:28},(_,i)=>({i,start:i*3,end:i*3+2,surface:String(i).padStart(2,'0')}));
+ const row={bookId:'2-corinthians',chapter:1,verse:23,sourceRef:['2CO','1','23'],matchingReaderAddress:true,tokens,text:tokens.map(t=>t.surface).join(' ')};
+ const split=mapWitnessRows([row]);
+ assert.deepEqual(split.map(r=>r.verse),[23,24]);
+ assert.deepEqual(split.map(r=>r.witnessParts),[[[row.sourceRef,0,15]],[[row.sourceRef,15,13]]]);
+ assert.equal(split.map(r=>r.text).join(' '),row.text);
+ assert.equal(split[1].tokens[0].start,0);
+ assert.throws(()=>mapWitnessRows([{...row,tokens:tokens.slice(1)}]),/2-corinthians:1:24/);
+ assert.throws(()=>mapWitnessRows([row,{...row,verse:24}]),/2-corinthians:1:24/);
+});

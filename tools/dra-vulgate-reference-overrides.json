@@ -773,5 +773,101 @@
       ]
     ],
     "evidence": "Every one of you translates unumquemque vestrum. The testimony resumes at testificati sumus after the participles used by Reader 2:11."
+  },
+  "2-corinthians:1:23": {
+    "parts": [
+      [
+        "1:23",
+        0,
+        15
+      ]
+    ],
+    "evidence": "The oath and the decision to spare Corinth end at Corinthum."
+  },
+  "2-corinthians:1:24": {
+    "splitFromPrevious": true,
+    "parts": [
+      [
+        "1:23",
+        15,
+        28
+      ]
+    ],
+    "evidence": "The Reader separates non quia dominamur through fide statis. Clementine chapter 1 ends with both sentences in 1:23."
+  },
+  "2-corinthians:8:14": {
+    "parts": [
+      [
+        "8:14",
+        0,
+        19
+      ]
+    ],
+    "evidence": "The equality argument ends at æqualitas before the citation formula."
+  },
+  "2-corinthians:8:15": {
+    "parts": [
+      [
+        "8:14",
+        19,
+        22
+      ],
+      [
+        "8:15",
+        0,
+        9
+      ]
+    ],
+    "evidence": "As it is written opens the Reader verse and corresponds to sicut scriptum est before Qui multum."
+  },
+  "hebrews:1:1": {
+    "parts": [
+      [
+        "1:1",
+        0,
+        9
+      ],
+      [
+        "1:2",
+        0,
+        1
+      ]
+    ],
+    "evidence": "The Reader attaches last of all to the first verse after the prophets."
+  },
+  "hebrews:1:2": {
+    "parts": [
+      [
+        "1:2",
+        1,
+        17
+      ]
+    ],
+    "evidence": "In these days begins with diebus istis following novissime."
+  },
+  "ezra:7:20": {
+    "parts": [
+      [
+        "7:20",
+        0,
+        22
+      ],
+      [
+        "7:21",
+        0,
+        3
+      ]
+    ],
+    "evidence": "The Reader includes and by me corresponding to et a me after the royal treasury."
+  },
+  "ezra:7:21": {
+    "parts": [
+      [
+        "7:21",
+        3,
+        31
+      ]
+    ],
+    "evidence": "The Reader starts I Artaxerxes with Ego Artaxerxes after et a me."
   }
 }

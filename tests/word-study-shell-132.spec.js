@@ -357,3 +357,42 @@ test('Ephesians repeated clause leaves the second occurrence without Latin gold'
  await page.keyboard.press('Escape');
  await expect(second).toBeFocused();
 });
+
+test('Corinthian split witness keeps accessible reverse selection after offline reload',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller))await page.reload();
+ await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('dra')).ok)throw Error('Retain Catholic Bible');});
+ const check=async()=>{
+  await navigate(page,'2-corinthians',1,24);
+  const word=await openWord(page,24,'helpers');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('Fellow workers');
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'adjutores'});
+  await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(1);
+  await expect(gold).toHaveAccessibleName(/Latin translation witness token adjutores/);
+  await gold.press('Enter');
+  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('2CO 1 23');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+ };
+ await check();
+ await context.setOffline(true);
+ try{await page.reload();await check();}finally{await context.setOffline(false);}
+});
+
+test('Hosea separates Bethaven from the unsupported royal reading',async({page})=>{
+ await page.goto('/');
+ await navigate(page,'hosea',10,5);
+ const place=await openWord(page,5,'bethaven');
+ const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]');
+ await expect(gold).toHaveCount(1);
+ await expect(gold).toContainText('Bethaven');
+ await page.keyboard.press('Escape');
+ await expect(place).toBeFocused();
+ const king=await openWord(page,5,'king');
+ await expect(page.locator('#wordStudyDefinition')).toContainText('witness has calves');
+ await expect(gold).toHaveCount(0);
+ await page.keyboard.press('Escape');
+ await expect(king).toBeFocused();
+});

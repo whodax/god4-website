@@ -49,7 +49,20 @@ function decisions(filename){
 function mapWitnessRows(rows){
  const coordinates=new Map(rows.map(row=>[row.bookId+':'+row.chapter+':'+row.verse,row]));
  const assigned=new Set();
- return rows.map(row=>{
+ // A Reader verse can start inside the preceding witness verse without
+ // having its own witness address. Never register it as a Latin source.
+ const targets=rows.flatMap(row=>{
+  const key=row.bookId+':'+row.chapter+':'+row.verse;
+  const next=row.bookId+':'+row.chapter+':'+(row.verse+1);
+  if(!referenceOverrides[next]?.splitFromPrevious)return [row];
+  assert.ok(!coordinates.has(next)&&referenceOverrides[key],next);
+  const parts=referenceOverrides[next].parts;
+  assert.ok(parts.length===1&&parts[0][0]===row.chapter+':'+row.verse,next);
+  assert.equal(parts[0][1],referenceOverrides[key].parts.at(-1)[2],next);
+  assert.equal(parts[0][2],row.tokens.length,next);
+  return [row,{...row,verse:row.verse+1,matchingReaderAddress:true}];
+ });
+ return targets.map(row=>{
   const key=row.bookId+':'+row.chapter+':'+row.verse,override=referenceOverrides[key];
   if(!override)return row;
   assert.ok(override.parts.length&&override.evidence,key);
