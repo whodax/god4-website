@@ -1,0 +1,21 @@
+# Shell 121 — Psalms research checkpoint
+
+Accepted Shell 120 runtime: c33a8dabae3035fe1568878e746552010c7bd2fd; documentation: 62af4924c3ec0a684aca6409f9d916ef05f3b619. Both Shell 120 Android checks are owner-confirmed passed in PR #131 and are not repeated.
+
+Scope: 150 chapters, 2,461 verses, 41,453 eligible occurrences and 24,698 initially unresolved. **Whole-book completion is pending.** No new Psalms catalog, preview, merge or production deployment is included in this checkpoint.
+
+All 150 installed chapter sequences match the pinned MorphHB source; exact comparison mappings preserve all headings, 925 shifted first-source references, 65 split/combined Reader witnesses and the Psalm 80 suspended-letter wrapper. Three focused boundary and drift checks pass. All 68 written/traditional cases have dispositions; 41 selected forms are guarded separately.
+
+Established proposal, refinement, typed grammar and accepted-frame pipelines have run once. The unpublished draft has **844 open research cases**. Chapters 1–102 have zero open draft cases; this is not a claim of independent human approval or completed corpus verification. Musical designations, repeated local expressions and selected difficult poetic readings have explicit source-backed explanations. Full audits, compilation, corpus regression, inventory completion, startup measurement, deployment and physical acceptance remain pending.
+
+Resume from ignored .shell-111/shell121/packet-psalms.json, draft-psalms.json, overrides-psalms.json, qere-registry.json and the numbered editorial scripts. Do not rerun bootstrap, draft or refinement globally: later contextual corrections must be preserved. The accepted baseline is baseline120; immutable compiler base remains .shell-111/shell114/compiler-base. Next chapter-level review begins with Psalm 103. Final repeated-word, bare-object-marker, dependent-grammar and negative/title audits must individually resolve flagged ambiguities before publication.
+
+Keep independent human linguistic review and Issue #132’s 73 historical failures as production-release requirements; human review does not block development. Preserve all prior books, nine translations, Ethiopian Scripture, diagnostic SHA-256 22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e, and the 290,914-byte startup ceiling. PR #131 stays open and draft. Do not start another Shell.
+
+## Compiled whole-book checkpoint
+
+The earlier counts above are historical research snapshots. All 150 chapters and 2,461 verses now compile with 41,453 eligible occurrences: 40,249 verified correspondences, 1,204 implicit or interpretive explanations, and zero unresolved. All 727 accepted prior chapter checksums match; the compiler produced 879 outputs. The runtime inventory verifies all occurrences explained and 38 completed OT books / 877 chapters / 21,781 verses. All 68 traditional-reading cases have dispositions, with 41 separately guarded selected forms. Repeated-term, supported-position, dependent-grammar and bare-object-marker audits have zero unresolved candidates. All 43 title/name flags and 14 negative-scope flags have explicit dispositions. There are 150 qualified-human review packets; no independent human approval is claimed. Consolidated browser verification and development publication remain pending. Do not rerun global draft/refinement or replace the final contextual overrides. No further book is authorized.
+
+## Verified development closeout
+
+The pending statements above are preserved historical checkpoints. The [final Shell 121 report](shell-121-word-study.md) supersedes them: **635 unit checks, 911 selected local browser cases, 120 hosted cases and 15,889 manifest-matching response bodies pass**. Runtime `a4145bba91d1a523126dcfc7582f20a3d99fbe33` is published at the [verified development preview](https://12f42d8f.god4-us.pages.dev/#companion). Cold startup remains **282,532 decoded bytes**, with **8,382 bytes** below the unchanged ceiling. Production is unchanged; the shared output default is restored empty and versioned `./dist` is retained. Only the two new physical Android checks listed in the report remain outstanding for development acceptance. Independent human linguistic review and the 73 historical regression failures remain production-release requirements. PR #131 stays open and draft; no further Shell is started.

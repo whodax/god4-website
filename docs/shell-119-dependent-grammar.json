@@ -1,0 +1,451 @@
+[
+  {
+    "book": "genesis",
+    "ref": "2:5",
+    "ordinal": 32,
+    "word": "the",
+    "before": [
+      5
+    ],
+    "after": [
+      17
+    ],
+    "headOrdinal": 33,
+    "head": "earth",
+    "reason": "The article is on the corrected local Hebrew head."
+  },
+  {
+    "book": "genesis",
+    "ref": "3:19",
+    "ordinal": 30,
+    "word": "shalt",
+    "before": [
+      5
+    ],
+    "after": [
+      16
+    ],
+    "headOrdinal": 32,
+    "head": "return",
+    "reason": "The English auxiliary belongs to the corrected local Hebrew predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "3:19",
+    "ordinal": 31,
+    "word": "thou",
+    "before": [
+      5
+    ],
+    "after": [
+      16
+    ],
+    "headOrdinal": 32,
+    "head": "return",
+    "reason": "Subject person, gender and number match the corrected local finite predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "9:23",
+    "ordinal": 19,
+    "word": "the",
+    "before": [
+      17
+    ],
+    "after": [],
+    "headOrdinal": 20,
+    "head": "nakedness",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "9:23",
+    "ordinal": 21,
+    "word": "of",
+    "before": [
+      17
+    ],
+    "after": [
+      13
+    ],
+    "headOrdinal": 20,
+    "head": "nakedness",
+    "reason": "The English of relation belongs to the corrected construct head."
+  },
+  {
+    "book": "genesis",
+    "ref": "10:25",
+    "ordinal": 7,
+    "word": "the",
+    "before": [
+      11
+    ],
+    "after": [],
+    "headOrdinal": 8,
+    "head": "name",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "10:25",
+    "ordinal": 9,
+    "word": "of",
+    "before": [
+      11
+    ],
+    "after": [
+      4
+    ],
+    "headOrdinal": 8,
+    "head": "name",
+    "reason": "The English of relation belongs to the corrected construct head."
+  },
+  {
+    "book": "genesis",
+    "ref": "19:28",
+    "ordinal": 27,
+    "word": "the",
+    "before": [
+      13
+    ],
+    "after": [],
+    "headOrdinal": 28,
+    "head": "smoke",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "19:28",
+    "ordinal": 29,
+    "word": "of",
+    "before": [
+      13
+    ],
+    "after": [
+      15
+    ],
+    "headOrdinal": 28,
+    "head": "smoke",
+    "reason": "The English of relation belongs to the corrected construct head."
+  },
+  {
+    "book": "genesis",
+    "ref": "19:31",
+    "ordinal": 18,
+    "word": "the",
+    "before": [
+      13
+    ],
+    "after": [
+      8
+    ],
+    "headOrdinal": 19,
+    "head": "earth",
+    "reason": "The article is on the corrected local Hebrew head."
+  },
+  {
+    "book": "genesis",
+    "ref": "21:12",
+    "ordinal": 26,
+    "word": "hath",
+    "before": [
+      0
+    ],
+    "after": [
+      13
+    ],
+    "headOrdinal": 27,
+    "head": "said",
+    "reason": "The English auxiliary belongs to the corrected local Hebrew predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "22:6",
+    "ordinal": 16,
+    "word": "and",
+    "before": [
+      0
+    ],
+    "after": [
+      9
+    ],
+    "headOrdinal": 18,
+    "head": "took",
+    "reason": "The connective matches the coordinating prefix on the corrected local head."
+  },
+  {
+    "book": "genesis",
+    "ref": "22:6",
+    "ordinal": 17,
+    "word": "he",
+    "before": [
+      0
+    ],
+    "after": [
+      9
+    ],
+    "headOrdinal": 18,
+    "head": "took",
+    "reason": "Subject person, gender and number match the corrected local finite predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "23:10",
+    "ordinal": 18,
+    "word": "the",
+    "before": [
+      3
+    ],
+    "after": [],
+    "headOrdinal": 19,
+    "head": "children",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "23:10",
+    "ordinal": 20,
+    "word": "of",
+    "before": [
+      3
+    ],
+    "after": [
+      11
+    ],
+    "headOrdinal": 19,
+    "head": "children",
+    "reason": "The English of relation belongs to the corrected construct head."
+  },
+  {
+    "book": "genesis",
+    "ref": "24:10",
+    "ordinal": 7,
+    "word": "the",
+    "before": [
+      3
+    ],
+    "after": [],
+    "headOrdinal": 8,
+    "head": "camels",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "24:14",
+    "ordinal": 27,
+    "word": "shall",
+    "before": [
+      3
+    ],
+    "after": [
+      9
+    ],
+    "headOrdinal": 28,
+    "head": "say",
+    "reason": "The English auxiliary belongs to the corrected local Hebrew predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "24:53",
+    "ordinal": 10,
+    "word": "of",
+    "before": [
+      2
+    ],
+    "after": [
+      4
+    ],
+    "headOrdinal": 9,
+    "head": "jewels",
+    "reason": "The English of relation belongs to the corrected construct head."
+  },
+  {
+    "book": "genesis",
+    "ref": "27:27",
+    "ordinal": 21,
+    "word": "the",
+    "before": [
+      12
+    ],
+    "after": [],
+    "headOrdinal": 22,
+    "head": "smell",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "30:15",
+    "ordinal": 0,
+    "word": "And",
+    "before": [
+      11
+    ],
+    "after": [
+      0
+    ],
+    "headOrdinal": 2,
+    "head": "said",
+    "reason": "The connective matches the coordinating prefix on the corrected local head."
+  },
+  {
+    "book": "genesis",
+    "ref": "30:15",
+    "ordinal": 1,
+    "word": "she",
+    "before": [
+      11
+    ],
+    "after": [
+      0
+    ],
+    "headOrdinal": 2,
+    "head": "said",
+    "reason": "Subject person, gender and number match the corrected local finite predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "37:15",
+    "ordinal": 15,
+    "word": "the",
+    "before": [
+      1
+    ],
+    "after": [
+      6
+    ],
+    "headOrdinal": 16,
+    "head": "man",
+    "reason": "The article is on the corrected local Hebrew head."
+  },
+  {
+    "book": "genesis",
+    "ref": "38:28",
+    "ordinal": 22,
+    "word": "his",
+    "before": [
+      3
+    ],
+    "after": [
+      8
+    ],
+    "headOrdinal": 23,
+    "head": "hand",
+    "reason": "The possessive or resumptive pronoun matches the suffix on the corrected local expression."
+  },
+  {
+    "book": "genesis",
+    "ref": "40:8",
+    "ordinal": 0,
+    "word": "And",
+    "before": [
+      7
+    ],
+    "after": [
+      0
+    ],
+    "headOrdinal": 2,
+    "head": "said",
+    "reason": "The connective matches the coordinating prefix on the corrected local head."
+  },
+  {
+    "book": "genesis",
+    "ref": "40:8",
+    "ordinal": 1,
+    "word": "they",
+    "before": [
+      7
+    ],
+    "after": [
+      0
+    ],
+    "headOrdinal": 2,
+    "head": "said",
+    "reason": "Subject person, gender and number match the corrected local finite predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "41:11",
+    "ordinal": 1,
+    "word": "we",
+    "before": [
+      9
+    ],
+    "after": [
+      0
+    ],
+    "headOrdinal": 2,
+    "head": "dreamed",
+    "reason": "Subject person, gender and number match the corrected local finite predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "41:34",
+    "ordinal": 19,
+    "word": "the",
+    "before": [
+      5
+    ],
+    "after": [],
+    "headOrdinal": 20,
+    "head": "land",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "41:48",
+    "ordinal": 21,
+    "word": "the",
+    "before": [
+      13
+    ],
+    "after": [],
+    "headOrdinal": 22,
+    "head": "food",
+    "reason": "English supplies the article before the corrected local expression; no separate corresponding Hebrew article occurs."
+  },
+  {
+    "book": "genesis",
+    "ref": "42:6",
+    "ordinal": 19,
+    "word": "the",
+    "before": [
+      4
+    ],
+    "after": [
+      9
+    ],
+    "headOrdinal": 20,
+    "head": "land",
+    "reason": "The article is on the corrected local Hebrew head."
+  },
+  {
+    "book": "genesis",
+    "ref": "44:16",
+    "ordinal": 44,
+    "word": "is",
+    "before": [
+      10
+    ],
+    "after": [
+      21
+    ],
+    "headOrdinal": 45,
+    "head": "found",
+    "reason": "The English auxiliary belongs to the corrected local Hebrew predicate."
+  },
+  {
+    "book": "genesis",
+    "ref": "48:18",
+    "ordinal": 4,
+    "word": "his",
+    "before": [
+      6
+    ],
+    "after": [
+      3
+    ],
+    "headOrdinal": 5,
+    "head": "father",
+    "reason": "The possessive or resumptive pronoun matches the suffix on the corrected local expression."
+  }
+]

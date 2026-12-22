@@ -316,8 +316,19 @@ test('ordinary Reader read-aloud continues beyond a chapter when no Plan session
   });
   await page.reload();
   await page.getByRole('button',{name:'Reader',exact:true}).click();
+  expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
   await selectReaderOption(page.locator('#bookSelect'),'matthew');
+  await expect(page.locator('#bookSelect')).toHaveValue('matthew');
   await selectReaderOption(page.locator('#chapterSelect'),'9');
+  await expect(page.locator('#readerContent h2')).toHaveText('Matthew 9');
+  await page.evaluate(()=>{
+    window.__ordinarySpeechStatuses=[];
+    const status=document.getElementById('readAloudStatus');
+    new MutationObserver(changes=>{
+      for(const change of changes)for(const node of change.addedNodes)
+        window.__ordinarySpeechStatuses.push(node.textContent);
+    }).observe(status,{childList:true});
+  });
   await page.locator('#readAloudPlay').click();
   expect(await page.evaluate(()=>activePlanReadingSession)).toBeNull();
   await expect(page.locator('#readAloudStatus')).toHaveText(/Using .*device voice/);
@@ -326,7 +337,17 @@ test('ordinary Reader read-aloud continues beyond a chapter when no Plan session
     while(currentChapter===9 && index<200) window.__ordinarySpeech[index++].onend();
   });
   await expect(page.locator('#readerContent h2')).toHaveText('Matthew 10');
-  await expect(page.locator('#readAloudStatus')).toHaveText('Continuing with Matthew 10.');
+  expect(await page.evaluate(()=>window.__ordinarySpeechStatuses)).toContain('Continuing with Matthew 10.');
+  await expect(page.locator('#readAloudStatus')).toHaveText(/Using .*device voice/);
+  const playback=await page.evaluate(()=>({
+    text:window.__ordinarySpeech.at(-1).text,
+    expectedText:'Matthew chapter 10. '+BibleData.getVerse('web','matthew',10,1).text,
+    state:BibleSpeech.getState(),
+    plan:activePlanReadingSession
+  }));
+  expect(playback.text).toBe(playback.expectedText);
+  expect(playback.state).toBe('playing');
+  expect(playback.plan).toBeNull();
 });
 
 test('Next Chapter completes a final Bible-boundary Plan lesson without disabling the action',async ({page})=>{

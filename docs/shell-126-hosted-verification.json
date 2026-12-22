@@ -1,0 +1,348 @@
+{
+  "preview": "https://f7014d47.god4-us.pages.dev",
+  "runtime": "3a0b3a807d18797a046f634904f4d596e79383c1",
+  "checked": 18269,
+  "matched": 18269,
+  "failures": [],
+  "manifestSha256": "5921464ad646dec185926d18675e0c4406512b6824adb9ad561d44163a031a8c",
+  "robots": "noindex",
+  "exposure": [
+    {
+      "route": "/tools/build-web-philemon-reviewed.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-web-philemon-decisions.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-word-study-chapter-packages-v2.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/report-shell-124-philemon.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-shell-124.spec.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-124-engineering.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-124-productivity.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-word-study-chapter-packages.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/verify-word-study-chapter-packages.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-chapter-pilot.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-shell-123.spec.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-123-engineering.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-123-production-gates.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-runtime.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-kjv-catalog-route.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-book-reviews/genesis.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-alignment.unit.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-110-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-119-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-120-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-book-reviews/ezekiel.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-121-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-121-research-checkpoint.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-book-reviews/psalms.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-shell-121.spec.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-122-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-122-research-checkpoint.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-book-reviews/jeremiah.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-shell-122.spec.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-122-kjv-66-book-reconciliation.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/AGENTS.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/_worker.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/workers/tts-rate-limit/worker.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/functions/api/tts.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/package.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/wrangler.toml",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/.git/config",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/does-not-exist",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/api/tts",
+      "status": 405,
+      "bytes": 21,
+      "custom404": false,
+      "json": true
+    },
+    {
+      "route": "/tools/generate-web-candidates.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/tools/web-candidate-engine.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/tools/compile-web-candidates.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/tests/word-study-shell-126.spec.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/docs/shell-126-engineering.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/docs/linguistic-review/shell-126-new-occurrences.csv",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/.shell-111/shell126/candidates-final/genesis.jsonl",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    },
+    {
+      "route": "/.shell-111/shell126/accepted-review.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false,
+      "bodySha256": "c77e46638014206c353cfe237c3bcd16204f845d42ce33622b2a9d2c887cfc57"
+    }
+  ]
+}

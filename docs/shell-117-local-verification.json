@@ -1,0 +1,119 @@
+{
+  "runtime": "800a7b59a8e6d298534050b18b6cda078fc3284c",
+  "acceptedRuntime": "953a8a24c9bb1e06a77915facf520f5b5bf769c0",
+  "acceptedDocumentation": "9bbe63f533c80991abf3867ebe9d838d1751c6d3",
+  "unit": {
+    "initialTargeted": {
+      "passed": 2,
+      "failed": 1
+    },
+    "consolidated": {
+      "passed": 621,
+      "failed": 1,
+      "tests": 622
+    },
+    "correctedTestFollowup": {
+      "passed": 3,
+      "failed": 0
+    },
+    "finalUniqueTestsPassing": 622,
+    "remainingFailures": 0,
+    "note": "One new helper-level test assumed full-verse/trailing-text rejection in a helper whose contract is exact English-word scope and written-token tuple. Its assertions were corrected to mutate the guarded word and guarded native token. The initial failure occurred in the targeted and consolidated runs. Production guards, assertions about actual scope/source changes, timeouts and performance budgets were not relaxed. All 619 pre-existing unit checks passed."
+  },
+  "sourceAndCorpus": {
+    "publicationFiles": 565,
+    "replayExitCode": 0,
+    "chapterReviewPackets": 76,
+    "verifiedPacketHashes": 76,
+    "humanReadableChangedChapters": 76,
+    "priorCompletedChapterShardsPreserved": 487,
+    "unchangedOtherInventoryRows": 37,
+    "sourceBoundaryVerses": 2501,
+    "newBooks": 2,
+    "newChapters": 76,
+    "newVerses": 2501,
+    "newEligibleOccurrences": 63371,
+    "previouslyOutstandingOccurrences": 31948,
+    "unresolvedEligibleOccurrences": 0,
+    "catalogRouteReplayExitCode": 0,
+    "translationMetadataSets": 9
+  },
+  "chromium": {
+    "selectedRegressionMatrix": {
+      "finalUniqueCasesPassing": 847,
+      "initialReaderCases": {
+        "passed": 762,
+        "failed": 2,
+        "total": 764
+      },
+      "correctedCoverageFollowup": {
+        "startTime": "2026-12-08T18:40:19.087Z",
+        "duration": 3676.3839999999996,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "initialCacheFailures": 13,
+      "cacheRunInterrupted": true,
+      "correctedCacheFollowup": {
+        "startTime": "2026-12-08T18:37:49.372Z",
+        "duration": 408289.934,
+        "expected": 82,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "accepted116PinFollowup": {
+        "startTime": "2026-12-08T18:45:14.425Z",
+        "duration": 6355.604,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "finalUniqueCacheCasesPassing": 83,
+      "initialLogSha256": "1e9ff970420996c6ffbdf8b127293f93882a54859997b3ff123960132467261d",
+      "disposition": "Two legacy assertions expected incomplete coverage: no Moses alignment in Exodus 2:15, and noun-only reverse gold in Numbers 35:2. Updated to verified native Moses position 8, separate second Moses, and the actual conjunction on pastureland. Thirteen historical-cache cases failed the new alignment expected hash because it was computed from Windows checkout bytes rather than canonical LF deployment bytes. Stopped the repeated fixture failures, corrected the canonical pin and replayed all 83 selected cache cases: 82 passed; the new Shell 116 fixture needed its actual accepted controller digest instead of the older Shell 110 digest. Independently verified that digest from accepted Git blob 953a8a24 and the remaining case passes in its one-case follow-up. No runtime change, timeout increase or budget relaxation. An initial follow-up server-port collision ran no tests; the existing isolated fixture resolved it."
+    },
+    "newBookCases": 14,
+    "hostedShells114Through117": {
+      "startTime": "2026-12-08T18:32:18.432Z",
+      "duration": 125722.711,
+      "expected": 60,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "coverage": "Selected accepted-book and new-book behavior, witness/edition isolation, English/native bidirectional gold, focus and keyboard navigation, original-language display, nine Reader translations, Ethiopian collection, narration, PWA, constrained/repeated cache access, retained offline reload and immutable Shell 116 upgrade/failed-install contracts. Owner diagnostic scopes file excluded."
+  },
+  "performance": {
+    "ceiling": 290914,
+    "canonicalDecodedStartup": 282532,
+    "canonicalScripts": 22,
+    "headroom": 8382,
+    "tallViewportDecoded": 284340,
+    "report": "shell-117-preview-performance.json",
+    "note": "Actual single-machine Chromium lab samples; no physical Android or field performance claim."
+  },
+  "deployment": {
+    "preview": "https://cc3c0e34.god4-us.pages.dev",
+    "matchedBodies": 15889,
+    "productionUnchanged": true,
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "sharedBuildOutput": "",
+    "versionedBuildOutput": "./dist",
+    "sharedDefaultRestored": true,
+    "wranglerVersion": "4.113.0",
+    "authentication": "Existing Wrangler session refreshed normally; no MCP authorization retry or permission expansion",
+    "paidUpgrade": false,
+    "merged": false
+  },
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted; no independent human approval claimed",
+  "historicalRegressionFailures": 73,
+  "androidChecksRequested": 2,
+  "acceptedShell116ChecksRepeated": false,
+  "deferred": {
+    "isaiah": "Shell 118"
+  }
+}

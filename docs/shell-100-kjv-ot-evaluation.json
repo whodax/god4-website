@@ -1,0 +1,324 @@
+{
+  "basis": "KJV Reader context, independent source correspondences, and ordered Hebrew or Aramaic morphology. Position is zero-based in the Reader witness.",
+  "positiveFields": [
+    "bookId",
+    "chapter",
+    "verse",
+    "English span",
+    "position",
+    "morphology",
+    "editorial decision"
+  ],
+  "positives": [
+    [
+      "genesis",
+      30,
+      16,
+      "night",
+      18,
+      "HRd/Ncmsa",
+      "The noun with an assimilated article and bet preposition dates Jacob and Leah’s encounter. The preceding “evening” refers to a different part of the narrative."
+    ],
+    [
+      "exodus",
+      20,
+      7,
+      "God",
+      5,
+      "HNcmpc/Sp2ms",
+      "The pledged relationship uses a second-person suffix on elohim. The independently named LORD has its own Hebrew position."
+    ],
+    [
+      "numbers",
+      20,
+      12,
+      "Israel",
+      13,
+      "HNp",
+      "The proper noun Israel is the second term of the construct expression for the children of Israel."
+    ],
+    [
+      "deuteronomy",
+      18,
+      9,
+      "God",
+      7,
+      "HNcmpc/Sp2ms",
+      "The covenant title in the land-entry clause has the second-person suffix on elohim."
+    ],
+    [
+      "joshua",
+      14,
+      13,
+      "gave",
+      2,
+      "HC/Vqw3ms",
+      "The narrative form of natan is the grant to Caleb following the distinct action of blessing."
+    ],
+    [
+      "ruth",
+      3,
+      10,
+      "my daughter",
+      4,
+      "HNcfsc/Sp1cs",
+      "The noun daughter takes the first-person singular possessive suffix in Boaz’s direct address."
+    ],
+    [
+      "1-samuel",
+      16,
+      2,
+      "Take",
+      11,
+      "HVqi2ms",
+      "The second-person action directed at Samuel is to take the heifer. The prior killing verb has a different subject and object."
+    ],
+    [
+      "2-kings",
+      17,
+      2,
+      "evil",
+      1,
+      "HTd/Aamsa",
+      "The definite adjective names the conduct being judged. The preceding bracketed support remains excluded."
+    ],
+    [
+      "job",
+      23,
+      10,
+      "come forth",
+      6,
+      "HVqi1cs",
+      "Yatsa is the speaker’s first-person emergence from the test. The phrase “as gold” describes the result."
+    ],
+    [
+      "psalms",
+      105,
+      1,
+      "give thanks",
+      0,
+      "HVhv2mp",
+      "The plural imperative of yadah opens the call to thanksgiving. “Give” and “thanks” constitute its English rendering."
+    ],
+    [
+      "proverbs",
+      17,
+      5,
+      "Maker",
+      3,
+      "HVqrmsc/Sp3ms",
+      "The active participle “one who made” carries the third-person suffix and refers to the maker of the poor person."
+    ],
+    [
+      "song-of-solomon",
+      5,
+      2,
+      "head",
+      13,
+      "HTr/Ncmsc/Sp1cs",
+      "Rosh is the speaker’s head in the dew image. The possessed locks later in the statement are a distinct noun."
+    ],
+    [
+      "isaiah",
+      42,
+      19,
+      "or deaf",
+      5,
+      "HC/Aamsa",
+      "The prefixed waw links the second rhetorical alternative to the first question. The adjective means deaf."
+    ],
+    [
+      "jeremiah",
+      30,
+      24,
+      "days",
+      12,
+      "HTd/Ncmpa",
+      "The definite plural yom is second in the expression for the latter days. It is the time when the audience will understand."
+    ],
+    [
+      "ezekiel",
+      28,
+      18,
+      "midst",
+      8,
+      "HR/Ncmsc/Sp2ms",
+      "The connective preposition and second-person suffix are attached to the spatial noun tok. “Midst” is the English lexical component."
+    ],
+    [
+      "hosea",
+      9,
+      3,
+      "eat",
+      9,
+      "HVqi3mp",
+      "The third-person plural verb describes what Ephraim will eat in Assyria. It follows a separate return-to-Egypt clause."
+    ],
+    [
+      "obadiah",
+      1,
+      15,
+      "near",
+      1,
+      "HAamsa",
+      "The predicate adjective qarov describes the proximity of the day announced against the nations."
+    ],
+    [
+      "habakkuk",
+      2,
+      16,
+      "right hand",
+      10,
+      "HNcfsc",
+      "Yamin is the right hand of the LORD in the cup image. Both English words render a single Hebrew noun."
+    ],
+    [
+      "deuteronomy",
+      18,
+      1,
+      "they shall eat",
+      14,
+      "HVqi3mp/Sn",
+      "The third-person plural imperfect supplies the subject and prospective action. The suffixed nun adds no separate English group here."
+    ],
+    [
+      "job",
+      39,
+      10,
+      "after",
+      7,
+      "HR/Sp2ms",
+      "The relational preposition means behind or after, with the second-person ending rendered as thee."
+    ],
+    [
+      "proverbs",
+      26,
+      21,
+      "and wood",
+      2,
+      "HC/Ncmpa",
+      "Waw before the plural noun coordinates wood with the coals in the analogy. “To fire” follows as its own phrase."
+    ],
+    [
+      "deuteronomy",
+      5,
+      23,
+      "midst",
+      4,
+      "HR/Ncmsc",
+      "The construct noun identifies the interior of the darkness. The preposition attached to the Hebrew head is already conveyed separately by the KJV phrase."
+    ],
+    [
+      "job",
+      22,
+      27,
+      "hear",
+      2,
+      "HC/Vqi3ms/Sp2ms",
+      "Shama is God’s hearing in response to prayer. The personal suffix identifies the addressee as the one heard."
+    ],
+    [
+      "song-of-solomon",
+      5,
+      7,
+      "wounded",
+      5,
+      "HVqp3cp/Sp1cs",
+      "The verb wounds the speaker, marked by the first-person suffix. It follows the different verb translated “smote”."
+    ],
+    [
+      "ezra",
+      5,
+      8,
+      "went",
+      4,
+      "AVqp1cp",
+      "The Aramaic first-person plural perfect of azal describes the officials’ travel into the Judean province."
+    ],
+    [
+      "ezra",
+      7,
+      15,
+      "Jerusalem",
+      10,
+      "AR/Np",
+      "The Aramaic proper noun carries the locative bet. A distinct Aramaic proper noun earlier names Israel."
+    ],
+    [
+      "daniel",
+      4,
+      20,
+      "all",
+      10,
+      "AR/Ncmsc",
+      "The Aramaic construct noun kol quantifies the whole earth. The attached lamed supplies the relation in the phrase."
+    ],
+    [
+      "numbers",
+      20,
+      16,
+      "cried",
+      0,
+      "HC/Vqw1cp",
+      "The first-person plural narrative verb renders the crying. The KJV “when” introduces the temporal frame."
+    ]
+  ],
+  "negativeFields": [
+    "bookId",
+    "chapter",
+    "verse",
+    "excluded whole English word",
+    "editorial decision"
+  ],
+  "negatives": [
+    [
+      "genesis",
+      2,
+      14,
+      "river",
+      "Repeated noun. Withhold new assignments because neither the first river nor the last river can borrow the indexed owner of another occurrence."
+    ],
+    [
+      "genesis",
+      7,
+      11,
+      "month",
+      "The verse repeats the noun. Withhold scope changes at both English positions under the unique-position rule."
+    ],
+    [
+      "numbers",
+      20,
+      16,
+      "when",
+      "The temporal connective belongs to the construction. The local candidate publishes the lexical verb “cried” alone."
+    ],
+    [
+      "psalms",
+      105,
+      1,
+      "O",
+      "The KJV vocative emphasis has no separate gold target in this new scope."
+    ],
+    [
+      "job",
+      23,
+      10,
+      "when",
+      "The Reader’s bracketed word is ineligible."
+    ],
+    [
+      "2-kings",
+      17,
+      2,
+      "which",
+      "The Reader’s bracketed support is ineligible."
+    ],
+    [
+      "obadiah",
+      1,
+      15,
+      "is",
+      "The Reader’s bracketed copula is ineligible."
+    ]
+  ]
+}

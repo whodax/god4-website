@@ -1,0 +1,126 @@
+{
+  "milestone": "Shell 125",
+  "book": "WEB Ruth",
+  "chapters": 4,
+  "verses": 85,
+  "eligible": 2436,
+  "literal": 2235,
+  "implicit": 154,
+  "interpretive": 47,
+  "unresolved": 0,
+  "groups": 1208,
+  "contextualDefinitions": 1294,
+  "grammarExplanations": 941,
+  "newlyResolvedOccurrences": 2435,
+  "independentHumanApprovals": 0,
+  "linguisticAcceptanceRate": null,
+  "linguisticErrorRate": null,
+  "linguisticAmbiguityCount": null,
+  "qualification": "Explicit curated engineering adjudications, not an independently scored random sample. Textual and semantic review questions persist despite complete engineering dispositions.",
+  "rejectedCounterproposals": [
+    {
+      "proposal": "Transfer KJV English ownership to WEB",
+      "disposition": "rejected; all WEB ordinals authored separately"
+    },
+    {
+      "proposal": "Assign WEB second-person verbs to first/third-person written forms",
+      "disposition": "rejected at 3:3, 3:4, 4:4, 4:5; interpretive explanations retained"
+    },
+    {
+      "proposal": "Collapse repeated Ram, Nahshon, Boaz or Jesse",
+      "disposition": "rejected; separate native subject and object positions retained"
+    },
+    {
+      "proposal": "Give the six barley portions a fixed unit",
+      "disposition": "rejected; Hebrew does not specify one"
+    },
+    {
+      "proposal": "Treat the contested foot-place euphemism as settled",
+      "disposition": "rejected; uncertainty explicitly retained"
+    },
+    {
+      "proposal": "Attach WEB plural they to an invented plural Hebrew subject in 2:14",
+      "disposition": "rejected; unlinked interpretive explanation"
+    }
+  ],
+  "reviewQuestions": [
+    [
+      "1:8; 2:1",
+      "Written/read forms and contextual kinship terminology."
+    ],
+    [
+      "1:13; 1:17",
+      "Comparative versus beneficiary reading, and the oath condition."
+    ],
+    [
+      "2:7",
+      "Difficult rest/shelter clause; WEB exception relation is interpretive."
+    ],
+    [
+      "2:12; 3:9",
+      "Protective wings and garment edge; metaphor and marriage request."
+    ],
+    [
+      "2:14",
+      "WEB plural they versus installed singular distributor."
+    ],
+    [
+      "2:20",
+      "LORD or Boaz as kindness-clause referent."
+    ],
+    [
+      "3:3; 3:4; 4:4; 4:5",
+      "Traditional second-person versus installed written person mismatch: no invented gold."
+    ],
+    [
+      "3:4; 3:7; 3:8; 3:14",
+      "Foot-place terminology and disputed euphemism."
+    ],
+    [
+      "3:12",
+      "Extra written conditional particle not forced into WEB."
+    ],
+    [
+      "3:15; 3:17",
+      "Unspecified measure; masculine return in WEB versus feminine witness in KJV."
+    ],
+    [
+      "4:5; 4:10; 4:11",
+      "Legal acquisition, family succession, and shifted agency in WEB blessing."
+    ],
+    [
+      "4:18–22",
+      "Repeated names, distinct subject/object occurrences and Salmah/Salmon forms."
+    ]
+  ],
+  "frozenHoldout": {
+    "path": "docs/shell-81-web-review-v1.json",
+    "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "cases": 33,
+    "signedAdjudications": 0,
+    "preserved": true
+  },
+  "packet": {
+    "path": "docs/linguistic-review/shell-125-web-ruth.md",
+    "sha256": "5f16bed271bb6fe4b025712f3dd8eef0d617adcfc249122324afb2259184896f",
+    "verses": 85
+  },
+  "timing": {
+    "researchPacketCreatedUtc": "2026-12-18T22:17:53.399Z",
+    "lastAuthoringEditUtc": "2026-12-18T22:35:04.168Z",
+    "sourceCompileMs": 260,
+    "packageCompileMs": 32552,
+    "webInventoryMs": 39367,
+    "qualification": "Observed file/command wall-clock boundaries include interleaved work. Active independent reviewer effort and acceleration versus an equivalent manually reviewed baseline are unmeasured."
+  },
+  "usage": "Actual observations are retained only in the existing private ledger, with included subscription allowances distinct from purchased balances. No public financial rates.",
+  "verificationEffort": {
+    "focusedUnitMs": 26216.5606,
+    "initialBrowserMatrixMs": 424361.004,
+    "finalRuthAndMigrationMs": 40312.772,
+    "hostedBrowserMs": 36104.142,
+    "kjvReconciliationMs": 267474,
+    "independentReviewerTime": null,
+    "qualification": "Measured command durations. Runs can overlap other work and are not summed as active engineering or reviewer time."
+  }
+}

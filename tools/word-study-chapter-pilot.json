@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "milestone": "Shell 123",
+  "acceptedRuntime": "190971d4d720aca8c71c72c3ea8300082255c348",
+  "acceptedDocumentation": "44c7ba833756b3c5a569d2c32ffe6db02c266866",
+  "scope": "Materialize existing verified resolution only; no WEB coverage expansion or translation rollout.",
+  "selection": [
+    {
+      "edition": "web",
+      "bookId": "ruth",
+      "chapter": 1,
+      "role": "short Old Testament book"
+    },
+    {
+      "edition": "web",
+      "bookId": "ruth",
+      "chapter": 2,
+      "role": "short Old Testament book"
+    },
+    {
+      "edition": "web",
+      "bookId": "ruth",
+      "chapter": 3,
+      "role": "short Old Testament book"
+    },
+    {
+      "edition": "web",
+      "bookId": "ruth",
+      "chapter": 4,
+      "role": "short Old Testament book"
+    },
+    {
+      "edition": "web",
+      "bookId": "philemon",
+      "chapter": 1,
+      "role": "short Greek New Testament book"
+    },
+    {
+      "edition": "web",
+      "bookId": "numbers",
+      "chapter": 21,
+      "role": "difficult mixed-source named and repeated-word controls"
+    },
+    {
+      "edition": "kjv",
+      "bookId": "jeremiah",
+      "chapter": 9,
+      "role": "completed KJV Hebrew/Aramaic, versification and traditional-reading control"
+    },
+    {
+      "edition": "kjv",
+      "bookId": "jeremiah",
+      "chapter": 10,
+      "role": "completed KJV Hebrew/Aramaic, versification and traditional-reading control"
+    },
+    {
+      "edition": "kjv",
+      "bookId": "jeremiah",
+      "chapter": 31,
+      "role": "completed KJV Hebrew/Aramaic, versification and traditional-reading control"
+    },
+    {
+      "edition": "kjv",
+      "bookId": "acts",
+      "chapter": 8,
+      "role": "completed KJV alternate Greek witness control"
+    },
+    {
+      "edition": "dra",
+      "bookId": "numbers",
+      "chapter": 13,
+      "role": "DRA Reader 13:1 -> source Numbers 12:16 boundary control"
+    },
+    {
+      "edition": "dra",
+      "bookId": "tobit",
+      "chapter": 1,
+      "role": "DRA additional-canon unavailable-witness control"
+    }
+  ],
+  "acceptance": {
+    "exactAcceptedKjvParity": true,
+    "exactBrowserAuditPackageParity": true,
+    "failClosedOnIdentityOrSchemaMismatch": true,
+    "preservedEnglishCoordinatesAndWitnesses": true,
+    "zeroNewlyResolvedOccurrencesExpected": true,
+    "zeroEagerAlignmentRequests": true,
+    "decodedStartupCeiling": 290914,
+    "maximumBuildFilesIncludingControls": 20000,
+    "offlineUpgradeAndRollbackRequired": true,
+    "independentHumanApprovalClaimed": false
+  }
+}

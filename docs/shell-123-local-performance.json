@@ -1,0 +1,1610 @@
+{
+  "origin": "http://127.0.0.1:64039",
+  "ceiling": 290914,
+  "startup": [
+    {
+      "mode": "legacy",
+      "height": 300,
+      "atLoad": 287206,
+      "decoded": 287206,
+      "encoded": 287206,
+      "transfer": 293806,
+      "scripts": 22,
+      "totalDecoded": 370812,
+      "totalEncoded": 370812,
+      "totalTransfer": 379812,
+      "allResources": [
+        {
+          "path": "/js/theme.js",
+          "initiator": "script",
+          "decoded": 1478,
+          "encoded": 1478,
+          "transfer": 1778
+        },
+        {
+          "path": "/css/variables.css",
+          "initiator": "link",
+          "decoded": 317,
+          "encoded": 317,
+          "transfer": 617
+        },
+        {
+          "path": "/css/reset.css",
+          "initiator": "link",
+          "decoded": 29,
+          "encoded": 29,
+          "transfer": 329
+        },
+        {
+          "path": "/css/base.css",
+          "initiator": "link",
+          "decoded": 1659,
+          "encoded": 1659,
+          "transfer": 1959
+        },
+        {
+          "path": "/css/layout.css",
+          "initiator": "link",
+          "decoded": 9224,
+          "encoded": 9224,
+          "transfer": 9524
+        },
+        {
+          "path": "/css/components.css",
+          "initiator": "link",
+          "decoded": 14837,
+          "encoded": 14837,
+          "transfer": 15137
+        },
+        {
+          "path": "/css/companion.css",
+          "initiator": "link",
+          "decoded": 49657,
+          "encoded": 49657,
+          "transfer": 49957
+        },
+        {
+          "path": "/css/account.css",
+          "initiator": "link",
+          "decoded": 3975,
+          "encoded": 3975,
+          "transfer": 4275
+        },
+        {
+          "path": "/css/theme.css",
+          "initiator": "link",
+          "decoded": 3908,
+          "encoded": 3908,
+          "transfer": 4208
+        },
+        {
+          "path": "/js/bible/library.js",
+          "initiator": "script",
+          "decoded": 13912,
+          "encoded": 13912,
+          "transfer": 14212
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "initiator": "script",
+          "decoded": 13667,
+          "encoded": 13667,
+          "transfer": 13967
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "initiator": "script",
+          "decoded": 12867,
+          "encoded": 12867,
+          "transfer": 13167
+        },
+        {
+          "path": "/js/bible/data.js",
+          "initiator": "script",
+          "decoded": 11344,
+          "encoded": 11344,
+          "transfer": 11644
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "initiator": "script",
+          "decoded": 8236,
+          "encoded": 8236,
+          "transfer": 8536
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "initiator": "script",
+          "decoded": 1029,
+          "encoded": 1029,
+          "transfer": 1329
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "initiator": "script",
+          "decoded": 6249,
+          "encoded": 6249,
+          "transfer": 6549
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "initiator": "script",
+          "decoded": 4491,
+          "encoded": 4491,
+          "transfer": 4791
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "initiator": "script",
+          "decoded": 22882,
+          "encoded": 22882,
+          "transfer": 23182
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "initiator": "script",
+          "decoded": 7981,
+          "encoded": 7981,
+          "transfer": 8281
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "initiator": "script",
+          "decoded": 91008,
+          "encoded": 91008,
+          "transfer": 91308
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "initiator": "script",
+          "decoded": 11181,
+          "encoded": 11181,
+          "transfer": 11481
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "initiator": "script",
+          "decoded": 5225,
+          "encoded": 5225,
+          "transfer": 5525
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "initiator": "script",
+          "decoded": 3687,
+          "encoded": 3687,
+          "transfer": 3987
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "initiator": "script",
+          "decoded": 14735,
+          "encoded": 14735,
+          "transfer": 15035
+        },
+        {
+          "path": "/js/app.js",
+          "initiator": "script",
+          "decoded": 33829,
+          "encoded": 33829,
+          "transfer": 34129
+        },
+        {
+          "path": "/js/auth/config.js",
+          "initiator": "script",
+          "decoded": 2183,
+          "encoded": 2183,
+          "transfer": 2483
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "initiator": "script",
+          "decoded": 3411,
+          "encoded": 3411,
+          "transfer": 3711
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "initiator": "script",
+          "decoded": 12177,
+          "encoded": 12177,
+          "transfer": 12477
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "initiator": "script",
+          "decoded": 3081,
+          "encoded": 3081,
+          "transfer": 3381
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "initiator": "script",
+          "decoded": 2553,
+          "encoded": 2553,
+          "transfer": 2853
+        },
+        {
+          "path": "/css2",
+          "initiator": "link",
+          "decoded": 0,
+          "encoded": 0,
+          "transfer": 0
+        }
+      ],
+      "eager": 0,
+      "paints": [
+        {
+          "name": "first-paint",
+          "ms": 328
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 328
+        }
+      ]
+    },
+    {
+      "mode": "legacy",
+      "height": 844,
+      "atLoad": 289073,
+      "decoded": 289073,
+      "encoded": 289073,
+      "transfer": 295973,
+      "scripts": 23,
+      "totalDecoded": 413438,
+      "totalEncoded": 413438,
+      "totalTransfer": 423038,
+      "allResources": [
+        {
+          "path": "/js/theme.js",
+          "initiator": "script",
+          "decoded": 1478,
+          "encoded": 1478,
+          "transfer": 1778
+        },
+        {
+          "path": "/css/variables.css",
+          "initiator": "link",
+          "decoded": 317,
+          "encoded": 317,
+          "transfer": 617
+        },
+        {
+          "path": "/css/reset.css",
+          "initiator": "link",
+          "decoded": 29,
+          "encoded": 29,
+          "transfer": 329
+        },
+        {
+          "path": "/css/base.css",
+          "initiator": "link",
+          "decoded": 1659,
+          "encoded": 1659,
+          "transfer": 1959
+        },
+        {
+          "path": "/css/layout.css",
+          "initiator": "link",
+          "decoded": 9224,
+          "encoded": 9224,
+          "transfer": 9524
+        },
+        {
+          "path": "/css/components.css",
+          "initiator": "link",
+          "decoded": 14837,
+          "encoded": 14837,
+          "transfer": 15137
+        },
+        {
+          "path": "/css/companion.css",
+          "initiator": "link",
+          "decoded": 49657,
+          "encoded": 49657,
+          "transfer": 49957
+        },
+        {
+          "path": "/css/account.css",
+          "initiator": "link",
+          "decoded": 3975,
+          "encoded": 3975,
+          "transfer": 4275
+        },
+        {
+          "path": "/css/theme.css",
+          "initiator": "link",
+          "decoded": 3908,
+          "encoded": 3908,
+          "transfer": 4208
+        },
+        {
+          "path": "/js/bible/library.js",
+          "initiator": "script",
+          "decoded": 13912,
+          "encoded": 13912,
+          "transfer": 14212
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "initiator": "script",
+          "decoded": 13667,
+          "encoded": 13667,
+          "transfer": 13967
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "initiator": "script",
+          "decoded": 12867,
+          "encoded": 12867,
+          "transfer": 13167
+        },
+        {
+          "path": "/js/bible/data.js",
+          "initiator": "script",
+          "decoded": 11344,
+          "encoded": 11344,
+          "transfer": 11644
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "initiator": "script",
+          "decoded": 8236,
+          "encoded": 8236,
+          "transfer": 8536
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "initiator": "script",
+          "decoded": 1029,
+          "encoded": 1029,
+          "transfer": 1329
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "initiator": "script",
+          "decoded": 6249,
+          "encoded": 6249,
+          "transfer": 6549
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "initiator": "script",
+          "decoded": 4491,
+          "encoded": 4491,
+          "transfer": 4791
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "initiator": "script",
+          "decoded": 22882,
+          "encoded": 22882,
+          "transfer": 23182
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "initiator": "script",
+          "decoded": 7981,
+          "encoded": 7981,
+          "transfer": 8281
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "initiator": "script",
+          "decoded": 11181,
+          "encoded": 11181,
+          "transfer": 11481
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "initiator": "script",
+          "decoded": 91008,
+          "encoded": 91008,
+          "transfer": 91308
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "initiator": "script",
+          "decoded": 5225,
+          "encoded": 5225,
+          "transfer": 5525
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "initiator": "script",
+          "decoded": 3687,
+          "encoded": 3687,
+          "transfer": 3987
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "initiator": "script",
+          "decoded": 14735,
+          "encoded": 14735,
+          "transfer": 15035
+        },
+        {
+          "path": "/js/app.js",
+          "initiator": "script",
+          "decoded": 33829,
+          "encoded": 33829,
+          "transfer": 34129
+        },
+        {
+          "path": "/js/auth/config.js",
+          "initiator": "script",
+          "decoded": 2183,
+          "encoded": 2183,
+          "transfer": 2483
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "initiator": "script",
+          "decoded": 3411,
+          "encoded": 3411,
+          "transfer": 3711
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "initiator": "script",
+          "decoded": 12177,
+          "encoded": 12177,
+          "transfer": 12477
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "initiator": "script",
+          "decoded": 3081,
+          "encoded": 3081,
+          "transfer": 3381
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "initiator": "script",
+          "decoded": 2553,
+          "encoded": 2553,
+          "transfer": 2853
+        },
+        {
+          "path": "/css2",
+          "initiator": "link",
+          "decoded": 0,
+          "encoded": 0,
+          "transfer": 0
+        },
+        {
+          "path": "/js/home-discovery.js",
+          "initiator": "script",
+          "decoded": 1867,
+          "encoded": 1867,
+          "transfer": 2167
+        },
+        {
+          "path": "/js/home-discovery-catalog.json",
+          "initiator": "fetch",
+          "decoded": 40759,
+          "encoded": 40759,
+          "transfer": 41059
+        }
+      ],
+      "eager": 0,
+      "paints": [
+        {
+          "name": "first-paint",
+          "ms": 296
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 296
+        }
+      ]
+    },
+    {
+      "mode": "package",
+      "height": 300,
+      "atLoad": 287206,
+      "decoded": 287206,
+      "encoded": 287206,
+      "transfer": 293806,
+      "scripts": 22,
+      "totalDecoded": 370812,
+      "totalEncoded": 370812,
+      "totalTransfer": 379812,
+      "allResources": [
+        {
+          "path": "/js/theme.js",
+          "initiator": "script",
+          "decoded": 1478,
+          "encoded": 1478,
+          "transfer": 1778
+        },
+        {
+          "path": "/css/variables.css",
+          "initiator": "link",
+          "decoded": 317,
+          "encoded": 317,
+          "transfer": 617
+        },
+        {
+          "path": "/css/reset.css",
+          "initiator": "link",
+          "decoded": 29,
+          "encoded": 29,
+          "transfer": 329
+        },
+        {
+          "path": "/css/base.css",
+          "initiator": "link",
+          "decoded": 1659,
+          "encoded": 1659,
+          "transfer": 1959
+        },
+        {
+          "path": "/css/layout.css",
+          "initiator": "link",
+          "decoded": 9224,
+          "encoded": 9224,
+          "transfer": 9524
+        },
+        {
+          "path": "/css/components.css",
+          "initiator": "link",
+          "decoded": 14837,
+          "encoded": 14837,
+          "transfer": 15137
+        },
+        {
+          "path": "/css/companion.css",
+          "initiator": "link",
+          "decoded": 49657,
+          "encoded": 49657,
+          "transfer": 49957
+        },
+        {
+          "path": "/css/account.css",
+          "initiator": "link",
+          "decoded": 3975,
+          "encoded": 3975,
+          "transfer": 4275
+        },
+        {
+          "path": "/css/theme.css",
+          "initiator": "link",
+          "decoded": 3908,
+          "encoded": 3908,
+          "transfer": 4208
+        },
+        {
+          "path": "/js/bible/library.js",
+          "initiator": "script",
+          "decoded": 13912,
+          "encoded": 13912,
+          "transfer": 14212
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "initiator": "script",
+          "decoded": 13667,
+          "encoded": 13667,
+          "transfer": 13967
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "initiator": "script",
+          "decoded": 12867,
+          "encoded": 12867,
+          "transfer": 13167
+        },
+        {
+          "path": "/js/bible/data.js",
+          "initiator": "script",
+          "decoded": 11344,
+          "encoded": 11344,
+          "transfer": 11644
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "initiator": "script",
+          "decoded": 8236,
+          "encoded": 8236,
+          "transfer": 8536
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "initiator": "script",
+          "decoded": 1029,
+          "encoded": 1029,
+          "transfer": 1329
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "initiator": "script",
+          "decoded": 6249,
+          "encoded": 6249,
+          "transfer": 6549
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "initiator": "script",
+          "decoded": 4491,
+          "encoded": 4491,
+          "transfer": 4791
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "initiator": "script",
+          "decoded": 22882,
+          "encoded": 22882,
+          "transfer": 23182
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "initiator": "script",
+          "decoded": 7981,
+          "encoded": 7981,
+          "transfer": 8281
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "initiator": "script",
+          "decoded": 11181,
+          "encoded": 11181,
+          "transfer": 11481
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "initiator": "script",
+          "decoded": 91008,
+          "encoded": 91008,
+          "transfer": 91308
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "initiator": "script",
+          "decoded": 5225,
+          "encoded": 5225,
+          "transfer": 5525
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "initiator": "script",
+          "decoded": 3687,
+          "encoded": 3687,
+          "transfer": 3987
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "initiator": "script",
+          "decoded": 14735,
+          "encoded": 14735,
+          "transfer": 15035
+        },
+        {
+          "path": "/js/app.js",
+          "initiator": "script",
+          "decoded": 33829,
+          "encoded": 33829,
+          "transfer": 34129
+        },
+        {
+          "path": "/js/auth/config.js",
+          "initiator": "script",
+          "decoded": 2183,
+          "encoded": 2183,
+          "transfer": 2483
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "initiator": "script",
+          "decoded": 3411,
+          "encoded": 3411,
+          "transfer": 3711
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "initiator": "script",
+          "decoded": 12177,
+          "encoded": 12177,
+          "transfer": 12477
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "initiator": "script",
+          "decoded": 3081,
+          "encoded": 3081,
+          "transfer": 3381
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "initiator": "script",
+          "decoded": 2553,
+          "encoded": 2553,
+          "transfer": 2853
+        },
+        {
+          "path": "/css2",
+          "initiator": "link",
+          "decoded": 0,
+          "encoded": 0,
+          "transfer": 0
+        }
+      ],
+      "eager": 0,
+      "paints": [
+        {
+          "name": "first-paint",
+          "ms": 308
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 308
+        }
+      ]
+    },
+    {
+      "mode": "package",
+      "height": 844,
+      "atLoad": 287206,
+      "decoded": 289073,
+      "encoded": 289073,
+      "transfer": 295973,
+      "scripts": 23,
+      "totalDecoded": 413438,
+      "totalEncoded": 413438,
+      "totalTransfer": 423038,
+      "allResources": [
+        {
+          "path": "/js/theme.js",
+          "initiator": "script",
+          "decoded": 1478,
+          "encoded": 1478,
+          "transfer": 1778
+        },
+        {
+          "path": "/css/variables.css",
+          "initiator": "link",
+          "decoded": 317,
+          "encoded": 317,
+          "transfer": 617
+        },
+        {
+          "path": "/css/reset.css",
+          "initiator": "link",
+          "decoded": 29,
+          "encoded": 29,
+          "transfer": 329
+        },
+        {
+          "path": "/css/base.css",
+          "initiator": "link",
+          "decoded": 1659,
+          "encoded": 1659,
+          "transfer": 1959
+        },
+        {
+          "path": "/css/layout.css",
+          "initiator": "link",
+          "decoded": 9224,
+          "encoded": 9224,
+          "transfer": 9524
+        },
+        {
+          "path": "/css/components.css",
+          "initiator": "link",
+          "decoded": 14837,
+          "encoded": 14837,
+          "transfer": 15137
+        },
+        {
+          "path": "/css/companion.css",
+          "initiator": "link",
+          "decoded": 49657,
+          "encoded": 49657,
+          "transfer": 49957
+        },
+        {
+          "path": "/css/account.css",
+          "initiator": "link",
+          "decoded": 3975,
+          "encoded": 3975,
+          "transfer": 4275
+        },
+        {
+          "path": "/css/theme.css",
+          "initiator": "link",
+          "decoded": 3908,
+          "encoded": 3908,
+          "transfer": 4208
+        },
+        {
+          "path": "/js/bible/library.js",
+          "initiator": "script",
+          "decoded": 13912,
+          "encoded": 13912,
+          "transfer": 14212
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "initiator": "script",
+          "decoded": 13667,
+          "encoded": 13667,
+          "transfer": 13967
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "initiator": "script",
+          "decoded": 12867,
+          "encoded": 12867,
+          "transfer": 13167
+        },
+        {
+          "path": "/js/bible/data.js",
+          "initiator": "script",
+          "decoded": 11344,
+          "encoded": 11344,
+          "transfer": 11644
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "initiator": "script",
+          "decoded": 8236,
+          "encoded": 8236,
+          "transfer": 8536
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "initiator": "script",
+          "decoded": 1029,
+          "encoded": 1029,
+          "transfer": 1329
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "initiator": "script",
+          "decoded": 6249,
+          "encoded": 6249,
+          "transfer": 6549
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "initiator": "script",
+          "decoded": 4491,
+          "encoded": 4491,
+          "transfer": 4791
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "initiator": "script",
+          "decoded": 22882,
+          "encoded": 22882,
+          "transfer": 23182
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "initiator": "script",
+          "decoded": 7981,
+          "encoded": 7981,
+          "transfer": 8281
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "initiator": "script",
+          "decoded": 91008,
+          "encoded": 91008,
+          "transfer": 91308
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "initiator": "script",
+          "decoded": 11181,
+          "encoded": 11181,
+          "transfer": 11481
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "initiator": "script",
+          "decoded": 5225,
+          "encoded": 5225,
+          "transfer": 5525
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "initiator": "script",
+          "decoded": 3687,
+          "encoded": 3687,
+          "transfer": 3987
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "initiator": "script",
+          "decoded": 14735,
+          "encoded": 14735,
+          "transfer": 15035
+        },
+        {
+          "path": "/js/app.js",
+          "initiator": "script",
+          "decoded": 33829,
+          "encoded": 33829,
+          "transfer": 34129
+        },
+        {
+          "path": "/js/auth/config.js",
+          "initiator": "script",
+          "decoded": 2183,
+          "encoded": 2183,
+          "transfer": 2483
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "initiator": "script",
+          "decoded": 3411,
+          "encoded": 3411,
+          "transfer": 3711
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "initiator": "script",
+          "decoded": 12177,
+          "encoded": 12177,
+          "transfer": 12477
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "initiator": "script",
+          "decoded": 3081,
+          "encoded": 3081,
+          "transfer": 3381
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "initiator": "script",
+          "decoded": 2553,
+          "encoded": 2553,
+          "transfer": 2853
+        },
+        {
+          "path": "/css2",
+          "initiator": "link",
+          "decoded": 0,
+          "encoded": 0,
+          "transfer": 0
+        },
+        {
+          "path": "/js/home-discovery.js",
+          "initiator": "script",
+          "decoded": 1867,
+          "encoded": 1867,
+          "transfer": 2167
+        },
+        {
+          "path": "/js/home-discovery-catalog.json",
+          "initiator": "fetch",
+          "decoded": 40759,
+          "encoded": 40759,
+          "transfer": 41059
+        }
+      ],
+      "eager": 0,
+      "paints": [
+        {
+          "name": "first-paint",
+          "ms": 308
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 308
+        }
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "numbers",
+        "chapter": 21,
+        "verse": 20,
+        "word": "moab"
+      },
+      "coldMilliseconds": 311,
+      "warm": {
+        "samples": [
+          61,
+          26,
+          24,
+          56,
+          24
+        ],
+        "median": 26,
+        "p95": 61
+      },
+      "dataRequests": 9,
+      "decoded": 695412,
+      "encoded": 695412,
+      "transfer": 698112,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/original-language/numbers/21.json",
+          "decoded": 575577,
+          "encoded": 575577,
+          "transfer": 575877,
+          "duration": 6
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 1763,
+          "transfer": 2063,
+          "duration": 2.3999999910593033
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/web/numbers/21.json",
+          "decoded": 2179,
+          "encoded": 2179,
+          "transfer": 2479,
+          "duration": 2.7000000029802322
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 13890,
+          "transfer": 14190,
+          "duration": 2.7000000029802322
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 36378,
+          "transfer": 36678,
+          "duration": 4.0999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/corpus/numbers/21.json",
+          "decoded": 7380,
+          "encoded": 7380,
+          "transfer": 7680,
+          "duration": 2.5999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 24398,
+          "transfer": 24698,
+          "duration": 2.199999988079071
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 7316,
+          "transfer": 7616,
+          "duration": 2.7999999970197678
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 26531,
+          "transfer": 26831,
+          "duration": 2.5
+        }
+      ]
+    },
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "kjv",
+        "book": "jeremiah",
+        "chapter": 10,
+        "verse": 11,
+        "word": "heavens"
+      },
+      "coldMilliseconds": 216,
+      "warm": {
+        "samples": [
+          51,
+          53,
+          26,
+          39,
+          29
+        ],
+        "median": 39,
+        "p95": 53
+      },
+      "dataRequests": 8,
+      "decoded": 372237,
+      "encoded": 372237,
+      "transfer": 374637,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/original-language/jeremiah/10.json",
+          "decoded": 37898,
+          "encoded": 37898,
+          "transfer": 38198,
+          "duration": 3.2999999970197678
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/kjv-catalog-route/index.json",
+          "decoded": 111664,
+          "encoded": 111664,
+          "transfer": 111964,
+          "duration": 2.7999999970197678
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 36378,
+          "transfer": 36678,
+          "duration": 2.8999999910593033
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/kjv-phrases/jeremiah/10.json",
+          "decoded": 4559,
+          "encoded": 4559,
+          "transfer": 4859,
+          "duration": 2.7999999970197678
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+          "decoded": 123493,
+          "encoded": 123493,
+          "transfer": 123793,
+          "duration": 4.4000000059604645
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 24398,
+          "transfer": 24698,
+          "duration": 4.899999991059303
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 7316,
+          "transfer": 7616,
+          "duration": 2.2999999970197678
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 26531,
+          "transfer": 26831,
+          "duration": 2.5999999940395355
+        }
+      ]
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "numbers",
+        "chapter": 21,
+        "verse": 20,
+        "word": "moab"
+      },
+      "coldMilliseconds": 219,
+      "warm": {
+        "samples": [
+          22,
+          61,
+          24,
+          53,
+          44
+        ],
+        "median": 44,
+        "p95": 61
+      },
+      "dataRequests": 3,
+      "decoded": 662863,
+      "encoded": 662863,
+      "transfer": 663763,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/original-language/numbers/21.json",
+          "decoded": 575577,
+          "encoded": 575577,
+          "transfer": 575877,
+          "duration": 5.200000002980232
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/chapter-packages/v1/index.json",
+          "decoded": 13465,
+          "encoded": 13465,
+          "transfer": 13765,
+          "duration": 2.5
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+          "decoded": 73821,
+          "encoded": 73821,
+          "transfer": 74121,
+          "duration": 2.3999999910593033
+        }
+      ]
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "kjv",
+        "book": "jeremiah",
+        "chapter": 10,
+        "verse": 11,
+        "word": "heavens"
+      },
+      "coldMilliseconds": 190,
+      "warm": {
+        "samples": [
+          27,
+          35,
+          33,
+          22,
+          51
+        ],
+        "median": 33,
+        "p95": 51
+      },
+      "dataRequests": 3,
+      "decoded": 425367,
+      "encoded": 425367,
+      "transfer": 426267,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/original-language/jeremiah/10.json",
+          "decoded": 37898,
+          "encoded": 37898,
+          "transfer": 38198,
+          "duration": 3.5
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/chapter-packages/v1/index.json",
+          "decoded": 13465,
+          "encoded": 13465,
+          "transfer": 13765,
+          "duration": 2.199999988079071
+        },
+        {
+          "name": "http://127.0.0.1:64039/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+          "decoded": 374004,
+          "encoded": 374004,
+          "transfer": 374304,
+          "duration": 3.5
+        }
+      ]
+    }
+  ],
+  "offline": [
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "numbers",
+        "chapter": 21,
+        "verse": 20,
+        "word": "moab"
+      },
+      "samples": [
+        128,
+        42,
+        41
+      ],
+      "median": 42,
+      "p95": 128
+    },
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "kjv",
+        "book": "jeremiah",
+        "chapter": 10,
+        "verse": 11,
+        "word": "heavens"
+      },
+      "samples": [
+        109,
+        21,
+        39
+      ],
+      "median": 39,
+      "p95": 109
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "numbers",
+        "chapter": 21,
+        "verse": 20,
+        "word": "moab"
+      },
+      "samples": [
+        134,
+        21,
+        40
+      ],
+      "median": 40,
+      "p95": 134
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "kjv",
+        "book": "jeremiah",
+        "chapter": 10,
+        "verse": 11,
+        "word": "heavens"
+      },
+      "samples": [
+        69,
+        37,
+        22
+      ],
+      "median": 37,
+      "p95": 69
+    }
+  ],
+  "cache": [
+    {
+      "mode": "legacy",
+      "entries": 13,
+      "logicalDecodedBytes": 973026,
+      "rows": [
+        {
+          "path": "/data/word-study/original-language/numbers/21.json",
+          "decodedBytes": 575577
+        },
+        {
+          "path": "/data/word-study/alignment/web/index.json",
+          "decodedBytes": 1763
+        },
+        {
+          "path": "/data/word-study/alignment/web/numbers/21.json",
+          "decodedBytes": 2179
+        },
+        {
+          "path": "/data/word-study/alignment/editions/index.json",
+          "decodedBytes": 13890
+        },
+        {
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "decodedBytes": 36378
+        },
+        {
+          "path": "/data/word-study/alignment/corpus/numbers/21.json",
+          "decodedBytes": 7380
+        },
+        {
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "decodedBytes": 24398
+        },
+        {
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "decodedBytes": 7316
+        },
+        {
+          "path": "/data/word-study/alignment/growth/index.json",
+          "decodedBytes": 26531
+        },
+        {
+          "path": "/data/word-study/original-language/jeremiah/10.json",
+          "decodedBytes": 37898
+        },
+        {
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "decodedBytes": 111664
+        },
+        {
+          "path": "/data/word-study/alignment/kjv-phrases/jeremiah/10.json",
+          "decodedBytes": 4559
+        },
+        {
+          "path": "/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+          "decodedBytes": 123493
+        }
+      ],
+      "storageEstimate": {
+        "quota": 3242096328,
+        "usage": 20870856,
+        "usageDetails": {
+          "caches": 20825492,
+          "serviceWorkerRegistrations": 45364
+        }
+      },
+      "installationRequests": [
+        "/sw.js",
+        "/js/bible/translation-manifest.js",
+        "/js/pwa/translation-cache-protocol.js",
+        "/",
+        "/offline",
+        "/manifest.webmanifest",
+        "/images/icons/icon-192.png",
+        "/images/icons/icon-512.png",
+        "/images/icons/icon-maskable-512.png",
+        "/images/icons/apple-touch-icon.png",
+        "/css/variables.css",
+        "/css/reset.css",
+        "/css/base.css",
+        "/css/layout.css",
+        "/css/components.css",
+        "/css/companion.css",
+        "/css/account.css",
+        "/css/theme.css",
+        "/js/theme.js",
+        "/js/bible/library.js",
+        "/js/bible/translation-manifest.js",
+        "/js/bible/canon.js",
+        "/js/bible/data.js",
+        "/js/bible/translation-loader.js",
+        "/js/storage/local-provider.js",
+        "/js/storage/user-data.js",
+        "/js/bible/speech.js",
+        "/js/bible/cloud-tts.js",
+        "/js/word-study/loader.js",
+        "/js/word-study/provider.js",
+        "/js/word-study/original-language-provider.js",
+        "/js/word-study/local-provider.js",
+        "/js/word-study/sense-selector.js",
+        "/js/word-study/dictionary-provider.js",
+        "/js/word-study/controller.js",
+        "/js/word-study/alignment.js",
+        "/js/bible/reader.js",
+        "/js/bible/translation-picker.js",
+        "/js/bible/scripture-picker.js",
+        "/js/bible/compare-loader.js",
+        "/js/bible/compare.js",
+        "/js/bible/reading-journey.js",
+        "/js/bible/plans.js",
+        "/js/app.js",
+        "/js/home-commandments.js",
+        "/js/home-discovery.js",
+        "/js/home-discovery-catalog.json",
+        "/js/auth/config.js",
+        "/js/auth/loader.js",
+        "/js/auth/supabase-provider.js",
+        "/js/auth/auth.js",
+        "/js/auth/account-ui.js",
+        "/js/pwa/offline-translations-loader.js",
+        "/js/pwa/offline-translations.js",
+        "/js/pwa/register.js",
+        "/",
+        "/js/bible/web.js",
+        "/js/bible/kjv.js",
+        "/data/word-study/original-language/numbers/21.json",
+        "/data/word-study/alignment/web/index.json",
+        "/data/word-study/alignment/web/numbers/21.json",
+        "/data/word-study/alignment/editions/index.json",
+        "/data/word-study/alignment/corpus/index.json",
+        "/data/word-study/alignment/corpus/numbers/21.json",
+        "/data/word-study/alignment/extensions/index.json",
+        "/data/word-study/alignment/continuations/index.json",
+        "/data/word-study/alignment/growth/index.json",
+        "/data/word-study/original-language/jeremiah/10.json",
+        "/data/word-study/alignment/kjv-catalog-route/index.json",
+        "/data/word-study/alignment/kjv-phrases/jeremiah/10.json",
+        "/data/word-study/alignment/kjv-reviewed/jeremiah/10.json",
+        "/",
+        "/data/word-study/original-language/numbers/21.json",
+        "/data/word-study/alignment/web/index.json",
+        "/data/word-study/alignment/web/numbers/21.json",
+        "/data/word-study/alignment/editions/index.json",
+        "/data/word-study/alignment/corpus/index.json",
+        "/data/word-study/alignment/corpus/numbers/21.json",
+        "/data/word-study/alignment/extensions/index.json",
+        "/data/word-study/alignment/continuations/index.json",
+        "/data/word-study/alignment/growth/index.json",
+        "/data/word-study/original-language/jeremiah/10.json",
+        "/data/word-study/alignment/kjv-catalog-route/index.json",
+        "/data/word-study/alignment/kjv-phrases/jeremiah/10.json",
+        "/data/word-study/alignment/kjv-reviewed/jeremiah/10.json"
+      ]
+    },
+    {
+      "mode": "package",
+      "entries": 5,
+      "logicalDecodedBytes": 1074765,
+      "rows": [
+        {
+          "path": "/data/word-study/original-language/numbers/21.json",
+          "decodedBytes": 575577
+        },
+        {
+          "path": "/data/word-study/chapter-packages/v1/index.json",
+          "decodedBytes": 13465
+        },
+        {
+          "path": "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+          "decodedBytes": 73821
+        },
+        {
+          "path": "/data/word-study/original-language/jeremiah/10.json",
+          "decodedBytes": 37898
+        },
+        {
+          "path": "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+          "decodedBytes": 374004
+        }
+      ],
+      "storageEstimate": {
+        "quota": 4315934241,
+        "usage": 20966945,
+        "usageDetails": {
+          "caches": 20921581,
+          "serviceWorkerRegistrations": 45364
+        }
+      },
+      "installationRequests": [
+        "/sw.js",
+        "/js/bible/translation-manifest.js",
+        "/js/pwa/translation-cache-protocol.js",
+        "/",
+        "/offline",
+        "/manifest.webmanifest",
+        "/images/icons/icon-192.png",
+        "/images/icons/icon-512.png",
+        "/images/icons/icon-maskable-512.png",
+        "/images/icons/apple-touch-icon.png",
+        "/css/variables.css",
+        "/css/reset.css",
+        "/css/base.css",
+        "/css/layout.css",
+        "/css/components.css",
+        "/css/companion.css",
+        "/css/account.css",
+        "/css/theme.css",
+        "/js/theme.js",
+        "/js/bible/library.js",
+        "/js/bible/translation-manifest.js",
+        "/js/bible/canon.js",
+        "/js/bible/data.js",
+        "/js/bible/translation-loader.js",
+        "/js/storage/local-provider.js",
+        "/js/storage/user-data.js",
+        "/js/bible/speech.js",
+        "/js/bible/cloud-tts.js",
+        "/js/word-study/loader.js",
+        "/js/word-study/provider.js",
+        "/js/word-study/original-language-provider.js",
+        "/js/word-study/local-provider.js",
+        "/js/word-study/sense-selector.js",
+        "/js/word-study/dictionary-provider.js",
+        "/js/word-study/controller.js",
+        "/js/word-study/alignment.js",
+        "/js/bible/reader.js",
+        "/js/bible/translation-picker.js",
+        "/js/bible/scripture-picker.js",
+        "/js/bible/compare-loader.js",
+        "/js/bible/compare.js",
+        "/js/bible/reading-journey.js",
+        "/js/bible/plans.js",
+        "/js/app.js",
+        "/js/home-commandments.js",
+        "/js/home-discovery.js",
+        "/js/home-discovery-catalog.json",
+        "/js/auth/config.js",
+        "/js/auth/loader.js",
+        "/js/auth/supabase-provider.js",
+        "/js/auth/auth.js",
+        "/js/auth/account-ui.js",
+        "/js/pwa/offline-translations-loader.js",
+        "/js/pwa/offline-translations.js",
+        "/js/pwa/register.js",
+        "/",
+        "/js/bible/web.js",
+        "/js/bible/kjv.js",
+        "/data/word-study/original-language/numbers/21.json",
+        "/data/word-study/chapter-packages/v1/index.json",
+        "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+        "/data/word-study/original-language/jeremiah/10.json",
+        "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json",
+        "/",
+        "/data/word-study/original-language/numbers/21.json",
+        "/data/word-study/chapter-packages/v1/index.json",
+        "/data/word-study/chapter-packages/v1/web/numbers/21-286392aa75e96c74.json",
+        "/data/word-study/original-language/jeremiah/10.json",
+        "/data/word-study/chapter-packages/v1/kjv/jeremiah/10-0370879f42b00c9f.json"
+      ]
+    }
+  ],
+  "limitations": "Single-machine Chromium laboratory samples; warm and offline n=5/n=3 per passage. Resource Timing transfer sizes and logical decoded CacheStorage bytes are distinct from physical disk usage. No linguistic approval or physical Android acceptance."
+}

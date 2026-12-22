@@ -1,0 +1,40 @@
+{
+  "deploymentId": "49a99d97-dfc2-4f9b-bf1c-bdc02e8964f6",
+  "environment": "preview",
+  "url": "https://49a99d97.god4-us.pages.dev",
+  "createdOn": "2026-12-20T01:51:04.458573Z",
+  "trigger": "ad_hoc",
+  "metadata": {
+    "branch": "feature/word-study-genesis-alignment",
+    "commit_hash": "73fbd9304800022209d30098fa98795ba6cf975a",
+    "commit_message": "Shell 129 positional WEB development preview",
+    "commit_dirty": true
+  },
+  "topLevelFields": [
+    "id",
+    "short_id",
+    "project_id",
+    "project_name",
+    "environment",
+    "url",
+    "created_on",
+    "modified_on",
+    "latest_stage",
+    "deployment_trigger",
+    "stages",
+    "build_config",
+    "source",
+    "env_vars",
+    "services",
+    "compatibility_date",
+    "compatibility_flags",
+    "build_image_major_version",
+    "usage_model",
+    "aliases",
+    "is_skipped",
+    "production_branch",
+    "files",
+    "uses_functions"
+  ],
+  "manifestAvailable": true
+}

@@ -1,0 +1,152 @@
+{
+  "snapshots": {
+    "accepted124": {
+      "entries": 5,
+      "logicalBytes": 274054,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/ruth/2.json",
+          "bytes": 36623
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-9fc6b168da76c79c.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-2f3bb8bf4f707169.json",
+          "bytes": 21174
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1581
+        }
+      ]
+    },
+    "offline125BeforeNewData": {
+      "entries": 5,
+      "logicalBytes": 274054,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/ruth/2.json",
+          "bytes": 36623
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-9fc6b168da76c79c.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-2f3bb8bf4f707169.json",
+          "bytes": 21174
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1581
+        }
+      ]
+    },
+    "new125Committed": {
+      "entries": 7,
+      "logicalBytes": 541083,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/ruth/2.json",
+          "bytes": 36623
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-9fc6b168da76c79c.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-2f3bb8bf4f707169.json",
+          "bytes": 21174
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-209d557da75f531c.json",
+          "bytes": 265444
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1581
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1585
+        }
+      ]
+    },
+    "explicitPrevious124": {
+      "entries": 7,
+      "logicalBytes": 541083,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/ruth/2.json",
+          "bytes": 36623
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-9fc6b168da76c79c.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-2f3bb8bf4f707169.json",
+          "bytes": 21174
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-209d557da75f531c.json",
+          "bytes": 265444
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1581
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1585
+        }
+      ]
+    }
+  },
+  "qualification": "Compatible 125 client preserves prior 124 package graph. New Ruth coverage is available offline only after successful online package admission. Explicit previous generation intentionally restores old Ruth coverage, without erasing the current generation.",
+  "unchangedShell122ClientSupportsV2": false,
+  "unchangedShell124NewGenerationSupport": "Not asserted; this test installs the compatible Shell 125 reader before new package admission.",
+  "testEvidence": "Final local release run: accepted 124 package-only data survives offline 125 upgrade, refresh and previous-generation rollback"
+}

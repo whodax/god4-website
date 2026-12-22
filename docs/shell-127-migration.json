@@ -1,0 +1,519 @@
+{
+  "snapshots": {
+    "old126ConsolidatedOnline": {
+      "logicalBytes": 920217,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/genesis/1.json",
+          "bytes": 406174
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "bytes": 111664
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-convergence/genesis/1.json",
+          "bytes": 498
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-phrases/genesis/1.json",
+          "bytes": 18761
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-reviewed/genesis/1.json",
+          "bytes": 136559
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/genesis/1.json",
+          "bytes": 1489
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "bytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "bytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "bytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-context/genesis/1.json",
+          "bytes": 136559
+        }
+      ]
+    },
+    "old126ConsolidatedOffline": {
+      "logicalBytes": 920217,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/genesis/1.json",
+          "bytes": 406174
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "bytes": 111664
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-convergence/genesis/1.json",
+          "bytes": 498
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-phrases/genesis/1.json",
+          "bytes": 18761
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-reviewed/genesis/1.json",
+          "bytes": 136559
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/genesis/1.json",
+          "bytes": 1489
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "bytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "bytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "bytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-context/genesis/1.json",
+          "bytes": 136559
+        }
+      ]
+    },
+    "accepted126": {
+      "logicalBytes": 2368509,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/leviticus/13.json",
+          "bytes": 1088393
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/genesis/1.json",
+          "bytes": 398792
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "bytes": 111664
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-convergence/genesis/1.json",
+          "bytes": 498
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-phrases/genesis/1.json",
+          "bytes": 18761
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-reviewed/genesis/1.json",
+          "bytes": 131300
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/genesis/1.json",
+          "bytes": 1489
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "bytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "bytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "bytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-context/genesis/1.json",
+          "bytes": 5261
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-4cd12fe9a4b0473e.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/leviticus/13-7fc487cb208388ee.json",
+          "bytes": 63154
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 226008
+        }
+      ]
+    },
+    "offline127BeforeAdmission": {
+      "logicalBytes": 2368509,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/leviticus/13.json",
+          "bytes": 1088393
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/genesis/1.json",
+          "bytes": 398792
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "bytes": 111664
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-convergence/genesis/1.json",
+          "bytes": 498
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-phrases/genesis/1.json",
+          "bytes": 18761
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-reviewed/genesis/1.json",
+          "bytes": 131300
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/genesis/1.json",
+          "bytes": 1489
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "bytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "bytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "bytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-context/genesis/1.json",
+          "bytes": 5261
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-4cd12fe9a4b0473e.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/leviticus/13-7fc487cb208388ee.json",
+          "bytes": 63154
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 226008
+        }
+      ]
+    },
+    "current127Admitted": {
+      "logicalBytes": 2677709,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/genesis/1.json",
+          "bytes": 398792
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "bytes": 111664
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-convergence/genesis/1.json",
+          "bytes": 498
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-phrases/genesis/1.json",
+          "bytes": 18761
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-reviewed/genesis/1.json",
+          "bytes": 131300
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/genesis/1.json",
+          "bytes": 1489
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "bytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "bytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "bytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-context/genesis/1.json",
+          "bytes": 5261
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/leviticus/13.json",
+          "bytes": 1088393
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-4cd12fe9a4b0473e.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/leviticus/13-7fc487cb208388ee.json",
+          "bytes": 63154
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/leviticus/13-dd4934eb25fbc792.json",
+          "bytes": 80848
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 226008
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 228352
+        }
+      ]
+    },
+    "previous126Recovery": {
+      "logicalBytes": 2677709,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/genesis/1.json",
+          "bytes": 398792
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-catalog-route/index.json",
+          "bytes": 111664
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-convergence/genesis/1.json",
+          "bytes": 498
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-phrases/genesis/1.json",
+          "bytes": 18761
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-reviewed/genesis/1.json",
+          "bytes": 131300
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/genesis/1.json",
+          "bytes": 1489
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "bytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "bytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "bytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/kjv-context/genesis/1.json",
+          "bytes": 5261
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/leviticus/13.json",
+          "bytes": 1088393
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-4cd12fe9a4b0473e.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/leviticus/13-7fc487cb208388ee.json",
+          "bytes": 63154
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/leviticus/13-dd4934eb25fbc792.json",
+          "bytes": 80848
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 226008
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 228352
+        }
+      ]
+    }
+  },
+  "old126ClientConsolidatedHttp": true,
+  "multipleTabsRetainAcceptedCoverage": true,
+  "sourceFilesRetained": true,
+  "redirectedContextRequests": 2,
+  "unchangedShell122SupportsV2": false
+}

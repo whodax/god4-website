@@ -1,0 +1,123 @@
+{
+  "preview": "https://e6ee391c.god4-us.pages.dev",
+  "runtime": "c33a8dabae3035fe1568878e746552010c7bd2fd",
+  "checked": 15889,
+  "matched": 15889,
+  "failures": [],
+  "manifestSha256": "0243f4eb62f464d181b8dfc3f454a7b3f5abaa995e59cf7e15f24743d07fe6b9",
+  "robots": "noindex",
+  "exposure": [
+    {
+      "route": "/tools/build-runtime.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-kjv-catalog-route.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-book-reviews/genesis.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-alignment.unit.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-110-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-119-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-120-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/word-study-book-reviews/ezekiel.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/AGENTS.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/workers/tts-rate-limit/worker.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/functions/api/tts.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/package.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/wrangler.toml",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/.git/config",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/does-not-exist",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/api/tts",
+      "status": 405,
+      "bytes": 21,
+      "custom404": false,
+      "json": true
+    }
+  ]
+}

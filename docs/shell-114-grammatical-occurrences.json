@@ -1,0 +1,4526 @@
+{
+  "candidates": 119,
+  "decisions": [
+    {
+      "book": "judges",
+      "ref": "1:16",
+      "ordinal": 20,
+      "term": "the",
+      "before": [
+        "20",
+        "0",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the descendants."
+      ],
+      "after": [
+        "20",
+        "8",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the descendants, at native position 8."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the descendants.",
+      "text": "And the children of the Kenite, Moses’ father in law, went up out of the city of palm trees with the children of Judah into the wilderness of Judah, which [lieth] in the south of Arad; and they went and dwelt among the people.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "1:16",
+      "ordinal": 22,
+      "term": "of",
+      "before": [
+        "22",
+        "0",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the descendants."
+      ],
+      "after": [
+        "22",
+        "8",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the descendants, at native position 8."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the descendants.",
+      "text": "And the children of the Kenite, Moses’ father in law, went up out of the city of palm trees with the children of Judah into the wilderness of Judah, which [lieth] in the south of Arad; and they went and dwelt among the people.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "1:21",
+      "ordinal": 23,
+      "term": "in",
+      "before": [
+        "23",
+        "3",
+        "grammar",
+        "Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is Jerusalem."
+      ],
+      "after": [
+        "23",
+        "13",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is in Jerusalem, at native position 13."
+      ],
+      "host": 24,
+      "native": {
+        "tokenIndex": 13,
+        "surface": "בִּ/יר֣וּשָׁלִַ֔ם",
+        "strongsNumber": "H3389",
+        "morphology": "HR/Np",
+        "language": "hebrew"
+      },
+      "definition": "Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is Jerusalem.",
+      "text": "And the children of Benjamin did not drive out the Jebusites that inhabited Jerusalem; but the Jebusites dwell with the children of Benjamin in Jerusalem unto this day.",
+      "verifiedNative": [
+        {
+          "position": 13,
+          "tokenIndex": 13,
+          "surface": "בִּ/יר֣וּשָׁלִַ֔ם",
+          "strongsNumber": "H3389",
+          "morphology": "HR/Np",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "4:10",
+      "ordinal": 9,
+      "term": "he",
+      "before": [
+        "9",
+        "12",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and she went up."
+      ],
+      "after": [
+        "9",
+        "7",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is and it went up, at native position 7."
+      ],
+      "host": 10,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וַ/יַּ֣עַל",
+        "strongsNumber": "H5927",
+        "morphology": "HC/Vqw3ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is and she went up.",
+      "text": "And Barak called Zebulun and Naphtali to Kedesh; and he went up with ten thousand men at his feet: and Deborah went up with him.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וַ/יַּ֣עַל",
+          "strongsNumber": "H5927",
+          "morphology": "HC/Vqw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "4:10",
+      "ordinal": 8,
+      "term": "and",
+      "before": [
+        "8",
+        "12",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and she went up."
+      ],
+      "after": [
+        "8",
+        "7",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and it went up, at native position 7."
+      ],
+      "host": 10,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וַ/יַּ֣עַל",
+        "strongsNumber": "H5927",
+        "morphology": "HC/Vqw3ms",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and she went up.",
+      "text": "And Barak called Zebulun and Naphtali to Kedesh; and he went up with ten thousand men at his feet: and Deborah went up with him.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וַ/יַּ֣עַל",
+          "strongsNumber": "H5927",
+          "morphology": "HC/Vqw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "4:21",
+      "ordinal": 10,
+      "term": "and",
+      "before": [
+        "10",
+        "0",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and she took."
+      ],
+      "after": [
+        "10",
+        "7",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and she put, at native position 7."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וַ/תָּ֧שֶׂם",
+        "strongsNumber": "H7760",
+        "morphology": "HC/Vqw3fs",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and she took.",
+      "text": "Then Jael Heber’s wife took a nail of the tent, and took an hammer in her hand, and went softly unto him, and smote the nail into his temples, and fastened it into the ground: for he was fast asleep and weary. So he died.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וַ/תָּ֧שֶׂם",
+          "strongsNumber": "H7760",
+          "morphology": "HC/Vqw3fs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "4:24",
+      "ordinal": 23,
+      "term": "of",
+      "before": [
+        "23",
+        "9",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Canaan."
+      ],
+      "after": [
+        "23",
+        "16",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Canaan, at native position 16."
+      ],
+      "host": 24,
+      "native": {
+        "tokenIndex": 16,
+        "surface": "כְּנָֽעַן",
+        "strongsNumber": "H3667",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of Canaan.",
+      "text": "And the hand of the children of Israel prospered, and prevailed against Jabin the king of Canaan, until they had destroyed Jabin king of Canaan.",
+      "verifiedNative": [
+        {
+          "position": 16,
+          "tokenIndex": 16,
+          "surface": "כְּנָֽעַן",
+          "strongsNumber": "H3667",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "5:7",
+      "ordinal": 6,
+      "term": "they",
+      "before": [
+        "6",
+        "0",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they ceased."
+      ],
+      "after": [
+        "6",
+        "3",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is they ceased, at native position 3."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 3,
+        "surface": "חָדֵ֑לּוּ",
+        "strongsNumber": "H2308",
+        "morphology": "HVqp3cp",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they ceased.",
+      "text": "[The inhabitants of] the villages ceased, they ceased in Israel, until that I Deborah arose, that I arose a mother in Israel.",
+      "verifiedNative": [
+        {
+          "position": 3,
+          "tokenIndex": 3,
+          "surface": "חָדֵ֑לּוּ",
+          "strongsNumber": "H2308",
+          "morphology": "HVqp3cp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "6:18",
+      "ordinal": 28,
+      "term": "thou",
+      "before": [
+        "28",
+        "5",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is come I."
+      ],
+      "after": [
+        "28",
+        "16",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is return you, at native position 16."
+      ],
+      "host": 29,
+      "native": {
+        "tokenIndex": 16,
+        "surface": "שׁוּבֶֽ/ךָ",
+        "strongsNumber": "H7725",
+        "morphology": "HVqc/Sp2ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is come I.",
+      "text": "Depart not hence, I pray thee, until I come unto thee, and bring forth my present, and set [it] before thee. And he said, I will tarry until thou come again.",
+      "verifiedNative": [
+        {
+          "position": 16,
+          "tokenIndex": 16,
+          "surface": "שׁוּבֶֽ/ךָ",
+          "strongsNumber": "H7725",
+          "morphology": "HVqc/Sp2ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "6:22",
+      "ordinal": 10,
+      "term": "the",
+      "before": [
+        "10",
+        "9",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is Lord my."
+      ],
+      "after": [
+        "10",
+        "4",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is of Yahweh, at native position 4."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "יְהוָ֖ה",
+        "strongsNumber": "H3068",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is Lord my.",
+      "text": "And when Gideon perceived that he [was] an angel of the LORD, Gideon said, Alas, O Lord GOD! for because I have seen an angel of the LORD face to face.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "יְהוָ֖ה",
+          "strongsNumber": "H3068",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "6:22",
+      "ordinal": 9,
+      "term": "of",
+      "before": [
+        "9",
+        "9",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is Lord my."
+      ],
+      "after": [
+        "9",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Yahweh, at native position 4."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "יְהוָ֖ה",
+        "strongsNumber": "H3068",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is Lord my.",
+      "text": "And when Gideon perceived that he [was] an angel of the LORD, Gideon said, Alas, O Lord GOD! for because I have seen an angel of the LORD face to face.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "יְהוָ֖ה",
+          "strongsNumber": "H3068",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "8:24",
+      "ordinal": 21,
+      "term": "of",
+      "before": [
+        "21",
+        "12",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is earrings."
+      ],
+      "after": [
+        "21",
+        "9",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is (the) earring, at native position 9."
+      ],
+      "host": 20,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "נֶ֣זֶם",
+        "strongsNumber": "H5141",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is earrings.",
+      "text": "And Gideon said unto them, I would desire a request of you, that ye would give me every man the earrings of his prey. (For they had golden earrings, because they [were] Ishmaelites.)",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "נֶ֣זֶם",
+          "strongsNumber": "H5141",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "9:48",
+      "ordinal": 33,
+      "term": "and",
+      "before": [
+        "33",
+        "9",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and he took."
+      ],
+      "after": [
+        "33",
+        "17",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and he lifted it up, at native position 17."
+      ],
+      "host": 34,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "וַ/יִּ֨שָּׂאֶ֔/הָ",
+        "strongsNumber": "H5375",
+        "morphology": "HC/Vqw3ms/Sp3fs",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and he took.",
+      "text": "And Abimelech gat him up to mount Zalmon, he and all the people that [were] with him; and Abimelech took an axe in his hand, and cut down a bough from the trees, and took it, and laid [it] on his shoulder, and said unto the people that [were] with him, What ye have seen me do, make haste, [and] do as I [have done].",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "וַ/יִּ֨שָּׂאֶ֔/הָ",
+          "strongsNumber": "H5375",
+          "morphology": "HC/Vqw3ms/Sp3fs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "10:7",
+      "ordinal": 22,
+      "term": "the",
+      "before": [
+        "22",
+        "5",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is in the hand."
+      ],
+      "after": [
+        "22",
+        "7",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is and in the hand, at native position 7."
+      ],
+      "host": 23,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וּ/בְ/יַ֖ד",
+        "strongsNumber": "H3027",
+        "morphology": "HC/R/Ncbsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is in the hand.",
+      "text": "And the anger of the LORD was hot against Israel, and he sold them into the hands of the Philistines, and into the hands of the children of Ammon.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וּ/בְ/יַ֖ד",
+          "strongsNumber": "H3027",
+          "morphology": "HC/R/Ncbsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "10:7",
+      "ordinal": 21,
+      "term": "into",
+      "before": [
+        "21",
+        "5",
+        "grammar",
+        "Expresses into as the grammatical relation or modifier of the linked expression. Here the source expression is in the hand."
+      ],
+      "after": [
+        "21",
+        "7",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and in the hand, at native position 7."
+      ],
+      "host": 23,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וּ/בְ/יַ֖ד",
+        "strongsNumber": "H3027",
+        "morphology": "HC/R/Ncbsc",
+        "language": "hebrew"
+      },
+      "definition": "Expresses into as the grammatical relation or modifier of the linked expression. Here the source expression is in the hand.",
+      "text": "And the anger of the LORD was hot against Israel, and he sold them into the hands of the Philistines, and into the hands of the children of Ammon.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וּ/בְ/יַ֖ד",
+          "strongsNumber": "H3027",
+          "morphology": "HC/R/Ncbsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "10:7",
+      "ordinal": 24,
+      "term": "of",
+      "before": [
+        "24",
+        "5",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is in the hand."
+      ],
+      "after": [
+        "24",
+        "7",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and in the hand, at native position 7."
+      ],
+      "host": 23,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וּ/בְ/יַ֖ד",
+        "strongsNumber": "H3027",
+        "morphology": "HC/R/Ncbsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is in the hand.",
+      "text": "And the anger of the LORD was hot against Israel, and he sold them into the hands of the Philistines, and into the hands of the children of Ammon.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וּ/בְ/יַ֖ד",
+          "strongsNumber": "H3027",
+          "morphology": "HC/R/Ncbsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "13:20",
+      "ordinal": 24,
+      "term": "the",
+      "before": [
+        "24",
+        "2",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the flame."
+      ],
+      "after": [
+        "24",
+        "9",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is in the flame, at native position 9."
+      ],
+      "host": 25,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "בְּ/לַ֣הַב",
+        "strongsNumber": "H3851",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the flame.",
+      "text": "For it came to pass, when the flame went up toward heaven from off the altar, that the angel of the LORD ascended in the flame of the altar. And Manoah and his wife looked on [it], and fell on their faces to the ground.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "בְּ/לַ֣הַב",
+          "strongsNumber": "H3851",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "13:20",
+      "ordinal": 27,
+      "term": "the",
+      "before": [
+        "27",
+        "4",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the altar."
+      ],
+      "after": [
+        "27",
+        "10",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is of the altar, at native position 10."
+      ],
+      "host": 28,
+      "native": {
+        "tokenIndex": 10,
+        "surface": "הַ/מִּזְבֵּ֑חַ",
+        "strongsNumber": "H4196",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the altar.",
+      "text": "For it came to pass, when the flame went up toward heaven from off the altar, that the angel of the LORD ascended in the flame of the altar. And Manoah and his wife looked on [it], and fell on their faces to the ground.",
+      "verifiedNative": [
+        {
+          "position": 10,
+          "tokenIndex": 10,
+          "surface": "הַ/מִּזְבֵּ֑חַ",
+          "strongsNumber": "H4196",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "13:20",
+      "ordinal": 26,
+      "term": "of",
+      "before": [
+        "26",
+        "4",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the altar."
+      ],
+      "after": [
+        "26",
+        "10",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of the altar, at native position 10."
+      ],
+      "host": 28,
+      "native": {
+        "tokenIndex": 10,
+        "surface": "הַ/מִּזְבֵּ֑חַ",
+        "strongsNumber": "H4196",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the altar.",
+      "text": "For it came to pass, when the flame went up toward heaven from off the altar, that the angel of the LORD ascended in the flame of the altar. And Manoah and his wife looked on [it], and fell on their faces to the ground.",
+      "verifiedNative": [
+        {
+          "position": 10,
+          "tokenIndex": 10,
+          "surface": "הַ/מִּזְבֵּ֑חַ",
+          "strongsNumber": "H4196",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "15:5",
+      "ordinal": 28,
+      "term": "the",
+      "before": [
+        "28",
+        "4",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is among the standing grain(s)."
+      ],
+      "after": [
+        "28",
+        "9",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is [the] standing grain, at native position 9."
+      ],
+      "host": 29,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "קָמָ֖ה",
+        "strongsNumber": "H7054",
+        "morphology": "HNcfsa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is among the standing grain(s).",
+      "text": "And when he had set the brands on fire, he let [them] go into the standing corn of the Philistines, and burnt up both the shocks, and also the standing corn, with the vineyards [and] olives.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "קָמָ֖ה",
+          "strongsNumber": "H7054",
+          "morphology": "HNcfsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "16:31",
+      "ordinal": 8,
+      "term": "his",
+      "before": [
+        "8",
+        "16",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is father his."
+      ],
+      "after": [
+        "8",
+        "4",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is his father his, at native position 4."
+      ],
+      "host": 9,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "אָבִי/הוּ֮",
+        "strongsNumber": "H1",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is father his.",
+      "text": "Then his brethren and all the house of his father came down, and took him, and brought [him] up, and buried him between Zorah and Eshtaol in the buryingplace of Manoah his father. And he judged Israel twenty years.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "אָבִי/הוּ֮",
+          "strongsNumber": "H1",
+          "morphology": "HNcmsc/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "16:31",
+      "ordinal": 7,
+      "term": "of",
+      "before": [
+        "7",
+        "16",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is father his."
+      ],
+      "after": [
+        "7",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is his father his, at native position 4."
+      ],
+      "host": 9,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "אָבִי/הוּ֮",
+        "strongsNumber": "H1",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is father his.",
+      "text": "Then his brethren and all the house of his father came down, and took him, and brought [him] up, and buried him between Zorah and Eshtaol in the buryingplace of Manoah his father. And he judged Israel twenty years.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "אָבִי/הוּ֮",
+          "strongsNumber": "H1",
+          "morphology": "HNcmsc/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "18:3",
+      "ordinal": 31,
+      "term": "and",
+      "before": [
+        "31",
+        "14",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is who?."
+      ],
+      "after": [
+        "31",
+        "17",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and what?, at native position 17."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "וּ/מָֽה",
+        "strongsNumber": "H4100",
+        "morphology": "HC/Ti",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is who?.",
+      "text": "When they [were] by the house of Micah, they knew the voice of the young man the Levite: and they turned in thither, and said unto him, Who brought thee hither? and what makest thou in this [place]? and what hast thou here?",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "וּ/מָֽה",
+          "strongsNumber": "H4100",
+          "morphology": "HC/Ti",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "18:3",
+      "ordinal": 38,
+      "term": "and",
+      "before": [
+        "38",
+        "14",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is who?."
+      ],
+      "after": [
+        "38",
+        "21",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and what?, at native position 21."
+      ],
+      "host": 39,
+      "native": {
+        "tokenIndex": 21,
+        "surface": "וּ/מַה",
+        "strongsNumber": "H4100",
+        "morphology": "HC/Ti",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is who?.",
+      "text": "When they [were] by the house of Micah, they knew the voice of the young man the Levite: and they turned in thither, and said unto him, Who brought thee hither? and what makest thou in this [place]? and what hast thou here?",
+      "verifiedNative": [
+        {
+          "position": 21,
+          "tokenIndex": 21,
+          "surface": "וּ/מַה",
+          "strongsNumber": "H4100",
+          "morphology": "HC/Ti",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "18:24",
+      "ordinal": 20,
+      "term": "and",
+      "before": [
+        "20",
+        "3",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is which."
+      ],
+      "after": [
+        "20",
+        "9",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and what?, at native position 9."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וּ/מַה",
+        "strongsNumber": "H4100",
+        "morphology": "HC/Ti",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is which.",
+      "text": "And he said, Ye have taken away my gods which I made, and the priest, and ye are gone away: and what have I more? and what [is] this [that] ye say unto me, What aileth thee?",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וּ/מַה",
+          "strongsNumber": "H4100",
+          "morphology": "HC/Ti",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "18:24",
+      "ordinal": 25,
+      "term": "and",
+      "before": [
+        "25",
+        "3",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is which."
+      ],
+      "after": [
+        "25",
+        "12",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and why?, at native position 12."
+      ],
+      "host": 26,
+      "native": {
+        "tokenIndex": 12,
+        "surface": "וּ/מַה",
+        "strongsNumber": "H4100",
+        "morphology": "HC/Ti",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is which.",
+      "text": "And he said, Ye have taken away my gods which I made, and the priest, and ye are gone away: and what have I more? and what [is] this [that] ye say unto me, What aileth thee?",
+      "verifiedNative": [
+        {
+          "position": 12,
+          "tokenIndex": 12,
+          "surface": "וּ/מַה",
+          "strongsNumber": "H4100",
+          "morphology": "HC/Ti",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "19:23",
+      "ordinal": 1,
+      "term": "the",
+      "before": [
+        "1",
+        "15",
+        "article",
+        "The article identifies the noun or noun phrase as definite in this expression."
+      ],
+      "after": [
+        "1",
+        "2",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the man, at native position 2."
+      ],
+      "host": 2,
+      "native": {
+        "tokenIndex": 2,
+        "surface": "הָ/אִישׁ֙",
+        "strongsNumber": "H376",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+      "text": "And the man, the master of the house, went out unto them, and said unto them, Nay, my brethren, [nay], I pray you, do not [so] wickedly; seeing that this man is come into mine house, do not this folly.",
+      "verifiedNative": [
+        {
+          "position": 2,
+          "tokenIndex": 2,
+          "surface": "הָ/אִישׁ֙",
+          "strongsNumber": "H376",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "19:28",
+      "ordinal": 15,
+      "term": "the",
+      "before": [
+        "15",
+        "10",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the man."
+      ],
+      "after": [
+        "15",
+        "6",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is and he took her, at native position 6."
+      ],
+      "host": 16,
+      "native": {
+        "tokenIndex": 6,
+        "surface": "וַ/יִּקָּחֶ֨/הָ֙",
+        "strongsNumber": "H3947",
+        "morphology": "HC/Vqw3ms/Sp3fs",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the man.",
+      "text": "And he said unto her, Up, and let us be going. But none answered. Then the man took her [up] upon an ass, and the man rose up, and gat him unto his place.",
+      "verifiedNative": [
+        {
+          "position": 6,
+          "tokenIndex": 6,
+          "surface": "וַ/יִּקָּחֶ֨/הָ֙",
+          "strongsNumber": "H3947",
+          "morphology": "HC/Vqw3ms/Sp3fs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "19:30",
+      "ordinal": 19,
+      "term": "the",
+      "before": [
+        "19",
+        "16",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the day."
+      ],
+      "after": [
+        "19",
+        "9",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is (to) from the day, at native position 9."
+      ],
+      "host": 20,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "לְ/מִ/יּ֞וֹם",
+        "strongsNumber": "H3117",
+        "morphology": "HR/R/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the day.",
+      "text": "And it was so, that all that saw it said, There was no such deed done nor seen from the day that the children of Israel came up out of the land of Egypt unto this day: consider of it, take advice, and speak [your minds].",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "לְ/מִ/יּ֞וֹם",
+          "strongsNumber": "H3117",
+          "morphology": "HR/R/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "20:18",
+      "ordinal": 12,
+      "term": "of",
+      "before": [
+        "12",
+        "5",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is by god."
+      ],
+      "after": [
+        "12",
+        "3",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is אֵל֮, at native position 3."
+      ],
+      "host": 13,
+      "native": {
+        "tokenIndex": 3,
+        "surface": "אֵל֮",
+        "strongsNumber": "H1008",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is by god.",
+      "text": "And the children of Israel arose, and went up to the house of God, and asked counsel of God, and said, Which of us shall go up first to the battle against the children of Benjamin? And the LORD said, Judah [shall go up] first.",
+      "verifiedNative": [
+        {
+          "position": 3,
+          "tokenIndex": 3,
+          "surface": "אֵל֮",
+          "strongsNumber": "H1008",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "20:39",
+      "ordinal": 17,
+      "term": "the",
+      "before": [
+        "17",
+        "1",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the man."
+      ],
+      "after": [
+        "17",
+        "8",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is among the man, at native position 8."
+      ],
+      "host": 18,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "בְּ/אִֽישׁ",
+        "strongsNumber": "H376",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the man.",
+      "text": "And when the men of Israel retired in the battle, Benjamin began to smite [and] kill of the men of Israel about thirty persons: for they said, Surely they are smitten down before us, as [in] the first battle.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "בְּ/אִֽישׁ",
+          "strongsNumber": "H376",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "20:39",
+      "ordinal": 16,
+      "term": "of",
+      "before": [
+        "16",
+        "1",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man."
+      ],
+      "after": [
+        "16",
+        "8",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is among the man, at native position 8."
+      ],
+      "host": 18,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "בְּ/אִֽישׁ",
+        "strongsNumber": "H376",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man.",
+      "text": "And when the men of Israel retired in the battle, Benjamin began to smite [and] kill of the men of Israel about thirty persons: for they said, Surely they are smitten down before us, as [in] the first battle.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "בְּ/אִֽישׁ",
+          "strongsNumber": "H376",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "20:39",
+      "ordinal": 19,
+      "term": "of",
+      "before": [
+        "19",
+        "1",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man."
+      ],
+      "after": [
+        "19",
+        "8",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is among the man, at native position 8."
+      ],
+      "host": 18,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "בְּ/אִֽישׁ",
+        "strongsNumber": "H376",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man.",
+      "text": "And when the men of Israel retired in the battle, Benjamin began to smite [and] kill of the men of Israel about thirty persons: for they said, Surely they are smitten down before us, as [in] the first battle.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "בְּ/אִֽישׁ",
+          "strongsNumber": "H376",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "20:48",
+      "ordinal": 46,
+      "term": "they",
+      "before": [
+        "46",
+        "2",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they turned back."
+      ],
+      "after": [
+        "46",
+        "-",
+        "grammar",
+        "They supplies the unnamed people who encountered the cities. The Hebrew describes the cities as found, using a passive participle rather than an explicit pronoun for those people."
+      ],
+      "host": 47,
+      "native": {
+        "tokenIndex": 19,
+        "surface": "הַ/נִּמְצָא֖וֹת",
+        "strongsNumber": "H4672",
+        "morphology": "HTd/VNrfpa",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they turned back.",
+      "text": "And the men of Israel turned again upon the children of Benjamin, and smote them with the edge of the sword, as well the men of [every] city, as the beast, and all that came to hand: also they set on fire all the cities that they came to.",
+      "verifiedNative": [],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "judges",
+      "ref": "21:2",
+      "ordinal": 7,
+      "term": "of",
+      "before": [
+        "7",
+        "9",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the."
+      ],
+      "after": [
+        "7",
+        "3",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is אֵ֔ל, at native position 3."
+      ],
+      "host": 8,
+      "native": {
+        "tokenIndex": 3,
+        "surface": "אֵ֔ל",
+        "strongsNumber": "H1008",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the.",
+      "text": "And the people came to the house of God, and abode there till even before God, and lifted up their voices, and wept sore;",
+      "verifiedNative": [
+        {
+          "position": 3,
+          "tokenIndex": 3,
+          "surface": "אֵ֔ל",
+          "strongsNumber": "H1008",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "1:19",
+      "ordinal": 7,
+      "term": "the",
+      "before": [
+        "7",
+        "11",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the name."
+      ],
+      "after": [
+        "7",
+        "4",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the name, at native position 4."
+      ],
+      "host": 8,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "שֵׁ֣ם",
+        "strongsNumber": "H8034",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the name.",
+      "text": "And unto Eber were born two sons: the name of the one [was] Peleg; because in his days the earth was divided: and his brother’s name [was] Joktan.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "שֵׁ֣ם",
+          "strongsNumber": "H8034",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "1:19",
+      "ordinal": 9,
+      "term": "of",
+      "before": [
+        "9",
+        "11",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the name."
+      ],
+      "after": [
+        "9",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the name, at native position 4."
+      ],
+      "host": 8,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "שֵׁ֣ם",
+        "strongsNumber": "H8034",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the name.",
+      "text": "And unto Eber were born two sons: the name of the one [was] Peleg; because in his days the earth was divided: and his brother’s name [was] Joktan.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "שֵׁ֣ם",
+          "strongsNumber": "H8034",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "2:42",
+      "ordinal": 20,
+      "term": "the",
+      "before": [
+        "20",
+        "0",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the sons."
+      ],
+      "after": [
+        "20",
+        "9",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is and the sons, at native position 9."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וּ/בְנֵ֥י",
+        "strongsNumber": "H1121",
+        "morphology": "HC/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the sons.",
+      "text": "Now the sons of Caleb the brother of Jerahmeel [were], Mesha his firstborn, which was the father of Ziph; and the sons of Mareshah the father of Hebron.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וּ/בְנֵ֥י",
+          "strongsNumber": "H1121",
+          "morphology": "HC/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "2:42",
+      "ordinal": 19,
+      "term": "and",
+      "before": [
+        "19",
+        "0",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and the sons."
+      ],
+      "after": [
+        "19",
+        "9",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and the sons, at native position 9."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וּ/בְנֵ֥י",
+        "strongsNumber": "H1121",
+        "morphology": "HC/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and the sons.",
+      "text": "Now the sons of Caleb the brother of Jerahmeel [were], Mesha his firstborn, which was the father of Ziph; and the sons of Mareshah the father of Hebron.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וּ/בְנֵ֥י",
+          "strongsNumber": "H1121",
+          "morphology": "HC/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "2:42",
+      "ordinal": 22,
+      "term": "of",
+      "before": [
+        "22",
+        "0",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the sons."
+      ],
+      "after": [
+        "22",
+        "9",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and the sons, at native position 9."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וּ/בְנֵ֥י",
+        "strongsNumber": "H1121",
+        "morphology": "HC/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the sons.",
+      "text": "Now the sons of Caleb the brother of Jerahmeel [were], Mesha his firstborn, which was the father of Ziph; and the sons of Mareshah the father of Hebron.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וּ/בְנֵ֥י",
+          "strongsNumber": "H1121",
+          "morphology": "HC/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "3:9",
+      "ordinal": 8,
+      "term": "the",
+      "before": [
+        "8",
+        "1",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons."
+      ],
+      "after": [
+        "8",
+        "4",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is sons, at native position 4."
+      ],
+      "host": 9,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "בְּֽנֵי",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons.",
+      "text": "[These were] all the sons of David, beside the sons of the concubines, and Tamar their sister.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "בְּֽנֵי",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "3:9",
+      "ordinal": 10,
+      "term": "of",
+      "before": [
+        "10",
+        "1",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons."
+      ],
+      "after": [
+        "10",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is sons, at native position 4."
+      ],
+      "host": 9,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "בְּֽנֵי",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons.",
+      "text": "[These were] all the sons of David, beside the sons of the concubines, and Tamar their sister.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "בְּֽנֵי",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "3:9",
+      "ordinal": 11,
+      "term": "the",
+      "before": [
+        "11",
+        "1",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons."
+      ],
+      "after": [
+        "11",
+        "5",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is of concubines, at native position 5."
+      ],
+      "host": 9,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "בְּֽנֵי",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons.",
+      "text": "[These were] all the sons of David, beside the sons of the concubines, and Tamar their sister.",
+      "verifiedNative": [
+        {
+          "position": 5,
+          "tokenIndex": 5,
+          "surface": "פִֽילַגְשִׁ֖ים",
+          "strongsNumber": "H6370",
+          "morphology": "HNcfpa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "3:21",
+      "ordinal": 1,
+      "term": "the",
+      "before": [
+        "1",
+        "4",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons."
+      ],
+      "after": [
+        "1",
+        "0",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is and the son, at native position 0."
+      ],
+      "host": 2,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וּ/בֶן",
+        "strongsNumber": "H1121",
+        "morphology": "HC/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons.",
+      "text": "And the sons of Hananiah; Pelatiah, and Jesaiah: the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shechaniah.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וּ/בֶן",
+          "strongsNumber": "H1121",
+          "morphology": "HC/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "3:21",
+      "ordinal": 0,
+      "term": "and",
+      "before": [
+        "0",
+        "4",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is the sons."
+      ],
+      "after": [
+        "0",
+        "0",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and the son, at native position 0."
+      ],
+      "host": 2,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וּ/בֶן",
+        "strongsNumber": "H1121",
+        "morphology": "HC/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is the sons.",
+      "text": "And the sons of Hananiah; Pelatiah, and Jesaiah: the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shechaniah.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וּ/בֶן",
+          "strongsNumber": "H1121",
+          "morphology": "HC/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "4:42",
+      "ordinal": 6,
+      "term": "the",
+      "before": [
+        "6",
+        "14",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons."
+      ],
+      "after": [
+        "6",
+        "2",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the descendants, at native position 2."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 2,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons.",
+      "text": "And [some] of them, [even] of the sons of Simeon, five hundred men, went to mount Seir, having for their captains Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi.",
+      "verifiedNative": [
+        {
+          "position": 2,
+          "tokenIndex": 2,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "4:42",
+      "ordinal": 5,
+      "term": "of",
+      "before": [
+        "5",
+        "14",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons."
+      ],
+      "after": [
+        "5",
+        "2",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the descendants, at native position 2."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 2,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons.",
+      "text": "And [some] of them, [even] of the sons of Simeon, five hundred men, went to mount Seir, having for their captains Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi.",
+      "verifiedNative": [
+        {
+          "position": 2,
+          "tokenIndex": 2,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "4:42",
+      "ordinal": 8,
+      "term": "of",
+      "before": [
+        "8",
+        "14",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons."
+      ],
+      "after": [
+        "8",
+        "2",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the descendants, at native position 2."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 2,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons.",
+      "text": "And [some] of them, [even] of the sons of Simeon, five hundred men, went to mount Seir, having for their captains Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi.",
+      "verifiedNative": [
+        {
+          "position": 2,
+          "tokenIndex": 2,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "5:24",
+      "ordinal": 3,
+      "term": "the",
+      "before": [
+        "3",
+        "16",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is heads."
+      ],
+      "after": [
+        "3",
+        "1",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is [were] the heads, at native position 1."
+      ],
+      "host": 4,
+      "native": {
+        "tokenIndex": 1,
+        "surface": "רָאשֵׁ֣י",
+        "strongsNumber": "H7218",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is heads.",
+      "text": "And these [were] the heads of the house of their fathers, even Epher, and Ishi, and Eliel, and Azriel, and Jeremiah, and Hodaviah, and Jahdiel, mighty men of valour, famous men, [and] heads of the house of their fathers.",
+      "verifiedNative": [
+        {
+          "position": 1,
+          "tokenIndex": 1,
+          "surface": "רָאשֵׁ֣י",
+          "strongsNumber": "H7218",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "5:24",
+      "ordinal": 5,
+      "term": "of",
+      "before": [
+        "5",
+        "16",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is heads."
+      ],
+      "after": [
+        "5",
+        "1",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is [were] the heads, at native position 1."
+      ],
+      "host": 4,
+      "native": {
+        "tokenIndex": 1,
+        "surface": "רָאשֵׁ֣י",
+        "strongsNumber": "H7218",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is heads.",
+      "text": "And these [were] the heads of the house of their fathers, even Epher, and Ishi, and Eliel, and Azriel, and Jeremiah, and Hodaviah, and Jahdiel, mighty men of valour, famous men, [and] heads of the house of their fathers.",
+      "verifiedNative": [
+        {
+          "position": 1,
+          "tokenIndex": 1,
+          "surface": "רָאשֵׁ֣י",
+          "strongsNumber": "H7218",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "5:26",
+      "ordinal": 15,
+      "term": "the",
+      "before": [
+        "15",
+        "4",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the spirit of."
+      ],
+      "after": [
+        "15",
+        "9",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the spirit of, at native position 9."
+      ],
+      "host": 16,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "ר֨וּחַ֙",
+        "strongsNumber": "H7307",
+        "morphology": "HNcbsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the spirit of.",
+      "text": "And the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath-pilneser king of Assyria, and he carried them away, even the Reubenites, and the Gadites, and the half tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river Gozan, unto this day.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "ר֨וּחַ֙",
+          "strongsNumber": "H7307",
+          "morphology": "HNcbsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "5:26",
+      "ordinal": 14,
+      "term": "and",
+      "before": [
+        "14",
+        "4",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is the spirit of."
+      ],
+      "after": [
+        "14",
+        "8",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and, at native position 8."
+      ],
+      "host": 16,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "ר֨וּחַ֙",
+        "strongsNumber": "H7307",
+        "morphology": "HNcbsc",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is the spirit of.",
+      "text": "And the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath-pilneser king of Assyria, and he carried them away, even the Reubenites, and the Gadites, and the half tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river Gozan, unto this day.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "וְ/אֶת",
+          "strongsNumber": "H853",
+          "morphology": "HC/To",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "5:26",
+      "ordinal": 17,
+      "term": "of",
+      "before": [
+        "17",
+        "4",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the spirit of."
+      ],
+      "after": [
+        "17",
+        "9",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the spirit of, at native position 9."
+      ],
+      "host": 16,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "ר֨וּחַ֙",
+        "strongsNumber": "H7307",
+        "morphology": "HNcbsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the spirit of.",
+      "text": "And the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath-pilneser king of Assyria, and he carried them away, even the Reubenites, and the Gadites, and the half tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river Gozan, unto this day.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "ר֨וּחַ֙",
+          "strongsNumber": "H7307",
+          "morphology": "HNcbsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "6:61",
+      "ordinal": 20,
+      "term": "the",
+      "before": [
+        "20",
+        "7",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is of the half."
+      ],
+      "after": [
+        "20",
+        "5",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is from the half, at native position 5."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 5,
+        "surface": "מִֽ֠/מַּחֲצִית",
+        "strongsNumber": "H4276",
+        "morphology": "HR/Ncfsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is of the half.",
+      "text": "And unto the sons of Kohath, [which were] left of the family of that tribe, [were cities given] out of the half tribe, [namely, out of] the half [tribe] of Manasseh, by lot, ten cities.",
+      "verifiedNative": [
+        {
+          "position": 5,
+          "tokenIndex": 5,
+          "surface": "מִֽ֠/מַּחֲצִית",
+          "strongsNumber": "H4276",
+          "morphology": "HR/Ncfsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "6:78",
+      "ordinal": 12,
+      "term": "of",
+      "before": [
+        "12",
+        "1",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the Jordan."
+      ],
+      "after": [
+        "12",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of the Jordan, at native position 4."
+      ],
+      "host": 13,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "הַ/יַּרְדֵּן֒",
+        "strongsNumber": "H3383",
+        "morphology": "HTd/Np",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the Jordan.",
+      "text": "And on the other side Jordan by Jericho, on the east side of Jordan, [were given them] out of the tribe of Reuben, Bezer in the wilderness with her suburbs, and Jahzah with her suburbs,",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "הַ/יַּרְדֵּן֒",
+          "strongsNumber": "H3383",
+          "morphology": "HTd/Np",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "9:38",
+      "ordinal": 15,
+      "term": "their",
+      "before": [
+        "15",
+        "11",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is relatives their."
+      ],
+      "after": [
+        "15",
+        "7",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is relatives their, at native position 7."
+      ],
+      "host": 16,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "אֲחֵי/הֶ֛ם",
+        "strongsNumber": "H251",
+        "morphology": "HNcmpc/Sp3mp",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is relatives their.",
+      "text": "And Mikloth begat Shimeam. And they also dwelt with their brethren at Jerusalem, over against their brethren.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "אֲחֵי/הֶ֛ם",
+          "strongsNumber": "H251",
+          "morphology": "HNcmpc/Sp3mp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "11:23",
+      "ordinal": 43,
+      "term": "and",
+      "before": [
+        "43",
+        "1",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is he struck down."
+      ],
+      "after": [
+        "43",
+        "22",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and he killed him, at native position 22."
+      ],
+      "host": 44,
+      "native": {
+        "tokenIndex": 22,
+        "surface": "וַ/יַּהַרְגֵ֖/הוּ",
+        "strongsNumber": "H2026",
+        "morphology": "HC/Vqw3ms/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is he struck down.",
+      "text": "And he slew an Egyptian, a man of [great] stature, five cubits high; and in the Egyptian’s hand [was] a spear like a weaver’s beam; and he went down to him with a staff, and plucked the spear out of the Egyptian’s hand, and slew him with his own spear.",
+      "verifiedNative": [
+        {
+          "position": 22,
+          "tokenIndex": 22,
+          "surface": "וַ/יַּהַרְגֵ֖/הוּ",
+          "strongsNumber": "H2026",
+          "morphology": "HC/Vqw3ms/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "12:8",
+      "ordinal": 16,
+      "term": "of",
+      "before": [
+        "16",
+        "9",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is men."
+      ],
+      "after": [
+        "16",
+        "7",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the mighty [men], at native position 7."
+      ],
+      "host": 15,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "גִּבֹּרֵ֣י",
+        "strongsNumber": "H1368",
+        "morphology": "HAampc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is men.",
+      "text": "And of the Gadites there separated themselves unto David into the hold to the wilderness men of might, [and] men of war [fit] for the battle, that could handle shield and buckler, whose faces [were like] the faces of lions, and [were] as swift as the roes upon the mountains;",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "גִּבֹּרֵ֣י",
+          "strongsNumber": "H1368",
+          "morphology": "HAampc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "12:38",
+      "ordinal": 28,
+      "term": "of",
+      "before": [
+        "28",
+        "15",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is Israel."
+      ],
+      "after": [
+        "28",
+        "19",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Israel, at native position 19."
+      ],
+      "host": 29,
+      "native": {
+        "tokenIndex": 19,
+        "surface": "יִשְׂרָאֵ֛ל",
+        "strongsNumber": "H3478",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is Israel.",
+      "text": "All these men of war, that could keep rank, came with a perfect heart to Hebron, to make David king over all Israel: and all the rest also of Israel [were] of one heart to make David king.",
+      "verifiedNative": [
+        {
+          "position": 19,
+          "tokenIndex": 19,
+          "surface": "יִשְׂרָאֵ֛ל",
+          "strongsNumber": "H3478",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "15:2",
+      "ordinal": 24,
+      "term": "of",
+      "before": [
+        "24",
+        "7",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of (the) God."
+      ],
+      "after": [
+        "24",
+        "18",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Yahweh, at native position 18."
+      ],
+      "host": 25,
+      "native": {
+        "tokenIndex": 18,
+        "surface": "יְהוָ֛ה",
+        "strongsNumber": "H3068",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of (the) God.",
+      "text": "Then David said, None ought to carry the ark of God but the Levites: for them hath the LORD chosen to carry the ark of God, and to minister unto him for ever.",
+      "verifiedNative": [
+        {
+          "position": 18,
+          "tokenIndex": 18,
+          "surface": "יְהוָ֛ה",
+          "strongsNumber": "H3068",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "19:2",
+      "ordinal": 33,
+      "term": "of",
+      "before": [
+        "33",
+        "1",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is David."
+      ],
+      "after": [
+        "33",
+        "21",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of David, at native position 21."
+      ],
+      "host": 34,
+      "native": {
+        "tokenIndex": 21,
+        "surface": "דָוִ֜יד",
+        "strongsNumber": "H1732",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is David.",
+      "text": "And David said, I will shew kindness unto Hanun the son of Nahash, because his father shewed kindness to me. And David sent messengers to comfort him concerning his father. So the servants of David came into the land of the children of Ammon to Hanun, to comfort him.",
+      "verifiedNative": [
+        {
+          "position": 21,
+          "tokenIndex": 21,
+          "surface": "דָוִ֜יד",
+          "strongsNumber": "H1732",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "19:17",
+      "ordinal": 25,
+      "term": "them",
+      "before": [
+        "25",
+        "14",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to meet."
+      ],
+      "after": [
+        "25",
+        "11",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is against them, at native position 11."
+      ],
+      "host": 24,
+      "native": {
+        "tokenIndex": 11,
+        "surface": "אֲלֵ/הֶ֑ם",
+        "strongsNumber": "H413",
+        "morphology": "HR/Sp3mp",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to meet.",
+      "text": "And it was told David; and he gathered all Israel, and passed over Jordan, and came upon them, and set [the battle] in array against them. So when David had put the battle in array against the Syrians, they fought with him.",
+      "verifiedNative": [
+        {
+          "position": 11,
+          "tokenIndex": 11,
+          "surface": "אֲלֵ/הֶ֑ם",
+          "strongsNumber": "H413",
+          "morphology": "HR/Sp3mp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "19:19",
+      "ordinal": 23,
+      "term": "his",
+      "before": [
+        "23",
+        "1",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is the servants."
+      ],
+      "after": [
+        "23",
+        "10",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is and they served him, at native position 10."
+      ],
+      "host": 24,
+      "native": {
+        "tokenIndex": 10,
+        "surface": "וַ/יַּֽעַבְדֻ֑/הוּ",
+        "strongsNumber": "H5647",
+        "morphology": "HC/Vqw3mp/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is the servants.",
+      "text": "And when the servants of Hadarezer saw that they were put to the worse before Israel, they made peace with David, and became his servants: neither would the Syrians help the children of Ammon any more.",
+      "verifiedNative": [
+        {
+          "position": 10,
+          "tokenIndex": 10,
+          "surface": "וַ/יַּֽעַבְדֻ֑/הוּ",
+          "strongsNumber": "H5647",
+          "morphology": "HC/Vqw3mp/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "20:6",
+      "ordinal": 27,
+      "term": "and",
+      "before": [
+        "27",
+        "8",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is six."
+      ],
+      "after": [
+        "27",
+        "9",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and six, at native position 9."
+      ],
+      "host": 28,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וָ/שֵׁשׁ֙",
+        "strongsNumber": "H8337",
+        "morphology": "HC/Acfsa",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is six.",
+      "text": "And yet again there was war at Gath, where was a man of [great] stature, whose fingers and toes [were] four and twenty, six [on each hand], and six [on each foot:] and he also was the son of the giant.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וָ/שֵׁשׁ֙",
+          "strongsNumber": "H8337",
+          "morphology": "HC/Acfsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "21:8",
+      "ordinal": 29,
+      "term": "have",
+      "before": [
+        "29",
+        "7",
+        "grammar",
+        "Forms the English verbal expression with the linked predicate. Here the source expression is I have done."
+      ],
+      "after": [
+        "29",
+        "18",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is I have acted foolishly, at native position 18."
+      ],
+      "host": 30,
+      "native": {
+        "tokenIndex": 18,
+        "surface": "נִסְכַּ֖לְתִּי",
+        "strongsNumber": "H5528",
+        "morphology": "HVNp1cs",
+        "language": "hebrew"
+      },
+      "definition": "Forms the English verbal expression with the linked predicate. Here the source expression is I have done.",
+      "text": "And David said unto God, I have sinned greatly, because I have done this thing: but now, I beseech thee, do away the iniquity of thy servant; for I have done very foolishly.",
+      "verifiedNative": [
+        {
+          "position": 18,
+          "tokenIndex": 18,
+          "surface": "נִסְכַּ֖לְתִּי",
+          "strongsNumber": "H5528",
+          "morphology": "HVNp1cs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "21:8",
+      "ordinal": 28,
+      "term": "i",
+      "before": [
+        "28",
+        "7",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I have done."
+      ],
+      "after": [
+        "28",
+        "18",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is I have acted foolishly, at native position 18."
+      ],
+      "host": 30,
+      "native": {
+        "tokenIndex": 18,
+        "surface": "נִסְכַּ֖לְתִּי",
+        "strongsNumber": "H5528",
+        "morphology": "HVNp1cs",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I have done.",
+      "text": "And David said unto God, I have sinned greatly, because I have done this thing: but now, I beseech thee, do away the iniquity of thy servant; for I have done very foolishly.",
+      "verifiedNative": [
+        {
+          "position": 18,
+          "tokenIndex": 18,
+          "surface": "נִסְכַּ֖לְתִּי",
+          "strongsNumber": "H5528",
+          "morphology": "HVNp1cs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "21:26",
+      "ordinal": 30,
+      "term": "the",
+      "before": [
+        "30",
+        "3",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is an altar."
+      ],
+      "after": [
+        "30",
+        "16",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the altar, at native position 16."
+      ],
+      "host": 31,
+      "native": {
+        "tokenIndex": 16,
+        "surface": "מִזְבַּ֥ח",
+        "strongsNumber": "H4196",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is an altar.",
+      "text": "And David built there an altar unto the LORD, and offered burnt offerings and peace offerings, and called upon the LORD; and he answered him from heaven by fire upon the altar of burnt offering.",
+      "verifiedNative": [
+        {
+          "position": 16,
+          "tokenIndex": 16,
+          "surface": "מִזְבַּ֥ח",
+          "strongsNumber": "H4196",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "21:26",
+      "ordinal": 32,
+      "term": "of",
+      "before": [
+        "32",
+        "3",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is an altar."
+      ],
+      "after": [
+        "32",
+        "16",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the altar, at native position 16."
+      ],
+      "host": 31,
+      "native": {
+        "tokenIndex": 16,
+        "surface": "מִזְבַּ֥ח",
+        "strongsNumber": "H4196",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is an altar.",
+      "text": "And David built there an altar unto the LORD, and offered burnt offerings and peace offerings, and called upon the LORD; and he answered him from heaven by fire upon the altar of burnt offering.",
+      "verifiedNative": [
+        {
+          "position": 16,
+          "tokenIndex": 16,
+          "surface": "מִזְבַּ֥ח",
+          "strongsNumber": "H4196",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "24:1",
+      "ordinal": 6,
+      "term": "the",
+      "before": [
+        "6",
+        "3",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons."
+      ],
+      "after": [
+        "6",
+        "0",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is and to the descendants, at native position 0."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וְ/לִ/בְנֵ֥י",
+        "strongsNumber": "H1121",
+        "morphology": "HC/R/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the sons.",
+      "text": "Now [these are] the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וְ/לִ/בְנֵ֥י",
+          "strongsNumber": "H1121",
+          "morphology": "HC/R/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "24:1",
+      "ordinal": 5,
+      "term": "of",
+      "before": [
+        "5",
+        "3",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons."
+      ],
+      "after": [
+        "5",
+        "0",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and to the descendants, at native position 0."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וְ/לִ/בְנֵ֥י",
+        "strongsNumber": "H1121",
+        "morphology": "HC/R/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons.",
+      "text": "Now [these are] the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וְ/לִ/בְנֵ֥י",
+          "strongsNumber": "H1121",
+          "morphology": "HC/R/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "24:1",
+      "ordinal": 8,
+      "term": "of",
+      "before": [
+        "8",
+        "3",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons."
+      ],
+      "after": [
+        "8",
+        "0",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and to the descendants, at native position 0."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וְ/לִ/בְנֵ֥י",
+        "strongsNumber": "H1121",
+        "morphology": "HC/R/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the sons.",
+      "text": "Now [these are] the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וְ/לִ/בְנֵ֥י",
+          "strongsNumber": "H1121",
+          "morphology": "HC/R/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "26:21",
+      "ordinal": 9,
+      "term": "the",
+      "before": [
+        "9",
+        "8",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the Gershonite."
+      ],
+      "after": [
+        "9",
+        "3",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is of the Gershonite[s], at native position 3."
+      ],
+      "host": 10,
+      "native": {
+        "tokenIndex": 3,
+        "surface": "הַ/גֵּרְשֻׁנִּ֜י",
+        "strongsNumber": "H1649",
+        "morphology": "HTd/Ngmsa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the Gershonite.",
+      "text": "[As concerning] the sons of Laadan; the sons of the Gershonite Laadan, chief fathers, [even] of Laadan the Gershonite, [were] Jehieli.",
+      "verifiedNative": [
+        {
+          "position": 3,
+          "tokenIndex": 3,
+          "surface": "הַ/גֵּרְשֻׁנִּ֜י",
+          "strongsNumber": "H1649",
+          "morphology": "HTd/Ngmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "28:12",
+      "ordinal": 37,
+      "term": "the",
+      "before": [
+        "37",
+        "12",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is for the storehouses."
+      ],
+      "after": [
+        "37",
+        "15",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is and for the storehouses, at native position 15."
+      ],
+      "host": 38,
+      "native": {
+        "tokenIndex": 15,
+        "surface": "וּ/לְ/אֹצְר֖וֹת",
+        "strongsNumber": "H214",
+        "morphology": "HC/R/Ncmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is for the storehouses.",
+      "text": "And the pattern of all that he had by the spirit, of the courts of the house of the LORD, and of all the chambers round about, of the treasuries of the house of God, and of the treasuries of the dedicated things:",
+      "verifiedNative": [
+        {
+          "position": 15,
+          "tokenIndex": 15,
+          "surface": "וּ/לְ/אֹצְר֖וֹת",
+          "strongsNumber": "H214",
+          "morphology": "HC/R/Ncmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "1-chronicles",
+      "ref": "28:16",
+      "ordinal": 20,
+      "term": "of",
+      "before": [
+        "20",
+        "7",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and silver."
+      ],
+      "after": [
+        "20",
+        "9",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of (the) silver, at native position 9."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "הַ/כָּֽסֶף",
+        "strongsNumber": "H3701",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and silver.",
+      "text": "And by weight [he gave] gold for the tables of shewbread, for every table; and [likewise] silver for the tables of silver:",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "הַ/כָּֽסֶף",
+          "strongsNumber": "H3701",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "2:13",
+      "ordinal": 17,
+      "term": "the",
+      "before": [
+        "17",
+        "14",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the pool."
+      ],
+      "after": [
+        "17",
+        "8",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the pool, at native position 8."
+      ],
+      "host": 18,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "בְּרֵכַ֥ת",
+        "strongsNumber": "H1295",
+        "morphology": "HNcfsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the pool.",
+      "text": "And Joab the son of Zeruiah, and the servants of David, went out, and met together by the pool of Gibeon: and they sat down, the one on the one side of the pool, and the other on the other side of the pool.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "בְּרֵכַ֥ת",
+          "strongsNumber": "H1295",
+          "morphology": "HNcfsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "2:18",
+      "ordinal": 0,
+      "term": "and",
+      "before": [
+        "0",
+        "1",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is there."
+      ],
+      "after": [
+        "0",
+        "0",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and they were, at native position 0."
+      ],
+      "host": 1,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וַ/יִּֽהְיוּ",
+        "strongsNumber": "H1961",
+        "morphology": "HC/Vqw3mp",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is there.",
+      "text": "And there were three sons of Zeruiah there, Joab, and Abishai, and Asahel: and Asahel [was as] light of foot as a wild roe.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וַ/יִּֽהְיוּ",
+          "strongsNumber": "H1961",
+          "morphology": "HC/Vqw3mp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "5:8",
+      "ordinal": 20,
+      "term": "the",
+      "before": [
+        "20",
+        "19",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is a blind."
+      ],
+      "after": [
+        "20",
+        "12",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the blind, at native position 12."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 12,
+        "surface": "הַ֣/עִוְרִ֔ים",
+        "strongsNumber": "H5787",
+        "morphology": "HTd/Aampa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is a blind.",
+      "text": "And David said on that day, Whosoever getteth up to the gutter, and smiteth the Jebusites, and the lame and the blind, [that are] hated of David’s soul, [he shall be chief and captain]. Wherefore they said, The blind and the lame shall not come into the house.",
+      "verifiedNative": [
+        {
+          "position": 12,
+          "tokenIndex": 12,
+          "surface": "הַ֣/עִוְרִ֔ים",
+          "strongsNumber": "H5787",
+          "morphology": "HTd/Aampa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "5:19",
+      "ordinal": 12,
+      "term": "the",
+      "before": [
+        "12",
+        "18",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the Philistines."
+      ],
+      "after": [
+        "12",
+        "6",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is [the] Philistines, at native position 6."
+      ],
+      "host": 13,
+      "native": {
+        "tokenIndex": 6,
+        "surface": "פְּלִשְׁתִּ֔ים",
+        "strongsNumber": "H6430",
+        "morphology": "HNgmpa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the Philistines.",
+      "text": "And David enquired of the LORD, saying, Shall I go up to the Philistines? wilt thou deliver them into mine hand? And the LORD said unto David, Go up: for I will doubtless deliver the Philistines into thine hand.",
+      "verifiedNative": [
+        {
+          "position": 6,
+          "tokenIndex": 6,
+          "surface": "פְּלִשְׁתִּ֔ים",
+          "strongsNumber": "H6430",
+          "morphology": "HNgmpa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "6:2",
+      "ordinal": 31,
+      "term": "the",
+      "before": [
+        "31",
+        "16",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is name."
+      ],
+      "after": [
+        "31",
+        "17",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the name of, at native position 17."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "שֵׁ֣ם",
+        "strongsNumber": "H8034",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is name.",
+      "text": "And David arose, and went with all the people that [were] with him from Baale of Judah, to bring up from thence the ark of God, whose name is called by the name of the LORD of hosts that dwelleth [between] the cherubims.",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "שֵׁ֣ם",
+          "strongsNumber": "H8034",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "6:2",
+      "ordinal": 30,
+      "term": "by",
+      "before": [
+        "30",
+        "16",
+        "grammar",
+        "Expresses by as the grammatical relation or modifier of the linked expression. Here the source expression is name."
+      ],
+      "after": [
+        "30",
+        "17",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the name of, at native position 17."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "שֵׁ֣ם",
+        "strongsNumber": "H8034",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Expresses by as the grammatical relation or modifier of the linked expression. Here the source expression is name.",
+      "text": "And David arose, and went with all the people that [were] with him from Baale of Judah, to bring up from thence the ark of God, whose name is called by the name of the LORD of hosts that dwelleth [between] the cherubims.",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "שֵׁ֣ם",
+          "strongsNumber": "H8034",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "6:2",
+      "ordinal": 33,
+      "term": "of",
+      "before": [
+        "33",
+        "16",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is name."
+      ],
+      "after": [
+        "33",
+        "17",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the name of, at native position 17."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "שֵׁ֣ם",
+        "strongsNumber": "H8034",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is name.",
+      "text": "And David arose, and went with all the people that [were] with him from Baale of Judah, to bring up from thence the ark of God, whose name is called by the name of the LORD of hosts that dwelleth [between] the cherubims.",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "שֵׁ֣ם",
+          "strongsNumber": "H8034",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "6:5",
+      "ordinal": 12,
+      "term": "on",
+      "before": [
+        "12",
+        "1",
+        "grammar",
+        "Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is and all."
+      ],
+      "after": [
+        "12",
+        "7",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is on all, at native position 7."
+      ],
+      "host": 13,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "בְּ/כֹ֖ל",
+        "strongsNumber": "H3605",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Expresses on as the grammatical relation or modifier of the linked expression. Here the source expression is and all.",
+      "text": "And David and all the house of Israel played before the LORD on all manner of [instruments made of] fir wood, even on harps, and on psalteries, and on timbrels, and on cornets, and on cymbals.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "בְּ/כֹ֖ל",
+          "strongsNumber": "H3605",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "7:9",
+      "ordinal": 31,
+      "term": "the",
+      "before": [
+        "31",
+        "13",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is great."
+      ],
+      "after": [
+        "31",
+        "15",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is of the great [people], at native position 15."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 15,
+        "surface": "הַ/גְּדֹלִ֖ים",
+        "strongsNumber": "H1419",
+        "morphology": "HTd/Aampa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is great.",
+      "text": "And I was with thee whithersoever thou wentest, and have cut off all thine enemies out of thy sight, and have made thee a great name, like unto the name of the great [men] that [are] in the earth.",
+      "verifiedNative": [
+        {
+          "position": 15,
+          "tokenIndex": 15,
+          "surface": "הַ/גְּדֹלִ֖ים",
+          "strongsNumber": "H1419",
+          "morphology": "HTd/Aampa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "7:23",
+      "ordinal": 20,
+      "term": "a",
+      "before": [
+        "20",
+        "21",
+        "grammar",
+        "Introduces one person, object or instance in the following expression. Here the source expression is people your."
+      ],
+      "after": [
+        "20",
+        "11",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is to a people, at native position 11."
+      ],
+      "host": 21,
+      "native": {
+        "tokenIndex": 11,
+        "surface": "לְ/עָ֜ם",
+        "strongsNumber": "H5971",
+        "morphology": "HR/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Introduces one person, object or instance in the following expression. Here the source expression is people your.",
+      "text": "And what one nation in the earth [is] like thy people, [even] like Israel, whom God went to redeem for a people to himself, and to make him a name, and to do for you great things and terrible, for thy land, before thy people, which thou redeemedst to thee from Egypt, [from] the nations and their gods?",
+      "verifiedNative": [
+        {
+          "position": 11,
+          "tokenIndex": 11,
+          "surface": "לְ/עָ֜ם",
+          "strongsNumber": "H5971",
+          "morphology": "HR/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "10:14",
+      "ordinal": 27,
+      "term": "the",
+      "before": [
+        "27",
+        "0",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the people."
+      ],
+      "after": [
+        "27",
+        "14",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the people, at native position 14."
+      ],
+      "host": 28,
+      "native": {
+        "tokenIndex": 14,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is and the people.",
+      "text": "And when the children of Ammon saw that the Syrians were fled, then fled they also before Abishai, and entered into the city. So Joab returned from the children of Ammon, and came to Jerusalem.",
+      "verifiedNative": [
+        {
+          "position": 14,
+          "tokenIndex": 14,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "10:14",
+      "ordinal": 29,
+      "term": "of",
+      "before": [
+        "29",
+        "0",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the people."
+      ],
+      "after": [
+        "29",
+        "14",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the people, at native position 14."
+      ],
+      "host": 28,
+      "native": {
+        "tokenIndex": 14,
+        "surface": "בְּנֵ֣י",
+        "strongsNumber": "H1121",
+        "morphology": "HNcmpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is and the people.",
+      "text": "And when the children of Ammon saw that the Syrians were fled, then fled they also before Abishai, and entered into the city. So Joab returned from the children of Ammon, and came to Jerusalem.",
+      "verifiedNative": [
+        {
+          "position": 14,
+          "tokenIndex": 14,
+          "surface": "בְּנֵ֣י",
+          "strongsNumber": "H1121",
+          "morphology": "HNcmpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "12:11",
+      "ordinal": 37,
+      "term": "thy",
+      "before": [
+        "37",
+        "10",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is wives your."
+      ],
+      "after": [
+        "37",
+        "16",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is wives your, at native position 16."
+      ],
+      "host": 38,
+      "native": {
+        "tokenIndex": 16,
+        "surface": "נָשֶׁ֔י/ךָ",
+        "strongsNumber": "H802",
+        "morphology": "HNcfpc/Sp2ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is wives your.",
+      "text": "Thus saith the LORD, Behold, I will raise up evil against thee out of thine own house, and I will take thy wives before thine eyes, and give [them] unto thy neighbour, and he shall lie with thy wives in the sight of this sun.",
+      "verifiedNative": [
+        {
+          "position": 16,
+          "tokenIndex": 16,
+          "surface": "נָשֶׁ֔י/ךָ",
+          "strongsNumber": "H802",
+          "morphology": "HNcfpc/Sp2ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "12:16",
+      "ordinal": 7,
+      "term": "and",
+      "before": [
+        "7",
+        "1",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is David."
+      ],
+      "after": [
+        "7",
+        "6",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and he fasted, at native position 6."
+      ],
+      "host": 8,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "דָּוִד֙",
+        "strongsNumber": "H1732",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is David.",
+      "text": "David therefore besought God for the child; and David fasted, and went in, and lay all night upon the earth.",
+      "verifiedNative": [
+        {
+          "position": 6,
+          "tokenIndex": 6,
+          "surface": "וַ/יָּ֤צָם",
+          "strongsNumber": "H6684",
+          "morphology": "HC/Vqw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "13:28",
+      "ordinal": 2,
+      "term": "had",
+      "before": [
+        "2",
+        "23",
+        "grammar",
+        "Places the linked action before the narrative reference point. Here the source expression is I have commanded."
+      ],
+      "after": [
+        "2",
+        "0",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is and he commanded, at native position 0."
+      ],
+      "host": 3,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "וַ/יְצַו֩",
+        "strongsNumber": "H6680",
+        "morphology": "HC/Vpw3ms",
+        "language": "hebrew"
+      },
+      "definition": "Places the linked action before the narrative reference point. Here the source expression is I have commanded.",
+      "text": "Now Absalom had commanded his servants, saying, Mark ye now when Amnon’s heart is merry with wine, and when I say unto you, Smite Amnon; then kill him, fear not: have not I commanded you? be courageous, and be valiant.",
+      "verifiedNative": [
+        {
+          "position": 0,
+          "tokenIndex": 0,
+          "surface": "וַ/יְצַו֩",
+          "strongsNumber": "H6680",
+          "morphology": "HC/Vpw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "13:36",
+      "ordinal": 26,
+      "term": "and",
+      "before": [
+        "26",
+        "14",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is they wept."
+      ],
+      "after": [
+        "26",
+        "9",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and they wept, at native position 9."
+      ],
+      "host": 27,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וַ/יִּבְכּ֑וּ",
+        "strongsNumber": "H1058",
+        "morphology": "HC/Vqw3mp",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is they wept.",
+      "text": "And it came to pass, as soon as he had made an end of speaking, that, behold, the king’s sons came, and lifted up their voice and wept: and the king also and all his servants wept very sore.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וַ/יִּבְכּ֑וּ",
+          "strongsNumber": "H1058",
+          "morphology": "HC/Vqw3mp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "14:17",
+      "ordinal": 19,
+      "term": "of",
+      "before": [
+        "19",
+        "18",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is God your."
+      ],
+      "after": [
+        "19",
+        "10",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of (the) God, at native position 10."
+      ],
+      "host": 20,
+      "native": {
+        "tokenIndex": 10,
+        "surface": "הָ/אֱלֹהִ֗ים",
+        "strongsNumber": "H430",
+        "morphology": "HTd/Ncmpa",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is God your.",
+      "text": "Then thine handmaid said, The word of my lord the king shall now be comfortable: for as an angel of God, so [is] my lord the king to discern good and bad: therefore the LORD thy God will be with thee.",
+      "verifiedNative": [
+        {
+          "position": 10,
+          "tokenIndex": 10,
+          "surface": "הָ/אֱלֹהִ֗ים",
+          "strongsNumber": "H430",
+          "morphology": "HTd/Ncmpa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "14:26",
+      "ordinal": 33,
+      "term": "his",
+      "before": [
+        "33",
+        "2",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is head his."
+      ],
+      "after": [
+        "33",
+        "16",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is his head his, at native position 16."
+      ],
+      "host": 34,
+      "native": {
+        "tokenIndex": 16,
+        "surface": "רֹאשׁ֔/וֹ",
+        "strongsNumber": "H7218",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is head his.",
+      "text": "And when he polled his head, (for it was at every year’s end that he polled [it:] because [the hair] was heavy on him, therefore he polled it:) he weighed the hair of his head at two hundred shekels after the king’s weight.",
+      "verifiedNative": [
+        {
+          "position": 16,
+          "tokenIndex": 16,
+          "surface": "רֹאשׁ֔/וֹ",
+          "strongsNumber": "H7218",
+          "morphology": "HNcmsc/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "15:11",
+      "ordinal": 14,
+      "term": "they",
+      "before": [
+        "14",
+        "2",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they went."
+      ],
+      "after": [
+        "14",
+        "7",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is and [who were] going, at native position 7."
+      ],
+      "host": 15,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "וְ/הֹלְכִ֣ים",
+        "strongsNumber": "H1980",
+        "morphology": "HC/Vqrmpa",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is they went.",
+      "text": "And with Absalom went two hundred men out of Jerusalem, [that were] called; and they went in their simplicity, and they knew not any thing.",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "וְ/הֹלְכִ֣ים",
+          "strongsNumber": "H1980",
+          "morphology": "HC/Vqrmpa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "15:15",
+      "ordinal": 6,
+      "term": "the",
+      "before": [
+        "6",
+        "9",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the king."
+      ],
+      "after": [
+        "6",
+        "4",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the king, at native position 4."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "הַ/מֶּ֑לֶךְ",
+        "strongsNumber": "H4428",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the king.",
+      "text": "And the king’s servants said unto the king, Behold, thy servants [are ready to do] whatsoever my lord the king shall appoint.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "הַ/מֶּ֑לֶךְ",
+          "strongsNumber": "H4428",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "15:15",
+      "ordinal": 5,
+      "term": "unto",
+      "before": [
+        "5",
+        "9",
+        "grammar",
+        "Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is the king."
+      ],
+      "after": [
+        "5",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the king, at native position 4."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "הַ/מֶּ֑לֶךְ",
+        "strongsNumber": "H4428",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Expresses unto as the grammatical relation or modifier of the linked expression. Here the source expression is the king.",
+      "text": "And the king’s servants said unto the king, Behold, thy servants [are ready to do] whatsoever my lord the king shall appoint.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "הַ/מֶּ֑לֶךְ",
+          "strongsNumber": "H4428",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "17:10",
+      "ordinal": 10,
+      "term": "the",
+      "before": [
+        "10",
+        "5",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is heart his."
+      ],
+      "after": [
+        "10",
+        "6",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is [is] like the heart, at native position 6."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 6,
+        "surface": "כְּ/לֵ֥ב",
+        "strongsNumber": "H3820",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is heart his.",
+      "text": "And he also [that is] valiant, whose heart [is] as the heart of a lion, shall utterly melt: for all Israel knoweth that thy father [is] a mighty man, and [they] which [be] with him [are] valiant men.",
+      "verifiedNative": [
+        {
+          "position": 6,
+          "tokenIndex": 6,
+          "surface": "כְּ/לֵ֥ב",
+          "strongsNumber": "H3820",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "18:9",
+      "ordinal": 13,
+      "term": "and",
+      "before": [
+        "13",
+        "23",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and the mule."
+      ],
+      "after": [
+        "13",
+        "9",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and it went, at native position 9."
+      ],
+      "host": 12,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "הַ/פֶּ֗רֶד",
+        "strongsNumber": "H6505",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and the mule.",
+      "text": "And Absalom met the servants of David. And Absalom rode upon a mule, and the mule went under the thick boughs of a great oak, and his head caught hold of the oak, and he was taken up between the heaven and the earth; and the mule that [was] under him went away.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וַ/יָּבֹ֣א",
+          "strongsNumber": "H935",
+          "morphology": "HC/Vqw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "18:9",
+      "ordinal": 31,
+      "term": "the",
+      "before": [
+        "31",
+        "13",
+        "article",
+        "The article identifies the noun or noun phrase as definite in this expression."
+      ],
+      "after": [
+        "31",
+        "17",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is in terebinth, at native position 17."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "בָ/אֵלָ֗ה",
+        "strongsNumber": "H424",
+        "morphology": "HRd/Ncfsa",
+        "language": "hebrew"
+      },
+      "definition": "The article identifies the noun or noun phrase as definite in this expression.",
+      "text": "And Absalom met the servants of David. And Absalom rode upon a mule, and the mule went under the thick boughs of a great oak, and his head caught hold of the oak, and he was taken up between the heaven and the earth; and the mule that [was] under him went away.",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "בָ/אֵלָ֗ה",
+          "strongsNumber": "H424",
+          "morphology": "HRd/Ncfsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "18:9",
+      "ordinal": 30,
+      "term": "of",
+      "before": [
+        "30",
+        "13",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the terebinth."
+      ],
+      "after": [
+        "30",
+        "17",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is in terebinth, at native position 17."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 17,
+        "surface": "בָ/אֵלָ֗ה",
+        "strongsNumber": "H424",
+        "morphology": "HRd/Ncfsa",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is of the terebinth.",
+      "text": "And Absalom met the servants of David. And Absalom rode upon a mule, and the mule went under the thick boughs of a great oak, and his head caught hold of the oak, and he was taken up between the heaven and the earth; and the mule that [was] under him went away.",
+      "verifiedNative": [
+        {
+          "position": 17,
+          "tokenIndex": 17,
+          "surface": "בָ/אֵלָ֗ה",
+          "strongsNumber": "H424",
+          "morphology": "HRd/Ncfsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "18:12",
+      "ordinal": 16,
+      "term": "mine",
+      "before": [
+        "16",
+        "13",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is hand of my."
+      ],
+      "after": [
+        "16",
+        "8",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is palms of my, at native position 8."
+      ],
+      "host": 17,
+      "native": {
+        "tokenIndex": 8,
+        "surface": "כַּפַּ/י֙",
+        "strongsNumber": "H3709",
+        "morphology": "HNcfdc/Sp1cs",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is hand of my.",
+      "text": "And the man said unto Joab, Though I should receive a thousand [shekels] of silver in mine hand, [yet] would I not put forth mine hand against the king’s son: for in our hearing the king charged thee and Abishai and Ittai, saying, Beware that none [touch] the young man Absalom.",
+      "verifiedNative": [
+        {
+          "position": 8,
+          "tokenIndex": 8,
+          "surface": "כַּפַּ/י֙",
+          "strongsNumber": "H3709",
+          "morphology": "HNcfdc/Sp1cs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "18:26",
+      "ordinal": 14,
+      "term": "and",
+      "before": [
+        "14",
+        "14",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and he said."
+      ],
+      "after": [
+        "14",
+        "9",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and he said, at native position 9."
+      ],
+      "host": 15,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "וַ/יֹּ֕אמֶר",
+        "strongsNumber": "H559",
+        "morphology": "HC/Vqw3ms",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and he said.",
+      "text": "And the watchman saw another man running: and the watchman called unto the porter, and said, Behold [another] man running alone. And the king said, He also bringeth tidings.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "וַ/יֹּ֕אמֶר",
+          "strongsNumber": "H559",
+          "morphology": "HC/Vqw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "19:2",
+      "ordinal": 14,
+      "term": "the",
+      "before": [
+        "14",
+        "6",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the people."
+      ],
+      "after": [
+        "14",
+        "9",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the people, at native position 9."
+      ],
+      "host": 15,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "הָ/עָ֗ם",
+        "strongsNumber": "H5971",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the people.",
+      "text": "And the victory that day was [turned] into mourning unto all the people: for the people heard say that day how the king was grieved for his son.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "הָ/עָ֗ם",
+          "strongsNumber": "H5971",
+          "morphology": "HTd/Ncmsa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "19:15",
+      "ordinal": 4,
+      "term": "and",
+      "before": [
+        "4",
+        "6",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is it came."
+      ],
+      "after": [
+        "4",
+        "2",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and he came, at native position 2."
+      ],
+      "host": 5,
+      "native": {
+        "tokenIndex": 2,
+        "surface": "וַ/יָּבֹ֖א",
+        "strongsNumber": "H935",
+        "morphology": "HC/Vqw3ms",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is it came.",
+      "text": "So the king returned, and came to Jordan. And Judah came to Gilgal, to go to meet the king, to conduct the king over Jordan.",
+      "verifiedNative": [
+        {
+          "position": 2,
+          "tokenIndex": 2,
+          "surface": "וַ/יָּבֹ֖א",
+          "strongsNumber": "H935",
+          "morphology": "HC/Vqw3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "19:42",
+      "ordinal": 31,
+      "term": "at",
+      "before": [
+        "31",
+        "1",
+        "grammar",
+        "Expresses at as the grammatical relation or modifier of the linked expression. Here the source expression is every."
+      ],
+      "after": [
+        "31",
+        "18",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is ever (eat)?, at native position 18."
+      ],
+      "host": 32,
+      "native": {
+        "tokenIndex": 18,
+        "surface": "הֶ/אָכ֤וֹל",
+        "strongsNumber": "H398",
+        "morphology": "HTi/Vqa",
+        "language": "hebrew"
+      },
+      "definition": "Expresses at as the grammatical relation or modifier of the linked expression. Here the source expression is every.",
+      "text": "And all the men of Judah answered the men of Israel, Because the king [is] near of kin to us: wherefore then be ye angry for this matter? have we eaten at all of the king’s [cost]? or hath he given us any gift?",
+      "verifiedNative": [
+        {
+          "position": 18,
+          "tokenIndex": 18,
+          "surface": "הֶ/אָכ֤וֹל",
+          "strongsNumber": "H398",
+          "morphology": "HTi/Vqa",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "19:43",
+      "ordinal": 6,
+      "term": "the",
+      "before": [
+        "6",
+        "1",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the man."
+      ],
+      "after": [
+        "6",
+        "4",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the man, at native position 4."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "אִ֨ישׁ",
+        "strongsNumber": "H376",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the man.",
+      "text": "And the men of Israel answered the men of Judah, and said, We have ten parts in the king, and we have also more [right] in David than ye: why then did ye despise us, that our advice should not be first had in bringing back our king? And the words of the men of Judah were fiercer than the words of the men of Israel.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "אִ֨ישׁ",
+          "strongsNumber": "H376",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "19:43",
+      "ordinal": 8,
+      "term": "of",
+      "before": [
+        "8",
+        "1",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man."
+      ],
+      "after": [
+        "8",
+        "4",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the man, at native position 4."
+      ],
+      "host": 7,
+      "native": {
+        "tokenIndex": 4,
+        "surface": "אִ֨ישׁ",
+        "strongsNumber": "H376",
+        "morphology": "HNcmsc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the man.",
+      "text": "And the men of Israel answered the men of Judah, and said, We have ten parts in the king, and we have also more [right] in David than ye: why then did ye despise us, that our advice should not be first had in bringing back our king? And the words of the men of Judah were fiercer than the words of the men of Israel.",
+      "verifiedNative": [
+        {
+          "position": 4,
+          "tokenIndex": 4,
+          "surface": "אִ֨ישׁ",
+          "strongsNumber": "H376",
+          "morphology": "HNcmsc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "20:8",
+      "ordinal": 45,
+      "term": "he",
+      "before": [
+        "45",
+        "7",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he came."
+      ],
+      "after": [
+        "45",
+        "21",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is he went forward, at native position 21."
+      ],
+      "host": 46,
+      "native": {
+        "tokenIndex": 21,
+        "surface": "יָצָ֖א",
+        "strongsNumber": "H3318",
+        "morphology": "HVqp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is he came.",
+      "text": "When they [were] at the great stone which [is] in Gibeon, Amasa went before them. And Joab’s garment that he had put on was girded unto him, and upon it a girdle [with] a sword fastened upon his loins in the sheath thereof; and as he went forth it fell out.",
+      "verifiedNative": [
+        {
+          "position": 21,
+          "tokenIndex": 21,
+          "surface": "יָצָ֖א",
+          "strongsNumber": "H3318",
+          "morphology": "HVqp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "20:19",
+      "ordinal": 10,
+      "term": "in",
+      "before": [
+        "10",
+        "9",
+        "grammar",
+        "Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in Israel."
+      ],
+      "after": [
+        "10",
+        "3",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is of Israel, at native position 3."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 3,
+        "surface": "יִשְׂרָאֵ֑ל",
+        "strongsNumber": "H3478",
+        "morphology": "HNp",
+        "language": "hebrew"
+      },
+      "definition": "Expresses in as the grammatical relation or modifier of the linked expression. Here the source expression is in Israel.",
+      "text": "I [am one of them that are] peaceable [and] faithful in Israel: thou seekest to destroy a city and a mother in Israel: why wilt thou swallow up the inheritance of the LORD?",
+      "verifiedNative": [
+        {
+          "position": 3,
+          "tokenIndex": 3,
+          "surface": "יִשְׂרָאֵ֑ל",
+          "strongsNumber": "H3478",
+          "morphology": "HNp",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "21:12",
+      "ordinal": 10,
+      "term": "the",
+      "before": [
+        "10",
+        "4",
+        "grammar",
+        "Identifies the particular person, object or class named in the linked expression. Here the source expression is the bones of."
+      ],
+      "after": [
+        "10",
+        "7",
+        "grammar",
+        "Determines the noun in this local English expression. Here the source expression is the bones of, at native position 7."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "עַצְמוֹת֙",
+        "strongsNumber": "H6106",
+        "morphology": "HNcfpc",
+        "language": "hebrew"
+      },
+      "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is the bones of.",
+      "text": "And David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh-gilead, which had stolen them from the street of Beth-shan, where the Philistines had hanged them, when the Philistines had slain Saul in Gilboa:",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "עַצְמוֹת֙",
+          "strongsNumber": "H6106",
+          "morphology": "HNcfpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "21:12",
+      "ordinal": 12,
+      "term": "of",
+      "before": [
+        "12",
+        "4",
+        "grammar",
+        "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the bones of."
+      ],
+      "after": [
+        "12",
+        "7",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is the bones of, at native position 7."
+      ],
+      "host": 11,
+      "native": {
+        "tokenIndex": 7,
+        "surface": "עַצְמוֹת֙",
+        "strongsNumber": "H6106",
+        "morphology": "HNcfpc",
+        "language": "hebrew"
+      },
+      "definition": "Marks the relation between the preceding expression and its dependent noun or name. Here the source expression is the bones of.",
+      "text": "And David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh-gilead, which had stolen them from the street of Beth-shan, where the Philistines had hanged them, when the Philistines had slain Saul in Gilboa:",
+      "verifiedNative": [
+        {
+          "position": 7,
+          "tokenIndex": 7,
+          "surface": "עַצְמוֹת֙",
+          "strongsNumber": "H6106",
+          "morphology": "HNcfpc",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "22:8",
+      "ordinal": 4,
+      "term": "and",
+      "before": [
+        "4",
+        "6",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is and they shook back and forth."
+      ],
+      "after": [
+        "4",
+        "1",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and it quaked, at native position 1."
+      ],
+      "host": 3,
+      "native": {
+        "tokenIndex": 0,
+        "surface": "ו/תגעש",
+        "strongsNumber": "H1607",
+        "morphology": "HC/Vqw3fs",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is and they shook back and forth.",
+      "text": "Then the earth shook and trembled; the foundations of heaven moved and shook, because he was wroth.",
+      "verifiedNative": [
+        {
+          "position": 1,
+          "tokenIndex": 1,
+          "surface": "וַ/תִּרְעַשׁ֙",
+          "strongsNumber": "H7493",
+          "morphology": "HC/Vqw3fs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "23:10",
+      "ordinal": 12,
+      "term": "his",
+      "before": [
+        "12",
+        "7",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is hand his."
+      ],
+      "after": [
+        "12",
+        "9",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is hand his, at native position 9."
+      ],
+      "host": 13,
+      "native": {
+        "tokenIndex": 9,
+        "surface": "יָד/וֹ֙",
+        "strongsNumber": "H3027",
+        "morphology": "HNcbsc/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is hand his.",
+      "text": "He arose, and smote the Philistines until his hand was weary, and his hand clave unto the sword: and the LORD wrought a great victory that day; and the people returned after him only to spoil.",
+      "verifiedNative": [
+        {
+          "position": 9,
+          "tokenIndex": 9,
+          "surface": "יָד/וֹ֙",
+          "strongsNumber": "H3027",
+          "morphology": "HNcbsc/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "23:21",
+      "ordinal": 35,
+      "term": "and",
+      "before": [
+        "35",
+        "1",
+        "grammar",
+        "Joins this clause or expression to the preceding one. Here the source expression is he struck down."
+      ],
+      "after": [
+        "35",
+        "18",
+        "grammar",
+        "Connects this local clause or expression to the preceding one. Here the source expression is and he/it killed him/it, at native position 18."
+      ],
+      "host": 36,
+      "native": {
+        "tokenIndex": 18,
+        "surface": "וַ/יַּהַרְגֵ֖/הוּ",
+        "strongsNumber": "H2026",
+        "morphology": "HC/Vqw3ms/Sp3ms",
+        "language": "hebrew"
+      },
+      "definition": "Joins this clause or expression to the preceding one. Here the source expression is he struck down.",
+      "text": "And he slew an Egyptian, a goodly man: and the Egyptian had a spear in his hand; but he went down to him with a staff, and plucked the spear out of the Egyptian’s hand, and slew him with his own spear.",
+      "verifiedNative": [
+        {
+          "position": 18,
+          "tokenIndex": 18,
+          "surface": "וַ/יַּהַרְגֵ֖/הוּ",
+          "strongsNumber": "H2026",
+          "morphology": "HC/Vqw3ms/Sp3ms",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "24:10",
+      "ordinal": 43,
+      "term": "have",
+      "before": [
+        "43",
+        "16",
+        "grammar",
+        "Forms the English verbal expression with the linked predicate. Here the source expression is I have done."
+      ],
+      "after": [
+        "43",
+        "25",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is I have acted foolishly, at native position 25."
+      ],
+      "host": 44,
+      "native": {
+        "tokenIndex": 25,
+        "surface": "נִסְכַּ֖לְתִּי",
+        "strongsNumber": "H5528",
+        "morphology": "HVNp1cs",
+        "language": "hebrew"
+      },
+      "definition": "Forms the English verbal expression with the linked predicate. Here the source expression is I have done.",
+      "text": "And David’s heart smote him after that he had numbered the people. And David said unto the LORD, I have sinned greatly in that I have done: and now, I beseech thee, O LORD, take away the iniquity of thy servant; for I have done very foolishly.",
+      "verifiedNative": [
+        {
+          "position": 25,
+          "tokenIndex": 25,
+          "surface": "נִסְכַּ֖לְתִּי",
+          "strongsNumber": "H5528",
+          "morphology": "HVNp1cs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "24:10",
+      "ordinal": 42,
+      "term": "i",
+      "before": [
+        "42",
+        "16",
+        "grammar",
+        "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I have done."
+      ],
+      "after": [
+        "42",
+        "25",
+        "grammar",
+        "Identifies the participant or possessor expressed in this local source form. Here the source expression is I have acted foolishly, at native position 25."
+      ],
+      "host": 44,
+      "native": {
+        "tokenIndex": 25,
+        "surface": "נִסְכַּ֖לְתִּי",
+        "strongsNumber": "H5528",
+        "morphology": "HVNp1cs",
+        "language": "hebrew"
+      },
+      "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is I have done.",
+      "text": "And David’s heart smote him after that he had numbered the people. And David said unto the LORD, I have sinned greatly in that I have done: and now, I beseech thee, O LORD, take away the iniquity of thy servant; for I have done very foolishly.",
+      "verifiedNative": [
+        {
+          "position": 25,
+          "tokenIndex": 25,
+          "surface": "נִסְכַּ֖לְתִּי",
+          "strongsNumber": "H5528",
+          "morphology": "HVNp1cs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    },
+    {
+      "book": "2-samuel",
+      "ref": "24:17",
+      "ordinal": 23,
+      "term": "have",
+      "before": [
+        "23",
+        "18",
+        "grammar",
+        "Forms the English verbal expression with the linked predicate. Here the source expression is have they done."
+      ],
+      "after": [
+        "23",
+        "14",
+        "grammar",
+        "Expresses the grammatical relation or verbal construction in this local phrase. Here the source expression is I have done wrong, at native position 14."
+      ],
+      "host": 24,
+      "native": {
+        "tokenIndex": 14,
+        "surface": "הֶעֱוֵ֔יתִי",
+        "strongsNumber": "H5753",
+        "morphology": "HVhp1cs",
+        "language": "hebrew"
+      },
+      "definition": "Forms the English verbal expression with the linked predicate. Here the source expression is have they done.",
+      "text": "And David spake unto the LORD when he saw the angel that smote the people, and said, Lo, I have sinned, and I have done wickedly: but these sheep, what have they done? let thine hand, I pray thee, be against me, and against my father’s house.",
+      "verifiedNative": [
+        {
+          "position": 14,
+          "tokenIndex": 14,
+          "surface": "הֶעֱוֵ֔יתִי",
+          "strongsNumber": "H5753",
+          "morphology": "HVhp1cs",
+          "language": "hebrew"
+        }
+      ],
+      "evidence": "Engineering editorial review of the full verse and exact local source form. Bound conjunctions, possessors, noun relations and verbal participants checked separately from the corrected content word; independent human linguistic review remains outstanding."
+    }
+  ],
+  "excluded": [
+    "2-samuel 18:7 14",
+    "2-samuel 22:40 14",
+    "2-samuel 24:22 29"
+  ],
+  "reviewStatus": "Engineering editorial decisions; independent qualified human linguistic review outstanding"
+}

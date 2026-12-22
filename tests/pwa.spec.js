@@ -6,7 +6,7 @@ const translationManifestGenerator = require('../tools/generate-translation-mani
 
 const root = path.resolve(__dirname, '..');
 const translationPattern = /\/js\/bible\/(?:web|asv|kjv|ylt|dby|webster|rv|gnv|dra)\.js$/;
-const shellCacheName = 'god4-shell-compact-reader-64';
+const {currentShellCache:shellCacheName}=require('./current-shell-cache.cjs');
 
 async function installAndControl(page) {
   await page.goto('/');
@@ -147,8 +147,8 @@ test('new Reader shell replaces the prior shell while retaining an Offline Bible
   await expect.poll(() => page.evaluate(() => caches.keys())).toEqual([
     shellCacheName, 'god4-bible-candidates-v1', 'god4-bible-ready-v1'
   ]);
-  const cachedShell = await page.evaluate(async () => {
-    const shell = await caches.open('god4-shell-compact-reader-64');
+  const cachedShell = await page.evaluate(async (cacheName) => {
+    const shell = await caches.open(cacheName);
     const css = await (await shell.match('/css/components.css')).text();
     const html = await (await shell.match('/')).text();
     const reader = await (await shell.match('/js/bible/reader.js')).text();
@@ -158,7 +158,7 @@ test('new Reader shell replaces the prior shell while retaining an Offline Bible
       emptyVerseHandling:reader.includes('function isRenderableVerseText(text)'),
       navigationPosition:reader.includes('function scrollReaderStartIntoView()'),
       studyInvalidation:study.includes('function invalidate()')};
-  });
+  }, shellCacheName);
   expect(cachedShell).toEqual({searchReflow:true, sharedFullscreen:true, senseSelector:true, emptyVerseHandling:true,
     navigationPosition:true, studyInvalidation:true});
   await page.evaluate(()=>WordStudyLoader.ensure());
@@ -312,12 +312,12 @@ test('worker translation protocol requires approved messages, promotes explicitl
   });
   expect(storedActive).toEqual(expectedActive);
 
-  const shellTranslationEntries = await page.evaluate(async () => {
-    const shell = await caches.open('god4-shell-compact-reader-64');
+  const shellTranslationEntries = await page.evaluate(async (cacheName) => {
+    const shell = await caches.open(cacheName);
     return (await shell.keys())
       .map(request => new URL(request.url).pathname)
       .filter(pathname => /\/js\/bible\/(?:web|asv|kjv|ylt|dby|webster|rv|gnv|dra)\.js$/.test(pathname));
-  });
+  }, shellCacheName);
   expect(shellTranslationEntries).toEqual([]);
 
   await page.evaluate(async () => {
@@ -368,14 +368,14 @@ test('worker translation protocol requires approved messages, promotes explicitl
     type:'BIBLE_TRANSLATION_STATUS',
     id:'web'
   })).resolves.toMatchObject({activeRevision:null, active:null});
-  const postRemovalState = await page.evaluate(async () => {
-    const shell = await caches.open('god4-shell-compact-reader-64');
+  const postRemovalState = await page.evaluate(async (cacheName) => {
+    const shell = await caches.open(cacheName);
     const ready = await caches.open('god4-bible-ready-v1');
     return {
       shellHasApp:Boolean(await shell.match('/js/app.js')),
       readyKeys:(await ready.keys()).map(request => new URL(request.url).pathname)
     };
-  });
+  }, shellCacheName);
   expect(postRemovalState).toEqual({shellHasApp:true, readyKeys:[]});
 });
 
@@ -465,10 +465,10 @@ test('first-ever Offline Bibles activation works offline after shell installatio
   await installAndControl(page);
   expect(await page.evaluate(() => typeof OfflineBiblesRuntime)).toBe('undefined');
   expect(await page.locator('.offline-bibles-row').count()).toBe(0);
-  const assets = await page.evaluate(async () => {
-    const cache = await caches.open('god4-shell-compact-reader-64');
+  const assets = await page.evaluate(async (cacheName) => {
+    const cache = await caches.open(cacheName);
     return Promise.all(['/js/pwa/offline-translations-loader.js', '/js/pwa/offline-translations.js'].map(async key => Boolean(await cache.match(key))));
-  });
+  }, shellCacheName);
   expect(assets).toEqual([true, true]);
   await context.setOffline(true);
   await page.reload({waitUntil:'domcontentloaded'});
@@ -538,8 +538,8 @@ test('active Offline Bibles waits for explicit shell 38 to 39 acceptance and pre
     await Promise.all([page.waitForEvent('load'), page.locator('#pwaUpdateButton').click()]);
     await expect.poll(() => page.evaluate(() => caches.keys())).not.toContain('god4-shell-compact-reader-38');
     const keys = await page.evaluate(() => caches.keys());
-    expect(keys).toContain('god4-shell-compact-reader-64');
-    expect(await page.evaluate(async () => (await (await caches.open('god4-shell-compact-reader-64')).keys()).map(request => new URL(request.url).pathname))).toContain('/js/bible/scripture-picker.js');
+    expect(keys).toContain(shellCacheName);
+    expect(await page.evaluate(async cacheName => (await (await caches.open(cacheName)).keys()).map(request => new URL(request.url).pathname), shellCacheName)).toContain('/js/bible/scripture-picker.js');
     expect(keys).toContain('god4-bible-ready-v1');
     expect(keys).toContain('god4-auth-vendor-supabase-js-2.117.0');
     await expect(workerMessage(page, {type:'BIBLE_TRANSLATION_STATUS', id:'web'})).resolves.toMatchObject({ok:true, active:{id:'web'}});

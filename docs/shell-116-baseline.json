@@ -1,0 +1,27 @@
+{
+  "acceptedRuntime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+  "acceptedDocumentation": "407147c112f740328d6bc760f7d2fea8d628cc4b",
+  "physicalAcceptance": {
+    "status": "Both Shell 115 Android checks passed; do not repeat",
+    "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7485319637"
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "scope": {
+    "books": [
+      "1-samuel",
+      "2-chronicles",
+      "deuteronomy"
+    ],
+    "chapters": 101,
+    "verses": 2591,
+    "eligible": 76787,
+    "previouslyUnresolved": 40337
+  },
+  "releaseRequirements": {
+    "independentQualifiedHumanLinguisticReview": "Outstanding; continued development permitted",
+    "historicalRegressionFailures": 73
+  }
+}

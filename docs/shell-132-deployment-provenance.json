@@ -1,0 +1,40 @@
+{
+  "deploymentId": "98b01238-d7af-43a8-bbad-3307b42226ab",
+  "environment": "preview",
+  "url": "https://98b01238.god4-us.pages.dev",
+  "createdOn": "2026-12-20T19:10:41.284935Z",
+  "trigger": "ad_hoc",
+  "metadata": {
+    "branch": "feature/word-study-genesis-alignment",
+    "commit_hash": "058f07ad83c5de006abd4ff33ff85addcb0bbcaf",
+    "commit_message": "Shell 132 Catholic Latin chapter packages",
+    "commit_dirty": true
+  },
+  "topLevelFields": [
+    "id",
+    "short_id",
+    "project_id",
+    "project_name",
+    "environment",
+    "url",
+    "created_on",
+    "modified_on",
+    "latest_stage",
+    "deployment_trigger",
+    "stages",
+    "build_config",
+    "source",
+    "env_vars",
+    "services",
+    "compatibility_date",
+    "compatibility_flags",
+    "build_image_major_version",
+    "usage_model",
+    "aliases",
+    "is_skipped",
+    "production_branch",
+    "files",
+    "uses_functions"
+  ],
+  "manifestAvailable": true
+}

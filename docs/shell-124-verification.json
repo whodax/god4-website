@@ -1,0 +1,156 @@
+{
+  "runtime": "8ad5012028683ae8c843757dcff162ec10e15371",
+  "uniqueUnitCasesVerified": 741,
+  "broadUnits": {
+    "cases": 739,
+    "passed": 739,
+    "failed": 0,
+    "durationMs": 160181.145,
+    "sha256": "b05e6aa8b83c5e2c7d5d3b146ed8c8ee62322e64c7e948d21006a4dc413d97fc"
+  },
+  "releaseFocusedUnits": {
+    "cases": 105,
+    "passed": 105,
+    "failed": 0,
+    "durationMs": 7464.1858,
+    "sha256": "0885aae5012ed09a8901f6e6ffa6bfd8aed93e1ba5be308c8697c3108f39caed"
+  },
+  "unitQualification": "739 passed in one broad invocation. Two additional input-pin cases and all relevant focused cases passed in the 105-case invocation. No single 741/741 invocation is claimed.",
+  "uniqueSupportedBrowserCasesVerified": 56,
+  "selectedMatrix": {
+    "startTime": "2026-12-18T19:10:10.918Z",
+    "duration": 364294.674,
+    "expected": 52,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0,
+    "sha256": "0269f320d9229b6c1916f17723c7e37f4be1386c9984705f5dff66057980e4b7"
+  },
+  "correctedBoundaryAndImmutablePin": {
+    "startTime": "2026-12-18T19:17:18.277Z",
+    "duration": 14455.972,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "a1c6176279afa78e70237039de0694ff995cba8ca691268246e50f7b49139876"
+  },
+  "releaseCacheAndConcurrentWitness": {
+    "startTime": "2026-12-18T19:35:17.510Z",
+    "duration": 30888.904,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "f31a4e548250a79df00447b63c2dd93fd4136b888815ba23857fec27052908f0"
+  },
+  "measuredMigration": {
+    "startTime": "2026-12-18T19:29:08.301Z",
+    "duration": 20076.512,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "47997cdb99f2b0960a24380c8ce83106390a207b489a3bb37cb54689541b96d0"
+  },
+  "browserQualification": "Selected matrix: 52 passed / 2 fixture failures; both corrections passed focused replay. Two additional warm-cache cases passed. No single 56/56 invocation is claimed.",
+  "frozenHoldout": {
+    "path": "docs/shell-81-web-review-v1.json",
+    "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "cases": 33,
+    "signedAdjudications": 0,
+    "preserved": true
+  },
+  "acceptedShell123BookDigestDifferences": 0,
+  "newWebResolvedOccurrences": 445,
+  "physicalAndroidChecksPending": 2,
+  "productionGates": "shell-124-production-gates.json",
+  "initialFailures": [
+    {
+      "area": "units",
+      "observed": "52/53; one overly short explanation lacked sufficient passage context",
+      "correction": "Expanded Philemon 1:4 my-prayers explanation; kept the test assertion",
+      "verified": "53/53 and subsequent 739 broad / 105 focused"
+    },
+    {
+      "area": "runner",
+      "observed": "Sandbox browser path unavailable; later output cleanup EPERM",
+      "correction": "Used existing installed Chromium and fresh authorized results paths",
+      "qualification": "No application behavior assessed by those failed launch attempts; no installation or Cloudflare permission change"
+    },
+    {
+      "area": "browser",
+      "observed": "First executed pilot 7/11",
+      "confirmedCauses": [
+        "wrong test attribute",
+        "two cache-state fixture waits missing",
+        "stale tab could replace a newer pointer"
+      ],
+      "correction": "Correct DOM attribute and wait for gold/commit completion; capture pointer when requesting the index and serialize commit checks with Web Locks"
+    },
+    {
+      "area": "browser fixture",
+      "observed": "Corrected pilot 10/11",
+      "cause": "Malformed-index negative case still invoked a helper expecting gold",
+      "correction": "Explicitly require zero gold and unavailable package status"
+    },
+    {
+      "area": "consolidated fixtures",
+      "observed": "52/54",
+      "causes": [
+        "source mutation bypassed by service worker",
+        "accepted Shell 123 controller fixture still used Shell 122 pin"
+      ],
+      "correction": "Block worker in the isolated mutation test and assert mutation occurred; pin actual immutable Shell 123 controller hash",
+      "verified": "2/2 focused replay"
+    },
+    {
+      "area": "warm cache",
+      "observed": "Three warm reads produced six redundant persistent writes",
+      "correction": "Return on an already coherent body/index pair after checking the captured generation",
+      "verified": "Zero writes in the repeated-read probe; cache safety cases pass"
+    },
+    {
+      "area": "warm interaction",
+      "observed": "Repeated deep decoding of a whole chapter increased local warm selection latency",
+      "correction": "Decode once per memory entry; clone the selected verse witness header for each concurrent verification",
+      "verified": "Concurrent valid/mismatched witnesses remain isolated; final local measurements recorded separately"
+    },
+    {
+      "area": "manifest probe",
+      "observed": "The first supplemental 404-page probe expected HTTP 404 but the canonical page returned HTTP 200",
+      "cause": "The explicit asset URL redirects 308 to /404; ordinary page delivery is 200, while unknown routes return 404",
+      "correction": "Check the observed redirect/canonical status and committed body hash; include 404.html in future full body verification",
+      "verified": "Both old and new asset bodies match their committed 403-byte page; no deployment asset was missing"
+    }
+  ],
+  "targetedSecurityScan": {
+    "filesScanned": 52,
+    "redactedFindings": [],
+    "scope": "Staged Shell 124 delta only; not a complete-history audit",
+    "excludedOwnerDiagnostic": true,
+    "excludedPrivateRecords": true
+  },
+  "hostedBrowser": {
+    "startTime": "2026-12-18T21:12:13.207Z",
+    "duration": 107415.582,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "2c2edf0413248ad0b76218c4a3d92a9e6dc4c7b561f057ebdc5e43b0f1794025"
+  },
+  "hostedAssetBodies": {
+    "checked": 15923,
+    "matched": 15923,
+    "failures": 0,
+    "probes": 39,
+    "evidence": "shell-124-hosted-verification.json"
+  },
+  "manifestReconciliation": "shell-124-manifest-reconciliation.json",
+  "closeoutTargetedSecurityScan": {
+    "filesScanned": 16,
+    "redactedFindings": [],
+    "scope": "Final staged closeout files only; private data and owner diagnostics excluded. Not a complete-history audit."
+  }
+}

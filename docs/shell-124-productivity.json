@@ -1,0 +1,114 @@
+{
+  "milestone": "Shell 124",
+  "book": "WEB Philemon",
+  "newlyResolvedOccurrences": 445,
+  "acceptedSourceLinkedGroups": 280,
+  "acceptedSourceLinkedOccurrences": 406,
+  "implicitOccurrences": 38,
+  "interpretiveOccurrences": 1,
+  "unresolvedEligibleOccurrences": 0,
+  "linkedContextDefinitions": 224,
+  "linkedGrammarExplanations": 182,
+  "unlinkedExplanations": 39,
+  "rejectedCounterproposals": [
+    {
+      "verse": 6,
+      "proposal": "Transfer KJV you to WEB",
+      "disposition": "rejected",
+      "evidence": "Installed WEB has us; primary position 14 is hemin / G1473 / P-1DP. WEB span independently retained."
+    },
+    {
+      "verse": 7,
+      "proposal": "Assign joy to an invented G5479 record",
+      "disposition": "rejected",
+      "evidence": "Installed position 0 is charin / G5485. Joy is explicitly interpretive and has no original-language gold."
+    },
+    {
+      "verse": 12,
+      "proposal": "Use the current-verse auton for the first him in the sending clause",
+      "disposition": "rejected",
+      "evidence": "Current position 2 belongs to receive him; first him uses relative hon at actual source 1:11 position 10."
+    },
+    {
+      "verse": 16,
+      "proposal": "Collapse both slave occurrences onto one G1401 position",
+      "disposition": "rejected",
+      "evidence": "The two doulon occurrences occupy distinct primary positions 2 and 5 and retain separate English ownership."
+    }
+  ],
+  "ambiguousLiteralCorrespondenceCases": [
+    {
+      "verse": 7,
+      "status": "literal correspondence withheld; interpretive explanation retained",
+      "reason": "Installed charin versus other editions charan; no witness invented"
+    }
+  ],
+  "reviewQuestions": [
+    {
+      "verse": 6,
+      "status": "qualified independent review required; no signed approval"
+    },
+    {
+      "verse": 7,
+      "status": "qualified independent review required; no signed approval"
+    },
+    {
+      "verse": 9,
+      "status": "qualified independent review required; no signed approval"
+    },
+    {
+      "verse": 12,
+      "status": "qualified independent review required; no signed approval"
+    },
+    {
+      "verse": 15,
+      "status": "qualified independent review required; no signed approval"
+    },
+    {
+      "verse": 16,
+      "status": "qualified independent review required; no signed approval"
+    },
+    {
+      "verse": 21,
+      "status": "qualified independent review required; no signed approval"
+    }
+  ],
+  "independentHumanApprovals": 0,
+  "linguisticAcceptanceRate": null,
+  "linguisticErrorRate": null,
+  "qualification": "Curated source-backed engineering decisions and explicit rejected counterproposals; not a random sample or independent linguistic precision estimate.",
+  "frozenHoldout": {
+    "path": "docs/shell-81-web-review-v1.json",
+    "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "cases": 33,
+    "signedAdjudications": 0,
+    "preserved": true
+  },
+  "packet": {
+    "path": "docs/linguistic-review/shell-124-web-philemon.md",
+    "sha256": "054b3dd2fd10e378de54efd0445c3cb19675411eb12903b5f707e3a8a1ccf303",
+    "verses": 25
+  },
+  "timing": {
+    "instrumentedResearchStartUtc": "2026-12-18T18:39:41.246Z",
+    "lastRuntimeSourceEditUtc": "2026-12-18T19:34:55.095Z",
+    "sourceCompileMs": 113,
+    "packageCompileMs": 10456,
+    "webInventoryMs": 12456,
+    "qualification": "Observed wall-clock boundaries include interleaved research, coding and verification. Active human coding/reviewer time and a historical acceleration factor are unmeasured."
+  },
+  "usage": "Starting, checkpoint and ending observations remain exclusively in the existing private ledger. Subscription allowance and purchased credit consumption are independent; no public financial rates.",
+  "ruthExpansion": false,
+  "ruthDisposition": "Deferred: independent accuracy scoring remains unavailable and this milestone prioritizes a complete Philemon plus verified migration/cache behavior.",
+  "verificationEffort": {
+    "broadUnitMs": 160181.145,
+    "focusedUnitMs": 7464.1858,
+    "selectedBrowserMatrixMs": 364294.674,
+    "correctedFixtureMs": 14455.972,
+    "cacheAndWitnessMs": 30888.904,
+    "migrationMs": 20076.512,
+    "hostedPilotMs": 107415.582,
+    "kjvFingerprintMs": 168480,
+    "qualification": "Command wall-clock durations can overlap development or other checks; do not sum them as active human or reviewer time. Independent reviewer effort remains unmeasured."
+  }
+}

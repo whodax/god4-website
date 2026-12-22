@@ -1,0 +1,116 @@
+{
+  "qualification": "Engineering comparison with previously accepted source-reviewed controls; no independent human linguistic labels or measured linguistic error rate.",
+  "cases": 205,
+  "exact": 198,
+  "narrower": 7,
+  "incompatible": 0,
+  "differences": [
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 1,
+      "wordOrdinal": 4,
+      "word": "Christ",
+      "accepted": [
+        2,
+        3
+      ],
+      "candidate": [
+        2
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    },
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 1,
+      "wordOrdinal": 5,
+      "word": "Jesus",
+      "accepted": [
+        2,
+        3
+      ],
+      "candidate": [
+        3
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    },
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 5,
+      "wordOrdinal": 14,
+      "word": "Jesus",
+      "accepted": [
+        10,
+        11,
+        12
+      ],
+      "candidate": [
+        12
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    },
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 5,
+      "wordOrdinal": 19,
+      "word": "saints",
+      "accepted": [
+        16,
+        17
+      ],
+      "candidate": [
+        17
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    },
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 19,
+      "wordOrdinal": 7,
+      "word": "hand",
+      "accepted": [
+        3,
+        4,
+        5
+      ],
+      "candidate": [
+        5
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    },
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 23,
+      "wordOrdinal": 5,
+      "word": "Christ",
+      "accepted": [
+        7,
+        8
+      ],
+      "candidate": [
+        7
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    },
+    {
+      "bookId": "philemon",
+      "chapter": 1,
+      "verse": 23,
+      "wordOrdinal": 6,
+      "word": "Jesus",
+      "accepted": [
+        7,
+        8
+      ],
+      "candidate": [
+        8
+      ],
+      "disposition": "headword subset of accepted phrase group"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+'use strict';
+process.env.GOD4_TEST_CONSOLIDATED='1';
+const path=require('path'),base=require('./playwright.config');
+module.exports={...base,testDir:path.resolve(__dirname,'tests'),outputDir:path.resolve(__dirname,'.shell-111/shell127/browser-results'),workers:1,retries:0,use:{...base.use,baseURL:process.env.SHELL127_PREVIEW||base.use.baseURL,trace:'retain-on-failure'},projects:[{name:'pilot',testMatch:/word-study-shell-(?:124|125|126|127)(?:-migration)?\.spec\.js$/},{name:'accepted',testMatch:/word-study-(shell-122|alignment|corpus|extensions|kjv-anchored|dra)\.spec\.js$/,grep:/Shell 122|KJV Acts 8:37 visibly|WEB Moab retains|Shell 85 Ephesians keeps|Revelation 7:6 preserves|DRA Catholic-only|dra canonical study/},{name:'cache-upgrades',testMatch:/mobile-translation-upgrade\.spec\.js$/,grep:/installed cache 125/}],reporter:[['json',{outputFile:__dirname+'/.shell-111/shell127/browser.json'}],['line']]};

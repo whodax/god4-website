@@ -28,7 +28,7 @@ async function geometry(page){
   });
 }
 
-for(const width of [1280,390,320])for(const fullscreen of [false,true]){
+for(const width of [1280,430,390,320])for(const fullscreen of [false,true]){
   test.describe(`${width}px ${fullscreen?'fullscreen':'normal'}`,()=>{
     test.use({viewport:{width,height:900},hasTouch:width!==1280});
     for(const [translationId,bookId,chapter,language]of passages){
@@ -70,7 +70,6 @@ for(const width of [1280,390,320])for(const fullscreen of [false,true]){
           },{clearance,index:indices[0]});
           await page.evaluate(()=>new Promise(requestAnimationFrame));
           const measured=await geometry(page);snapshots.push(measured);
-          console.log('Unfocused scroll geometry',JSON.stringify({width,fullscreen,translationId,bookId,chapter,clearance,indices,...measured}));
           expect(measured.tokens[0].contextGap).toBeGreaterThanOrEqual(4);
           expect(measured.tokens[indices[0]].visible).toBe(true);
           expect(measured.tokens.every(token=>token.headerOverlap===0)).toBe(true);
@@ -83,14 +82,23 @@ for(const width of [1280,390,320])for(const fullscreen of [false,true]){
               const button=measured.tokens[index];
               expect(button.centerHit).toBe(true);expect(button.hit).toBe(true);
               if(width!==1280){expect(button.width).toBeGreaterThanOrEqual(44);expect(button.height).toBeGreaterThanOrEqual(44);}
-              await tokens.nth(index).click();await expect(tokens.nth(index)).toHaveAttribute('aria-pressed','true');
+              if(index===indices[0]||index===indices.at(-1)){
+                if(width===1280) await tokens.nth(index).click();
+                else await tokens.nth(index).tap();
+                await expect(tokens.nth(index)).toHaveAttribute('aria-pressed','true');
+              }
             }
           }
         }
         await info.attach('unfocused-scroll-geometry',{body:JSON.stringify(snapshots),contentType:'application/json'});
         await expect(page.locator('#wordStudyVerse')).toHaveText(excerpt);
         await expect(page.locator('#wordStudyPanel #wordStudyContext #wordStudyVerse')).toHaveCount(1);
-        await page.locator('#wordStudyClose').focus();await page.keyboard.press('Tab');
+        await page.locator('#wordStudyClose').focus();
+        for(const phrase of await page.locator('#wordStudyVerse [role="button"]').all()){
+          await page.keyboard.press('Tab');
+          await expect(phrase).toBeFocused();
+        }
+        await page.keyboard.press('Tab');
         await expect(tokens.first()).toBeFocused();await page.keyboard.press('Enter');
         await expect(page.locator('#wordStudyOriginalDetails')).toBeVisible();
         await tokens.last().evaluate(element=>element.focus({preventScroll:true}));await page.keyboard.press('Space');

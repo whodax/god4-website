@@ -1,0 +1,249 @@
+{
+  "preview": "https://860d0e26.god4-us.pages.dev",
+  "runtime": "640ed6814c960cf7acd7d73afc8e427b8d887fc1",
+  "checked": 15889,
+  "matched": 15889,
+  "failures": [],
+  "manifestSha256": "4f324af7bb7938cd2811910485763e19bf36819f15467da9cf371d6eda07f940",
+  "robots": "noindex",
+  "exposure": [
+    {
+      "route": "/tools/build-runtime.cjs",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tools/build-kjv-catalog-route.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/tests/word-study-alignment.unit.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/docs/shell-110-word-study.md",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/workers/tts-rate-limit/worker.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/functions/api/tts.js",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/package.json",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/wrangler.toml",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/.git/config",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/does-not-exist",
+      "status": 404,
+      "bytes": 403,
+      "custom404": true,
+      "json": false
+    },
+    {
+      "route": "/api/tts",
+      "status": 405,
+      "bytes": 21,
+      "custom404": false,
+      "json": true
+    }
+  ],
+  "assetVerificationExitCode": 0,
+  "build": {
+    "exitCode": 0,
+    "files": 15892,
+    "staticAssets": 15890,
+    "freePlanHeadroom": 4110,
+    "wranglerVersion": "4.113.0",
+    "wranglerExitCode": 0
+  },
+  "deployment": {
+    "id": "860d0e26-7a02-47c9-b1e9-4a7469952aa2",
+    "environment": "Preview",
+    "branch": "feature/word-study-genesis-alignment",
+    "gitSource": "640ed68",
+    "origin": "https://860d0e26.god4-us.pages.dev"
+  },
+  "browser": {
+    "startTime": "2026-12-06T15:07:03.912Z",
+    "durationMs": 59118.683,
+    "passed": 10,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "exitCode": 0,
+    "workers": 1,
+    "cases": [
+      "skip link is first keyboard stop and focuses main content",
+      "startup and font-failure fallback stay within the fixed budget",
+      "Word Study persistent FIFO survives repeat reads and offline reload at its constrained entry limit",
+      "Shell 87 Old Testament chapters load on demand and preserve contextual Moab offline",
+      "Shell 110 distinguishes three alternate readings in Daniel 11:10 offline",
+      "Shell 112 retains Nehemiah’s separately sourced horses and mules reading offline",
+      "Shell 113 identifies earth in the separately labeled Hebrew reading of Proverbs 8:16",
+      "Shell 113 retains the written Hebrew negative in Job 41:12",
+      "Shell 113 distinguishes the two Shechem occurrences and implicit silver after offline reload",
+      "first activation fetches the controller while its dictionary dependency is pending"
+    ],
+    "startup": {
+      "decodedBytes": 290882,
+      "canonicalBytes": 290882,
+      "limitDecodedBytes": 290914,
+      "resources": [
+        {
+          "path": "/js/theme.js",
+          "decoded": 1451,
+          "transfer": 888
+        },
+        {
+          "path": "/js/bible/library.js",
+          "decoded": 13735,
+          "transfer": 5610
+        },
+        {
+          "path": "/js/bible/translation-manifest.js",
+          "decoded": 13665,
+          "transfer": 2030
+        },
+        {
+          "path": "/js/bible/canon.js",
+          "decoded": 12805,
+          "transfer": 3259
+        },
+        {
+          "path": "/js/bible/translation-loader.js",
+          "decoded": 8028,
+          "transfer": 2059
+        },
+        {
+          "path": "/js/storage/local-provider.js",
+          "decoded": 990,
+          "transfer": 635
+        },
+        {
+          "path": "/js/bible/data.js",
+          "decoded": 11081,
+          "transfer": 2994
+        },
+        {
+          "path": "/js/storage/user-data.js",
+          "decoded": 6122,
+          "transfer": 2172
+        },
+        {
+          "path": "/js/bible/cloud-tts.js",
+          "decoded": 4389,
+          "transfer": 1730
+        },
+        {
+          "path": "/js/word-study/loader.js",
+          "decoded": 7829,
+          "transfer": 2671
+        },
+        {
+          "path": "/js/bible/speech.js",
+          "decoded": 28773,
+          "transfer": 7230
+        },
+        {
+          "path": "/js/bible/scripture-picker.js",
+          "decoded": 10972,
+          "transfer": 3515
+        },
+        {
+          "path": "/js/bible/reader.js",
+          "decoded": 89158,
+          "transfer": 21600
+        },
+        {
+          "path": "/js/bible/compare-loader.js",
+          "decoded": 5119,
+          "transfer": 2082
+        },
+        {
+          "path": "/js/bible/plans.js",
+          "decoded": 17194,
+          "transfer": 5346
+        },
+        {
+          "path": "/js/bible/reading-journey.js",
+          "decoded": 3622,
+          "transfer": 1653
+        },
+        {
+          "path": "/js/auth/config.js",
+          "decoded": 2134,
+          "transfer": 1040
+        },
+        {
+          "path": "/js/app.js",
+          "decoded": 33104,
+          "transfer": 9184
+        },
+        {
+          "path": "/js/auth/loader.js",
+          "decoded": 3338,
+          "transfer": 1543
+        },
+        {
+          "path": "/js/pwa/offline-translations-loader.js",
+          "decoded": 3008,
+          "transfer": 1220
+        },
+        {
+          "path": "/js/auth/account-ui.js",
+          "decoded": 11879,
+          "transfer": 3109
+        },
+        {
+          "path": "/js/pwa/register.js",
+          "decoded": 2486,
+          "transfer": 1132
+        }
+      ]
+    }
+  },
+  "production": {
+    "before": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "after": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "branch": "main",
+    "unchanged": true
+  }
+}

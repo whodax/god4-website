@@ -1,0 +1,31 @@
+{
+  "productionBranch": "main",
+  "productionBefore": "bce66f94-ae16-4e66-a514-125c663652e9",
+  "productionAfter": "bce66f94-ae16-4e66-a514-125c663652e9",
+  "sharedBuildOutputBefore": "",
+  "sharedBuildOutputAfter": "",
+  "versionedOutput": "./dist",
+  "projectRoot": "",
+  "sharedDefaultRestored": true,
+  "successfulNewBranchPreviewDeployments": 1,
+  "deploymentEvents": [
+    {
+      "id": "49a99d97-dfc2-4f9b-bf1c-bdc02e8964f6",
+      "environment": "preview",
+      "stage": "success",
+      "skipReason": null,
+      "trigger": "ad_hoc",
+      "manifestEntries": 17270
+    },
+    {
+      "id": "5b388250-2329-430e-926d-b2fb714b4d9a",
+      "environment": "preview",
+      "stage": "idle",
+      "skipReason": "commit_message",
+      "trigger": "github:push",
+      "manifestEntries": 0
+    }
+  ],
+  "previewDeploymentId": "49a99d97-dfc2-4f9b-bf1c-bdc02e8964f6",
+  "plan": "Free"
+}

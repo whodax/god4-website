@@ -1,0 +1,159 @@
+{
+  "runtime": "058f07ad83c5de006abd4ff33ff85addcb0bbcaf",
+  "preview": "https://98b01238.god4-us.pages.dev",
+  "developmentBranch": "feature/word-study-genesis-alignment",
+  "productionUnchanged": true,
+  "sharedOutputRestored": true,
+  "versionedOutput": "./dist",
+  "buildSeconds": 48.4872866,
+  "buildFiles": 17291,
+  "assetBodiesMatched": 17288,
+  "controlFiles": [
+    "_headers",
+    "_routes.json",
+    "_redirects"
+  ],
+  "conservativeHeadroom": 2709,
+  "fullCatholicProjectedFiles": 18609,
+  "legacyRedirectsVerified": 1023,
+  "publicExposureChecks": 53,
+  "publicExposureFailures": 0,
+  "previewRobots": "noindex",
+  "javascriptCeiling": 290914,
+  "unit": {
+    "passed": 95,
+    "failed": 0
+  },
+  "localBrowser": {
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "elapsedMs": 90035,
+    "startup": [
+      {
+        "test": "Catholic-enabled build stays within startup budget at 300px",
+        "decodedBytes": 287206,
+        "eagerAlignmentRequests": 0
+      },
+      {
+        "test": "Catholic-enabled build stays within startup budget at 844px",
+        "decodedBytes": 289073,
+        "eagerAlignmentRequests": 0
+      },
+      {
+        "test": "startup JavaScript and lazy alignment at 300px",
+        "decodedBytes": 287206,
+        "eagerAlignmentRequests": 0
+      },
+      {
+        "test": "startup JavaScript and lazy alignment at 844px",
+        "decodedBytes": 289073,
+        "eagerAlignmentRequests": 0
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 300px",
+        "decodedBytes": 287206,
+        "eagerAlignmentRequests": 0
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 844px",
+        "decodedBytes": 289073,
+        "eagerAlignmentRequests": 0
+      }
+    ],
+    "philemonSample": {
+      "coldMs": 367,
+      "warmMs": 138,
+      "resources": [
+        {
+          "name": "/data/word-study/chapter-packages/catholic/index.json",
+          "compressed": 2894,
+          "decoded": 2894
+        },
+        {
+          "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+          "compressed": 25980,
+          "decoded": 25980
+        }
+      ]
+    }
+  },
+  "hostedBrowser": {
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "elapsedMs": 36210,
+    "startup": [
+      {
+        "test": "Catholic-enabled build stays within startup budget at 300px",
+        "decodedBytes": 282532,
+        "eagerAlignmentRequests": 0
+      },
+      {
+        "test": "Catholic-enabled build stays within startup budget at 844px",
+        "decodedBytes": 284340,
+        "eagerAlignmentRequests": 0
+      }
+    ],
+    "philemonSample": {
+      "coldMs": 602,
+      "warmMs": 137,
+      "resources": [
+        {
+          "name": "/data/word-study/chapter-packages/catholic/index.json",
+          "compressed": 1125,
+          "decoded": 3266
+        },
+        {
+          "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+          "compressed": 8919,
+          "decoded": 25980
+        }
+      ]
+    }
+  },
+  "qualification": "Timing samples represent one browser session on a development workstation.",
+  "catholicAuthoringExposure": [
+    {
+      "url": "/tools/dra-vulgate-philemon.decisions.txt",
+      "status": 404,
+      "custom404Body": true
+    },
+    {
+      "url": "/tools/dra-vulgate-batch-pins.json",
+      "status": 404,
+      "custom404Body": true
+    },
+    {
+      "url": "/tools/compile-dra-vulgate-stage.cjs",
+      "status": 404,
+      "custom404Body": true
+    },
+    {
+      "url": "/tests/word-study-shell-132.spec.js",
+      "status": 404,
+      "custom404Body": true
+    },
+    {
+      "url": "/docs/shell-132-catholic-inventory.json",
+      "status": 404,
+      "custom404Body": true
+    },
+    {
+      "url": "/.shell-111/shell132/clementine.jsonl",
+      "status": 404,
+      "custom404Body": true
+    }
+  ],
+  "rebuildProvenance": {
+    "runtime": "058f07ad83c5de006abd4ff33ff85addcb0bbcaf",
+    "allPathsEqual": true,
+    "changedNoticeSourceLinkFiles": 24,
+    "otherBytesUnchanged": true,
+    "buildFiles": 17291,
+    "staticAssets": 17288,
+    "headroom": 2709
+  }
+}

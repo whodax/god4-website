@@ -1,0 +1,280 @@
+{
+  "status": "Engineering materialization benchmark, not independent linguistic scoring",
+  "holdout": {
+    "path": "docs/shell-81-web-review-v1.json",
+    "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "baseline": "44c7ba833756b3c5a569d2c32ffe6db02c266866",
+    "cases": 33,
+    "independentlyAdjudicated": 0,
+    "linguisticAcceptanceRate": null,
+    "linguisticErrorRate": null,
+    "results": [
+      {
+        "id": "3aff2e3034b0cba1ea44",
+        "stratum": "greek-contraction-negation",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "e86d8f1ea55a807e88a0",
+        "stratum": "manuscript-gap",
+        "status": "source-unavailable",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "9c96ad292a536ffde67f",
+        "stratum": "greek-negation",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "4edcd041090e241e6d7c",
+        "stratum": "aramaic-grammatical-context",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "a888267e2b303cf9cddf",
+        "stratum": "priority:brothers",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "fd2f7e9e80e6d44c7399",
+        "stratum": "priority:comes",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "684c4181a619376a546f",
+        "stratum": "priority:does",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "7d10c00090c470822aaf",
+        "stratum": "priority:everyone",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "89caf42abba6d2d8c219",
+        "stratum": "priority:families",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "bb8383912cca1d7370ba",
+        "stratum": "priority:inhabitants",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "9139d25f5fab4afc4748",
+        "stratum": "priority:king's",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "c18399ca4b98eebb6bf0",
+        "stratum": "priority:listen",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "b8c29c870ad11d8f799e",
+        "stratum": "priority:loving",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "9760dd2a82083d42476b",
+        "stratum": "priority:moab",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "39ac0089550cd5d344ba",
+        "stratum": "priority:news",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "1c815bfe0e556c939ca8",
+        "stratum": "priority:philistines",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "3fb95748363c5a2babb5",
+        "stratum": "priority:says",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "25a8ffb098be2011d294",
+        "stratum": "priority:show",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "eb8f6483d626836da2d1",
+        "stratum": "priority:spoke",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "614a51f6c4fa911f6af0",
+        "stratum": "priority:today",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "ff2cc2cb84777836dc9f",
+        "stratum": "priority:whatever",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "bcede0402c7b84e625ae",
+        "stratum": "priority:whoever",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "d64ade909d854896260e",
+        "stratum": "aramaic-boundary",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 2,
+        "signedAdjudication": false
+      },
+      {
+        "id": "59307d11136fdb43f564",
+        "stratum": "aramaic-common-verbs",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "86f0556f1b856cdf5fcb",
+        "stratum": "aramaic:phrase",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 2,
+        "signedAdjudication": false
+      },
+      {
+        "id": "1c603084a6dcaa73a51e",
+        "stratum": "aramaic:single",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "b2c14c4a3fc429911a1e",
+        "stratum": "greek-multiword",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 2,
+        "signedAdjudication": false
+      },
+      {
+        "id": "e39e2539017cd9d0d72d",
+        "stratum": "greek:phrase",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "16b247879f9146cd48a6",
+        "stratum": "greek:single",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "5f0a7b3fb9aae4a2f194",
+        "stratum": "hebrew:phrase",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "bf2895ffeb2a7bbcd82a",
+        "stratum": "hebrew:single",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      },
+      {
+        "id": "340525197aea3e8b27d6",
+        "stratum": "possessive",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 2,
+        "signedAdjudication": false
+      },
+      {
+        "id": "e7d470bf58c7b9da3f85",
+        "stratum": "proper-names",
+        "status": "unscored-no-human-reference",
+        "candidateGroups": 0,
+        "signedAdjudication": false
+      }
+    ]
+  },
+  "verifiedAcceptedProposalControls": {
+    "source": "Frozen accepted Shell 122 WEB resolver and source-guarded published groups; no new KJV English-position transfer",
+    "chapterCount": 6,
+    "eligible": 3751,
+    "sourceLinkedOccurrences": 11,
+    "groups": 9,
+    "packageObservableParityDifferences": 0,
+    "materializationRetentionRate": 1,
+    "qualification": "100 percent retention is exact engineering format parity, not candidate linguistic precision."
+  },
+  "newlyResolvedOccurrences": 0,
+  "newCoveragePublished": false,
+  "per1000ResolvedUsage": null,
+  "privateUsage": "Recorded only in the existing private ledger. A zero newly resolved denominator has no per-1,000 rate.",
+  "unresolvedPilotOccurrences": 5011,
+  "ambiguousOccurrenceCount": null,
+  "ambiguityQualification": "Unresolved is not synonymous with linguistically ambiguous. No new human-adjudicated ambiguity labels exist.",
+  "durationMs": 1344,
+  "timeMeasurement": {
+    "instrumentedWindowStart": "2026-12-16T21:30:19.895Z",
+    "sourceImplementationLastEdit": "2026-12-16T22:21:20.778Z",
+    "sourceImplementationWindowMs": 3060883.1247558594,
+    "qualification": "Wall-clock implementation window includes interleaved verification and analysis; active coding and human reviewer minutes were not separately timed. Test-command durations overlap this window and must not be summed as human effort.",
+    "compilerMs": 6508,
+    "initialAllUnitMs": 123734.4996,
+    "focusedUnitMs": 672.2222,
+    "selectedBrowserMs": 327418.10500000004,
+    "preparedRollbackMs": 22345.279
+  },
+  "structuralControls": {
+    "validIdentityAndSpecialCases": 16,
+    "knownInvalidMutationsRejected": 23,
+    "falseAcceptsInThoseMutations": 0,
+    "qualification": "Engineering identity/schema controls, not a linguistic error estimate."
+  }
+}

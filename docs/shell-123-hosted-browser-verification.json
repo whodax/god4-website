@@ -1,0 +1,16 @@
+{
+  "runtime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+  "preview": "https://bb5d475f.god4-us.pages.dev/?study-packages=123",
+  "stats": {
+    "startTime": "2026-12-16T22:37:33.280Z",
+    "duration": 81405.45599999999,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "errorCount": 0,
+  "reportSha256": "ca0b1d23e60d98ad13fb391351b05ef49f146cb006a24d16e8c637d2939fb8d5",
+  "retries": 0,
+  "physicalAndroidAcceptance": "pending; two new checks only; accepted Shell 122 checks not repeated"
+}

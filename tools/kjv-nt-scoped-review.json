@@ -1,0 +1,727 @@
+{
+  "matthew:2:11": [
+    [[40,45],[5],"verb","The visitors caught sight of the child with Mary when they entered the house."]
+  ],
+  "matthew:5:15": [
+    [[8,11],[1],"indefinite subject","The Greek uses a third-person plural verb for what people ordinarily do. The KJV expresses that general subject with “men” and uses “do” in the negative statement.",true]
+  ],
+  "matthew:5:16": [
+    [[0],[1],"third-person command","Jesus urges his hearers to allow their light to shine openly. The Greek expresses the command in the verb for shining.",true]
+  ],
+  "matthew:5:26": [
+    [[24,29],[5],"strong denial","“Thou shalt” addresses one person and looks ahead to the outcome. The Greek verb is singular and the preceding double negative makes the denial emphatic.",true]
+  ],
+  "matthew:5:47": [
+    [[45],[9],"second-person verb","“Ye” refers to the people Jesus is addressing. The Greek form of “do” marks its subject as second-person plural.",true]
+  ],
+  "matthew:7:3": [
+    [[91,96],[12],"relative expression","“That is” connects the beam to its location in the hearer’s own eye. The Greek uses the article with the phrase describing its location.",true]
+  ],
+  "matthew:7:20": [
+    [[0],[0,1],"inference marker","Therefore. Jesus draws the conclusion from his comparison of trees and their fruit."]
+  ],
+  "matthew:9:15": [
+    [[73,78],[13],"time expression","For the whole time that the bridegroom is present. The phrase sets the duration of the comparison."]
+  ],
+  "matthew:10:3": [
+    [[75,78],[10,11],"name","Alphaeus is identified as the father of this James in the list of disciples."],
+    [[88],[12],"conjunction","This conjunction joins the next disciple’s name to the list."],
+    [[92],[13],"name","Lebbaeus is the disciple identified by the surname Thaddaeus in this KJV reading."],
+    [[102,108,116],[14,15],"naming expression","The disciple was also called by the name that follows."],
+    [[120],[16],"name","Thaddaeus is the other name given here for Lebbaeus."]
+  ],
+  "matthew:10:10": [
+    [[72],[10],"noun","Walking sticks. Jesus instructs his disciples about what to carry on this journey."]
+  ],
+  "matthew:10:25": [
+    [[172,177,184],[23,24],"household expression","The members of the master’s household. Jesus compares their treatment with the treatment of the household’s head."]
+  ],
+  "matthew:11:21": [
+    [[40],[5],"place name","Bethsaida is the town Jesus addresses alongside Chorazin."]
+  ],
+  "matthew:12:31": [
+    [[90],[11],"article","The article introduces the particular kind of blasphemy being contrasted with the other offenses in the verse.",true]
+  ],
+  "matthew:12:41": [
+    [[148],[21],"indefinite expression","Here “a” helps make the Greek comparative into an English expression meaning “someone greater.”",true]
+  ],
+  "matthew:12:42": [
+    [[192],[26],"indefinite expression","Here “a” introduces the person referred to in the comparison with Solomon. The Greek makes the comparative itself stand for that person.",true]
+  ],
+  "matthew:16:3": [
+    [[86],[9],"direct address","“O” marks Jesus’ direct address. The Greek uses the direct-address form of the word for hypocrites.",true]
+  ],
+  "matthew:17:26": [
+    [[58],[11,12],"inference marker","In that case. Jesus draws a conclusion from Peter’s answer about who pays the tax."]
+  ],
+  "matthew:18:28": [
+    [[131,136,140,143,147],[18],"verb phrase","He began choking the other servant. The Greek expresses the action in a single verb."],
+    [[170],[22,23],"relative expression","What you owe. The expression identifies the debt the servant demands to be repaid."]
+  ],
+  "matthew:21:8": [
+    [[6,11],[2],"comparative description","Very large. The description refers to the size of the crowd spreading garments on the road."]
+  ],
+  "matthew:21:28": [
+    [[19,21,29],[4],"noun phrase","A man introduced without a name. He is the father of the two sons in the parable."]
+  ],
+  "matthew:21:31": [
+    [[35,38,42],[7,8],"family expression","The father of the two sons. Their answers and actions are measured against what he wanted."]
+  ],
+  "matthew:22:6": [
+    [[39,49,54],[7],"verb phrase","They treated the servants abusively or with contempt. The phrase describes their conduct before killing them."]
+  ],
+  "matthew:23:4": [
+    [[93,109],[18],"subject and willingness","The Greek plural verb gives both the subject and the sense of being willing. Jesus contrasts what the leaders demand with what they are willing to do.",true],
+    [[98],[],"emphasis","“Themselves” emphasizes the contrast between the leaders and the people they burden. The Greek sets up that contrast without a separate reflexive word here."]
+  ],
+  "matthew:23:14": [
+    [[26],[5],"group name","The Pharisees are addressed with the scribes in the received-text wording of this verse."]
+  ],
+  "matthew:24:15": [
+    [[92],[13],"verb","Situated or standing in the holy place. The word describes where the abomination is seen."]
+  ],
+  "matthew:24:36": [
+    [[43],[10],"reinforced negative","“No” begins a reinforced negative in English. The Greek negative conjunction connects the angels to the preceding statement that no one knows.",true]
+  ],
+  "matthew:24:42": [
+    [[21,24],[4],"verb phrase","You know. Jesus gives the hearers’ lack of knowledge about the hour as the reason to keep watch."]
+  ],
+  "matthew:25:1": [
+    [[5],[1],"future tense","“Shall” gives the future force of the Greek passive verb. It introduces the comparison of the kingdom to the ten virgins.",true]
+  ],
+  "matthew:25:37": [
+    [[112,117,122],[16],"verb phrase","Gave you something to drink. The righteous ask when they provided this help to the king."]
+  ],
+  "matthew:25:38": [
+    [[33,38,43],[6],"verb phrase","Welcomed or received you as a stranger. The righteous ask when they offered that hospitality."]
+  ],
+  "matthew:26:17": [
+    [[20,23,27,33,36,47],[3,4],"festival expression","The Feast of Unleavened Bread. The disciples are asking where to prepare the Passover meal."]
+  ],
+  "matthew:26:18": [
+    [[33,38,40],[8,9],"indefinite expression","A particular man whose name is not given. Jesus directs the disciples to speak to him."]
+  ],
+  "matthew:26:45": [
+    [[63],[11],"time adverb","Now or from this point. The expression follows the disciples’ failure to stay awake."],
+    [[72,77,82],[13],"verb phrase","Rest or take time to recover. Jesus is speaking to the disciples after finding them asleep."]
+  ],
+  "matthew:26:50": [
+    [[63,68],[10],"verb phrase","They came near. The approaching people are the ones who then seized Jesus."]
+  ],
+  "matthew:26:59": [
+    [[95,99,103,106],[16,17],"verb phrase","Cause Jesus to be killed. It is the objective for which the council seeks testimony."]
+  ],
+  "matthew:26:67": [
+    [[61,67,71,76,80,86,89,95],[11],"verb phrase","They slapped him. The English spells out the action expressed by the Greek verb."]
+  ],
+  "matthew:27:38": [
+    [[28],[1],"passive verb","Were put on crosses. The Greek passive verb already supplies the force of “were there” as well as the action of crucifying.",true]
+  ],
+  "matthew:27:44": [
+    [[63],[9],"English idiom","“In” belongs to the English expression for insulting someone to his face. The Greek conveys the insult in the verb already rendered “cast” and “teeth.”",true]
+  ],
+  "mark:1:9": [
+    [[35],[],"clause connector","“That” introduces what happened in those days. The Greek proceeds directly from the opening time expression to Jesus coming."]
+  ],
+  "mark:1:14": [
+    [[10],[2],"time clause","The Greek article helps turn the verb for John’s arrest into a time expression after “after.” The KJV renders the construction as “after that John was put in prison.”",true]
+  ],
+  "mark:1:19": [
+    [[59],[6],"article","The Greek article introduces the family relationship that identifies James. The KJV spells the relationship out with the supplied word “son.”",true],
+    [[137],[],"implied possessor","“Their” identifies the nets as belonging to the people who were mending them. The Greek has the equivalent of “the nets” here."]
+  ],
+  "mark:2:14": [
+    [[43,46,51],[5,6],"family name","Alphaeus is Levi’s father. The preceding Greek article and the name in the form of possession express that relationship."],
+    [[54],[7],"verb","Seated. Levi was sitting at the place where taxes were collected when Jesus saw him."],
+    [[62],[8],"preposition","At. It marks where Levi was seated when Jesus called him."]
+  ],
+  "mark:2:16": [
+    [[4],[6],"time clause","“When” introduces what the scribes and Pharisees saw. The Greek expresses that circumstance through a dependent verb form.",true]
+  ],
+  "mark:2:18": [
+    [[97],[],"English question form","“Do” forms the English question about why some disciples fast. The Greek asks it directly with the verb for fasting."]
+  ],
+  "mark:2:26": [
+    [[58,62,67],[9],"office title","The chief priest. The title identifies Abiathar in the reference to the account about the sacred bread."]
+  ],
+  "mark:3:8": [
+    [[20],[3],"conjunction","This “and” adds Idumaea to the places the crowds came from."],
+    [[24],[4],"preposition","From. It identifies Idumaea as a place of origin."],
+    [[29],[5,6],"place name","A region south of Judea from which people came to Jesus."],
+    [[38],[7],"conjunction","This “and” adds the region beyond the Jordan to the list."]
+  ],
+  "mark:3:18": [
+    [[86,89],[13,14],"family name","Alphaeus is identified as the father of this James."],
+    [[99],[15],"conjunction","This conjunction adds Thaddaeus to the list of disciples."],
+    [[103],[16],"name","Thaddaeus is one of the disciples named in the list."],
+    [[114],[17],"conjunction","This conjunction adds Simon to the list."],
+    [[118],[18],"name","Simon is the disciple identified by the description that follows."]
+  ],
+  "mark:3:32": [
+    [[80],[15],"possessive pronoun","Your. This occurrence refers to Jesus’ brothers, after the earlier reference to his mother."]
+  ],
+  "mark:4:21": [
+    [[59],[9],"article","This article is part of the Greek phrase for the container under which the lamp would be placed. English introduces it here as “a bushel.”",true]
+  ],
+  "mark:4:22": [
+    [[116],[15],"adjective","Visible or out in the open. The verse describes what happens to something that had been hidden."]
+  ],
+  "mark:4:41": [
+    [[66,69],[],"English question form","“Of man” makes explicit that the disciples are asking what kind of person Jesus is. The Greek expression asks who this is."]
+  ],
+  "mark:5:5": [
+    [[4],[1,2],"time expression","Continually. The following words describe the activity as happening night and day."]
+  ],
+  "mark:5:9": [
+    [[76],[9],"name","Legion is the name given in the account because many demons were involved. The name evokes a large military unit."]
+  ],
+  "mark:5:16": [
+    [[37,40],[6],"verb phrase","What happened to the man. The witnesses report the event to the people who came out."]
+  ],
+  "mark:5:29": [
+    [[69,72,76],[10,11],"body expression","In her own body. She felt physically that the bleeding had stopped."]
+  ],
+  "mark:6:34": [
+    [[50],[8],"passive expression","English uses “was moved” for the Greek verb describing Jesus feeling compassion for the crowd.",true]
+  ],
+  "mark:6:53": [
+    [[55,58],[6],"place name","Gennesaret is the place where they landed after crossing the water."]
+  ],
+  "mark:7:13": [
+    [[116],[14],"second-person verb","“Ye” addresses more than one person. The Greek plural ending identifies the people who do the actions Jesus is describing.",true]
+  ],
+  "mark:8:20": [
+    [[40,44],[7],"quantity question","How many. Jesus asks the disciples for the number of baskets they filled."]
+  ],
+  "mark:9:26": [
+    [[56,59],[],"implied source","“Of him” identifies the person the spirit left. The Greek verb says that the spirit came out, with the person understood from the account."]
+  ],
+  "mark:9:38": [
+    [[4],[3],"name","John is the disciple speaking to Jesus about the person casting out devils."]
+  ],
+  "mark:9:42": [
+    [[4],[1,2],"indefinite relative","Whoever. The warning applies to anyone who causes one of the little ones to stumble."]
+  ],
+  "mark:10:4": [
+    [[66,69,73,77],[9],"verb phrase","To divorce her or send her away. The context is the written bill of divorcement mentioned in the answer."]
+  ],
+  "mark:10:33": [
+    [[107,112,116],[14],"recipient expressed by case","“Unto the scribes” identifies another group to whom Jesus would be handed over. The Greek form of “scribes” marks them as recipients.",true]
+  ],
+  "mark:10:43": [
+    [[87],[16],"noun","A servant. Jesus describes how the person who wishes to be great should serve the others."]
+  ],
+  "mark:10:46": [
+    [[79,87,94,97],[14],"noun phrase","A crowd of people travelling with Jesus as he left Jericho."],
+    [[105],[20],"adjective","Unable to see. It describes Bartimaeus, who was begging beside the road."],
+    [[111,118],[18],"name","Bartimaeus is the blind man named in the account."],
+    [[122,126],[16],"relationship","The word identifies Bartimaeus as Timæus’s son."],
+    [[130,133,137],[17],"name","Timæus is named as Bartimaeus’s father."],
+    [[141],[21],"verb","Was sitting beside the road when Jesus went past."],
+    [[145],[22],"preposition","Beside or alongside. The word places Bartimaeus at the edge of the road."]
+  ],
+  "mark:12:1": [
+    [[45],[8],"indefinite expression","“A” introduces the unnamed man in the parable. The Greek introduces him with the noun for a person.",true]
+  ],
+  "mark:12:35": [
+    [[92],[17],"verb","Is. In this question it connects the Christ with the title “Son of David.”"]
+  ],
+  "mark:12:36": [
+    [[26,30,35],[5,6],"title","The Holy Spirit. David is described as speaking through the Spirit."],
+    [[42,46],[8,9],"title","The LORD, the speaker in David’s quotation from the psalm."],
+    [[56],[11],"recipient expressed by case","“To” identifies the person addressed in the psalm. The Greek marks the second “Lord” with the form used for a recipient.",true],
+    [[59],[12],"possessive pronoun","My. David calls the person addressed in the psalm his Lord."]
+  ],
+  "mark:13:7": [
+    [[125],[13],"negative time adverb","“Not” and “yet” together express the one Greek adverb. The end has still to come after the events just described.",true]
+  ],
+  "mark:13:14": [
+    [[86],[13],"verb","Standing where it ought not to be. The word describes the position of the abomination that signals the warning."]
+  ],
+  "mark:14:41": [
+    [[60],[8],"time adverb","Now or from this point onward. Jesus speaks after returning to the disciples for the third time."]
+  ],
+  "mark:14:70": [
+    [[119,124],[20],"verb phrase","You are. The bystanders identify Peter as a Galilean."],
+    [[128,130],[19],"noun phrase","A person from Galilee. The bystanders use Peter’s speech as evidence for identifying him."],
+    [[141],[21],"conjunction","This “and” adds the statement about Peter’s speech to the identification."],
+    [[145],[24],"possessive pronoun","Your. The bystanders are speaking directly about Peter’s way of speaking."]
+  ],
+  "mark:15:16": [
+    [[35,39],[6,7],"noun phrase","The inner courtyard or enclosed space into which the soldiers took Jesus."],
+    [[45],[8,9],"naming expression","That is. The Greek introduces the name of the hall that the KJV gives as the Praetorium."],
+    [[52,55],[10],"place name","The Praetorium is the Roman governor’s quarters or headquarters where the soldiers gathered."],
+    [[63],[11],"conjunction","This “and” links taking Jesus inside with gathering the soldiers."],
+    [[67,72,77],[12],"verb phrase","They called the soldiers together. The Greek verb describes summoning the group to assemble."]
+  ],
+  "luke:1:2": [
+    [[23],[],"implied object","“Them” refers to the accounts or events mentioned just before this verse. The Greek says that the eyewitnesses handed these on, with the object understood."]
+  ],
+  "luke:1:63": [
+    [[13],[1],"request construction","“For” introduces the writing tablet as the object of the request. The Greek verb for asking takes that object directly.",true]
+  ],
+  "luke:1:68": [
+    [[26,29],[4,5],"people name","The people of Israel. The blessing names the Lord in relation to his people."]
+  ],
+  "luke:2:25": [
+    [[155],[23],"adjective","Holy. The word describes the Spirit who was upon Simeon."]
+  ],
+  "luke:2:37": [
+    [[31],[5],"number","Eighty. This is the first part of the number eighty-four."],
+    [[41],[],"number connector","“And” joins eighty and four in the KJV number expression. The Greek places the two number words together."],
+    [[45],[6],"number","Four. It completes the number eighty-four."]
+  ],
+  "luke:3:1": [
+    [[158],[23],"office title","Ruling as a tetrarch. It describes the authority Philip exercised over the named districts."],
+    [[167,170],[24,25],"place name","Ituraea is one of the regions Philip governed."],
+    [[178],[26],"conjunction","This “and” joins the other area Philip governed to Ituraea."],
+    [[182,185,189],[28],"territorial expression","The region or district. The Greek noun describes the territory of Trachonitis in this list.",true]
+  ],
+  "luke:3:31": [
+    [[124,130,144,147],[8,9],"genealogy expression","The genealogy identifies Nathan as belonging to the line of David. The Greek uses the form of the name preceded by its article.",true]
+  ],
+  "luke:4:40": [
+    [[123],[16],"recipient expressed by case","“On” identifies the person on whom Jesus laid his hands. The Greek marks “one” as the recipient of that action.",true]
+  ],
+  "luke:5:2": [
+    [[85],[14],"past action","“Were” helps express the washing as a past action in progress. The Greek verb already carries past tense.",true]
+  ],
+  "luke:5:8": [
+    [[43],[7],"name","Jesus. Peter fell down at his knees after seeing what had happened."]
+  ],
+  "luke:5:29": [
+    [[4],[4],"name","Levi is the man who hosted the meal after Jesus called him."]
+  ],
+  "luke:5:36": [
+    [[143,147],[27],"article used as a noun","“The piece” refers back to the patch taken from the new garment. The Greek article makes the following expression stand for that piece.",true]
+  ],
+  "luke:6:10": [
+    [[96],[],"implied action","“So” refers to doing what Jesus had just directed. The Greek says that the man did it, with the exact action supplied by the preceding command."]
+  ],
+  "luke:6:15": [
+    [[36,39,44],[5,6],"family name","Alphaeus is named as the father of this James in the list."],
+    [[48],[7],"conjunction","This “and” adds Simon to the list of disciples."],
+    [[52],[8],"name","Simon is the disciple described here as Zelotes, the Zealot."]
+  ],
+  "luke:6:34": [
+    [[77],[13],"plural noun","People described here as sinners. Jesus uses ordinary reciprocal lending among them as a comparison."]
+  ],
+  "luke:7:2": [
+    [[72],[6],"verb","About to. The expression says the centurion’s servant was near death."]
+  ],
+  "luke:8:30": [
+    [[60],[13],"name","Legion is the name given because many demons had entered the man."]
+  ],
+  "luke:8:36": [
+    [[30],[],"implied recipient","“Them” refers to the people who were given the eyewitness account. The Greek leaves the recipients of the report understood."]
+  ],
+  "luke:9:13": [
+    [[95],[20],"number","Two. This is the number of fish the disciples say they have."],
+    [[99],[19],"plural noun","Fish, part of the small supply of food the disciples have."]
+  ],
+  "luke:9:36": [
+    [[61,66,69],[12],"verb phrase","They remained silent about what they had seen and told no one at that time."]
+  ],
+  "luke:9:62": [
+    [[4],[2,3],"name","Jesus is the one who answers with the comparison about ploughing."],
+    [[15],[4],"preposition","To. It identifies the person Jesus is answering."],
+    [[20],[5],"pronoun","The person Jesus is answering after the request made in the preceding verse."]
+  ],
+  "luke:10:11": [
+    [[143],[16],"older English perfect","“Is” is part of the older English construction “is come nigh.” The Greek verb says that the kingdom has drawn near.",true]
+  ],
+  "luke:10:21": [
+    [[49],[11],"first-person verb","“I” is Jesus, the speaker. The Greek verb for giving thanks marks the speaker in its ending.",true]
+  ],
+  "luke:10:22": [
+    [[11,15],[8],"verb phrase","Have been handed over. The saying describes what the Father has entrusted to Jesus."],
+    [[25,28],[7],"recipient expressed by case","To me. Jesus identifies himself as the recipient in the Greek pronoun.",true]
+  ],
+  "luke:11:13": [
+    [[86],[19],"future tense","“Shall” expresses the future force of the Greek verb for giving. Jesus describes the Father giving the Holy Spirit.",true]
+  ],
+  "luke:11:19": [
+    [[47],[],"English question form","“Do” helps form the question about how the hearers’ own followers cast out demons. The Greek asks it directly with the verb for casting out."],
+    [[60,70],[13],"verb phrase","Drive out. Jesus asks by whose power their own followers expel demons."],
+    [[65],[],"implied object","“Them” refers to the demons mentioned earlier in the same question. The Greek leaves the repeated object understood."]
+  ],
+  "luke:11:31": [
+    [[196],[28],"indefinite expression","“A” introduces the person described as greater than Solomon. The Greek uses the comparative itself for that person.",true]
+  ],
+  "luke:11:32": [
+    [[150],[21],"indefinite expression","“A” introduces the person described as greater than Jonah. The Greek uses the comparative itself for that person.",true]
+  ],
+  "luke:11:53": [
+    [[132,137],[18],"quantity expression","A number of matters. Jesus’ opponents sought to draw him out on many subjects."]
+  ],
+  "luke:12:7": [
+    [[13],[],"English emphasis","“Very” emphasizes that even the hairs of the head are counted. The Greek expresses the emphasis through the surrounding statement."]
+  ],
+  "luke:12:17": [
+    [[74],[],"implied space","“Room” makes explicit the space the man needs for his crops. The Greek says he has nowhere to gather them, without naming the storage space separately."]
+  ],
+  "luke:12:20": [
+    [[30],[5],"direct address","A foolish person. God addresses the man who has planned for wealth and missed the fact that his life is ending."]
+  ],
+  "luke:12:57": [
+    [[0],[1],"reinforced connective","“Yea” reinforces the transition to Jesus’ question about judging what is right. One Greek connective underlies the English transition.",true]
+  ],
+  "luke:13:6": [
+    [[100],[15],"verb","Looked for. The man came to see whether the fig tree had fruit."]
+  ],
+  "luke:14:9": [
+    [[77,82],[14],"verb phrase","You begin. The person embarrassed at the meal starts moving to the lowest place."]
+  ],
+  "luke:16:22": [
+    [[78],[14],"name","Abraham. The place of comfort to which Lazarus is carried is pictured next to him."]
+  ],
+  "luke:19:4": [
+    [[71,74],[11],"imminent action","He was about to. The verb describes Jesus approaching along the route where Zacchaeus climbed the tree.",true]
+  ],
+  "luke:19:7": [
+    [[91,96],[],"English relative clause","“That is” turns the description of a sinful man into an English relative clause. The Greek puts the description directly with the noun for the man."]
+  ],
+  "luke:19:23": [
+    [[45,49],[9],"noun","A bank or money changer’s table. The speaker asks why the money was not deposited to earn interest."]
+  ],
+  "luke:21:2": [
+    [[11],[3],"adverb","Also. Jesus notices the widow in addition to the other people making offerings."],
+    [[16,18],[2],"indefinite expression","A particular person whose name is not given. She is the poor widow Jesus notices."]
+  ],
+  "luke:22:4": [
+    [[61],[6],"plural noun","Officers. Judas discusses handing Jesus over with these officers and the chief priests."]
+  ],
+  "luke:22:59": [
+    [[124,127],[19],"verb phrase","He is. The speaker identifies Peter as someone from Galilee."],
+    [[130,132,138],[18],"noun phrase","A person from Galilee. It is the reason given for associating Peter with Jesus."]
+  ],
+  "luke:22:60": [
+    [[87,91],[15],"noun","The rooster that crowed just as Peter finished speaking."]
+  ],
+  "luke:23:6": [
+    [[55],[9],"verb","Was. Pilate asks whether Jesus came from Galilee."],
+    [[60,62,68],[8],"noun phrase","A person from Galilee. Pilate is asking about Jesus’ place of origin."]
+  ],
+  "luke:24:53": [
+    [[9],[2,3],"time expression","Continually or regularly. The disciples kept returning to the temple to praise God."]
+  ],
+  "john:1:30": [
+    [[8],[0],"demonstrative expression","“He” completes the English phrase “This is he.” The Greek identifies the person with the demonstrative expression.",true]
+  ],
+  "john:1:38": [
+    [[43],[],"clause connector","“And” leads from Jesus seeing the two men following to his question. The Greek moves directly to the verb for speaking."]
+  ],
+  "john:1:41": [
+    [[74],[12],"article","The definite article introduces the title Messiah.",true],
+    [[116,120],[17],"title","Christ is the Greek title used here to explain the name Messiah."]
+  ],
+  "john:1:45": [
+    [[60],[],"implied object","“Him” refers to the person spoken about by Moses and the prophets. The Greek says “we have found” and identifies that person with the words that follow."]
+  ],
+  "john:4:32": [
+    [[59],[],"English idiom","“Of” is part of the English expression “know of.” The Greek verb for knowing takes the food as its object without a separate preposition."]
+  ],
+  "john:4:47": [
+    [[143,146,150,153,157,163],[24],"verb phrase","He was about to die. The words explain why the father urgently asked Jesus to come."]
+  ],
+  "john:5:10": [
+    [[49],[],"English subject marker","“It” introduces the English statement about the day. The Greek directly states that it is the Sabbath without a separate English-style subject pronoun."]
+  ],
+  "john:5:36": [
+    [[27,32,37,40],[6,7],"comparison phrase","Than John’s testimony. Jesus contrasts what John said with the testimony given by the works the Father gave him."]
+  ],
+  "john:6:1": [
+    [[55,61],[],"implied identification","“Which is” introduces another name for the sea just mentioned. The Greek places the second name directly after the first."]
+  ],
+  "john:6:18": [
+    [[18,21],[3],"cause expressed by case","“By reason” introduces the wind as the cause of the water rising. The Greek puts the wind in a dependent construction with the verb for blowing.",true]
+  ],
+  "john:6:22": [
+    [[19],[],"clause connector","“When” links the next day to what the crowd saw. The Greek introduces the day and proceeds to describe what the crowd observed."]
+  ],
+  "john:7:3": [
+    [[95],[19],"purpose clause","“May” expresses the purpose of the proposed journey. The Greek verb for seeing is in the form used after the purpose marker.",true]
+  ],
+  "john:7:12": [
+    [[62],[],"English clause connector","“For” introduces examples of what people were saying about Jesus. The Greek moves from reporting the murmuring to giving the different opinions."]
+  ],
+  "john:7:39": [
+    [[134],[19],"name","Jesus is the one whose glorification is associated here with believers receiving the Spirit."]
+  ],
+  "john:8:12": [
+    [[23,28],[2],"recipient expressed by case","To them. The Greek pronoun identifies the people Jesus was addressing.",true]
+  ],
+  "john:8:25": [
+    [[29],[5],"verb","Are. The speakers ask Jesus to identify himself."]
+  ],
+  "john:8:39": [
+    [[82],[17],"second-person verb","“Ye” is the people Jesus is addressing. The Greek verb marks them in its second-person plural ending.",true]
+  ],
+  "john:8:44": [
+    [[49],[10],"relationship expressed by case","“Of” links the desires with the father Jesus refers to. The Greek expresses that relationship through the form of “father.”",true]
+  ],
+  "john:10:40": [
+    [[60],[12],"time expression","“At” helps introduce the expression “at first,” referring to the earlier time when John baptized there.",true]
+  ],
+  "john:13:37": [
+    [[0],[2],"name","Peter is the disciple asking why he cannot follow Jesus immediately."]
+  ],
+  "john:13:6": [
+    [[35],[8],"demonstrative subject","Peter. The Greek uses a demonstrative for the person who speaks, and the KJV names him again.",true]
+  ],
+  "john:14:30": [
+    [[0],[0],"time adverb","From this point onward. The Greek negative time adverb supplies the idea that Jesus will speak with them little more."]
+  ],
+  "john:15:5": [
+    [[38,41],[7],"article used as a relative","“He that” refers to anyone who remains in Jesus. The Greek article introduces the person described by the verb form that follows.",true]
+  ],
+  "john:18:31": [
+    [[122],[22],"permission expression","“Lawful” expresses what the speakers say they are permitted to do. The Greek uses an impersonal expression for permission.",true]
+  ],
+  "john:18:34": [
+    [[46],[5],"reflexive pronoun","Of your own accord. Jesus asks whether Pilate’s question originated with him."]
+  ],
+  "john:19:25": [
+    [[80],[17],"article","The article introduces Mary’s relationship to Cleophas. The KJV indicates the relationship with the supplied word “wife.”",true]
+  ],
+  "john:21:6": [
+    [[111,125],[18],"negative time adverb","No longer. The catch is so large that they are now unable to pull the net in."]
+  ],
+  "john:21:11": [
+    [[83],[14],"number","Fifty. It is the tens part of the count of 153 fish."],
+    [[93],[15],"number","Three. It is the units part of the count of 153 fish."]
+  ],
+  "john:21:15": [
+    [[95],[14],"comparison expressed by case","“Than” marks the comparison Jesus makes. The Greek form of “these” supplies the relationship.",true]
+  ],
+  "acts:1:18": [
+    [[36,40],[6],"noun","The payment connected with wrongdoing. Here it is the money associated with Judas’s betrayal."]
+  ],
+  "acts:1:19": [
+    [[86],[14],"language expressed by case","“In” introduces the language in which the field was named. The Greek form of “tongue” expresses that relationship.",true]
+  ],
+  "acts:2:15": [
+    [[42],[8],"conjunction","Because. Peter gives the time of day as the reason for rejecting the charge of drunkenness."],
+    [[49],[],"English subject marker","“It” lets the KJV state the hour in ordinary English. The Greek sentence directly names the hour."]
+  ],
+  "acts:3:11": [
+    [[4],[0],"time clause","“As” introduces what the man was doing when the people ran together. The Greek uses a dependent action tied to the main event.",true]
+  ],
+  "acts:4:21": [
+    [[3,8],[2],"time clause","“When they” introduces what the rulers did before releasing the apostles. The Greek plural dependent verb supplies the subject and action.",true]
+  ],
+  "acts:4:25": [
+    [[24],[4],"noun","God’s servant. The prayer names David as the person through whom the quoted words were spoken."]
+  ],
+  "acts:4:32": [
+    [[154],[20],"adjective","Personally belonging to him. The verse contrasts individual ownership with the believers’ sharing."]
+  ],
+  "acts:5:7": [
+    [[42],[],"English time expression","“After” places the wife’s arrival about three hours later. The Greek gives the interval and proceeds to her arrival."]
+  ],
+  "acts:5:28": [
+    [[8],[],"English question form","“Did” forms the question about the council’s strict order. The Greek asks it with the past-tense verb for ordering."]
+  ],
+  "acts:7:27": [
+    [[16],[],"implied relationship","“His” expresses the relation of the neighbour to the person doing wrong. The Greek identifies the neighbour with the definite article."]
+  ],
+  "acts:7:42": [
+    [[111,113],[29],"direct address","“O ye” introduces the house of Israel as the people addressed. The Greek places that address directly in the question.",true]
+  ],
+  "acts:8:30": [
+    [[23],[],"implied destination","“To” goes with the supplied “him” and identifies the person Philip ran up to. The Greek movement verb leaves the destination understood."]
+  ],
+  "acts:9:8": [
+    [[31],[8],"conjunction","And. The word continues the account with the opening of Saul’s eyes."],
+    [[35],[7],"time clause","“When” marks the opening of Saul’s eyes as the circumstance in which he discovered that he could not see.",true]
+  ],
+  "acts:9:33": [
+    [[61],[],"implied possessor","“His” identifies the bed as the sick man’s. The Greek speaks of the bed he had been lying on."]
+  ],
+  "acts:9:39": [
+    [[26],[3],"accompanying movement","“With” expresses the accompaniment already built into the Greek verb for going along. “Them” names Peter’s companions.",true]
+  ],
+  "acts:11:18": [
+    [[80],[9,10],"inference marker","Then, or in that case. The hearers draw a conclusion about God granting repentance to Gentiles."]
+  ],
+  "acts:12:11": [
+    [[56],[],"English idiom","“Of” is part of the expression “of a surety,” meaning certainly. The Greek states the certainty without a separate preposition."]
+  ],
+  "acts:17:20": [
+    [[34],[],"implied noun","“Things” makes the subjects of the unfamiliar teaching explicit. The Greek describes them as strange without naming a separate noun here."]
+  ],
+  "acts:19:4": [
+    [[76],[9],"recipient expressed by case","“Unto” introduces the people John was addressing. The Greek form of “people” marks those listeners.",true]
+  ],
+  "acts:19:35": [
+    [[113,117],[],"English clause connector","“How that” introduces what the official expects everyone to know. The Greek uses a dependent clause with the participle meaning “being.”"]
+  ],
+  "acts:20:7": [
+    [[128],[17],"time expressed by case","“On” introduces the day Paul planned to leave. The Greek uses the time expression for the next day.",true]
+  ],
+  "acts:20:32": [
+    [[4],[2],"time adverb","Now. Paul turns from his warning to entrusting the hearers to God."]
+  ],
+  "acts:20:37": [
+    [[13,18],[2,3],"verb phrase","Wept intensely. The Greek describes an outbreak of weeping as Paul was about to leave."]
+  ],
+  "acts:21:8": [
+    [[139,145],[19],"relative expression","“Which was” introduces a description of Philip. The Greek uses a dependent form of the verb “to be.”",true]
+  ],
+  "acts:21:23": [
+    [[18],[3],"relative pronoun","“That” refers to what the speakers are about to tell Paul to do. The Greek relative pronoun connects it with their instruction.",true]
+  ],
+  "acts:21:25": [
+    [[155],[18],"sacrificial expression","“Offered” is part of the Greek word for food sacrificed to idols.",true]
+  ],
+  "acts:21:34": [
+    [[26],[0],"repeated subject","“Some” introduces a second group shouting a different thing. The Greek contrasts groups without repeating the same English subject wording.",true]
+  ],
+  "acts:23:17": [
+    [[39],[],"implied recipient","“Unto” goes with the supplied “him.” The Greek states that Paul called the officer, leaving the direction of the call understood."]
+  ],
+  "acts:23:23": [
+    [[14],[],"implied recipient","“Unto” goes with the supplied “him.” The Greek states that the commander called the two officers."]
+  ],
+  "acts:24:10": [
+    [[157,159],[23],"first-person verb","“I do” introduces Paul’s emphatic statement that he makes his defense. The Greek verb identifies Paul as the speaker.",true]
+  ],
+  "acts:24:11": [
+    [[52],[],"English time emphasis","“Yet” emphasizes how little time has elapsed. The Greek says the period was no more than twelve days."]
+  ],
+  "acts:24:16": [
+    [[41],[14,15],"time expression","At all times. Paul describes his continuing effort to keep a clear conscience."]
+  ],
+  "acts:24:22": [
+    [[4],[0],"time clause","“When” introduces Felix hearing the statements before he postponed the case.",true],
+    [[80],[5],"third-person verb","“He” is Felix. The Greek verb marks him as the single person who deferred the case.",true]
+  ],
+  "acts:24:24": [
+    [[70],[12],"relative expression","“Was” helps describe Drusilla as a Jewish woman. The Greek uses a dependent form of the verb “to be.”",true]
+  ],
+  "acts:26:9": [
+    [[43],[14],"infinitive marker","“To” marks the action Paul thought he ought to take. The Greek verb “do” is an infinitive.",true]
+  ],
+  "acts:27:17": [
+    [[110,114],[11,12],"place name","The Syrtis, a dangerous area of shallows and sandbanks feared by the sailors."]
+  ],
+  "acts:27:10": [
+    [[72],[7],"conjunction","This “and” joins the two dangers Paul anticipates, harm and substantial loss."]
+  ],
+  "acts:27:22": [
+    [[4],[2],"time adverb","Now. Paul turns from talking about their losses to urging the people on board to take courage."]
+  ],
+  "acts:28:7": [
+    [[70],[9],"relative identification","“Whose” introduces the chief man’s name. The Greek introduces him with a form of the article followed by the naming expression.",true]
+  ],
+  "acts:28:10": [
+    [[21],[3],"manner expressed by case","“With” introduces the honors the islanders showed. The Greek form of “honours” expresses the manner in which they honored the travelers.",true]
+  ],
+  "revelation:1:9": [
+    [[17],[],"English relative clause","“Am” completes the English description of John as brother and companion. The Greek joins those descriptions to John without a separate verb for being."]
+  ],
+  "revelation:1:18": [
+    [[0],[],"English subject marker","The speaker continues to describe himself. The Greek proceeds with the expression for “the living one” without repeating a separate first-person subject."]
+  ],
+  "revelation:2:24": [
+    [[111,115],[17,18],"noun phrase","The deep things. They are associated here with Satan and with what some people claimed to know."]
+  ],
+  "revelation:3:3": [
+    [[151,156],[22],"strong denial","“Thou shalt” addresses one person and looks ahead to the result. The Greek singular verb and preceding double negative express the warning.",true]
+  ],
+  "revelation:3:9": [
+    [[168],[29],"purpose clause","“To” introduces what the people will come to know. The Greek makes the act of knowing part of what will result.",true]
+  ],
+  "revelation:4:11": [
+    [[119,124],[22],"verb phrase","They exist. The statement concerns all the things said to exist and to have been created through God’s will."]
+  ],
+  "revelation:5:13": [
+    [[114,119],[23],"article used as a relative","“That are” joins the creatures to the description of where they are. The Greek uses the article with the location phrase.",true]
+  ],
+  "revelation:5:14": [
+    [[40,51],[8],"number","Twenty-four. The two separated English number words together name the number of elders."]
+  ],
+  "revelation:6:4": [
+    [[87],[8,9],"location expression","On it. The phrase refers to the rider sitting on the red horse."]
+  ],
+  "revelation:6:15": [
+    [[192],[33],"relationship expressed by case","“Of” identifies the mountains as the place of the rocks in which the people hid.",true]
+  ],
+  "revelation:7:1": [
+    [[135],[21],"purpose clause","“Should” expresses the purpose of holding back the winds. The Greek marks that purpose with the form of the verb for blowing.",true]
+  ],
+  "revelation:8:9": [
+    [[36,42],[],"English relative clause","“Which were” makes the sea the location of the creatures. The Greek attaches the location directly to the description."]
+  ],
+  "revelation:9:2": [
+    [[155],[23],"cause expression","“Of” completes the English expression “by reason of.” The Greek preposition introduces the smoke as the cause of the darkening.",true]
+  ],
+  "revelation:9:10": [
+    [[65],[11],"possessive pronoun","Their. It identifies the tails as belonging to the creatures described."]
+  ],
+  "revelation:9:18": [
+    [[15],[4],"passive expression","“Was” helps express that a third of the people were killed. The Greek states the killing with a single passive verb.",true]
+  ],
+  "revelation:9:19": [
+    [[98],[],"clause connector","“And” links the likeness of the tails to the description of their heads. The Greek gives the second description with a dependent verb form."]
+  ],
+  "revelation:9:20": [
+    [[63],[],"English emphasis","“Yet” marks the contrast between surviving the plagues and still refusing to repent. The Greek expresses that contrast through the circumstances described."]
+  ],
+  "revelation:10:6": [
+    [[10],[2],"oath construction","“By” introduces the one in whose name the oath is sworn. The Greek marks that person with its article and the form of the word for living.",true]
+  ],
+  "revelation:11:6": [
+    [[184,189],[33],"verb phrase","They wish or choose. The statement concerns how often the witnesses may strike the earth with plagues."]
+  ],
+  "revelation:11:15": [
+    [[105,109],[13],"verb phrase","Have become. The heavenly voices announce a change in ruling authority."]
+  ],
+  "revelation:14:11": [
+    [[89],[15],"coordinated negative","“Nor” joins night to day within the preceding denial of rest. The Greek joins day and night under the same denial.",true]
+  ],
+  "revelation:16:12": [
+    [[45],[10],"article","“The” introduces the named river, Euphrates.",true]
+  ],
+  "revelation:17:3": [
+    [[17],[1],"motion expression","“Away” describes the movement into the wilderness. The Greek uses the single verb for carrying off.",true]
+  ],
+  "revelation:17:7": [
+    [[69],[10],"recipient expressed by case","To you. The angel addresses the person to whom he will explain the mystery.",true]
+  ],
+  "revelation:18:3": [
+    [[154],[25],"relationship expressed by case","“Of” identifies the earth as the place associated with the merchants. The Greek puts the word “earth” in the form that expresses this relationship.",true]
+  ],
+  "revelation:18:5": [
+    [[13,18],[1],"verb phrase","Piled up or reached as far as heaven. The image describes the accumulation of her sins."]
+  ],
+  "revelation:18:19": [
+    [[131],[17],"demonstrative expression","“That” points out the great city being mourned. The Greek uses the definite article.",true]
+  ],
+  "revelation:19:2": [
+    [[180],[29],"noun","Hand. In the expression “at her hand,” it identifies her as responsible for the servants’ deaths."]
+  ],
+  "revelation:19:5": [
+    [[103],[],"English coordination","“Both” emphasizes that the appeal includes small and great alike. Greek joins the two groups directly."]
+  ],
+  "revelation:19:11": [
+    [[55],[10],"article used as a relative","“He” identifies the rider on the white horse. The Greek article makes the description “that sat upon him” refer to that person.",true]
+  ],
+  "revelation:20:2": [
+    [[74],[13],"name","Satan. The verse uses this name to identify the dragon and the old serpent."]
+  ],
+  "revelation:20:4": [
+    [[273],[48],"shared possessive","“Their” belongs to the people whose hands and foreheads are mentioned. The Greek possessive applies to the paired body parts.",true]
+  ],
+  "revelation:21:1": [
+    [[103],[],"English subject marker","“There” introduces the English statement that the sea was gone. The Greek can state that directly without an introductory subject."]
+  ],
+  "revelation:21:6": [
+    [[33],[27],"first-person verb","“I” is the speaker who identifies himself as Alpha and Omega. The Greek verb indicates the speaker in its ending.",true]
+  ],
+  "revelation:21:9": [
+    [[73],[12],"adjective","Filled. The word describes the bowls containing the last seven plagues."],
+    [[185],[27],"noun","Wife. The angel describes the bride as the Lamb’s wife."]
+  ],
+  "revelation:21:16": []
+}

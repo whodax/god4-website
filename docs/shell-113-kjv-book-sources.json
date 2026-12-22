@@ -1,0 +1,111 @@
+{
+  "acceptedBaseline": {
+    "runtime": "a85f42d95949043dc5d86176297cd237213c7820",
+    "documentation": "2adbcf77d3666f49d21b0af1183b633734ba35a8",
+    "physicalAcceptance": "Both Android checks confirmed by the owner"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Prov.xml": "964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161",
+      "Job.xml": "7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f",
+      "Josh.xml": "a066200ab2269c0a86a2e9ba119a3d0fce8c5f7ecc44bb53ec134b83dffc6006"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    },
+    "publishedTranslatorNotes": {
+      "proverbs": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/pro.pdf",
+      "job": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/job.pdf",
+      "joshua": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/jos.pdf"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "proverbs.json": "2035f05a2ea810cc52c8bfabac3e6e5d011995c6633f7df4694c40e8261ed74e",
+    "job.json": "a27cf16dfe3955e5086779631250b1595fd19f4c037cf1073732215612f0de19",
+    "joshua.json": "878b2d29bc110786e90307c5e669b7a84d2aa126b94dc9e946bcddb87c0d4919"
+  },
+  "versification": {
+    "job": [
+      "KJV 41:1–8 maps to Masoretic 40:25–32",
+      "KJV 41:9–34 maps to Masoretic 41:1–26",
+      "Job 38:13 and 38:15 use the exact installed witness and independent comparisons for the suspended ayin"
+    ]
+  },
+  "comparisonCoverage": {
+    "proverbs": {
+      "verses": 915,
+      "positionedOet": 914,
+      "positionedMacula": 852
+    },
+    "job": {
+      "verses": 1070,
+      "positionedOet": 1068,
+      "positionedMacula": 1020
+    },
+    "joshua": {
+      "verses": 658,
+      "positionedOet": 658,
+      "positionedMacula": 538
+    }
+  },
+  "alternateHebrew": {
+    "proverbs816": {
+      "witness": "Second Rabbinic Bible (Bomberg, 1525)",
+      "evidence": "https://www.sbl-site.org/wp-content/uploads/2024/11/Proverbs_Fox_SBL.pdf#page=176",
+      "reference": "HBCE Proverbs p. 154. The critical apparatus also attributes the reading to the Hilleli manuscript."
+    },
+    "conventionalReadings": "The KJV-scoped alignment module records the exact installed and traditional surfaces, morphology, English offsets and pinned source line for each registered traditional reading.",
+    "pinnedMorphHbIdAndLineChecks": {
+      "proverbs": 43,
+      "job": 27,
+      "joshua": 13,
+      "total": 83
+    },
+    "job2230": {
+      "witness": "Gersonides on Job 22:30",
+      "evidence": "https://www.sefaria.org/Ralbag_on_Job.22.30",
+      "note": "Noun interpretation of the same written Hebrew. The installed negative particle remains distinct."
+    },
+    "job232": {
+      "witness": "BHK proposed form, corroborated in sense by the Targum, Peshitta and Vulgate",
+      "evidence": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/job.pdf#page=68",
+      "note": "The Reader labels this as a proposed reading. The installed noun meaning rebellion remains distinct."
+    }
+  },
+  "exactPositionPublication": "shell-113-kjv-book-publication.json",
+  "reviewFilesSha256": {
+    "tools/word-study-book-reviews/proverbs.json": "03ac09d1dad2ee3a042f76b9c67469e6a7271176b10417a95e4fb03c5acde14e",
+    "tools/word-study-book-reviews/job.json": "3c2613503309c53f1c61563946bc92eef83d88a2081841965535e8a6b7109d6b",
+    "tools/word-study-book-reviews/joshua.json": "5d76d9da675ac2cb84fcb1b326bd3090b83981e4b3fca9e89acf170eff2ad13b"
+  },
+  "reconstructedShell112PacketsSha256": {
+    "proverbs": "c9a0dae49e815377c4ac195d40e9dff3ac4a64c9635a184ddea44a51e7839a3f",
+    "job": "f984b2456791bb4a4b2dd16bd933f903c11ca77c58de83842c2cb3d677726b69",
+    "joshua": "9ff483c03f2897294fb7af4c2942a9323fc28d791019b023018b07ffaea55817"
+  }
+}

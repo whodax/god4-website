@@ -1,0 +1,1863 @@
+{
+  "acceptedBaseline": {
+    "runtime": "0ca5a0d80a5b44f83b7ef540ab25e862713ea662",
+    "documentation": "ad2faecdd332352b7cadaea95b74988f7de08eed",
+    "physicalAcceptance": {
+      "status": "Both Shell 114 physical Android checks passed; do not repeat",
+      "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7466929411"
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "2Kgs.xml": "056db5393beaef0a1159d9bcaac7dfd865df9bab2eb240ea90e9fa3f0c0e7449",
+      "Lev.xml": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "1Kgs.xml": "832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "2-kings.json": "252f75ff7c6f6b4b2f414155a8a9e7891e567e266ef4587202122375553fe404",
+    "leviticus.json": "e5980e7d6ff9925f19c7cf00414b04ac86a92d1893af34888da326b6b6df5444",
+    "1-kings.json": "b8a98999140b24ab6b9948c71755f5b89fe6a6ea3f295dd8ad3b1154ee4bd489"
+  },
+  "versification": {
+    "leviticus": [
+      "KJV 6:1–7 = Hebrew 5:20–26",
+      "KJV 6:8–30 = Hebrew 6:1–23"
+    ],
+    "2-kings": [
+      "KJV 11:21 = Hebrew 12:1",
+      "KJV 12:1–21 = Hebrew 12:2–22"
+    ],
+    "1-kings": [
+      "KJV 4:21–34 = Hebrew 5:1–14",
+      "KJV 5:1–18 = Hebrew 5:15–32",
+      "KJV 22:43 combines Hebrew 22:43 and 22:44; partial comparison witnesses are not forced into a full-verse match",
+      "KJV 22:44–53 = Hebrew 22:45–54"
+    ]
+  },
+  "comparisonCoverage": {
+    "2-kings": {
+      "verses": 719,
+      "positionedOet": 719,
+      "positionedMacula": 611
+    },
+    "leviticus": {
+      "verses": 859,
+      "positionedOet": 858,
+      "positionedMacula": 854
+    },
+    "1-kings": {
+      "verses": 816,
+      "positionedOet": 809,
+      "positionedMacula": 721
+    }
+  },
+  "alternateReadings": {
+    "count": 44,
+    "registry": "js/word-study/alignment.js",
+    "guards": [
+      "exact Reader text and English UTF-16 offsets",
+      "exact installed full-verse fingerprint",
+      "exact source-position tuple and verse token count",
+      "separate appended alternate, never mutation of the written native witness"
+    ],
+    "records": {
+      "2-kings:4:2": [
+        {
+          "id": "wlc-2-kings-4-2-10-qere",
+          "position": 10,
+          "length": 21,
+          "installed": [
+            "ל/כי",
+            "H3588",
+            "HR/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "לָ֖/ךְ",
+            null,
+            "HR/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              42,
+              45,
+              "for"
+            ],
+            [
+              46,
+              50,
+              "thee"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L1530",
+            "revision": "4:2; source 4:2, Masoretic qere, MorphHB 12WRL",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:4:7": [
+        {
+          "id": "wlc-2-kings-4-7-13-qere",
+          "position": 13,
+          "length": 16,
+          "installed": [
+            "בני/כי",
+            "H1121",
+            "HNcmpc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/בָנַ֔יִ/ךְ",
+            "H1121",
+            "HC/Ncmpc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              102,
+              105,
+              "and"
+            ],
+            [
+              106,
+              109,
+              "thy"
+            ],
+            [
+              110,
+              118,
+              "children"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L1608",
+            "revision": "4:7; source 4:7, Masoretic qere, MorphHB 12MVU",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:8:10": [
+        {
+          "id": "wlc-2-kings-8-10-5-qere",
+          "position": 5,
+          "length": 13,
+          "installed": [
+            "לא",
+            "H3808",
+            "HTn",
+            "hebrew"
+          ],
+          "alternate": [
+            "ל֖/וֹ",
+            null,
+            "HR/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              34,
+              38,
+              "unto"
+            ],
+            [
+              39,
+              42,
+              "him"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L3750",
+            "revision": "8:10; source 8:10, Masoretic qere, MorphHB 125P4",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:9:25": [
+        {
+          "id": "wlc-2-kings-9-25-3-qere",
+          "position": 3,
+          "length": 26,
+          "installed": [
+            "שלשה",
+            "H7991",
+            "HAcmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָֽׁלִשׁ֔/וֹ",
+            "H7991",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              27,
+              30,
+              "his"
+            ],
+            [
+              31,
+              38,
+              "captain"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L4474",
+            "revision": "9:25; source 9:25, Masoretic qere, MorphHB 12xcf",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:9:33": [
+        {
+          "id": "wlc-2-kings-9-33-1-qere",
+          "position": 1,
+          "length": 10,
+          "installed": [
+            "שמט/הו",
+            "H8058",
+            "HVqv2mp/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "שִׁמְט֖וּ/הָ",
+            "H8058",
+            "HVqv2mp/Sp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              13,
+              18,
+              "Throw"
+            ],
+            [
+              19,
+              22,
+              "her"
+            ],
+            [
+              23,
+              27,
+              "down"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L4606",
+            "revision": "9:33; source 9:33, Masoretic qere, MorphHB 12x2S",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:11:2": [
+        {
+          "id": "wlc-2-kings-11-2-16-qere",
+          "position": 16,
+          "length": 28,
+          "installed": [
+            "ה/ממותתים",
+            "H4463",
+            "HTd/VHsmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/מּ֣וּמָתִ֔ים",
+            "H4191",
+            "HTd/VHsmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              147,
+              152,
+              "slain"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L5292",
+            "revision": "11:2; source 11:2, Masoretic qere, MorphHB 128fH",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:12:11": [
+        {
+          "id": "wlc-2-kings-12-11-8-qere",
+          "position": 8,
+          "length": 18,
+          "installed": [
+            "ה/פקדים",
+            "H6485",
+            "HTd/Vqsmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/מֻּפְקָדִ֖ים",
+            "H6485",
+            "HTd/VHsmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              79,
+              83,
+              "that"
+            ],
+            [
+              84,
+              87,
+              "had"
+            ],
+            [
+              88,
+              91,
+              "the"
+            ],
+            [
+              92,
+              101,
+              "oversight"
+            ],
+            [
+              102,
+              104,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L5817",
+            "revision": "12:11; source 12:12, Masoretic qere, MorphHB 124Hh",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:14:6": [
+        {
+          "id": "wlc-2-kings-14-6-27-qere",
+          "position": 27,
+          "length": 28,
+          "installed": [
+            "ימות",
+            "H4191",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יוּמָֽת",
+            "H4191",
+            "HVHi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              273,
+              278,
+              "shall"
+            ],
+            [
+              279,
+              281,
+              "be"
+            ],
+            [
+              282,
+              285,
+              "put"
+            ],
+            [
+              286,
+              288,
+              "to"
+            ],
+            [
+              289,
+              294,
+              "death"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L6483",
+            "revision": "14:6; source 14:6, Masoretic qere, MorphHB 12ywD",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:14:13": [
+        {
+          "id": "wlc-2-kings-14-13-14-qere",
+          "position": 14,
+          "length": 27,
+          "installed": [
+            "ו/יבאו",
+            "H935",
+            "HC/Vqw3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יָּבֹא֙",
+            "H935",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              111,
+              114,
+              "and"
+            ],
+            [
+              115,
+              119,
+              "came"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L6605",
+            "revision": "14:13; source 14:13, Masoretic qere, MorphHB 12zbT",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:17:13": [
+        {
+          "id": "wlc-2-kings-17-13-6-qere",
+          "position": 6,
+          "length": 28,
+          "installed": [
+            "נביא/ו",
+            "H5030",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "נְבִיאֵ֨י",
+            "H5030",
+            "HNcmpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              65,
+              68,
+              "the"
+            ],
+            [
+              69,
+              77,
+              "prophets"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L7972",
+            "revision": "17:13; source 17:13, Masoretic qere, MorphHB 12z6T",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:17:21": [
+        {
+          "id": "wlc-2-kings-17-21-11-qere",
+          "position": 11,
+          "length": 20,
+          "installed": [
+            "ו/ידא",
+            "H5077",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יַּדַּ֨ח",
+            "H5080",
+            "HC/Vhw3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              90,
+              93,
+              "and"
+            ],
+            [
+              103,
+              108,
+              "drave"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L8114",
+            "revision": "17:21; source 17:21, Masoretic qere, MorphHB 12gFy",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:17:31": [
+        {
+          "id": "wlc-2-kings-17-31-12-qere",
+          "position": 12,
+          "length": 14,
+          "installed": [
+            "אלה",
+            "H433",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֱלֹהֵ֥י",
+            "H430",
+            "HNcmpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              119,
+              122,
+              "the"
+            ],
+            [
+              123,
+              127,
+              "gods"
+            ],
+            [
+              128,
+              130,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L8299",
+            "revision": "17:31; source 17:31, Masoretic qere, MorphHB 12eQ5",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:19:23": [
+        {
+          "id": "wlc-2-kings-19-23-5-qere",
+          "position": 5,
+          "length": 23,
+          "installed": [
+            "ב/רכב",
+            "H7393",
+            "HR/Ncmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּ/רֹ֥ב",
+            "H7230",
+            "HR/Ncbsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              64,
+              68,
+              "With"
+            ],
+            [
+              69,
+              72,
+              "the"
+            ],
+            [
+              73,
+              82,
+              "multitude"
+            ],
+            [
+              83,
+              85,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L9461",
+            "revision": "19:23; source 19:23, Masoretic qere, MorphHB 12F7i",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:19:37": [
+        {
+          "id": "wlc-2-kings-19-37-7-qere",
+          "position": 7,
+          "length": 19,
+          "installed": [
+            "וְ/שַׂרְאֶ֤צֶר",
+            "H8272",
+            "HC/Np",
+            "hebrew"
+          ],
+          "alternate": [
+            "בָּנָי/ו֙",
+            "H1121",
+            "HNcmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              106,
+              109,
+              "his"
+            ],
+            [
+              110,
+              114,
+              "sons"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L9674",
+            "revision": "19:37; source 19:37, Masoretic qere, MorphHB 12uR9",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:20:4": [
+        {
+          "id": "wlc-2-kings-20-4-4-qere",
+          "position": 4,
+          "length": 11,
+          "installed": [
+            "ה/עיר",
+            "H5892",
+            "HTd/Ncfsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "חָצֵ֖ר",
+            "H2691",
+            "HNcbsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              52,
+              55,
+              "the"
+            ],
+            [
+              63,
+              68,
+              "court"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L9751",
+            "revision": "20:4; source 20:4, Masoretic qere, MorphHB 12kL7",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:20:18": [
+        {
+          "id": "wlc-2-kings-20-18-6-qere",
+          "position": 6,
+          "length": 12,
+          "installed": [
+            "יקח",
+            "H3947",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִקָּ֑חוּ",
+            "H3947",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              68,
+              73,
+              "shall"
+            ],
+            [
+              74,
+              78,
+              "they"
+            ],
+            [
+              79,
+              83,
+              "take"
+            ],
+            [
+              84,
+              88,
+              "away"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L9999",
+            "revision": "20:18; source 20:18, Masoretic qere, MorphHB 12Uf2",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:21:12": [
+        {
+          "id": "wlc-2-kings-21-12-14-qere",
+          "position": 14,
+          "length": 18,
+          "installed": [
+            "שמעי/ו",
+            "H8085",
+            "HVqrmpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "שֹׁ֣מְעָ֔/הּ",
+            "H8085",
+            "HVqrmsc/Sp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              112,
+              121,
+              "whosoever"
+            ],
+            [
+              122,
+              129,
+              "heareth"
+            ],
+            [
+              130,
+              132,
+              "of"
+            ],
+            [
+              133,
+              135,
+              "it"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L10240",
+            "revision": "21:12; source 21:12, Masoretic qere, MorphHB 12FsX",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:22:5": [
+        {
+          "id": "wlc-2-kings-22-5-0-qere",
+          "position": 0,
+          "length": 18,
+          "installed": [
+            "ו/יתנ/ה",
+            "H5414",
+            "HC/Vqj3ms/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/יִתְּנֻ֗/הוּ",
+            "H5414",
+            "HC/Vqj3mp/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              4,
+              7,
+              "let"
+            ],
+            [
+              8,
+              12,
+              "them"
+            ],
+            [
+              13,
+              20,
+              "deliver"
+            ],
+            [
+              21,
+              23,
+              "it"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L10520",
+            "revision": "22:5; source 22:5, Masoretic qere, MorphHB 124SL",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:23:33": [
+        {
+          "id": "wlc-2-kings-23-33-6-qere",
+          "position": 6,
+          "length": 17,
+          "installed": [
+            "ב/מלך",
+            "H4427",
+            "HR/Vqc",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/מְּלֹ֖ךְ",
+            "H4427",
+            "HR/Vqc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              69,
+              73,
+              "that"
+            ],
+            [
+              74,
+              76,
+              "he"
+            ],
+            [
+              77,
+              82,
+              "might"
+            ],
+            [
+              83,
+              86,
+              "not"
+            ],
+            [
+              87,
+              92,
+              "reign"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L11432",
+            "revision": "23:33; source 23:33, Masoretic qere, MorphHB 12QiP",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:23:36": [
+        {
+          "id": "wlc-2-kings-23-36-13-qere",
+          "position": 13,
+          "length": 18,
+          "installed": [
+            "זבידה",
+            "H2080",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "זְבוּדָּ֥ה",
+            "H2080",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              136,
+              143,
+              "Zebudah"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L11493",
+            "revision": "23:36; source 23:36, Masoretic qere, MorphHB 12aJ7",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:24:10": [
+        {
+          "id": "wlc-2-kings-24-10-2-qere",
+          "position": 2,
+          "length": 11,
+          "installed": [
+            "עלה",
+            "H5927",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "עָל֗וּ",
+            "H5927",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              60,
+              64,
+              "came"
+            ],
+            [
+              65,
+              67,
+              "up"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L11659",
+            "revision": "24:10; source 24:10, Masoretic qere, MorphHB 12QFD",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:24:15": [
+        {
+          "id": "wlc-2-kings-24-15-13-qere",
+          "position": 13,
+          "length": 19,
+          "installed": [
+            "אולי",
+            "H193",
+            "HNcmpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֵילֵ֣י",
+            "H352",
+            "HNcmpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              110,
+              113,
+              "the"
+            ],
+            [
+              114,
+              120,
+              "mighty"
+            ],
+            [
+              121,
+              123,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L11740",
+            "revision": "24:15; source 24:15, Masoretic qere, MorphHB 1258m",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "2-kings:25:17": [
+        {
+          "id": "wlc-2-kings-25-17-12-qere",
+          "position": 12,
+          "length": 25,
+          "installed": [
+            "אמה",
+            "H520",
+            "HNcfsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "אַמּוֹת֒",
+            "H520",
+            "HNcfpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              127,
+              133,
+              "cubits"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/2Kgs.xml#L12061",
+            "revision": "25:17; source 25:17, Masoretic qere, MorphHB 12YoY",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "leviticus:11:21": [
+        {
+          "id": "wlc-leviticus-11-21-11-qere",
+          "position": 11,
+          "length": 19,
+          "installed": [
+            "לא",
+            "H3808",
+            "HTn",
+            "hebrew"
+          ],
+          "alternate": [
+            "ל֤/וֹ",
+            null,
+            "HR/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              86,
+              90,
+              "have"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml#L4219",
+            "revision": "11:21; source 11:21, Masoretic qere, MorphHB 03iGP",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "leviticus:21:5": [
+        {
+          "id": "wlc-leviticus-21-5-1-qere",
+          "position": 1,
+          "length": 12,
+          "installed": [
+            "יקרחה",
+            "H7139",
+            "HVqi3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִקְרְח֤וּ",
+            "H7139",
+            "HVqi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              4,
+              "They"
+            ],
+            [
+              5,
+              10,
+              "shall"
+            ],
+            [
+              15,
+              19,
+              "make"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml#L8929",
+            "revision": "21:5; source 21:5, Masoretic qere, MorphHB 03nEy",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:1:27": [
+        {
+          "id": "wlc-1-kings-1-27-10-qere",
+          "position": 10,
+          "length": 18,
+          "installed": [
+            "עבדי/ך",
+            "H5650",
+            "HNcmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "עַבְדְּ/ךָ֔",
+            "H5650",
+            "HNcmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              75,
+              78,
+              "thy"
+            ],
+            [
+              79,
+              86,
+              "servant"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L706",
+            "revision": "1:27; source 1:27, Masoretic qere, MorphHB 11mrn",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:1:47": [
+        {
+          "id": "wlc-1-kings-1-47-11-qere",
+          "position": 11,
+          "length": 24,
+          "installed": [
+            "אלהי/ך",
+            "H430",
+            "HNcmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֱלֹהִ֜ים",
+            "H430",
+            "HNcmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              76,
+              79,
+              "God"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L1023",
+            "revision": "1:47; source 1:47, Masoretic qere, MorphHB 11H3W",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:7:20": [
+        {
+          "id": "wlc-1-kings-7-20-10-qere",
+          "position": 10,
+          "length": 18,
+          "installed": [
+            "שבכה",
+            "H7639",
+            "HNcfsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/שְּׂבָכָ֑ה",
+            "H7639",
+            "HTd/Ncfsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              108,
+              111,
+              "the"
+            ],
+            [
+              112,
+              119,
+              "network"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L3973",
+            "revision": "7:20; source 7:20, Masoretic qere, MorphHB 11wu9",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:8:26": [
+        {
+          "id": "wlc-1-kings-8-26-5-qere",
+          "position": 5,
+          "length": 11,
+          "installed": [
+            "דברי/ך",
+            "H1697",
+            "HNcmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "דְּבָ֣רְ/ךָ֔",
+            "H1697",
+            "HNcmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              30,
+              33,
+              "thy"
+            ],
+            [
+              34,
+              38,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L4901",
+            "revision": "8:26; source 8:26, Masoretic qere, MorphHB 11eUw",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:8:48": [
+        {
+          "id": "wlc-1-kings-8-48-23-qere",
+          "position": 23,
+          "length": 25,
+          "installed": [
+            "בנית",
+            "H1129",
+            "HVqp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "בָּנִ֥יתִי",
+            "H1129",
+            "HVqp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              261,
+              262,
+              "I"
+            ],
+            [
+              263,
+              267,
+              "have"
+            ],
+            [
+              268,
+              273,
+              "built"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L5290",
+            "revision": "8:48; source 8:48, Masoretic qere, MorphHB 11oHn",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:9:9": [
+        {
+          "id": "wlc-1-kings-9-9-16-qere",
+          "position": 16,
+          "length": 28,
+          "installed": [
+            "ו/ישתחו",
+            "H7812",
+            "HC/Vvw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יִּשְׁתַּחֲו֥וּ",
+            "H7812",
+            "HC/Vvw3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              159,
+              162,
+              "and"
+            ],
+            [
+              163,
+              167,
+              "have"
+            ],
+            [
+              168,
+              178,
+              "worshipped"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L5772",
+            "revision": "9:9; source 9:9, Masoretic qere, MorphHB 11iog",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:9:18": [
+        {
+          "id": "wlc-1-kings-9-18-3-qere",
+          "position": 3,
+          "length": 6,
+          "installed": [
+            "תמר",
+            "H8559",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תַּדְמֹ֥ר",
+            "H8412",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              17,
+              23,
+              "Tadmor"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L5919",
+            "revision": "9:18; source 9:18, Masoretic qere, MorphHB 11RKz",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:10:5": [
+        {
+          "id": "wlc-1-kings-10-5-5-qere",
+          "position": 5,
+          "length": 18,
+          "installed": [
+            "משרת/ו",
+            "H8334",
+            "HVprmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מְשָׁרְתָ֜י/ו",
+            "H8334",
+            "HVprmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              82,
+              85,
+              "his"
+            ],
+            [
+              86,
+              95,
+              "ministers"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L6147",
+            "revision": "10:5; source 10:5, Masoretic qere, MorphHB 11jg4",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:12:7": [
+        {
+          "id": "wlc-1-kings-12-7-0-qere",
+          "position": 0,
+          "length": 20,
+          "installed": [
+            "ו/ידבר",
+            "H1696",
+            "HC/Vpw3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יְדַבְּר֨וּ",
+            "H1696",
+            "HC/Vpw3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              4,
+              8,
+              "they"
+            ],
+            [
+              9,
+              14,
+              "spake"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L7345",
+            "revision": "12:7; source 12:7, Masoretic qere, MorphHB 11b8z",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:12:21": [
+        {
+          "id": "wlc-1-kings-12-21-0-qere",
+          "position": 0,
+          "length": 27,
+          "installed": [
+            "ו/יבאו",
+            "H935",
+            "HC/Vqw3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/יָּבֹ֣א",
+            "H935",
+            "HC/Vqw3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "And"
+            ],
+            [
+              4,
+              8,
+              "when"
+            ],
+            [
+              9,
+              17,
+              "Rehoboam"
+            ],
+            [
+              18,
+              21,
+              "was"
+            ],
+            [
+              22,
+              26,
+              "come"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L7607",
+            "revision": "12:21; source 12:21, Masoretic qere, MorphHB 11Gfh",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:12:33": [
+        {
+          "id": "wlc-1-kings-12-33-15-qere",
+          "position": 15,
+          "length": 24,
+          "installed": [
+            "מ/ל/בד",
+            "H905",
+            "HR/R/Ncmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִ/לִּבּ֑/וֹ",
+            "H3820",
+            "HR/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              138,
+              140,
+              "of"
+            ],
+            [
+              141,
+              144,
+              "his"
+            ],
+            [
+              145,
+              148,
+              "own"
+            ],
+            [
+              149,
+              154,
+              "heart"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L7806",
+            "revision": "12:33; source 12:33, Masoretic qere, MorphHB 11H54",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:16:19": [
+        {
+          "id": "wlc-1-kings-16-19-1-qere",
+          "position": 1,
+          "length": 17,
+          "installed": [
+            "חטאת/ו",
+            "H2403",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "חַטֹּאתָי/ו֙",
+            "H2403",
+            "HNcfpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              4,
+              7,
+              "his"
+            ],
+            [
+              8,
+              12,
+              "sins"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L9717",
+            "revision": "16:19; source 16:19, Masoretic qere, MorphHB 11mi6",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:16:26": [
+        {
+          "id": "wlc-1-kings-16-26-6-qere",
+          "position": 6,
+          "length": 17,
+          "installed": [
+            "ו/ב/חטאתי/ו",
+            "H2403",
+            "HC/R/Ncfpc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/בְ/חַטָּאת֔/וֹ",
+            "H2403",
+            "HC/R/Ncfsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              59,
+              62,
+              "and"
+            ],
+            [
+              63,
+              65,
+              "in"
+            ],
+            [
+              66,
+              69,
+              "his"
+            ],
+            [
+              70,
+              73,
+              "sin"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L9834",
+            "revision": "16:26; source 16:26, Masoretic qere, MorphHB 11yiC",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:18:36": [
+        {
+          "id": "wlc-1-kings-18-36-20-qere",
+          "position": 20,
+          "length": 26,
+          "installed": [
+            "ו/ב/דברי/ך",
+            "H1697",
+            "HC/R/Ncmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/בִ/דְבָרְ/ךָ֣",
+            "H1697",
+            "HC/R/Ncmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              253,
+              256,
+              "and"
+            ],
+            [
+              293,
+              295,
+              "at"
+            ],
+            [
+              296,
+              299,
+              "thy"
+            ],
+            [
+              300,
+              304,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L10897",
+            "revision": "18:36; source 18:36, Masoretic qere, MorphHB 11VuX",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:22:13": [
+        {
+          "id": "wlc-1-kings-22-13-19-qere",
+          "position": 19,
+          "length": 25,
+          "installed": [
+            "דברי/ך",
+            "H1697",
+            "HNcmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "דְבָרְ/ךָ֗",
+            "H1697",
+            "HNcmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              159,
+              162,
+              "thy"
+            ],
+            [
+              163,
+              167,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L12847",
+            "revision": "22:13; source 22:13, Masoretic qere, MorphHB 11yBS",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:22:48": [
+        {
+          "id": "wlc-1-kings-22-48-1-qere",
+          "position": 1,
+          "length": 14,
+          "installed": [
+            "עשר",
+            "H6240",
+            "HAcmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עָשָׂה֩",
+            "H6213",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              12,
+              16,
+              "made"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L13373",
+            "revision": "22:48; source 22:49, Masoretic qere, MorphHB 113AH",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-kings-22-48-10-qere",
+          "position": 10,
+          "length": 14,
+          "installed": [
+            "נשברה",
+            "H7665",
+            "HVNp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "נִשְׁבְּר֥וּ",
+            "H7665",
+            "HVNp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              94,
+              98,
+              "were"
+            ],
+            [
+              99,
+              105,
+              "broken"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L13373",
+            "revision": "22:48; source 22:49, Masoretic qere, MorphHB 11cyX",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "1-kings:17:15": [
+        {
+          "id": "wlc-1-kings-17-15-5-qere",
+          "position": 5,
+          "length": 9,
+          "installed": [
+            "הוא",
+            "H1931",
+            "HPp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "הִֽיא",
+            "H1931",
+            "HPp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              60,
+              63,
+              "she"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L10194",
+            "revision": "17:15; source 17:15, Masoretic qere, MorphHB 11k9N",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-1-kings-17-15-6-qere",
+          "position": 6,
+          "length": 9,
+          "installed": [
+            "ו/היא",
+            "H1931",
+            "HC/Pp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וָ/ה֛וּא",
+            "H1931",
+            "HC/Pp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              65,
+              68,
+              "and"
+            ],
+            [
+              69,
+              71,
+              "he"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/1Kgs.xml#L10194",
+            "revision": "17:15; source 17:15, Masoretic qere, MorphHB 111M5",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    }
+  },
+  "reviewStatus": "Engineering editorial and automated verification only. Independent qualified human linguistic review remains an outstanding production-release requirement, not a blocker to continued development.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Historical animal identifications in Leviticus 11 are labeled as traditional or uncertain.",
+    "Azazel and the Leviticus 19:20 penalty construction retain interpretive notes.",
+    "KJV linen yarn versus Que, architectural wheel-part labels, and armour versus the alternative prostitute reading retain explicit source differences.",
+    "2 Kings 12:21 Jozachar differs from the installed Jozabad witness; the English reading receives an explanation without an invented gold correspondence."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded."
+}

@@ -1,0 +1,22 @@
+{
+  "acceptedRuntime": "800a7b59a8e6d298534050b18b6cda078fc3284c",
+  "acceptedDocumentation": "495cfd7493c7fb116f1309f4f9f0e10da543d874",
+  "acceptance": "Both Shell 117 Android checks passed, owner-confirmed in the Shell 118 instruction; do not repeat.",
+  "scope": {
+    "books": [
+      "isaiah"
+    ],
+    "chapters": 66,
+    "verses": 1292,
+    "eligible": 35559,
+    "previouslyUnresolved": 20231
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "releaseRequirements": {
+    "independentQualifiedHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+    "historicalRegressionFailures": 73
+  }
+}

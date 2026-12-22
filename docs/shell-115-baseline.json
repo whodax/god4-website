@@ -1,0 +1,22 @@
+{
+  "acceptedRuntime": "0ca5a0d80a5b44f83b7ef540ab25e862713ea662",
+  "acceptedDocumentation": "ad2faecdd332352b7cadaea95b74988f7de08eed",
+  "developmentBranch": "feature/word-study-genesis-alignment",
+  "ownerConfirmedPhysicalAcceptance": {
+    "shell": 114,
+    "status": "Both requested Android checks passed",
+    "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7466929411",
+    "checks": ["1 Chronicles 6:26 sons: touchscreen, traditional reading, reverse selection, focus return and retained offline reload", "2 Samuel 18:33: TalkBack, five distinct son correspondences, reverse selection and focus return"],
+    "repeatRequested": false,
+    "independentLinguisticApproval": false,
+    "productionApproval": false
+  },
+  "scope": ["2-kings", "leviticus", "1-kings"],
+  "completedOldTestamentBooksToPreserve": 26,
+  "startupJavaScriptCeiling": 290914,
+  "acceptedStartupJavaScriptBytes": 282532,
+  "acceptedStartupHeadroom": 8382,
+  "historicalRegressionFailures": 73,
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "preservedLocalDiagnostic": {"file": "tests/word-study-kjv-scopes.spec.js", "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e", "excludeFromCommits": true}
+}

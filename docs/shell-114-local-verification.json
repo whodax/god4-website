@@ -1,0 +1,69 @@
+{
+  "acceptedRuntime": "640ed6814c960cf7acd7d73afc8e427b8d887fc1",
+  "unit": {
+    "pass": 615,
+    "fail": 0,
+    "skipped": 0,
+    "exitCode": 0
+  },
+  "sourceAndCorpus": {
+    "publicationReplayExitCode": 0,
+    "reproducedPublicationFiles": 314,
+    "rankedAuditExitCode": 0,
+    "chapterReviewPackets": 74,
+    "repeatedContentGroupsReviewed": 153,
+    "dependentGrammarDecisions": 116,
+    "previousChapterShardsPreserved": 238
+  },
+  "chromium": {
+    "initial": {
+      "startTime": "2026-12-06T21:07:27.418Z",
+      "duration": 1104643.955,
+      "expected": 723,
+      "skipped": 0,
+      "unexpected": 72,
+      "flaky": 0,
+      "exitCode": 1
+    },
+    "historicalContractsFollowup": {
+      "startTime": "2026-12-06T21:30:09.231Z",
+      "duration": 305996.65400000004,
+      "expected": 68,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0,
+      "exitCode": 1
+    },
+    "finalBookChecks": {
+      "startTime": "2026-12-06T21:36:21.641Z",
+      "duration": 22498.074,
+      "expected": 14,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "exitCode": 0
+    },
+    "finalCacheUpgradeAndContractReplay": {
+      "startTime": "2026-12-06T21:35:58.711Z",
+      "duration": 63011.393,
+      "expected": 12,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "exitCode": 0
+    },
+    "resolution": "Initial 795 selected cases: 723 passed and 72 failed. Seventy failures initially shared a compacted-source hash assertion, with two additional new-book failures (first son ownership and initialization after reload). Followup contracts passed 68 of 70; Shell 53 plans and Shell 113 loader expectations were corrected, then both passed alongside the full Shell 113 lifecycle. All 14 final book cases pass. No timeout or performance budget was raised.",
+    "scope": "Word Study except the preserved locally edited scopes spec; Reader/Ethiopian controls; translation, retention, quota and cache protocols; PWA; narration/TTS; accessibility/focus; historical exact asset contracts and full Shell 113 lifecycle. This is scoped regression evidence, not a claim of a clean repository-wide suite."
+  },
+  "historicalRegressionFailures": 73,
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "physicalAcceptance": {
+    "ownerConfirmed": [
+      "111",
+      "112",
+      "113"
+    ],
+    "shell114": "Two checks outstanding; no physical Android execution claimed"
+  },
+  "limitations": "Chromium desktop emulation is not physical Android acceptance, field performance, or qualified human linguistic verification."
+}

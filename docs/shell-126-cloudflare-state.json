@@ -1,0 +1,27 @@
+{
+  "runtime": "3a0b3a807d18797a046f634904f4d596e79383c1",
+  "before": {
+    "project": "god4-us",
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "sharedBuildOutput": "",
+    "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "root": "",
+    "versionedOutput": "./dist",
+    "sharedDefaultRestored": true
+  },
+  "after": {
+    "project": "god4-us",
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "sharedBuildOutput": "",
+    "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+    "root": "",
+    "versionedOutput": "./dist",
+    "sharedDefaultRestored": true
+  },
+  "productionUnchanged": true,
+  "sharedDefaultRestored": true,
+  "versionedOutput": "./dist",
+  "permissionsBroadened": false
+}

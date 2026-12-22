@@ -1,0 +1,165 @@
+{
+  "rows": 632,
+  "files": {
+    "genesis.csv": {
+      "rows": 2,
+      "bytes": 3693,
+      "sha256": "5bbf5ffa4bc49f5a472d37ca838e15d33c5d8ef6f9513622c9a1f927e76c785e"
+    },
+    "deuteronomy.csv": {
+      "rows": 1,
+      "bytes": 2069,
+      "sha256": "696f2141d7bac9c0ddcce032a007a402b0f4f327242ae7eec4385cff7971be8b"
+    },
+    "judges.csv": {
+      "rows": 1,
+      "bytes": 2514,
+      "sha256": "40d75dba73434ce39e10420dad8e072dcb2271a9a3f7ee53d2e80c0eba4f9783"
+    },
+    "1-samuel.csv": {
+      "rows": 4,
+      "bytes": 7769,
+      "sha256": "f099cb4636ad400c0387804cc423061529566b88ebe7b267df91448d047245f9"
+    },
+    "2-samuel.csv": {
+      "rows": 9,
+      "bytes": 20426,
+      "sha256": "62225132cfbc8e9da79eb8b4dc862def2017297c18fbaae00bb9f820673e27e8"
+    },
+    "1-kings.csv": {
+      "rows": 9,
+      "bytes": 22001,
+      "sha256": "34d73ff5597b5cdf6ec4dd28bc9daf4d2cfab5be27724b162ca6e931ca61422b"
+    },
+    "1-chronicles.csv": {
+      "rows": 11,
+      "bytes": 21976,
+      "sha256": "60802189dbb15abe325ce30996eca581500b1d1f9d7a24a2234104d5a7fa8778"
+    },
+    "2-chronicles.csv": {
+      "rows": 4,
+      "bytes": 8646,
+      "sha256": "a9ebb87083d2e15977acf75dae1aad9c97946190bc74cc1680ff6004d32c8c33"
+    },
+    "ezekiel.csv": {
+      "rows": 1,
+      "bytes": 1891,
+      "sha256": "82ebd87b7bf067d56c2b1794a9fc5092e0b8a691062c9cbb2aab47cd84450f9c"
+    },
+    "matthew.csv": {
+      "rows": 97,
+      "bytes": 131429,
+      "sha256": "6a33018c14268f485e570df209fbe34c5cb4ca1bfd723c991d4f2fb4c0e2a4d4"
+    },
+    "mark.csv": {
+      "rows": 46,
+      "bytes": 60014,
+      "sha256": "ac3db5b5227075cea52e8d482125a1b3abe045c53c56701a3a422d9c688df935"
+    },
+    "luke.csv": {
+      "rows": 56,
+      "bytes": 76519,
+      "sha256": "d34a52a83ac9211013f9c1d56da6347b3287f844471f28c9f377ecd8dcced6c2"
+    },
+    "john.csv": {
+      "rows": 49,
+      "bytes": 59889,
+      "sha256": "6a88f2c65410d0b049c5b20cf9984263fca2de19b99b22edc4fc4af4ca7b2a44"
+    },
+    "acts.csv": {
+      "rows": 97,
+      "bytes": 135819,
+      "sha256": "88826250fb2107d1f4db1253ca79858926094e4bc5637c336aaf987b544a266c"
+    },
+    "romans.csv": {
+      "rows": 22,
+      "bytes": 26125,
+      "sha256": "10b164306c363190455e5f370520ab89f10b77613f1ee07ea61563415c366d24"
+    },
+    "1-corinthians.csv": {
+      "rows": 13,
+      "bytes": 17773,
+      "sha256": "c36f26045b6e77dfdfcc499379be1625c38434186cae21b385455d964afce4fa"
+    },
+    "2-corinthians.csv": {
+      "rows": 16,
+      "bytes": 21197,
+      "sha256": "2764d08f2c46b87a44124370c6c65468f678f29ff6cfe1c30e3f388cc55e8cf7"
+    },
+    "galatians.csv": {
+      "rows": 9,
+      "bytes": 10922,
+      "sha256": "7447d55cc6ad4b708ce77f47427d679ee93ea91a7a8371e8cb2a073e30c2c939"
+    },
+    "ephesians.csv": {
+      "rows": 10,
+      "bytes": 14244,
+      "sha256": "d12373eb36d489a294fbb93497a3de9aba7e38fe794a59a7e93c37b4cfb00f42"
+    },
+    "philippians.csv": {
+      "rows": 2,
+      "bytes": 2438,
+      "sha256": "4fd2c413cf4fee1ca5a02d2cc146270aa2e5d9160eb941445fcc07b82aa8b8cc"
+    },
+    "colossians.csv": {
+      "rows": 8,
+      "bytes": 10207,
+      "sha256": "0a63279a982c597780dc57736c6abab7fd7d61ab919a0a3aa1bae544c265fe54"
+    },
+    "1-thessalonians.csv": {
+      "rows": 6,
+      "bytes": 8516,
+      "sha256": "ec2808b15b7c8832efb8896fede670290b4e1227c607fe241d66e6c7232f04ca"
+    },
+    "1-timothy.csv": {
+      "rows": 9,
+      "bytes": 12387,
+      "sha256": "ef04af1962e0326fd0b3bfafa4c23ab912878a2861d7d1b7ebf977150f7da190"
+    },
+    "2-timothy.csv": {
+      "rows": 7,
+      "bytes": 10026,
+      "sha256": "050c577422d982013df079d7e6b8eee29a0f3d71930d57975daf6b9d99980c87"
+    },
+    "titus.csv": {
+      "rows": 4,
+      "bytes": 5524,
+      "sha256": "35df110c4310f6e5f4fea59aebdbb3ee458c488e183ae3ec42cd1c7b52199e8d"
+    },
+    "hebrews.csv": {
+      "rows": 31,
+      "bytes": 39401,
+      "sha256": "3592005af0e2420cb8282687bb5bfccc21b1372095294939538c056fef7d6c36"
+    },
+    "james.csv": {
+      "rows": 8,
+      "bytes": 9317,
+      "sha256": "230bbe28b064a624fd63b1bc4d3737398e63ced0217e2c1fd34d1b200dad1919"
+    },
+    "1-peter.csv": {
+      "rows": 4,
+      "bytes": 4833,
+      "sha256": "6bdefa98f179ca4d6540ffa9a65fb8560f4bdc19db9a9298e96768bea035033c"
+    },
+    "2-peter.csv": {
+      "rows": 9,
+      "bytes": 12282,
+      "sha256": "50ead9b442b6aafe5d3ebdb9fb8a7521b72b43a71ca3d0a498e313887ebfcfed"
+    },
+    "1-john.csv": {
+      "rows": 3,
+      "bytes": 3742,
+      "sha256": "9342c32bc6ca4a0727cb2e6849ca646987514d10fd5e9cb8e0bd73d816d11e9b"
+    },
+    "jude.csv": {
+      "rows": 1,
+      "bytes": 2109,
+      "sha256": "a6bcbbaf428160f327d7757e9e78cea6aa8f6a3c4b861027d4dd2176e624c874"
+    },
+    "revelation.csv": {
+      "rows": 83,
+      "bytes": 119803,
+      "sha256": "bab7b44e619591749af93614e94c8c61d3308d39c565fc16a3751f2b279c3561"
+    }
+  }
+}

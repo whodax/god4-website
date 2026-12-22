@@ -1,0 +1,80 @@
+{
+  "runtime": "bc12206e26635fe15088b9aad6198722d5d028a6",
+  "uniqueBrowserCases": 928,
+  "initialMatrix": {
+    "startTime": "2026-12-15T22:19:57.012Z",
+    "duration": 2107113.755,
+    "expected": 923,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0,
+    "sha256": "49e8683c83f94658b6880785a1bd5f124d9dbb2e8ba135f62b61b8a9ddb2e646"
+  },
+  "initialFailures": [
+    {
+      "file": "word-study-alignment.spec.js",
+      "title": "KJV Acts 8:37 visibly highlights Christ and each word of a Greek phrase",
+      "status": "unexpected"
+    },
+    {
+      "file": "word-study-corpus.spec.js",
+      "title": "WEB Moab retains its exact Hebrew alignment after an offline reload with no startup alignment fetch",
+      "status": "unexpected"
+    },
+    {
+      "file": "word-study-extensions.spec.js",
+      "title": "Shell 85 Ephesians keeps its accepted manuscript label and Shell 86 links the adjacent phrase",
+      "status": "unexpected"
+    },
+    {
+      "file": "word-study-kjv-anchored.spec.js",
+      "title": "Revelation 7:6 preserves the installed numeral and tribal name and the supplied words",
+      "status": "unexpected"
+    },
+    {
+      "file": "mobile-translation-upgrade.spec.js",
+      "title": "installed shell 121 waits for acceptance and preserves offline data across tabs at 320px",
+      "status": "unexpected"
+    }
+  ],
+  "focusedWordStudy": {
+    "startTime": "2026-12-15T22:51:53.333Z",
+    "duration": 13547.883,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "ab28d99ad48c4081d6b411ae73cbdca40f7a97d1a76225585ab4a3eba3cd00d0"
+  },
+  "focusedUpgrade": {
+    "startTime": "2026-12-15T22:55:38.869Z",
+    "duration": 15631.328,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "3b84fd2ddf1dc95d99b774e49c9813eef765bd0b04c6e98e653c468afee8ebc1"
+  },
+  "newShell122CasesPassed": 16,
+  "finalUniqueCaseCoverage": 928,
+  "qualification": "Initial matrix: 923 passed, five failed. All five passed focused reruns without runtime, test assertion, timeout or cache-policy changes. No single 928/928 green invocation is claimed. Root cause of first-run nondeterminism remains unestablished; retain as a diagnostic risk, separate from the 73 historical full-suite failures.",
+  "compilerReplay": {
+    "outputs": 931,
+    "priorChapterChecksumsUnchanged": 877,
+    "exit": 0
+  },
+  "unitVerification": "shell-122-unit-verification.json",
+  "inventoryReconciliation": "shell-122-kjv-66-book-reconciliation.json",
+  "preservation": "shell-122-preservation.json",
+  "reviewArtifacts": "shell-122-review-artifact-verification.json",
+  "startupCeiling": 290914,
+  "historicalFullSuiteFailures": 73,
+  "independentHumanApproval": false,
+  "closeoutFocusedRun": {
+    "runtime": "190971d4d720aca8c71c72c3ea8300082255c348",
+    "passed": 16,
+    "failed": 0,
+    "sha256": "d0dd92be94f5ca8556ca1094d21c986faf8762261cb8dbae26270531ba4388de",
+    "scope": "Nine final-verse explanation corrections; all other runtime fields and source positions identical."
+  }
+}

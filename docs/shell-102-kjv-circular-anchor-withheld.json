@@ -1,0 +1,524 @@
+{
+  "runtime": "323789876263272ed75aa35d547cbf7f86161376",
+  "words": 19,
+  "occurrences": [
+    {
+      "bookId": "numbers",
+      "chapter": 2,
+      "verse": 31,
+      "english": "hindmost",
+      "spans": [
+        [
+          134,
+          142
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "witness": [
+        [
+          "לָ/אַחֲרֹנָ֥ה",
+          "H314",
+          "HRd/Aafsa",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "edges"
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 18,
+      "verse": 14,
+      "english": "come",
+      "spans": [
+        [
+          16,
+          20
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "witness": [
+        [
+          "וַ/יָּבֹא֮",
+          "H935",
+          "HC/Vqw3ms",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "step",
+        "asv"
+      ],
+      "pass": "edges"
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 27,
+      "verse": 27,
+      "english": "food",
+      "spans": [
+        [
+          49,
+          53
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "witness": [
+        [
+          "לְֽ֭/לַחְמְ/ךָ",
+          "H3899",
+          "HR/Ncbsc/Sp2ms",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "edges"
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 52,
+      "verse": 33,
+      "english": "garments",
+      "spans": [
+        [
+          23,
+          31
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "witness": [
+        [
+          "בִּגְדֵ֣י",
+          "H899",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "edges"
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 3,
+      "verse": 9,
+      "english": "said",
+      "spans": [
+        [
+          15,
+          19
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "witness": [
+        [
+          "וְ/אָ֣מְרִ֔ין",
+          "H560",
+          "AC/Vqrmpa",
+          "aramaic"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "edges"
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 15,
+      "verse": 7,
+      "english": "Chaldees",
+      "spans": [
+        [
+          73,
+          81
+        ]
+      ],
+      "positions": [
+        7
+      ],
+      "witness": [
+        [
+          "כַּשְׂדִּ֔ים",
+          "H3778",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 15,
+      "verse": 7,
+      "english": "give",
+      "spans": [
+        [
+          86,
+          90
+        ]
+      ],
+      "positions": [
+        8
+      ],
+      "witness": [
+        [
+          "לָ֧/תֶת",
+          "H5414",
+          "HR/Vqc",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "genesis",
+      "chapter": 30,
+      "verse": 38,
+      "english": "rods",
+      "spans": [
+        [
+          15,
+          19
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "witness": [
+        [
+          "הַ/מַּקְלוֹת֙",
+          "H4731",
+          "HTd/Ncmpa",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 13,
+      "verse": 21,
+      "english": "day",
+      "spans": [
+        [
+          33,
+          36
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "witness": [
+        [
+          "יוֹמָ֜ם",
+          "H3119",
+          "HD",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "step",
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 24,
+      "verse": 13,
+      "english": "minister",
+      "spans": [
+        [
+          27,
+          35
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "witness": [
+        [
+          "מְשָׁרְת֑/וֹ",
+          "H8334",
+          "HVprmsc/Sp3ms",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "exodus",
+      "chapter": 34,
+      "verse": 14,
+      "english": "jealous",
+      "spans": [
+        [
+          83,
+          90
+        ]
+      ],
+      "positions": [
+        10
+      ],
+      "witness": [
+        [
+          "קַנָּ֖א",
+          "H7067",
+          "HAamsa",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "step",
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "numbers",
+      "chapter": 2,
+      "verse": 31,
+      "english": "hindmost",
+      "spans": [
+        [
+          134,
+          142
+        ]
+      ],
+      "positions": [
+        11
+      ],
+      "witness": [
+        [
+          "לָ/אַחֲרֹנָ֥ה",
+          "H314",
+          "HRd/Aafsa",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "1-samuel",
+      "chapter": 20,
+      "verse": 7,
+      "english": "evil",
+      "spans": [
+        [
+          105,
+          109
+        ]
+      ],
+      "positions": [
+        13
+      ],
+      "witness": [
+        [
+          "הָ/רָעָ֖ה",
+          "H7451",
+          "HTd/Ncfsa",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "2-kings",
+      "chapter": 3,
+      "verse": 13,
+      "english": "called",
+      "spans": [
+        [
+          206,
+          212
+        ]
+      ],
+      "positions": [
+        21
+      ],
+      "witness": [
+        [
+          "קָרָ֤א",
+          "H7121",
+          "HVqp3ms",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "1-chronicles",
+      "chapter": 11,
+      "verse": 2,
+      "english": "Israel",
+      "spans": [
+        [
+          220,
+          226
+        ]
+      ],
+      "positions": [
+        28
+      ],
+      "witness": [
+        [
+          "יִשְׂרָאֵֽל",
+          "H3478",
+          "HNp",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "step",
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "2-chronicles",
+      "chapter": 18,
+      "verse": 14,
+      "english": "come",
+      "spans": [
+        [
+          16,
+          20
+        ]
+      ],
+      "positions": [
+        0
+      ],
+      "witness": [
+        [
+          "וַ/יָּבֹא֮",
+          "H935",
+          "HC/Vqw3ms",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "step",
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "proverbs",
+      "chapter": 27,
+      "verse": 27,
+      "english": "food",
+      "spans": [
+        [
+          49,
+          53
+        ]
+      ],
+      "positions": [
+        3
+      ],
+      "witness": [
+        [
+          "לְֽ֭/לַחְמְ/ךָ",
+          "H3899",
+          "HR/Ncbsc/Sp2ms",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "jeremiah",
+      "chapter": 52,
+      "verse": 33,
+      "english": "garments",
+      "spans": [
+        [
+          23,
+          31
+        ]
+      ],
+      "positions": [
+        2
+      ],
+      "witness": [
+        [
+          "בִּגְדֵ֣י",
+          "H899",
+          "HNcmpc",
+          "hebrew"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    },
+    {
+      "bookId": "daniel",
+      "chapter": 3,
+      "verse": 9,
+      "english": "said",
+      "spans": [
+        [
+          15,
+          19
+        ]
+      ],
+      "positions": [
+        1
+      ],
+      "witness": [
+        [
+          "וְ/אָ֣מְרִ֔ין",
+          "H560",
+          "AC/Vqrmpa",
+          "aramaic"
+        ]
+      ],
+      "source": [
+        "asv"
+      ],
+      "pass": "anchors"
+    }
+  ]
+}
