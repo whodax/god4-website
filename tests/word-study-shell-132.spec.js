@@ -280,3 +280,43 @@ test('2 Maccabees lazily loads and reuses the Latin chapter package',async({page
  })));
  await test.info().attach('chapter-interaction.json',{body:JSON.stringify({coldMs,warmMs,resources}),contentType:'application/json'});
 });
+
+test('1 Maccabees retains the split Ptolemais witness and reverse selection offline',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller))await page.reload();
+ await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('dra')).ok)throw Error('Retain Catholic Bible');});
+ const check=async()=>{
+  await navigate(page,'1-maccabees',5,21);
+  const word=await openWord(page,21,'ptolemais');
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'Ptolemaidis'});
+  await expect(gold).toHaveCount(1);
+  await expect(gold).toHaveAccessibleName(/Latin translation witness token Ptolemaidis/);
+  await gold.press('Enter');
+  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('1MA 5 22');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+ };
+ await check();
+ await context.setOffline(true);
+ try{await page.reload();await check();}finally{await context.setOffline(false);}
+});
+
+test('Sirach preserves remapped gold and explains a Reader omission without gold',async({page})=>{
+ await page.goto('/');
+ await navigate(page,'sirach',29,34);
+ const word=await openWord(page,34,'lender');
+ const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'fœneratoris'});
+ await expect(gold).toHaveCount(1);
+ await expect(gold).toHaveAccessibleName(/Latin translation witness token fœneratoris/);
+ await gold.press('Enter');
+ await expect(page.locator('#wordStudyOriginalDetails')).toContainText('SIR 29 35');
+ await expect(word).toHaveAttribute('data-aligned','true');
+ await page.keyboard.press('Escape');
+ await expect(word).toBeFocused();
+ await navigate(page,'sirach',32,6);
+ await openWord(page,6,'pour');
+ await expect(page.locator('#wordStudyDefinition')).toContainText('lacks the Latin negative');
+ await expect(page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]')).toHaveCount(0);
+});
