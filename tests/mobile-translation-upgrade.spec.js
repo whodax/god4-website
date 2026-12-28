@@ -208,7 +208,7 @@ test('the new shell preserves activation, Bible caches and the exact required as
     '/js/word-study/provider.js':'7d66b02670df844217585cb57680dd41812555619a3e4851dcbd5122273fb3e8',
     '/':currentHomepageDigest,
     '/css/base.css':currentBaseCssDigest,
-    '/css/companion.css':'087daa26a01b201a4182a17dd69298beb03ae8a47e53517b58d1bfcf96637418',
+    '/css/companion.css':'a15617529a2b7f7edd54fca5815002a5c3aadcb985ac16e54d15ca4d0b3cfd1f',
     [alignmentPath]:currentAlignmentDigest,
     [dictionaryPath]:'d2370962a5c5d5f8785fc0d9d4c9f717a639b5a4aa4646204ecc66f0470995ef',
     [lexiconProviderPath]:'efbd127b21cebfbf724ae76ce6573af9bc5e2e5abcad7da987800c9a6b6b42ec',

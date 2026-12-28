@@ -93,7 +93,7 @@ for(const width of [390,1280])test(`Word Study real Genesis Aramaic metadata use
   for(const record of records){
     const token=tokens.filter({hasText:record.surface});
     await expect(token).toHaveAttribute('lang','arc');
-    await expect(token).toHaveAttribute('aria-label',`Original-language token ${record.surface}, Aramaic, token ${record.tokenIndex+1}`);
+    await expect(token).toHaveAttribute('aria-label',`Aramaic — Original Language · Westminster Leningrad Codex (OSHB), token ${record.surface}, Aramaic, token ${record.tokenIndex+1}`);
     expect(await token.evaluate(e=>e.__originalLanguageRecord)).toEqual(record);
     await token.click();
     const details=await page.locator('#wordStudyOriginalDetails').evaluate(e=>Object.fromEntries([...e.querySelectorAll('dt')].map(dt=>[dt.textContent,dt.nextElementSibling.textContent])));

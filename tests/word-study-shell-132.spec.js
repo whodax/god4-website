@@ -97,7 +97,7 @@ test('mixed Hebrew and Latin proper-name witnesses keep independent reverse gold
  await hebrew.press('Enter');
  await expect(latin).toHaveCount(0);
  await expect(word).toHaveAttribute('data-aligned','true');
- const esau=page.getByRole('button',{name:/Latin translation witness token Esau,/});
+ const esau=page.getByRole('button',{name:/^Latin — Translation Witness · Clementine Vulgate, token Esau,/});
  await esau.press('Enter');
  await expect(hebrew).toHaveCount(0);
  await expect(word).toHaveAttribute('data-aligned','true');
@@ -217,7 +217,7 @@ test('Judith uses the source-only Clementine address and keeps differing dimensi
  const word=await openWord(page,16,'visit');
  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'visitaret'});
  await expect(gold).toHaveCount(1);
- await expect(gold).toHaveAccessibleName(/Latin translation witness token visitaret/);
+ await expect(gold).toHaveAccessibleName(/^Latin — Translation Witness · Clementine Vulgate, token visitaret/);
  await gold.press('Enter');
  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('JDT 4 17');
  await expect(word).toHaveAttribute('data-aligned','true');
@@ -291,7 +291,7 @@ test('1 Maccabees retains the split Ptolemais witness and reverse selection offl
   const word=await openWord(page,21,'ptolemais');
   const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'Ptolemaidis'});
   await expect(gold).toHaveCount(1);
-  await expect(gold).toHaveAccessibleName(/Latin translation witness token Ptolemaidis/);
+  await expect(gold).toHaveAccessibleName(/^Latin — Translation Witness · Clementine Vulgate, token Ptolemaidis/);
   await gold.press('Enter');
   await expect(page.locator('#wordStudyOriginalDetails')).toContainText('1MA 5 22');
   await expect(word).toHaveAttribute('data-aligned','true');
@@ -309,7 +309,7 @@ test('Sirach preserves remapped gold and explains a Reader omission without gold
  const word=await openWord(page,34,'lender');
  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'fœneratoris'});
  await expect(gold).toHaveCount(1);
- await expect(gold).toHaveAccessibleName(/Latin translation witness token fœneratoris/);
+ await expect(gold).toHaveAccessibleName(/^Latin — Translation Witness · Clementine Vulgate, token fœneratoris/);
  await gold.press('Enter');
  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('SIR 29 35');
  await expect(word).toHaveAttribute('data-aligned','true');
@@ -331,7 +331,7 @@ test('Thessalonian verse shift keeps accessible reverse selection after offline 
   const word=await openWord(page,12,'asleep');
   await expect(page.locator('#wordStudyDefinition')).toContainText('believers who have died');
   const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'dormientibus'});
-  await expect(gold).toHaveAccessibleName(/Latin translation witness token dormientibus/);
+  await expect(gold).toHaveAccessibleName(/^Latin — Translation Witness · Clementine Vulgate, token dormientibus/);
   await gold.press('Enter');
   await expect(page.locator('#wordStudyOriginalDetails')).toContainText('1TH 4 13');
   await expect(word).toHaveAttribute('data-aligned','true');
@@ -369,7 +369,7 @@ test('Corinthian split witness keeps accessible reverse selection after offline 
   await expect(page.locator('#wordStudyDefinition')).toContainText('Fellow workers');
   const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'adjutores'});
   await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(1);
-  await expect(gold).toHaveAccessibleName(/Latin translation witness token adjutores/);
+  await expect(gold).toHaveAccessibleName(/^Latin — Translation Witness · Clementine Vulgate, token adjutores/);
   await gold.press('Enter');
   await expect(page.locator('#wordStudyOriginalDetails')).toContainText('2CO 1 23');
   await expect(word).toHaveAttribute('data-aligned','true');
@@ -408,7 +408,7 @@ test('Mark execution across a verse break keeps accessible reverse selection aft
   await expect(page.locator('#wordStudyDefinition')).toContainText('Execution by beheading');
   const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'decollavit'});
   await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(1);
-  await expect(gold).toHaveAccessibleName(/Latin translation witness token decollavit/);
+  await expect(gold).toHaveAccessibleName(/^Latin — Translation Witness · Clementine Vulgate, token decollavit/);
   await gold.press('Enter');
   await expect(page.locator('#wordStudyOriginalDetails')).toContainText('MRK 6 27');
   await expect(word).toHaveAttribute('data-aligned','true');

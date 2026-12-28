@@ -84,7 +84,7 @@ var WordStudyController = (function createWordStudyController(){
     if(!view.original) return;
     view.original.hidden = true;
     document.getElementById('wordStudyOriginalIntro').hidden = true;
-    document.getElementById('wordStudyAlignmentStatus').textContent = 'Exact word alignment is unavailable. Original-language entries, when available, describe the whole verse.';
+    document.getElementById('wordStudyAlignmentStatus').textContent = 'Exact word alignment is unavailable. Source entries, when available, describe the whole verse.';
     view.originalTokens.textContent = '';
     view.originalDetails.textContent = '';
     view.originalDetails.hidden = true;
@@ -92,6 +92,31 @@ var WordStudyController = (function createWordStudyController(){
 
   function displayLanguage(language){
     return language === 'hebrew' ? 'Hebrew' : language === 'aramaic' ? 'Aramaic' : language === 'greek' ? 'Greek' : language === 'latin' ? 'Latin' : language;
+  }
+
+  // Classify the documented witness, never the script or Reader edition alone.
+  function witnessFor(record){
+    var language = record.language;
+    var source = typeof record.source === 'string' ? record.source : record.source?.title || '';
+    var name = source || 'Textual witness unspecified';
+    var role = 'Witness role unconfirmed';
+    if(language === 'latin' || /\b(?:Septuagint|LXX)\b/i.test(source) || record.witnessRole === 'translation'){
+      role = 'Translation Witness';
+      if(source.startsWith('Clementine Vulgate')) name = 'Clementine Vulgate';
+    }else if((language === 'hebrew' || language === 'aramaic') && /Westminster Leningrad Codex|Open Scriptures Hebrew Bible/.test(source)){
+      if(source.includes('Open Scriptures Hebrew Bible')) name = 'Westminster Leningrad Codex (OSHB)';
+      role = 'Original Language';
+    }else if(language === 'greek' && /^(Robinson-Pierpont|Textus Receptus,|Scrivener 1894)/.test(source)){
+      name = source.split(/;|, byztxt| \([a-f0-9]{40}\)/)[0];
+      role = 'Original Language';
+    }else if(record.hebrewAlternate){
+      role = 'Alternate Reading';
+    }else if(source && record.witnessRole === 'original'){
+      role = 'Original Language';
+    }
+    return {title:displayLanguage(language) + ' — ' + role + ' · ' + name, role:role, name:name,
+      key:JSON.stringify([language,role,source]), dir:language==='hebrew'||language==='aramaic'?'rtl':'ltr',
+      lang:({hebrew:'he',aramaic:'arc',greek:'grc',latin:'la'})[language] || 'und'};
   }
 
   function highlightAlignment(selection){
@@ -117,7 +142,7 @@ var WordStudyController = (function createWordStudyController(){
     var sources = [...new Set(groups.map(function(group){return (group.source || activeAlignment.source).title;}))];
     document.getElementById('wordStudyAlignmentStatus').textContent = groups.length ?
       'Verified phrase alignment: ' + sources.join(' / ') + '.' :
-      'Exact word alignment is unavailable for this selection. Original-language entries, when available, describe the whole verse.';
+      'Exact word alignment is unavailable for this selection. Source entries, when available, describe the whole verse.';
   }
 
   function renderEnglishVerse(){
@@ -165,10 +190,14 @@ var WordStudyController = (function createWordStudyController(){
     if(details.language === 'Greek' && details.strongsNumber === 'G2316' && details.definition === 'figuratively, a magistrate; by Hebraism, very'){
       details.definition = 'A deity, especially the supreme Divinity when used with the definite article. Figuratively, a magistrate; by Hebraism, very.';
     }
+    var witness = witnessFor(record);
+    details.witness = witness.title;
+    details.sourceReference = record.witnessReference || record.adjacentReference ||
+      activeContext.bookName + ' ' + record.chapter + ':' + record.verse;
     var fields = [
+      ['witness', 'Textual witness'],
+      ['sourceReference', 'Source reference'],
       ['inThisVerse', 'In this verse'],
-      ['adjacentReference', 'Original-language source reference'],
-      ['witnessReference', 'Latin translation witness reference'],
       ['surface', 'Surface'],
       ['language', 'Language'],
       ['lemma', 'Lemma'],
@@ -187,6 +216,11 @@ var WordStudyController = (function createWordStudyController(){
       var detail = document.createElement('dd');
       label.textContent = field[1];
       detail.textContent = value;
+      if(field[0] === 'surface' || field[0] === 'lemma'){
+        detail.lang = witness.lang;
+        detail.dir = witness.dir;
+        detail.setAttribute('aria-label', witness.title + ', ' + field[1] + ', ' + value);
+      }
       view.originalDetails.appendChild(label);
       view.originalDetails.appendChild(detail);
     });
@@ -232,18 +266,20 @@ var WordStudyController = (function createWordStudyController(){
     clearOriginalLanguage();
     if(!view.original || !result || result.status !== 'available' || !Array.isArray(result.records) || !result.records.length) return;
     view.original.hidden = false;
-    var rightToLeft = result.records.some(function(record){ return record.language === 'hebrew' || record.language === 'aramaic'; });
+    var witnesses = result.records.map(witnessFor);
+    var mixed = witnesses.some(w => w.key !== witnesses[0].key);
+    var rightToLeft = witnesses.every(w => w.dir === 'rtl');
     var intro = document.getElementById('wordStudyOriginalIntro');
-    var latin = result.records.some(function(record){return record.language==='latin';});
-    var otherWitness = result.records.some(function(record){return record.language!=='latin';});
-    document.getElementById('wordStudyOriginalHeading').textContent = latin ?
-      (otherWitness ? 'Scripture Witnesses' : 'Latin Translation Witness') : 'Original Language';
+    var latin = witnesses.some((w,i) => result.records[i].language === 'latin' && w.name === 'Clementine Vulgate');
+    document.getElementById('wordStudyOriginalHeading').textContent = mixed ? 'Scripture Witnesses' : witnesses[0].title;
     intro.querySelector('.word-study-original-note').textContent = latin ?
-      'The Clementine Vulgate is the Latin translation witness for Catholic Word Study.' : rightToLeft ?
+      'The Clementine Vulgate is the Latin translation witness for Catholic Word Study.' :
+      witnesses.some(w => w.role === 'Translation Witness' || w.role === 'Witness role unconfirmed') ?
+        'Source words in this verse.' : rightToLeft ?
       'Original-language words in this verse. Read from right to left.' :
-      result.records[0].source?.startsWith('Scrivener 1894') ?
+      result.records[0].source?.startsWith?.('Scrivener 1894') ?
         'Greek words from the Scrivener 1894 Textus Receptus.' :
-      result.records[0].source?.startsWith('Textus Receptus,') ?
+      result.records[0].source?.startsWith?.('Textus Receptus,') ?
         'Greek words from the Textus Receptus.' : 'Original-language words in this verse';
     var adjacent = [...new Set(result.records.map(function(record){return record.adjacentReference;}).filter(Boolean))];
     if(adjacent.length) intro.querySelector('.word-study-original-note').textContent +=
@@ -256,33 +292,48 @@ var WordStudyController = (function createWordStudyController(){
       intro.querySelector('.word-study-original-note').textContent +=
         ' Includes an alternate '+displayLanguage(hebrewAlternate.language)+' reading from the '+hebrewAlternate.source+'.';
     intro.hidden = false;
-    view.originalTokens.setAttribute('dir', rightToLeft && !latin ? 'rtl' : 'ltr');
-    var witnessRows = new Map();
-    result.records.forEach(function(record){
+    view.originalTokens.setAttribute('dir', rightToLeft ? 'rtl' : 'ltr');
+    // Keep token and keyboard order when a verse changes language mid-sentence.
+    var row, previousKey;
+    result.records.forEach(function(record, index){
+      var witness = witnesses[index];
+      if(witness.key !== previousKey){
+        previousKey = witness.key;
+        row = document.createElement('div');
+        row.className = 'word-study-witness-row';
+        row.setAttribute('role','group');
+        row.setAttribute('aria-label',witness.title);
+        row.dir = witness.dir;
+        if(mixed){
+          var heading = document.createElement('h5');
+          heading.className = 'word-study-original-note';
+          heading.dir = 'ltr';
+          heading.textContent = witness.title;
+          row.appendChild(heading);
+        }
+        view.originalTokens.appendChild(row);
+      }
       var button = document.createElement('button');
       button.type = 'button';
       button.className = 'word-study-original-token';
       button.textContent = visibleOriginalSurface(record);
-      button.setAttribute('aria-label', (record.language==='latin'?'Latin translation witness token ':'Original-language token ') + visibleOriginalSurface(record) + ', ' + displayLanguage(record.language) + ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) + (record.adjacentReference ? ' at '+record.adjacentReference : '') + (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : '') + (record.hebrewAlternate ? ', alternate reading from the '+record.source : ''));
+      button.setAttribute('aria-label', witness.title + ', token ' + visibleOriginalSurface(record) +
+        (record.language === 'latin' ? '' : ', ' + displayLanguage(record.language)) +
+        ', token ' + ((record.sourceTokenIndex ?? record.tokenIndex) + 1) +
+        (record.adjacentReference || record.witnessReference ? ' at ' + (record.adjacentReference || record.witnessReference) : '') +
+        (record.sameVerseAlternate ? ', Scrivener 1894 alternate clause' : '') +
+        (record.hebrewAlternate ? ', alternate reading from the ' + witness.name : ''));
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-describedby', 'wordStudyAlignmentStatus');
       button.setAttribute('data-original-language-token-index', String(record.panelTokenIndex??record.tokenIndex));
-      button.setAttribute('lang', record.language === 'hebrew' ? 'he' : record.language === 'aramaic' ? 'arc' : record.language==='latin'?'la':'grc');
+      button.lang = witness.lang;
+      button.dir = witness.dir;
       button.__originalLanguageRecord = record;
-      if(latin && otherWitness){
-        if(!witnessRows.has(record.language)){
-          var group=document.createElement('div');
-          group.className='word-study-witness-row';
-          group.setAttribute('role','group');
-          group.setAttribute('aria-label',displayLanguage(record.language)+(record.language==='latin'?' translation witness':' original-language witness'));
-          group.setAttribute('dir',record.language==='hebrew'||record.language==='aramaic'?'rtl':'ltr');
-          witnessRows.set(record.language,group);
-          view.originalTokens.appendChild(group);
-        }
-        witnessRows.get(record.language).appendChild(button);
-      }else view.originalTokens.appendChild(button);
+      row.appendChild(button);
     });
-    activeAlignment = activeContext.alignmentTextVerified ?
+    // A witness-local ordinal alone cannot distinguish overlapping token indexes.
+    var uniqueIndexes = new Set(result.records.map(r => r.panelTokenIndex ?? r.tokenIndex));
+    activeAlignment = activeContext.alignmentTextVerified && uniqueIndexes.size === result.records.length ?
       (verifiedAlignment || alignmentApi.lookup(activeContext, result.records)) : {status:'unavailable',groups:[]};
     renderEnglishVerse();
   }
@@ -356,6 +407,10 @@ var WordStudyController = (function createWordStudyController(){
           alignmentApi.contextualImplicit?.(study,result.records,activeAlignment));
         if(definition){
           contextualDefinition = true;
+          if(catholicMeaning){
+            var latinRecord = result.records.find(r => r.language === 'latin' && r.source === definition.source);
+            if(latinRecord) definition = Object.assign({}, definition, {source:witnessFor(latinRecord).title});
+          }
           setPanelState('available',study,definition);
         }else if(!result.packageExplanations){
           alignmentApi.lookupKjvContext?.(study,result.records,activeAlignment)?.then(function(contextual){
