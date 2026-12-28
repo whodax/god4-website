@@ -1,0 +1,40 @@
+{
+  "deploymentId": "6d1418b3-3726-4abc-8ce8-13b3a6502f28",
+  "environment": "preview",
+  "url": "https://6d1418b3.god4-us.pages.dev",
+  "createdOn": "2026-12-28T21:48:00.42141Z",
+  "trigger": "ad_hoc",
+  "metadata": {
+    "branch": "feature/word-study-genesis-alignment",
+    "commit_hash": "1bc949a1599a7b8fb15c240fc0588c4b8a1afd99",
+    "commit_message": "Shell 139 Catholic whole-book completion and witness labels",
+    "commit_dirty": true
+  },
+  "topLevelFields": [
+    "id",
+    "short_id",
+    "project_id",
+    "project_name",
+    "environment",
+    "url",
+    "created_on",
+    "modified_on",
+    "latest_stage",
+    "deployment_trigger",
+    "stages",
+    "build_config",
+    "source",
+    "env_vars",
+    "services",
+    "compatibility_date",
+    "compatibility_flags",
+    "build_image_major_version",
+    "usage_model",
+    "aliases",
+    "is_skipped",
+    "production_branch",
+    "files",
+    "uses_functions"
+  ],
+  "manifestAvailable": true
+}

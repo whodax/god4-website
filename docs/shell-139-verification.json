@@ -1,0 +1,77 @@
+{
+  "runtime": "1bc949a1599a7b8fb15c240fc0588c4b8a1afd99",
+  "preview": "https://6d1418b3.god4-us.pages.dev",
+  "local": {
+    "tests": [
+      "Shell 139 retained Judges chapter preserves witness boundaries after offline reload",
+      "Shell 129 startup stays within budget at 300px",
+      "Shell 129 startup stays within budget at 844px"
+    ],
+    "samples": [
+      {
+        "test": "Shell 129 startup stays within budget at 300px",
+        "decoded": 287208,
+        "eager": 0
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 844px",
+        "decoded": 289016,
+        "eager": 0
+      }
+    ]
+  },
+  "hosted": {
+    "tests": [
+      "Word Study real Genesis Aramaic metadata uses RTL and arc at 390px",
+      "Word Study real Genesis Aramaic metadata uses RTL and arc at 1280px",
+      "Shell 139 retained Judges chapter preserves witness boundaries after offline reload",
+      "Shell 139 book proverbs 6:20 keeps disputed readings outside gold",
+      "Shell 139 book joshua 24:29 keeps disputed readings outside gold",
+      "Shell 139 book judges 7:18 keeps disputed readings outside gold",
+      "Shell 139 book job 12:3 keeps disputed readings outside gold",
+      "Shell 139 book job 31:40 keeps disputed readings outside gold",
+      "Shell 139 book job 37:22 keeps disputed readings outside gold",
+      "Shell 139 book job 42:11 keeps disputed readings outside gold",
+      "web identifies Hebrew and Greek before each source word",
+      "asv identifies Hebrew and Greek before each source word",
+      "kjv identifies Hebrew and Greek before each source word",
+      "ylt identifies Hebrew and Greek before each source word",
+      "dby identifies Hebrew and Greek before each source word",
+      "webster identifies Hebrew and Greek before each source word",
+      "rv identifies Hebrew and Greek before each source word",
+      "gnv identifies Hebrew and Greek before each source word",
+      "dra identifies Hebrew and Greek before each source word",
+      "separate Greek witnesses retain explicit roles without inferring gold",
+      "Catholic context retains its witness when the Hebrew entry is inspected",
+      "retained WEB compact packages provide both new explanations after an offline reload",
+      "Shell 129 startup stays within budget at 300px",
+      "Shell 129 startup stays within budget at 844px",
+      "positional WEB additions bind only the selected repeated occurrence with accessible reverse selection",
+      "retained positional WEB additions retain exact definitions, keyboard focus and reverse gold offline"
+    ],
+    "samples": [
+      {
+        "test": "Shell 129 startup stays within budget at 300px",
+        "decoded": 282532,
+        "eager": 0
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 844px",
+        "decoded": 284340,
+        "eager": 0
+      }
+    ]
+  },
+  "assets": 17835,
+  "controls": [
+    "_headers",
+    "_routes.json",
+    "_redirects"
+  ],
+  "remainingCapacity": 2162,
+  "redirects": 1023,
+  "additionalCustom404": 7,
+  "productionUnchanged": true,
+  "independentQualifiedApprovals": 0,
+  "physicalAcceptance": "pending"
+}

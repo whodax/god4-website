@@ -1651,5 +1651,90 @@
   "distinctExplanations": 47080,
   "independentQualifiedApprovals": 0,
   "deadline": "2027-02-18",
-  "qualification": "Installed Reader selection rules. No independently qualified human approval. Provider witness availability does not establish correspondence."
+  "qualification": "Installed Reader selection rules. No independently qualified human approval. Provider witness availability does not establish correspondence.",
+  "delivery": {
+    "runtime": "1bc949a1599a7b8fb15c240fc0588c4b8a1afd99",
+    "preview": "https://6d1418b3.god4-us.pages.dev",
+    "resolved": 349005,
+    "remaining": 540782,
+    "complete": 54,
+    "rankedGaps": [
+      {
+        "book": "john",
+        "remaining": 18899
+      },
+      {
+        "book": "1-chronicles",
+        "remaining": 19991
+      },
+      {
+        "book": "2-samuel",
+        "remaining": 20660
+      },
+      {
+        "book": "leviticus",
+        "remaining": 21692
+      },
+      {
+        "book": "matthew",
+        "remaining": 23178
+      },
+      {
+        "book": "2-kings",
+        "remaining": 23246
+      },
+      {
+        "book": "acts",
+        "remaining": 23804
+      },
+      {
+        "book": "1-kings",
+        "remaining": 24271
+      },
+      {
+        "book": "luke",
+        "remaining": 25220
+      },
+      {
+        "book": "1-samuel",
+        "remaining": 25354
+      },
+      {
+        "book": "2-chronicles",
+        "remaining": 25912
+      },
+      {
+        "book": "deuteronomy",
+        "remaining": 26967
+      },
+      {
+        "book": "numbers",
+        "remaining": 29656
+      },
+      {
+        "book": "exodus",
+        "remaining": 30486
+      },
+      {
+        "book": "genesis",
+        "remaining": 36233
+      },
+      {
+        "book": "isaiah",
+        "remaining": 37525
+      },
+      {
+        "book": "ezekiel",
+        "remaining": 39806
+      },
+      {
+        "book": "jeremiah",
+        "remaining": 43111
+      },
+      {
+        "book": "psalms",
+        "remaining": 44771
+      }
+    ]
+  }
 }
