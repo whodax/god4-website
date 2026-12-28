@@ -40,3 +40,27 @@ test('2 Corinthians splits a single Latin verse without inventing a witness addr
  assert.throws(()=>mapWitnessRows([{...row,tokens:tokens.slice(1)}]),/2-corinthians:1:24/);
  assert.throws(()=>mapWitnessRows([row,{...row,verse:24}]),/2-corinthians:1:24/);
 });
+
+for(const [bookId,code,chapter,verse,lines,cut,first] of [
+ ['mark','MRK',6,27,["sed misso spiculatore præcepit afferri caput ejus in disco Et decollavit eum in carcere","et attulit caput ejus in disco et dedit illud puellæ et puella dedit matri suæ"],9,'Et'],
+ ['revelation','REV',9,10,["et habebant caudas similes scorpionum et aculei erant in caudis earum et potestas earum nocere hominibus mensibus quinque","et habebant super se regem angelum abyssi cui nomen hebraice Abaddon græce autem Apollyon latine habens nomen Exterminans"],22,'regem']
+]){
+ test(bookId+' preserves every Latin token across the shifted verse boundary',()=>{
+  const {mapWitnessRows}=require('../tools/compile-dra-vulgate-stage.cjs');
+  const rows=lines.map((text,n)=>({
+   bookId,chapter,verse:verse+n,sourceRef:[code,String(chapter),String(verse+n)],matchingReaderAddress:true,text,
+   tokens:Array.from(text.matchAll(/\S+/g),(m,i)=>({i,surface:m[0],start:m.index,end:m.index+m[0].length}))
+  }));
+  const result=mapWitnessRows(rows);
+  const refs=rows.flatMap(row=>row.tokens.map(t=>[row.sourceRef,t.i]));
+  assert.equal(result[1].tokens[0].surface,first);
+  for(const [i,row] of result.entries()){
+   assert.deepEqual(row.witnessParts.flatMap(([ref,start,count])=>Array.from({length:count},(_,j)=>[ref,start+j])),i?refs.slice(cut):refs.slice(0,cut));
+   row.tokens.forEach((t,j)=>{
+    assert.equal(t.i,j);
+    assert.equal(row.text.slice(t.start,t.end),t.surface);
+   });
+  }
+  assert.equal(result.map(r=>r.text).join(' '),lines.join(' '));
+ });
+}

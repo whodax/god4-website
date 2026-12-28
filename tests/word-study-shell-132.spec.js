@@ -396,3 +396,42 @@ test('Hosea separates Bethaven from the unsupported royal reading',async({page})
  await page.keyboard.press('Escape');
  await expect(king).toBeFocused();
 });
+
+test('Mark execution across a verse break keeps accessible reverse selection after offline reload',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller))await page.reload();
+ await page.evaluate(async()=>{if(!(await BibleTranslationLoader.retain('dra')).ok)throw Error('Retain Catholic Bible');});
+ const check=async()=>{
+  await navigate(page,'mark',6,28);
+  const word=await openWord(page,28,'beheaded');
+  await expect(page.locator('#wordStudyDefinition')).toContainText('Execution by beheading');
+  const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]').filter({hasText:'decollavit'});
+  await expect(page.locator('#wordStudyOriginalTokens [data-aligned="true"]')).toHaveCount(1);
+  await expect(gold).toHaveAccessibleName(/Latin translation witness token decollavit/);
+  await gold.press('Enter');
+  await expect(page.locator('#wordStudyOriginalDetails')).toContainText('MRK 6 27');
+  await expect(word).toHaveAttribute('data-aligned','true');
+  await page.keyboard.press('Escape');
+  await expect(word).toBeFocused();
+ };
+ await check();
+ await context.setOffline(true);
+ try{await page.reload();await check();}finally{await context.setOffline(false);}
+});
+
+test('Revelation distinguishes the altar from its disputed adjective',async({page})=>{
+ await page.goto('/');
+ await navigate(page,'revelation',9,13);
+ const altar=await openWord(page,13,'altar');
+ const gold=page.locator('#wordStudyOriginalTokens [lang="la"][data-aligned="true"]');
+ await expect(gold).toHaveCount(1);
+ await expect(gold).toContainText('altaris');
+ await page.keyboard.press('Escape');
+ await expect(altar).toBeFocused();
+ const adjective=await openWord(page,13,'great');
+ await expect(page.locator('#wordStudyDefinition')).toContainText('Latin specifies golden');
+ await expect(gold).toHaveCount(0);
+ await page.keyboard.press('Escape');
+ await expect(adjective).toBeFocused();
+});
