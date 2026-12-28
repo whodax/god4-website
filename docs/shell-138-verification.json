@@ -1,0 +1,306 @@
+{
+  "runtime": "1ce66aab8df325ce530b3716515e98abf0188c78",
+  "preview": "https://5f02d9bb.god4-us.pages.dev",
+  "deploymentId": "5f02d9bb-b16f-40d9-9aa4-f0656adf5b86",
+  "verification": {
+    "focusedUnit": 147,
+    "supplementalLocalCases": 1,
+    "refinedSelections": [
+      {
+        "book": "nehemiah",
+        "chapter": 2,
+        "verse": 8,
+        "term": "gave",
+        "expectedLatinMember": "dedit",
+        "focusReturned": true
+      },
+      {
+        "book": "nehemiah",
+        "chapter": 6,
+        "verse": 11,
+        "term": "not",
+        "expectedLatinMember": "ingrediar",
+        "focusReturned": true
+      },
+      {
+        "book": "nehemiah",
+        "chapter": 7,
+        "verse": 70,
+        "term": "drama",
+        "expectedLatinMember": null,
+        "focusReturned": true
+      },
+      {
+        "book": "nehemiah",
+        "chapter": 8,
+        "verse": 9,
+        "term": "said",
+        "expectedLatinMember": "Dixit",
+        "focusReturned": true
+      },
+      {
+        "book": "nehemiah",
+        "chapter": 9,
+        "verse": 25,
+        "term": "abundance",
+        "expectedLatinMember": "multa",
+        "focusReturned": true
+      },
+      {
+        "book": "revelation",
+        "chapter": 14,
+        "verse": 13,
+        "term": "rest",
+        "expectedLatinMember": "requiescant",
+        "focusReturned": true
+      },
+      {
+        "book": "revelation",
+        "chapter": 18,
+        "verse": 4,
+        "term": "partakers",
+        "expectedLatinMember": "participes",
+        "focusReturned": true
+      },
+      {
+        "book": "revelation",
+        "chapter": 19,
+        "verse": 5,
+        "term": "saying",
+        "expectedLatinMember": "dicens",
+        "focusReturned": true
+      }
+    ],
+    "localBrowser": 36,
+    "hostedBrowser": 23,
+    "localMs": 183047,
+    "hostedMs": 109057,
+    "assetValidation": true,
+    "verifiedHostedBodies": 17717,
+    "compatibilityRedirects": 1023,
+    "developmentRoutes": [
+      {
+        "path": "/tools/dra-vulgate-shell-138-nehemiah.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-shell-138-mark.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-reference-overrides.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-batch-pins.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/docs/shell-138-catholic-inventory.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tests/word-study-shell-132.spec.js",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/credit-usage.csv",
+        "status": 404,
+        "customBody": true
+      }
+    ],
+    "kjvVerses": 31102,
+    "kjvEligible": 763715,
+    "retainedCompactPackages": 1194,
+    "retainedCatholicRows": 9851,
+    "retainedCatholicBodies": 394,
+    "legacyDraSelections": 2424,
+    "reproducedCatholicPackages": 445
+  },
+  "performance": {
+    "startupCeiling": 290914,
+    "samples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 1178,
+          "warmMs": 128,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 22187,
+              "decoded": 84884
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 8919,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 282532,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 284340,
+          "eager": 0
+        }
+      },
+      {
+        "title": "2 Maccabees lazily loads and reuses the Latin chapter package",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 595,
+          "warmMs": 110,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 22187,
+              "decoded": 84884
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/2-maccabees/12-bd831a049185a0a5.json",
+              "compressed": 16624,
+              "decoded": 50576
+            }
+          ]
+        }
+      }
+    ],
+    "localSamples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 443,
+          "warmMs": 163,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 84884,
+              "decoded": 84884
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 25980,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 287208,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 289016,
+          "eager": 0
+        }
+      },
+      {
+        "title": "2 Maccabees lazily loads and reuses the Latin chapter package",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 361,
+          "warmMs": 122,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 84884,
+              "decoded": 84884
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/2-maccabees/12-bd831a049185a0a5.json",
+              "compressed": 50576,
+              "decoded": 50576
+            }
+          ]
+        }
+      },
+      {
+        "title": "startup JavaScript and lazy alignment at 300px",
+        "name": "startup.json",
+        "data": {
+          "decodedJavaScript": 287208,
+          "eager": 0
+        }
+      },
+      {
+        "title": "startup JavaScript and lazy alignment at 844px",
+        "name": "startup.json",
+        "data": {
+          "decodedJavaScript": 289016,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Shell 129 startup stays within budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 287208,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Shell 129 startup stays within budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 289016,
+          "eager": 0
+        }
+      }
+    ],
+    "buildCommand": "npm run build"
+  },
+  "capacity": {
+    "output": 17720,
+    "staticAssets": 17717,
+    "controls": [
+      "_headers",
+      "_routes.json",
+      "_redirects"
+    ],
+    "headroom": 2280,
+    "allCatholicChaptersProjection": 18609
+  },
+  "production": {
+    "sharedBuildOutput": "",
+    "restored": true,
+    "buildCommandPreserved": true,
+    "rootPreserved": true,
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "permissionsChanged": false,
+    "versionedOutput": "./dist"
+  },
+  "qualifiedIndependentApprovals": 0,
+  "physicalAndroidAcceptance": "pending",
+  "pendingPhysicalShells": [
+    136,
+    137,
+    138
+  ]
+}
