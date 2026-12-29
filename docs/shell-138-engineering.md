@@ -40,9 +40,11 @@ The runtime was pushed before building. [All 24 notices](shell-138-notice-links.
 
 ## Release gates
 
-[PR #131](https://github.com/whodax/god4-website/pull/131) stays open and draft. [Issue #132](https://github.com/whodax/god4-website/issues/132) remains open. Independent qualified linguistic review is pending, with zero new independent approvals. Preserve all 73 historical regression cases, the five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics and all other production blockers. Shell 136 and Shell 137 physical acceptance both await explicit owner confirmation.
+[PR #131](https://github.com/whodax/god4-website/pull/131) stays open and draft. [Issue #132](https://github.com/whodax/god4-website/issues/132) remains open. Independent qualified linguistic review is pending, with zero new independent approvals. Preserve all 73 historical regression cases, the five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics and all other production blockers.
 
-## Shell 138 Android acceptance pending
+## Shell 138 Android acceptance passed
+
+[Owner confirmation of both checks](https://github.com/whodax/god4-website/pull/131#issuecomment-8158235787). The procedures below are retained as historical evidence.
 
 1. In Android Chrome retain Douay–Rheims, open Mark 6:28 and select “beheaded”. Confirm only *decollavit* turns gold. Select it and check that “beheaded” highlights and the source reads MRK 6 27. Go offline, reload and repeat on the retained chapter.
 2. With TalkBack at Revelation 9:13, select “altar” and confirm *altaris*. Select “great” and confirm the explanation about golden with no Latin gold. Close Word Study and confirm focus returns to “great”.

@@ -39,9 +39,11 @@ Source sections and token accessible names lead with the language, witness role 
 
 ## Pending gates
 
-Production is unchanged. [PR #131](https://github.com/whodax/god4-website/pull/131) remains draft. [Issue #132](https://github.com/whodax/god4-website/issues/132#issuecomment-8164583092) records the authorized four-book assignment. No independent qualified approvals. Preserve all 73 historical regression cases, the five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics and every prior release blocker. Physical acceptance for Shells 136–138 awaits owner confirmation.
+Production is unchanged. [PR #131](https://github.com/whodax/god4-website/pull/131) remains draft. [Issue #132](https://github.com/whodax/god4-website/issues/132#issuecomment-8164583092) records the authorized four-book assignment. No independent qualified approvals. Preserve all 73 historical regression cases, the five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics and every prior release blocker.
 
-## Shell 139 physical acceptance pending
+## Shell 139 Android acceptance passed
+
+[Owner confirmation of both checks](https://github.com/whodax/god4-website/pull/131#issuecomment-8171338485). The procedures below are retained as historical evidence.
 
 1. In Douay–Rheims, check TalkBack at Proverbs 6:20 for “Latin — Translation Witness · Clementine Vulgate” before *præcepta*, reverse highlighting, no gold on “beep” and focus return.
 2. Retain Judges 7:18, reload offline and check that “blow” links to *clangite* while *conclamate* remains unlinked.

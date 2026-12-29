@@ -38,9 +38,11 @@ The runtime commit reached GitHub before the build. All [24 affected notices and
 
 ## Release gates
 
-February 18, 2027 remains the working deadline. The arithmetic requirement over 58 calendar days is about 11,181 resolutions per day. Sustained throughput remains unproven. Qualified independent linguistic review is pending. All 73 historical regression cases, five unexplained Shell 122 first-run failures and separate Shell 123 and 126 diagnostics remain release gates. [PR #131](https://github.com/whodax/god4-website/pull/131) remains open and draft. [Issue #132](https://github.com/whodax/god4-website/issues/132) remains open. Shell 136 physical acceptance awaits owner confirmation of both checks.
+February 18, 2027 remains the working deadline. The arithmetic requirement over 58 calendar days is about 11,181 resolutions per day. Sustained throughput remains unproven. Qualified independent linguistic review is pending. All 73 historical regression cases, five unexplained Shell 122 first-run failures and separate Shell 123 and 126 diagnostics remain release gates. [PR #131](https://github.com/whodax/god4-website/pull/131) remains open and draft. [Issue #132](https://github.com/whodax/god4-website/issues/132) remains open.
 
-## Shell 137 Android checks pending
+## Shell 137 Android acceptance passed
+
+[Owner confirmation of both checks](https://github.com/whodax/god4-website/pull/131#issuecomment-8158064400). The procedures below are retained as historical evidence.
 
 1. Retain Douay–Rheims in Android Chrome. At 2 Corinthians 1:24 select “helpers”, then “adjutores”. Confirm the English selection and 2CO 1 23. Go offline, reload and repeat.
 2. With TalkBack at Hosea 10:5 select “Bethaven” and confirm the matching Latin place name. Select “king” and confirm the explanation about calves with no Latin highlight. Close Word Study and confirm focus returns to “king”.

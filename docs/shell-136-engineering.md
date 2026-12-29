@@ -71,7 +71,9 @@ February 18, 2027 remains the working deadline. From December 22 the remaining w
 
 [Draft PR #131](https://github.com/whodax/god4-website/pull/131) retains both accepted Shell 135 Android checks. [Issue #132](https://github.com/whodax/god4-website/issues/132) retains qualified independent linguistic review, all 73 historical regression cases, the five Shell 122 first-run failures of unknown cause and the separate Shell 123 and 126 diagnostics as release gates.
 
-## Shell 136 Android acceptance requested
+## Shell 136 Android acceptance passed
+
+[Owner confirmation of both checks](https://github.com/whodax/god4-website/pull/131#issuecomment-8158063491). The procedures below are retained as historical evidence.
 
 1. In Android Chrome, retain Douay–Rheims. Open 1 Thessalonians 4:12 and select “asleep.” Select “dormientibus” and confirm the English highlight and Clementine reference 1TH 4 13. Go offline, reload and confirm the same selection still works.
 2. With TalkBack, open Douay–Rheims Ephesians 4:19. The first “uncleanness” should highlight “immunditiæ.” The second should explain the repetition without Latin highlighting. Close Word Study and confirm focus returns to that second occurrence.
