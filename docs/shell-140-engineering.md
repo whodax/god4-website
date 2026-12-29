@@ -40,7 +40,9 @@ Owner confirmations are recorded in the corrected reports for [136](shell-136-en
 
 Independent qualified linguistic approvals remain at zero for this milestone. The 73 historical regressions, five unexplained Shell 122 first-run failures, separate Shell 123 and Shell 126 diagnostics, outstanding physical acceptance and engineering and deployment integrity remain release gates. No production authorization is implied.
 
-### Shell 140 Android checks pending
+### Shell 140 Android acceptance passed
+
+[Owner confirmation of both checks](https://github.com/whodax/god4-website/pull/131#issuecomment-8191388884). The following checks are retained for historical reference.
 
 1. **TalkBack, Douay–Rheims, 2 Samuel 8:18.** Select “sons”. Focus *filii* and confirm TalkBack says “Latin — Translation Witness · Clementine Vulgate” before the word. Hebrew should have its own original-language label and no Latin-derived gold. Select *filii* to highlight the English phrase, then *sacerdotes* to confirm no English gold. Close and check focus returns to “sons”. Selecting “princes” should give an explanation without Latin gold.
 2. **Offline, Douay–Rheims, John 11:57.** Retain the edition and open “tell” online. Turn on airplane mode, reload the preview and reopen “tell”. Only Latin *indicet* should be gold. Greek stays separately labeled. Select *indicet* and check the Latin source is JHN 11 56 and the English highlight returns to “he should tell”.

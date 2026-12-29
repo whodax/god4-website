@@ -1140,5 +1140,315 @@
       ]
     ],
     "evidence": "The seven days of burnt offerings close Reader 23:35 but open Latin 23:36. The eighth day begins Reader 23:36 at Dies quoque octavus."
+  },
+  "matthew:1:5": {
+    "parts": [
+      [
+        "1:5",
+        0,
+        16
+      ]
+    ],
+    "evidence": "Jesse autem genuit David regem closes Latin 1:5 and opens Reader 1:6. The next generation starts with David autem rex."
+  },
+  "matthew:1:6": {
+    "parts": [
+      [
+        "1:5",
+        16,
+        21
+      ],
+      [
+        "1:6",
+        0,
+        10
+      ]
+    ],
+    "evidence": "Jesse autem genuit David regem closes Latin 1:5 and opens Reader 1:6. The next generation starts with David autem rex."
+  },
+  "matthew:16:3": {
+    "parts": [
+      [
+        "16:3",
+        0,
+        8
+      ],
+      [
+        "16:4",
+        0,
+        11
+      ]
+    ],
+    "evidence": "Reader 16:3 includes the contrast between reading the sky and signs of the times through scire in Latin 16:4. Generatio begins the next rebuke."
+  },
+  "matthew:16:4": {
+    "parts": [
+      [
+        "16:4",
+        11,
+        30
+      ]
+    ],
+    "evidence": "Reader 16:3 includes the contrast between reading the sky and signs of the times through scire in Latin 16:4. Generatio begins the next rebuke."
+  },
+  "acts:8:7": {
+    "parts": [
+      [
+        "8:7",
+        0,
+        11
+      ]
+    ],
+    "evidence": "Latin 8:7 ends with the healings described in Reader 8:8. The city’s joy in Latin 8:8 introduces Simon in Reader 8:9."
+  },
+  "acts:8:8": {
+    "parts": [
+      [
+        "8:7",
+        11,
+        18
+      ]
+    ],
+    "evidence": "Latin 8:7 ends with the healings described in Reader 8:8. The city’s joy in Latin 8:8 introduces Simon in Reader 8:9."
+  },
+  "acts:8:9": {
+    "parts": [
+      [
+        "8:8",
+        0,
+        8
+      ],
+      [
+        "8:9",
+        0,
+        19
+      ]
+    ],
+    "evidence": "Latin 8:7 ends with the healings described in Reader 8:8. The city’s joy in Latin 8:8 introduces Simon in Reader 8:9."
+  },
+  "acts:13:30": {
+    "parts": [
+      [
+        "13:30",
+        0,
+        8
+      ]
+    ],
+    "evidence": "Reader 13:30 stops at the third day. The appearances beginning qui visus est in Latin 13:30 introduce the witnesses in Reader 13:31."
+  },
+  "acts:13:31": {
+    "parts": [
+      [
+        "13:30",
+        8,
+        15
+      ],
+      [
+        "13:31",
+        0,
+        17
+      ]
+    ],
+    "evidence": "Reader 13:30 stops at the third day. The appearances beginning qui visus est in Latin 13:30 introduce the witnesses in Reader 13:31."
+  },
+  "acts:23:25": {
+    "parts": [
+      [
+        "23:25",
+        0,
+        17
+      ],
+      [
+        "23:26",
+        0,
+        4
+      ]
+    ],
+    "evidence": "The introduction to the letter through hæc opens Latin 23:26 and ends Reader 23:25. Claudius begins the salutation."
+  },
+  "acts:23:26": {
+    "parts": [
+      [
+        "23:26",
+        4,
+        10
+      ]
+    ],
+    "evidence": "The introduction to the letter through hæc opens Latin 23:26 and ends Reader 23:25. Claudius begins the salutation."
+  },
+  "matthew:2:14": {
+    "parts": [
+      [
+        "2:14",
+        0,
+        12
+      ],
+      [
+        "2:15",
+        0,
+        7
+      ]
+    ],
+    "evidence": "Reader 2:14 includes the stay in Egypt through Herod’s death, et erat ibi usque ad obitum Herodis in Latin 2:15. The fulfillment clause starts with ut adimpleretur."
+  },
+  "matthew:2:15": {
+    "parts": [
+      [
+        "2:15",
+        7,
+        22
+      ]
+    ],
+    "evidence": "Reader 2:14 includes the stay in Egypt through Herod’s death, et erat ibi usque ad obitum Herodis in Latin 2:15. The fulfillment clause starts with ut adimpleretur."
+  },
+  "matthew:9:23": {
+    "parts": [
+      [
+        "9:23",
+        0,
+        13
+      ]
+    ],
+    "evidence": "The speech verb dicebat ends Latin 9:23 but introduces the command to withdraw in Reader 9:24. The tumult ends at tumultuantem."
+  },
+  "matthew:9:24": {
+    "parts": [
+      [
+        "9:23",
+        13,
+        14
+      ],
+      [
+        "9:24",
+        0,
+        11
+      ]
+    ],
+    "evidence": "The speech verb dicebat ends Latin 9:23 but introduces the command to withdraw in Reader 9:24. The tumult ends at tumultuantem."
+  },
+  "matthew:11:2": {
+    "parts": [
+      [
+        "11:2",
+        0,
+        13
+      ],
+      [
+        "11:3",
+        0,
+        2
+      ]
+    ],
+    "evidence": "Reader 11:2 closes with he said to him, ait illi at the start of Latin 11:3. Tu es starts the question."
+  },
+  "matthew:11:3": {
+    "parts": [
+      [
+        "11:3",
+        2,
+        10
+      ]
+    ],
+    "evidence": "Reader 11:2 closes with he said to him, ait illi at the start of Latin 11:3. Tu es starts the question."
+  },
+  "matthew:11:16": {
+    "parts": [
+      [
+        "11:16",
+        0,
+        12
+      ]
+    ],
+    "evidence": "The children calling to their peers, qui clamantes coæqualibus, begins Reader 11:17 before dicunt."
+  },
+  "matthew:11:17": {
+    "parts": [
+      [
+        "11:16",
+        12,
+        15
+      ],
+      [
+        "11:17",
+        0,
+        10
+      ]
+    ],
+    "evidence": "The children calling to their peers, qui clamantes coæqualibus, begins Reader 11:17 before dicunt."
+  },
+  "matthew:27:22": {
+    "parts": [
+      [
+        "27:22",
+        0,
+        11
+      ],
+      [
+        "27:23",
+        0,
+        3
+      ]
+    ],
+    "evidence": "Dicunt omnes Crucifigatur closes the first exchange in Reader 27:22 but starts Latin 27:23. The governor resumes with Ait illis præses."
+  },
+  "matthew:27:23": {
+    "parts": [
+      [
+        "27:23",
+        3,
+        16
+      ]
+    ],
+    "evidence": "Dicunt omnes Crucifigatur closes the first exchange in Reader 27:22 but starts Latin 27:23. The governor resumes with Ait illis præses."
+  },
+  "2-kings:19:35": {
+    "parts": [
+      [
+        "19:35",
+        0,
+        25
+      ]
+    ],
+    "evidence": "Reader 19:35 ends with the bodies of the dead, corpora mortuorum. Latin 19:35 continues et recedens abiit, the departure that opens Reader 19:36 before Sennacherib returns to Ninive."
+  },
+  "2-kings:19:36": {
+    "parts": [
+      [
+        "19:35",
+        25,
+        28
+      ],
+      [
+        "19:36",
+        0,
+        10
+      ]
+    ],
+    "evidence": "Reader 19:35 ends with the bodies of the dead, corpora mortuorum. Latin 19:35 continues et recedens abiit, the departure that opens Reader 19:36 before Sennacherib returns to Ninive."
+  },
+  "1-kings:8:41": {
+    "parts": [
+      [
+        "8:41",
+        0,
+        27
+      ]
+    ],
+    "evidence": "Reader 8:42 opens with the outstretched arm. Et brachium tuum closes Latin 8:41 and extentum begins 8:42. Keep ubique in Latin order without assigning gold to everywhere in Reader 8:41."
+  },
+  "1-kings:8:42": {
+    "parts": [
+      [
+        "8:41",
+        27,
+        30
+      ],
+      [
+        "8:42",
+        0,
+        10
+      ]
+    ],
+    "evidence": "Reader 8:42 opens with the outstretched arm. Et brachium tuum closes Latin 8:41 and extentum begins 8:42. Keep ubique in Latin order without assigning gold to everywhere in Reader 8:41."
   }
 }
