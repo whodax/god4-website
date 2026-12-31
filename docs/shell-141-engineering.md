@@ -42,7 +42,9 @@ The first strict compilation lacked the staged reference reconciliation file. Re
 
 [PR #131](https://github.com/whodax/god4-website/pull/131) remains open and draft. Independent qualified linguistic approvals for this work remain at zero. The 73 historical regressions, five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics, outstanding physical acceptance and engineering and deployment integrity remain release gates.
 
-## Shell 141 Android acceptance pending
+## Shell 141 Android acceptance passed
+
+[Owner confirmation](https://github.com/whodax/god4-website/pull/131#issuecomment-8227554010) records both checks below as passed, including TalkBack, distinct witness labels, reverse selection, exclusion of unsupported gold, retained offline reload and focus return.
 
 1. **TalkBack, Douay–Rheims, 1 Kings 8:42.** Open “arm” and focus *brachium*. Confirm TalkBack announces “Latin — Translation Witness · Clementine Vulgate” before the word. Hebrew should have its own original-language label and no Latin-derived gold. Select *brachium* to highlight “And thy stretched out arm” and then *ubique* to clear English gold. Close and confirm focus returns to “arm”.
 2. **Offline, Douay–Rheims, Matthew 9:24.** Retain the edition and open “said” online. Switch to airplane mode, reload and reopen “said”. Only *dicebat* from Latin Matthew 9:23 should be gold. Greek should remain separately labeled. Select *dicebat* to highlight “He said” and close to return focus to “said”.
