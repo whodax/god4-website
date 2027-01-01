@@ -1525,5 +1525,151 @@
       ]
     ],
     "evidence": "Clementine 2CH 4:3 closes with Boves autem erant fusiles. This casting clause begins Reader 4:4, immediately before placement of the basin on twelve oxen. The two rows close Reader 4:3."
+  },
+  "genesis:5:31": {
+    "parts": [
+      [
+        "5:31",
+        0,
+        13
+      ]
+    ],
+    "evidence": "Clementine GEN 5:31 ends the account of Lamech with et mortuus est. Its remaining clause begins Noë vero and names Sem, Cham and Japheth. That entire clause is Reader Genesis 5:32. There is no separate Latin 5:32."
+  },
+  "genesis:5:32": {
+    "splitFromPrevious": true,
+    "parts": [
+      [
+        "5:31",
+        13,
+        24
+      ]
+    ],
+    "evidence": "Clementine GEN 5:31 ends the account of Lamech with et mortuus est. Its remaining clause begins Noë vero and names Sem, Cham and Japheth. That entire clause is Reader Genesis 5:32. There is no separate Latin 5:32."
+  },
+  "numbers:4:4": {
+    "parts": [
+      [
+        "4:4",
+        0,
+        5
+      ]
+    ],
+    "evidence": "Clementine NUM 4:4 gives the duties of the sons of Caath followed by tabernaculum fœderis et Sanctum sanctorum. Reader 4:5 places those five words with the entry of Aaron and his sons before the removal of the veil."
+  },
+  "numbers:4:5": {
+    "parts": [
+      [
+        "4:4",
+        5,
+        10
+      ],
+      [
+        "4:5",
+        0,
+        20
+      ]
+    ],
+    "evidence": "Clementine NUM 4:4 gives the duties of the sons of Caath followed by tabernaculum fœderis et Sanctum sanctorum. Reader 4:5 places those five words with the entry of Aaron and his sons before the removal of the veil."
+  },
+  "numbers:35:26": {
+    "parts": [
+      [
+        "35:26",
+        0,
+        9
+      ],
+      [
+        "35:27",
+        0,
+        2
+      ]
+    ],
+    "evidence": "The English condition “be found” in Numbers 35:26 closes with Clementine fuerit inventus at the start of 35:27 after the relative clause defining the cities. English 35:27 begins with the next coordinated act et percussus. Assign the two verb tokens only to 35:26."
+  },
+  "numbers:35:27": {
+    "parts": [
+      [
+        "35:27",
+        2,
+        16
+      ]
+    ],
+    "evidence": "The English condition “be found” in Numbers 35:26 closes with Clementine fuerit inventus at the start of 35:27 after the relative clause defining the cities. English 35:27 begins with the next coordinated act et percussus. Assign the two verb tokens only to 35:26."
+  },
+  "exodus:14:19": {
+    "parts": [
+      [
+        "14:19",
+        0,
+        19
+      ]
+    ],
+    "evidence": "Exodus 14:19 ends with leaving the forepart (priora dimittens). Its final post tergum belongs with stetit in 14:20 for English stood behind. Keep the earlier post eos with the angel in 14:19."
+  },
+  "exodus:14:20": {
+    "parts": [
+      [
+        "14:19",
+        19,
+        21
+      ],
+      [
+        "14:20",
+        0,
+        25
+      ]
+    ],
+    "evidence": "Exodus 14:19 ends with leaving the forepart (priora dimittens). Its final post tergum belongs with stetit in 14:20 for English stood behind. Keep the earlier post eos with the angel in 14:19."
+  },
+  "genesis:7:2": {
+    "parts": [
+      [
+        "7:2",
+        0,
+        11
+      ]
+    ],
+    "evidence": "Reader 7:2 ends with the clean animals. Clementine 7:2 continues with de animantibus vero immundis duo et duo, masculum et feminam. These ten words open Reader 7:3 before the birds in Clementine 7:3."
+  },
+  "genesis:7:3": {
+    "parts": [
+      [
+        "7:2",
+        11,
+        21
+      ],
+      [
+        "7:3",
+        0,
+        18
+      ]
+    ],
+    "evidence": "Reader 7:2 ends with the clean animals. Clementine 7:2 continues with de animantibus vero immundis duo et duo, masculum et feminam. These ten words open Reader 7:3 before the birds in Clementine 7:3."
+  },
+  "genesis:25:12": {
+    "parts": [
+      [
+        "25:12",
+        0,
+        13
+      ]
+    ],
+    "evidence": "The final et of Clementine 25:12 begins the list et hæc nomina. Reader 25:13 opens And these are the names after the clause identifying Agar in 25:12."
+  },
+  "genesis:25:13": {
+    "parts": [
+      [
+        "25:12",
+        13,
+        14
+      ],
+      [
+        "25:13",
+        0,
+        18
+      ]
+    ],
+    "evidence": "The final et of Clementine 25:12 begins the list et hæc nomina. Reader 25:13 opens And these are the names after the clause identifying Agar in 25:12."
   }
 }

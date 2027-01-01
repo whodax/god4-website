@@ -40,7 +40,9 @@ Startup measured 287,208 and 289,016 decoded bytes locally and 282,532 and 284,3
 
 PR #131 stays open and draft. Independent qualified linguistic approvals remain at zero. Preserve the 73 historical regressions, five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics, outstanding physical acceptance and all engineering and deployment integrity gates.
 
-## Shell 142 Android acceptance pending
+## Shell 142 Android acceptance passed
+
+[Owner confirmation](https://github.com/whodax/god4-website/pull/131#issuecomment-8263341358) records both checks below as passed.
 
 1. **TalkBack, Douay–Rheims, Deuteronomy 32:52.** Open “give” and focus *dabo*. Confirm TalkBack announces “Latin — Translation Witness · Clementine Vulgate” before the word. Select *dabo* and confirm the gift to Israel highlights. Select *ingredieris* and confirm gold moves to the entry prohibition. Close and confirm focus returns to “give”.
 2. **Offline, Douay–Rheims, Luke 16:27.** Retain the edition and open “five” online. Enable airplane mode, reload and reopen “five”. Only *habeo enim quinque fratres* from Latin 16:28 should be gold. Greek should remain separately labeled as original language. Select *quinque* to highlight the English phrase containing “five”. Close and confirm focus returns to “five”.
