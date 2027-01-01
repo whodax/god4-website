@@ -30,6 +30,14 @@ Asset validation and all 964 unit tests passed. The first Chromium run passed 83
 
 [WEB parity](shell-143-retained-package-parity.json) covered 756,967 occurrences with no graph or explanation differences. [KJV parity](shell-143-kjv-resolver-parity.json) covered 31,102 verses with identical metrics.
 
+## Development preview
+
+[Single Wrangler preview](https://502e9884.god4-us.pages.dev/) from runtime `06215fdcde910b03237d72e87609c6ee7275371d`. Cloudflare skipped the Git trigger. The shared build output was restored to its empty default and production stayed unchanged.
+
+- [Verification](shell-143-verification.json) records 19 hosted browser passes. Startup measured 282,532 bytes at 300px and 284,340 at 844px with no eager alignment requests. Physical TalkBack and device acceptance remain pending.
+- [Hosted checks](shell-143-hosted-verification.json) matched all 18,290 static assets and confirmed noindex. Three controls bring the file count to 18,293, leaving 1,707 under the guard. All [1,023 redirects](shell-143-redirect-verification.json) passed. The extra exclusion check initially ran without its URL argument. With the preview URL supplied, all eight additional paths returned the custom 404.
+- [Notice links](shell-143-notice-links.json) matched 89 targets across 24 notices at the runtime revision. [Deployment metadata](shell-143-deployment-provenance.json) records the explicit Wrangler dirty flag. [Manifest reconciliation](shell-143-manifest-reconciliation.json) confirmed all static hashes and committed build inputs. It does not independently attest the Functions bundle hash.
+
 ## Release gates
 
 PR #131 remains open and draft. Independent qualified linguistic approvals remain at zero. Preserve all 73 historical regression cases, five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics, outstanding physical acceptance and every engineering and deployment integrity gate.
