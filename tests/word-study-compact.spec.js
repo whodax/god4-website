@@ -30,6 +30,12 @@ async function open(page,passage,fullscreen,deferred=false){
     if(context.deferred)WordStudyProvider.lookup=()=>new Promise(resolve=>{window.finishCompactDefinition=resolve;});
   },{translationId,bookId,chapter,verse,deferred});
   await page.waitForFunction(()=>Boolean(window.WordStudyAlignment));
+  // Hold the unavailable-alignment tab order steady as verified catalogs grow.
+  await page.evaluate(()=>{
+    for(const method of Object.keys(WordStudyAlignment).filter(name=>name.startsWith('lookup'))){
+      WordStudyAlignment[method]=()=>method==='lookup'?{status:'unavailable',groups:[]}:null;
+    }
+  });
   if(fullscreen)await toggleReaderFullscreen(page);
   const word=page.locator(`#readerContent [data-verse-number="${verse}"] [data-word-study-term]`).first();
   const excerpt=await word.evaluate(element=>element.closest('.reader-verse').getAttribute('data-verse-text'));

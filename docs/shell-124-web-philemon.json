@@ -1,0 +1,35 @@
+{
+  "milestone": "Shell 124",
+  "book": "WEB Philemon",
+  "chapters": 1,
+  "verses": 25,
+  "eligible": 445,
+  "literal": 406,
+  "implicit": 38,
+  "interpretive": 1,
+  "unresolved": 0,
+  "groups": 280,
+  "contextualDefinitions": 224,
+  "grammarExplanations": 182,
+  "linguisticAmbiguityCount": null,
+  "newlyResolvedOccurrences": 445,
+  "acceptedEngineeringGroups": 280,
+  "acceptedEngineeringOccurrences": 406,
+  "independentlyApproved": 0,
+  "qualification": "Engineering adjudication against pinned source records, exact WEB spans and contextual research; not independent linguistic scoring.",
+  "source": {
+    "title": "WEB Philemon contextual engineering adjudication",
+    "reference": "/data/word-study/alignment/web-reviewed/NOTICE.md",
+    "revision": "Shell 124 / pinned WEB and installed RP2018 witness",
+    "reviewedBy": "Codex source-backed engineering adjudication; qualified independent human review outstanding"
+  },
+  "file": "data/word-study/alignment/web-reviewed/philemon/1.json",
+  "artifactSha256": "ec76bd923e7d027951a417b2d5ae55874e20519f4ff9ffdca41938ee7023b06c",
+  "nativeChapterFingerprint": "09de92ed467a2a2b4e341f8ebb32603e0d86a53f685be292f4a21254b01765bb",
+  "authoringSha256": "bcbed0e97915b6867fa8a3f7ccbda3b0682aee30e2fbd916dfda790d46434b0e",
+  "durationMs": 113,
+  "reviewerRequirements": [
+    "Qualified Greek review of every verse and the interpretive/implicit cases",
+    "Independent frozen holdout scoring before full WEB rollout"
+  ]
+}

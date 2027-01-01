@@ -1,0 +1,545 @@
+{
+  "milestone": "Shell 127",
+  "baselineRevision": "3a0b3a807d18797a046f634904f4d596e79383c1",
+  "published": true,
+  "newlyResolved": 22685,
+  "literal": 22685,
+  "implicit": 0,
+  "interpretive": 0,
+  "books": {
+    "genesis": {
+      "newlyResolved": 1439,
+      "chapters": 50,
+      "verses": 714,
+      "literal": 1439,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "exodus": {
+      "newlyResolved": 957,
+      "chapters": 40,
+      "verses": 479,
+      "literal": 957,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "leviticus": {
+      "newlyResolved": 652,
+      "chapters": 27,
+      "verses": 298,
+      "literal": 652,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "numbers": {
+      "newlyResolved": 916,
+      "chapters": 36,
+      "verses": 510,
+      "literal": 916,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "deuteronomy": {
+      "newlyResolved": 784,
+      "chapters": 34,
+      "verses": 387,
+      "literal": 784,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "joshua": {
+      "newlyResolved": 340,
+      "chapters": 24,
+      "verses": 152,
+      "literal": 340,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "judges": {
+      "newlyResolved": 504,
+      "chapters": 21,
+      "verses": 244,
+      "literal": 504,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "ruth": {
+      "newlyResolved": 0,
+      "chapters": 0,
+      "verses": 0,
+      "literal": 0,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-samuel": {
+      "newlyResolved": 722,
+      "chapters": 31,
+      "verses": 353,
+      "literal": 722,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-samuel": {
+      "newlyResolved": 674,
+      "chapters": 24,
+      "verses": 311,
+      "literal": 674,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-kings": {
+      "newlyResolved": 822,
+      "chapters": 22,
+      "verses": 366,
+      "literal": 822,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-kings": {
+      "newlyResolved": 855,
+      "chapters": 25,
+      "verses": 359,
+      "literal": 855,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-chronicles": {
+      "newlyResolved": 741,
+      "chapters": 29,
+      "verses": 372,
+      "literal": 741,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-chronicles": {
+      "newlyResolved": 883,
+      "chapters": 36,
+      "verses": 390,
+      "literal": 883,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "ezra": {
+      "newlyResolved": 209,
+      "chapters": 10,
+      "verses": 87,
+      "literal": 209,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "nehemiah": {
+      "newlyResolved": 270,
+      "chapters": 13,
+      "verses": 101,
+      "literal": 270,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "esther": {
+      "newlyResolved": 102,
+      "chapters": 10,
+      "verses": 51,
+      "literal": 102,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "job": {
+      "newlyResolved": 374,
+      "chapters": 41,
+      "verses": 212,
+      "literal": 374,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "psalms": {
+      "newlyResolved": 2335,
+      "chapters": 148,
+      "verses": 1150,
+      "literal": 2335,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "proverbs": {
+      "newlyResolved": 476,
+      "chapters": 31,
+      "verses": 239,
+      "literal": 476,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "ecclesiastes": {
+      "newlyResolved": 131,
+      "chapters": 12,
+      "verses": 57,
+      "literal": 131,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "song-of-solomon": {
+      "newlyResolved": 77,
+      "chapters": 8,
+      "verses": 32,
+      "literal": 77,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "isaiah": {
+      "newlyResolved": 914,
+      "chapters": 66,
+      "verses": 456,
+      "literal": 914,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "jeremiah": {
+      "newlyResolved": 1084,
+      "chapters": 52,
+      "verses": 532,
+      "literal": 1084,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "lamentations": {
+      "newlyResolved": 62,
+      "chapters": 5,
+      "verses": 37,
+      "literal": 62,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "ezekiel": {
+      "newlyResolved": 896,
+      "chapters": 48,
+      "verses": 466,
+      "literal": 896,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "daniel": {
+      "newlyResolved": 171,
+      "chapters": 12,
+      "verses": 92,
+      "literal": 171,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "hosea": {
+      "newlyResolved": 82,
+      "chapters": 14,
+      "verses": 43,
+      "literal": 82,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "joel": {
+      "newlyResolved": 67,
+      "chapters": 3,
+      "verses": 22,
+      "literal": 67,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "amos": {
+      "newlyResolved": 131,
+      "chapters": 9,
+      "verses": 47,
+      "literal": 131,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "obadiah": {
+      "newlyResolved": 0,
+      "chapters": 0,
+      "verses": 0,
+      "literal": 0,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "jonah": {
+      "newlyResolved": 20,
+      "chapters": 4,
+      "verses": 11,
+      "literal": 20,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "micah": {
+      "newlyResolved": 99,
+      "chapters": 7,
+      "verses": 28,
+      "literal": 99,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "nahum": {
+      "newlyResolved": 26,
+      "chapters": 3,
+      "verses": 13,
+      "literal": 26,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "habakkuk": {
+      "newlyResolved": 33,
+      "chapters": 3,
+      "verses": 20,
+      "literal": 33,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "zephaniah": {
+      "newlyResolved": 40,
+      "chapters": 3,
+      "verses": 16,
+      "literal": 40,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "haggai": {
+      "newlyResolved": 70,
+      "chapters": 2,
+      "verses": 14,
+      "literal": 70,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "zechariah": {
+      "newlyResolved": 148,
+      "chapters": 13,
+      "verses": 64,
+      "literal": 148,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "malachi": {
+      "newlyResolved": 34,
+      "chapters": 4,
+      "verses": 16,
+      "literal": 34,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "matthew": {
+      "newlyResolved": 619,
+      "chapters": 28,
+      "verses": 373,
+      "literal": 619,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "mark": {
+      "newlyResolved": 262,
+      "chapters": 16,
+      "verses": 179,
+      "literal": 262,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "luke": {
+      "newlyResolved": 547,
+      "chapters": 24,
+      "verses": 339,
+      "literal": 547,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "john": {
+      "newlyResolved": 496,
+      "chapters": 21,
+      "verses": 311,
+      "literal": 496,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "acts": {
+      "newlyResolved": 493,
+      "chapters": 28,
+      "verses": 330,
+      "literal": 493,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "romans": {
+      "newlyResolved": 301,
+      "chapters": 16,
+      "verses": 171,
+      "literal": 301,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-corinthians": {
+      "newlyResolved": 260,
+      "chapters": 16,
+      "verses": 144,
+      "literal": 260,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-corinthians": {
+      "newlyResolved": 151,
+      "chapters": 13,
+      "verses": 83,
+      "literal": 151,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "galatians": {
+      "newlyResolved": 101,
+      "chapters": 6,
+      "verses": 59,
+      "literal": 101,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "ephesians": {
+      "newlyResolved": 138,
+      "chapters": 6,
+      "verses": 67,
+      "literal": 138,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "philippians": {
+      "newlyResolved": 68,
+      "chapters": 4,
+      "verses": 36,
+      "literal": 68,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "colossians": {
+      "newlyResolved": 51,
+      "chapters": 4,
+      "verses": 39,
+      "literal": 51,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-thessalonians": {
+      "newlyResolved": 44,
+      "chapters": 5,
+      "verses": 27,
+      "literal": 44,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-thessalonians": {
+      "newlyResolved": 37,
+      "chapters": 3,
+      "verses": 18,
+      "literal": 37,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-timothy": {
+      "newlyResolved": 78,
+      "chapters": 6,
+      "verses": 44,
+      "literal": 78,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-timothy": {
+      "newlyResolved": 71,
+      "chapters": 4,
+      "verses": 40,
+      "literal": 71,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "titus": {
+      "newlyResolved": 37,
+      "chapters": 3,
+      "verses": 19,
+      "literal": 37,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "philemon": {
+      "newlyResolved": 0,
+      "chapters": 0,
+      "verses": 0,
+      "literal": 0,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "hebrews": {
+      "newlyResolved": 177,
+      "chapters": 13,
+      "verses": 107,
+      "literal": 177,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "james": {
+      "newlyResolved": 51,
+      "chapters": 5,
+      "verses": 29,
+      "literal": 51,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-peter": {
+      "newlyResolved": 75,
+      "chapters": 5,
+      "verses": 40,
+      "literal": 75,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-peter": {
+      "newlyResolved": 39,
+      "chapters": 3,
+      "verses": 21,
+      "literal": 39,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "1-john": {
+      "newlyResolved": 117,
+      "chapters": 5,
+      "verses": 58,
+      "literal": 117,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "2-john": {
+      "newlyResolved": 0,
+      "chapters": 0,
+      "verses": 0,
+      "literal": 0,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "3-john": {
+      "newlyResolved": 4,
+      "chapters": 1,
+      "verses": 4,
+      "literal": 4,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "jude": {
+      "newlyResolved": 12,
+      "chapters": 1,
+      "verses": 9,
+      "literal": 12,
+      "implicit": 0,
+      "interpretive": 0
+    },
+    "revelation": {
+      "newlyResolved": 316,
+      "chapters": 22,
+      "verses": 150,
+      "literal": 316,
+      "implicit": 0,
+      "interpretive": 0
+    }
+  },
+  "preservedAcceptedFiles": 1178,
+  "independentHumanApprovals": 0,
+  "changedChapterFiles": 1178,
+  "acceptedProposalSha256": "9d1849c78fc44fcea48332404e1c102a2a44605b69af3a6c52c6e56510da3bd6",
+  "authoringSha256": "70ed359db9aa8b4eceb9543f7e777826c925680f797c8e96a5112de35ee997ff",
+  "durationMs": 53079
+}

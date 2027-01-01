@@ -1,0 +1,621 @@
+{
+  "baseline": "d1d028a24844e96825a8e8f457ee643e75049ee1",
+  "knowledgePin": "05c3f8cf1acbcd43976b1dac5db536a4ea6cf42c459a9bed8d8bcd998e8a3e89",
+  "senseCases": 95177,
+  "senseOutcomes": {
+    "all-compatible-spans-already-resolved": 26503,
+    "no-compatible-WEB-rendering": 24980,
+    "no-independent-WEB-position-proof": 40418,
+    "positioned-rendering-with-other-sense-or-qualification": 1192,
+    "sense-failed-WEB-context-guard": 780,
+    "original-holdout-excluded": 130,
+    "reused-in-accepted-increment": 8,
+    "different-or-unavailable-installed-native-identity": 1161,
+    "no-installed-WEB-verse": 5
+  },
+  "senseOutcomesByLanguage": {
+    "hebrew": {
+      "all-compatible-spans-already-resolved": 24261,
+      "no-compatible-WEB-rendering": 22934,
+      "no-independent-WEB-position-proof": 35397,
+      "positioned-rendering-with-other-sense-or-qualification": 1140,
+      "sense-failed-WEB-context-guard": 626,
+      "original-holdout-excluded": 73,
+      "reused-in-accepted-increment": 2
+    },
+    "aramaic": {
+      "original-holdout-excluded": 55,
+      "all-compatible-spans-already-resolved": 647,
+      "no-independent-WEB-position-proof": 1809,
+      "no-compatible-WEB-rendering": 741,
+      "positioned-rendering-with-other-sense-or-qualification": 24,
+      "sense-failed-WEB-context-guard": 45
+    },
+    "greek": {
+      "different-or-unavailable-installed-native-identity": 1161,
+      "no-compatible-WEB-rendering": 1305,
+      "all-compatible-spans-already-resolved": 1595,
+      "no-independent-WEB-position-proof": 3212,
+      "sense-failed-WEB-context-guard": 109,
+      "original-holdout-excluded": 2,
+      "positioned-rendering-with-other-sense-or-qualification": 28,
+      "no-installed-WEB-verse": 5,
+      "reused-in-accepted-increment": 6
+    }
+  },
+  "qualified": 632,
+  "qualificationRules": {
+    "contextual-named-family-relationship": 3,
+    "contextual-entered-or-left-building": 3,
+    "contextual-gilead-crossed-region": 1,
+    "contextual-family-form-of-address": 4,
+    "contextual-david-explicit-royal-title": 25,
+    "contextual-parental-lament": 1,
+    "same-passage-knowledge": 4,
+    "positioned-preposition-H413": 2,
+    "positioned-relative-particle": 1,
+    "positioned-step-entity": 2,
+    "explicit-article": 445,
+    "lexical-connector-G3767": 3,
+    "positioned-ubs-semantic-sense": 50,
+    "explicit-greek-preposition-G1519": 3,
+    "explicit-conjunction": 42,
+    "lexical-connector-G3754": 2,
+    "lexical-connector-G3739": 5,
+    "contextual-new-languages": 1,
+    "explicit-greek-preposition-G575": 1,
+    "explicit-greek-preposition-G4862": 1,
+    "lexical-connector-G1063": 5,
+    "lexical-connector-G1161": 11,
+    "positioned-greek-locative-en": 1,
+    "same-passage-knowledge-with-exact-rendering": 4,
+    "contextual-wrongdoing-incurs-wrath": 1,
+    "contextual-wrongdoing-suppresses-truth": 1,
+    "contextual-repeated-exposure": 1,
+    "contextual-commendation-for-gospel-work": 1,
+    "contextual-gladness-in-endurance": 1,
+    "contextual-truth-apostolic-teaching": 1,
+    "contextual-truth-contrasted-with-myths": 1,
+    "contextual-fleeting-wealth": 1,
+    "contextual-stumbling-at-message": 1,
+    "explicit-greek-preposition-G1537": 1,
+    "contextual-visionary-harvest": 1,
+    "contextual-visionary-woman": 1
+  },
+  "exclusiveOrMixed": {
+    "repeated-position": 10,
+    "asv-greek-corroboration": 218,
+    "asv-greek-corroboration + greek-determiner": 230,
+    "asv-greek-corroboration + repeated-position": 67,
+    "greek-determiner": 71
+  },
+  "proposalsWithoutNewFamily": 36,
+  "criteria": "Counts are filesystem-verified corpus evidence. Accepted control labels are earlier engineering decisions. Allocation by rule family may overlap.",
+  "independentQualifiedHumanApprovals": 0,
+  "independentLinguisticErrorRate": null,
+  "holdouts": {
+    "original": {
+      "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+      "cases": 33
+    },
+    "frozen": {
+      "sha256": "206bdfabb226445115533692dc81181e29ab378ab5ce0ad61282fe7480046774",
+      "verses": 276,
+      "occurrences": 747,
+      "qualified": 2,
+      "byStratum": {
+        "bad external Strong annotation: previously-resolved": 10,
+        "hebrew: unresolved": 236,
+        "hebrew: previously-resolved": 70,
+        "accepted source control: previously-resolved": 6,
+        "accepted source control: unresolved": 18,
+        "written/read person: previously-resolved": 29,
+        "repeated native names: previously-resolved": 14,
+        "aramaic: previously-resolved": 3,
+        "aramaic: unresolved": 3,
+        "heading/numbering: unresolved": 14,
+        "Aramaic: unresolved": 15,
+        "Aramaic: previously-resolved": 12,
+        "Aramaic boundary: unresolved": 22,
+        "Aramaic boundary: previously-resolved": 4,
+        "Aramaic narrative: previously-resolved": 21,
+        "Aramaic narrative: unresolved": 13,
+        "greek: unresolved": 185,
+        "greek: previously-resolved": 29,
+        "greek: qualified": 2,
+        "alternate Greek reading: previously-resolved": 22,
+        "verse boundary: previously-resolved": 13,
+        "textual witness: unresolved": 6
+      },
+      "ruleFamilies": {
+        "greek-determiner": 1,
+        "asv-greek-corroboration": 2
+      }
+    }
+  },
+  "families": {
+    "repeated-position": {
+      "unresolvedCandidates": 135,
+      "qualified": 77,
+      "conflicts": 2,
+      "acceptedControls": {
+        "exact": 289,
+        "subset": 2,
+        "different": 0,
+        "unlinked": 0
+      },
+      "byLanguage": {
+        "hebrew": 20,
+        "greek": 115
+      },
+      "byBook": {
+        "judges": 1,
+        "1-kings": 2,
+        "2-chronicles": 2,
+        "ezekiel": 1,
+        "matthew": 14,
+        "mark": 5,
+        "luke": 5,
+        "john": 2,
+        "acts": 13,
+        "romans": 4,
+        "2-corinthians": 3,
+        "1-thessalonians": 2,
+        "2-timothy": 4,
+        "titus": 1,
+        "hebrews": 1,
+        "james": 2,
+        "2-peter": 1,
+        "revelation": 14
+      },
+      "controlsByBook": {
+        "genesis:exact": 5,
+        "exodus:exact": 1,
+        "leviticus:exact": 3,
+        "numbers:exact": 2,
+        "deuteronomy:exact": 4,
+        "joshua:exact": 2,
+        "judges:exact": 4,
+        "1-samuel:exact": 2,
+        "2-samuel:exact": 5,
+        "1-kings:exact": 3,
+        "2-kings:exact": 6,
+        "1-chronicles:exact": 2,
+        "2-chronicles:exact": 3,
+        "nehemiah:exact": 1,
+        "esther:exact": 1,
+        "psalms:exact": 2,
+        "song-of-solomon:exact": 1,
+        "isaiah:exact": 1,
+        "jeremiah:exact": 6,
+        "ezekiel:exact": 1,
+        "hosea:exact": 1,
+        "haggai:exact": 1,
+        "matthew:exact": 36,
+        "mark:exact": 9,
+        "luke:exact": 37,
+        "john:exact": 17,
+        "acts:exact": 42,
+        "romans:exact": 9,
+        "1-corinthians:exact": 5,
+        "2-corinthians:exact": 3,
+        "galatians:exact": 2,
+        "ephesians:exact": 14,
+        "1-thessalonians:exact": 1,
+        "2-thessalonians:exact": 3,
+        "1-timothy:exact": 4,
+        "2-timothy:exact": 6,
+        "titus:exact": 2,
+        "hebrews:exact": 2,
+        "james:exact": 3,
+        "1-peter:exact": 2,
+        "2-peter:exact": 1,
+        "1-john:exact": 2,
+        "2-john:subset": 2,
+        "2-john:exact": 1,
+        "revelation:exact": 31
+      },
+      "controlDisagreements": [],
+      "examples": [
+        {
+          "passage": "judges:11:29",
+          "language": "hebrew",
+          "english": "Gilead",
+          "span": [
+            60,
+            66
+          ],
+          "native": [
+            7
+          ],
+          "definition": "The region Jephthah crosses along with Manasseh before moving toward Ammon. Mizpah of Gilead is a separate place designation in the same verse. In this passage: “and he passed over Gilead and Manasseh, and passed”."
+        },
+        {
+          "passage": "1-kings:1:34",
+          "language": "hebrew",
+          "english": "king",
+          "span": [
+            61,
+            65
+          ],
+          "native": [
+            7
+          ],
+          "definition": "A ruler who exercises royal authority over the people or place named in the passage."
+        },
+        {
+          "passage": "1-kings:7:15",
+          "language": "hebrew",
+          "english": "cubits",
+          "span": [
+            53,
+            59
+          ],
+          "native": [
+            7
+          ],
+          "definition": "A unit of length historically based on the forearm. It gives the dimension named immediately after the measurement."
+        },
+        {
+          "passage": "2-chronicles:10:12",
+          "language": "hebrew",
+          "english": "to",
+          "span": [
+            36,
+            38
+          ],
+          "native": [
+            4
+          ],
+          "definition": "In “the people came to Rehoboam the third day”, “to” marks the destination or person addressed. The installed hebrew form is אֶל (HR)."
+        },
+        {
+          "passage": "2-chronicles:19:2",
+          "language": "hebrew",
+          "english": "to",
+          "span": [
+            41,
+            43
+          ],
+          "native": [
+            1
+          ],
+          "definition": "In “seer went out to meet him, and said”, “to” marks the destination or person addressed. The installed hebrew form is אֶל (HR)."
+        },
+        {
+          "passage": "matthew:7:27",
+          "language": "greek",
+          "english": "and",
+          "span": [
+            37,
+            40
+          ],
+          "native": [
+            8
+          ],
+          "definition": "In “the floods came, and the winds blew”, “and” joins the adjacent expressions or actions. This is explicitly represented in the installed greek source word και at position 8 (CONJ)."
+        },
+        {
+          "passage": "matthew:7:27",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            41,
+            44
+          ],
+          "native": [
+            10
+          ],
+          "definition": "In “floods came, and the winds blew and”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word οι at position 10 (T-NPM)."
+        },
+        {
+          "passage": "matthew:11:2",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            23,
+            26
+          ],
+          "native": [
+            5
+          ],
+          "definition": "In “John heard in the prison the works”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word τω at position 5 (T-DSN)."
+        },
+        {
+          "passage": "matthew:11:12",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            22,
+            25
+          ],
+          "native": [
+            5
+          ],
+          "definition": "In “days of John the Baptizer until now”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word του at position 5 (T-GSM)."
+        },
+        {
+          "passage": "matthew:11:12",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            46,
+            49
+          ],
+          "native": [
+            9
+          ],
+          "definition": "In “Baptizer until now, the Kingdom of Heaven”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word η at position 9 (T-NSF)."
+        }
+      ]
+    },
+    "greek-determiner": {
+      "unresolvedCandidates": 301,
+      "qualified": 301,
+      "conflicts": 0,
+      "acceptedControls": {
+        "exact": 0,
+        "subset": 0,
+        "different": 0,
+        "unlinked": 0
+      },
+      "byLanguage": {
+        "greek": 301
+      },
+      "byBook": {
+        "matthew": 46,
+        "mark": 28,
+        "luke": 33,
+        "john": 26,
+        "acts": 54,
+        "romans": 7,
+        "1-corinthians": 4,
+        "2-corinthians": 9,
+        "galatians": 3,
+        "ephesians": 6,
+        "philippians": 1,
+        "colossians": 4,
+        "1-thessalonians": 1,
+        "1-timothy": 4,
+        "2-timothy": 2,
+        "hebrews": 20,
+        "james": 2,
+        "1-peter": 1,
+        "2-peter": 4,
+        "1-john": 3,
+        "jude": 1,
+        "revelation": 42
+      },
+      "controlsByBook": {},
+      "controlDisagreements": [],
+      "examples": [
+        {
+          "passage": "matthew:2:15",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            104,
+            107
+          ],
+          "native": [
+            15
+          ],
+          "definition": "In “the Lord through the prophet, saying, “Out”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word του at position 15 (T-GSM)."
+        },
+        {
+          "passage": "matthew:3:3",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            43,
+            46
+          ],
+          "native": [
+            7
+          ],
+          "definition": "In “of by Isaiah the prophet, saying, “The”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word του at position 7 (T-GSM)."
+        },
+        {
+          "passage": "matthew:3:10",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            24,
+            27
+          ],
+          "native": [
+            6
+          ],
+          "definition": "In “ax lies at the root of the”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word την at position 6 (T-ASF)."
+        },
+        {
+          "passage": "matthew:8:6",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            34,
+            37
+          ],
+          "native": [
+            8
+          ],
+          "definition": "In “servant lies in the house paralyzed, grievously”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word τη at position 8 (T-DSF)."
+        },
+        {
+          "passage": "matthew:8:24",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            35,
+            38
+          ],
+          "native": [
+            6
+          ],
+          "definition": "In “came up on the sea, so much”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word τη at position 6 (T-DSF)."
+        }
+      ]
+    },
+    "asv-greek-corroboration": {
+      "unresolvedCandidates": 16195,
+      "qualified": 515,
+      "conflicts": 93,
+      "acceptedControls": {
+        "exact": 4151,
+        "subset": 42,
+        "different": 1,
+        "unlinked": 0
+      },
+      "byLanguage": {
+        "greek": 16195
+      },
+      "byBook": {
+        "matthew": 88,
+        "mark": 39,
+        "luke": 47,
+        "john": 46,
+        "acts": 80,
+        "romans": 21,
+        "1-corinthians": 13,
+        "2-corinthians": 15,
+        "galatians": 8,
+        "ephesians": 9,
+        "philippians": 2,
+        "colossians": 7,
+        "1-thessalonians": 5,
+        "1-timothy": 7,
+        "2-timothy": 6,
+        "titus": 4,
+        "hebrews": 23,
+        "james": 7,
+        "1-peter": 3,
+        "2-peter": 8,
+        "1-john": 1,
+        "jude": 1,
+        "revelation": 75
+      },
+      "controlsByBook": {
+        "matthew:exact": 588,
+        "matthew:subset": 8,
+        "matthew:different": 1,
+        "mark:exact": 204,
+        "luke:exact": 418,
+        "john:exact": 395,
+        "john:subset": 4,
+        "acts:exact": 607,
+        "acts:subset": 1,
+        "romans:exact": 257,
+        "1-corinthians:exact": 196,
+        "1-corinthians:subset": 2,
+        "2-corinthians:exact": 119,
+        "galatians:exact": 99,
+        "ephesians:exact": 151,
+        "philippians:exact": 88,
+        "colossians:exact": 62,
+        "1-thessalonians:exact": 33,
+        "2-thessalonians:exact": 37,
+        "1-timothy:exact": 98,
+        "2-timothy:exact": 95,
+        "titus:exact": 45,
+        "philemon:exact": 31,
+        "philemon:subset": 12,
+        "hebrews:exact": 139,
+        "james:exact": 48,
+        "1-peter:exact": 67,
+        "2-peter:exact": 40,
+        "2-peter:subset": 1,
+        "1-john:exact": 52,
+        "1-john:subset": 2,
+        "2-john:exact": 28,
+        "2-john:subset": 12,
+        "3-john:exact": 5,
+        "jude:exact": 11,
+        "revelation:exact": 238
+      },
+      "controlDisagreements": [
+        {
+          "passage": "matthew:26:6",
+          "english": "the",
+          "span": [
+            53,
+            56
+          ],
+          "expected": [
+            10
+          ],
+          "proposed": [
+            9
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "passage": "matthew:1:12",
+          "language": "greek",
+          "english": "Jechoniah",
+          "span": [
+            28,
+            37
+          ],
+          "native": [
+            5
+          ],
+          "definition": "A king identified as a child of Jehoiakim and Nehushta from the tribe of Judah."
+        },
+        {
+          "passage": "matthew:2:15",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            104,
+            107
+          ],
+          "native": [
+            15
+          ],
+          "definition": "In “the Lord through the prophet, saying, “Out”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word του at position 15 (T-GSM)."
+        },
+        {
+          "passage": "matthew:3:3",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            43,
+            46
+          ],
+          "native": [
+            7
+          ],
+          "definition": "In “of by Isaiah the prophet, saying, “The”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word του at position 7 (T-GSM)."
+        },
+        {
+          "passage": "matthew:3:3",
+          "language": "greek",
+          "english": "the",
+          "span": [
+            113,
+            116
+          ],
+          "native": [
+            16
+          ],
+          "definition": "In “the wilderness, make the way of the”, “the” marks the following expression as definite. This is explicitly represented in the installed greek source word την at position 16 (T-ASF)."
+        },
+        {
+          "passage": "matthew:3:8",
+          "language": "greek",
+          "english": "Therefore",
+          "span": [
+            0,
+            9
+          ],
+          "native": [
+            1
+          ],
+          "definition": "In “Therefore produce fruit worthy of”, “Therefore” connects the conclusion with the preceding statement. The installed greek word ουν at position 1 has the verified form CONJ."
+        }
+      ]
+    }
+  },
+  "durationMs": 18980
+}

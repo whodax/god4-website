@@ -1,0 +1,973 @@
+{
+  "scope": "Reader verses without authoritative provider records before the Catholic overlay. Clementine values identify available Latin source addresses only. They do not establish word or verse correspondence.",
+  "books": {
+    "luke": {
+      "count": 7,
+      "rows": [
+        {
+          "chapter": 17,
+          "verse": 36,
+          "eligible": 7,
+          "clementine": [
+            "LUK",
+            "17",
+            "36"
+          ]
+        }
+      ]
+    },
+    "1-samuel": {
+      "count": 2832,
+      "rows": [
+        {
+          "chapter": 20,
+          "verse": 1,
+          "eligible": 36,
+          "clementine": [
+            "1SA",
+            "20",
+            "1"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 2,
+          "eligible": 39,
+          "clementine": [
+            "1SA",
+            "20",
+            "2"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 3,
+          "eligible": 57,
+          "clementine": [
+            "1SA",
+            "20",
+            "3"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 4,
+          "eligible": 17,
+          "clementine": [
+            "1SA",
+            "20",
+            "4"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 5,
+          "eligible": 44,
+          "clementine": [
+            "1SA",
+            "20",
+            "5"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 6,
+          "eligible": 34,
+          "clementine": [
+            "1SA",
+            "20",
+            "6"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 7,
+          "eligible": 26,
+          "clementine": [
+            "1SA",
+            "20",
+            "7"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 8,
+          "eligible": 41,
+          "clementine": [
+            "1SA",
+            "20",
+            "8"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 9,
+          "eligible": 31,
+          "clementine": [
+            "1SA",
+            "20",
+            "9"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 10,
+          "eligible": 18,
+          "clementine": [
+            "1SA",
+            "20",
+            "10"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 11,
+          "eligible": 26,
+          "clementine": [
+            "1SA",
+            "20",
+            "11"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 12,
+          "eligible": 42,
+          "clementine": [
+            "1SA",
+            "20",
+            "12"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 13,
+          "eligible": 54,
+          "clementine": [
+            "1SA",
+            "20",
+            "13"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 14,
+          "eligible": 17,
+          "clementine": [
+            "1SA",
+            "20",
+            "14"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 15,
+          "eligible": 50,
+          "clementine": [
+            "1SA",
+            "20",
+            "15"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 16,
+          "eligible": 21,
+          "clementine": [
+            "1SA",
+            "20",
+            "16"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 17,
+          "eligible": 18,
+          "clementine": [
+            "1SA",
+            "20",
+            "17"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 18,
+          "eligible": 15,
+          "clementine": [
+            "1SA",
+            "20",
+            "18"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 19,
+          "eligible": 45,
+          "clementine": [
+            "1SA",
+            "20",
+            "19"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 20,
+          "eligible": 20,
+          "clementine": [
+            "1SA",
+            "20",
+            "20"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 21,
+          "eligible": 15,
+          "clementine": [
+            "1SA",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 22,
+          "eligible": 63,
+          "clementine": [
+            "1SA",
+            "20",
+            "22"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 23,
+          "eligible": 19,
+          "clementine": [
+            "1SA",
+            "20",
+            "23"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 24,
+          "eligible": 20,
+          "clementine": [
+            "1SA",
+            "20",
+            "24"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 25,
+          "eligible": 30,
+          "clementine": [
+            "1SA",
+            "20",
+            "25"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 26,
+          "eligible": 22,
+          "clementine": [
+            "1SA",
+            "20",
+            "26"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 27,
+          "eligible": 36,
+          "clementine": [
+            "1SA",
+            "20",
+            "27"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 28,
+          "eligible": 14,
+          "clementine": [
+            "1SA",
+            "20",
+            "28"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 29,
+          "eligible": 51,
+          "clementine": [
+            "1SA",
+            "20",
+            "29"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 30,
+          "eligible": 44,
+          "clementine": [
+            "1SA",
+            "20",
+            "30"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 31,
+          "eligible": 35,
+          "clementine": [
+            "1SA",
+            "20",
+            "31"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 32,
+          "eligible": 15,
+          "clementine": [
+            "1SA",
+            "20",
+            "32"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 33,
+          "eligible": 22,
+          "clementine": [
+            "1SA",
+            "20",
+            "33"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 34,
+          "eligible": 36,
+          "clementine": [
+            "1SA",
+            "20",
+            "34"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 35,
+          "eligible": 22,
+          "clementine": [
+            "1SA",
+            "20",
+            "35"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 36,
+          "eligible": 27,
+          "clementine": [
+            "1SA",
+            "20",
+            "36"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 37,
+          "eligible": 30,
+          "clementine": [
+            "1SA",
+            "20",
+            "37"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 38,
+          "eligible": 26,
+          "clementine": [
+            "1SA",
+            "20",
+            "38"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 39,
+          "eligible": 17,
+          "clementine": [
+            "1SA",
+            "20",
+            "39"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 40,
+          "eligible": 19,
+          "clementine": [
+            "1SA",
+            "20",
+            "40"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 41,
+          "eligible": 37,
+          "clementine": [
+            "1SA",
+            "20",
+            "41"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 42,
+          "eligible": 42,
+          "clementine": [
+            "1SA",
+            "20",
+            "42"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 43,
+          "eligible": 11,
+          "clementine": [
+            "1SA",
+            "20",
+            "43"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 1,
+          "eligible": 16,
+          "clementine": [
+            "1SA",
+            "23",
+            "1"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 2,
+          "eligible": 30,
+          "clementine": [
+            "1SA",
+            "23",
+            "2"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 3,
+          "eligible": 32,
+          "clementine": [
+            "1SA",
+            "23",
+            "3"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 4,
+          "eligible": 27,
+          "clementine": [
+            "1SA",
+            "23",
+            "4"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 5,
+          "eligible": 32,
+          "clementine": [
+            "1SA",
+            "23",
+            "5"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 6,
+          "eligible": 23,
+          "clementine": [
+            "1SA",
+            "23",
+            "6"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 7,
+          "eligible": 37,
+          "clementine": [
+            "1SA",
+            "23",
+            "7"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 8,
+          "eligible": 20,
+          "clementine": [
+            "1SA",
+            "23",
+            "8"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 9,
+          "eligible": 21,
+          "clementine": [
+            "1SA",
+            "23",
+            "9"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 10,
+          "eligible": 28,
+          "clementine": [
+            "1SA",
+            "23",
+            "10"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 11,
+          "eligible": 36,
+          "clementine": [
+            "1SA",
+            "23",
+            "11"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 12,
+          "eligible": 27,
+          "clementine": [
+            "1SA",
+            "23",
+            "12"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 13,
+          "eligible": 44,
+          "clementine": [
+            "1SA",
+            "23",
+            "13"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 14,
+          "eligible": 38,
+          "clementine": [
+            "1SA",
+            "23",
+            "14"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 15,
+          "eligible": 23,
+          "clementine": [
+            "1SA",
+            "23",
+            "15"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 16,
+          "eligible": 25,
+          "clementine": [
+            "1SA",
+            "23",
+            "16"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 17,
+          "eligible": 32,
+          "clementine": [
+            "1SA",
+            "23",
+            "17"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 18,
+          "eligible": 21,
+          "clementine": [
+            "1SA",
+            "23",
+            "18"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 19,
+          "eligible": 37,
+          "clementine": [
+            "1SA",
+            "23",
+            "19"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 20,
+          "eligible": 25,
+          "clementine": [
+            "1SA",
+            "23",
+            "20"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 21,
+          "eligible": 15,
+          "clementine": [
+            "1SA",
+            "23",
+            "21"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 22,
+          "eligible": 39,
+          "clementine": [
+            "1SA",
+            "23",
+            "22"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 23,
+          "eligible": 51,
+          "clementine": [
+            "1SA",
+            "23",
+            "23"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 24,
+          "eligible": 29,
+          "clementine": [
+            "1SA",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 25,
+          "eligible": 45,
+          "clementine": [
+            "1SA",
+            "23",
+            "25"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 26,
+          "eligible": 50,
+          "clementine": [
+            "1SA",
+            "23",
+            "26"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 27,
+          "eligible": 21,
+          "clementine": [
+            "1SA",
+            "23",
+            "27"
+          ]
+        },
+        {
+          "chapter": 23,
+          "verse": 28,
+          "eligible": 25,
+          "clementine": [
+            "1SA",
+            "23",
+            "28"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 1,
+          "eligible": 13,
+          "clementine": [
+            "1SA",
+            "24",
+            "1"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 2,
+          "eligible": 21,
+          "clementine": [
+            "1SA",
+            "24",
+            "2"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 3,
+          "eligible": 34,
+          "clementine": [
+            "1SA",
+            "24",
+            "3"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 4,
+          "eligible": 37,
+          "clementine": [
+            "1SA",
+            "24",
+            "4"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 5,
+          "eligible": 51,
+          "clementine": [
+            "1SA",
+            "24",
+            "5"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 6,
+          "eligible": 16,
+          "clementine": [
+            "1SA",
+            "24",
+            "6"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 7,
+          "eligible": 38,
+          "clementine": [
+            "1SA",
+            "24",
+            "7"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 8,
+          "eligible": 28,
+          "clementine": [
+            "1SA",
+            "24",
+            "8"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 9,
+          "eligible": 35,
+          "clementine": [
+            "1SA",
+            "24",
+            "9"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 10,
+          "eligible": 18,
+          "clementine": [
+            "1SA",
+            "24",
+            "10"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 11,
+          "eligible": 52,
+          "clementine": [
+            "1SA",
+            "24",
+            "11"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 12,
+          "eligible": 65,
+          "clementine": [
+            "1SA",
+            "24",
+            "12"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 13,
+          "eligible": 22,
+          "clementine": [
+            "1SA",
+            "24",
+            "13"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 14,
+          "eligible": 34,
+          "clementine": [
+            "1SA",
+            "24",
+            "14"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 15,
+          "eligible": 12,
+          "clementine": [
+            "1SA",
+            "24",
+            "15"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 16,
+          "eligible": 23,
+          "clementine": [
+            "1SA",
+            "24",
+            "16"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 17,
+          "eligible": 30,
+          "clementine": [
+            "1SA",
+            "24",
+            "17"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 18,
+          "eligible": 25,
+          "clementine": [
+            "1SA",
+            "24",
+            "18"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 19,
+          "eligible": 28,
+          "clementine": [
+            "1SA",
+            "24",
+            "19"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 20,
+          "eligible": 32,
+          "clementine": [
+            "1SA",
+            "24",
+            "20"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 21,
+          "eligible": 20,
+          "clementine": [
+            "1SA",
+            "24",
+            "21"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 22,
+          "eligible": 26,
+          "clementine": [
+            "1SA",
+            "24",
+            "22"
+          ]
+        },
+        {
+          "chapter": 24,
+          "verse": 23,
+          "eligible": 19,
+          "clementine": [
+            "1SA",
+            "24",
+            "23"
+          ]
+        }
+      ]
+    },
+    "2-chronicles": {
+      "count": 0,
+      "rows": []
+    },
+    "deuteronomy": {
+      "count": 0,
+      "rows": []
+    }
+  }
+}

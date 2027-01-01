@@ -1,0 +1,36 @@
+{
+  "runtime": "1bc949a1599a7b8fb15c240fc0588c4b8a1afd99",
+  "deploymentId": "6d1418b3-3726-4abc-8ce8-13b3a6502f28",
+  "environment": "preview",
+  "branch": "feature/word-study-genesis-alignment",
+  "commitDirty": true,
+  "explicitDirtyFlag": true,
+  "manifest": "shell-139-manifest.json",
+  "hostedAssets": 17835,
+  "cloudflareHashMatches": 17835,
+  "sha256ArtifactMatches": 17835,
+  "missingOrExtraPaths": [],
+  "hashMismatches": [],
+  "committedRuntimeOrBuildInputDifferences": [],
+  "buildManifestSha256": "84bf41c251b6b2b70be107266c5669c77a6d820db2000e95d014b6c050689b5f",
+  "buildEnvironment": {
+    "platform": "win32",
+    "nodeVersion": "v24.18.0",
+    "gitCoreAutocrlf": "true",
+    "gitCoreEol": null,
+    "wranglerVersion": "4.113.0",
+    "wranglerCliSha256": "0c3133c06298d0d056c3c93b251eb5ee7e37069ac934721cf81d50bda64eb21d"
+  },
+  "provenance": "The explicit dirty flag reflects untracked local and verification files. All tracked runtime and build inputs matched the pushed commit. The remote static manifest and downloaded bodies matched the build. Static hashes do not attest the Functions bundle.",
+  "controls": {
+    "count": 3,
+    "paths": [
+      "_headers",
+      "_routes.json",
+      "_redirects"
+    ],
+    "qualification": "Build control files are counted by the conservative 20000-file guard, separately from the remote static asset map."
+  },
+  "historicalReconciliation": "Shell 123 discrepancy remains documented in shell-124-manifest-reconciliation.json: historical verifier omitted /404.html; no asset was missing. Shell 125 full body verification includes its canonical /404 route.",
+  "retrieval": "Read-only deployment GET with existing Wrangler OAuth; result.files. No new credentials or expanded permissions."
+}

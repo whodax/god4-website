@@ -23,7 +23,12 @@ async function open(page,width,fullscreen=false,dark=false){
 }
 const voice=page=>page.locator('[data-reader-select="readAloudVoice"]');
 const speed=page=>page.locator('[data-reader-select="readAloudSpeed"]');
-async function snapshot(page){return page.evaluate(()=>({page:scrollY,reader:document.getElementById('view-reader').scrollTop,verse:document.querySelector('#readerContent [data-verse-number="12"]').getBoundingClientRect().top}));}
+async function snapshot(page){return page.evaluate(()=>{
+  const pane=document.getElementById('readerContent'), reader=document.getElementById('view-reader');
+  const verse=pane.querySelector('[data-verse-number="12"]');
+  const surface=reader.classList.contains('reader-fullscreen')?reader:pane;
+  return {page:scrollY,reader:surface.scrollTop,verse:verse.getBoundingClientRect().top-surface.getBoundingClientRect().top};
+});}
 async function readingTouch(page){
   // Model a background touch without Chromium retargeting it to a nearby word.
   await page.evaluate(()=>document.activeElement.blur());await page.locator('#readerContent').dispatchEvent('pointerdown',{pointerType:'touch',isPrimary:true});await page.locator('#readerContent').dispatchEvent('pointerup',{pointerType:'touch',isPrimary:true});}
@@ -31,7 +36,14 @@ async function scroll(page,delta){
   // Flush pending Options/anchor scroll events before starting a new gesture.
   await page.evaluate(()=>new Promise(requestAnimationFrame));
   await page.locator('#readerContent').dispatchEvent('wheel',{deltaY:delta});
-  await page.evaluate(delta=>{const view=document.getElementById('view-reader');(view.classList.contains('reader-fullscreen')?view:window).scrollBy({top:delta,behavior:'instant'});},delta);
+  const movement=await page.evaluate(delta=>{
+    const view=document.getElementById('view-reader');
+    const surface=view.classList.contains('reader-fullscreen')?view:document.getElementById('readerContent');
+    const before=surface.scrollTop;
+    surface.scrollBy({top:delta,behavior:'instant'});
+    return surface.scrollTop-before;
+  },delta);
+  expect(movement).toBeGreaterThanOrEqual(48);
 }
 
 for(const width of [320,360,390,430])for(const fullscreen of [false,true])for(const dark of [false,true]){
@@ -55,7 +67,13 @@ for(const width of [320,360,390,430])for(const fullscreen of [false,true])for(co
     await page.keyboard.press('Escape');await expect(voice(page)).toBeFocused();
     await speed(page).press('Enter');await page.locator('#readerOptionsPicker [data-option-value="1.25"]').tap();
     await expect(page.locator('#readAloudSpeed')).toHaveValue('1.25');await expect(speed(page)).toBeFocused();
-    await page.locator('#readerContent [data-verse-number="12"]').scrollIntoViewIfNeeded();
+    await page.evaluate(()=>{
+      const pane=document.getElementById('readerContent'), reader=document.getElementById('view-reader');
+      const surface=reader.classList.contains('reader-fullscreen')?reader:pane;
+      const verse=pane.querySelector('[data-verse-number="12"]');
+      surface.scrollBy({top:verse.getBoundingClientRect().top-surface.getBoundingClientRect().top-160,behavior:'instant'});
+    });
+    await expect(page.locator('#readerMoreTrigger')).toBeInViewport();
     const before=await snapshot(page);
     await page.locator('#readerMoreTrigger').tap();const expanded=await snapshot(page);
     expect(Math.abs(expanded.verse-before.verse)).toBeLessThanOrEqual(1);
@@ -177,4 +195,25 @@ test('focused native reading voice and speed survive a desktop-to-mobile reparen
     await expect(page.locator(`[data-reader-select="${id}"]`)).toBeVisible();
     await expect(page.locator('#readAloudPlay')).toBeFocused();
   }
+});
+
+test('normal Reader recovery restores the toolbar on viewport change and reload',async({page})=>{
+  await open(page,320,false,true);
+  const view=page.locator('#view-reader');
+  const toolbar=view.locator('.reader-toolbar');
+  const recovery=page.getByRole('button',{name:'Show Reader controls',exact:true});
+  await readingTouch(page);
+  await scroll(page,96);
+  await expect(recovery).toBeVisible();
+  await expect(toolbar).toHaveAttribute('aria-hidden','true');
+  await expect(toolbar).toHaveJSProperty('inert',true);
+  await page.setViewportSize({width:760,height:844});
+  await expect(recovery).toBeHidden();
+  await expect(toolbar).toHaveJSProperty('inert',false);
+  await expect(toolbar).not.toHaveAttribute('aria-hidden','true');
+  await page.setViewportSize({width:320,height:844});
+  await page.reload();
+  expect(await page.evaluate(()=>initializeBibleExperience())).toBe(true);
+  await expect(toolbar).toHaveJSProperty('inert',false);
+  await expect(recovery).toBeHidden();
 });

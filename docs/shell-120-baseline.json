@@ -1,0 +1,22 @@
+{
+  "acceptedRuntime": "2297bfba984d5ee297b582324d55b524d186240e",
+  "acceptedDocumentation": "e3313264137f4e0dc5ab40a11100b2b4b638b7d9",
+  "acceptance": "Both Shell 119 Android checks owner-confirmed passed in PR #131; do not repeat.",
+  "scope": {
+    "books": [
+      "ezekiel"
+    ],
+    "chapters": 48,
+    "verses": 1273,
+    "eligible": 37904,
+    "previouslyUnresolved": 21949
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "releaseRequirements": {
+    "independentHumanLinguisticReview": "Outstanding production-release requirement, not a development blocker",
+    "historicalRegressionFailures": 73
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "runtime": "e0e3d68285b060beff72e8141aae34b10502ef00",
+  "deploymentId": "aa3bc722-c0bc-4cf4-9ad1-28272f5afe41",
+  "environment": "preview",
+  "branch": "feature/word-study-genesis-alignment",
+  "commitDirty": true,
+  "explicitDirtyFlag": true,
+  "manifest": "shell-136-manifest.json",
+  "hostedAssets": 17558,
+  "cloudflareHashMatches": 17558,
+  "sha256ArtifactMatches": 17558,
+  "missingOrExtraPaths": [],
+  "hashMismatches": [],
+  "committedRuntimeOrBuildInputDifferences": [],
+  "buildManifestSha256": "4ecf44fc61566a949b1e7ea4fd82ddc03a41950d179211b83b6dfeab75a4fc94",
+  "buildEnvironment": {
+    "platform": "win32",
+    "nodeVersion": "v24.18.0",
+    "gitCoreAutocrlf": "true",
+    "gitCoreEol": null,
+    "wranglerVersion": "4.113.0",
+    "wranglerCliSha256": "0c3133c06298d0d056c3c93b251eb5ee7e37069ac934721cf81d50bda64eb21d"
+  },
+  "provenance": "Cloudflare static assets match the versioned build and runtime inputs. The dirty flag includes local instructions, scratch state and reports outside the deployment allowlist. The static manifest does not attest the Functions bundle hash.",
+  "controls": {
+    "count": 3,
+    "paths": [
+      "_headers",
+      "_routes.json",
+      "_redirects"
+    ],
+    "qualification": "Build control files are counted by the conservative 20000-file guard, separately from the remote static asset map."
+  },
+  "historicalReconciliation": "Shell 123 discrepancy remains documented in shell-124-manifest-reconciliation.json: historical verifier omitted /404.html; no asset was missing. Shell 125 full body verification includes its canonical /404 route.",
+  "retrieval": "Read-only deployment GET with existing Wrangler OAuth; result.files. No new credentials or expanded permissions.",
+  "publication": {
+    "previewRevision": "e0e3d68285b060beff72e8141aae34b10502ef00",
+    "publishedRevision": "3a6c49c2086d9087a68a0c938c9f373ea5d19934",
+    "identicalGitTree": "d37d7a1c807a086aa2a14086d735d489d8b76834",
+    "noticeFilesWithLocalRevision": 24,
+    "distinctTargets": 89,
+    "reason": "GitHub required a no-reply author identity. The preview predates the metadata correction. Use the published revision in repository links embedded in the preview notices."
+  }
+}

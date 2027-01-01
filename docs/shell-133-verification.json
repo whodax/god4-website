@@ -1,0 +1,207 @@
+{
+  "runtime": "4f5f772783d76f37a802408fb37e44eb5668ff21",
+  "preview": "https://30df3427.god4-us.pages.dev",
+  "deploymentId": "30df3427-5986-4e3b-9e67-901abea008fb",
+  "verification": {
+    "focusedUnit": 95,
+    "localBrowser": 25,
+    "localFirstRunPassed": 24,
+    "targetedLocalRecheckPassed": 1,
+    "hostedBrowser": 12,
+    "initialFailures": [
+      "The first dist build was started before the replaced chapter assets were staged. It still listed the prior tracked files. The committed runtime build passed.",
+      "Asset validation initially overlapped the first dist build and tried to read an incomplete directory. Validation passed after the final build.",
+      "The first remap browser assertion expected the Reader spelling Nephtali in the Latin row. The targeted recheck and the hosted suite passed using the pinned witness spelling Nephthali."
+    ],
+    "validatedHostedBodies": 17327,
+    "compatibilityRedirects": 1023,
+    "privateDevelopmentRoutes": [
+      {
+        "path": "/tools/dra-vulgate-shell-133-daniel.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-reference-overrides.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-batch-pins.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/docs/shell-133-catholic-inventory.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tests/word-study-shell-132.spec.js",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/credit-usage.csv",
+        "status": 404,
+        "customBody": true
+      }
+    ],
+    "preservedKjvVerses": 31102,
+    "preservedKjvEligible": 763715,
+    "retainedCompactPackages": 1194,
+    "retainedCatholicSelections": 2424,
+    "retainedCatholicVerseRows": 169
+  },
+  "performance": {
+    "startupCeiling": 290914,
+    "hostedSamples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 582,
+          "warmMs": 130,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 2973,
+              "decoded": 10528
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 8919,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 282532,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 284340,
+          "eager": 0
+        }
+      }
+    ],
+    "daniel3": {
+      "coldMs": 505,
+      "warmMs": 158,
+      "resources": [
+        {
+          "path": "/data/word-study/chapter-packages/catholic/index.json",
+          "encoded": 2973,
+          "decoded": 10528
+        },
+        {
+          "path": "/data/word-study/chapter-packages/catholic/daniel/3-39794d09a1d0316d.json",
+          "encoded": 28157,
+          "decoded": 107376
+        }
+      ]
+    },
+    "developmentServerSamples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 445,
+          "warmMs": 178,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 10528,
+              "decoded": 10528
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 25980,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 287206,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 289073,
+          "eager": 0
+        }
+      },
+      {
+        "title": "startup JavaScript and lazy alignment at 300px",
+        "name": "startup.json",
+        "data": {
+          "decodedJavaScript": 287206,
+          "eager": 0
+        }
+      },
+      {
+        "title": "startup JavaScript and lazy alignment at 844px",
+        "name": "startup.json",
+        "data": {
+          "decodedJavaScript": 289073,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Shell 129 startup stays within budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 287206,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Shell 129 startup stays within budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 289073,
+          "eager": 0
+        }
+      }
+    ],
+    "buildSeconds": 111.9776623
+  },
+  "capacity": {
+    "output": 17330,
+    "staticAssets": 17327,
+    "controls": [
+      "_headers",
+      "_routes.json",
+      "_redirects"
+    ],
+    "headroom": 2670,
+    "estimatedWithAllCatholicChapters": 18609
+  },
+  "production": {
+    "sharedBuildOutput": "",
+    "restored": true,
+    "buildCommandPreserved": true,
+    "rootPreserved": true,
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "permissionsChanged": false,
+    "versionedOutput": "./dist"
+  },
+  "independentLinguisticApprovals": 0,
+  "physicalAndroidAcceptance": "pending"
+}

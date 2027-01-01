@@ -1,0 +1,97 @@
+{
+  "runtime": "2297bfba984d5ee297b582324d55b524d186240e",
+  "acceptedRuntime": "b0c44a41c729b639cc81167b341684d7a440520f",
+  "acceptedDocumentation": "e54c28cb675a33fdb2210bc313bee1a5959b1086",
+  "unit": {
+    "tests": 629,
+    "passed": 629,
+    "failed": 0
+  },
+  "checks": {
+    "validate": 0,
+    "unit": 0,
+    "compact": 0,
+    "route": 0
+  },
+  "sourceAndCorpus": {
+    "publicationFiles": 681,
+    "replayExitCode": 0,
+    "chapterReviewPackets": 50,
+    "verifiedPacketHashes": 50,
+    "humanReadableChangedChapters": 50,
+    "priorCompletedChapterShardsPreserved": 629,
+    "unchangedOtherInventoryRows": 38,
+    "sourceBoundaryVerses": 1533,
+    "positionedOetVerses": 1533,
+    "positionedMaculaVerses": 1463,
+    "newBooks": 1,
+    "newChapters": 50,
+    "newVerses": 1533,
+    "newEligibleOccurrences": 37060,
+    "previouslyOutstandingOccurrences": 17432,
+    "unresolvedEligibleOccurrences": 0,
+    "literal": 36322,
+    "implicitOrInterpretive": 738,
+    "contextualDefinitions": 18214,
+    "sourceCases": 16,
+    "installedInlineApparatusTokens": 17,
+    "selectedInlineTraditionalTokens": 15,
+    "qualifiedIndependentHumanReview": "Outstanding production-release requirement; no human approval claimed"
+  },
+  "browser": {
+    "initial": {
+      "startTime": "2026-12-14T21:41:54.445Z",
+      "duration": 1620557.0350000001,
+      "expected": 874,
+      "skipped": 0,
+      "unexpected": 5,
+      "flaky": 0
+    },
+    "targetedFollowup": {
+      "startTime": "2026-12-14T22:01:33.744Z",
+      "duration": 12893.25,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cacheFixtureFollowup": {
+      "startTime": "2026-12-14T22:09:39.481Z",
+      "duration": 8475.261,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "selectedUniqueCases": 880,
+    "passed": 880,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "hostedBrowser": {
+    "passed": 91,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "preview": "https://95838855.god4-us.pages.dev",
+  "releaseRequirements": {
+    "independentHumanLinguisticReview": "Outstanding; not a development blocker",
+    "historicalRegressionFailures": 73
+  },
+  "priorShell118PhysicalChecks": "Owner-confirmed passed in PR #131; not repeated",
+  "localDiagnosticPreserved": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "excludedFromCommit": true
+  },
+  "notes": [
+    "The initial 879-case matrix had five fixture failures: two obsolete Genesis unavailable-alignment expectations and two Aramaic-name locator cases, and an obsolete alignment-code change expectation for the new Shell 118 fixture. Six focused follow-ups pass, covering all five failures plus a new cross-clause auxiliary regression. The new Shell 118 fixture also incorrectly required changed alignment JavaScript; it now verifies the exact preserved alignment digest, changed worker revision and changed Genesis chapters. Source inspection also corrected the departure auxiliary in 35:18 and labels the dummy subject there in 14:8 as implicit. Final corpus, compiler replay and preservation are rerun after these supported data changes.",
+    "A protected-evidence compiler guard initially rejected the repeated physicians correction at Genesis 50:2. The export now records exact dispute evidence for a corrected formerly owned occurrence as well as a formerly unresolved occurrence; the guard remains intact and final replay passes.",
+    "The historical Shell 111 saved-output capacity helper expects an older license-line-ending difference and rejected the current exact output; it made no report changes. Capacity is measured from the current allowlisted manifest and actual output file sizes.",
+    "The source-reading report distinguishes primary source positions from installed positions after an earlier inline reading in Genesis 49:11; exact written tuples are asserted for each disposition.",
+    "The Aramaic name browser locator uses the Reader’s normalized term jegarsahadutha; displayed Scripture remains Jegar-sahadutha.",
+    "Shell 118’s isolated NT-offline transient remains historically unconfirmed; current passing verification does not establish its past cause."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "runtime": "d1d028a24844e96825a8e8f457ee643e75049ee1",
+  "preview": "https://f09626ea.god4-us.pages.dev",
+  "acceptedWEB": 57182,
+  "newWEB": 42830,
+  "remainingWEB": 652211,
+  "kjvVerses": 31102,
+  "localBrowser": {
+    "startTime": "2026-12-19T21:12:05.238Z",
+    "duration": 581014.395,
+    "expected": 50,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "hostedBrowser": {
+    "startTime": "2026-12-20T01:00:30.605Z",
+    "duration": 36946.342,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "packageParity": {
+    "packages": 1194,
+    "verses": 31282,
+    "occurrences": 756967,
+    "graphDifferences": 0,
+    "explanationDifferences": 0,
+    "qualifiedHumanApproval": false,
+    "durationMs": 375210
+  },
+  "resolverUnits": {
+    "tests": 215,
+    "logSha256": "51dfbaa0db9eda89ad20cfcfea6a9e43cf9d3a25b166bb76349b0fd44cefa213"
+  },
+  "packageUnits": {
+    "tests": 95,
+    "logSha256": "9c0be05f347278cbe79588426c6d0ad49cafd2f36df56a25a28d7d3330e9ecc5"
+  },
+  "hostedAssets": 17270,
+  "verifiedContextRedirects": 1023,
+  "engineeringControls": {
+    "proposals": 398,
+    "exact": 395,
+    "subset": 3,
+    "incompatible": 0,
+    "unlinkedAcceptedControl": 0,
+    "details": []
+  },
+  "startup": [
+    {
+      "mode": "legacy",
+      "height": 300,
+      "decoded": 282532,
+      "eager": 0
+    },
+    {
+      "mode": "legacy",
+      "height": 844,
+      "decoded": 284340,
+      "eager": 0
+    },
+    {
+      "mode": "package",
+      "height": 300,
+      "decoded": 282532,
+      "eager": 0
+    },
+    {
+      "mode": "package",
+      "height": 844,
+      "decoded": 284340,
+      "eager": 0
+    }
+  ],
+  "currentEditionScope": "WEB",
+  "physical": {
+    "shell125": "unconfirmed",
+    "shell126": "unconfirmed",
+    "shell127": "owner confirmed",
+    "shell128": "pending"
+  },
+  "independentHumanApprovals": 0,
+  "productionApproved": false
+}

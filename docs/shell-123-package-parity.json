@@ -1,0 +1,520 @@
+{
+  "acceptedRuntime": "190971d4d720aca8c71c72c3ea8300082255c348",
+  "contract": 1,
+  "packages": 12,
+  "stats": {
+    "verses": 335,
+    "words": 8647,
+    "eligible": 8520,
+    "literal": 3427,
+    "implicitOrInterpretive": 82,
+    "unresolved": 5011,
+    "supplied": 127
+  },
+  "browserAuditPackageDifferences": 0,
+  "meaningDifferences": 0,
+  "examples": [
+    {
+      "key": "web:numbers:21",
+      "verse": 11,
+      "word": "Moab",
+      "start": 87,
+      "end": 91,
+      "original": [
+        9
+      ],
+      "definition": null
+    },
+    {
+      "key": "web:numbers:21",
+      "verse": 12,
+      "word": "From",
+      "start": 0,
+      "end": 4,
+      "original": [
+        0
+      ],
+      "definition": null
+    },
+    {
+      "key": "web:ruth:2",
+      "verse": 10,
+      "word": "on",
+      "start": 14,
+      "end": 16,
+      "original": [
+        1
+      ],
+      "definition": null
+    },
+    {
+      "key": "kjv:jeremiah:9",
+      "verse": 1,
+      "word": "Oh",
+      "start": 0,
+      "end": 2,
+      "original": [
+        0,
+        1
+      ],
+      "definition": {
+        "partOfSpeech": "verb",
+        "definition": "Oh renders who? / will he give in the expression “Oh that were that”.",
+        "source": "Scripture context · Hebrew book review"
+      }
+    },
+    {
+      "key": "kjv:jeremiah:9",
+      "verse": 1,
+      "word": "that",
+      "start": 3,
+      "end": 7,
+      "original": [
+        0,
+        1
+      ],
+      "definition": {
+        "partOfSpeech": "grammar",
+        "definition": "Connects the following clause or identifies the referent described by it. Here the source expression is who? / will he give.",
+        "source": "Scripture grammar · Hebrew book review"
+      }
+    },
+    {
+      "key": "kjv:jeremiah:10",
+      "verse": 1,
+      "word": "Hear",
+      "start": 0,
+      "end": 4,
+      "original": [
+        0
+      ],
+      "definition": {
+        "partOfSpeech": "verb",
+        "definition": "Process or action by which living creatures perceive something, primarily --though not necessarily exclusively-- with their ears, either as a spontaneous incident or as the result of focusing the ears on something.",
+        "source": "Scripture context · UBS semantic dictionary · OET evidence"
+      }
+    },
+    {
+      "key": "kjv:jeremiah:10",
+      "verse": 1,
+      "word": "ye",
+      "start": 5,
+      "end": 7,
+      "original": [
+        6
+      ],
+      "definition": {
+        "partOfSpeech": "grammar",
+        "definition": "Refers to the participant identified by the linked Hebrew pronoun, suffix or verb form. Here the source expression is to you.",
+        "source": "Scripture grammar · Hebrew book review"
+      }
+    },
+    {
+      "key": "kjv:jeremiah:31",
+      "verse": 1,
+      "word": "At",
+      "start": 0,
+      "end": 2,
+      "original": [
+        0
+      ],
+      "definition": {
+        "partOfSpeech": "grammar",
+        "definition": "Expresses At as the grammatical relation or modifier of the linked expression. Here the source expression is at time.",
+        "source": "Scripture grammar · Hebrew book review"
+      }
+    },
+    {
+      "key": "kjv:jeremiah:31",
+      "verse": 1,
+      "word": "the",
+      "start": 3,
+      "end": 6,
+      "original": [
+        1
+      ],
+      "definition": {
+        "partOfSpeech": "grammar",
+        "definition": "Identifies the particular person, object or class named in the linked expression. Here the source expression is (the) that.",
+        "source": "Scripture grammar · Hebrew book review"
+      }
+    },
+    {
+      "key": "kjv:acts:8",
+      "verse": 1,
+      "word": "And",
+      "start": 0,
+      "end": 3,
+      "original": [
+        1
+      ],
+      "definition": null
+    },
+    {
+      "key": "kjv:acts:8",
+      "verse": 1,
+      "word": "Saul",
+      "start": 4,
+      "end": 8,
+      "original": [
+        0
+      ],
+      "definition": {
+        "partOfSpeech": "proper noun",
+        "definition": "An apostle from the time of the New Testament.",
+        "source": "Scripture context · STEP Bible"
+      }
+    }
+  ],
+  "durationMs": 3645,
+  "newlyResolvedOccurrences": 0,
+  "coverageExpanded": false,
+  "frozenHoldout": {
+    "path": "docs/shell-81-web-review-v1.json",
+    "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "cases": 33,
+    "independentlyAdjudicated": 0,
+    "errorRate": null,
+    "qualification": "Frozen 33-case set retained unchanged and withheld from the package compiler. No signed reference labels exist; linguistic candidate accuracy is not measurable."
+  },
+  "metrics": {
+    "web": {
+      "verseSlots": 145,
+      "verses": 145,
+      "anyAlignedVerses": 7,
+      "fullyAlignedVerses": 0,
+      "eligibleWords": 3751,
+      "suppliedWords": 0,
+      "verifiedWords": 11,
+      "linkedContextDefinitions": 1,
+      "sources": {
+        "WEB / Berean and unfoldingWord positional agreement": 1,
+        "WEB phrase verified against ULT and Clear.Bible Hebrew": 4,
+        "WEB / Clear.Bible and unfoldingWord Hebrew names (Hebrew witness)": 2
+      },
+      "books": {
+        "numbers": {
+          "verseSlots": 35,
+          "verses": 35,
+          "anyAlignedVerses": 6,
+          "fullyAlignedVerses": 0,
+          "eligibleWords": 870,
+          "suppliedWords": 0,
+          "verifiedWords": 10,
+          "linkedContextDefinitions": 1,
+          "sources": {
+            "WEB / Berean and unfoldingWord positional agreement": 1,
+            "WEB phrase verified against ULT and Clear.Bible Hebrew": 3,
+            "WEB / Clear.Bible and unfoldingWord Hebrew names (Hebrew witness)": 2
+          },
+          "chapters": {
+            "21": {
+              "verseSlots": 35,
+              "verses": 35,
+              "anyAlignedVerses": 6,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 870,
+              "suppliedWords": 0,
+              "verifiedWords": 10,
+              "linkedContextDefinitions": 1,
+              "sources": {
+                "WEB / Berean and unfoldingWord positional agreement": 1,
+                "WEB phrase verified against ULT and Clear.Bible Hebrew": 3,
+                "WEB / Clear.Bible and unfoldingWord Hebrew names (Hebrew witness)": 2
+              }
+            }
+          }
+        },
+        "ruth": {
+          "verseSlots": 85,
+          "verses": 85,
+          "anyAlignedVerses": 1,
+          "fullyAlignedVerses": 0,
+          "eligibleWords": 2436,
+          "suppliedWords": 0,
+          "verifiedWords": 1,
+          "linkedContextDefinitions": 0,
+          "sources": {
+            "WEB phrase verified against ULT and Clear.Bible Hebrew": 1
+          },
+          "chapters": {
+            "1": {
+              "verseSlots": 22,
+              "verses": 22,
+              "anyAlignedVerses": 0,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 601,
+              "suppliedWords": 0,
+              "verifiedWords": 0,
+              "linkedContextDefinitions": 0,
+              "sources": {}
+            },
+            "2": {
+              "verseSlots": 23,
+              "verses": 23,
+              "anyAlignedVerses": 1,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 711,
+              "suppliedWords": 0,
+              "verifiedWords": 1,
+              "linkedContextDefinitions": 0,
+              "sources": {
+                "WEB phrase verified against ULT and Clear.Bible Hebrew": 1
+              }
+            },
+            "3": {
+              "verseSlots": 18,
+              "verses": 18,
+              "anyAlignedVerses": 0,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 484,
+              "suppliedWords": 0,
+              "verifiedWords": 0,
+              "linkedContextDefinitions": 0,
+              "sources": {}
+            },
+            "4": {
+              "verseSlots": 22,
+              "verses": 22,
+              "anyAlignedVerses": 0,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 640,
+              "suppliedWords": 0,
+              "verifiedWords": 0,
+              "linkedContextDefinitions": 0,
+              "sources": {}
+            }
+          }
+        },
+        "philemon": {
+          "verseSlots": 25,
+          "verses": 25,
+          "anyAlignedVerses": 0,
+          "fullyAlignedVerses": 0,
+          "eligibleWords": 445,
+          "suppliedWords": 0,
+          "verifiedWords": 0,
+          "linkedContextDefinitions": 0,
+          "sources": {},
+          "chapters": {
+            "1": {
+              "verseSlots": 25,
+              "verses": 25,
+              "anyAlignedVerses": 0,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 445,
+              "suppliedWords": 0,
+              "verifiedWords": 0,
+              "linkedContextDefinitions": 0,
+              "sources": {}
+            }
+          }
+        }
+      }
+    },
+    "kjv": {
+      "verseSlots": 131,
+      "verses": 131,
+      "anyAlignedVerses": 131,
+      "fullyAlignedVerses": 83,
+      "eligibleWords": 3498,
+      "suppliedWords": 127,
+      "verifiedWords": 3416,
+      "linkedContextDefinitions": 1379,
+      "sources": {
+        "KJV / KJV lexical scope and independently positioned Berean morphology": 54,
+        "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence": 9,
+        "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions": 16,
+        "KJV / KJV English tags with corroborated Hebrew and Aramaic positions": 2,
+        "KJV / KJV scope and Berean Hebrew or Aramaic morphology": 2,
+        "KJV / KJV divine name confirmed at the exact Hebrew position": 6,
+        "KJV / KJV scope and STEP Bible native position and gloss": 1,
+        "KJV / KJV scope and equivalent STEP Bible morphology notation": 1,
+        "KJV / CrossWire positions with verified KJV wording": 2,
+        "CrossWire KJV with Greek word tags": 28,
+        "KJV CrossWire and Scrivener 1894 Textus Receptus": 3,
+        "KJV / CrossWire positions and ordered Greek witness": 3,
+        "KJV / CrossWire and Scrivener 1894 Textus Receptus": 1,
+        "KJV / CrossWire KJV positions with a verified Greek witness": 2,
+        "Acts 8:37 Textus Receptus interlinear": 1
+      },
+      "books": {
+        "jeremiah": {
+          "verseSlots": 91,
+          "verses": 91,
+          "anyAlignedVerses": 91,
+          "fullyAlignedVerses": 44,
+          "eligibleWords": 2625,
+          "suppliedWords": 115,
+          "verifiedWords": 2544,
+          "linkedContextDefinitions": 1309,
+          "sources": {
+            "KJV / KJV lexical scope and independently positioned Berean morphology": 54,
+            "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence": 9,
+            "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions": 16,
+            "KJV / KJV English tags with corroborated Hebrew and Aramaic positions": 2,
+            "KJV / KJV scope and Berean Hebrew or Aramaic morphology": 2,
+            "KJV / KJV divine name confirmed at the exact Hebrew position": 6,
+            "KJV / KJV scope and STEP Bible native position and gloss": 1,
+            "KJV / KJV scope and equivalent STEP Bible morphology notation": 1
+          },
+          "chapters": {
+            "9": {
+              "verseSlots": 26,
+              "verses": 26,
+              "anyAlignedVerses": 26,
+              "fullyAlignedVerses": 17,
+              "eligibleWords": 736,
+              "suppliedWords": 36,
+              "verifiedWords": 724,
+              "linkedContextDefinitions": 365,
+              "sources": {
+                "KJV / KJV lexical scope and independently positioned Berean morphology": 17,
+                "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence": 5,
+                "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions": 3,
+                "KJV / KJV English tags with corroborated Hebrew and Aramaic positions": 1
+              }
+            },
+            "10": {
+              "verseSlots": 25,
+              "verses": 25,
+              "anyAlignedVerses": 25,
+              "fullyAlignedVerses": 14,
+              "eligibleWords": 632,
+              "suppliedWords": 42,
+              "verifiedWords": 609,
+              "linkedContextDefinitions": 329,
+              "sources": {
+                "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions": 4,
+                "KJV / KJV lexical scope and independently positioned Berean morphology": 11,
+                "KJV / KJV scope and Berean Hebrew or Aramaic morphology": 2,
+                "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence": 3,
+                "KJV / KJV divine name confirmed at the exact Hebrew position": 4,
+                "KJV / KJV scope and STEP Bible native position and gloss": 1
+              }
+            },
+            "31": {
+              "verseSlots": 40,
+              "verses": 40,
+              "anyAlignedVerses": 40,
+              "fullyAlignedVerses": 13,
+              "eligibleWords": 1257,
+              "suppliedWords": 37,
+              "verifiedWords": 1211,
+              "linkedContextDefinitions": 615,
+              "sources": {
+                "KJV / KJV lexical scope and independently positioned Berean morphology": 26,
+                "KJV / CrossWire KJV English and Berean phrase agreement with verified native positions": 9,
+                "KJV / KJV divine name confirmed at the exact Hebrew position": 2,
+                "KJV / KJV English tags with corroborated Hebrew and Aramaic positions": 1,
+                "KJV / KJV scope and equivalent STEP Bible morphology notation": 1,
+                "KJV with ASV and STEP positioned Hebrew or Aramaic correspondence": 1
+              }
+            }
+          }
+        },
+        "acts": {
+          "verseSlots": 40,
+          "verses": 40,
+          "anyAlignedVerses": 40,
+          "fullyAlignedVerses": 39,
+          "eligibleWords": 873,
+          "suppliedWords": 12,
+          "verifiedWords": 872,
+          "linkedContextDefinitions": 70,
+          "sources": {
+            "KJV / CrossWire positions with verified KJV wording": 2,
+            "CrossWire KJV with Greek word tags": 28,
+            "KJV CrossWire and Scrivener 1894 Textus Receptus": 3,
+            "KJV / CrossWire positions and ordered Greek witness": 3,
+            "KJV / CrossWire and Scrivener 1894 Textus Receptus": 1,
+            "KJV / CrossWire KJV positions with a verified Greek witness": 2,
+            "Acts 8:37 Textus Receptus interlinear": 1
+          },
+          "chapters": {
+            "8": {
+              "verseSlots": 40,
+              "verses": 40,
+              "anyAlignedVerses": 40,
+              "fullyAlignedVerses": 39,
+              "eligibleWords": 873,
+              "suppliedWords": 12,
+              "verifiedWords": 872,
+              "linkedContextDefinitions": 70,
+              "sources": {
+                "KJV / CrossWire positions with verified KJV wording": 2,
+                "CrossWire KJV with Greek word tags": 28,
+                "KJV CrossWire and Scrivener 1894 Textus Receptus": 3,
+                "KJV / CrossWire positions and ordered Greek witness": 3,
+                "KJV / CrossWire and Scrivener 1894 Textus Receptus": 1,
+                "KJV / CrossWire KJV positions with a verified Greek witness": 2,
+                "Acts 8:37 Textus Receptus interlinear": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "dra": {
+      "verseSlots": 59,
+      "verses": 59,
+      "anyAlignedVerses": 0,
+      "fullyAlignedVerses": 0,
+      "eligibleWords": 1271,
+      "suppliedWords": 0,
+      "verifiedWords": 0,
+      "linkedContextDefinitions": 0,
+      "sources": {},
+      "books": {
+        "numbers": {
+          "verseSlots": 34,
+          "verses": 34,
+          "anyAlignedVerses": 0,
+          "fullyAlignedVerses": 0,
+          "eligibleWords": 711,
+          "suppliedWords": 0,
+          "verifiedWords": 0,
+          "linkedContextDefinitions": 0,
+          "sources": {},
+          "chapters": {
+            "13": {
+              "verseSlots": 34,
+              "verses": 34,
+              "anyAlignedVerses": 0,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 711,
+              "suppliedWords": 0,
+              "verifiedWords": 0,
+              "linkedContextDefinitions": 0,
+              "sources": {}
+            }
+          }
+        },
+        "tobit": {
+          "verseSlots": 25,
+          "verses": 25,
+          "anyAlignedVerses": 0,
+          "fullyAlignedVerses": 0,
+          "eligibleWords": 560,
+          "suppliedWords": 0,
+          "verifiedWords": 0,
+          "linkedContextDefinitions": 0,
+          "sources": {},
+          "chapters": {
+            "1": {
+              "verseSlots": 25,
+              "verses": 25,
+              "anyAlignedVerses": 0,
+              "fullyAlignedVerses": 0,
+              "eligibleWords": 560,
+              "suppliedWords": 0,
+              "verifiedWords": 0,
+              "linkedContextDefinitions": 0,
+              "sources": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

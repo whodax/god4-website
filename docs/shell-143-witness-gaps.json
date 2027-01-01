@@ -1,0 +1,870 @@
+{
+  "scope": "Reader verses without authoritative provider records before the Catholic overlay. Clementine values identify available Latin source addresses only. They do not establish word or verse correspondence.",
+  "books": {
+    "numbers": {
+      "count": 221,
+      "rows": [
+        {
+          "chapter": 11,
+          "verse": 34,
+          "eligible": 32,
+          "clementine": [
+            "NUM",
+            "11",
+            "34"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "eligible": 4,
+          "clementine": [
+            "NUM",
+            "15",
+            "11"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 12,
+          "eligible": 9,
+          "clementine": [
+            "NUM",
+            "15",
+            "12"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 13,
+          "eligible": 11,
+          "clementine": [
+            "NUM",
+            "15",
+            "13"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 14,
+          "eligible": 7,
+          "clementine": [
+            "NUM",
+            "15",
+            "14"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "eligible": 20,
+          "clementine": [
+            "NUM",
+            "15",
+            "15"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 17,
+          "eligible": 12,
+          "clementine": [
+            "NUM",
+            "15",
+            "17"
+          ]
+        },
+        {
+          "chapter": 15,
+          "verse": 18,
+          "eligible": 12,
+          "clementine": [
+            "NUM",
+            "15",
+            "18"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 28,
+          "eligible": 16,
+          "clementine": [
+            "NUM",
+            "20",
+            "28"
+          ]
+        },
+        {
+          "chapter": 20,
+          "verse": 29,
+          "eligible": 15,
+          "clementine": [
+            "NUM",
+            "20",
+            "29"
+          ]
+        },
+        {
+          "chapter": 27,
+          "verse": 3,
+          "eligible": 58,
+          "clementine": [
+            "NUM",
+            "27",
+            "3"
+          ]
+        },
+        {
+          "chapter": 27,
+          "verse": 7,
+          "eligible": 11,
+          "clementine": [
+            "NUM",
+            "27",
+            "7"
+          ]
+        },
+        {
+          "chapter": 27,
+          "verse": 8,
+          "eligible": 14,
+          "clementine": [
+            "NUM",
+            "27",
+            "8"
+          ]
+        }
+      ]
+    },
+    "exodus": {
+      "count": 301,
+      "rows": [
+        {
+          "chapter": 38,
+          "verse": 25,
+          "eligible": 32,
+          "clementine": [
+            "EXO",
+            "38",
+            "25"
+          ]
+        },
+        {
+          "chapter": 38,
+          "verse": 26,
+          "eligible": 24,
+          "clementine": [
+            "EXO",
+            "38",
+            "26"
+          ]
+        },
+        {
+          "chapter": 38,
+          "verse": 27,
+          "eligible": 16,
+          "clementine": [
+            "EXO",
+            "38",
+            "27"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 17,
+          "eligible": 24,
+          "clementine": [
+            "EXO",
+            "39",
+            "17"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 18,
+          "eligible": 18,
+          "clementine": [
+            "EXO",
+            "39",
+            "18"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 19,
+          "eligible": 32,
+          "clementine": [
+            "EXO",
+            "39",
+            "19"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 26,
+          "eligible": 9,
+          "clementine": [
+            "EXO",
+            "39",
+            "26"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 27,
+          "eligible": 6,
+          "clementine": [
+            "EXO",
+            "39",
+            "27"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 33,
+          "eligible": 14,
+          "clementine": [
+            "EXO",
+            "39",
+            "33"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 34,
+          "eligible": 8,
+          "clementine": [
+            "EXO",
+            "39",
+            "34"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 37,
+          "eligible": 12,
+          "clementine": [
+            "EXO",
+            "39",
+            "37"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 38,
+          "eligible": 9,
+          "clementine": [
+            "EXO",
+            "39",
+            "38"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 39,
+          "eligible": 30,
+          "clementine": [
+            "EXO",
+            "39",
+            "39"
+          ]
+        },
+        {
+          "chapter": 39,
+          "verse": 40,
+          "eligible": 41,
+          "clementine": [
+            "EXO",
+            "39",
+            "40"
+          ]
+        },
+        {
+          "chapter": 40,
+          "verse": 13,
+          "eligible": 26,
+          "clementine": [
+            "EXO",
+            "40",
+            "13"
+          ]
+        }
+      ]
+    },
+    "genesis": {
+      "count": 1343,
+      "rows": [
+        {
+          "chapter": 49,
+          "verse": 1,
+          "eligible": 27,
+          "clementine": [
+            "GEN",
+            "49",
+            "1"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 2,
+          "eligible": 15,
+          "clementine": [
+            "GEN",
+            "49",
+            "2"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 3,
+          "eligible": 19,
+          "clementine": [
+            "GEN",
+            "49",
+            "3"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 4,
+          "eligible": 22,
+          "clementine": [
+            "GEN",
+            "49",
+            "4"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 5,
+          "eligible": 9,
+          "clementine": [
+            "GEN",
+            "49",
+            "5"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 6,
+          "eligible": 31,
+          "clementine": [
+            "GEN",
+            "49",
+            "6"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 7,
+          "eligible": 27,
+          "clementine": [
+            "GEN",
+            "49",
+            "7"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 8,
+          "eligible": 26,
+          "clementine": [
+            "GEN",
+            "49",
+            "8"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 9,
+          "eligible": 29,
+          "clementine": [
+            "GEN",
+            "49",
+            "9"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 10,
+          "eligible": 31,
+          "clementine": [
+            "GEN",
+            "49",
+            "10"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 11,
+          "eligible": 31,
+          "clementine": [
+            "GEN",
+            "49",
+            "11"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 12,
+          "eligible": 13,
+          "clementine": [
+            "GEN",
+            "49",
+            "12"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 13,
+          "eligible": 18,
+          "clementine": [
+            "GEN",
+            "49",
+            "13"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 14,
+          "eligible": 11,
+          "clementine": [
+            "GEN",
+            "49",
+            "14"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 15,
+          "eligible": 27,
+          "clementine": [
+            "GEN",
+            "49",
+            "15"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 16,
+          "eligible": 10,
+          "clementine": [
+            "GEN",
+            "49",
+            "16"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 17,
+          "eligible": 24,
+          "clementine": [
+            "GEN",
+            "49",
+            "17"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 18,
+          "eligible": 8,
+          "clementine": [
+            "GEN",
+            "49",
+            "18"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 19,
+          "eligible": 14,
+          "clementine": [
+            "GEN",
+            "49",
+            "19"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 20,
+          "eligible": 13,
+          "clementine": [
+            "GEN",
+            "49",
+            "20"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 21,
+          "eligible": 10,
+          "clementine": [
+            "GEN",
+            "49",
+            "21"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 22,
+          "eligible": 21,
+          "clementine": [
+            "GEN",
+            "49",
+            "22"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 23,
+          "eligible": 14,
+          "clementine": [
+            "GEN",
+            "49",
+            "23"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 24,
+          "eligible": 36,
+          "clementine": [
+            "GEN",
+            "49",
+            "24"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 25,
+          "eligible": 40,
+          "clementine": [
+            "GEN",
+            "49",
+            "25"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 26,
+          "eligible": 40,
+          "clementine": [
+            "GEN",
+            "49",
+            "26"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 27,
+          "eligible": 19,
+          "clementine": [
+            "GEN",
+            "49",
+            "27"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 28,
+          "eligible": 24,
+          "clementine": [
+            "GEN",
+            "49",
+            "28"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 29,
+          "eligible": 33,
+          "clementine": [
+            "GEN",
+            "49",
+            "29"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 30,
+          "eligible": 25,
+          "clementine": [
+            "GEN",
+            "49",
+            "30"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 31,
+          "eligible": 22,
+          "clementine": [
+            "GEN",
+            "49",
+            "31"
+          ]
+        },
+        {
+          "chapter": 49,
+          "verse": 32,
+          "eligible": 29,
+          "clementine": [
+            "GEN",
+            "49",
+            "32"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 1,
+          "eligible": 15,
+          "clementine": [
+            "GEN",
+            "50",
+            "1"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 2,
+          "eligible": 11,
+          "clementine": [
+            "GEN",
+            "50",
+            "2"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 3,
+          "eligible": 28,
+          "clementine": [
+            "GEN",
+            "50",
+            "3"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 4,
+          "eligible": 29,
+          "clementine": [
+            "GEN",
+            "50",
+            "4"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 5,
+          "eligible": 41,
+          "clementine": [
+            "GEN",
+            "50",
+            "5"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 6,
+          "eligible": 17,
+          "clementine": [
+            "GEN",
+            "50",
+            "6"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 7,
+          "eligible": 24,
+          "clementine": [
+            "GEN",
+            "50",
+            "7"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 8,
+          "eligible": 24,
+          "clementine": [
+            "GEN",
+            "50",
+            "8"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 9,
+          "eligible": 15,
+          "clementine": [
+            "GEN",
+            "50",
+            "9"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 10,
+          "eligible": 29,
+          "clementine": [
+            "GEN",
+            "50",
+            "10"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 11,
+          "eligible": 31,
+          "clementine": [
+            "GEN",
+            "50",
+            "11"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 12,
+          "eligible": 11,
+          "clementine": [
+            "GEN",
+            "50",
+            "12"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 13,
+          "eligible": 36,
+          "clementine": [
+            "GEN",
+            "50",
+            "13"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 14,
+          "eligible": 21,
+          "clementine": [
+            "GEN",
+            "50",
+            "14"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 15,
+          "eligible": 33,
+          "clementine": [
+            "GEN",
+            "50",
+            "15"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 16,
+          "eligible": 15,
+          "clementine": [
+            "GEN",
+            "50",
+            "16"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 17,
+          "eligible": 52,
+          "clementine": [
+            "GEN",
+            "50",
+            "17"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 18,
+          "eligible": 18,
+          "clementine": [
+            "GEN",
+            "50",
+            "18"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 19,
+          "eligible": 13,
+          "clementine": [
+            "GEN",
+            "50",
+            "19"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 20,
+          "eligible": 26,
+          "clementine": [
+            "GEN",
+            "50",
+            "20"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 21,
+          "eligible": 18,
+          "clementine": [
+            "GEN",
+            "50",
+            "21"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 22,
+          "eligible": 42,
+          "clementine": [
+            "GEN",
+            "50",
+            "22"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 23,
+          "eligible": 34,
+          "clementine": [
+            "GEN",
+            "50",
+            "23"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 24,
+          "eligible": 21,
+          "clementine": [
+            "GEN",
+            "50",
+            "24"
+          ]
+        },
+        {
+          "chapter": 50,
+          "verse": 25,
+          "eligible": 21,
+          "clementine": [
+            "GEN",
+            "50",
+            "25"
+          ]
+        }
+      ]
+    }
+  }
+}

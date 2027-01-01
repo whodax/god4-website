@@ -1,0 +1,109 @@
+{
+  "runtime": "db4e0c5d161d2bf6277c1aa02dc853863fdb8cc3",
+  "focusedUnits": {
+    "cases": 203,
+    "passed": 203,
+    "failed": 0,
+    "durationMs": 26216.5606,
+    "sha256": "0d8d9b0676649889a3933cefc8ce0c2b143886c7ca0eef970ae6e3b6a30f841d"
+  },
+  "initialUnits": {
+    "cases": 203,
+    "passed": 202,
+    "failed": 1,
+    "durationMs": 8148.6827,
+    "sha256": "e1113b4d6d192a26cc05927bad200d81f0bb42949c4e1f17b9078c85252b7a5e"
+  },
+  "correctedRuthUnits": {
+    "cases": 98,
+    "passed": 98,
+    "failed": 0,
+    "durationMs": 1144.0866,
+    "sha256": "dbdb4b867da7a2a69c83f4c3b75cc7a2f20a4224f2932ac23da89a24d7945564"
+  },
+  "selectedBrowserMatrix": {
+    "startTime": "2026-12-18T22:33:46.188Z",
+    "duration": 424361.004,
+    "expected": 61,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "sha256": "0d10fc5b531e108497746e70a3eef24c1a0a6d7d19cada8f5c90c5537d1230ef"
+  },
+  "finalRuthAndMigration": {
+    "startTime": "2026-12-18T22:41:38.120Z",
+    "duration": 40312.772,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "b76c7c9ce6c8d5cf988c64bc9621a39ad9717eb529d4bd6d8e86062f2a193347"
+  },
+  "qualification": "203/203 focused units. Initial 62-case browser matrix: 61 passed and one incorrect accessibility assertion failed. Final six Ruth/migration cases verify final data and correction; unique supported browser cases = 63, not a single 63/63 invocation. Full 66-book KJV resolution reconciliation is separate from unit counts.",
+  "acceptedKjvBookDifferences": 0,
+  "newWebResolvedOccurrences": 2435,
+  "physicalAndroidChecksPending": 2,
+  "initialFailures": [
+    {
+      "area": "compiler authoring check",
+      "cause": "Arbitrary minimum explanation length rejected a valid concise explanation",
+      "correction": "Require nonempty explicit explanations; full source and occurrence checks remain. Length is not a linguistic quality metric."
+    },
+    {
+      "area": "new unit fixture",
+      "cause": "Repeated redeem selector chose the final first-person response rather than the third-person written/second-person WEB mismatch",
+      "correction": "Use the exact reviewed WEB occurrence ordinal; four person-mismatch cases pass."
+    },
+    {
+      "area": "new accessibility fixture",
+      "cause": "Assumed dialog role on the existing labelled Word Study section",
+      "correction": "Assert existing aria-labelledby, focused heading, keyboard gold, Escape focus return and viewport width. No accessibility markup was changed."
+    },
+    {
+      "area": "local orchestration",
+      "cause": "PowerShell quoting prevented creation of two report scripts on first attempt",
+      "correction": "Write script text through a file and run it; no runtime behavior was assessed by the failed invocation."
+    },
+    {
+      "area": "Cloudflare read",
+      "cause": "Existing OAuth access token expired; read returned HTTP 401",
+      "correction": "Normal Wrangler read-only deployment listing refreshed the existing session. No login, new credentials or permissions."
+    },
+    {
+      "area": "hosted runner argument",
+      "cause": "Installed Playwright variadic --project argument consumed the positional test filename",
+      "correction": "Use --project=pilot with the test filename first. Initial command ran no tests; corrected hosted invocation passed 6/6."
+    }
+  ],
+  "productionGates": "shell-125-production-gates.json",
+  "frozenHoldout": {
+    "path": "docs/shell-81-web-review-v1.json",
+    "sha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "cases": 33,
+    "signedAdjudications": 0,
+    "preserved": true
+  },
+  "hostedBrowser": {
+    "startTime": "2026-12-18T22:49:28.742Z",
+    "duration": 36104.142,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "sha256": "4d4f6f6c94e780d10df0c01eef1575bdd62e3ff96b8f1c2c9cea0b612d3d8797"
+  },
+  "hostedAssetBodies": {
+    "checked": 15927,
+    "matched": 15927,
+    "failures": 0,
+    "exposureProbes": 39
+  },
+  "uniqueSupportedBrowserCasesVerified": 63,
+  "hostedRunnerNoTestsAssessed": true,
+  "targetedStagedSafety": {
+    "files": 30,
+    "secretPatternFindings": [],
+    "privateRecordsExcluded": true,
+    "ownerDiagnosticExcluded": true
+  }
+}

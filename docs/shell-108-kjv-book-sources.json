@@ -1,0 +1,118 @@
+{
+  "acceptedBaseline": {
+    "runtime": "c6ad4bb7eb50a17c7b058d5be74b595952f6affe",
+    "documentation": "628acbef269e42518ed4c51db97423d178e4360e"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Hebrew text and CC BY 4.0 morphology",
+    "verification": "Each review pins the exact KJV verse and ordered tuples of surface text, lexical identifier, morphology and language.",
+    "filesSha256": {
+      "Joel.xml": "c0fefc6881afe949b023968106cdccc05a690734b8bb6e9aa48914d77e5369af",
+      "Song.xml": "5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca",
+      "Ruth.xml": "fb6a2660383c7176941cb87b2be182ef634b66d49d057635869f4d9cb1f0a11e",
+      "Mic.xml": "267e111adc1b941e32444816af07aa136ecde02cb315cd42597f78b393e67a01"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "source": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "responseEndpoint": "https://www.sefaria.org/api/texts/{book}.{chapter}?ven=The%20Holy%20Scriptures%3A%20A%20New%20Translation%20%28JPS%201917%29",
+    "checksumPolicy": "SHA-256 of the response bytes reviewed. Sefaria response metadata can change. The edition and passage are recorded separately.",
+    "responses": {
+      "Joel.1": "abbd7c929c5086270240a95c5fdc02dc216fc878df8bc628626be5b003719185",
+      "Joel.2": "ff105aa6537a62d1b4e842b2019b7ff428bb76bc2a9e4a78b27d4b2a6df94299",
+      "Joel.3": "4ae6a7566d23bef2e6f51e757fb6622be22091757b2699d5a9f7176f37d51e22",
+      "Joel.4": "76eded43b48f6733f80d1aaca0f7afbe1615dd0504f53485ae1bb56c93bc81db",
+      "Micah.1": "1c79c2b993e9d226929bfa3a52e2457e460f0b98549311f41e69003c5bf40223",
+      "Micah.2": "c444046c9e03a9fd78554cbad50085adb4a95fd6329ac98ca5a55a1f12f7b22e",
+      "Micah.3": "b2c05cfb7b7b5efcc76eb8b4f1ebf2554871d5aac41c0436d0a9755d591b572c",
+      "Micah.4": "b503280c35b206782622650a7929d593be6ea186e4582f406784b352d75af966",
+      "Micah.5": "5bcb151272c093f8a55facbc5d769d42057c6fe018b527ccda167d5c0e7d5677",
+      "Micah.6": "b75f0a6771ac473faeaaab5841a7e2565bd142aa00e829ef057dcfed7ee7e42f",
+      "Micah.7": "1fab11eb1a3023368d0a3be7679e7e298eb60d6b061bcccc979cc04ce03fcdb1",
+      "Ruth.1": "7bd9c7ba67e4001b98254cc841aa25ae2c5beab443c91b81bf75a9280e58c1ef",
+      "Ruth.2": "95de387f95673ebd70275f862f5795027811787de95ba2dda8461c46313bccea",
+      "Ruth.3": "15ff3a5953e3f116bf3524ce3351388e57c58f67060bec9bf174160ac23ef5f6",
+      "Ruth.4": "e93979df1b56b1515c822f954c7fd937229053d508310f7c583276cadb1d2df1",
+      "Song_of_Songs.1": "f7c48e425a738e2fed040532ba34ef0f31d61350fbb816e722435977df25479e",
+      "Song_of_Songs.2": "9a7ad0a9ad92242ef1c0f1f2d2809e6118719ebb10a57b32b5e4306f52696e7e",
+      "Song_of_Songs.3": "8ece8f7818f125ea3e0796b8eac3d7ad587140638824b12ef43d08299f1976bd",
+      "Song_of_Songs.4": "b75081244ad3c31659d3447a4a5f143816ceb21a348b9d2c1bda9c822b99f545",
+      "Song_of_Songs.5": "655c07b63c94dc71af187e7cc0d57384e8047d5374f94e6f7b08b7b8ba0c5d31",
+      "Song_of_Songs.6": "b0a67035c387b4808d8a2c6ec9d0eecfd8d2e8a13eb4e8043c2708abb45764bd",
+      "Song_of_Songs.7": "40d6c89ad57911188e62b4710137fc90ebcec9acb3ddedec0737b634c51ecb9e",
+      "Song_of_Songs.8": "8b084b37cf19bdefdac7f293f56b38ebaab68831a83f52b3a45d888232e994d9"
+    },
+    "versification": "KJV Joel 2:28–32 is Hebrew/JPS Joel 3:1–5 and KJV Joel 3 is Hebrew/JPS Joel 4. KJV Song of Solomon 6:13 is Hebrew/JPS 7:1 and each KJV chapter 7 verse is one position later in Hebrew/JPS. KJV Micah 5:1 is Hebrew/JPS 4:14 and KJV 5:2–15 is Hebrew/JPS 5:1–14. Ruth uses the same coordinates."
+  },
+  "alternateWitnesses": {
+    "Joel 3:1": "Hebrew Joel 4:1. Causative first-person reading for I shall bring again. MorphHB 29VRt.",
+    "Ruth 1:8": "Jussive for Naomi’s wish. MorphHB 08nRZ.",
+    "Ruth 2:1": "Noun for a kinsman. MorphHB 08swV.",
+    "Ruth 3:3": "Second-person feminine singular instruction to descend. MorphHB 08XPV.",
+    "Ruth 3:4": "Second-person feminine singular instruction to lie down. MorphHB 08fE2.",
+    "Ruth 3:5": "Read-only addition unto me before the final verb. MorphHB 08k23.",
+    "Ruth 3:15": "Feminine singular from medieval Hebrew manuscripts, supported by Syriac and Vulgate according to the NET textual apparatus.",
+    "Ruth 3:17": "Read-only addition to me before the prohibition. MorphHB 086C3.",
+    "Ruth 4:4": "Second-person verb attested in other Hebrew manuscripts, supported by ancient versions. See Beckman and NET.",
+    "Ruth 4:5": "Second-person purchase verb in the traditional Hebrew reading. MorphHB 08cqw.",
+    "Micah 1:10": "Second-person feminine singular imperative to roll in dust. MorphHB 33aMT."
+  },
+  "referenceNotes": [
+    {
+      "passage": "Joel, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/joe.pdf"
+    },
+    {
+      "passage": "Song of Solomon, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/sos.pdf"
+    },
+    {
+      "passage": "Ruth, translator notes and textual apparatus",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rut.pdf"
+    },
+    {
+      "passage": "Ruth 3:15 and 4:4, feminine arrival and direct address in the Nova Vulgata",
+      "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ruth_lt.html"
+    },
+    {
+      "passage": "Ruth 4:4, second-person Hebrew manuscript reading",
+      "url": "https://hebrewsyntax.org/rbh/Hebrew34_Bible_notes.pdf#page=121"
+    },
+    {
+      "passage": "Micah, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/mic.pdf"
+    },
+    {
+      "passage": "Micah 1:10–15, place-name wordplay",
+      "url": "https://tips.translation.bible/tip_term/sil-translators-notes-on-micah-110/"
+    },
+    {
+      "passage": "Micah 2:4, Hebrew grammar and textual question",
+      "url": "https://classic.net.bible.org/verse.php?book=Mic&chapter=2&verse=4"
+    },
+    {
+      "passage": "Micah 5:1, versification and the meaning of muster",
+      "url": "https://classic.net.bible.org/passage.php?passage=mic+5%3A1-4"
+    }
+  ]
+}

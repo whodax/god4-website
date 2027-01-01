@@ -1,0 +1,641 @@
+{
+  "origin": "https://b9b0288d.god4-us.pages.dev",
+  "ceiling": 290914,
+  "startup": [],
+  "studies": [
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "ruth",
+        "chapter": 2,
+        "verse": 12,
+        "word": "wings"
+      },
+      "coldMilliseconds": 873,
+      "warm": {
+        "samples": [
+          27,
+          46,
+          50,
+          54,
+          34
+        ],
+        "median": 46,
+        "p95": 54
+      },
+      "dataRequests": 9,
+      "decoded": 262645,
+      "encoded": 61152,
+      "transfer": 63852,
+      "resources": [
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/original-language/ruth/2.json",
+          "decoded": 36623,
+          "encoded": 13640,
+          "transfer": 13940,
+          "duration": 34.69999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 807,
+          "transfer": 1107,
+          "duration": 31.900000035762787
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/web/ruth/2.json",
+          "decoded": 970,
+          "encoded": 598,
+          "transfer": 898,
+          "duration": 30.19999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 3856,
+          "transfer": 4156,
+          "duration": 30.899999976158142
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 8078,
+          "transfer": 8378,
+          "duration": 33.30000001192093
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 6222,
+          "transfer": 6522,
+          "duration": 34.5
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 2141,
+          "transfer": 2441,
+          "duration": 32
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 6976,
+          "transfer": 7276,
+          "duration": 34.40000003576279
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/web-reviewed/ruth/2.json",
+          "decoded": 114776,
+          "encoded": 18834,
+          "transfer": 19134,
+          "duration": 33.80000001192093
+        }
+      ],
+      "allNewResources": [
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/provider.js",
+          "decoded": 2573,
+          "encoded": 924,
+          "transfer": 1224,
+          "duration": 30.599999964237213
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/original-language-provider.js",
+          "decoded": 11674,
+          "encoded": 3540,
+          "transfer": 3840,
+          "duration": 32.89999997615814
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/local-provider.js",
+          "decoded": 1384,
+          "encoded": 602,
+          "transfer": 902,
+          "duration": 32.10000002384186
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/sense-selector.js",
+          "decoded": 7327,
+          "encoded": 2810,
+          "transfer": 3110,
+          "duration": 36.39999997615814
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/dictionary-provider.js",
+          "decoded": 18818,
+          "encoded": 5754,
+          "transfer": 6054,
+          "duration": 34
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/controller.js",
+          "decoded": 25181,
+          "encoded": 6722,
+          "transfer": 7022,
+          "duration": 34.80000001192093
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/alignment.js",
+          "decoded": 706263,
+          "encoded": 165577,
+          "transfer": 165877,
+          "duration": 51.39999997615814
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/web-common-words.json",
+          "decoded": 67462,
+          "encoded": 20943,
+          "transfer": 21243,
+          "duration": 35.69999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/original-language/ruth/2.json",
+          "decoded": 36623,
+          "encoded": 13640,
+          "transfer": 13940,
+          "duration": 34.69999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/modern/w.json",
+          "decoded": 106790,
+          "encoded": 36586,
+          "transfer": 36886,
+          "duration": 40
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/web/index.json",
+          "decoded": 1763,
+          "encoded": 807,
+          "transfer": 1107,
+          "duration": 31.900000035762787
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/web/ruth/2.json",
+          "decoded": 970,
+          "encoded": 598,
+          "transfer": 898,
+          "duration": 30.19999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/editions/index.json",
+          "decoded": 13890,
+          "encoded": 3856,
+          "transfer": 4156,
+          "duration": 30.899999976158142
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/corpus/index.json",
+          "decoded": 36378,
+          "encoded": 8078,
+          "transfer": 8378,
+          "duration": 33.30000001192093
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/extensions/index.json",
+          "decoded": 24398,
+          "encoded": 6222,
+          "transfer": 6522,
+          "duration": 34.5
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/continuations/index.json",
+          "decoded": 7316,
+          "encoded": 2141,
+          "transfer": 2441,
+          "duration": 32
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/growth/index.json",
+          "decoded": 26531,
+          "encoded": 6976,
+          "transfer": 7276,
+          "duration": 34.40000003576279
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/alignment/web-reviewed/ruth/2.json",
+          "decoded": 114776,
+          "encoded": 18834,
+          "transfer": 19134,
+          "duration": 33.80000001192093
+        }
+      ],
+      "totalNewRequests": 18,
+      "totalNewDecodedBytes": 1210117,
+      "totalNewEncodedBytes": 304610,
+      "totalNewTransferBytes": 310010
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "ruth",
+        "chapter": 2,
+        "verse": 12,
+        "word": "wings"
+      },
+      "coldMilliseconds": 324,
+      "warm": {
+        "samples": [
+          89,
+          73,
+          49,
+          49,
+          52
+        ],
+        "median": 52,
+        "p95": 89
+      },
+      "dataRequests": 3,
+      "decoded": 303653,
+      "encoded": 45958,
+      "transfer": 46858,
+      "resources": [
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/original-language/ruth/2.json",
+          "decoded": 36623,
+          "encoded": 13677,
+          "transfer": 13977,
+          "duration": 39.10000002384186
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+          "decoded": 1586,
+          "encoded": 666,
+          "transfer": 966,
+          "duration": 32.200000047683716
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/ruth/2-209d557da75f531c.json",
+          "decoded": 265444,
+          "encoded": 31615,
+          "transfer": 31915,
+          "duration": 43.39999997615814
+        }
+      ],
+      "allNewResources": [
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/provider.js",
+          "decoded": 2573,
+          "encoded": 924,
+          "transfer": 1224,
+          "duration": 34.60000002384186
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/original-language-provider.js",
+          "decoded": 11674,
+          "encoded": 3540,
+          "transfer": 3840,
+          "duration": 36.39999997615814
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/local-provider.js",
+          "decoded": 1384,
+          "encoded": 602,
+          "transfer": 902,
+          "duration": 40.19999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/sense-selector.js",
+          "decoded": 7327,
+          "encoded": 2810,
+          "transfer": 3110,
+          "duration": 38.39999997615814
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/dictionary-provider.js",
+          "decoded": 18818,
+          "encoded": 5754,
+          "transfer": 6054,
+          "duration": 39.19999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/controller.js",
+          "decoded": 25181,
+          "encoded": 6722,
+          "transfer": 7022,
+          "duration": 40.30000001192093
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/js/word-study/alignment.js",
+          "decoded": 706263,
+          "encoded": 165577,
+          "transfer": 165877,
+          "duration": 50.19999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/web-common-words.json",
+          "decoded": 67462,
+          "encoded": 20943,
+          "transfer": 21243,
+          "duration": 38
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/original-language/ruth/2.json",
+          "decoded": 36623,
+          "encoded": 13677,
+          "transfer": 13977,
+          "duration": 39.10000002384186
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/modern/w.json",
+          "decoded": 106790,
+          "encoded": 36492,
+          "transfer": 36792,
+          "duration": 33.69999998807907
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/index.json",
+          "decoded": 1586,
+          "encoded": 666,
+          "transfer": 966,
+          "duration": 32.200000047683716
+        },
+        {
+          "name": "https://b9b0288d.god4-us.pages.dev/data/word-study/chapter-packages/v2/web/ruth/2-209d557da75f531c.json",
+          "decoded": 265444,
+          "encoded": 31615,
+          "transfer": 31915,
+          "duration": 43.39999997615814
+        }
+      ],
+      "totalNewRequests": 12,
+      "totalNewDecodedBytes": 1251125,
+      "totalNewEncodedBytes": 289322,
+      "totalNewTransferBytes": 292922
+    }
+  ],
+  "offline": [
+    {
+      "mode": "legacy",
+      "passage": {
+        "id": "web",
+        "book": "ruth",
+        "chapter": 2,
+        "verse": 12,
+        "word": "wings"
+      },
+      "samples": [
+        149,
+        42,
+        33
+      ],
+      "median": 42,
+      "p95": 149
+    },
+    {
+      "mode": "package",
+      "passage": {
+        "id": "web",
+        "book": "ruth",
+        "chapter": 2,
+        "verse": 12,
+        "word": "wings"
+      },
+      "samples": [
+        172,
+        68,
+        73
+      ],
+      "median": 73,
+      "p95": 172
+    }
+  ],
+  "cache": [
+    {
+      "mode": "legacy",
+      "entries": 9,
+      "logicalDecodedBytes": 262645,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/ruth/2.json",
+          "decodedBytes": 36623
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/index.json",
+          "decodedBytes": 1763
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/ruth/2.json",
+          "decodedBytes": 970
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "decodedBytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "decodedBytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/extensions/index.json",
+          "decodedBytes": 24398
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/continuations/index.json",
+          "decodedBytes": 7316
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/growth/index.json",
+          "decodedBytes": 26531
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web-reviewed/ruth/2.json",
+          "decodedBytes": 114776
+        }
+      ],
+      "storageEstimate": {
+        "quota": 3241474290,
+        "usage": 20248818,
+        "usageDetails": {
+          "caches": 20203933,
+          "serviceWorkerRegistrations": 44885
+        }
+      },
+      "installationRequests": [
+        "/sw.js",
+        "/js/bible/translation-manifest.js",
+        "/js/pwa/translation-cache-protocol.js",
+        "/",
+        "/offline",
+        "/manifest.webmanifest",
+        "/images/icons/icon-192.png",
+        "/images/icons/icon-512.png",
+        "/images/icons/icon-maskable-512.png",
+        "/images/icons/apple-touch-icon.png",
+        "/css/variables.css",
+        "/css/reset.css",
+        "/css/base.css",
+        "/css/layout.css",
+        "/css/components.css",
+        "/css/companion.css",
+        "/css/account.css",
+        "/css/theme.css",
+        "/js/theme.js",
+        "/js/bible/library.js",
+        "/js/bible/translation-manifest.js",
+        "/js/bible/canon.js",
+        "/js/bible/data.js",
+        "/js/bible/translation-loader.js",
+        "/js/storage/local-provider.js",
+        "/js/storage/user-data.js",
+        "/js/bible/speech.js",
+        "/js/bible/cloud-tts.js",
+        "/js/word-study/loader.js",
+        "/js/word-study/provider.js",
+        "/js/word-study/original-language-provider.js",
+        "/js/word-study/local-provider.js",
+        "/js/word-study/sense-selector.js",
+        "/js/word-study/dictionary-provider.js",
+        "/js/word-study/controller.js",
+        "/js/word-study/alignment.js",
+        "/js/bible/reader.js",
+        "/js/bible/translation-picker.js",
+        "/js/bible/scripture-picker.js",
+        "/js/bible/compare-loader.js",
+        "/js/bible/compare.js",
+        "/js/bible/reading-journey.js",
+        "/js/bible/plans.js",
+        "/js/app.js",
+        "/js/home-commandments.js",
+        "/js/home-discovery.js",
+        "/js/home-discovery-catalog.json",
+        "/js/auth/config.js",
+        "/js/auth/loader.js",
+        "/js/auth/supabase-provider.js",
+        "/js/auth/auth.js",
+        "/js/auth/account-ui.js",
+        "/js/pwa/offline-translations-loader.js",
+        "/js/pwa/offline-translations.js",
+        "/js/pwa/register.js",
+        "/",
+        "/js/bible/web.js",
+        "/js/bible/kjv.js",
+        "/data/word-study/original-language/ruth/2.json",
+        "/data/word-study/alignment/web/index.json",
+        "/data/word-study/alignment/web/ruth/2.json",
+        "/data/word-study/alignment/editions/index.json",
+        "/data/word-study/alignment/corpus/index.json",
+        "/data/word-study/alignment/extensions/index.json",
+        "/data/word-study/alignment/continuations/index.json",
+        "/data/word-study/alignment/growth/index.json",
+        "/data/word-study/alignment/web-reviewed/ruth/2.json",
+        "/",
+        "/data/word-study/original-language/ruth/2.json",
+        "/data/word-study/alignment/web/index.json",
+        "/data/word-study/alignment/web/ruth/2.json",
+        "/data/word-study/alignment/editions/index.json",
+        "/data/word-study/alignment/corpus/index.json",
+        "/data/word-study/alignment/extensions/index.json",
+        "/data/word-study/alignment/continuations/index.json",
+        "/data/word-study/alignment/growth/index.json",
+        "/data/word-study/alignment/web-reviewed/ruth/2.json"
+      ]
+    },
+    {
+      "mode": "package",
+      "entries": 3,
+      "logicalDecodedBytes": 303652,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/ruth/2.json",
+          "decodedBytes": 36623
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/ruth/2-209d557da75f531c.json",
+          "decodedBytes": 265444
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "decodedBytes": 1585
+        }
+      ],
+      "storageEstimate": {
+        "quota": 3241500155,
+        "usage": 20274683,
+        "usageDetails": {
+          "caches": 20229798,
+          "serviceWorkerRegistrations": 44885
+        }
+      },
+      "installationRequests": [
+        "/sw.js",
+        "/js/bible/translation-manifest.js",
+        "/js/pwa/translation-cache-protocol.js",
+        "/",
+        "/offline",
+        "/manifest.webmanifest",
+        "/images/icons/icon-192.png",
+        "/images/icons/icon-512.png",
+        "/images/icons/icon-maskable-512.png",
+        "/images/icons/apple-touch-icon.png",
+        "/css/variables.css",
+        "/css/reset.css",
+        "/css/base.css",
+        "/css/layout.css",
+        "/css/components.css",
+        "/css/companion.css",
+        "/css/account.css",
+        "/css/theme.css",
+        "/js/theme.js",
+        "/js/bible/library.js",
+        "/js/bible/translation-manifest.js",
+        "/js/bible/canon.js",
+        "/js/bible/data.js",
+        "/js/bible/translation-loader.js",
+        "/js/storage/local-provider.js",
+        "/js/storage/user-data.js",
+        "/js/bible/speech.js",
+        "/js/bible/cloud-tts.js",
+        "/js/word-study/loader.js",
+        "/js/word-study/provider.js",
+        "/js/word-study/original-language-provider.js",
+        "/js/word-study/local-provider.js",
+        "/js/word-study/sense-selector.js",
+        "/js/word-study/dictionary-provider.js",
+        "/js/word-study/controller.js",
+        "/js/word-study/alignment.js",
+        "/js/bible/reader.js",
+        "/js/bible/translation-picker.js",
+        "/js/bible/scripture-picker.js",
+        "/js/bible/compare-loader.js",
+        "/js/bible/compare.js",
+        "/js/bible/reading-journey.js",
+        "/js/bible/plans.js",
+        "/js/app.js",
+        "/js/home-commandments.js",
+        "/js/home-discovery.js",
+        "/js/home-discovery-catalog.json",
+        "/js/auth/config.js",
+        "/js/auth/loader.js",
+        "/js/auth/supabase-provider.js",
+        "/js/auth/auth.js",
+        "/js/auth/account-ui.js",
+        "/js/pwa/offline-translations-loader.js",
+        "/js/pwa/offline-translations.js",
+        "/js/pwa/register.js",
+        "/",
+        "/js/bible/web.js",
+        "/js/bible/kjv.js",
+        "/data/word-study/original-language/ruth/2.json",
+        "/",
+        "/data/word-study/original-language/ruth/2.json"
+      ]
+    }
+  ],
+  "limitations": "Single-machine Chromium laboratory samples; warm and offline n=5/n=3 per passage. Resource Timing transfer sizes and logical decoded CacheStorage bytes are distinct from physical disk usage. No linguistic approval or physical Android acceptance.",
+  "browserVersion": "151.0.7922.34"
+}

@@ -1,0 +1,236 @@
+{
+  "runtime": "29c30af7e8f4e3ba81c7011668062f23126e0c71",
+  "preview": "https://018e4ca0.god4-us.pages.dev",
+  "deploymentId": "018e4ca0-a8c0-479b-b971-bc0dc56cfbac",
+  "verification": {
+    "focusedUnit": 145,
+    "localBrowser": 34,
+    "localFirstPassed": 33,
+    "correctedSelectorPassed": 1,
+    "hostedBrowser": 21,
+    "localMs": 229151,
+    "hostedMs": 103982,
+    "assetValidation": true,
+    "verifiedHostedBodies": 17666,
+    "compatibilityRedirects": 1023,
+    "developmentRoutes": [
+      {
+        "path": "/tools/dra-vulgate-shell-137-hosea.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-shell-137-1-corinthians.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-reference-overrides.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-batch-pins.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/docs/shell-137-catholic-inventory.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tests/word-study-shell-132.spec.js",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/credit-usage.csv",
+        "status": 404,
+        "customBody": true
+      }
+    ],
+    "kjvVerses": 31102,
+    "kjvEligible": 763715,
+    "retainedCompactPackages": 1194,
+    "retainedCatholicRows": 7511,
+    "retainedCatholicBodies": 286,
+    "legacyDraSelections": 2424,
+    "reproducedCatholicPackages": 394
+  },
+  "performance": {
+    "startupCeiling": 290914,
+    "samples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 738,
+          "warmMs": 150,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 19676,
+              "decoded": 75187
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 8919,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 282532,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 284340,
+          "eager": 0
+        }
+      },
+      {
+        "title": "2 Maccabees lazily loads and reuses the Latin chapter package",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 641,
+          "warmMs": 145,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 19676,
+              "decoded": 75187
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/2-maccabees/12-bd831a049185a0a5.json",
+              "compressed": 16624,
+              "decoded": 50576
+            }
+          ]
+        }
+      }
+    ],
+    "localSamples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 506,
+          "warmMs": 195,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 75187,
+              "decoded": 75187
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 25980,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 287208,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 289016,
+          "eager": 0
+        }
+      },
+      {
+        "title": "2 Maccabees lazily loads and reuses the Latin chapter package",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 433,
+          "warmMs": 167,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 75187,
+              "decoded": 75187
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/2-maccabees/12-bd831a049185a0a5.json",
+              "compressed": 50576,
+              "decoded": 50576
+            }
+          ]
+        }
+      },
+      {
+        "title": "startup JavaScript and lazy alignment at 300px",
+        "name": "startup.json",
+        "data": {
+          "decodedJavaScript": 287208,
+          "eager": 0
+        }
+      },
+      {
+        "title": "startup JavaScript and lazy alignment at 844px",
+        "name": "startup.json",
+        "data": {
+          "decodedJavaScript": 289016,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Shell 129 startup stays within budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 287208,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Shell 129 startup stays within budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 289016,
+          "eager": 0
+        }
+      }
+    ],
+    "buildCommand": "npm run build"
+  },
+  "capacity": {
+    "output": 17669,
+    "staticAssets": 17666,
+    "controls": [
+      "_headers",
+      "_routes.json",
+      "_redirects"
+    ],
+    "headroom": 2331,
+    "allCatholicChaptersProjection": 18609
+  },
+  "production": {
+    "sharedBuildOutput": "",
+    "restored": true,
+    "buildCommandPreserved": true,
+    "rootPreserved": true,
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "permissionsChanged": false,
+    "versionedOutput": "./dist"
+  },
+  "qualifiedIndependentApprovals": 0,
+  "physicalAndroidAcceptance": "pending"
+}

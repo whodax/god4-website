@@ -1,0 +1,40 @@
+{
+  "runtime": "73fbd9304800022209d30098fa98795ba6cf975a",
+  "outputFilesIncludingControls": 17273,
+  "controlFiles": 3,
+  "deployableStaticAssets": 17270,
+  "effectiveBuildGuardMargin": 2727,
+  "staticAssetMargin": 2730,
+  "guard": 20000,
+  "consolidatedPairs": 1023,
+  "netOutputFilesSaved": 1022,
+  "rollbackOutputFiles": 18295,
+  "rollbackGuardMargin": 1705,
+  "legacyAlignmentJsonFiles": 13591,
+  "retainedV1JsonFiles": 13,
+  "currentV2JsonFiles": 1198,
+  "currentChapterBodies": 1194,
+  "editionChapters": {
+    "web": 1189,
+    "asv": 1189,
+    "kjv": 1189,
+    "ylt": 1189,
+    "dby": 1189,
+    "webster": 1189,
+    "rv": 1189,
+    "gnv": 1189,
+    "dra": 1334
+  },
+  "allNineEditionChapterCount": 10846,
+  "allNineIndefiniteCoexistenceOutputs": 26931,
+  "replacementScenario": {
+    "outputFilesIncludingControls": 13326,
+    "staticAssets": 13324,
+    "effectiveMargin": 6674,
+    "assumptions": "Conditional future model only: remove legacy alignment JSON, v1/v2 JSON and the temporary context redirect control; retain all existing notices, native witnesses and other assets; add one body per actual edition chapter, nine indexes and one provenance. Requires a separately verified legacy-URL/migration/recovery strategy before any further retirement. Not a deployable recovery design."
+  },
+  "largestPackageBytes": 553646,
+  "packageBuildDurationMs": 343606,
+  "paidHosting": false,
+  "r2": false
+}

@@ -1,3 +1,4 @@
+const {currentShellCache}=require('./current-shell-cache.cjs');
 const {selectReaderOption}=require('./reader-navigation-test-helper');
 const {test,expect} = require('@playwright/test');
 const fs = require('node:fs');
@@ -13,7 +14,9 @@ async function open(page,id,book='romans',chapter=16){
     document.getElementById('chapterSelect').value=String(chapter); loadPassage();
   },{id,book,chapter});
 }
-test.beforeEach(async ({page}) => {
+test.beforeEach(async ({page,context}) => {
+  await context.route('https://fonts.googleapis.com/css2?**',route => route.fulfill({contentType:'text/css',body:''}));
+  await context.route('**/favicon.ico',route => route.fulfill({status:204}));
   page.runtimeErrors=[];
   page.on('pageerror',error => page.runtimeErrors.push(error.message));
   page.on('console',message => {if(message.type()==='error') page.runtimeErrors.push(message.text());});
@@ -136,10 +139,10 @@ test('retained WEB renders without empty placeholders using cached Reader 26 off
   if(!await page.evaluate(() => Boolean(navigator.serviceWorker.controller))) await page.reload();
   await page.evaluate(() => initializeBibleExperience());
   expect(await page.evaluate(() => BibleTranslationLoader.retain('web'))).toMatchObject({ok:true,state:'current'});
-  const reader=await page.evaluate(async () => {
-  const shell=await caches.open('god4-shell-compact-reader-64');
+  const reader=await page.evaluate(async (cacheName) => {
+  const shell=await caches.open(cacheName);
     return (await shell.match('/js/bible/reader.js')).text();
-  });
+  }, currentShellCache);
   expect(reader).toContain('function isRenderableVerseText(text)');
   expect(reader).toContain('function scrollReaderStartIntoView()');
   await context.setOffline(true); await page.reload();

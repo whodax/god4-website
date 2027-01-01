@@ -1,0 +1,118 @@
+{
+  "schema": 2,
+  "build": "5ae29a2da1938c3d04503aabdaa35a0b2526e0bcc1b4185088ae842819a64bad",
+  "packages": [
+    {
+      "key": "web:ruth:1",
+      "decodedBytes": 18255,
+      "gzipBytes": 5537,
+      "brotliBytes": 4435,
+      "baselineMaterializationBytes": 48516,
+      "sha256": "4962dbc6e19a7fc0839db93878a2d2152167f1933a7d5d494b26b2563d96f394"
+    },
+    {
+      "key": "web:ruth:2",
+      "decodedBytes": 21174,
+      "gzipBytes": 6368,
+      "brotliBytes": 4992,
+      "baselineMaterializationBytes": 56575,
+      "sha256": "2f3bb8bf4f707169caa37449dfa0b285ed0f2992fdcfdc07c14ea2fa037cfa81"
+    },
+    {
+      "key": "web:ruth:3",
+      "decodedBytes": 15096,
+      "gzipBytes": 4862,
+      "brotliBytes": 3837,
+      "baselineMaterializationBytes": 38750,
+      "sha256": "ea897847496e84498ef1fc8b5f5af9d44169ebf688998dc529350c2e34649498"
+    },
+    {
+      "key": "web:ruth:4",
+      "decodedBytes": 19101,
+      "gzipBytes": 5780,
+      "brotliBytes": 4520,
+      "baselineMaterializationBytes": 49934,
+      "sha256": "5c359d8aada49aa615d077b973b9d72ff4efb689e7d3a8f1a20ca2d0d42e6e6b"
+    },
+    {
+      "key": "web:philemon:1",
+      "decodedBytes": 186822,
+      "gzipBytes": 28355,
+      "brotliBytes": 20568,
+      "baselineMaterializationBytes": 274258,
+      "sha256": "9fc6b168da76c79c8fa5e653af1dbc5222a7cde9978511544431f0946b53d0a8"
+    },
+    {
+      "key": "web:numbers:21",
+      "decodedBytes": 28089,
+      "gzipBytes": 7925,
+      "brotliBytes": 6383,
+      "baselineMaterializationBytes": 73821,
+      "sha256": "64c17bc2f2ea7aaf4afc63662e40f42852c823b7f2f79180fd6c4d59e5352764"
+    },
+    {
+      "key": "kjv:jeremiah:9",
+      "decodedBytes": 331555,
+      "gzipBytes": 40021,
+      "brotliBytes": 27234,
+      "baselineMaterializationBytes": 432996,
+      "sha256": "ebe113a55481bd794ffbdc1afce38f7a39c7c6ddb4adbd1b9d4c43dec70e3fc2"
+    },
+    {
+      "key": "kjv:jeremiah:10",
+      "decodedBytes": 289551,
+      "gzipBytes": 37939,
+      "brotliBytes": 26539,
+      "baselineMaterializationBytes": 374004,
+      "sha256": "06225f8a6beff14a4eb7c05f6476689032b80b329edcd7318918a9734b090fd3"
+    },
+    {
+      "key": "kjv:jeremiah:31",
+      "decodedBytes": 553646,
+      "gzipBytes": 67051,
+      "brotliBytes": 44391,
+      "baselineMaterializationBytes": 725074,
+      "sha256": "0212fd1f4502e1ec9f107ed22b47c1831e235e71da9b74b5c70cbec0c3e67827"
+    },
+    {
+      "key": "kjv:acts:8",
+      "decodedBytes": 111032,
+      "gzipBytes": 19055,
+      "brotliBytes": 13831,
+      "baselineMaterializationBytes": 176872,
+      "sha256": "40a474a1f117338510f851641b150de55ce940de477ed8b1a729e28ef72196bb"
+    },
+    {
+      "key": "dra:numbers:13",
+      "decodedBytes": 22697,
+      "gzipBytes": 6542,
+      "brotliBytes": 5233,
+      "baselineMaterializationBytes": 61245,
+      "sha256": "7abe667a538658239330cf75cc610131c12e53fec01d327e974d19e95317966b"
+    },
+    {
+      "key": "dra:tobit:1",
+      "decodedBytes": 15211,
+      "gzipBytes": 3840,
+      "brotliBytes": 3057,
+      "baselineMaterializationBytes": 16891,
+      "sha256": "b78de1de550bb3a60042281bbf3826084c4cf4c8663af67b5cacfc584cce264e"
+    }
+  ],
+  "packageCount": 12,
+  "outputFiles": 17,
+  "noticeFiles": 1,
+  "editionIndexes": 3,
+  "provenanceFiles": 1,
+  "totals": {
+    "decodedBytes": 1612229,
+    "gzipBytes": 233275,
+    "brotliBytes": 165020,
+    "baselineMaterializationBytes": 2328936
+  },
+  "indexDecodedBytes": 3650,
+  "largestPackageBytes": 553646,
+  "durationMs": 10456,
+  "legacyV1FilesChanged": false,
+  "deterministicCheck": false
+}

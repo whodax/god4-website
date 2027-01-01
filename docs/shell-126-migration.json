@@ -1,0 +1,191 @@
+{
+  "snapshots": {
+    "accepted125": {
+      "entries": 7,
+      "logicalBytes": 288591,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/2-john/1.json",
+          "bytes": 20299
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/index.json",
+          "bytes": 1763
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-a99d276838f3bfda.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1585
+        }
+      ]
+    },
+    "offline126BeforeNewData": {
+      "entries": 7,
+      "logicalBytes": 288591,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/2-john/1.json",
+          "bytes": 20299
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/index.json",
+          "bytes": 1763
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-a99d276838f3bfda.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1585
+        }
+      ]
+    },
+    "new126Committed": {
+      "entries": 9,
+      "logicalBytes": 634506,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/index.json",
+          "bytes": 1763
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/2-john/1.json",
+          "bytes": 20299
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-a99d276838f3bfda.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/2-john/1-c48a069b18fa02f4.json",
+          "bytes": 119907
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1585
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 226008
+        }
+      ]
+    },
+    "explicitPrevious125": {
+      "entries": 9,
+      "logicalBytes": 634506,
+      "rows": [
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/philemon/1.json",
+          "bytes": 27854
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/web/index.json",
+          "bytes": 1763
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/editions/index.json",
+          "bytes": 13890
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/alignment/corpus/index.json",
+          "bytes": 36378
+        },
+        {
+          "cache": "god4-word-study-data-v1",
+          "path": "/data/word-study/original-language/2-john/1.json",
+          "bytes": 20299
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/philemon/1-a99d276838f3bfda.json",
+          "bytes": 186822
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/2-john/1-c48a069b18fa02f4.json",
+          "bytes": 119907
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 1585
+        },
+        {
+          "cache": "god4-word-study-packages-v2",
+          "path": "/data/word-study/chapter-packages/v2/web/index.json",
+          "bytes": 226008
+        }
+      ]
+    }
+  },
+  "unchangedShell122ClientSupportsV2": false,
+  "qualification": "Compatible 126 client preserves prior 125 package graph. New WEB coverage is available offline only after successful online package admission. Explicit previous generation intentionally restores old WEB coverage, without erasing the current generation.",
+  "unchangedShell125NewGenerationSupport": "Not asserted; compatible 126 client installed before new data admission"
+}

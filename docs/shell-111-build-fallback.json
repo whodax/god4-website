@@ -1,0 +1,8 @@
+{
+  "reason": "Restore the original account fallback output for legacy branches without a valid versioned Pages configuration. The Shell 111 branch retains pages_build_output_dir=./dist and its conditional builder.",
+  "before": "dist",
+  "after": "",
+  "buildCommand": "if [ -f tools/build-runtime.cjs ]; then node tools/build-runtime.cjs; fi",
+  "productionDeploymentUnchanged": true,
+  "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9"
+}

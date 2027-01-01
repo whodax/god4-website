@@ -1,0 +1,1380 @@
+[
+  {
+    "context": {
+      "translationId": "kjv",
+      "bookId": "2-corinthians",
+      "chapter": 8,
+      "verse": 14,
+      "verseText": "But by an equality, [that] now at this time your abundance [may be a supply] for their want, that their abundance also may be [a supply] for your want: that there may be equality:"
+    },
+    "records": [
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2443",
+        "language": "greek",
+        "lemma": "ἵνα",
+        "transliteration": "hína",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "compare ); in order that (denoting the purpose or the result)",
+        "morphology": "CONJ",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 0,
+        "surface": "ινα"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2532",
+        "language": "greek",
+        "lemma": "καί",
+        "transliteration": "kaí",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words",
+        "morphology": "CONJ",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 1,
+        "surface": "και"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-NSN",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 2,
+        "surface": "το"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1565",
+        "language": "greek",
+        "lemma": "ἐκεῖνος",
+        "transliteration": "ekeînos",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "that one (or (neuter) thing); often intensified by the article prefixed",
+        "morphology": "D-GPM",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 3,
+        "surface": "εκεινων"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G4051",
+        "language": "greek",
+        "lemma": "περίσσευμα",
+        "transliteration": "perísseuma",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "a surplus, or superabundance",
+        "morphology": "N-NSN",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 4,
+        "surface": "περισσευμα"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1096",
+        "language": "greek",
+        "lemma": "γίνομαι",
+        "transliteration": "gínomai",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to cause to be (\"gen\"-erate), i.e. (reflexively) to become (come into being), used with great latitude (literal, figurative, intensive, etc.)",
+        "morphology": "V-2ADS-3S",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 5,
+        "surface": "γενηται"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1519",
+        "language": "greek",
+        "lemma": "εἰς",
+        "transliteration": "eis",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to or into (indicating the point reached or entered), of place, time, or (figuratively) purpose (result, etc.); also in adverbial phrases",
+        "morphology": "PREP",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 6,
+        "surface": "εις"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3588",
+        "language": "greek",
+        "lemma": "ὁ",
+        "transliteration": "ho",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "the (sometimes to be supplied, at others omitted, in English idiom)",
+        "morphology": "T-ASN",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 7,
+        "surface": "το"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G4771",
+        "language": "greek",
+        "lemma": "σύ",
+        "transliteration": "sý",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "thou",
+        "morphology": "P-2GP",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 8,
+        "surface": "υμων"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G5303",
+        "language": "greek",
+        "lemma": "ὑστέρημα",
+        "transliteration": "hystérēma",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "a deficit; specially, poverty",
+        "morphology": "N-ASN",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 9,
+        "surface": "υστερημα"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G3704",
+        "language": "greek",
+        "lemma": "ὅπως",
+        "transliteration": "hópōs",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "what(-ever) how, i.e. in the manner that (as adverb or conjunction of coincidence, intentional or actual)",
+        "morphology": "ADV",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 10,
+        "surface": "οπως"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G1096",
+        "language": "greek",
+        "lemma": "γίνομαι",
+        "transliteration": "gínomai",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "to cause to be (\"gen\"-erate), i.e. (reflexively) to become (come into being), used with great latitude (literal, figurative, intensive, etc.)",
+        "morphology": "V-2ADS-3S",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 11,
+        "surface": "γενηται"
+      },
+      {
+        "status": "authoritative",
+        "strongsNumber": "G2471",
+        "language": "greek",
+        "lemma": "ἰσότης",
+        "transliteration": "isótēs",
+        "pronunciation": null,
+        "partOfSpeech": null,
+        "definition": "likeness (in condition or proportion); by implication, equity",
+        "morphology": "N-NSF",
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 14,
+        "tokenIndex": 12,
+        "surface": "ισοτης"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "αλλ",
+        "strongsNumber": "G235",
+        "morphology": "CONJ",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 8,
+        "panelTokenIndex": 13,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "εξ",
+        "strongsNumber": "G1537",
+        "morphology": "PREP",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 9,
+        "panelTokenIndex": 14,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "ισοτητος",
+        "strongsNumber": "G2471",
+        "morphology": "N-GSF",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 10,
+        "panelTokenIndex": 15,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "εν",
+        "strongsNumber": "G1722",
+        "morphology": "PREP",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 11,
+        "panelTokenIndex": 16,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "τω",
+        "strongsNumber": "G3588",
+        "morphology": "T-DSM",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 12,
+        "panelTokenIndex": 17,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "νυν",
+        "strongsNumber": "G3568",
+        "morphology": "ADV",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 13,
+        "panelTokenIndex": 18,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "καιρω",
+        "strongsNumber": "G2540",
+        "morphology": "N-DSM",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 14,
+        "panelTokenIndex": 19,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "το",
+        "strongsNumber": "G3588",
+        "morphology": "T-NSN",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 15,
+        "panelTokenIndex": 20,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "υμων",
+        "strongsNumber": "G4771",
+        "morphology": "P-2GP",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 16,
+        "panelTokenIndex": 21,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "περισσευμα",
+        "strongsNumber": "G4051",
+        "morphology": "N-NSN",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 17,
+        "panelTokenIndex": 22,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "εις",
+        "strongsNumber": "G1519",
+        "morphology": "PREP",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 18,
+        "panelTokenIndex": 23,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "το",
+        "strongsNumber": "G3588",
+        "morphology": "T-ASN",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 19,
+        "panelTokenIndex": 24,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "εκεινων",
+        "strongsNumber": "G1565",
+        "morphology": "D-GPM",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 20,
+        "panelTokenIndex": 25,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      },
+      {
+        "status": "authoritative",
+        "language": "greek",
+        "surface": "υστερημα",
+        "strongsNumber": "G5303",
+        "morphology": "N-ASN",
+        "bookId": "2-corinthians",
+        "chapter": 8,
+        "verse": 13,
+        "tokenIndex": 21,
+        "panelTokenIndex": 26,
+        "source": "Robinson-Pierpont Byzantine Textform RP2018, byztxt v3.3.2 (27a45ff1b7be6c17ccbfeac414f3f55732ae8e28), public domain / Unlicense; Strong's Greek Dictionary (1890), Ulrik Petersen XML 1.4 (2007-09-14), Open Scriptures snapshot 0acd2f251c2d35ff8db2dece4e0593979d3ac223, public domain",
+        "adjacentReference": "2 Corinthians 8:13"
+      }
+    ],
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "but",
+        "displayWord": "But",
+        "owners": [
+          13
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "But",
+          "definition": "and nothing more.",
+          "partOfSpeech": "adverb",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "by",
+        "displayWord": "by",
+        "owners": [
+          14,
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "by",
+          "definition": "so as to pass a given point. in reserve; not for immediate use.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "an",
+        "displayWord": "an",
+        "owners": [
+          14,
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "an",
+          "definition": "an associate degree in nursing.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 10,
+        "end": 18,
+        "term": "equality",
+        "displayWord": "equality",
+        "owners": [
+          14,
+          15
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "equality",
+          "definition": "the quality of being the same in quantity or measure or value or status. a state of being essentially equal or equivalent; equally balanced.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "term": "now",
+        "displayWord": "now",
+        "owners": [
+          18
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "now",
+          "definition": "the momentary present. in the historical present; at this point in the narration of a series of past events. in these times.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "at",
+        "displayWord": "at",
+        "owners": [
+          16,
+          17,
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "at",
+          "definition": "100 at equal 1 kip in Laos.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "term": "this",
+        "displayWord": "this",
+        "owners": [
+          16,
+          17,
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "this",
+          "definition": "As a demonstrative pronoun, this denotes something that is present or near in place or time, or something just mentioned, or that is just about to be mentioned. When they heard this, they were pricked in their heart. Acts ii. 37. But know this, that if the good man of the house had known in what watch the thief would come, he would have watched. Matt. xxiv. 43.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "As a demonstrative pronoun, this denotes something that is present or near in place or time, or something just mentioned, or that is just about to be mentioned. When they heard this, they were pricked in their heart. Acts ii. 37. But know this, that if the good man of the house had known in what watch the thief would come, he would have watched. Matt. xxiv. 43.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As an adjective, this has the same demonstrative force as the pronoun, but is followed by a noun; as, this book; this way to town. sometimes as opposed to other or to a second this. See the Note under That, 1. This way and that wavering sails they bend. Pope. A body of this or that denomination is produced. Boyle. Their judgment in this we may not, and in that we need not, follow. Hooker. Consider the arguments which the author had to write this, or to design the other, before you arraign him. Dryden. Thy crimes . . . soon by this or this will end. Addison. years, persons, etc., taken collectively or as a whole. This twenty years have I been with thee.. Gen. xxxi. 38. I have not wept this years; but now My mother comes afresh into my eyes. Dryden.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "context-overlap:+1.25",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "term": "time",
+        "displayWord": "time",
+        "owners": [
+          16,
+          17,
+          19
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "time",
+          "definition": "an instance or single occasion for some event. a period of time considered as a resource under your control and sufficient to accomplish something. an indefinite period (usually marked by specific attributes or activities).",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "term": "your",
+        "displayWord": "your",
+        "owners": [
+          21
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "your",
+          "definition": "The form of the possessive case of the personal pronoun you. refers is not expressed, but implied; as, this book is yours. \"An old fellow of yours.\" Chaucer.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "The form of the possessive case of the personal pronoun you. refers is not expressed, but implied; as, this book is yours. \"An old fellow of yours.\" Chaucer.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 49,
+        "end": 58,
+        "term": "abundance",
+        "displayWord": "abundance",
+        "owners": [
+          20,
+          22
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "abundance",
+          "definition": "the property of a more than adequate quantity or supply. (physics) the ratio of the number of atoms of a specific isotope of an element to the total number of isotopes present. (chemistry) the ratio of the total mass of an element in the earth's crust to the total mass of the earth's crust; expressed as a percentage or in parts per million.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          23
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "for",
+          "definition": "A prefix to verbs, having usually the force of a negative or privative. It often implies also loss, detriment, or destruction, and sometimes it is intensive, meaning utterly, quite thoroughly, as in forbathe.",
+          "partOfSpeech": "",
+          "definitions": [
+            {
+              "text": "A prefix to verbs, having usually the force of a negative or privative. It often implies also loss, detriment, or destruction, and sometimes it is intensive, meaning utterly, quite thoroughly, as in forbathe.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "Cf. Fore, First, Foremost, Forth, Pro-.]",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "In the most general sense, indicating that in consideration of, in view of, or with reference to, which anything is done or takes place.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating the antecedent cause or occasion of an action; the motive or inducement accompanying and prompting to an act or state; the reason of anything; that on account of which a thing is or is done. With fiery eyes sparkling for very wrath. Shak. How to choose dogs for scent or speed. Waller. Now, for so many glorious actions done, For peace at home, and for the public wealth, I mean to crown a bowl for Cæsar's health. Dryden. That which we, for our unworthiness, are afraid to crave, our prayer is, that God, for the worthiness of his Son, would, notwithstanding, vouchsafe to grant. Hooker.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating the remoter and indirect object of an act; the end or final cause with reference to which anything is, acts, serves, or is done. The oak for nothing ill, The osier good for twigs, the poplar for the mill. Spenser. It was young counsel for the persons, and violent counsel for the matters. Bacon. Shall I think the worls was made for one, And men are born for kings, as beasts for men, Not for protection, but to be devoured Dryden. For he writes not for money, nor for praise. Denham.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that in favor of which, or in promoting which, anything is, or is done; hence, in behalf of; in favor of; on the side of; -- opposed to against. We can do nothing against the truth, but for the truth. 2 Cor. xiii. 8. It is for the general good of human society, and consequently of particular persons, to be true and just; and it is for men's health to be temperate. Tillotson. Aristotle is for poetical justice. Dennis.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that toward which the action of anything is directed, or the point toward which motion is made; We sailed from Peru for China and Japan. Bacon.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that on place of or instead of which anything acts or serves, or that to which a substitute, an equivalent, a compensation, or the like, is offered or made; instead of, or place of. And if any mischief follow, then thou shalt give life for life, eye for eye, tooth for tooth, hand for hand, foot for foot. Ex. xxi. 23, 24.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that in the character of or as being which anything is regarded or treated; to be, or as being. We take a falling meteor for a star. Cowley. If a man can be fully assured of anything for a truth, without having examined, what is there that he may not embrace for truLocke. Most of our ingenious young men take up some cried-up English poet for their model. Dryden. But let her go for an ungrateful woman. Philips.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that instead of which something else controls in the performing of an action, or that in spite of which anything is done, occurs, or is; hence, equivalent to notwithstanding, in spite of; -- generally followed by all, aught, anything, etc. The writer will do what she please for all me. Spectator. God's desertion shall, for aught he knows, the next minute supervene. Dr. H. More. For anything that legally appears to the contrary, it may be a contrivance to fright us. Swift.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating the space or time through which an action or state extends; hence, during; in or through the space or time of. For many miles about There 's scarce a bush. Shak. Since, hired for life, thy servile muse sing. prior. To guide the sun's bright chariot for a day. Garth.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that in prevention of which, or through fear of which, anything is done. [Obs.] We 'll have a bib, for spoiling of thy doublet. Beau. & Fl. For, or As for, so far as concerns; as regards; with reference to; -- used parenthetically or independently. See under As. As for me and my house, we will serve the Lord. Josh. xxiv. 15. For me, my stormy voyage at an end, I to the port of death securely tend. Dryden. world, like cutlers' poetry.\" Shak. that; since. [Colloq.] T. Hook. love your daughter.\" Shak. except as sometimes heard in illiterate speech.] -- \"What went ye out for to see\" Luke vii. 25. See To, prep., 4. expressing desire or prayer. \"O for a muse of fire.\" Shak. but for the presence or action of. \"Moral consideration can no way move the sensible appetite, were it not for the will.\" Sir M. Hale.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Because; by reason that; for that; indicating, in Old English, the reason of anything. And for of long that way had walkéd none, The vault was hid with plants and bushes hoar. Fairfax. And Heaven defend your good souls, that you think I will your serious and great business scant, For she with me. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "Since; because; introducing a reason of something before advanced, a cause, motive, explanation, justification, or the like, of an action related or a statement made. It is logically nearly equivalent to since, or because, but connects less closely, and is sometimes used as a very general introduction to something suggested by what has gone before. Give thanks unto the Lord; for he is good; for his mercy endureth forever. Ps. cxxxvi. 1. Heaven doth with us as we with torches do, Not light them for themselves; for if our virtues Did not go forth of us, 't were all alike As if we had them not. Shak. For because, because. [Obs.] \"Nor for because they set less store by their own citizens.\" Robynson (More's Utopia).",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "One who takes, or that which is said on, the affrimative side; that which is said in favor of some one or something; -- the antithesis of against, and commonly used in connection with it. The fors and against. those in favor and those opposed; the pros and the cons; the advantages and the disadvantages. Jane Austen.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [
+            "against",
+            "all for",
+            "as",
+            "as long as",
+            "as proxy for",
+            "as representing",
+            "as things go",
+            "because",
+            "being",
+            "being as how",
+            "cause",
+            "considering"
+          ],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "term": "their",
+        "displayWord": "their",
+        "owners": [
+          25
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "their",
+          "definition": "The possessive case of the personal pronoun they; as, their houses; their country. cultivated. Nothing but the name of zeal appears 'Twixt our best actions and the worst of theirs. Denham.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "The possessive case of the personal pronoun they; as, their houses; their country. cultivated. Nothing but the name of zeal appears 'Twixt our best actions and the worst of theirs. Denham.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "term": "want",
+        "displayWord": "want",
+        "owners": [
+          24,
+          26
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-scopes/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "Robinson-Pierpont RP2018 / Greek at 2 Corinthians 8:13"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "want",
+          "definition": "a state of extreme poverty. the state of needing something that is absent or unavailable. anything that is necessary but lacking.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          0
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "that",
+          "definition": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As an adjective, that has the same demonstrative force as the pronoun, but is followed by a noun. It shall be more tolerable for Sodom and Gomorrah in the day of judgment, than for that city. Matt. x. 15. The woman was made whole from that hour. Matt. ix. 22. the, especially in the phrases that one, that other, which were subsequently corrupted into th'tone, th'tother (now written t'other). Upon a day out riden knightes two . . . That one of them came home, that other not. Chaucer.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a relative pronoun, that is equivalent to who or which, serving to point out, and make definite, a person or thing spoken of, or alluded to, before, and may be either singular or plural. He that reproveth a scorner getteth to himself shame. Prov. ix. 7. A judgment that is equal and impartial must incline to the greater probabilities. Bp. Wilkins. is not properly explanatory or restrictive, who or which (rarely that) is employed; as, the king that (or who) rules well is generally popular; Victoria, who (not that) rules well, enjoys the confidence of her subjects. Ambiguity may in some cases be avoided in the use of that (which is restrictive) instead of who or which, likely to be understood in a coördinating sense. Bain. That was formerly used for that which, as what is now; but such use is now archaic. We speak that we do know, and testify that we have seen. John iii. 11. That I have done it is thyself to wite [blame]. Chaucer. That, as a relative pronoun, cannot be governed by a preposition preceding it, but may be governed by one at the end of the sentence which it commences. The ship that somebody was sailing in. Sir W. Scott. In Old English, that was often used with the demonstratives he, his, him, etc., and the two together had the force of a relative pronoun; thus, that he = who; that his = whose; that him = whom. I saw to-day a corpse yborn to church That now on Monday last I saw him wirche [work]. Chaucer. Formerly, that was used, where we now commonly use which, as a relative pronoun with the demonstrative pronoun that as its antecedent. That that dieth, let it die; and that that is to cut off, let it be cut off. Zech. xi. 9.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a conjunction, that retains much of its force as a demonstrative pronoun. It is used, specifically: -- (a) To introduce a clause employed as the object of the preceding verb, or as the subject or predicate nominative of a verb. She tells them 't is a causeless fantasy, And childish error, that they are afraid. Shak. I have shewed before, that a mere possibility to the contrary, can by no means hinder a thing from being highly credible. Bp. Wilkins. (b) To introduce, a reason or cause; -- equivalent to for that, in that, for the reason that, because. He does hear me; And that he does, I weep. Shak. (c) To introduce a purpose; -- usually followed by may, or might, and frequently preceded by so, in order, to the end, etc. These things I say, that ye might be saved. John v. 34. To the end that he may prolong his days. Deut. xvii. 20. (d) To introduce a consequence, result, or effect; -- usually preceded by so or such, sometimes by that. The birds their notes renew, and bleating herds Attest their joy, that hill and valley rings. Milton. He gazed so long That both his eyes were dazzled. Tennyson. (e) To introduce a clause denoting time; -- equivalent to in which time, at which time, when. So wept Duessa until eventide, That shining lamps in Jove's high course were lit. Spenser. Is not this the day That Hermia should give answer of her choice Shak. (f) In an elliptical sentence to introduce a dependent sentence expressing a wish, or a cause of surprise, indignation, or the like. Ha, cousin Silence, that thou hadst seen that that this knight and I have seen! Shak. O God, that right should thus overcome might! Shak. make them emphatic. To try if that our own be ours or no. Shak. That is sometimes used to connect a clause with a preceding conjunction on which it depends. When he had carried Rome and that we looked For no less spoil than glory. Shak.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As adverb: To such a degree; so; as, he was that frightened he could say nothing. [Archaic or in illiteral use.] All that, everything of that kind; all that sort. With singing, laughing, ogling, and all that. Pope. The rank is but the guinea's stamp, The man's the gowd [gold] for a'that. Burns.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "term": "their",
+        "displayWord": "their",
+        "owners": [
+          3
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "their",
+          "definition": "The possessive case of the personal pronoun they; as, their houses; their country. cultivated. Nothing but the name of zeal appears 'Twixt our best actions and the worst of theirs. Denham.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "The possessive case of the personal pronoun they; as, their houses; their country. cultivated. Nothing but the name of zeal appears 'Twixt our best actions and the worst of theirs. Denham.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "term": "abundance",
+        "displayWord": "abundance",
+        "owners": [
+          2,
+          4
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "abundance",
+          "definition": "the property of a more than adequate quantity or supply. (physics) the ratio of the number of atoms of a specific isotope of an element to the total number of isotopes present. (chemistry) the ratio of the total mass of an element in the earth's crust to the total mass of the earth's crust; expressed as a percentage or in parts per million.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "term": "also",
+        "displayWord": "also",
+        "owners": [
+          1
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "also",
+          "definition": "in addition.",
+          "partOfSpeech": "adverb",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 119,
+        "end": 122,
+        "term": "may",
+        "displayWord": "may",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "may",
+          "definition": "thorny Eurasian shrub of small tree having dense clusters of white to scarlet flowers followed by deep red berries; established as an escape in eastern North America.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 123,
+        "end": 125,
+        "term": "be",
+        "displayWord": "be",
+        "owners": [
+          5
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "be",
+          "definition": "have the quality of being; (copula, used with an adjective or a predicate noun). be identical to; be someone or something. occupy a certain position or area; be somewhere.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 137,
+        "end": 140,
+        "term": "for",
+        "displayWord": "for",
+        "owners": [
+          6
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "for",
+          "definition": "A prefix to verbs, having usually the force of a negative or privative. It often implies also loss, detriment, or destruction, and sometimes it is intensive, meaning utterly, quite thoroughly, as in forbathe.",
+          "partOfSpeech": "",
+          "definitions": [
+            {
+              "text": "A prefix to verbs, having usually the force of a negative or privative. It often implies also loss, detriment, or destruction, and sometimes it is intensive, meaning utterly, quite thoroughly, as in forbathe.",
+              "partOfSpeech": ""
+            },
+            {
+              "text": "Cf. Fore, First, Foremost, Forth, Pro-.]",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "In the most general sense, indicating that in consideration of, in view of, or with reference to, which anything is done or takes place.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating the antecedent cause or occasion of an action; the motive or inducement accompanying and prompting to an act or state; the reason of anything; that on account of which a thing is or is done. With fiery eyes sparkling for very wrath. Shak. How to choose dogs for scent or speed. Waller. Now, for so many glorious actions done, For peace at home, and for the public wealth, I mean to crown a bowl for Cæsar's health. Dryden. That which we, for our unworthiness, are afraid to crave, our prayer is, that God, for the worthiness of his Son, would, notwithstanding, vouchsafe to grant. Hooker.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating the remoter and indirect object of an act; the end or final cause with reference to which anything is, acts, serves, or is done. The oak for nothing ill, The osier good for twigs, the poplar for the mill. Spenser. It was young counsel for the persons, and violent counsel for the matters. Bacon. Shall I think the worls was made for one, And men are born for kings, as beasts for men, Not for protection, but to be devoured Dryden. For he writes not for money, nor for praise. Denham.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that in favor of which, or in promoting which, anything is, or is done; hence, in behalf of; in favor of; on the side of; -- opposed to against. We can do nothing against the truth, but for the truth. 2 Cor. xiii. 8. It is for the general good of human society, and consequently of particular persons, to be true and just; and it is for men's health to be temperate. Tillotson. Aristotle is for poetical justice. Dennis.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that toward which the action of anything is directed, or the point toward which motion is made; We sailed from Peru for China and Japan. Bacon.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that on place of or instead of which anything acts or serves, or that to which a substitute, an equivalent, a compensation, or the like, is offered or made; instead of, or place of. And if any mischief follow, then thou shalt give life for life, eye for eye, tooth for tooth, hand for hand, foot for foot. Ex. xxi. 23, 24.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that in the character of or as being which anything is regarded or treated; to be, or as being. We take a falling meteor for a star. Cowley. If a man can be fully assured of anything for a truth, without having examined, what is there that he may not embrace for truLocke. Most of our ingenious young men take up some cried-up English poet for their model. Dryden. But let her go for an ungrateful woman. Philips.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that instead of which something else controls in the performing of an action, or that in spite of which anything is done, occurs, or is; hence, equivalent to notwithstanding, in spite of; -- generally followed by all, aught, anything, etc. The writer will do what she please for all me. Spectator. God's desertion shall, for aught he knows, the next minute supervene. Dr. H. More. For anything that legally appears to the contrary, it may be a contrivance to fright us. Swift.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating the space or time through which an action or state extends; hence, during; in or through the space or time of. For many miles about There 's scarce a bush. Shak. Since, hired for life, thy servile muse sing. prior. To guide the sun's bright chariot for a day. Garth.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Indicating that in prevention of which, or through fear of which, anything is done. [Obs.] We 'll have a bib, for spoiling of thy doublet. Beau. & Fl. For, or As for, so far as concerns; as regards; with reference to; -- used parenthetically or independently. See under As. As for me and my house, we will serve the Lord. Josh. xxiv. 15. For me, my stormy voyage at an end, I to the port of death securely tend. Dryden. world, like cutlers' poetry.\" Shak. that; since. [Colloq.] T. Hook. love your daughter.\" Shak. except as sometimes heard in illiterate speech.] -- \"What went ye out for to see\" Luke vii. 25. See To, prep., 4. expressing desire or prayer. \"O for a muse of fire.\" Shak. but for the presence or action of. \"Moral consideration can no way move the sensible appetite, were it not for the will.\" Sir M. Hale.",
+              "partOfSpeech": "preposition"
+            },
+            {
+              "text": "Because; by reason that; for that; indicating, in Old English, the reason of anything. And for of long that way had walkéd none, The vault was hid with plants and bushes hoar. Fairfax. And Heaven defend your good souls, that you think I will your serious and great business scant, For she with me. Shak.",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "Since; because; introducing a reason of something before advanced, a cause, motive, explanation, justification, or the like, of an action related or a statement made. It is logically nearly equivalent to since, or because, but connects less closely, and is sometimes used as a very general introduction to something suggested by what has gone before. Give thanks unto the Lord; for he is good; for his mercy endureth forever. Ps. cxxxvi. 1. Heaven doth with us as we with torches do, Not light them for themselves; for if our virtues Did not go forth of us, 't were all alike As if we had them not. Shak. For because, because. [Obs.] \"Nor for because they set less store by their own citizens.\" Robynson (More's Utopia).",
+              "partOfSpeech": "conjunction"
+            },
+            {
+              "text": "One who takes, or that which is said on, the affrimative side; that which is said in favor of some one or something; -- the antithesis of against, and commonly used in connection with it. The fors and against. those in favor and those opposed; the pros and the cons; the advantages and the disadvantages. Jane Austen.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "promotion-without-corroboration",
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [
+            "against",
+            "all for",
+            "as",
+            "as long as",
+            "as proxy for",
+            "as representing",
+            "as things go",
+            "because",
+            "being",
+            "being as how",
+            "cause",
+            "considering"
+          ],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "term": "your",
+        "displayWord": "your",
+        "owners": [
+          8
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "your",
+          "definition": "The form of the possessive case of the personal pronoun you. refers is not expressed, but implied; as, this book is yours. \"An old fellow of yours.\" Chaucer.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "The form of the possessive case of the personal pronoun you. refers is not expressed, but implied; as, this book is yours. \"An old fellow of yours.\" Chaucer.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 1,
+            "reasons": [
+              "original-order-preserved"
+            ],
+            "ambiguous": false
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "term": "want",
+        "displayWord": "want",
+        "owners": [
+          7,
+          9
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "want",
+          "definition": "a state of extreme poverty. the state of needing something that is absent or unavailable. anything that is necessary but lacking.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "term": "that",
+        "displayWord": "that",
+        "owners": [
+          10
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "that",
+          "definition": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+          "partOfSpeech": "pronoun",
+          "definitions": [
+            {
+              "text": "As a demonstrative pronoun (pl. Those), that usually points out, or refers to, a person or thing previously mentioned, or supposed to be understood. That, as a demonstrative, may precede the noun to which it refers; as, that which he has said is true; those in the basket are good apples. The early fame of Gratian was equal to that of the most celebrated princes. Gibbon. merely to a word. It usually follows, but sometimes precedes, the sentence referred to. That be far from thee, to do after this manner, to slay the righteous with the wicked. Gen. xviii. 25. And when Moses heard that, he was content. Lev. x. 20. I will know your business, Harry, that I will. Shak. distinction, and in such cases this, like the Latin hic and French ceci, generally refers to that which is nearer, and that, like Latin ille and French cela, to that which is more remote. When they refer to foreign words or phrases, this generally refers to the latter, and that to the former. Two principles in human nature reign; Self-love, to urge, and Reason, to restrain; Nor this a good, nor that a bad we call. Pope. If the Lord will, we shall live, and do this or that. James iv. 16.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As an adjective, that has the same demonstrative force as the pronoun, but is followed by a noun. It shall be more tolerable for Sodom and Gomorrah in the day of judgment, than for that city. Matt. x. 15. The woman was made whole from that hour. Matt. ix. 22. the, especially in the phrases that one, that other, which were subsequently corrupted into th'tone, th'tother (now written t'other). Upon a day out riden knightes two . . . That one of them came home, that other not. Chaucer.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a relative pronoun, that is equivalent to who or which, serving to point out, and make definite, a person or thing spoken of, or alluded to, before, and may be either singular or plural. He that reproveth a scorner getteth to himself shame. Prov. ix. 7. A judgment that is equal and impartial must incline to the greater probabilities. Bp. Wilkins. is not properly explanatory or restrictive, who or which (rarely that) is employed; as, the king that (or who) rules well is generally popular; Victoria, who (not that) rules well, enjoys the confidence of her subjects. Ambiguity may in some cases be avoided in the use of that (which is restrictive) instead of who or which, likely to be understood in a coördinating sense. Bain. That was formerly used for that which, as what is now; but such use is now archaic. We speak that we do know, and testify that we have seen. John iii. 11. That I have done it is thyself to wite [blame]. Chaucer. That, as a relative pronoun, cannot be governed by a preposition preceding it, but may be governed by one at the end of the sentence which it commences. The ship that somebody was sailing in. Sir W. Scott. In Old English, that was often used with the demonstratives he, his, him, etc., and the two together had the force of a relative pronoun; thus, that he = who; that his = whose; that him = whom. I saw to-day a corpse yborn to church That now on Monday last I saw him wirche [work]. Chaucer. Formerly, that was used, where we now commonly use which, as a relative pronoun with the demonstrative pronoun that as its antecedent. That that dieth, let it die; and that that is to cut off, let it be cut off. Zech. xi. 9.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As a conjunction, that retains much of its force as a demonstrative pronoun. It is used, specifically: -- (a) To introduce a clause employed as the object of the preceding verb, or as the subject or predicate nominative of a verb. She tells them 't is a causeless fantasy, And childish error, that they are afraid. Shak. I have shewed before, that a mere possibility to the contrary, can by no means hinder a thing from being highly credible. Bp. Wilkins. (b) To introduce, a reason or cause; -- equivalent to for that, in that, for the reason that, because. He does hear me; And that he does, I weep. Shak. (c) To introduce a purpose; -- usually followed by may, or might, and frequently preceded by so, in order, to the end, etc. These things I say, that ye might be saved. John v. 34. To the end that he may prolong his days. Deut. xvii. 20. (d) To introduce a consequence, result, or effect; -- usually preceded by so or such, sometimes by that. The birds their notes renew, and bleating herds Attest their joy, that hill and valley rings. Milton. He gazed so long That both his eyes were dazzled. Tennyson. (e) To introduce a clause denoting time; -- equivalent to in which time, at which time, when. So wept Duessa until eventide, That shining lamps in Jove's high course were lit. Spenser. Is not this the day That Hermia should give answer of her choice Shak. (f) In an elliptical sentence to introduce a dependent sentence expressing a wish, or a cause of surprise, indignation, or the like. Ha, cousin Silence, that thou hadst seen that that this knight and I have seen! Shak. O God, that right should thus overcome might! Shak. make them emphatic. To try if that our own be ours or no. Shak. That is sometimes used to connect a clause with a preceding conjunction on which it depends. When he had carried Rome and that we looked For no less spoil than glory. Shak.",
+              "partOfSpeech": "pronoun"
+            },
+            {
+              "text": "As adverb: To such a degree; so; as, he was that frightened he could say nothing. [Archaic or in illiteral use.] All that, everything of that kind; all that sort. With singing, laughing, ogling, and all that. Pope. The rank is but the guinea's stamp, The man's the gowd [gold] for a'that. Burns.",
+              "partOfSpeech": "pronoun"
+            }
+          ],
+          "senseSelection": {
+            "selectedIndex": 0,
+            "confidence": 0,
+            "reasons": [
+              "insufficient-margin-or-evidence",
+              "ambiguity-exposed",
+              "original-order-preserved"
+            ],
+            "ambiguous": true
+          },
+          "relatedWords": [],
+          "source": "Webster’s Unabridged Dictionary and Moby Thesaurus II"
+        }
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "term": "there",
+        "displayWord": "there",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "there",
+          "definition": "a location other than here; that place; location, medial pronoun; demonstrative pronoun, location; quantifier: demonstrative determiner, distal; demonstrative pronoun, location; quantifier: demonstrative determiner, singular, distal. in or at that place or location. in that matter; in that respect; on that point.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 163,
+        "end": 166,
+        "term": "may",
+        "displayWord": "may",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "may",
+          "definition": "thorny Eurasian shrub of small tree having dense clusters of white to scarlet flowers followed by deep red berries; established as an escape in eastern North America.",
+          "partOfSpeech": "noun",
+          "relatedWords": [],
+          "source": "Open English Wordnet"
+        }
+      },
+      {
+        "start": 167,
+        "end": 169,
+        "term": "be",
+        "displayWord": "be",
+        "owners": [
+          11
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "be",
+          "definition": "have the quality of being; (copula, used with an adjective or a predicate noun). be identical to; be someone or something. occupy a certain position or area; be somewhere.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      },
+      {
+        "start": 170,
+        "end": 178,
+        "term": "equality",
+        "displayWord": "equality",
+        "owners": [
+          12
+        ],
+        "evidence": [
+          "/data/word-study/alignment/kjv-anchored/NOTICE.md"
+        ],
+        "evidenceTitles": [
+          "KJV / CrossWire positions with verified KJV wording"
+        ],
+        "explanation": {
+          "status": "available",
+          "word": "equality",
+          "definition": "the quality of being the same in quantity or measure or value or status. a state of being essentially equal or equivalent; equally balanced.",
+          "partOfSpeech": "",
+          "relatedWords": [],
+          "source": "Open English Wordnet · Context uncertain"
+        }
+      }
+    ],
+    "sourceLedger": "docs/shell-99-kjv-adjudication.md"
+  }
+]

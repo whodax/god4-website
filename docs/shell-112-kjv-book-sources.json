@@ -1,0 +1,1071 @@
+{
+  "acceptedBaseline": {
+    "runtime": "40b804cab3983efafd4eb4e9dd65ae62dbc55ca4",
+    "documentation": "cae40e7b552777eda79793ade04ea005ff8bf49d",
+    "physicalAcceptance": "Both Android checks confirmed by the owner on December 4, 2026"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Zech.xml": "2e287c8d0e0abd3bf601eb8ef9b4ee6ca3ae12cf36c0ed1612a7dcca54a2e777",
+      "Ezra.xml": "fb28ff697d0ee17eba5b4db47fb7261ee1870cea0d5701bfc77c9e28d4138129",
+      "Neh.xml": "be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    },
+    "publishedTranslatorNotes": {
+      "zechariah": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/zec.pdf",
+      "ezra": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/ezr.pdf",
+      "nehemiah": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/neh.pdf"
+    }
+  },
+  "versification": {
+    "zechariah": [
+      "KJV 1:18–21 to Masoretic 2:1–4",
+      "KJV 2:1–13 to Masoretic 2:5–17"
+    ],
+    "nehemiah": [
+      "KJV 4:1–6 to Masoretic 3:33–38",
+      "KJV 4:7–23 to Masoretic 4:1–17",
+      "KJV 7:68 is absent from the installed reading",
+      "KJV 7:69–73 to Masoretic 7:68–72 with full ordered-token verification",
+      "KJV 9:38 to Masoretic 10:1",
+      "KJV 10:1–39 to Masoretic 10:2–40"
+    ],
+    "ezra": [
+      "Aramaic from 4:8 through 6:18 and from 7:12 through 7:26",
+      "Hebrew in 4:7, 6:19 and 7:27 immediately outside the respective Aramaic blocks"
+    ]
+  },
+  "separateWitness": {
+    "reference": "Nehemiah 7:68",
+    "source": "Hebrew witness published by Chabad.org",
+    "url": "https://www.chabad.org/library/bible_cdo/aid/16514/jewish/Chapter-7.htm",
+    "comparisons": [
+      "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf#page=1263",
+      "https://classic.net.bible.org/verse.php?book=Neh&chapter=7&verse=68"
+    ],
+    "manuscriptDiscussion": "https://doi.org/10.48628/CMWP.2025.4.112640",
+    "morphology": "The pinned MorphHB Ezra 2:66 contains the same consonants and morpheme sequence. Nehemiah pointing and display text follow its own published witness.",
+    "sha256": "169d4cf6f99587e7e15b5c5f4e3c812f0c53872b2dd262f8a27a9199a319a950",
+    "scope": "KJV only; 9 Hebrew positions, 14 English occurrences"
+  },
+  "interpretiveClause": {
+    "reference": "Nehemiah 4:23 (Masoretic 4:17)",
+    "comparison": "https://ebible.org/pdf/latVUC/latVUC_NEH.pdf#page=17",
+    "decision": "The Vulgate helps explain the KJV reading about undressing for washing. The installed Hebrew has a difficult phrase involving a weapon and water. The five English words in the washing clause have contextual explanations without gold ownership."
+  },
+  "alternateReadings": [
+    {
+      "reference": "Nehemiah 12:9",
+      "id": "wlc-nehemiah-12-9-qere",
+      "position": 1,
+      "witnessLength": 5,
+      "installed": [
+        "ו/ענו",
+        "H6042",
+        "HC/Np",
+        "hebrew"
+      ],
+      "alternate": [
+        "וְ/עֻנִּ֧י",
+        "H6042",
+        "HC/Np",
+        "hebrew"
+      ],
+      "english": [
+        [
+          15,
+          18,
+          "and"
+        ],
+        [
+          19,
+          23,
+          "Unni"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L5057",
+      "detail": "Nehemiah 12:9, Masoretic qere, MorphHB 16ZT8"
+    },
+    {
+      "reference": "Nehemiah 12:14",
+      "id": "wlc-nehemiah-12-14-qere",
+      "position": 0,
+      "witnessLength": 4,
+      "installed": [
+        "ל/מלוכי",
+        "H4409",
+        "HR/Np",
+        "hebrew"
+      ],
+      "alternate": [
+        "לִ/מְלִ֨יכוּ֙",
+        "H4409",
+        "HR/Np",
+        "hebrew"
+      ],
+      "english": [
+        [
+          0,
+          2,
+          "Of"
+        ],
+        [
+          3,
+          9,
+          "Melicu"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L5099",
+      "detail": "Nehemiah 12:14, Masoretic qere, MorphHB 16mHM"
+    },
+    {
+      "reference": "Nehemiah 12:16",
+      "id": "wlc-nehemiah-12-16-qere",
+      "position": 0,
+      "witnessLength": 4,
+      "installed": [
+        "ל/עדיא",
+        "H5714",
+        "HR/Np",
+        "hebrew"
+      ],
+      "alternate": [
+        "לְ/עִדּ֥וֹא",
+        "H5714",
+        "HR/Np",
+        "hebrew"
+      ],
+      "english": [
+        [
+          0,
+          2,
+          "Of"
+        ],
+        [
+          3,
+          7,
+          "Iddo"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L5111",
+      "detail": "Nehemiah 12:16, Masoretic qere, MorphHB 16rRa"
+    },
+    {
+      "reference": "Nehemiah 7:52",
+      "id": "wlc-nehemiah-7-52-qere",
+      "position": 5,
+      "witnessLength": 6,
+      "installed": [
+        "נפושסים",
+        "H5300",
+        "HNgmpa",
+        "hebrew"
+      ],
+      "alternate": [
+        "נְפִֽישְׁסִֽים",
+        "H5304",
+        "HNgmpa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          63,
+          74,
+          "Nephishesim"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L2927",
+      "detail": "Nehemiah 7:52, Masoretic qere, MorphHB 16t2f"
+    },
+    {
+      "reference": "Nehemiah 11:17",
+      "id": "wlc-nehemiah-11-17-qere",
+      "position": 20,
+      "witnessLength": 21,
+      "installed": [
+        "ידיתון",
+        "H3038",
+        "HNp",
+        "hebrew"
+      ],
+      "alternate": [
+        "יְדוּתֽוּן",
+        "H3038",
+        "HNp",
+        "hebrew"
+      ],
+      "english": [
+        [
+          225,
+          227,
+          "of"
+        ],
+        [
+          228,
+          236,
+          "Jeduthun"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L4826",
+      "detail": "Nehemiah 11:17, Masoretic qere, MorphHB 16v9T"
+    },
+    {
+      "reference": "Nehemiah 4:13",
+      "id": "wlc-nehemiah-4-13-qere",
+      "position": 5,
+      "witnessLength": 14,
+      "installed": [
+        "ב/צחחיים",
+        "H6708",
+        "HRd/Ncmpa",
+        "hebrew"
+      ],
+      "alternate": [
+        "בַּ/צְּחִיחִ֑ים",
+        "H6706",
+        "HRd/Ncmpa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          59,
+          61,
+          "on"
+        ],
+        [
+          62,
+          65,
+          "the"
+        ],
+        [
+          66,
+          72,
+          "higher"
+        ],
+        [
+          73,
+          79,
+          "places"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L1580",
+      "detail": "Nehemiah 4:13 (Hebrew 4:7), Masoretic qere, MorphHB 16j2a"
+    },
+    {
+      "reference": "Nehemiah 5:9",
+      "id": "wlc-nehemiah-5-9-qere",
+      "position": 0,
+      "witnessLength": 14,
+      "installed": [
+        "ו/יאמר",
+        "H559",
+        "HC/Vqw3ms",
+        "hebrew"
+      ],
+      "alternate": [
+        "וָ/אוֹמַ֕ר",
+        "H559",
+        "HC/Vqw1cs",
+        "hebrew"
+      ],
+      "english": [
+        [
+          0,
+          4,
+          "Also"
+        ],
+        [
+          5,
+          6,
+          "I"
+        ],
+        [
+          7,
+          11,
+          "said"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L1882",
+      "detail": "Nehemiah 5:9, Masoretic qere, MorphHB 16TmV"
+    },
+    {
+      "reference": "Nehemiah 7:3",
+      "id": "wlc-nehemiah-7-3-qere",
+      "position": 0,
+      "witnessLength": 24,
+      "installed": [
+        "ו/יאמר",
+        "H559",
+        "HC/Vqw3ms",
+        "hebrew"
+      ],
+      "alternate": [
+        "וָ/אֹמַ֣ר",
+        "H559",
+        "HC/Vqw1cs",
+        "hebrew"
+      ],
+      "english": [
+        [
+          0,
+          3,
+          "And"
+        ],
+        [
+          4,
+          5,
+          "I"
+        ],
+        [
+          6,
+          10,
+          "said"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L2443",
+      "detail": "Nehemiah 7:3, Masoretic qere, MorphHB 16EAA"
+    },
+    {
+      "reference": "Nehemiah 3:15",
+      "id": "wlc-nehemiah-3-15-qere",
+      "position": 14,
+      "witnessLength": 29,
+      "installed": [
+        "ו/יעמידו",
+        "H5975",
+        "HC/Vhi3mp",
+        "hebrew"
+      ],
+      "alternate": [
+        "וְ/יַעֲמִיד֙",
+        "H5975",
+        "HC/Vhi3ms",
+        "hebrew"
+      ],
+      "english": [
+        [
+          126,
+          129,
+          "and"
+        ],
+        [
+          130,
+          133,
+          "set"
+        ],
+        [
+          134,
+          136,
+          "up"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L1123",
+      "detail": "Nehemiah 3:15, Masoretic qere, MorphHB 16BYi"
+    },
+    {
+      "reference": "Nehemiah 3:30",
+      "id": "wlc-nehemiah-3-30-qere",
+      "position": 0,
+      "witnessLength": 18,
+      "installed": [
+        "אחר/י",
+        "H310",
+        "HR/Sp1cs",
+        "hebrew"
+      ],
+      "alternate": [
+        "אַחֲרָ֨י/ו",
+        "H310",
+        "HR/Sp3ms",
+        "hebrew"
+      ],
+      "english": [
+        [
+          0,
+          5,
+          "After"
+        ],
+        [
+          6,
+          9,
+          "him"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L1342",
+      "detail": "Nehemiah 3:30, Masoretic qere, MorphHB 16Y6k"
+    },
+    {
+      "reference": "Nehemiah 3:31",
+      "id": "wlc-nehemiah-3-31-qere",
+      "position": 0,
+      "witnessLength": 15,
+      "installed": [
+        "אחרי",
+        "H310",
+        "HR",
+        "hebrew"
+      ],
+      "alternate": [
+        "אַחֲרָ֣י/ו",
+        "H310",
+        "HR/Sp3ms",
+        "hebrew"
+      ],
+      "english": [
+        [
+          0,
+          5,
+          "After"
+        ],
+        [
+          6,
+          9,
+          "him"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Neh.xml#L1361",
+      "detail": "Nehemiah 3:31, Masoretic qere, MorphHB 166R1"
+    },
+    {
+      "reference": "Ezra 2:46",
+      "id": "wlc-ezra-2-46-qere",
+      "position": 3,
+      "witnessLength": 6,
+      "installed": [
+        "שמלי",
+        "H8073",
+        "HNp",
+        "hebrew"
+      ],
+      "alternate": [
+        "שַׁלְמַ֖י",
+        "H8014",
+        "HNp",
+        "hebrew"
+      ],
+      "english": [
+        [
+          39,
+          46,
+          "Shalmai"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L930",
+      "detail": "Ezra 2:46, Masoretic qere, MorphHB 15Sjh"
+    },
+    {
+      "reference": "Ezra 2:50",
+      "id": "wlc-ezra-2-50-mehunim-qere",
+      "position": 3,
+      "witnessLength": 6,
+      "installed": [
+        "מעינים",
+        "H4586",
+        "HNgmpa",
+        "hebrew"
+      ],
+      "alternate": [
+        "מְעוּנִ֖ים",
+        "H4586",
+        "HNgmpa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          39,
+          46,
+          "Mehunim"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L954",
+      "detail": "Ezra 2:50, Masoretic qere, MorphHB 15Abd"
+    },
+    {
+      "reference": "Ezra 2:50",
+      "id": "wlc-ezra-2-50-nephusim-qere",
+      "position": 5,
+      "witnessLength": 6,
+      "installed": [
+        "נפיסים",
+        "H5304",
+        "HNgmpa",
+        "hebrew"
+      ],
+      "alternate": [
+        "נְפוּסִֽים",
+        "H5304",
+        "HNgmpa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          64,
+          72,
+          "Nephusim"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L956",
+      "detail": "Ezra 2:50, Masoretic qere, MorphHB 15gMU"
+    },
+    {
+      "reference": "Ezra 3:3",
+      "id": "wlc-ezra-3-3-qere",
+      "position": 9,
+      "witnessLength": 16,
+      "installed": [
+        "ו/יעל",
+        "H5927",
+        "HC/Vhw3ms",
+        "hebrew"
+      ],
+      "alternate": [
+        "וַ/יַּעֲל֨וּ",
+        "H5927",
+        "HC/Vhw3mp",
+        "hebrew"
+      ],
+      "english": [
+        [
+          106,
+          109,
+          "and"
+        ],
+        [
+          110,
+          114,
+          "they"
+        ],
+        [
+          115,
+          122,
+          "offered"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L1232",
+      "detail": "Ezra 3:3, Masoretic plural qere, MorphHB 156Tj"
+    },
+    {
+      "reference": "Ezra 4:2",
+      "id": "wlc-ezra-4-2-qere",
+      "position": 14,
+      "witnessLength": 25,
+      "installed": [
+        "ו/לא",
+        "H3808",
+        "HC/Tn",
+        "hebrew"
+      ],
+      "alternate": [
+        "וְ/ל֣/וֹ",
+        null,
+        "HC/R/Sp3ms",
+        "hebrew"
+      ],
+      "english": [
+        [
+          140,
+          143,
+          "and"
+        ],
+        [
+          160,
+          164,
+          "unto"
+        ],
+        [
+          165,
+          168,
+          "him"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L1469",
+      "detail": "Ezra 4:2, Masoretic qere, MorphHB 15ozy"
+    },
+    {
+      "reference": "Ezra 4:9",
+      "id": "wlc-ezra-4-9-qere",
+      "position": 15,
+      "witnessLength": 17,
+      "installed": [
+        "ד/הוא",
+        "H1768",
+        "ATr/Ta",
+        "aramaic"
+      ],
+      "alternate": [
+        "דֶּהָיֵ֖/א",
+        "H1723",
+        "ANgmpd/Td",
+        "aramaic"
+      ],
+      "english": [
+        [
+          211,
+          214,
+          "the"
+        ],
+        [
+          215,
+          224,
+          "Dehavites"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L1595",
+      "detail": "Ezra 4:9, Masoretic Aramaic qere, MorphHB 15QHV"
+    },
+    {
+      "reference": "Ezra 5:12",
+      "id": "wlc-ezra-5-12-qere",
+      "position": 13,
+      "witnessLength": 20,
+      "installed": [
+        "כסדי/א",
+        "H3679",
+        "ANgmpd/Td",
+        "aramaic"
+      ],
+      "alternate": [
+        "כַּסְדָּאָ֑/ה",
+        "H3679",
+        "ANgmsd/Td",
+        "aramaic"
+      ],
+      "english": [
+        [
+          136,
+          139,
+          "the"
+        ],
+        [
+          140,
+          148,
+          "Chaldean"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L2090",
+      "detail": "Ezra 5:12, Masoretic singular Aramaic qere, MorphHB 15mxT"
+    },
+    {
+      "reference": "Ezra 6:17",
+      "id": "wlc-ezra-6-17-qere",
+      "position": 14,
+      "witnessLength": 23,
+      "installed": [
+        "ל/חטיא",
+        "H2409",
+        "AR/Vpc",
+        "aramaic"
+      ],
+      "alternate": [
+        "לְ/חַטָּאָ֤ה",
+        "H2402",
+        "AR/Vpc",
+        "aramaic"
+      ],
+      "english": [
+        [
+          114,
+          117,
+          "for"
+        ],
+        [
+          118,
+          119,
+          "a"
+        ],
+        [
+          120,
+          123,
+          "sin"
+        ],
+        [
+          124,
+          132,
+          "offering"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L2530",
+      "detail": "Ezra 6:17, Masoretic Aramaic qere, MorphHB 15Upn"
+    },
+    {
+      "reference": "Ezra 8:17",
+      "id": "wlc-ezra-8-17-command-qere",
+      "position": 0,
+      "witnessLength": 22,
+      "installed": [
+        "ו/אוצא/ה",
+        "H3318",
+        "HC/Vhw1cs/Sh",
+        "hebrew"
+      ],
+      "alternate": [
+        "וָ/אֲצַוֶּ֤ה",
+        "H6680",
+        "HC/Vpw1cs",
+        "hebrew"
+      ],
+      "english": [
+        [
+          16,
+          20,
+          "with"
+        ],
+        [
+          21,
+          32,
+          "commandment"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L3246",
+      "detail": "Ezra 8:17, Masoretic qere, MorphHB 15D5E"
+    },
+    {
+      "reference": "Ezra 8:17",
+      "id": "wlc-ezra-8-17-servants-qere",
+      "position": 14,
+      "witnessLength": 22,
+      "installed": [
+        "ה/נתונים",
+        "H5411",
+        "HTd/Vqsmpa",
+        "hebrew"
+      ],
+      "alternate": [
+        "הַ/נְּתִינִים֙",
+        "H5411",
+        "HTd/Ncmpa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          146,
+          149,
+          "the"
+        ],
+        [
+          150,
+          159,
+          "Nethinims"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L3258",
+      "detail": "Ezra 8:17, Masoretic qere, MorphHB 15x1h"
+    },
+    {
+      "reference": "Ezra 10:2",
+      "id": "wlc-ezra-10-2-qere",
+      "position": 5,
+      "witnessLength": 22,
+      "installed": [
+        "עולם",
+        "H5867",
+        "HNp",
+        "hebrew"
+      ],
+      "alternate": [
+        "עֵילָם֙",
+        "H5867",
+        "HNp",
+        "hebrew"
+      ],
+      "english": [
+        [
+          55,
+          59,
+          "Elam"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L3888",
+      "detail": "Ezra 10:2, Masoretic qere, MorphHB 15GwE"
+    },
+    {
+      "reference": "Ezra 10:12",
+      "id": "wlc-ezra-10-12-qere",
+      "position": 7,
+      "witnessLength": 10,
+      "installed": [
+        "כ/דברי/ך",
+        "H1697",
+        "HR/Ncmpc/Sp2ms",
+        "hebrew"
+      ],
+      "alternate": [
+        "כִּ/דְבָרְ/ךָ֥",
+        "H1697",
+        "HR/Ncmsc/Sp2ms",
+        "hebrew"
+      ],
+      "english": [
+        [
+          63,
+          65,
+          "As"
+        ],
+        [
+          66,
+          70,
+          "thou"
+        ],
+        [
+          71,
+          75,
+          "hast"
+        ],
+        [
+          76,
+          80,
+          "said"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L4052",
+      "detail": "Ezra 10:12, Masoretic qere, MorphHB 15Kbe"
+    },
+    {
+      "reference": "Ezra 10:29",
+      "id": "wlc-ezra-10-29-qere",
+      "position": 7,
+      "witnessLength": 8,
+      "installed": [
+        "ירמות",
+        "H3406",
+        "HNp",
+        "hebrew"
+      ],
+      "alternate": [
+        "וְ/רָמֽוֹת",
+        "H3406",
+        "HC/Np",
+        "hebrew"
+      ],
+      "english": [
+        [
+          76,
+          79,
+          "and"
+        ],
+        [
+          80,
+          86,
+          "Ramoth"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L4282",
+      "detail": "Ezra 10:29, Masoretic qere, MorphHB 15SCH"
+    },
+    {
+      "reference": "Ezra 10:35",
+      "id": "wlc-ezra-10-35-qere",
+      "position": 2,
+      "witnessLength": 3,
+      "installed": [
+        "כלהי",
+        "H3622",
+        "HNp",
+        "hebrew"
+      ],
+      "alternate": [
+        "כְּלֽוּהוּ",
+        "H3622",
+        "HNp",
+        "hebrew"
+      ],
+      "english": [
+        [
+          18,
+          25,
+          "Chelluh"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L4338",
+      "detail": "Ezra 10:35, Masoretic qere, MorphHB 15wi3"
+    },
+    {
+      "reference": "Ezra 10:44",
+      "id": "wlc-ezra-10-44-qere",
+      "position": 2,
+      "witnessLength": 10,
+      "installed": [
+        "נשא/י",
+        "H5375",
+        "HVqp3ms/Sp1cs",
+        "hebrew"
+      ],
+      "alternate": [
+        "נָשְׂא֖וּ",
+        "H5375",
+        "HVqp3cp",
+        "hebrew"
+      ],
+      "english": [
+        [
+          10,
+          13,
+          "had"
+        ],
+        [
+          14,
+          19,
+          "taken"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Ezra.xml#L4389",
+      "detail": "Ezra 10:44, Masoretic qere, MorphHB 15wX7"
+    },
+    {
+      "reference": "Zechariah 4:2",
+      "id": "wlc-zechariah-4-2-qere",
+      "position": 5,
+      "witnessLength": 24,
+      "installed": [
+        "ו/יאמר",
+        "H559",
+        "HC/Vqw3ms",
+        "hebrew"
+      ],
+      "alternate": [
+        "וָ/אֹמַ֡ר",
+        "H559",
+        "HC/Vqw1cs",
+        "hebrew"
+      ],
+      "english": [
+        [
+          35,
+          38,
+          "And"
+        ],
+        [
+          39,
+          40,
+          "I"
+        ],
+        [
+          41,
+          45,
+          "said"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Zech.xml#L1040",
+      "detail": "Zechariah 4:2, Masoretic qere, MorphHB 38CVM"
+    },
+    {
+      "reference": "Zechariah 11:2",
+      "id": "wlc-zechariah-11-2-qere",
+      "position": 14,
+      "witnessLength": 15,
+      "installed": [
+        "ה/בצור",
+        "H1208",
+        "HTd/Vqsmsa",
+        "hebrew"
+      ],
+      "alternate": [
+        "הַ/בָּצִֽיר",
+        "H1219",
+        "HTd/Ncmsa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          118,
+          121,
+          "the"
+        ],
+        [
+          122,
+          129,
+          "vintage"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Zech.xml#L2607",
+      "detail": "Zechariah 11:2, Masoretic qere, MorphHB 38ckH"
+    },
+    {
+      "reference": "Zechariah 14:6",
+      "id": "wlc-zechariah-14-6-qere",
+      "position": 7,
+      "witnessLength": 8,
+      "installed": [
+        "יקפאו/ן",
+        "H7087",
+        "HVqi3mp/Sn",
+        "hebrew"
+      ],
+      "alternate": [
+        "וְ/קִפָּאֽוֹן",
+        "H7087",
+        "HC/Ncmsa",
+        "hebrew"
+      ],
+      "english": [
+        [
+          82,
+          86,
+          "dark"
+        ]
+      ],
+      "source": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Zech.xml#L3329",
+      "detail": "Zechariah 14:6, Masoretic qere, MorphHB 38eb2"
+    }
+  ],
+  "packets": {
+    "zechariah": {
+      "sha256": "0960fba2191d16a04a031efc7ec441d2745f16ba244091bc19a97ddb421d043a",
+      "authoredReviewSha256": "9a3d8188ec3ea32b78aa1a0833329897b0adcb6f39b42b955993a2b4bfe680d7",
+      "verses": 211,
+      "positionedOet": 211,
+      "positionedMacula": 203,
+      "hebrew": 211,
+      "aramaic": 0,
+      "mixed": 0
+    },
+    "ezra": {
+      "sha256": "e7dc80808f8d486572f4903249f93523c782984d477e965f0cb7a390b06150e2",
+      "authoredReviewSha256": "4730905b5997fd47be177d2b92d95a7ce0115a35152e3c5693ad6ace71ba8168",
+      "verses": 280,
+      "positionedOet": 275,
+      "positionedMacula": 239,
+      "hebrew": 213,
+      "aramaic": 67,
+      "mixed": 0
+    },
+    "nehemiah": {
+      "sha256": "c8ae6d07a8f51b35c25712313d450936b50896b795fcd4f14d4544cf26174540",
+      "authoredReviewSha256": "37bd3c4081743c82552814136a4ce96084b64250528c99bfba181e71de424395",
+      "verses": 406,
+      "positionedOet": 379,
+      "positionedMacula": 361,
+      "hebrew": 406,
+      "aramaic": 0,
+      "mixed": 0
+    }
+  },
+  "reviewIntegrity": "The ordered token fingerprints include the exact KJV verse plus native surface, identifier, morphology and language. OET and MACULA share source ancestry. JPS is an independent English translation. Independent qualified human linguistic review remains tracked in Issue #132."
+}

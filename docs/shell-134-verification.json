@@ -1,0 +1,160 @@
+{
+  "runtime": "12d98a54af9ed8b58351b1adbc0ba19ba28899e8",
+  "preview": "https://8380fe5d.god4-us.pages.dev",
+  "deploymentId": "8380fe5d-f892-42f5-a9fe-9a8d2b25f5c9",
+  "verification": {
+    "focusedUnit": 95,
+    "localBrowser": 28,
+    "hostedBrowser": 15,
+    "localMs": 130520,
+    "hostedMs": 65194,
+    "assetValidation": true,
+    "verifiedHostedBodies": 17377,
+    "compatibilityRedirects": 1023,
+    "developmentRoutes": [
+      {
+        "path": "/tools/dra-vulgate-shell-134-judith.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-shell-134-wisdom.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-shell-134-2-maccabees.decisions.txt",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-reference-overrides.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tools/dra-vulgate-batch-pins.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/docs/shell-134-catholic-inventory.json",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/tests/word-study-shell-132.spec.js",
+        "status": 404,
+        "customBody": true
+      },
+      {
+        "path": "/credit-usage.csv",
+        "status": 404,
+        "customBody": true
+      }
+    ],
+    "kjvVerses": 31102,
+    "kjvEligible": 763715,
+    "retainedCompactPackages": 1194,
+    "retainedCatholicRows": 1415,
+    "legacyDraSelections": 2424,
+    "reproducedCatholicPackages": 105
+  },
+  "performance": {
+    "startupCeiling": 290914,
+    "samples": [
+      {
+        "title": "Catholic chapter is lazy and reused on the second Word Study interaction",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 635,
+          "warmMs": 139,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 5353,
+              "decoded": 20024
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/philemon/1-e6946d598708b754.json",
+              "compressed": 8926,
+              "decoded": 25980
+            }
+          ]
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 300px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 282532,
+          "eager": 0
+        }
+      },
+      {
+        "title": "Catholic-enabled build stays within startup budget at 844px",
+        "name": "startup.json",
+        "data": {
+          "decoded": 284340,
+          "eager": 0
+        }
+      },
+      {
+        "title": "2 Maccabees lazily loads and reuses the Latin chapter package",
+        "name": "chapter-interaction.json",
+        "data": {
+          "coldMs": 536,
+          "warmMs": 142,
+          "resources": [
+            {
+              "name": "/data/word-study/chapter-packages/catholic/index.json",
+              "compressed": 5353,
+              "decoded": 20024
+            },
+            {
+              "name": "/data/word-study/chapter-packages/catholic/2-maccabees/12-bd831a049185a0a5.json",
+              "compressed": 16726,
+              "decoded": 50576
+            }
+          ]
+        }
+      }
+    ],
+    "buildSeconds": 63.5821189
+  },
+  "capacity": {
+    "output": 17380,
+    "staticAssets": 17377,
+    "controls": [
+      "_headers",
+      "_routes.json",
+      "_redirects"
+    ],
+    "headroom": 2620,
+    "allCatholicChaptersProjection": 18609
+  },
+  "optionalLocalCheckpoint": {
+    "1-maccabees": {
+      "verses": 24,
+      "eligible": 568,
+      "sha256": "cdefd76d0c5406dc96fefa0389068937c0235ad74455888cdaec89d407384782"
+    },
+    "sirach": {
+      "verses": 24,
+      "eligible": 449,
+      "sha256": "2f3c50bcfdf27ec4d8d04053f1bc5b586afb132d174c3ba539fbb5209b4fc513"
+    }
+  },
+  "production": {
+    "sharedBuildOutput": "",
+    "restored": true,
+    "buildCommandPreserved": true,
+    "rootPreserved": true,
+    "productionBranch": "main",
+    "productionDeployment": "bce66f94-ae16-4e66-a514-125c663652e9",
+    "permissionsChanged": false,
+    "versionedOutput": "./dist"
+  },
+  "qualifiedIndependentApprovals": 0,
+  "physicalAndroidAcceptance": "pending"
+}

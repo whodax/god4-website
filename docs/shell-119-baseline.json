@@ -1,0 +1,22 @@
+{
+  "acceptedRuntime": "b0c44a41c729b639cc81167b341684d7a440520f",
+  "acceptedDocumentation": "e54c28cb675a33fdb2210bc313bee1a5959b1086",
+  "acceptance": "Both Shell 118 Android checks owner-confirmed passed in PR #131; do not repeat.",
+  "scope": {
+    "books": [
+      "genesis"
+    ],
+    "chapters": 50,
+    "verses": 1533,
+    "eligible": 37060,
+    "previouslyUnresolved": 17432
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "releaseRequirements": {
+    "independentQualifiedHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+    "historicalRegressionFailures": 73
+  }
+}

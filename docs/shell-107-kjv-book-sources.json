@@ -1,0 +1,134 @@
+{
+  "acceptedBaseline": {
+    "runtime": "be2169cb1b402f1d685119e337b60f4f368d86ca",
+    "documentation": "895a4664f0e5b2796c0f53e29a344111e9e523fb"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Hebrew text and CC BY 4.0 morphology",
+    "verification": "Each review pins the exact KJV verse and ordered tuples of surface text, lexical identifier, morphology and language."
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "source": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "responseEndpoint": "https://www.sefaria.org/api/texts/{book}.{chapter}",
+    "checksumPolicy": "SHA-256 of the response bytes reviewed. Sefaria response metadata can change. The edition and passage are recorded separately.",
+    "responses": {
+      "Habakkuk.1": "2a2ee01ff2d44f10a1c8ce2574cce4297043b3b3c6c110ca1370f9db7f81403a",
+      "Habakkuk.2": "f1222f28e0f1615d4246804d0ef6a75b2062b9e8fdad7fe9c017e0015e81dfb9",
+      "Habakkuk.3": "e85d5f52ee982aa4bf8f3ce6c753a38d90cfabcbd3478e496701c1a42df1e2bc",
+      "Jonah.1": "629f35f4fb8342e37039a61fd92e232fe7349c657fade046987e1b1c7f45406d",
+      "Jonah.2": "fbd4b038708cfb01cc3e26c9dc80c64069df121d5d36c628742afcd3f61ee050",
+      "Jonah.3": "dd73035157940d021ae0419bc7cc98cfedbef78a50ddb613de18f59807cafe50",
+      "Jonah.4": "822dbe18aea3cbc92677bfc9d29d20a47e2011d12ecf1d7350221ed8a9420fa8",
+      "Malachi.1": "5655c21e50a386b038c28b1bd31c70eee8f8cfc6b8b726feee5ea9cf5fbf3715",
+      "Malachi.2": "20042cf12d80b1956a97adb14f54bccc31e8eaa34bccc050a4459dd97b22ea09",
+      "Malachi.3": "d36ad30db616fdce23dbe44c2fde8cc70796be6a80965687de11eef0fd1b0dfb",
+      "Zephaniah.1": "dfea97c104c96e358b203dbba22b62c8bb315a6d289fa8ce9f16c1bd9872bd3b",
+      "Zephaniah.2": "4acc4edff7da189c7dd8d37bf0587d4b166e1acb92543547f405ff06d44c3630",
+      "Zephaniah.3": "ae4a0d2bbd47e3b5e58b1408ca0f5a159ecd6d1ccfceab2d6cabf2ad52474125"
+    },
+    "versification": "KJV Jonah 1:17 is Hebrew and JPS 2:1. KJV Jonah 2:1–10 is Hebrew and JPS 2:2–11. KJV Malachi 4:1–6 is Hebrew and JPS 3:19–24."
+  },
+  "alternateWitness": {
+    "passage": "Zephaniah 3:15",
+    "name": "Second Rabbinic Bible (Bomberg, 1524–1525)",
+    "editor": "Jacob ben Hayyim ibn Adonijah",
+    "license": "Public domain",
+    "location": "Volume III, folio 199 recto, scan leaf n395, central Hebrew column",
+    "facsimile": "https://archive.org/details/The_Second_Rabbinic_Bible_Vol_3/page/n395/mode/1up",
+    "image": "https://archive.org/download/The_Second_Rabbinic_Bible_Vol_3/page/n395/mode/1up",
+    "imageSha256": "0b62d3d06e7f45ce99e631493f695d80d116d64ee9abbe17b9b03093e48f5f5a",
+    "localSourceIndex": 10,
+    "installed": [
+      "תִֽירְאִ֥י",
+      "H3372",
+      "HVqi2fs",
+      "hebrew"
+    ],
+    "alternate": [
+      "תִרְאִי",
+      "H7200",
+      "HVqi2fs",
+      "hebrew"
+    ],
+    "english": [
+      [
+        134,
+        138,
+        "thou"
+      ],
+      [
+        139,
+        144,
+        "shalt"
+      ],
+      [
+        149,
+        152,
+        "see"
+      ]
+    ],
+    "transcription": "The printed word is תראי with a feminine singular verbal ending. The point transcription omits cantillation. The installed reading has an additional yod after tav and belongs to the root to fear. The negation and the surrounding clause retain their installed token owners."
+  },
+  "referenceNotes": [
+    {
+      "passage": "Jonah, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/jon.pdf"
+    },
+    {
+      "passage": "Habakkuk, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/hab.pdf"
+    },
+    {
+      "passage": "Habakkuk 3 and disputed readings",
+      "url": "https://bible.org/sites/bible.org/resources/netbible/hab3_notes.htm"
+    },
+    {
+      "passage": "Hebrew pronominal suffixes, §58",
+      "url": "https://campus.wts.edu/~vpoythress/nt123/pdfs/GeseniusHebrewGrammar1909.pdf#page=181"
+    },
+    {
+      "passage": "Hebrew imperfect with pronominal suffixes, §60",
+      "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/60._Imperfect_with_Pronominal_Suffixes"
+    },
+    {
+      "passage": "Zephaniah, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/zep.pdf"
+    },
+    {
+      "passage": "Zephaniah 3:15, Leningrad and Bomberg collation",
+      "url": "https://scholar.ufs.ac.za/server/api/core/bitstreams/8e0ca1d3-c317-4580-90c0-5bac07f72ab0/content#page=17"
+    },
+    {
+      "passage": "Malachi 1, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/netbible/mal1_notes.htm"
+    },
+    {
+      "passage": "Malachi 2, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/netbible/mal2_notes.htm"
+    },
+    {
+      "passage": "Malachi 3–4, translator notes",
+      "url": "https://bible.org/sites/bible.org/resources/netbible/mal3_notes.htm"
+    }
+  ]
+}

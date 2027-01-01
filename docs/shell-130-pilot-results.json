@@ -1,0 +1,1215 @@
+{
+  "cohortSha256": "dc60b75c0f25f4989c132d0641eca93479bd380234be9e5c77bb8780525a0020",
+  "population": {
+    "tuning": 1999,
+    "evaluation": 7995
+  },
+  "passages": 684,
+  "holdouts": {
+    "originalSha256": "e6e1a701a58b9f9690938782f3b898dc257bdec2e4e7ac3dfa7248c5bc840ad5",
+    "excluded": 33,
+    "earlierEngineeringSampleSha256": "206bdfabb226445115533692dc81181e29ab378ab5ce0ad61282fe7480046774",
+    "independentLabels": false
+  },
+  "compatibilityGates": {
+    "minimumNewPer10000": 500,
+    "evaluationThreshold": 400,
+    "requiredControlRatio": 5,
+    "requiredEngineerHourRatio": 2,
+    "engineerHourGate": "unmeasured; no comparable independently tracked engineer labor and zero-yield controls cannot define a ratio",
+    "humanGate": "pending",
+    "expansion": "no-go"
+  },
+  "metrics": {
+    "A": {
+      "tuning": {
+        "population": 1999,
+        "populationByLanguage": {
+          "hebrew": 1060,
+          "greek": 760,
+          "aramaic": 179
+        },
+        "proposed": 506,
+        "evaluated": 506,
+        "qualified": 0,
+        "net": 0,
+        "qualifiedByLanguage": {},
+        "netByLanguage": {},
+        "terminal": {
+          "no-verified-contextual-definition-or-grammar": 275,
+          "no-proposal": 1493,
+          "no-eligible-source-pair": 213,
+          "source-correspondence-conflict": 17,
+          "case-sensitive-context-review": 1
+        },
+        "reasons": {
+          "no-verified-contextual-definition-or-grammar": 284,
+          "no-proposal": 1493,
+          "direct-source-pair-ineligible-before-augmentation": 256,
+          "no-eligible-source-pair": 214,
+          "unavailable-or-alternate-witness": 6,
+          "legacy-conflict-flag": 17,
+          "source-correspondence-conflict": 17,
+          "multi-owner-phrase-review": 4,
+          "case-sensitive-context-review": 1
+        },
+        "evidenceRules": {},
+        "qualifierRules": {}
+      },
+      "evaluation": {
+        "population": 7995,
+        "populationByLanguage": {
+          "hebrew": 4450,
+          "greek": 2979,
+          "aramaic": 566
+        },
+        "proposed": 1966,
+        "evaluated": 1966,
+        "qualified": 0,
+        "net": 0,
+        "qualifiedByLanguage": {},
+        "netByLanguage": {},
+        "terminal": {
+          "no-eligible-source-pair": 912,
+          "no-proposal": 6029,
+          "no-verified-contextual-definition-or-grammar": 940,
+          "source-correspondence-conflict": 101,
+          "multi-owner-phrase-review": 11,
+          "case-sensitive-context-review": 2
+        },
+        "reasons": {
+          "direct-source-pair-ineligible-before-augmentation": 1057,
+          "no-eligible-source-pair": 918,
+          "no-proposal": 6029,
+          "no-verified-contextual-definition-or-grammar": 977,
+          "unavailable-or-alternate-witness": 25,
+          "legacy-conflict-flag": 101,
+          "source-correspondence-conflict": 101,
+          "multi-owner-phrase-review": 26,
+          "case-sensitive-context-review": 2
+        },
+        "evidenceRules": {},
+        "qualifierRules": {}
+      }
+    },
+    "B": {
+      "tuning": {
+        "population": 1999,
+        "populationByLanguage": {
+          "hebrew": 1060,
+          "greek": 760,
+          "aramaic": 179
+        },
+        "proposed": 506,
+        "evaluated": 506,
+        "qualified": 0,
+        "net": 0,
+        "qualifiedByLanguage": {},
+        "netByLanguage": {},
+        "terminal": {
+          "no-verified-contextual-definition-or-grammar": 275,
+          "no-proposal": 1493,
+          "no-eligible-source-pair": 213,
+          "source-correspondence-conflict": 17,
+          "case-sensitive-context-review": 1
+        },
+        "reasons": {
+          "no-verified-contextual-definition-or-grammar": 284,
+          "no-proposal": 1493,
+          "direct-source-pair-ineligible-before-augmentation": 256,
+          "no-eligible-source-pair": 214,
+          "unavailable-or-alternate-witness": 6,
+          "legacy-conflict-flag": 17,
+          "source-correspondence-conflict": 17,
+          "multi-owner-phrase-review": 4,
+          "case-sensitive-context-review": 1
+        },
+        "evidenceRules": {},
+        "qualifierRules": {}
+      },
+      "evaluation": {
+        "population": 7995,
+        "populationByLanguage": {
+          "hebrew": 4450,
+          "greek": 2979,
+          "aramaic": 566
+        },
+        "proposed": 1966,
+        "evaluated": 1966,
+        "qualified": 0,
+        "net": 0,
+        "qualifiedByLanguage": {},
+        "netByLanguage": {},
+        "terminal": {
+          "no-eligible-source-pair": 912,
+          "no-proposal": 6029,
+          "no-verified-contextual-definition-or-grammar": 940,
+          "source-correspondence-conflict": 101,
+          "multi-owner-phrase-review": 11,
+          "case-sensitive-context-review": 2
+        },
+        "reasons": {
+          "direct-source-pair-ineligible-before-augmentation": 1057,
+          "no-eligible-source-pair": 918,
+          "no-proposal": 6029,
+          "no-verified-contextual-definition-or-grammar": 977,
+          "unavailable-or-alternate-witness": 25,
+          "legacy-conflict-flag": 101,
+          "source-correspondence-conflict": 101,
+          "multi-owner-phrase-review": 26,
+          "case-sensitive-context-review": 2
+        },
+        "evidenceRules": {},
+        "qualifierRules": {}
+      }
+    },
+    "C-source": {
+      "tuning": {
+        "population": 1999,
+        "populationByLanguage": {
+          "hebrew": 1060,
+          "greek": 760,
+          "aramaic": 179
+        },
+        "proposed": 506,
+        "evaluated": 506,
+        "qualified": 0,
+        "net": 0,
+        "qualifiedByLanguage": {},
+        "netByLanguage": {},
+        "terminal": {
+          "no-verified-contextual-definition-or-grammar": 275,
+          "no-proposal": 1493,
+          "no-eligible-source-pair": 213,
+          "source-correspondence-conflict": 17,
+          "case-sensitive-context-review": 1
+        },
+        "reasons": {
+          "no-verified-contextual-definition-or-grammar": 284,
+          "no-proposal": 1493,
+          "direct-source-pair-ineligible-before-augmentation": 256,
+          "no-eligible-source-pair": 214,
+          "unavailable-or-alternate-witness": 6,
+          "legacy-conflict-flag": 17,
+          "source-correspondence-conflict": 17,
+          "multi-owner-phrase-review": 4,
+          "case-sensitive-context-review": 1
+        },
+        "evidenceRules": {},
+        "qualifierRules": {}
+      },
+      "evaluation": {
+        "population": 7995,
+        "populationByLanguage": {
+          "hebrew": 4450,
+          "greek": 2979,
+          "aramaic": 566
+        },
+        "proposed": 1967,
+        "evaluated": 1967,
+        "qualified": 0,
+        "net": 0,
+        "qualifiedByLanguage": {},
+        "netByLanguage": {},
+        "terminal": {
+          "no-eligible-source-pair": 912,
+          "no-proposal": 6028,
+          "no-verified-contextual-definition-or-grammar": 941,
+          "source-correspondence-conflict": 101,
+          "multi-owner-phrase-review": 11,
+          "case-sensitive-context-review": 2
+        },
+        "reasons": {
+          "direct-source-pair-ineligible-before-augmentation": 1057,
+          "no-eligible-source-pair": 918,
+          "no-proposal": 6028,
+          "no-verified-contextual-definition-or-grammar": 978,
+          "unavailable-or-alternate-witness": 25,
+          "legacy-conflict-flag": 101,
+          "source-correspondence-conflict": 101,
+          "multi-owner-phrase-review": 26,
+          "case-sensitive-context-review": 2
+        },
+        "evidenceRules": {},
+        "qualifierRules": {}
+      }
+    },
+    "C-conflict": {
+      "tuning": {
+        "population": 1999,
+        "populationByLanguage": {
+          "hebrew": 1060,
+          "greek": 760,
+          "aramaic": 179
+        },
+        "proposed": 506,
+        "evaluated": 506,
+        "qualified": 2,
+        "net": 0,
+        "qualifiedByLanguage": {
+          "aramaic": 1,
+          "hebrew": 1
+        },
+        "netByLanguage": {},
+        "terminal": {
+          "no-verified-contextual-definition-or-grammar": 282,
+          "no-proposal": 1493,
+          "no-eligible-source-pair": 213,
+          "source-correspondence-conflict": 8,
+          "existing-native-reverse-selection-would-change": 2,
+          "case-sensitive-context-review": 1
+        },
+        "reasons": {
+          "no-verified-contextual-definition-or-grammar": 291,
+          "no-proposal": 1493,
+          "direct-source-pair-ineligible-before-augmentation": 256,
+          "no-eligible-source-pair": 214,
+          "unavailable-or-alternate-witness": 6,
+          "legacy-conflict-flag": 12,
+          "source-correspondence-conflict": 12,
+          "existing-native-reverse-selection-would-change": 2,
+          "multi-owner-phrase-review": 4,
+          "case-sensitive-context-review": 1
+        },
+        "evidenceRules": {
+          "exact-component": 2
+        },
+        "qualifierRules": {
+          "positioned-hebrew-construct-relation": 1,
+          "contextual-city-settlement": 1
+        }
+      },
+      "evaluation": {
+        "population": 7995,
+        "populationByLanguage": {
+          "hebrew": 4450,
+          "greek": 2979,
+          "aramaic": 566
+        },
+        "proposed": 1966,
+        "evaluated": 1966,
+        "qualified": 20,
+        "net": 20,
+        "qualifiedByLanguage": {
+          "hebrew": 17,
+          "aramaic": 3
+        },
+        "netByLanguage": {
+          "hebrew": 17,
+          "aramaic": 3
+        },
+        "terminal": {
+          "no-eligible-source-pair": 918,
+          "no-proposal": 6029,
+          "no-verified-contextual-definition-or-grammar": 985,
+          "qualified-and-parity-safe": 20,
+          "source-correspondence-conflict": 30,
+          "multi-owner-phrase-review": 11,
+          "case-sensitive-context-review": 2
+        },
+        "reasons": {
+          "direct-source-pair-ineligible-before-augmentation": 1057,
+          "no-eligible-source-pair": 925,
+          "no-proposal": 6029,
+          "no-verified-contextual-definition-or-grammar": 1025,
+          "unavailable-or-alternate-witness": 25,
+          "legacy-conflict-flag": 56,
+          "source-correspondence-conflict": 56,
+          "multi-owner-phrase-review": 26,
+          "case-sensitive-context-review": 2
+        },
+        "evidenceRules": {
+          "exact-enclosing-english-window-with-distinct-native-anchor": 4,
+          "exact-component": 13,
+          "bounded-passage-native-anchors": 1,
+          "all-optimal-shared-english-frame-with-distinct-native-anchors": 6,
+          "same-lexeme-position-and-contextual-sense": 1,
+          "STEP-verified-morpheme-corroboration": 2
+        },
+        "qualifierRules": {
+          "same-passage-knowledge": 7,
+          "explicit-place-preposition": 1,
+          "positioned-hebrew-construct-relation": 3,
+          "positioned-oet-contextual-sense": 2,
+          "explicit-article": 1,
+          "positioned-ubs-semantic-sense": 3,
+          "explicit-time-preposition": 1,
+          "positioned-step-entity": 2
+        }
+      }
+    }
+  },
+  "netNewBeyondControl": {
+    "B": 0,
+    "C-source": 0,
+    "C-conflict": 20
+  },
+  "preserved": {
+    "acceptedEnglishChecked": 1955,
+    "acceptedNativeChecked": 1572,
+    "exactForwardReverse": true,
+    "pins": "73fbd9304800022209d30098fa98795ba6cf975a",
+    "fixedControls": {
+      "1-kings:7:15": {
+        "text": "For he fashioned the two pillars of bronze, eighteen cubits high apiece; and a line of twelve cubits encircled either of them.",
+        "fingerprint": "8c21926f6502bf692994ae5cadc3454ac11b2f8e560a1367891967841664f96d",
+        "all": [
+          {
+            "edge": [
+              7
+            ],
+            "stage": "frame",
+            "evidence": [
+              {
+                "proof": {
+                  "sources": [
+                    "accepted-kjv",
+                    "openbible-asv"
+                  ],
+                  "witnessModes": [
+                    "exact",
+                    "full-ordered-native-morphemes-and-validated-ASV-target-ordinals"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      9
+                    ],
+                    [
+                      9
+                    ]
+                  ],
+                  "native": [
+                    7
+                  ],
+                  "scope": [],
+                  "rule": "all-optimal-shared-english-frame-with-distinct-native-anchors",
+                  "minimumOrderedEnglishAgreement": 0.75,
+                  "anchors": [
+                    {
+                      "targetOrdinal": 4,
+                      "sourceOrdinals": [
+                        3,
+                        4
+                      ],
+                      "native": 2
+                    },
+                    {
+                      "targetOrdinal": 10,
+                      "sourceOrdinals": [
+                        10,
+                        10
+                      ],
+                      "native": 8
+                    }
+                  ],
+                  "leftBoundary": false,
+                  "rightBoundary": false
+                },
+                "eligible": false,
+                "primary": true,
+                "lineage": [
+                  "KJV-ASV-related",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          },
+          {
+            "edge": [
+              7
+            ],
+            "stage": "repeated",
+            "evidence": [
+              {
+                "proof": {
+                  "rule": "bracketed-optimal-repeated-positions",
+                  "sources": [
+                    "clear-bsb",
+                    "openbible-asv"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      8
+                    ],
+                    [
+                      9
+                    ]
+                  ],
+                  "witnessModes": [
+                    "exact",
+                    "full-ordered-native-morphemes-and-validated-ASV-target-ordinals"
+                  ],
+                  "native": [
+                    7
+                  ],
+                  "scope": [],
+                  "anchors": [
+                    [
+                      -5,
+                      2
+                    ],
+                    [
+                      1,
+                      8
+                    ]
+                  ],
+                  "sourceAnchorOrdinals": [
+                    [
+                      2,
+                      9
+                    ],
+                    [
+                      4,
+                      10
+                    ]
+                  ],
+                  "sourceReference": [
+                    null,
+                    null
+                  ]
+                },
+                "eligible": true,
+                "primary": true,
+                "lineage": [
+                  "Berean-related",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          },
+          {
+            "edge": [
+              7
+            ],
+            "stage": "pinned-control",
+            "evidence": [
+              {
+                "proof": {
+                  "sources": [
+                    "accepted-kjv",
+                    "openbible-asv"
+                  ],
+                  "witnessModes": [
+                    "exact",
+                    "full-ordered-native-morphemes-and-validated-ASV-target-ordinals"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      9
+                    ],
+                    [
+                      9
+                    ]
+                  ],
+                  "native": [
+                    7
+                  ],
+                  "scope": [],
+                  "rule": "all-optimal-shared-english-frame-with-distinct-native-anchors",
+                  "minimumOrderedEnglishAgreement": 0.75,
+                  "anchors": [
+                    {
+                      "targetOrdinal": 4,
+                      "sourceOrdinals": [
+                        3,
+                        4
+                      ],
+                      "native": 2
+                    },
+                    {
+                      "targetOrdinal": 10,
+                      "sourceOrdinals": [
+                        10,
+                        10
+                      ],
+                      "native": 8
+                    }
+                  ],
+                  "leftBoundary": false,
+                  "rightBoundary": false
+                },
+                "eligible": false,
+                "primary": true,
+                "lineage": [
+                  "KJV-ASV-related",
+                  "KJV-ASV-related"
+                ]
+              },
+              {
+                "proof": {
+                  "rule": "bracketed-optimal-repeated-positions",
+                  "sources": [
+                    "clear-bsb",
+                    "openbible-asv"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      8
+                    ],
+                    [
+                      9
+                    ]
+                  ],
+                  "witnessModes": [
+                    "exact",
+                    "full-ordered-native-morphemes-and-validated-ASV-target-ordinals"
+                  ],
+                  "native": [
+                    7
+                  ],
+                  "scope": [],
+                  "anchors": [
+                    [
+                      -5,
+                      2
+                    ],
+                    [
+                      1,
+                      8
+                    ]
+                  ],
+                  "sourceAnchorOrdinals": [
+                    [
+                      2,
+                      9
+                    ],
+                    [
+                      4,
+                      10
+                    ]
+                  ],
+                  "sourceReference": [
+                    null,
+                    null
+                  ]
+                },
+                "eligible": true,
+                "primary": true,
+                "lineage": [
+                  "Berean-related",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          }
+        ],
+        "selection": {
+          "ordinal": 9,
+          "start": 53,
+          "end": 59,
+          "word": "cubits",
+          "owners": [
+            7
+          ]
+        }
+      },
+      "matthew:3:10": {
+        "text": "Even now the ax lies at the root of the trees. Therefore every tree that doesn’t produce good fruit is cut down, and cast into the fire.",
+        "fingerprint": "e89d7de34773678a89b1ca2c83919fcf7bceecf2409801978371345113234f42",
+        "all": [
+          {
+            "edge": [
+              6
+            ],
+            "stage": "greek-determiner",
+            "evidence": [
+              {
+                "proof": {
+                  "rule": "greek-adjacent-article-with-agreeing-noun-scope",
+                  "sources": [
+                    "ult-v92",
+                    "openbible-asv-greek"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      7
+                    ],
+                    [
+                      7
+                    ]
+                  ],
+                  "witnessModes": [
+                    "forced-all-optimal-shared-native-frame",
+                    "ASV-ordinals-and-forced-SBL-RP-shared-token-neighborhood"
+                  ],
+                  "native": [
+                    6
+                  ],
+                  "nounEnglishOrdinal": 7,
+                  "nounNativePosition": 7,
+                  "nounMorphology": "N-ASF",
+                  "anchorRule": "exact-component"
+                },
+                "eligible": true,
+                "primary": true,
+                "lineage": [
+                  "ult-v92",
+                  "KJV-ASV-related"
+                ]
+              },
+              {
+                "proof": {
+                  "rule": "greek-adjacent-article-with-agreeing-noun-scope",
+                  "sources": [
+                    "ult-v92",
+                    "openbible-asv-greek"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      7
+                    ],
+                    [
+                      7
+                    ]
+                  ],
+                  "witnessModes": [
+                    "forced-all-optimal-shared-native-frame",
+                    "ASV-ordinals-and-forced-SBL-RP-shared-token-neighborhood"
+                  ],
+                  "native": [
+                    6
+                  ],
+                  "nounEnglishOrdinal": 7,
+                  "nounNativePosition": 7,
+                  "nounMorphology": "N-ASF",
+                  "anchorRule": "exact-enclosing-english-window-with-distinct-native-anchor"
+                },
+                "eligible": true,
+                "primary": true,
+                "lineage": [
+                  "ult-v92",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          },
+          {
+            "edge": [
+              6
+            ],
+            "stage": "pinned-control",
+            "evidence": [
+              {
+                "proof": {
+                  "rule": "greek-adjacent-article-with-agreeing-noun-scope",
+                  "sources": [
+                    "ult-v92",
+                    "openbible-asv-greek"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      7
+                    ],
+                    [
+                      7
+                    ]
+                  ],
+                  "witnessModes": [
+                    "forced-all-optimal-shared-native-frame",
+                    "ASV-ordinals-and-forced-SBL-RP-shared-token-neighborhood"
+                  ],
+                  "native": [
+                    6
+                  ],
+                  "nounEnglishOrdinal": 7,
+                  "nounNativePosition": 7,
+                  "nounMorphology": "N-ASF",
+                  "anchorRule": "exact-component"
+                },
+                "eligible": true,
+                "primary": true,
+                "lineage": [
+                  "ult-v92",
+                  "KJV-ASV-related"
+                ]
+              },
+              {
+                "proof": {
+                  "rule": "greek-adjacent-article-with-agreeing-noun-scope",
+                  "sources": [
+                    "ult-v92",
+                    "openbible-asv-greek"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      7
+                    ],
+                    [
+                      7
+                    ]
+                  ],
+                  "witnessModes": [
+                    "forced-all-optimal-shared-native-frame",
+                    "ASV-ordinals-and-forced-SBL-RP-shared-token-neighborhood"
+                  ],
+                  "native": [
+                    6
+                  ],
+                  "nounEnglishOrdinal": 7,
+                  "nounNativePosition": 7,
+                  "nounMorphology": "N-ASF",
+                  "anchorRule": "exact-enclosing-english-window-with-distinct-native-anchor"
+                },
+                "eligible": true,
+                "primary": true,
+                "lineage": [
+                  "ult-v92",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          }
+        ],
+        "selection": {
+          "ordinal": 6,
+          "start": 24,
+          "end": 27,
+          "word": "the",
+          "owners": [
+            6
+          ]
+        }
+      },
+      "matthew:26:6": {
+        "text": "Now when Jesus was in Bethany, in the house of Simon the leper,",
+        "fingerprint": "9ec9e845e1de038d78ef21091f31ec8dd5b7e02b41786038530545be890ccd58",
+        "all": [
+          {
+            "edge": [
+              9
+            ],
+            "stage": "frame",
+            "evidence": [
+              {
+                "proof": {
+                  "sources": [
+                    "berean-publisher",
+                    "openbible-asv-greek"
+                  ],
+                  "witnessModes": [
+                    "forced-all-optimal-shared-native-frame",
+                    "ASV-ordinals-and-forced-SBL-RP-shared-token-neighborhood"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      10
+                    ],
+                    [
+                      11
+                    ]
+                  ],
+                  "native": [
+                    9
+                  ],
+                  "scope": [],
+                  "rule": "all-optimal-shared-english-frame-with-distinct-native-anchors",
+                  "minimumOrderedEnglishAgreement": 0.75,
+                  "anchors": [
+                    {
+                      "targetOrdinal": 5,
+                      "sourceOrdinals": [
+                        4,
+                        5
+                      ],
+                      "native": 5
+                    },
+                    {
+                      "targetOrdinal": 12,
+                      "sourceOrdinals": [
+                        11,
+                        12
+                      ],
+                      "native": 10
+                    }
+                  ],
+                  "leftBoundary": false,
+                  "rightBoundary": false
+                },
+                "eligible": false,
+                "primary": true,
+                "lineage": [
+                  "Berean-related",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          },
+          {
+            "edge": [
+              9
+            ],
+            "stage": "pinned-control",
+            "evidence": [
+              {
+                "proof": {
+                  "sources": [
+                    "berean-publisher",
+                    "openbible-asv-greek"
+                  ],
+                  "witnessModes": [
+                    "forced-all-optimal-shared-native-frame",
+                    "ASV-ordinals-and-forced-SBL-RP-shared-token-neighborhood"
+                  ],
+                  "sourceOrdinals": [
+                    [
+                      10
+                    ],
+                    [
+                      11
+                    ]
+                  ],
+                  "native": [
+                    9
+                  ],
+                  "scope": [],
+                  "rule": "all-optimal-shared-english-frame-with-distinct-native-anchors",
+                  "minimumOrderedEnglishAgreement": 0.75,
+                  "anchors": [
+                    {
+                      "targetOrdinal": 5,
+                      "sourceOrdinals": [
+                        4,
+                        5
+                      ],
+                      "native": 5
+                    },
+                    {
+                      "targetOrdinal": 12,
+                      "sourceOrdinals": [
+                        11,
+                        12
+                      ],
+                      "native": 10
+                    }
+                  ],
+                  "leftBoundary": false,
+                  "rightBoundary": false
+                },
+                "eligible": false,
+                "primary": true,
+                "lineage": [
+                  "Berean-related",
+                  "KJV-ASV-related"
+                ]
+              }
+            ]
+          }
+        ],
+        "selection": {
+          "ordinal": 11,
+          "start": 53,
+          "end": 56,
+          "word": "the",
+          "owners": [
+            10
+          ]
+        }
+      },
+      "3-john:1:14": {
+        "text": "but I hope to see you soon. Then we will speak face to face.",
+        "fingerprint": "df61ad72ed398d6ce362a80f94d467cf0b2565324514f92f27a5dfc984db3acd",
+        "all": []
+      }
+    }
+  },
+  "timingMs": {
+    "sharedReplay": {
+      "otGenerationMs": 40099,
+      "ntGenerationMs": 15638,
+      "ntStepMs": 3037
+    },
+    "preparing": 12184,
+    "variantGeneration": {
+      "B": 1554.5212000000274,
+      "C-source": 123.8199999999988,
+      "C-conflict": 2.1918000000032407
+    },
+    "qualification": {
+      "A": 10259,
+      "B": 9334,
+      "C-source": 9203,
+      "C-conflict": 9264
+    },
+    "analysisAndParity": 4550,
+    "separatelyClockedEngineerHours": null,
+    "reviewerHours": null,
+    "independentlyAcceptedPerReviewerHour": null
+  },
+  "reviewerPacket": {
+    "selectedArm": "C-conflict",
+    "availableRandomSample": 20,
+    "required": 300,
+    "targetedProposalCases": 19,
+    "independentReviews": 0
+  },
+  "scratch": {
+    "transitionsSha256": "dff9241b1ff47919274062077777022b6a698a7e862345a1ac2c96660a4ea83b",
+    "alternativesSha256": "2de33f25578d247c5676700c78d8f993f4fa0e25d49577aabc9cb858ad188379"
+  },
+  "ownerAcceptance": "https://github.com/whodax/god4-website/pull/131#issuecomment-7888979734",
+  "scope": {
+    "books": 58,
+    "chapters": 466,
+    "verses": 684,
+    "additionalFixedControlVerses": 4
+  },
+  "review": {
+    "knownScopeOrContextFindings": [
+      {
+        "key": "genesis:26:15",
+        "english": "days",
+        "offset": [
+          61,
+          65
+        ],
+        "id": "1d71466955a713ee762be7a8cf93a0c633bcb0053956868f88a3b93255688947",
+        "native": [
+          6
+        ],
+        "rejectedDefinition": "The time of day that it is light, as opposed to the time that it is dark. In this passage: “had dug in the days of Abraham his father”.",
+        "reason": "“Days of Abraham” refers to the period when Abraham lived. The proposed definition is restricted to daylight.",
+        "state": "withheld; independent reviewer and second adjudicator pending"
+      },
+      {
+        "key": "2-chronicles:17:6",
+        "english": "in",
+        "offset": [
+          24,
+          26
+        ],
+        "id": "eba521f603ea10d538c99103f01a9f684848f6ff0f0297ecdb3520810e048d5b",
+        "native": [
+          2
+        ],
+        "rejectedDefinition": "In “heart was lifted up in the ways of the”, “in” locates the action or condition within the place named in this phrase. The installed hebrew word בְּ/דַרְכֵ֣י at position 2 has the verified form HR/Ncbpc.",
+        "reason": "The preposition introduces a figurative expression about conduct in the LORD’s ways. The proposal describes a physical location.",
+        "state": "withheld; independent reviewer and second adjudicator pending"
+      },
+      {
+        "key": "daniel:7:18",
+        "english": "High",
+        "offset": [
+          27,
+          31
+        ],
+        "id": "7159ddedaf9a970704e80153b67faf012f230a1a177d02b63d9a9c83d17f6bec",
+        "native": [
+          3
+        ],
+        "rejectedDefinition": "State of being in an elevated position.",
+        "reason": "Physical elevation misses the title’s role. Review the whole expression and its Aramaic morphology together.",
+        "state": "withheld; independent reviewer and second adjudicator pending"
+      },
+      {
+        "key": "daniel:7:18",
+        "english": "Most",
+        "offset": [
+          22,
+          26
+        ],
+        "id": "55bcb00524b3ee46e44be8b80bbd82a36f43f704da6e2832f792f9d00574ec4a",
+        "native": [
+          3
+        ],
+        "rejectedDefinition": "The supreme one named in the vision.",
+        "reason": "“Most High” is a unit. Review the scope and both English components together before assigning explanations.",
+        "state": "withheld; independent reviewer and second adjudicator pending"
+      },
+      {
+        "key": "zephaniah:1:16",
+        "english": "day",
+        "offset": [
+          2,
+          5
+        ],
+        "id": "9937da463fa0941a1ffc903b814012e47114560c59103cbf9eb2ddb6a2aa5461",
+        "native": [
+          0
+        ],
+        "rejectedDefinition": "The time of day that it is light, as opposed to the time that it is dark. In this passage: “a day of the trumpet and”.",
+        "reason": "The prophecy describes a time marked by trumpet and alarm. The daylight definition is too narrow.",
+        "state": "withheld; independent reviewer and second adjudicator pending"
+      }
+    ],
+    "retainedForIndependentReview": 15,
+    "retainedByLanguage": {
+      "hebrew": 14,
+      "aramaic": 1
+    },
+    "retainedPositionsRevalidated": true,
+    "independentApprovals": 0,
+    "disposition": "No runtime change. New pilot candidates remain pending until review, adjudication and explicit authorization.",
+    "reviews": [
+      {
+        "id": "892e19dacdd4b4e46232fc68945a65bf4006259e4ee0c6a7c5f026954d92a597",
+        "passage": "genesis:26:15",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "8a9bcd93eeaf5dcc9187cf0f2f98e4fd164562a864bf40f638469bd6541e5310",
+        "passage": "genesis:26:15",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "c1af3b9fb60275f2a18aa510e5abaef6eb95f7249a60258cef5cf691fc0a4c4e",
+        "passage": "joshua:8:25",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "85abe61600af169702792a2fe772b06b87f8c724796d173ddcec8c3eb5ca7dc1",
+        "passage": "joshua:10:12",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "de70ac0beff825074decd39b2f8d77f87c66721cec047ce6af273279dad06fdd",
+        "passage": "joshua:13:31",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "fbd189d2bad449d1435407098d691dc477384066c1de030ebaac18fc58702aa3",
+        "passage": "joshua:14:13",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "8c3590859156343797a77c060116ce0337309c27bb0a1bbd1327a2553cd2905b",
+        "passage": "joshua:14:13",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "04b60b9fbc1862888727a7535e32e836ee4414fcc6a802fb05036a1c3d85c6d8",
+        "passage": "1-chronicles:8:21",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "774192ebb44de41e303813ae5a0ab867adc930c5007d2996a149ea1159e060fa",
+        "passage": "2-chronicles:17:6",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "8bf0ed5c003c31745923a8671fe6cc37aae324652f19cd2f2d5c4da5696cbf8f",
+        "passage": "isaiah:53:6",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "357d1ecc27f9dc52112c2ed3147dd87a44ce9d206132751df074873db26b2e7e",
+        "passage": "daniel:5:26",
+        "language": "aramaic",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "8cb1f6ee209a53a3ed97c456cd1be85c14a2aaee0e1a7b5cbd633eeed579b13e",
+        "passage": "daniel:11:14",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "323815709198fa05b64dc41b4e0923aeb22a63a9d52560cd275fad6cc6a5545c",
+        "passage": "daniel:11:14",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "f0c044f959cef483e4f4ef0a61ccd5845b5e92335cee02868fa338ffc727253b",
+        "passage": "daniel:11:14",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      },
+      {
+        "id": "208f95de43aea796979a14b2b08016b1632b9e3d1fadbd0834c32a23e2aab30d",
+        "passage": "zephaniah:1:16",
+        "language": "hebrew",
+        "reviewStatus": "independent linguistic review pending"
+      }
+    ]
+  },
+  "sources": {
+    "webArchive": {
+      "sha256": "c19b1388f8b53cf4511b92734d83bd4a388bd628b7095a80ca1845e84703cfb1",
+      "usfmFiles": 68,
+      "alignmentMilestones": 0,
+      "genesis11": {
+        "God": "strong=\"H8064\"",
+        "earth": "strong=\"H8064\""
+      },
+      "threeJohn14IncludesGreeting": true,
+      "acceptance": "excluded as positional evidence"
+    },
+    "webSword": {
+      "sha256": "0aac67c0d3fff4565f97dd43b1dfe76146b49d45b57fd98b146ef75e8fcea2d6",
+      "configuration": {
+        "Versification": "KJV",
+        "GlobalOptionFilter": "OSISRedLetterWords",
+        "DistributionLicense": "Public Domain"
+      },
+      "acceptance": "position and annotation rights not established by the module config"
+    },
+    "additionalUse": {
+      "source": "STEP TAHOT, pinned authoring cache",
+      "rights": "CC BY 4.0 with STEPBible.org attribution",
+      "role": "native gloss corroboration alongside eligible independently positioned ULT or OET English. Shared underlying Hebrew manuscript data provides no additional manuscript vote.",
+      "directCanonWideWEBSourceVerified": false
+    }
+  },
+  "preservedRuntime": {
+    "runtime": "73fbd9304800022209d30098fa98795ba6cf975a",
+    "zeroRuntimeChanges": true,
+    "ceiling": 290914,
+    "localBrowser": {
+      "startTime": "2026-12-20T15:12:35.499Z",
+      "duration": 25373.307,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "startups": [
+      {
+        "decoded": 287206,
+        "eager": 0
+      },
+      {
+        "decoded": 289073,
+        "eager": 0
+      }
+    ],
+    "focusedNodeTests": 19,
+    "deploymentOutputs": 17273,
+    "deploymentGuard": 20000,
+    "productionDeploymentPerformed": false,
+    "newPreviewPerformed": false
+  },
+  "sessionEngineeringTime": {
+    "elapsedSeconds": 638,
+    "basis": "Shared elapsed agent engineering time through local verification, including machine execution and fixture diagnosis. No defensible per-method labor split. Excludes GitHub closeout.",
+    "qualifiedPerSharedSessionHour": {
+      "A": 0,
+      "B": 0,
+      "C-source": 0,
+      "C-conflict": 112.85266457680251
+    },
+    "screenedCandidatesPerSharedSessionHour": 84.63949843260188
+  },
+  "scratchArtifactSha256": {
+    "freeze.cjs": "a23029a85fbcaa299134fc26f216550dfe8d85d834ea0d5c0048b10995160e19",
+    "replay.cjs": "4175925e7ddf11704473bae935fa9e2bde81f3e611cbabd5c3bb8f509d620523",
+    "methods.cjs": "ebc16e162aa190cf5700d93107bae20a337658458f943d75adba4f8a733dc50f",
+    "experiment.cjs": "eeb44e6eb2f68a838071e8d38b23f3244e3018cb261b587c29dec8b0dc117aa5",
+    "evaluate.cjs": "0c5600329bbef508a08032a9f79797f17711805529171122bad8268f1b55f53e",
+    "screen.cjs": "efcd2420035c6247f58fbe33aad08208e9e7c3aed197e699ffa7dc179ef3b3ec",
+    "source-check.py": "a3c23b1eddcbebd4eeb4758bf71c5a1c1d8a46b1f917328365a3f485a34eceb1",
+    "methods.unit.cjs": "f1c120848be70dd08f793148ae6146c6371dd87618f39a192afece926dfbbb1a",
+    "random-review.csv": "1b82e53ca1b69d37bb1012b95d48b120ec12365875b4911c908a1dd000793448",
+    "targeted-review.csv": "b7bc699f3c62de11266505183829b9b7ef641d19765e11747c55ecaa2bb3c4d7",
+    "qualified-packet.csv": "894db9e7f883bf21d057636f80ba6934278f1da4f45032cb2cd2f9a4226bbc5f"
+  }
+}

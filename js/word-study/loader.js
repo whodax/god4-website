@@ -2,6 +2,7 @@
 var WordStudyLoader = (function(){
   if(window.WordStudyLoader) return window.WordStudyLoader;
   var pending = null, activation = null, generation = 0, initialized = false;
+  var loads = new Map();
   var dependencies = [
     ['provider', 'WordStudyProvider', ['lookup','lookupOriginalLanguage','normalizeLookupTerm']],
     ['original-language-provider', 'OriginalLanguageWordStudyProvider', ['lookup','lookupVerse','resolveOriginalLanguageReference']],
@@ -12,7 +13,7 @@ var WordStudyLoader = (function(){
   ];
   // Equivalent to the standalone provider contract; shared with it after readiness.
   function normalizeLookupTerm(value){
-    return String(value || '').toLowerCase().replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');
+    return String(value || '').toLowerCase().replace(/[‘’]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');
   }
   function valid(dependency){
     var api = window[dependency[1]];
@@ -20,8 +21,10 @@ var WordStudyLoader = (function(){
   }
   function load(dependency){
     if(valid(dependency)) return Promise.resolve();
-    return new Promise(function(resolve, reject){
+    if(loads.has(dependency)) return loads.get(dependency);
+    var loading = new Promise(function(resolve, reject){
       var script = document.createElement('script');
+      script.async = false;
       script.src = '/js/word-study/' + dependency[0] + '.js';
       function failed(){ script.remove(); reject(new Error('Word Study scripts could not be loaded.')); }
       script.onerror = failed;
@@ -31,12 +34,14 @@ var WordStudyLoader = (function(){
         resolve();
       };
       document.head.appendChild(script);
-    });
+    }).finally(function(){ loads.delete(dependency); });
+    loads.set(dependency, loading);
+    return loading;
   }
   function ensure(){
     if(!pending){
       pending = Promise.resolve().then(async function(){
-        for(var dependency of dependencies) await load(dependency);
+        await Promise.all(dependencies.map(load));
         // Keep page tokenization and provider lookup on one canonical function.
         WordStudyProvider.normalizeLookupTerm = normalizeLookupTerm;
         WordStudyController.initialize();

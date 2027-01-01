@@ -1,0 +1,40 @@
+{
+  "deploymentId": "c5a25045-f925-480d-a28b-308d642f3134",
+  "environment": "preview",
+  "url": "https://c5a25045.god4-us.pages.dev",
+  "createdOn": "2026-12-29T03:03:43.564516Z",
+  "trigger": "ad_hoc",
+  "metadata": {
+    "branch": "feature/word-study-genesis-alignment",
+    "commit_hash": "28a630e45a6c5292930810459bd734f56aea1a2c",
+    "commit_message": "Shell 140 Catholic whole-book completion",
+    "commit_dirty": true
+  },
+  "topLevelFields": [
+    "id",
+    "short_id",
+    "project_id",
+    "project_name",
+    "environment",
+    "url",
+    "created_on",
+    "modified_on",
+    "latest_stage",
+    "deployment_trigger",
+    "stages",
+    "build_config",
+    "source",
+    "env_vars",
+    "services",
+    "compatibility_date",
+    "compatibility_flags",
+    "build_image_major_version",
+    "usage_model",
+    "aliases",
+    "is_skipped",
+    "production_branch",
+    "files",
+    "uses_functions"
+  ],
+  "manifestAvailable": true
+}

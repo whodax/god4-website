@@ -1,0 +1,82 @@
+{
+  "milestone": "Shell 125",
+  "book": "WEB Ruth",
+  "chapters": 4,
+  "verses": 85,
+  "eligible": 2436,
+  "literal": 2235,
+  "implicit": 154,
+  "interpretive": 47,
+  "unresolved": 0,
+  "groups": 1208,
+  "contextualDefinitions": 1294,
+  "grammarExplanations": 941,
+  "previouslyResolved": 1,
+  "newlyResolvedOccurrences": 2435,
+  "acceptedEngineeringGroups": 1208,
+  "acceptedEngineeringOccurrences": 2235,
+  "independentlyApproved": 0,
+  "source": {
+    "title": "WEB Ruth contextual engineering adjudication",
+    "reference": "/data/word-study/alignment/web-reviewed/NOTICE.md",
+    "revision": "Shell 125 / exact WEB and installed OSHB written witness",
+    "reviewedBy": "Codex source-backed engineering adjudication; qualified independent human review outstanding"
+  },
+  "pins": {
+    "schema": 1,
+    "acceptedRuntime": "8ad5012028683ae8c843757dcff162ec10e15371",
+    "englishFile": "js/bible/web.js",
+    "englishNormalizedSha256": "a32647ad749afd31c4348ed6e22cfa0cb0f0ca48ee17061df7721551743bd20b",
+    "nativeChapters": {
+      "1": {
+        "file": "data/word-study/original-language/ruth/1.json",
+        "semanticSha256": "f430d6a2d0e84661827f7e2c2320107e246aa1eab6b54ff14eb36e5011e032af"
+      },
+      "2": {
+        "file": "data/word-study/original-language/ruth/2.json",
+        "semanticSha256": "8a7a15e3890efd07e1a76c901b76cdc4989e0b1fcd79abbca7edeea2719fcf2d"
+      },
+      "3": {
+        "file": "data/word-study/original-language/ruth/3.json",
+        "semanticSha256": "bbb8c86ccaa316cfad8359c096de662362ca159f01798fddd02e165c007cfde1"
+      },
+      "4": {
+        "file": "data/word-study/original-language/ruth/4.json",
+        "semanticSha256": "f1161d1435c6de24d336f35f7fc40e6012ca2eb7a8fa98d8bc812042ef791d88"
+      }
+    },
+    "evidence": [
+      "Installed OSHB/WLC surfaces and morphology, source revisions retained in each native chapter",
+      "Established Ruth contextual research and written/read witness register, used as corroboration without KJV English positions",
+      "https://www.stepbible.org/?q=version%3DTHOT%40reference%3DRuth.1",
+      "https://bible.org/sites/bible.org/resources/netbible/rut3_notes.htm",
+      "https://classic.net.bible.org/verse.php?book=Rut&chapter=4&verse=5",
+      "https://classic.net.bible.org/passage.php?passage=Rut+3%3A12"
+    ],
+    "policy": "Exact WEB spans selected independently. Written/read person mismatches have interpretive explanations without invented gold ownership. Changes require source review and explicit pins."
+  },
+  "artifacts": [
+    {
+      "file": "data/word-study/alignment/web-reviewed/ruth/1.json",
+      "sha256": "6377ca3d443150ba516cec8dcf9bc06d4c1d4f987d15d5c68efecc635b669c5c",
+      "nativeChapterFingerprint": "f430d6a2d0e84661827f7e2c2320107e246aa1eab6b54ff14eb36e5011e032af"
+    },
+    {
+      "file": "data/word-study/alignment/web-reviewed/ruth/2.json",
+      "sha256": "7cc7963bcc9ea1ed308442573eb7348a3bdd9c38231886d8f48a65eca09843a0",
+      "nativeChapterFingerprint": "8a7a15e3890efd07e1a76c901b76cdc4989e0b1fcd79abbca7edeea2719fcf2d"
+    },
+    {
+      "file": "data/word-study/alignment/web-reviewed/ruth/3.json",
+      "sha256": "b0022cd237c644bd9f26c4f9fe735b00cb5298159cb7930c728f1808ec68a43b",
+      "nativeChapterFingerprint": "bbb8c86ccaa316cfad8359c096de662362ca159f01798fddd02e165c007cfde1"
+    },
+    {
+      "file": "data/word-study/alignment/web-reviewed/ruth/4.json",
+      "sha256": "81629f000184c5947b6399e587c82cf672efa565c9c934db3fc31a483fd23075",
+      "nativeChapterFingerprint": "f1161d1435c6de24d336f35f7fc40e6012ca2eb7a8fa98d8bc812042ef791d88"
+    }
+  ],
+  "durationMs": 260,
+  "qualification": "Every WEB occurrence explicitly adjudicated against pinned text and installed Hebrew. Coverage dispositions are engineering results; ambiguous readings remain qualified human review questions, not independent approval."
+}

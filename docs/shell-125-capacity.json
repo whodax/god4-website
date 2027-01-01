@@ -1,0 +1,29 @@
+{
+  "runtime": "db4e0c5d161d2bf6277c1aa02dc853863fdb8cc3",
+  "outputFilesIncludingControls": 15929,
+  "controlFiles": 2,
+  "deployableStaticAssets": 15927,
+  "effectiveBuildGuardMargin": 4071,
+  "staticAssetMargin": 4073,
+  "addedFilesSinceShell124": 4,
+  "currentLegacyAlignmentJsonFiles": 13430,
+  "retainedV1Files": 14,
+  "boundedV2Files": 17,
+  "otherStaticAssets": 2466,
+  "allNineEditionChapterCount": 10846,
+  "replacementScenario": {
+    "staticAssets": 13324,
+    "outputFilesIncludingControls": 13326,
+    "effectiveMargin": 6674,
+    "assumptions": "Conditional only: replace all legacy alignment JSON and v1 JSON with 10846 chapter bodies, nine edition indexes, one provenance and one notice, retaining v1 notice/native witnesses/required other assets. No deletion or retirement implemented; recovery and linguistic gates precede full rollout."
+  },
+  "allNineIndefiniteCoexistenceOutputs": 26769,
+  "largestStaticAsset": {
+    "path": "js/bible/dra.js",
+    "bytes": 4761720
+  },
+  "buildDurationMs": 130423,
+  "paidHosting": false,
+  "r2": false,
+  "guard": 20000
+}

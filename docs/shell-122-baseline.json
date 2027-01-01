@@ -1,0 +1,22 @@
+{
+  "acceptedRuntime": "a4145bba91d1a523126dcfc7582f20a3d99fbe33",
+  "acceptedDocumentation": "1a7742e2f670b7cd7a8c9058d193f1aac74a3607",
+  "acceptance": "Both Shell 121 Android checks owner-confirmed passed in PR #131; do not repeat.",
+  "scope": {
+    "books": [
+      "jeremiah"
+    ],
+    "chapters": 52,
+    "verses": 1364,
+    "eligible": 41456,
+    "previouslyUnresolved": 23020
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "releaseRequirements": {
+    "independentHumanLinguisticReview": "Outstanding production-release requirement, not a development blocker",
+    "historicalRegressionFailures": 73
+  }
+}

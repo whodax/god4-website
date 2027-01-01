@@ -1,0 +1,464 @@
+{
+  "baseline": "0d69bbbc8bfb2592c5a1a41b4fcd0a076100a982",
+  "tracked": 16459,
+  "byRoot": {
+    ".gitattributes": 1,
+    ".github": 1,
+    ".gitignore": 1,
+    "README.md": 1,
+    "_headers": 1,
+    "_routes.json": 1,
+    "auth": 1,
+    "books-of-enoch.html": 1,
+    "css": 10,
+    "data": 15810,
+    "docs": 240,
+    "downloads": 1,
+    "functions": 1,
+    "guides": 2,
+    "images": 4,
+    "index.html": 1,
+    "js": 52,
+    "manifest.webmanifest": 1,
+    "offline.html": 1,
+    "package-lock.json": 1,
+    "package.json": 1,
+    "playwright.config.js": 1,
+    "sw.js": 1,
+    "tests": 172,
+    "tools": 149,
+    "workers": 2,
+    "wrangler.toml": 1
+  },
+  "runtimeCandidates": 15887,
+  "developmentAndConfiguration": 572,
+  "catalogs": {
+    "dictionary-shards": {
+      "files": 1054,
+      "bytes": 64890905,
+      "chapters": 0,
+      "maxChapterBytes": 0,
+      "bookPackages": 0,
+      "maxBookBytes": 0,
+      "bookPackageGzipBytes": 0
+    },
+    "alignment/continuations": {
+      "files": 287,
+      "bytes": 369617,
+      "chapters": 286,
+      "maxChapterBytes": 7921,
+      "bookPackages": 51,
+      "maxBookBytes": 81148,
+      "bookPackageGzipBytes": 107811
+    },
+    "alignment/corpus": {
+      "files": 671,
+      "bytes": 1993397,
+      "chapters": 670,
+      "maxChapterBytes": 30878,
+      "bookPackages": 59,
+      "maxBookBytes": 186947,
+      "bookPackageGzipBytes": 466636
+    },
+    "alignment/editions": {
+      "files": 278,
+      "bytes": 79049,
+      "chapters": 277,
+      "maxChapterBytes": 1580,
+      "bookPackages": 39,
+      "maxBookBytes": 9422,
+      "bookPackageGzipBytes": 13171
+    },
+    "alignment/extensions": {
+      "files": 652,
+      "bytes": 1863421,
+      "chapters": 651,
+      "maxChapterBytes": 20894,
+      "bookPackages": 60,
+      "maxBookBytes": 154506,
+      "bookPackageGzipBytes": 444097
+    },
+    "alignment/growth": {
+      "files": 698,
+      "bytes": 2193761,
+      "chapters": 697,
+      "maxChapterBytes": 38597,
+      "bookPackages": 55,
+      "maxBookBytes": 225409,
+      "bookPackageGzipBytes": 477763
+    },
+    "alignment/kjv-advancement": {
+      "files": 497,
+      "bytes": 831227,
+      "chapters": 496,
+      "maxChapterBytes": 15168,
+      "bookPackages": 47,
+      "maxBookBytes": 125514,
+      "bookPackageGzipBytes": 226972
+    },
+    "alignment/kjv-anchored": {
+      "files": 399,
+      "bytes": 606900,
+      "chapters": 398,
+      "maxChapterBytes": 5809,
+      "bookPackages": 50,
+      "maxBookBytes": 53695,
+      "bookPackageGzipBytes": 182431
+    },
+    "alignment/kjv-catalog-route": {
+      "files": 1,
+      "bytes": 111617,
+      "chapters": 0,
+      "maxChapterBytes": 0,
+      "bookPackages": 0,
+      "maxBookBytes": 0,
+      "bookPackageGzipBytes": 0
+    },
+    "alignment/kjv-completion": {
+      "files": 421,
+      "bytes": 676457,
+      "chapters": 420,
+      "maxChapterBytes": 6360,
+      "bookPackages": 51,
+      "maxBookBytes": 74860,
+      "bookPackageGzipBytes": 186366
+    },
+    "alignment/kjv-context": {
+      "files": 1180,
+      "bytes": 4264748,
+      "chapters": 1179,
+      "maxChapterBytes": 17438,
+      "bookPackages": 66,
+      "maxBookBytes": 295911,
+      "bookPackageGzipBytes": 767297
+    },
+    "alignment/kjv-convergence": {
+      "files": 281,
+      "bytes": 343539,
+      "chapters": 280,
+      "maxChapterBytes": 6058,
+      "bookPackages": 40,
+      "maxBookBytes": 41115,
+      "bookPackageGzipBytes": 106800
+    },
+    "alignment/kjv-corpus-completion": {
+      "files": 531,
+      "bytes": 1007330,
+      "chapters": 530,
+      "maxChapterBytes": 15205,
+      "bookPackages": 51,
+      "maxBookBytes": 106416,
+      "bookPackageGzipBytes": 268358
+    },
+    "alignment/kjv-expansion": {
+      "files": 895,
+      "bytes": 5710604,
+      "chapters": 894,
+      "maxChapterBytes": 46046,
+      "bookPackages": 49,
+      "maxBookBytes": 479156,
+      "bookPackageGzipBytes": 1298183
+    },
+    "alignment/kjv-morphology": {
+      "files": 1044,
+      "bytes": 14962884,
+      "chapters": 1043,
+      "maxChapterBytes": 65813,
+      "bookPackages": 54,
+      "maxBookBytes": 1122645,
+      "bookPackageGzipBytes": 3338665
+    },
+    "alignment/kjv-phrases": {
+      "files": 1022,
+      "bytes": 5835150,
+      "chapters": 1021,
+      "maxChapterBytes": 48574,
+      "bookPackages": 50,
+      "maxBookBytes": 385548,
+      "bookPackageGzipBytes": 1299111
+    },
+    "alignment/kjv-residual": {
+      "files": 882,
+      "bytes": 6475299,
+      "chapters": 881,
+      "maxChapterBytes": 35405,
+      "bookPackages": 48,
+      "maxBookBytes": 581118,
+      "bookPackageGzipBytes": 1495686
+    },
+    "alignment/kjv-reviewed": {
+      "files": 1034,
+      "bytes": 26601482,
+      "chapters": 1033,
+      "maxChapterBytes": 180667,
+      "bookPackages": 45,
+      "maxBookBytes": 1546904,
+      "bookPackageGzipBytes": 5910918
+    },
+    "alignment/kjv-scope-expansion": {
+      "files": 730,
+      "bytes": 3504767,
+      "chapters": 729,
+      "maxChapterBytes": 26154,
+      "bookPackages": 41,
+      "maxBookBytes": 292022,
+      "bookPackageGzipBytes": 787200
+    },
+    "alignment/kjv-scopes": {
+      "files": 848,
+      "bytes": 7031784,
+      "chapters": 847,
+      "maxChapterBytes": 32170,
+      "bookPackages": 43,
+      "maxBookBytes": 573181,
+      "bookPackageGzipBytes": 1580388
+    },
+    "alignment/kjv-scrivener": {
+      "files": 208,
+      "bytes": 556473,
+      "chapters": 207,
+      "maxChapterBytes": 13989,
+      "bookPackages": 27,
+      "maxBookBytes": 126882,
+      "bookPackageGzipBytes": 165648
+    },
+    "alignment/kjv-tr": {
+      "files": 182,
+      "bytes": 1167677,
+      "chapters": 181,
+      "maxChapterBytes": 21905,
+      "bookPackages": 22,
+      "maxBookBytes": 206600,
+      "bookPackageGzipBytes": 320595
+    },
+    "alignment/kjv": {
+      "files": 259,
+      "bytes": 5285788,
+      "chapters": 259,
+      "maxChapterBytes": 53225,
+      "bookPackages": 27,
+      "maxBookBytes": 773821,
+      "bookPackageGzipBytes": 1295725
+    },
+    "alignment/web": {
+      "files": 425,
+      "bytes": 555937,
+      "chapters": 424,
+      "maxChapterBytes": 8583,
+      "bookPackages": 49,
+      "maxBookBytes": 78609,
+      "bookPackageGzipBytes": 171383
+    },
+    "modern": {
+      "files": 26,
+      "bytes": 3196445,
+      "chapters": 0,
+      "maxChapterBytes": 0,
+      "bookPackages": 0,
+      "maxBookBytes": 0,
+      "bookPackageGzipBytes": 0
+    },
+    "original-language-variants": {
+      "files": 4,
+      "bytes": 26777,
+      "chapters": 0,
+      "maxChapterBytes": 0,
+      "bookPackages": 0,
+      "maxBookBytes": 0,
+      "bookPackageGzipBytes": 0
+    },
+    "original-language": {
+      "files": 1189,
+      "bytes": 192093626,
+      "chapters": 1189,
+      "maxChapterBytes": 1302304,
+      "bookPackages": 66,
+      "maxBookBytes": 20361904,
+      "bookPackageGzipBytes": 18575551
+    }
+  },
+  "previousPreview": [
+    {
+      "path": "/tools/build-kjv-catalog-route.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 2190,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "9914e4bfb5bff24808a135f3f1bc3036cb9b4f738659ab1c6d00adebb0705974"
+    },
+    {
+      "path": "/tests/word-study-alignment.unit.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 4399,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "51e7ab6c1cbbf84e62667929d7b98d4a6e6c7dad1fe56987209ede1bfb49cf0b"
+    },
+    {
+      "path": "/docs/shell-110-word-study.md",
+      "status": 200,
+      "type": "text/markdown; charset=utf-8",
+      "bytes": 11115,
+      "exactRepositoryBody": false,
+      "htmlFallback": false,
+      "sha256": "e8d0a3ec07e45cce10129c68154273c164244fb9e919f7ad884e80d768a9d87c"
+    },
+    {
+      "path": "/workers/tts-rate-limit/worker.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 2005,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "affcdcf9745f9da4c21abbae9eb80d00587510a337b4e186eaa95737763bef44"
+    },
+    {
+      "path": "/workers/tts-rate-limit/wrangler.toml",
+      "status": 200,
+      "type": "application/toml",
+      "bytes": 301,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "39c337a1dfb586c1bc065bf33ab301584e36a3ba6047b39e80c44cc06bf2f46c"
+    },
+    {
+      "path": "/functions/api/tts.js",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 32161,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "2188098b05b25303a83e0f78528800d418f4aa725cac36a3885e1ee2caa5877f"
+    },
+    {
+      "path": "/package.json",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 830,
+      "exactRepositoryBody": false,
+      "htmlFallback": false,
+      "sha256": "0b398f54702d68d995a7a792183d1c33af466d7092e5f04a5f6c1b7056899bf2"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 32161,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "2188098b05b25303a83e0f78528800d418f4aa725cac36a3885e1ee2caa5877f"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 32161,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "2188098b05b25303a83e0f78528800d418f4aa725cac36a3885e1ee2caa5877f"
+    },
+    {
+      "path": "/api/tts",
+      "status": 405,
+      "type": "application/json",
+      "bytes": 21,
+      "exactRepositoryBody": false,
+      "htmlFallback": false,
+      "sha256": "4097fbde7bc543b7f711f010d9b5fa55a51a244fee4f943632683ddba1961a64"
+    }
+  ],
+  "production": [
+    {
+      "path": "/tools/build-kjv-catalog-route.js",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 32092,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "31347b9fc966425edebe624b3bfdf7577bb70d4b3062d6ab9b6ac0358286c362"
+    },
+    {
+      "path": "/tests/word-study-alignment.unit.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 4399,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "51e7ab6c1cbbf84e62667929d7b98d4a6e6c7dad1fe56987209ede1bfb49cf0b"
+    },
+    {
+      "path": "/docs/shell-110-word-study.md",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 33206,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "79a634798dbb62445686423bedc69548fbfa73f07e37633d51ab283e444d799c"
+    },
+    {
+      "path": "/workers/tts-rate-limit/worker.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 2005,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "affcdcf9745f9da4c21abbae9eb80d00587510a337b4e186eaa95737763bef44"
+    },
+    {
+      "path": "/workers/tts-rate-limit/wrangler.toml",
+      "status": 200,
+      "type": "application/toml",
+      "bytes": 301,
+      "exactRepositoryBody": true,
+      "htmlFallback": false,
+      "sha256": "39c337a1dfb586c1bc065bf33ab301584e36a3ba6047b39e80c44cc06bf2f46c"
+    },
+    {
+      "path": "/functions/api/tts.js",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 32092,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "31347b9fc966425edebe624b3bfdf7577bb70d4b3062d6ab9b6ac0358286c362"
+    },
+    {
+      "path": "/package.json",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 830,
+      "exactRepositoryBody": false,
+      "htmlFallback": false,
+      "sha256": "0b398f54702d68d995a7a792183d1c33af466d7092e5f04a5f6c1b7056899bf2"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 32092,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "31347b9fc966425edebe624b3bfdf7577bb70d4b3062d6ab9b6ac0358286c362"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 33206,
+      "exactRepositoryBody": false,
+      "htmlFallback": true,
+      "sha256": "b239ac48c63ea1661d8302497f281f9f83e9df1aea4d57a6cda0839831bf4e7b"
+    },
+    {
+      "path": "/api/tts",
+      "status": 405,
+      "type": "application/json",
+      "bytes": 21,
+      "exactRepositoryBody": false,
+      "htmlFallback": false,
+      "sha256": "4097fbde7bc543b7f711f010d9b5fa55a51a244fee4f943632683ddba1961a64"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "acceptedBaseline": {
+    "runtime": "be5e599ec6ba6a91713176f4ea9ca6bd23401d36",
+    "documentation": "53282868aeba1dff9e3120dfa64fb09f3bb30d5a"
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Hebrew text and CC BY 4.0 morphology",
+    "verification": "Each review pins the exact KJV verse and ordered tuples of surface text, lexical identifier, morphology and language.",
+    "filesSha256": {
+      "Lam.xml": "be68fc6a913313367280c2596e28733ee8cf877c12a65227237733b40d0248c4",
+      "Amos.xml": "6ad94c6a18076762f1a458720c62156d354e5111ee25719b7792b70792d0084d",
+      "Hos.xml": "f38ae44a3a97d142768bd5f4d40e77b69265184f9a5aec9e6af1b9b226e8daae"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "source": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "responseEndpoint": "https://www.sefaria.org/api/texts/{book}.{chapter}?ven=The%20Holy%20Scriptures%3A%20A%20New%20Translation%20%28JPS%201917%29",
+    "checksumPolicy": "SHA-256 of the response bytes reviewed. Sefaria response metadata can change. The edition and passage are recorded separately.",
+    "responses": {
+      "Lamentations.1": "827d575d94bfbfa22c2b365d100825ab83395d07e7ea591e6312f61dcd06d218",
+      "Lamentations.2": "57a9718122441eeafec8767f577f5bd753b59b7929a6ce42423c438b2deb637a",
+      "Lamentations.3": "c4668802375f7fa35956413725beb7508190392805af73f5b7697a940796dd80",
+      "Lamentations.4": "cfd5d0c0603e910b29ccfe1c67ffee36125d7635c376d1de28e10f09ca9ea802",
+      "Lamentations.5": "43d9d59910991f1e0d905de41a7e85c7fc4903d1634dc1ca67fe723e83029453",
+      "Amos.1": "f2fc6b8d8997effe4b241e337088f9ed6064dce61693f30126e926fdbaa47af7",
+      "Amos.2": "785e6f0ef143f4f3ef0652bfda4f5b71c0d69acf866d53eaf6dacf27116b034b",
+      "Amos.3": "d1085b9d8c50dc78ca1882defbaedbfb141a0628acafe2ffe889d0c181e23d9b",
+      "Amos.4": "4f6aacf519ec0205f03c6fcd3a0728dd203722426b9d710e7f54ec70c1a63f2c",
+      "Amos.5": "316463ab18fa2eab0efab18df259b7dae0214495b82a64a6c0dfcd0b9bdf0566",
+      "Amos.6": "7b473bb11c50c82e4e2768b307dbf5c9a0b9a9c3857e2264cf941540b05feef1",
+      "Amos.7": "b36b2045a17417cf54c71f97d6f45b0d79c20ada87c9df0c6179037736dcf0b8",
+      "Amos.8": "0b8ece15dfd5ee1f02f66ce197857ad288032cc30eb5e28524431ae07d7682e3",
+      "Amos.9": "22ad339d3562bbe57122ae6af2985a12285db25857c0e0ef20bf076f5807c009",
+      "Hosea.1": "d5d060317c1733f482deb1c377970cc6341c9bdfbe3545436f308d0bbca06634",
+      "Hosea.2": "f3bbe4addee56c8af35f36b3a5adeb93537f29edf8c8bb932e16f8255189d9e7",
+      "Hosea.3": "cef2d32e081eff2c5620e0a8e80af17b18d264c3c45aa80a01fa73dd3b1ff307",
+      "Hosea.4": "afbeba13001cef19ac228f3ba8b2cc404e5131a79a91fd403d9154d39c3377a9",
+      "Hosea.5": "2d0d39094175d1fa123eecc217e4f00f4239043d1e31498a1df8ca3fce2986f2",
+      "Hosea.6": "df496e3d3b38175ff47c5cb45fe4cd3fbcc5136373f9cca3b4a07e5aa4984560",
+      "Hosea.7": "317528c537f93cc4376987c11502606989ed957653476c7c8a3b29f49c37a83f",
+      "Hosea.8": "a2888994e77150ac5de8d589df6e260b01462ecc7ed8ea584611414341674169",
+      "Hosea.9": "d08b35a992d8ef989a5fde5150cfedb68b50c005194564bd11fb487363b20541",
+      "Hosea.10": "eb794bc8060b1f5361c141dab24d0c275de669501f0ab4d948214aeb6f2608fa",
+      "Hosea.11": "32401ccd1222de398abf44c43281a893fa9312327752d618ddfb32e234d924b5",
+      "Hosea.12": "b348303db5f630a1611ca99f7fbce6711488557f4dd6e144a18df994f306acfa",
+      "Hosea.13": "95e86ea0131e86cd89c78af8bf43d98eca6ec3e8c2f1b526f8e38d0f60818103",
+      "Hosea.14": "a4c8c14ddad9fa99fe9d2571036db71c1485793bafa3743ef538041008bc8fcd"
+    },
+    "versification": "Lamentations and Amos use the same verse coordinates. In Hosea, KJV 1:10–11 corresponds to Hebrew/JPS 2:1–2 and KJV chapter 2 starts at Hebrew/JPS 2:3. KJV 11:12 is Hebrew/JPS 12:1 and KJV chapter 12 starts at Hebrew/JPS 12:2. KJV 13:16 is Hebrew/JPS 14:1 and KJV chapter 14 starts at Hebrew/JPS 14:2."
+  },
+  "alternateWitnesses": {
+    "Lamentations 2:2": "Prefixed conjunction on the negator, for and … not. MorphHB 25rGa.",
+    "Lamentations 3:20": "Qal feminine verbal reading, for and is humbled. MorphHB 253MS.",
+    "Lamentations 3:32": "Plural of compassion with possessive, for his mercies. MorphHB 25941.",
+    "Lamentations 3:39": "Plural of sin with possessive, for his sins. MorphHB 25wKF.",
+    "Lamentations 4:3": "Comparative prefix and plural noun, for like the ostriches. The earlier animal noun still follows the installed written reading. MorphHB 25Zzg.",
+    "Lamentations 4:17": "First-person plural traditional reading, for As for us … as yet. MorphHB 25fQG.",
+    "Lamentations 5:3": "Prefixed conjunction on the negative existential, for and. MorphHB 25vD2.",
+    "Lamentations 5:7": "Prefixed conjunction with the independent first-person plural pronoun, for and we. MorphHB 25DUZ.",
+    "Amos 8:8": "Traditional verb meaning sink back in the Nile comparison, for and drowned. MorphHB 306mC."
+  },
+  "referenceNotes": [
+    {
+      "passage": "Lamentations, NET translators’ notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/lam.pdf"
+    },
+    {
+      "passage": "Lamentations, original NETS translation and introduction",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/36-lam-nets.pdf"
+    },
+    {
+      "passage": "Amos, NET translators’ notes",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/amo.pdf"
+    },
+    {
+      "passage": "Amos 5:26, Moloch and Sikkuth readings",
+      "url": "https://classic.net.bible.org/verse.php?book=Amo&chapter=5&verse=26"
+    },
+    {
+      "passage": "Amos 6:13, Lo-debar and Karnaim wordplay",
+      "url": "https://classic.net.bible.org/passage.php?passage=Amo+6%3A12%2C13"
+    },
+    {
+      "passage": "Amos 7:7, traditional building line interpretation",
+      "url": "https://classic.net.bible.org/verse.php?book=Amo&chapter=7&verse=7"
+    },
+    {
+      "passage": "Amos 8:8, both river expressions and the as-read verb",
+      "url": "https://classic.net.bible.org/verse.php?book=Amo&chapter=8&verse=8"
+    },
+    {
+      "passage": "Hosea, NET translators’ notes and Hebrew versification",
+      "url": "https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/hos.pdf"
+    },
+    {
+      "passage": "Hosea 1:6, symbolic name and emphatic repeated verb",
+      "url": "https://classic.net.bible.org/passage.php?passage=Hos+1%3A6"
+    },
+    {
+      "passage": "Hosea 4:18, divergent readings of the second disputed form",
+      "url": "https://canrc.org/documents/9244#page=185"
+    },
+    {
+      "passage": "Hosea 5:13, the KJV Jareb reading",
+      "url": "https://classic.net.bible.org/passage.php?passage=Hos+5%3A13-15"
+    },
+    {
+      "passage": "Hosea 6:9, KJV margin for the shoulder expression",
+      "url": "https://classic.net.bible.org/bible.php?book=Hos&chapter=6&tab=kjv"
+    },
+    {
+      "passage": "Hosea 10:10, written and traditional Masoretic readings",
+      "url": "https://classic.net.bible.org/verse.php?book=hos&chapter=10&verse=10"
+    },
+    {
+      "passage": "Hosea 10:10, traditional interpretations and versions behind furrows",
+      "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/e-books/henderson-e/12-minor-prophets_henderson_e.pdf#page=89"
+    },
+    {
+      "passage": "Hosea 13:10, short Hebrew verb in the KJV and other textual readings",
+      "url": "https://classic.net.bible.org/verse.php?book=hos&chapter=13&verse=10"
+    },
+    {
+      "passage": "Hosea 13:14, clause polarity and ancient usage",
+      "url": "https://classic.net.bible.org/verse.php?book=hos&chapter=13&verse=14"
+    }
+  ],
+  "evidencePolicy": "The exact English offsets and native token fingerprints are checked at publication and at runtime. The JPS comparison and published translator notes were used to adjudicate disputed scopes independently of identifier matches. OET and MACULA can share some source ancestry. Orthographic Hebrew readings with the same usable meaning do not need a separate highlight. A KJV interpretive wording can retain a supported exact textual locus and an explicit explanation of its ambiguity."
+}

@@ -1,0 +1,29 @@
+{
+  "acceptedRuntime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+  "acceptedDocumentation": "cb55cb9911fbbabc201cfb166146ce91dda51e24",
+  "previouslyTrackedRuntimeChanges": [
+    "data/word-study/SOURCES.md",
+    "js/word-study/alignment.js",
+    "sw.js"
+  ],
+  "newRuntimeData": [
+    "data/word-study/alignment/web-reviewed/",
+    "data/word-study/chapter-packages/v2/"
+  ],
+  "existingAcceptedCorrespondenceDataChanged": [],
+  "readerTranslations": 9,
+  "ethiopianPreserved": true,
+  "acceptedKjvBooks": 66,
+  "acceptedKjvEligible": 763715,
+  "acceptedKjvUnresolved": 0,
+  "sourceTextDesignTypographyNarrationAndAccessibilityMarkupUnchanged": true,
+  "immutableV1PackagesUnchanged": true,
+  "localDiagnostic": {
+    "path": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "preserved": true,
+    "excludedFromCommit": true
+  },
+  "physicalShell123": "Both Android and TalkBack checks accepted per owner; not repeated",
+  "productionGates": "shell-124-production-gates.json"
+}

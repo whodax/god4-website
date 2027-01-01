@@ -1,0 +1,98 @@
+{
+  "runtime": "c33a8dabae3035fe1568878e746552010c7bd2fd",
+  "acceptedRuntime": "2297bfba984d5ee297b582324d55b524d186240e",
+  "acceptedDocumentation": "e3313264137f4e0dc5ab40a11100b2b4b638b7d9",
+  "unit": {
+    "tests": 631,
+    "passed": 631,
+    "failed": 0
+  },
+  "checks": {
+    "validate": 0,
+    "unit": 0,
+    "compact": 0,
+    "route": 0
+  },
+  "sourceAndCorpus": {
+    "publicationFiles": 729,
+    "replayExitCode": 0,
+    "chapterReviewPackets": 48,
+    "verifiedPacketHashes": 48,
+    "humanReadableChangedChapters": 48,
+    "priorCompletedChapterShardsPreserved": 679,
+    "unchangedOtherInventoryRows": 38,
+    "sourceBoundaryVerses": 1273,
+    "boundaryRemaps": 37,
+    "positionedOetVerses": 1273,
+    "positionedMaculaVerses": 1168,
+    "newBooks": 1,
+    "newChapters": 48,
+    "newVerses": 1273,
+    "newEligibleOccurrences": 37904,
+    "previouslyOutstandingOccurrences": 21949,
+    "unresolvedEligibleOccurrences": 0,
+    "literal": 36840,
+    "implicitOrInterpretive": 1064,
+    "contextualDefinitions": 18538,
+    "sourceCases": 133,
+    "selectedTraditionalRecords": 71,
+    "qualifiedIndependentHumanReview": "Outstanding production-release requirement; no independent human approval claimed"
+  },
+  "browser": {
+    "initial": {
+      "startTime": "2026-12-15T02:50:37.043Z",
+      "duration": 31447982.867000002,
+      "expected": 893,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "targetedFollowup": {
+      "startTime": "2026-12-15T11:28:23.057Z",
+      "duration": 4338.8189999999995,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "stats": {
+      "startTime": "2026-12-15T02:50:37.043Z",
+      "duration": 31447982.867000002,
+      "expected": 894,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "selectedUniqueCases": 894,
+    "passed": 894,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "hostedBrowser": {
+    "passed": 104,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "preview": "https://e6ee391c.god4-us.pages.dev",
+  "releaseRequirements": {
+    "independentHumanLinguisticReview": "Outstanding; not a development blocker",
+    "historicalRegressionFailures": 73
+  },
+  "priorShell119PhysicalChecks": "Owner-confirmed passed in PR #131; not repeated",
+  "localDiagnosticPreserved": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "excludedFromCommit": true
+  },
+  "notes": [
+    "The initial local matrix had one setup timeout in fullscreen reflow pointer scroll-back/reverse keyboard navigation, with a secondary afterEach page.errors error. The single focused rerun passes unchanged, with the same assertions and 30-second timeout. The cause of the original timeout remains unconfirmed; raw initial and follow-up statistics are retained.",
+    "Source-ledger export wording was corrected to describe the actual exact-tuple guards; negative/title dispositions distinguish Adonai from YHWH and the Egyptian city No from a negative particle. These are report corrections and do not change runtime data.",
+    "An initial compilation correctly rejected an unsorted source-position pair at Ezekiel 16:4; the authored pair was sorted and complete compilation/replay passed with the integrity guard unchanged.",
+    "Negative/title audit flags distinguish oath conditionals, coordinating prefixes, the city No and Adonai; interpretive KJV readings without verified lexical support have explanations without fabricated gold.",
+    "An initial report command used symbolic HEAD instead of the required immutable SHA and was corrected; a mistyped route-verifier filename was corrected to the established catalog-route check. Neither attempt changed runtime data.",
+    "Existing Wrangler login refreshed without new authorization or scopes. GitHub connector transport was unavailable; existing Git credentials were used for authorized API updates.",
+    "No new full-history secret audit or independent human linguistic approval is claimed. Shell 118 historical NT-offline transient remains unconfirmed."
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "runtime": "73fbd9304800022209d30098fa98795ba6cf975a",
+  "preview": "https://49a99d97.god4-us.pages.dev",
+  "localBrowser": {
+    "total": 61,
+    "initialPass": 58,
+    "initialFixtureFailures": [
+      {
+        "title": "128 retained WEB data survives 129 upgrade and the previous package is recoverable",
+        "status": "timedOut",
+        "project": "scope"
+      },
+      {
+        "title": "positional WEB additions bind only the selected repeated occurrence with accessible reverse selection",
+        "status": "failed",
+        "project": "scope"
+      },
+      {
+        "title": "retained positional WEB additions retain exact definitions, keyboard focus and reverse gold offline",
+        "status": "failed",
+        "project": "scope"
+      }
+    ],
+    "correctedReplay": [
+      {
+        "title": "128 retained WEB data survives 129 upgrade and the previous package is recoverable",
+        "status": "passed",
+        "project": "scope"
+      },
+      {
+        "title": "positional WEB additions bind only the selected repeated occurrence with accessible reverse selection",
+        "status": "passed",
+        "project": "scope"
+      },
+      {
+        "title": "retained positional WEB additions retain exact definitions, keyboard focus and reverse gold offline",
+        "status": "passed",
+        "project": "scope"
+      }
+    ],
+    "durationMs": 510262.71599999996,
+    "replayDurationMs": 36504.19,
+    "initialCause": "The new fixtures selected lazy offsets before the Reader populated them. The corrected fixtures select by occurrence and check the exact offset after opening the panel."
+  },
+  "hostedBrowser": {
+    "startTime": "2026-12-20T01:51:54.649Z",
+    "duration": 16363.259999999998,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "authoringResolverUnits": 64,
+  "compactPackageUnits": 46,
+  "generatedTranslationMetadataValidated": 9,
+  "packageParity": {
+    "packages": 1194,
+    "verses": 31282,
+    "occurrences": 756967,
+    "graphDifferences": 0,
+    "explanationDifferences": 0,
+    "qualifiedHumanApproval": false,
+    "durationMs": 174171
+  },
+  "webPreservation": {
+    "baselineRevision": "d1d028a24844e96825a8e8f457ee643e75049ee1",
+    "books": 66,
+    "verses": 31098,
+    "acceptedResolvedOccurrences": 100012,
+    "newlyResolved": 632,
+    "literal": 100317,
+    "implicit": 265,
+    "interpretive": 62,
+    "unresolved": 651579,
+    "differences": [],
+    "acceptedWholeBookFilesUnchanged": 7,
+    "durationMs": 101798
+  },
+  "kjvVerses": 31102,
+  "hostedBodies": 17270,
+  "hostedRedirects": 1023,
+  "hostedRouteExposureChecks": 53,
+  "startup": [
+    {
+      "mode": "legacy",
+      "height": 300,
+      "decoded": 282532,
+      "eager": 0
+    },
+    {
+      "mode": "legacy",
+      "height": 844,
+      "decoded": 284340,
+      "eager": 0
+    },
+    {
+      "mode": "package",
+      "height": 300,
+      "decoded": 282532,
+      "eager": 0
+    },
+    {
+      "mode": "package",
+      "height": 844,
+      "decoded": 284340,
+      "eager": 0
+    }
+  ],
+  "compactBuild": {
+    "durationMs": 343606,
+    "compressionDurationMs": 32523,
+    "decodedBytes": 72798707
+  },
+  "deploymentCapacity": {
+    "static": 17270,
+    "controls": 3,
+    "guard": 20000,
+    "margin": 2727
+  },
+  "ownerPhysical": {
+    "shell125": "unconfirmed",
+    "shell126": "unconfirmed",
+    "shell128": "both confirmed",
+    "shell129": "pending"
+  },
+  "independentHumanApprovals": 0
+}

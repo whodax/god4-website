@@ -1,0 +1,30 @@
+{
+  "runtime": "8ad5012028683ae8c843757dcff162ec10e15371",
+  "outputFilesIncludingControls": 15925,
+  "controlFiles": 2,
+  "deployableStaticAssets": 15923,
+  "effectiveBuildGuardMargin": 4075,
+  "staticAssetMargin": 4077,
+  "addedFilesSinceShell123": 19,
+  "currentLegacyAlignmentJsonFiles": 13426,
+  "retainedV1Files": 14,
+  "boundedV2Files": 17,
+  "otherStaticAssets": 2466,
+  "allNineEditionChapterCount": 10846,
+  "replacementScenario": {
+    "preservedV1NoticeFiles": 1,
+    "staticAssets": 13324,
+    "outputFilesIncludingControls": 13326,
+    "effectiveMargin": 6674,
+    "assumptions": "Remove legacy alignment JSON and v1 JSON while retaining its public notice; replace bounded v2 with 10846 packages, nine edition indexes, one provenance manifest and one notice. Retain required native witnesses and licensing notices. No deletion implemented."
+  },
+  "allNineIndefiniteCoexistenceOutputs": 26765,
+  "largestStaticAsset": {
+    "path": "js/bible/dra.js",
+    "bytes": 4761720
+  },
+  "buildDurationMs": 182467,
+  "limitsSource": "https://developers.cloudflare.com/pages/platform/limits/",
+  "paidHosting": false,
+  "r2": false
+}

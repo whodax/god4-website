@@ -1,0 +1,164 @@
+{
+  "book": "genesis",
+  "checked": 1533,
+  "numberedRemaps": [
+    {
+      "reader": "31:55",
+      "source": "32:1"
+    },
+    {
+      "reader": "32:1",
+      "source": "32:2"
+    },
+    {
+      "reader": "32:2",
+      "source": "32:3"
+    },
+    {
+      "reader": "32:3",
+      "source": "32:4"
+    },
+    {
+      "reader": "32:4",
+      "source": "32:5"
+    },
+    {
+      "reader": "32:5",
+      "source": "32:6"
+    },
+    {
+      "reader": "32:6",
+      "source": "32:7"
+    },
+    {
+      "reader": "32:7",
+      "source": "32:8"
+    },
+    {
+      "reader": "32:8",
+      "source": "32:9"
+    },
+    {
+      "reader": "32:9",
+      "source": "32:10"
+    },
+    {
+      "reader": "32:10",
+      "source": "32:11"
+    },
+    {
+      "reader": "32:11",
+      "source": "32:12"
+    },
+    {
+      "reader": "32:12",
+      "source": "32:13"
+    },
+    {
+      "reader": "32:13",
+      "source": "32:14"
+    },
+    {
+      "reader": "32:14",
+      "source": "32:15"
+    },
+    {
+      "reader": "32:15",
+      "source": "32:16"
+    },
+    {
+      "reader": "32:16",
+      "source": "32:17"
+    },
+    {
+      "reader": "32:17",
+      "source": "32:18"
+    },
+    {
+      "reader": "32:18",
+      "source": "32:19"
+    },
+    {
+      "reader": "32:19",
+      "source": "32:20"
+    },
+    {
+      "reader": "32:20",
+      "source": "32:21"
+    },
+    {
+      "reader": "32:21",
+      "source": "32:22"
+    },
+    {
+      "reader": "32:22",
+      "source": "32:23"
+    },
+    {
+      "reader": "32:23",
+      "source": "32:24"
+    },
+    {
+      "reader": "32:24",
+      "source": "32:25"
+    },
+    {
+      "reader": "32:25",
+      "source": "32:26"
+    },
+    {
+      "reader": "32:26",
+      "source": "32:27"
+    },
+    {
+      "reader": "32:27",
+      "source": "32:28"
+    },
+    {
+      "reader": "32:28",
+      "source": "32:29"
+    },
+    {
+      "reader": "32:29",
+      "source": "32:30"
+    },
+    {
+      "reader": "32:30",
+      "source": "32:31"
+    },
+    {
+      "reader": "32:31",
+      "source": "32:32"
+    },
+    {
+      "reader": "32:32",
+      "source": "32:33"
+    }
+  ],
+  "inlineApparatusVerses": 15,
+  "inlineApparatusTokens": 17,
+  "comparisonPrimaryProjectionGuarded": true,
+  "unchangedInstalledWitness": true,
+  "aramaic": [
+    {
+      "reader": "31:47",
+      "position": 3,
+      "tuple": [
+        "יְגַ֖ר",
+        "H3026",
+        "ANp",
+        "aramaic"
+      ]
+    },
+    {
+      "reader": "31:47",
+      "position": 4,
+      "tuple": [
+        "שָׂהֲדוּתָ֑א",
+        "H3026",
+        "ANp",
+        "aramaic"
+      ]
+    }
+  ]
+}

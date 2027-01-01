@@ -1,0 +1,3008 @@
+{
+  "baseline": "b938c105a2f7a8c0225a72a3c4542e019db138df",
+  "sourcePins": {
+    "crossWire": "4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5",
+    "scrivener": {
+      "revision": "2bac2dae4a0961c84d6d544a40cbef8b8d8c4e32",
+      "sha256": "e61655e16e3c2d4078d4d0ae2fe063c3b9f90b109ede894a08d5f825b67f0b0b",
+      "noticeSha256": "f49cb4a21b5ed937c6163faa4e12bb1c21b839c43c7c59be615b376d10bc38e6"
+    },
+    "ult": {
+      "version": "ULT v92",
+      "revision": "e26603a14749fc3c2c908c2aa08b4367658ccf6c",
+      "archive": "https://git.door43.org/unfoldingWord/en_ult/archive/v92.zip",
+      "archiveSha256": "07151aafda1e40c372934c482411d3b9fc745935d30ebd587124227ff0a2473e",
+      "contentsSha256": "9cb1f6d419b60adfe039c3a5a088a9a77499a91e22ddb9d505317caaa0a0f03f",
+      "license": "CC BY-SA 4.0"
+    },
+    "original": [
+      {
+        "version": "UHB v3.0.0",
+        "revision": "74022f0fed012a3ef169886f595dd98e7b200543",
+        "archive": "https://git.door43.org/unfoldingWord/hbo_uhb/archive/v3.0.0.zip",
+        "archiveSha256": "c4abce7cad1532d9481b289fc3819d8ab0ca01ef41899e205117cd3dc8cac8b5",
+        "contentsSha256": "d4ee137ec5a938251f9454fdfa21d3805e8bc36d00c75a90bd151e216eac2971",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "version": "UGNT v0.34",
+        "revision": "fc95b2b8aad08bb65ab54628ab685413a1139e97",
+        "archive": "https://git.door43.org/unfoldingWord/el-x-koine_ugnt/archive/v0.34.zip",
+        "archiveSha256": "07318be27d0027146a62363c20ffedd0db695d7680f4b32c8ae8bd3020a29d00",
+        "contentsSha256": "3a55bddb383c776dd56a3c7fb3401b2eb523e8611d31ea66aced26840064999e",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "berean": {
+      "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60",
+      "license": "CC0 1.0",
+      "source": "https://bereanbible.com/downloads.htm"
+    }
+  },
+  "protectedPassages": 33,
+  "screening": {
+    "CrossWire and Berean scoped support hebrew": 8455,
+    "both crosswalks resolved hebrew": 4717,
+    "held-out": 33,
+    "CrossWire and Berean scoped support aramaic": 102,
+    "both crosswalks resolved aramaic": 52,
+    "Reader witness unavailable or shifted": 1,
+    "CrossWire positional groups passed": 496,
+    "ordered Greek witness differs": 426,
+    "missing position metadata": 11,
+    "CrossWire groups withheld for morphology": 222,
+    "incomplete Greek witness": 5
+  },
+  "editions": {
+    "kjv": {
+      "newVerses": 183,
+      "improvedVerses": 217,
+      "occurrences": 904,
+      "groups": 470,
+      "methods": {
+        "hebrew-ult-scope": 192,
+        "hebrew-dual-scope": 208,
+        "crosswire-exact-clause": 14,
+        "scrivener-same-verse": 3,
+        "kjv-passage-syntax": 6
+      },
+      "screening": {
+        "alreadyCovered": 76768,
+        "overlap": 4815,
+        "ambiguous": 198
+      },
+      "priority": {
+        "and": 74,
+        "from": 8,
+        "the": 116,
+        "lord": 51,
+        "he": 20,
+        "called": 2,
+        "to": 25,
+        "call": 1,
+        "went": 2,
+        "in": 15,
+        "their": 13,
+        "nations": 3,
+        "his": 18,
+        "son": 21,
+        "your": 6,
+        "feet": 1,
+        "came": 3,
+        "my": 29,
+        "father": 2,
+        "a": 8,
+        "brought": 1,
+        "food": 1,
+        "pharaoh": 1,
+        "egypt": 1,
+        "god": 13,
+        "days": 5,
+        "houses": 3,
+        "servant": 2,
+        "years": 3,
+        "by": 7,
+        "little": 1,
+        "with": 5,
+        "gold": 3,
+        "five": 1,
+        "stones": 1,
+        "water": 2,
+        "sin": 3,
+        "oil": 1,
+        "people": 1,
+        "made": 3,
+        "for": 3,
+        "work": 1,
+        "place": 2,
+        "priest": 2,
+        "six": 1,
+        "do": 9,
+        "land": 3,
+        "say": 2,
+        "field": 1,
+        "men": 1,
+        "of": 15,
+        "israel": 3,
+        "sons": 4,
+        "tent": 1,
+        "levites": 1,
+        "moses": 2,
+        "according": 4,
+        "was": 2,
+        "gathered": 1,
+        "offering": 1,
+        "an": 1,
+        "thousand": 1,
+        "joshua": 1,
+        "mountain": 1,
+        "make": 1,
+        "evil": 2,
+        "face": 2,
+        "we": 3,
+        "have": 5,
+        "seen": 1,
+        "which": 1,
+        "year": 3,
+        "war": 1,
+        "man": 3,
+        "our": 8,
+        "they": 7,
+        "were": 1,
+        "wise": 1,
+        "i": 4,
+        "said": 4,
+        "saying": 1,
+        "tribe": 1,
+        "kings": 1,
+        "burned": 1,
+        "border": 1,
+        "but": 9,
+        "cities": 3,
+        "heart": 3,
+        "go": 2,
+        "so": 1,
+        "she": 1,
+        "serve": 1,
+        "brother": 1,
+        "reigned": 1,
+        "prophet": 1,
+        "keep": 1,
+        "hear": 1,
+        "build": 1,
+        "solomon": 1,
+        "sea": 2,
+        "four": 1,
+        "priests": 1,
+        "seven": 1,
+        "times": 1,
+        "did": 8,
+        "had": 5,
+        "done": 6,
+        "king": 5,
+        "this": 4,
+        "among": 2,
+        "jews": 1,
+        "flesh": 1,
+        "are": 1,
+        "is": 2,
+        "given": 1,
+        "fathers": 1,
+        "great": 1,
+        "earth": 2,
+        "me": 1,
+        "or": 1,
+        "mouth": 1,
+        "knowledge": 1,
+        "words": 1,
+        "fear": 1,
+        "that": 5,
+        "wicked": 2,
+        "night": 1,
+        "death": 1,
+        "strength": 2,
+        "waters": 1,
+        "speak": 1,
+        "blood": 2,
+        "jerusalem": 2,
+        "soul": 1,
+        "salvation": 2,
+        "world": 1,
+        "judge": 2,
+        "as": 5,
+        "far": 1,
+        "stood": 1,
+        "wisdom": 3,
+        "understanding": 3,
+        "praise": 1,
+        "right": 2,
+        "hand": 2,
+        "sanctuary": 1,
+        "her": 3,
+        "voice": 2,
+        "ways": 1,
+        "righteousness": 1,
+        "over": 4,
+        "princes": 2,
+        "will": 1,
+        "wine": 1,
+        "know": 2,
+        "him": 1,
+        "bring": 2,
+        "eyes": 1,
+        "many": 1,
+        "covenant": 1,
+        "it": 1,
+        "heard": 1,
+        "life": 1,
+        "house": 1,
+        "into": 1,
+        "answered": 2,
+        "young": 1,
+        "hands": 1,
+        "mountains": 1,
+        "on": 1,
+        "name": 1,
+        "before": 5,
+        "against": 3,
+        "because": 3,
+        "sight": 1,
+        "jesus": 1,
+        "christ": 1,
+        "them": 1,
+        "believe": 1,
+        "let": 1,
+        "spirit": 1,
+        "if": 1
+      },
+      "books": {
+        "genesis": {
+          "newVerses": 7,
+          "improvedVerses": 8,
+          "occurrences": 31,
+          "groups": 17,
+          "methods": {
+            "hebrew-ult-scope": 9,
+            "hebrew-dual-scope": 8
+          },
+          "screening": {},
+          "priority": {
+            "and": 3,
+            "from": 1,
+            "the": 2,
+            "lord": 1,
+            "he": 1,
+            "called": 1,
+            "to": 2,
+            "call": 1,
+            "went": 1,
+            "in": 1,
+            "their": 1,
+            "nations": 1,
+            "his": 1,
+            "son": 1,
+            "your": 1,
+            "feet": 1,
+            "came": 1,
+            "my": 1,
+            "father": 1,
+            "a": 1,
+            "brought": 1,
+            "food": 1,
+            "pharaoh": 1
+          },
+          "books": {}
+        },
+        "exodus": {
+          "newVerses": 10,
+          "improvedVerses": 13,
+          "occurrences": 48,
+          "groups": 25,
+          "methods": {
+            "hebrew-ult-scope": 13,
+            "hebrew-dual-scope": 11
+          },
+          "screening": {},
+          "priority": {
+            "from": 1,
+            "egypt": 1,
+            "and": 8,
+            "the": 4,
+            "your": 2,
+            "god": 1,
+            "days": 1,
+            "in": 1,
+            "houses": 1,
+            "lord": 1,
+            "servant": 1,
+            "years": 1,
+            "by": 1,
+            "little": 1,
+            "with": 1,
+            "gold": 1,
+            "five": 1,
+            "stones": 1,
+            "water": 1,
+            "their": 1,
+            "sin": 1,
+            "oil": 1,
+            "people": 1,
+            "he": 3,
+            "made": 3,
+            "for": 1,
+            "work": 1
+          },
+          "books": {}
+        },
+        "leviticus": {
+          "newVerses": 12,
+          "improvedVerses": 5,
+          "occurrences": 42,
+          "groups": 20,
+          "methods": {
+            "hebrew-dual-scope": 10,
+            "hebrew-ult-scope": 7
+          },
+          "screening": {},
+          "priority": {
+            "the": 10,
+            "lord": 5,
+            "a": 1,
+            "in": 1,
+            "place": 1,
+            "and": 5,
+            "priest": 1,
+            "their": 1,
+            "sin": 1,
+            "his": 2,
+            "god": 1,
+            "six": 1,
+            "do": 1,
+            "for": 1,
+            "land": 1,
+            "my": 1,
+            "say": 1,
+            "field": 1
+          },
+          "books": {}
+        },
+        "numbers": {
+          "newVerses": 10,
+          "improvedVerses": 38,
+          "occurrences": 122,
+          "groups": 56,
+          "methods": {
+            "hebrew-ult-scope": 38,
+            "hebrew-dual-scope": 12
+          },
+          "screening": {},
+          "priority": {
+            "men": 1,
+            "of": 7,
+            "israel": 2,
+            "in": 1,
+            "the": 30,
+            "son": 17,
+            "sons": 4,
+            "and": 10,
+            "tent": 1,
+            "his": 2,
+            "to": 3,
+            "do": 1,
+            "a": 3,
+            "levites": 1,
+            "your": 1,
+            "god": 1,
+            "moses": 1,
+            "days": 2,
+            "according": 2,
+            "their": 2,
+            "lord": 5,
+            "was": 1,
+            "gathered": 1,
+            "sin": 1,
+            "offering": 1,
+            "with": 1,
+            "an": 1,
+            "thousand": 1,
+            "joshua": 1,
+            "by": 1
+          },
+          "books": {}
+        },
+        "deuteronomy": {
+          "newVerses": 12,
+          "improvedVerses": 13,
+          "occurrences": 51,
+          "groups": 27,
+          "methods": {
+            "hebrew-dual-scope": 13,
+            "hebrew-ult-scope": 14
+          },
+          "screening": {},
+          "priority": {
+            "to": 3,
+            "do": 4,
+            "and": 4,
+            "the": 6,
+            "mountain": 1,
+            "make": 1,
+            "evil": 1,
+            "face": 1,
+            "we": 1,
+            "have": 1,
+            "seen": 1,
+            "lord": 4,
+            "which": 1,
+            "your": 1,
+            "god": 2,
+            "by": 1,
+            "year": 1,
+            "war": 1,
+            "man": 1,
+            "our": 1,
+            "they": 1,
+            "were": 1,
+            "wise": 1,
+            "i": 1,
+            "he": 3,
+            "said": 3
+          },
+          "books": {}
+        },
+        "joshua": {
+          "newVerses": 3,
+          "improvedVerses": 10,
+          "occurrences": 23,
+          "groups": 15,
+          "methods": {
+            "hebrew-ult-scope": 9,
+            "hebrew-dual-scope": 7
+          },
+          "screening": {},
+          "priority": {
+            "saying": 1,
+            "the": 3,
+            "lord": 1,
+            "your": 1,
+            "god": 1,
+            "and": 3,
+            "gold": 1,
+            "tribe": 1,
+            "kings": 1,
+            "israel": 1,
+            "burned": 1,
+            "border": 1,
+            "but": 1,
+            "cities": 2
+          },
+          "books": {}
+        },
+        "judges": {
+          "newVerses": 1,
+          "improvedVerses": 0,
+          "occurrences": 2,
+          "groups": 1,
+          "methods": {
+            "hebrew-dual-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "my": 1,
+            "heart": 1
+          },
+          "books": {}
+        },
+        "ruth": {
+          "newVerses": 4,
+          "improvedVerses": 4,
+          "occurrences": 16,
+          "groups": 8,
+          "methods": {
+            "hebrew-ult-scope": 5,
+            "hebrew-dual-scope": 3
+          },
+          "screening": {},
+          "priority": {
+            "to": 1,
+            "go": 1,
+            "and": 4,
+            "my": 1,
+            "lord": 1,
+            "so": 1,
+            "she": 1,
+            "came": 1
+          },
+          "books": {}
+        },
+        "1-samuel": {
+          "newVerses": 3,
+          "improvedVerses": 4,
+          "occurrences": 15,
+          "groups": 7,
+          "methods": {
+            "hebrew-ult-scope": 3,
+            "hebrew-dual-scope": 4
+          },
+          "screening": {},
+          "priority": {
+            "and": 3,
+            "have": 1,
+            "serve": 1,
+            "the": 3,
+            "lord": 2,
+            "said": 1,
+            "but": 1,
+            "man": 1
+          },
+          "books": {}
+        },
+        "2-samuel": {
+          "newVerses": 2,
+          "improvedVerses": 3,
+          "occurrences": 14,
+          "groups": 7,
+          "methods": {
+            "hebrew-ult-scope": 3,
+            "hebrew-dual-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "his": 1,
+            "brother": 1,
+            "he": 1,
+            "reigned": 1,
+            "and": 1,
+            "but": 1,
+            "my": 1,
+            "lord": 2,
+            "the": 1,
+            "our": 1,
+            "god": 1
+          },
+          "books": {}
+        },
+        "1-kings": {
+          "newVerses": 11,
+          "improvedVerses": 12,
+          "occurrences": 54,
+          "groups": 28,
+          "methods": {
+            "hebrew-dual-scope": 12,
+            "hebrew-ult-scope": 12
+          },
+          "screening": {},
+          "priority": {
+            "but": 1,
+            "the": 7,
+            "priest": 1,
+            "prophet": 1,
+            "to": 3,
+            "keep": 1,
+            "lord": 2,
+            "my": 3,
+            "in": 2,
+            "hear": 1,
+            "build": 1,
+            "and": 4,
+            "solomon": 1,
+            "by": 2,
+            "year": 2,
+            "he": 1,
+            "sea": 2,
+            "four": 1,
+            "we": 1,
+            "have": 1,
+            "houses": 1,
+            "they": 1,
+            "came": 1,
+            "priests": 1,
+            "seven": 1,
+            "times": 1,
+            "place": 1,
+            "years": 1
+          },
+          "books": {}
+        },
+        "2-kings": {
+          "newVerses": 2,
+          "improvedVerses": 13,
+          "occurrences": 51,
+          "groups": 22,
+          "methods": {
+            "hebrew-dual-scope": 13,
+            "hebrew-ult-scope": 11
+          },
+          "screening": {},
+          "priority": {
+            "the": 4,
+            "lord": 2,
+            "his": 1,
+            "servant": 1,
+            "in": 1,
+            "and": 8,
+            "he": 8,
+            "did": 8,
+            "had": 5,
+            "done": 5,
+            "of": 1,
+            "king": 2,
+            "to": 1
+          },
+          "books": {}
+        },
+        "ezra": {
+          "newVerses": 1,
+          "improvedVerses": 3,
+          "occurrences": 9,
+          "groups": 6,
+          "methods": {
+            "hebrew-ult-scope": 3,
+            "hebrew-dual-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "but": 1,
+            "of": 1,
+            "this": 1,
+            "the": 1,
+            "and": 1
+          },
+          "books": {}
+        },
+        "nehemiah": {
+          "newVerses": 2,
+          "improvedVerses": 5,
+          "occurrences": 14,
+          "groups": 7,
+          "methods": {
+            "hebrew-ult-scope": 5,
+            "hebrew-dual-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "their": 3,
+            "our": 1,
+            "the": 1,
+            "lord": 1,
+            "in": 1,
+            "cities": 1,
+            "and": 1
+          },
+          "books": {}
+        },
+        "esther": {
+          "newVerses": 0,
+          "improvedVerses": 3,
+          "occurrences": 11,
+          "groups": 4,
+          "methods": {
+            "hebrew-ult-scope": 3
+          },
+          "screening": {},
+          "priority": {
+            "and": 2,
+            "the": 4,
+            "king": 2,
+            "among": 1,
+            "jews": 1
+          },
+          "books": {}
+        },
+        "job": {
+          "newVerses": 22,
+          "improvedVerses": 4,
+          "occurrences": 55,
+          "groups": 31,
+          "methods": {
+            "hebrew-ult-scope": 5,
+            "hebrew-dual-scope": 22
+          },
+          "screening": {},
+          "priority": {
+            "they": 2,
+            "my": 7,
+            "flesh": 1,
+            "days": 1,
+            "are": 1,
+            "is": 1,
+            "given": 1,
+            "but": 1,
+            "from": 1,
+            "their": 1,
+            "fathers": 1,
+            "to": 1,
+            "great": 1,
+            "the": 4,
+            "earth": 1,
+            "in": 1,
+            "me": 1,
+            "or": 1,
+            "his": 2,
+            "heart": 1,
+            "mouth": 1,
+            "knowledge": 1,
+            "of": 1,
+            "by": 1,
+            "words": 1,
+            "fear": 1
+          },
+          "books": {}
+        },
+        "psalms": {
+          "newVerses": 31,
+          "improvedVerses": 15,
+          "occurrences": 109,
+          "groups": 56,
+          "methods": {
+            "hebrew-ult-scope": 17,
+            "hebrew-dual-scope": 29
+          },
+          "screening": {},
+          "priority": {
+            "that": 1,
+            "god": 5,
+            "say": 1,
+            "from": 3,
+            "the": 10,
+            "wicked": 1,
+            "lord": 7,
+            "our": 2,
+            "and": 6,
+            "night": 1,
+            "in": 3,
+            "my": 6,
+            "death": 1,
+            "this": 1,
+            "his": 5,
+            "strength": 2,
+            "waters": 1,
+            "they": 2,
+            "speak": 1,
+            "their": 3,
+            "blood": 1,
+            "jerusalem": 1,
+            "soul": 1,
+            "by": 1,
+            "to": 4,
+            "of": 3,
+            "salvation": 2,
+            "world": 1,
+            "judge": 2,
+            "called": 1,
+            "as": 2,
+            "far": 1,
+            "gold": 1,
+            "moses": 1,
+            "stood": 1,
+            "wisdom": 1,
+            "understanding": 2,
+            "praise": 1,
+            "heart": 1,
+            "i": 1,
+            "have": 1,
+            "done": 1,
+            "right": 2,
+            "hand": 2,
+            "sanctuary": 1
+          },
+          "books": {}
+        },
+        "proverbs": {
+          "newVerses": 21,
+          "improvedVerses": 4,
+          "occurrences": 52,
+          "groups": 28,
+          "methods": {
+            "hebrew-dual-scope": 18,
+            "hebrew-ult-scope": 7
+          },
+          "screening": {},
+          "priority": {
+            "for": 1,
+            "blood": 1,
+            "her": 3,
+            "voice": 2,
+            "my": 3,
+            "son": 3,
+            "to": 3,
+            "do": 3,
+            "ways": 1,
+            "go": 1,
+            "and": 3,
+            "understanding": 1,
+            "the": 2,
+            "wicked": 1,
+            "wisdom": 1,
+            "with": 1,
+            "righteousness": 1,
+            "over": 1,
+            "princes": 1,
+            "he": 1,
+            "will": 1,
+            "a": 2,
+            "according": 1,
+            "his": 2,
+            "father": 1,
+            "king": 1,
+            "wine": 1
+          },
+          "books": {}
+        },
+        "ecclesiastes": {
+          "newVerses": 6,
+          "improvedVerses": 3,
+          "occurrences": 14,
+          "groups": 11,
+          "methods": {
+            "hebrew-dual-scope": 7,
+            "hebrew-ult-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "to": 1,
+            "from": 1,
+            "i": 1,
+            "know": 1,
+            "wisdom": 1,
+            "years": 1
+          },
+          "books": {}
+        },
+        "song-of-solomon": {
+          "newVerses": 0,
+          "improvedVerses": 1,
+          "occurrences": 3,
+          "groups": 1,
+          "methods": {
+            "hebrew-ult-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "in": 1,
+            "our": 1,
+            "land": 1
+          },
+          "books": {}
+        },
+        "lamentations": {
+          "newVerses": 2,
+          "improvedVerses": 0,
+          "occurrences": 3,
+          "groups": 2,
+          "methods": {
+            "hebrew-dual-scope": 1,
+            "hebrew-ult-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "princes": 1,
+            "to": 1
+          },
+          "books": {}
+        },
+        "daniel": {
+          "newVerses": 1,
+          "improvedVerses": 11,
+          "occurrences": 21,
+          "groups": 14,
+          "methods": {
+            "hebrew-ult-scope": 12
+          },
+          "screening": {},
+          "priority": {
+            "with": 1,
+            "him": 1,
+            "this": 2,
+            "but": 1,
+            "to": 1,
+            "bring": 1,
+            "i": 1,
+            "was": 1,
+            "from": 1,
+            "and": 2,
+            "his": 1,
+            "eyes": 1,
+            "my": 1,
+            "face": 1
+          },
+          "books": {}
+        },
+        "hosea": {
+          "newVerses": 3,
+          "improvedVerses": 2,
+          "occurrences": 11,
+          "groups": 6,
+          "methods": {
+            "hebrew-dual-scope": 3,
+            "hebrew-ult-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "many": 1,
+            "days": 1,
+            "my": 1,
+            "covenant": 1,
+            "the": 2,
+            "lord": 2,
+            "of": 1,
+            "our": 1
+          },
+          "books": {}
+        },
+        "joel": {
+          "newVerses": 0,
+          "improvedVerses": 3,
+          "occurrences": 7,
+          "groups": 3,
+          "methods": {
+            "hebrew-dual-scope": 1,
+            "hebrew-ult-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "the": 2,
+            "lord": 1,
+            "among": 1,
+            "nations": 1,
+            "to": 1
+          },
+          "books": {}
+        },
+        "amos": {
+          "newVerses": 1,
+          "improvedVerses": 5,
+          "occurrences": 14,
+          "groups": 7,
+          "methods": {
+            "hebrew-ult-scope": 2,
+            "hebrew-dual-scope": 4
+          },
+          "screening": {},
+          "priority": {
+            "and": 2,
+            "bring": 1,
+            "the": 4,
+            "lord": 4,
+            "it": 1
+          },
+          "books": {}
+        },
+        "obadiah": {
+          "newVerses": 2,
+          "improvedVerses": 0,
+          "occurrences": 5,
+          "groups": 2,
+          "methods": {
+            "hebrew-dual-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "we": 1,
+            "have": 1,
+            "heard": 1,
+            "the": 1,
+            "lord": 1
+          },
+          "books": {}
+        },
+        "jonah": {
+          "newVerses": 1,
+          "improvedVerses": 0,
+          "occurrences": 2,
+          "groups": 1,
+          "methods": {
+            "hebrew-dual-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "my": 1,
+            "life": 1
+          },
+          "books": {}
+        },
+        "micah": {
+          "newVerses": 2,
+          "improvedVerses": 5,
+          "occurrences": 17,
+          "groups": 8,
+          "methods": {
+            "hebrew-ult-scope": 3,
+            "hebrew-dual-scope": 5
+          },
+          "screening": {},
+          "priority": {
+            "and": 2,
+            "houses": 1,
+            "his": 1,
+            "house": 1,
+            "nations": 1,
+            "into": 1,
+            "our": 1,
+            "land": 1,
+            "answered": 1,
+            "the": 1,
+            "lord": 1,
+            "with": 1,
+            "a": 1,
+            "my": 1,
+            "god": 1
+          },
+          "books": {}
+        },
+        "nahum": {
+          "newVerses": 1,
+          "improvedVerses": 0,
+          "occurrences": 2,
+          "groups": 1,
+          "methods": {
+            "hebrew-dual-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "the": 1,
+            "lord": 1
+          },
+          "books": {}
+        },
+        "zephaniah": {
+          "newVerses": 2,
+          "improvedVerses": 0,
+          "occurrences": 4,
+          "groups": 2,
+          "methods": {
+            "hebrew-dual-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "the": 2,
+            "lord": 2
+          },
+          "books": {}
+        },
+        "haggai": {
+          "newVerses": 2,
+          "improvedVerses": 1,
+          "occurrences": 4,
+          "groups": 3,
+          "methods": {
+            "hebrew-dual-scope": 3,
+            "hebrew-ult-scope": 1
+          },
+          "screening": {},
+          "priority": {
+            "answered": 1,
+            "the": 1,
+            "lord": 1
+          },
+          "books": {}
+        },
+        "zechariah": {
+          "newVerses": 6,
+          "improvedVerses": 4,
+          "occurrences": 26,
+          "groups": 12,
+          "methods": {
+            "hebrew-dual-scope": 8,
+            "hebrew-ult-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "young": 1,
+            "man": 1,
+            "jerusalem": 1,
+            "the": 6,
+            "lord": 4,
+            "hands": 1,
+            "and": 1,
+            "mountains": 1,
+            "went": 1,
+            "but": 1,
+            "they": 1,
+            "their": 1,
+            "on": 1,
+            "my": 1,
+            "name": 1
+          },
+          "books": {}
+        },
+        "malachi": {
+          "newVerses": 0,
+          "improvedVerses": 2,
+          "occurrences": 3,
+          "groups": 2,
+          "methods": {
+            "hebrew-dual-scope": 2
+          },
+          "screening": {},
+          "priority": {
+            "the": 1
+          },
+          "books": {}
+        },
+        "mark": {
+          "newVerses": 0,
+          "improvedVerses": 4,
+          "occurrences": 7,
+          "groups": 4,
+          "methods": {
+            "crosswire-exact-clause": 4
+          },
+          "screening": {},
+          "priority": {
+            "before": 1,
+            "over": 3,
+            "against": 3
+          },
+          "books": {}
+        },
+        "luke": {
+          "newVerses": 0,
+          "improvedVerses": 4,
+          "occurrences": 5,
+          "groups": 4,
+          "methods": {
+            "crosswire-exact-clause": 4
+          },
+          "screening": {},
+          "priority": {
+            "because": 1,
+            "that": 1,
+            "as": 1,
+            "before": 2
+          },
+          "books": {}
+        },
+        "acts": {
+          "newVerses": 0,
+          "improvedVerses": 5,
+          "occurrences": 9,
+          "groups": 5,
+          "methods": {
+            "crosswire-exact-clause": 5
+          },
+          "screening": {},
+          "priority": {
+            "because": 1,
+            "as": 2,
+            "according": 1,
+            "in": 1,
+            "the": 1,
+            "sight": 1,
+            "of": 1,
+            "before": 1
+          },
+          "books": {}
+        },
+        "romans": {
+          "newVerses": 0,
+          "improvedVerses": 1,
+          "occurrences": 1,
+          "groups": 1,
+          "methods": {
+            "crosswire-exact-clause": 1
+          },
+          "screening": {},
+          "priority": {
+            "before": 1
+          },
+          "books": {}
+        },
+        "2-thessalonians": {
+          "newVerses": 0,
+          "improvedVerses": 3,
+          "occurrences": 8,
+          "groups": 5,
+          "methods": {
+            "scrivener-same-verse": 2,
+            "kjv-passage-syntax": 1
+          },
+          "screening": {},
+          "priority": {
+            "jesus": 1,
+            "christ": 1,
+            "them": 1,
+            "that": 1,
+            "believe": 1,
+            "because": 1,
+            "he": 1
+          },
+          "books": {}
+        },
+        "1-john": {
+          "newVerses": 0,
+          "improvedVerses": 3,
+          "occurrences": 9,
+          "groups": 6,
+          "methods": {
+            "kjv-passage-syntax": 3
+          },
+          "screening": {},
+          "priority": {
+            "let": 1,
+            "know": 1,
+            "earth": 1,
+            "the": 2,
+            "spirit": 1,
+            "and": 1,
+            "water": 1
+          },
+          "books": {}
+        },
+        "3-john": {
+          "newVerses": 0,
+          "improvedVerses": 3,
+          "occurrences": 10,
+          "groups": 5,
+          "methods": {
+            "kjv-passage-syntax": 2,
+            "scrivener-same-verse": 1
+          },
+          "screening": {},
+          "priority": {
+            "that": 2,
+            "is": 1,
+            "in": 1,
+            "if": 1,
+            "but": 1,
+            "he": 1,
+            "evil": 1
+          },
+          "books": {}
+        }
+      }
+    }
+  },
+  "files": {
+    "genesis/1.json": {
+      "bytes": 498,
+      "gzipBytes": 336,
+      "sha256": "d132c261435d8b05431c0cb5a79fac79e5f0da86c3bd3dee5ee0e045ea8b3a7f"
+    },
+    "genesis/2.json": {
+      "bytes": 598,
+      "gzipBytes": 395,
+      "sha256": "b38dbcca56fc89d5d376d9490d5e614dc4f8b5e659c6ea61a9fb1425bbc8ad1b"
+    },
+    "genesis/4.json": {
+      "bytes": 1705,
+      "gzipBytes": 778,
+      "sha256": "f6f60c91c31e3bb7b0d01b08126b7dc0f23782882f5ed0c6de6f2cbccac50cbe"
+    },
+    "genesis/8.json": {
+      "bytes": 936,
+      "gzipBytes": 518,
+      "sha256": "e684d6a9bfcbf3e5246ee9c940796405ba5a8688692a95c75da236260cabcb49"
+    },
+    "genesis/10.json": {
+      "bytes": 750,
+      "gzipBytes": 467,
+      "sha256": "4ddb8f0a4a455745e5de9b8d0266d5b8f952a37a6180972252d557c33dc3bbfe"
+    },
+    "genesis/17.json": {
+      "bytes": 702,
+      "gzipBytes": 431,
+      "sha256": "abb79dc25e82b7bc2774eb4d30b34dd1d871c2a8e8b2afd876ce6c62e9e69889"
+    },
+    "genesis/19.json": {
+      "bytes": 1348,
+      "gzipBytes": 712,
+      "sha256": "ef62e4040be5bc4899dc66025e68761dabb2f288c040f676c7a31cba3bee5039"
+    },
+    "genesis/24.json": {
+      "bytes": 650,
+      "gzipBytes": 403,
+      "sha256": "1029029a0db153cdf31796caadb87c46139cda7faeda7f74cb45d8f22da2dedd"
+    },
+    "genesis/27.json": {
+      "bytes": 830,
+      "gzipBytes": 506,
+      "sha256": "9021558dd55269e28aaf493cefe84659027646d7e1b942c98e11de627dbaf53b"
+    },
+    "genesis/29.json": {
+      "bytes": 2054,
+      "gzipBytes": 937,
+      "sha256": "dfb6fce863c6b976d09ac204a97ce8d2c1a7c829f9040bc8ab1c4fabc7cdf16a"
+    },
+    "genesis/31.json": {
+      "bytes": 1026,
+      "gzipBytes": 540,
+      "sha256": "ea197d0471dac0211ec6f78feb9d97d0a52035d1a0837047b7395cedf53634d2"
+    },
+    "genesis/42.json": {
+      "bytes": 580,
+      "gzipBytes": 400,
+      "sha256": "8cea240bebe2ed4821b6c50a3edacd5f34c32a099dac3faa34f56863a78ac4c7"
+    },
+    "genesis/45.json": {
+      "bytes": 1152,
+      "gzipBytes": 630,
+      "sha256": "10197ec5f5ae3f354697ea10ef7e9243003e8418b122c81ca08eefd7fccd5314"
+    },
+    "exodus/6.json": {
+      "bytes": 891,
+      "gzipBytes": 527,
+      "sha256": "4bfddc2848fcb349a192dced85927f945041a5c58d6f45df22ac6a1fe0d14e4b"
+    },
+    "exodus/9.json": {
+      "bytes": 647,
+      "gzipBytes": 364,
+      "sha256": "cfe631c66cdf80912f9aa5a023832ecc036364c2883078afef7e693a2d6d2b6a"
+    },
+    "exodus/10.json": {
+      "bytes": 964,
+      "gzipBytes": 572,
+      "sha256": "6839f320d3ead976d82148d5763b328359cbf621e4a971f5129da1dfef5a2390"
+    },
+    "exodus/12.json": {
+      "bytes": 2636,
+      "gzipBytes": 1180,
+      "sha256": "2687701558c50a14e06ab7e3f9032e6cc7ec0e81277d74e1c51d124af3a8df84"
+    },
+    "exodus/15.json": {
+      "bytes": 335,
+      "gzipBytes": 265,
+      "sha256": "40d68178338b67d4b015baddc56503045643293cd245c48a3d73976be6535a5a"
+    },
+    "exodus/16.json": {
+      "bytes": 1218,
+      "gzipBytes": 654,
+      "sha256": "8249992ae28323502a0724a90f9ea55a54546d16eaea927ebd56dfdf6f2b2867"
+    },
+    "exodus/17.json": {
+      "bytes": 1147,
+      "gzipBytes": 616,
+      "sha256": "200cc562fca6d8af1b1c739aaf2b8440e4f9bc7612d9f8129fecc5583bcec5ec"
+    },
+    "exodus/20.json": {
+      "bytes": 498,
+      "gzipBytes": 348,
+      "sha256": "4e3e36fd5f499120c4164f2d8c17cf824bb94709f5379fd374bcb6d28bb7c177"
+    },
+    "exodus/21.json": {
+      "bytes": 1585,
+      "gzipBytes": 768,
+      "sha256": "a17c6e4ad58d4b3d688a5a71683ef7460c13378562ec72f0a36bf65e1cbdade5"
+    },
+    "exodus/23.json": {
+      "bytes": 696,
+      "gzipBytes": 443,
+      "sha256": "9f5b094f2b2364f7a642d6f7092fcc62af0b78d9969c5ae648780e08fa325f0f"
+    },
+    "exodus/26.json": {
+      "bytes": 906,
+      "gzipBytes": 502,
+      "sha256": "9fedd14a5b9921d729cbf905767703a9bd708348c5cf2fba3297bccd9c7d3e5b"
+    },
+    "exodus/27.json": {
+      "bytes": 1103,
+      "gzipBytes": 562,
+      "sha256": "16d79437a85b2ab8e95a476bfa08bc9ebd7da8c8fe93fa02c243f8fcd0f357ff"
+    },
+    "exodus/28.json": {
+      "bytes": 1147,
+      "gzipBytes": 607,
+      "sha256": "b9e0d4cf42a507d9a16bb9e9587b83e8e671d9603adfc8a3def2902e4a32d1d9"
+    },
+    "exodus/30.json": {
+      "bytes": 1103,
+      "gzipBytes": 580,
+      "sha256": "5353432a50e5d4f75f275b880d4799638f411c426d5d4a9042eab71911e249ab"
+    },
+    "exodus/32.json": {
+      "bytes": 745,
+      "gzipBytes": 472,
+      "sha256": "bd34044f572f56c030d802f93539d194f0e6a91bf53a078e9b7f2a30a386d901"
+    },
+    "exodus/35.json": {
+      "bytes": 577,
+      "gzipBytes": 365,
+      "sha256": "b9115e1a5ed9dcd4039a4aaf7611d54ab3bfd614211aea19b07f1142d9c65f15"
+    },
+    "exodus/36.json": {
+      "bytes": 959,
+      "gzipBytes": 571,
+      "sha256": "df29c958a74874f832455a75467b4a94550e3aac0a68c520c00fcdd81d830b24"
+    },
+    "exodus/37.json": {
+      "bytes": 1767,
+      "gzipBytes": 752,
+      "sha256": "21f8d8c632e1f608f8b68070eef92991bb79e3323b2795fb9503b3eefb286865"
+    },
+    "exodus/38.json": {
+      "bytes": 2433,
+      "gzipBytes": 947,
+      "sha256": "07b727d7c329b6bafcea36ca459e3698e3f6f12e01fe2d9c25095821ea3fadc9"
+    },
+    "leviticus/3.json": {
+      "bytes": 2110,
+      "gzipBytes": 753,
+      "sha256": "bb1c5c49af5141696cce46eb2514008b7b99447651b43a46c8cf8b6cc0969725"
+    },
+    "leviticus/6.json": {
+      "bytes": 1258,
+      "gzipBytes": 655,
+      "sha256": "458a48350c69e38db6c14856defeb23dfa8094f15593f591c4c914e61103253c"
+    },
+    "leviticus/11.json": {
+      "bytes": 999,
+      "gzipBytes": 496,
+      "sha256": "ec83301305a4af70e4de8838286070b841cd4f3b5cb4eb2b39ff9a0781b079d7"
+    },
+    "leviticus/14.json": {
+      "bytes": 2249,
+      "gzipBytes": 925,
+      "sha256": "f5e51ceddd1abbd7e782b9c851c0418198c72840656505150e84d1334c553b60"
+    },
+    "leviticus/20.json": {
+      "bytes": 1825,
+      "gzipBytes": 755,
+      "sha256": "88e95c4f520edfaf9c0f73938bb58caa3fe9d912f3f7d61fe1998bf4a051e0d1"
+    },
+    "leviticus/24.json": {
+      "bytes": 1873,
+      "gzipBytes": 915,
+      "sha256": "0af1f77c6231f8169f3600414c0f470f18d6126eca2af229eb1f9a5e68bf921b"
+    },
+    "leviticus/25.json": {
+      "bytes": 2022,
+      "gzipBytes": 862,
+      "sha256": "a25f058d3e777eaac51d22d7a4204c8c20c6cc14884953c9242e31ee491516f1"
+    },
+    "leviticus/26.json": {
+      "bytes": 578,
+      "gzipBytes": 385,
+      "sha256": "6e7e15d9f4b15605fe169d849649e7f3194aac9053cff062729f344364400645"
+    },
+    "leviticus/27.json": {
+      "bytes": 1396,
+      "gzipBytes": 726,
+      "sha256": "549a9d483015e13e09d3888bd730a5c5d02a8f4e92e6d0d2bc1d3dc39a03c07b"
+    },
+    "numbers/1.json": {
+      "bytes": 2013,
+      "gzipBytes": 897,
+      "sha256": "3815ab391a027cce80e4816ce3b7b55fa44551cdb252198026e9e1bd1d9489ec"
+    },
+    "numbers/2.json": {
+      "bytes": 6058,
+      "gzipBytes": 1473,
+      "sha256": "9c7e8d5c1e8a541b48da8715f87bce3c312f2bb098077e64b7676d19558526a5"
+    },
+    "numbers/3.json": {
+      "bytes": 3152,
+      "gzipBytes": 1230,
+      "sha256": "a838b32350c27a7ba9fd5cead30633db2644b3c396e96cbe8324b682fafa0171"
+    },
+    "numbers/4.json": {
+      "bytes": 4411,
+      "gzipBytes": 1407,
+      "sha256": "55f89b013967f3ac4c53989401e2b54103708801fb7e17fb14b5a63b37a1eb6d"
+    },
+    "numbers/7.json": {
+      "bytes": 1331,
+      "gzipBytes": 675,
+      "sha256": "b81a48380b10a6b8fabd4b258463adb0d4d8c1b50a907105f0c18c5828a716b2"
+    },
+    "numbers/8.json": {
+      "bytes": 1160,
+      "gzipBytes": 609,
+      "sha256": "8cb6b4a4f630c2bc4061f898bb50d098cbfbf77f21628c99a2f143ea4803ea84"
+    },
+    "numbers/10.json": {
+      "bytes": 5355,
+      "gzipBytes": 1443,
+      "sha256": "fd4da3223e2f4854327fe355c34dfd3cd357e0f19475357cbc9b5e924631565f"
+    },
+    "numbers/12.json": {
+      "bytes": 528,
+      "gzipBytes": 359,
+      "sha256": "f84261e429066726107c6642f22d98017388eace9f3b353f08dfc1960ca63a7a"
+    },
+    "numbers/14.json": {
+      "bytes": 1277,
+      "gzipBytes": 605,
+      "sha256": "12200094942aee3df2ebf7e87deef3658d6fa031218b3644c92c5e5c2d9d9c45"
+    },
+    "numbers/15.json": {
+      "bytes": 593,
+      "gzipBytes": 374,
+      "sha256": "135b62eec9136c275714614630772c6a817248ea893bf116fd1e7d38a44f24ea"
+    },
+    "numbers/16.json": {
+      "bytes": 4624,
+      "gzipBytes": 1809,
+      "sha256": "48d13dd1339c8775a16ebfb77263ff22b13c55b8cd66931024e298bb7745dae3"
+    },
+    "numbers/18.json": {
+      "bytes": 1080,
+      "gzipBytes": 607,
+      "sha256": "881b08df68dd320b25edb737dc62af95f210aaa8bb5379c98d54cbcd455d78f4"
+    },
+    "numbers/26.json": {
+      "bytes": 1751,
+      "gzipBytes": 668,
+      "sha256": "43a105f5b69e542b1e53fc443727121b4ba613b130710e144977a6955ce9f0f7"
+    },
+    "numbers/27.json": {
+      "bytes": 743,
+      "gzipBytes": 456,
+      "sha256": "8c99f1faed9c101b190b7fa561d4d427d85d77d6b44e9058ce5e366a84ec6e5e"
+    },
+    "numbers/28.json": {
+      "bytes": 1069,
+      "gzipBytes": 618,
+      "sha256": "2ba3d3e1de5e5c260f4b7ac84fa9bfe5cb1371c42902134ef453c8c60830f4bc"
+    },
+    "numbers/29.json": {
+      "bytes": 861,
+      "gzipBytes": 492,
+      "sha256": "aaf30b5486138ed58e811689cce22313d29a031f10845a31def3486b7007407f"
+    },
+    "numbers/30.json": {
+      "bytes": 651,
+      "gzipBytes": 404,
+      "sha256": "0f79d9c631bd6c92162481aeb8237ac948b1f1dd56333882802d92256ad02e6b"
+    },
+    "numbers/31.json": {
+      "bytes": 711,
+      "gzipBytes": 445,
+      "sha256": "e63fdcce33477f146d197b0050dfc1f4713593e55913544d081e24eec41d2704"
+    },
+    "numbers/32.json": {
+      "bytes": 2310,
+      "gzipBytes": 1047,
+      "sha256": "ee44c632268a09049d798404cd00b4f1ecad161ba43ee718ae5d7fc30ae2e10b"
+    },
+    "numbers/36.json": {
+      "bytes": 1342,
+      "gzipBytes": 657,
+      "sha256": "9add42f825a63b960c78080a06b48cb784758ae6f171c356b0dd4ffe8527397e"
+    },
+    "deuteronomy/1.json": {
+      "bytes": 1895,
+      "gzipBytes": 908,
+      "sha256": "95bcda9a7312375779de4ca497bfeab6a1f34e2a969792b3bde8e27913b45a39"
+    },
+    "deuteronomy/4.json": {
+      "bytes": 3027,
+      "gzipBytes": 1349,
+      "sha256": "df8b37cb5c27130bf9589f9b656482341077ab64810563f0190b0f721ea3b132"
+    },
+    "deuteronomy/5.json": {
+      "bytes": 1977,
+      "gzipBytes": 867,
+      "sha256": "e0f440010a78a7bcbb805422a344b3bbb632508bcbd643b4cfe45a83edff9a18"
+    },
+    "deuteronomy/8.json": {
+      "bytes": 796,
+      "gzipBytes": 478,
+      "sha256": "54526db256c13bc5d5f0db8bf9afdec3a4c47e5ca5a7d02435109ce378597e8f"
+    },
+    "deuteronomy/11.json": {
+      "bytes": 2446,
+      "gzipBytes": 1018,
+      "sha256": "14fe28865e187a3541e45b5edb2b3abae2dccb8ae835289da77b3b0194e66d2f"
+    },
+    "deuteronomy/13.json": {
+      "bytes": 1163,
+      "gzipBytes": 609,
+      "sha256": "8c76070dd8129ce74693b5faa591f45832ede8138fda1edbcf4cc3308e6e0a61"
+    },
+    "deuteronomy/14.json": {
+      "bytes": 1551,
+      "gzipBytes": 738,
+      "sha256": "a0661e00e5eec90a85799d6d77025be3efe93daa9ace3eab2061c9ab9360c394"
+    },
+    "deuteronomy/15.json": {
+      "bytes": 829,
+      "gzipBytes": 491,
+      "sha256": "592a852d61e81745c84f123747fe7f9fc30a346e3d17fa90a7d033b91b56b013"
+    },
+    "deuteronomy/20.json": {
+      "bytes": 1323,
+      "gzipBytes": 676,
+      "sha256": "0b5d82c757ba82145287512b4dd847c04bc95af0cebc938af880123cc2d2bc6c"
+    },
+    "deuteronomy/22.json": {
+      "bytes": 1215,
+      "gzipBytes": 629,
+      "sha256": "11f7196f65d8f1d147c119582b8616f00d05e17bbf1b05d48e793e99e5feb88a"
+    },
+    "deuteronomy/26.json": {
+      "bytes": 1210,
+      "gzipBytes": 637,
+      "sha256": "2b27db6c0abd0571062bef082d9255aad87c331ed8810ef6a24f5a975e9c5a2b"
+    },
+    "deuteronomy/27.json": {
+      "bytes": 620,
+      "gzipBytes": 403,
+      "sha256": "a04f6bb71948e214aedd402a1c5dbad604624b9a7385e8edf5ca81ea63232c41"
+    },
+    "deuteronomy/29.json": {
+      "bytes": 1812,
+      "gzipBytes": 803,
+      "sha256": "1eded90e68e38d85b11c0ed0fb1b12c74c1251635004dbe1995b5a4adc32e3c1"
+    },
+    "deuteronomy/32.json": {
+      "bytes": 2065,
+      "gzipBytes": 936,
+      "sha256": "4b5429c330c73c8aa5671eeb942ccf52526b02cc182418d72ae561fb397371ca"
+    },
+    "deuteronomy/33.json": {
+      "bytes": 2457,
+      "gzipBytes": 1046,
+      "sha256": "ab50f1134aa7da1c466459b1fb473995baadf4ebe79dde2aaef9e845f3bf0645"
+    },
+    "joshua/1.json": {
+      "bytes": 632,
+      "gzipBytes": 408,
+      "sha256": "7b1f888cdf70606b5ae04d77d75d17f3c3858f7a6f7ca9422da9968f4f3660ac"
+    },
+    "joshua/2.json": {
+      "bytes": 1002,
+      "gzipBytes": 554,
+      "sha256": "fe99d885c0c4af9506a814492e5dabe29a700460312d32d52ba3dba020b7734a"
+    },
+    "joshua/4.json": {
+      "bytes": 1026,
+      "gzipBytes": 535,
+      "sha256": "cc6b9a904e1bd3aa67317ac38f5d61d771eee1fac1b53e0d37a8bc1d6d9dc722"
+    },
+    "joshua/6.json": {
+      "bytes": 829,
+      "gzipBytes": 489,
+      "sha256": "7878196b942f1b6951b9cbe512c53b42d10483ad108388bd5ba2598a0e998845"
+    },
+    "joshua/7.json": {
+      "bytes": 1642,
+      "gzipBytes": 685,
+      "sha256": "a97100a05b7df55a3d84311037c4aa259ae8267011c0dd1762bd2d97285ba208"
+    },
+    "joshua/10.json": {
+      "bytes": 1405,
+      "gzipBytes": 606,
+      "sha256": "8766ed2e7fddce1aba012a8874723c6ec15612c4773e569a53cc922aa63c90f0"
+    },
+    "joshua/11.json": {
+      "bytes": 950,
+      "gzipBytes": 553,
+      "sha256": "23c4c6e74973c85e8e7c75f090c9facbbf6b4acce0131628d081cdb5e26aa589"
+    },
+    "joshua/13.json": {
+      "bytes": 1789,
+      "gzipBytes": 771,
+      "sha256": "7315f8d73346979820e9970a0841707e450c6fdbc08a252d6b739b16391ffe0c"
+    },
+    "joshua/15.json": {
+      "bytes": 879,
+      "gzipBytes": 459,
+      "sha256": "d3d748bd4b71f387ec99d5ae174ce8bf7b28df2895b891cbce83308597ea4279"
+    },
+    "joshua/17.json": {
+      "bytes": 692,
+      "gzipBytes": 420,
+      "sha256": "acebd9536da3e9e4ac792bb34da03297beafe6445d2fe53ad4c5e29084994217"
+    },
+    "joshua/21.json": {
+      "bytes": 2722,
+      "gzipBytes": 949,
+      "sha256": "fc45fecbac475e8038808e658db444a6473f18891d410958e58ee6fab879acf5"
+    },
+    "joshua/24.json": {
+      "bytes": 1281,
+      "gzipBytes": 632,
+      "sha256": "ec0cff8211102bc6160e590114dd2f5876c255447cb1308ba3ca7d43c8180e81"
+    },
+    "judges/5.json": {
+      "bytes": 593,
+      "gzipBytes": 423,
+      "sha256": "b16740552064d1b097f1f3a18a4fc7b18eea9b6cae9924d28498284516965cc7"
+    },
+    "ruth/1.json": {
+      "bytes": 642,
+      "gzipBytes": 407,
+      "sha256": "1ccdc9500d522fd7df15dcb0ae59fc441e66aeb84be1cb28afddcd8c81a99387"
+    },
+    "ruth/2.json": {
+      "bytes": 2983,
+      "gzipBytes": 1288,
+      "sha256": "fa6fa980da828b44766aa4e545f46b72c14fb11019069b168f446b4c9efb621e"
+    },
+    "ruth/3.json": {
+      "bytes": 1058,
+      "gzipBytes": 600,
+      "sha256": "493a39427b47219b7432cd1fd55173a562f2ecd3579db5302c2fc691364cd854"
+    },
+    "ruth/4.json": {
+      "bytes": 1458,
+      "gzipBytes": 487,
+      "sha256": "8aa7088d85008132567eaae0fe2bc8e0c77ccc79923b985d9c3cab7885f8f3b9"
+    },
+    "1-samuel/12.json": {
+      "bytes": 2108,
+      "gzipBytes": 945,
+      "sha256": "a3b6cf5641691f999d582b8c4f5f480dc1a9cb3e4e248e62177a751b784173d8"
+    },
+    "1-samuel/15.json": {
+      "bytes": 1643,
+      "gzipBytes": 741,
+      "sha256": "0b8a4e078212fdff24b1e558a7d2ce3c2b3455036b803d44f80fb06dfae31094"
+    },
+    "1-samuel/16.json": {
+      "bytes": 699,
+      "gzipBytes": 454,
+      "sha256": "76db8ea72e0b62853cb00ec4d0ed3f9a0b684197f9e51047cf3a9cf517113ef7"
+    },
+    "1-samuel/17.json": {
+      "bytes": 691,
+      "gzipBytes": 449,
+      "sha256": "2263d25991694c388dc1c48c1905d68b8b4ccea7c8ea4e90554dd1d8c469f69c"
+    },
+    "1-samuel/25.json": {
+      "bytes": 1176,
+      "gzipBytes": 608,
+      "sha256": "6f70344eade3a0b7c28b9b69ff76f87fca42623c022c0a457f29148a3332f4e7"
+    },
+    "2-samuel/3.json": {
+      "bytes": 843,
+      "gzipBytes": 503,
+      "sha256": "f6f4226ad4f4836cd34308739d4f759b9f575aa61d8fffb6474d3343c5f8a462"
+    },
+    "2-samuel/5.json": {
+      "bytes": 573,
+      "gzipBytes": 360,
+      "sha256": "800f35d6e9ac94d2dd619a65615e7ec7e2271a9cad510a40eac1489fded8609f"
+    },
+    "2-samuel/15.json": {
+      "bytes": 1080,
+      "gzipBytes": 612,
+      "sha256": "8b0f8adcde73b0287bf81a2bca86552879a367aa889f005e3c8abb0f446a8329"
+    },
+    "2-samuel/19.json": {
+      "bytes": 914,
+      "gzipBytes": 517,
+      "sha256": "18986fb5f5d7f228542a174d9e604c756d6a103865753876d7386cfa12565a57"
+    },
+    "2-samuel/22.json": {
+      "bytes": 602,
+      "gzipBytes": 365,
+      "sha256": "2f922624fbcc0cef0301a9e728b966198fb380c67afae29b38e70d8e34973acc"
+    },
+    "1-kings/1.json": {
+      "bytes": 1082,
+      "gzipBytes": 599,
+      "sha256": "c2b2155d844ddfa26a81f200f08480aa947f5f91ced4a6f671fa18c2bdcae6a7"
+    },
+    "1-kings/2.json": {
+      "bytes": 2366,
+      "gzipBytes": 1058,
+      "sha256": "a576ba0857f514f55a55150f5b621eea98af16f91d1a34f06efa77b7ac761853"
+    },
+    "1-kings/3.json": {
+      "bytes": 2001,
+      "gzipBytes": 940,
+      "sha256": "62c671f31ed1a07f8649840247a6a0a71a4266dec83d1f936ce9951a1a3c5eaf"
+    },
+    "1-kings/4.json": {
+      "bytes": 926,
+      "gzipBytes": 509,
+      "sha256": "1451570560d49336994a2289892e544c095271e07f41606f9c315bd2eb2678ab"
+    },
+    "1-kings/5.json": {
+      "bytes": 2609,
+      "gzipBytes": 1086,
+      "sha256": "3d430b0d4d3d661fb89718cc772683d171c92fa078625e7d20f535fb875f93e8"
+    },
+    "1-kings/6.json": {
+      "bytes": 520,
+      "gzipBytes": 364,
+      "sha256": "fc0f4ec176dfcac0a95307a05213a2e293b70416402fa0df500f77b5c1fdfe01"
+    },
+    "1-kings/7.json": {
+      "bytes": 2566,
+      "gzipBytes": 982,
+      "sha256": "d1472a196f01eff2ace5e4929569b252fbea754bdeb5a7c8de3ef0daf8260d7a"
+    },
+    "1-kings/8.json": {
+      "bytes": 1185,
+      "gzipBytes": 640,
+      "sha256": "62a4d68bb47ee506f2dac96878fb38239298567972433de5df97db5ba8304111"
+    },
+    "1-kings/9.json": {
+      "bytes": 3002,
+      "gzipBytes": 1275,
+      "sha256": "98ab80fa8686096486026c51394c53bc109e7c54c1a003e45acb018ea7629c88"
+    },
+    "1-kings/10.json": {
+      "bytes": 1062,
+      "gzipBytes": 559,
+      "sha256": "d1d7a955efddf7239807670713551a416394a58d11299f7a176e4063caa08de5"
+    },
+    "1-kings/12.json": {
+      "bytes": 824,
+      "gzipBytes": 479,
+      "sha256": "e64637b34d9622a473f29b8dcb00697efe4656d022f55cddde7c5751058d4772"
+    },
+    "1-kings/16.json": {
+      "bytes": 1152,
+      "gzipBytes": 648,
+      "sha256": "677ff0eb31fc55ab3469cc1933415497b12c4e20f7fffc2b2ca69956ce46731a"
+    },
+    "1-kings/18.json": {
+      "bytes": 1075,
+      "gzipBytes": 563,
+      "sha256": "6130ecf2402fefd549a5da7e355f86a0e532e4b85291d4c133d70fbe506d3b01"
+    },
+    "1-kings/21.json": {
+      "bytes": 2342,
+      "gzipBytes": 859,
+      "sha256": "33be447fa60335a4cbdbf0cda9ef57cdb10e1f5c5f538911d4da3f29b3997e0f"
+    },
+    "1-kings/22.json": {
+      "bytes": 1945,
+      "gzipBytes": 911,
+      "sha256": "56da47a4cea5e75bdbe127dbcbd99bd0effa74f2c8da255c4b7aaeccd5f8e1d0"
+    },
+    "2-kings/3.json": {
+      "bytes": 590,
+      "gzipBytes": 375,
+      "sha256": "e38473236222cbe9c3bca5c66531da2273219bde1aaf66e57eeb84fd259aa921"
+    },
+    "2-kings/10.json": {
+      "bytes": 2291,
+      "gzipBytes": 961,
+      "sha256": "4c473a2667bfca5cb6dc896f0b5d3b5b2678c4f3de30bdb3c7fa967c5fb1ac73"
+    },
+    "2-kings/15.json": {
+      "bytes": 1384,
+      "gzipBytes": 519,
+      "sha256": "19a246e8d039f6aa3194d92fedb0190e7c553090365895221071ee8f90eab2a4"
+    },
+    "2-kings/18.json": {
+      "bytes": 658,
+      "gzipBytes": 429,
+      "sha256": "018d6e0cfce92454a63843c2ada2567d1628f7fe03a1b44e058246eb28fbbe01"
+    },
+    "2-kings/21.json": {
+      "bytes": 1291,
+      "gzipBytes": 649,
+      "sha256": "6d4fd2cfb358e97c8c1a8f20f5bab0c1000d221c52e05e5d7962a06ba5203122"
+    },
+    "2-kings/22.json": {
+      "bytes": 1929,
+      "gzipBytes": 870,
+      "sha256": "074daf6b320bae42bf26139ade393f1218dac0c8e124a1bf34ec0323c8edeb32"
+    },
+    "2-kings/23.json": {
+      "bytes": 2239,
+      "gzipBytes": 924,
+      "sha256": "a5896014a948a5e350c3a476c2d5a1afe9f7f93aa72d6711eee913404f07a3d5"
+    },
+    "2-kings/24.json": {
+      "bytes": 1217,
+      "gzipBytes": 480,
+      "sha256": "10009c17b0313a26dae2f3058dfd3d1f70c3ce091b9fc0eb29ec1bb5f1edfa61"
+    },
+    "ezra/4.json": {
+      "bytes": 1235,
+      "gzipBytes": 643,
+      "sha256": "8fd4b0364bacb08c4a5799f2165685ba9c99e82e35f3996d7851019403bfb45b"
+    },
+    "ezra/5.json": {
+      "bytes": 961,
+      "gzipBytes": 532,
+      "sha256": "9e5ad739c086676b95da59b4d3cb9e926222e984705f9a813bc23d19f014bc5a"
+    },
+    "ezra/7.json": {
+      "bytes": 1153,
+      "gzipBytes": 625,
+      "sha256": "3cc6d18c37eac1ff7c08b7bc18e352c1f1135fac8bc9219f53e933f586c8a58f"
+    },
+    "ezra/10.json": {
+      "bytes": 909,
+      "gzipBytes": 542,
+      "sha256": "7b73c9fbcae5af7fac7e71dfdedc744f1e92f09954fc187baf85fc83f4315ad4"
+    },
+    "nehemiah/3.json": {
+      "bytes": 668,
+      "gzipBytes": 417,
+      "sha256": "10efad3d68fb1576f4bbb1c81c3e200914df544e69b37e6f1d85c16487e2ca86"
+    },
+    "nehemiah/4.json": {
+      "bytes": 1040,
+      "gzipBytes": 564,
+      "sha256": "3670cdf73a9e74f2eb7476e9b74dc0b8eb0cad1e8e55e35cf42465c5ec9ac524"
+    },
+    "nehemiah/9.json": {
+      "bytes": 893,
+      "gzipBytes": 515,
+      "sha256": "a4502fc3e796119be01dd232fe2c3cc6e431724b731a6e7d5684248c292c36ab"
+    },
+    "nehemiah/11.json": {
+      "bytes": 1389,
+      "gzipBytes": 734,
+      "sha256": "ecf9dcbaa294ac6d1394fefe26b8c6ac4fc1781a455a5e0a6b33168f97174d0b"
+    },
+    "nehemiah/12.json": {
+      "bytes": 1126,
+      "gzipBytes": 543,
+      "sha256": "b5d8ecd7a44925ebb9e83e9262c276f713d0b60f92213fae32c6af00237226f1"
+    },
+    "nehemiah/13.json": {
+      "bytes": 823,
+      "gzipBytes": 497,
+      "sha256": "c6a8c346c6828768c76601eab80ae2b2b8819aef44691e37e856b85f3d3efee5"
+    },
+    "esther/3.json": {
+      "bytes": 1141,
+      "gzipBytes": 615,
+      "sha256": "937abf5b47c364b641d6a4ed0df4b8d46b832029d136cff0f82e1ed7461cebd0"
+    },
+    "esther/7.json": {
+      "bytes": 1447,
+      "gzipBytes": 718,
+      "sha256": "2ff172cac44679aa51ea1e6d03167bece54f6cdda91df41813721c67a7e6c7d0"
+    },
+    "esther/10.json": {
+      "bytes": 1234,
+      "gzipBytes": 650,
+      "sha256": "9d1e4bc12a61bb00c215199c885ab02a2f9a3b5cf92ecfb015033af53269a531"
+    },
+    "job/3.json": {
+      "bytes": 607,
+      "gzipBytes": 418,
+      "sha256": "6fa36905f0450d7287ead0ee5d288f9efba2f13f268e11a7585fd7220d41fd6a"
+    },
+    "job/4.json": {
+      "bytes": 554,
+      "gzipBytes": 374,
+      "sha256": "a68a4f5983420e405aaa735d4f616121d1f64f8e594289e69dbc6107bc2585ae"
+    },
+    "job/6.json": {
+      "bytes": 488,
+      "gzipBytes": 313,
+      "sha256": "67515d2bd3b158286011c3b0b3233ff53b212e6ccba1c3e5a2e4ae750b48c6d4"
+    },
+    "job/7.json": {
+      "bytes": 552,
+      "gzipBytes": 386,
+      "sha256": "1c53baacc923c583391ed3c84c1a0c2a3575620b3f0f57d3b7cf857f079f7171"
+    },
+    "job/9.json": {
+      "bytes": 1731,
+      "gzipBytes": 876,
+      "sha256": "8261fdef450836b38c6e1f7237cba41129b91d19b5065d390720bee466e2e625"
+    },
+    "job/11.json": {
+      "bytes": 556,
+      "gzipBytes": 383,
+      "sha256": "687c9d100aec80c0cc1799d8f474ee24fe44296373ca81c60ed89ad0bace8bb5"
+    },
+    "job/12.json": {
+      "bytes": 509,
+      "gzipBytes": 369,
+      "sha256": "9cacaa3e5e086113002e18e9d5aa4ab0fffd4c134c8aabc1039896f0d90e738c"
+    },
+    "job/15.json": {
+      "bytes": 470,
+      "gzipBytes": 346,
+      "sha256": "22402293d95137662f2a6707f5b5e525e4916fd44507c55c37ad1785a7f71089"
+    },
+    "job/17.json": {
+      "bytes": 532,
+      "gzipBytes": 369,
+      "sha256": "77fba827e176803c7b6c92aa01537c172a6576115e8192c303a6dff040785338"
+    },
+    "job/19.json": {
+      "bytes": 605,
+      "gzipBytes": 395,
+      "sha256": "6e8d608a12c49f02caf6df58be0a49fa5f7caa3f3f4ab5a27e6a2ba91c7bf0cc"
+    },
+    "job/22.json": {
+      "bytes": 469,
+      "gzipBytes": 342,
+      "sha256": "da3d7965de237901b5e3d9c89707261b872f882c25e954b4b522fe2885fb179b"
+    },
+    "job/24.json": {
+      "bytes": 537,
+      "gzipBytes": 379,
+      "sha256": "1fe5a71522d754623de321bc15924b85c84bd1429cbc64e76a742df799b215a3"
+    },
+    "job/26.json": {
+      "bytes": 598,
+      "gzipBytes": 367,
+      "sha256": "502fa291dbd18fdd40ec0d07245273f60dcf94a59c79e1eee9e8084ed07c2f42"
+    },
+    "job/27.json": {
+      "bytes": 580,
+      "gzipBytes": 390,
+      "sha256": "f99c68fa578eab70aad4185e8fd0c7963cba94655ea9cd39a5ba5ec7d8aa3c1d"
+    },
+    "job/29.json": {
+      "bytes": 500,
+      "gzipBytes": 347,
+      "sha256": "059eecdce35047cf0166d06fe8d5aeaff33511dadea3133eeec8c9268ff57c6d"
+    },
+    "job/31.json": {
+      "bytes": 524,
+      "gzipBytes": 348,
+      "sha256": "2563328425dffb65b141676dc701d7129162aee66c3e20355fcc9ed9e1c89bae"
+    },
+    "job/34.json": {
+      "bytes": 1626,
+      "gzipBytes": 794,
+      "sha256": "e88e6bb9ebc816f580d6780833c90641340855a31891203b5ba1e6f937226753"
+    },
+    "job/35.json": {
+      "bytes": 594,
+      "gzipBytes": 408,
+      "sha256": "f5a71773699f113895318aba5ccc4ff0af8beae9e645992a6898a0cb5375a377"
+    },
+    "job/36.json": {
+      "bytes": 489,
+      "gzipBytes": 355,
+      "sha256": "5db4169f7f1d0e76f50072a94939dc1c037180c8546311faddaff2eae6bc37d8"
+    },
+    "job/38.json": {
+      "bytes": 482,
+      "gzipBytes": 344,
+      "sha256": "fce334db93f55b53fce660a84c5b3d9b35ddeab0f6d0d5490dacfd7d496466d1"
+    },
+    "job/39.json": {
+      "bytes": 597,
+      "gzipBytes": 410,
+      "sha256": "17245248658b7ae5d70a568f35817e97ca5cfec14ca19b50b107c6b1cd9628e7"
+    },
+    "job/41.json": {
+      "bytes": 476,
+      "gzipBytes": 335,
+      "sha256": "b03eeba4e0e11198a64e048a076b13004880984aeb086c66a592e707142667be"
+    },
+    "psalms/10.json": {
+      "bytes": 1197,
+      "gzipBytes": 657,
+      "sha256": "ef806538fc595df07a1080c6b4166f46be2f5d462fd0815049601ba9a81f76c9"
+    },
+    "psalms/13.json": {
+      "bytes": 594,
+      "gzipBytes": 405,
+      "sha256": "d9d71d6effa6766e81db4650436f7fdb99b08b36a84e18c6bc21cb146168a6cd"
+    },
+    "psalms/17.json": {
+      "bytes": 695,
+      "gzipBytes": 457,
+      "sha256": "00dd86ebc30fa99f867f862d0a65dc9c6a803c82ef0ac58d9fab5e8f9b64fd78"
+    },
+    "psalms/18.json": {
+      "bytes": 1136,
+      "gzipBytes": 561,
+      "sha256": "73d5269dff3e72f634fedfae578c13206b4c7f57db20d124f3855c567830eec8"
+    },
+    "psalms/19.json": {
+      "bytes": 563,
+      "gzipBytes": 346,
+      "sha256": "e9891be44fe98ce97a466dcd02c545470a2caad6d4e5ece7366c47fb1316d586"
+    },
+    "psalms/22.json": {
+      "bytes": 806,
+      "gzipBytes": 452,
+      "sha256": "837b1e4f436b5ae3cb48bae982bfd5feec95060994500ec2d943ef0ca734e03d"
+    },
+    "psalms/25.json": {
+      "bytes": 571,
+      "gzipBytes": 394,
+      "sha256": "f4c42953334901465f70b200b415b2ebd56bc5273ff34c63976a5f32c54e4390"
+    },
+    "psalms/38.json": {
+      "bytes": 733,
+      "gzipBytes": 433,
+      "sha256": "c4510725fb524ffdc88d553d022a8d001c406f1bdffc685dab5fe6735a8a85b5"
+    },
+    "psalms/45.json": {
+      "bytes": 676,
+      "gzipBytes": 411,
+      "sha256": "67d02939c70cf5df3beaffff064f58efc4f4abdcffab05509322a006f16fb031"
+    },
+    "psalms/50.json": {
+      "bytes": 606,
+      "gzipBytes": 417,
+      "sha256": "3c023df4e320870c7f40d92e064d014e92349fe96524053f5af7251056d48392"
+    },
+    "psalms/56.json": {
+      "bytes": 894,
+      "gzipBytes": 553,
+      "sha256": "d4052153b6ec532f3a57d4a1313d7d558cb9676af9a42f3ceef5d6e10b289cd8"
+    },
+    "psalms/62.json": {
+      "bytes": 598,
+      "gzipBytes": 394,
+      "sha256": "223d0c6f24e991b010354fcee86039da47db94b28b3c792200b9da23f8247e11"
+    },
+    "psalms/68.json": {
+      "bytes": 617,
+      "gzipBytes": 420,
+      "sha256": "ee6d3525c2b7054fbfe86b774652bf570a3cb83d2be0e961ddb6acefc6853c3c"
+    },
+    "psalms/69.json": {
+      "bytes": 732,
+      "gzipBytes": 455,
+      "sha256": "1936e3a957d26b23ffed5c1ff59e9e4b78dac41de7e5ccf1cdf816a40ba65387"
+    },
+    "psalms/71.json": {
+      "bytes": 589,
+      "gzipBytes": 414,
+      "sha256": "3d3c525eeb3e91249534302c4b68b2e67c39fed8b64d19ba60c008de3bf0dcbd"
+    },
+    "psalms/73.json": {
+      "bytes": 495,
+      "gzipBytes": 343,
+      "sha256": "756b84109549d482be1f048da69eccbc589e524c97c3d56b97d6457983d6dd13"
+    },
+    "psalms/79.json": {
+      "bytes": 578,
+      "gzipBytes": 411,
+      "sha256": "9ddcd63ac68ee679a8dcfa910797f470868c9342a6421a293898c471aa359290"
+    },
+    "psalms/84.json": {
+      "bytes": 543,
+      "gzipBytes": 355,
+      "sha256": "f71a4ac0f5f57584687493a44d253aefbec70229d5d8c1e98b90d2609b0f3135"
+    },
+    "psalms/86.json": {
+      "bytes": 581,
+      "gzipBytes": 381,
+      "sha256": "e66c33fa3126bc6eb8dbb42afd707eb6415c71c8ee6d8c7f11ae1f9bcf933704"
+    },
+    "psalms/89.json": {
+      "bytes": 470,
+      "gzipBytes": 352,
+      "sha256": "448adfcaba8b71f1f5e7d2d226978d179b2bc6ed9660f8d17885264d340e9c9a"
+    },
+    "psalms/90.json": {
+      "bytes": 774,
+      "gzipBytes": 464,
+      "sha256": "678d693dbfb25bcab1cfd953ac941a6f9eae404f63c1de3216ec98333895eb4e"
+    },
+    "psalms/94.json": {
+      "bytes": 517,
+      "gzipBytes": 363,
+      "sha256": "6280a84a9cd5050cf4654e66fb245a7fb2a8c801c9f73f7d40d8a7b78aa6eece"
+    },
+    "psalms/95.json": {
+      "bytes": 522,
+      "gzipBytes": 369,
+      "sha256": "225b75f23d8cb1ced156e40c1a776a7cbd940dbf4c0f7d3b1d3a7c2099a9f722"
+    },
+    "psalms/96.json": {
+      "bytes": 1672,
+      "gzipBytes": 793,
+      "sha256": "2c479f808fab11983bce248dc0c021c7a8553e21004ce47362ae1e0a6cf5f886"
+    },
+    "psalms/97.json": {
+      "bytes": 723,
+      "gzipBytes": 472,
+      "sha256": "a0cd41b1f0d8fb51ae050ed0267f934579c4a3603a5cf312ac96d53f451eddc8"
+    },
+    "psalms/98.json": {
+      "bytes": 770,
+      "gzipBytes": 480,
+      "sha256": "465bf150493361ea4875f11f2d8fcee761a675832699645888f83e49f47356e0"
+    },
+    "psalms/99.json": {
+      "bytes": 788,
+      "gzipBytes": 476,
+      "sha256": "3678b0141d2b5b08062ebf12dc24aef21b2f6c156d1193475becd7cdc50121ad"
+    },
+    "psalms/103.json": {
+      "bytes": 556,
+      "gzipBytes": 372,
+      "sha256": "9ec3a0df716fdbef366321204d1939b53e4a59536e02cf020175a7e74596f49d"
+    },
+    "psalms/105.json": {
+      "bytes": 984,
+      "gzipBytes": 581,
+      "sha256": "05110d8c74640bb189190a8595331814d09fa1efeca17adce1c3a1f6ec5e8d70"
+    },
+    "psalms/106.json": {
+      "bytes": 873,
+      "gzipBytes": 536,
+      "sha256": "74b986f138f3aa047a811dd204bf0e93887144a7d1c7748b2eaef2f524a5f06b"
+    },
+    "psalms/107.json": {
+      "bytes": 583,
+      "gzipBytes": 407,
+      "sha256": "a113a97162255ba19fadd8698ef6fea8485c928020300acda895d83849832ac1"
+    },
+    "psalms/111.json": {
+      "bytes": 825,
+      "gzipBytes": 522,
+      "sha256": "4b0015e3fc2d6c982061622145a4f0a1fb63d6f1e63a26ec6a2d048823815eb0"
+    },
+    "psalms/112.json": {
+      "bytes": 667,
+      "gzipBytes": 437,
+      "sha256": "96c6c5405e2283a9656f5a7a067d6f67d688dd6daf6afa0599f908bcc26c2489"
+    },
+    "psalms/118.json": {
+      "bytes": 658,
+      "gzipBytes": 440,
+      "sha256": "456ed44c584b61cea416d3c62cf49390858fd1719f48bfcab169ffdb4ae53620"
+    },
+    "psalms/119.json": {
+      "bytes": 1446,
+      "gzipBytes": 709,
+      "sha256": "b115d382cd44f8e37e748cb9c470b69a082def513f2f9917756a0e566974abc0"
+    },
+    "psalms/132.json": {
+      "bytes": 474,
+      "gzipBytes": 332,
+      "sha256": "e479feb956d5038a80d0f4a78a837708ceb1ef00c30c283a6130dec745dbe424"
+    },
+    "psalms/144.json": {
+      "bytes": 1382,
+      "gzipBytes": 561,
+      "sha256": "6cb82f048c196270f4af9ade6b6395383571175f6ff0e0c78ff892a5241ff82f"
+    },
+    "psalms/147.json": {
+      "bytes": 530,
+      "gzipBytes": 369,
+      "sha256": "d0ddcb281dd1d9043d7254aafcb9e705d4e13ef558e9d795830f7a25a8ed2a72"
+    },
+    "psalms/150.json": {
+      "bytes": 607,
+      "gzipBytes": 369,
+      "sha256": "283e0c49230df748748dc8d384973b6db9364ca6e4cf729d556aa9094392734a"
+    },
+    "proverbs/1.json": {
+      "bytes": 1084,
+      "gzipBytes": 597,
+      "sha256": "2ed05ed01b673ca38a3883010a929946de1fb1831961f72016d671be8935be93"
+    },
+    "proverbs/2.json": {
+      "bytes": 982,
+      "gzipBytes": 571,
+      "sha256": "f342b2b76c86be43c5415f56b94d5c6d667a5e9f912a81dd72089db246ee5e0d"
+    },
+    "proverbs/3.json": {
+      "bytes": 481,
+      "gzipBytes": 324,
+      "sha256": "7c14e2c707f88f72e2980a1c9dee6c3223392e176fc0917b24ef3e0f5d9481a0"
+    },
+    "proverbs/6.json": {
+      "bytes": 1390,
+      "gzipBytes": 682,
+      "sha256": "d8824915aa7683448f4feb64b09b077f28ac7496d6e72e23d78daf634cb3a24a"
+    },
+    "proverbs/8.json": {
+      "bytes": 484,
+      "gzipBytes": 349,
+      "sha256": "68417d4cfdcc721abd6d0879f56274c9fde4bbc52fc2cf5d02352183065d75fd"
+    },
+    "proverbs/12.json": {
+      "bytes": 491,
+      "gzipBytes": 358,
+      "sha256": "50e7e50aaed0d165eb33fc28863e3d4edc37fb5c0c01ee42b5813271c20c082b"
+    },
+    "proverbs/13.json": {
+      "bytes": 496,
+      "gzipBytes": 350,
+      "sha256": "4a4018df062f20ae74ac3915efc63fd11ef17e9d62abaa60d65fbb1629ef3567"
+    },
+    "proverbs/14.json": {
+      "bytes": 533,
+      "gzipBytes": 374,
+      "sha256": "2d73595dfda7aa6ac64fe5ef23ecd22a78e16c4fc04d58d46169ae3c2c5014be"
+    },
+    "proverbs/16.json": {
+      "bytes": 533,
+      "gzipBytes": 362,
+      "sha256": "84173bf47c0cbf46e80e579f7f723abc1cf53aa5deb5f07cd8287e642c33f556"
+    },
+    "proverbs/19.json": {
+      "bytes": 1174,
+      "gzipBytes": 649,
+      "sha256": "c2586d962ebbc3f7714b5cbd6f3f443f9e3ecef5a9607dc607a68a0d850d4522"
+    },
+    "proverbs/21.json": {
+      "bytes": 473,
+      "gzipBytes": 346,
+      "sha256": "f2080d63e00ea738b1771dcd5f120e79e96f4ce52a9d2aa8c9b2501cd308b9b7"
+    },
+    "proverbs/22.json": {
+      "bytes": 525,
+      "gzipBytes": 367,
+      "sha256": "ed13209e93b61c5a7217e815639274a7c899c2f54201b90306b829592e370c13"
+    },
+    "proverbs/23.json": {
+      "bytes": 1588,
+      "gzipBytes": 749,
+      "sha256": "7dc82cc7a2c1dd45f0f83f6e2da64d3e9376fa67f6c21ce88c1a5877c6f3d58e"
+    },
+    "proverbs/26.json": {
+      "bytes": 528,
+      "gzipBytes": 368,
+      "sha256": "e5444c46d59a2b0eac608d4530badeae5bab0790025a48b603ef8d6c0c7fcec5"
+    },
+    "proverbs/28.json": {
+      "bytes": 706,
+      "gzipBytes": 441,
+      "sha256": "016e198c6651d0ba50928f28a9cea762ea0bd5c705a1acccdbaab106949da266"
+    },
+    "proverbs/30.json": {
+      "bytes": 1799,
+      "gzipBytes": 896,
+      "sha256": "fe85887a01a5ee53019d078b9f560a01644f2be94c33ca159e3df58ad3464710"
+    },
+    "proverbs/31.json": {
+      "bytes": 669,
+      "gzipBytes": 386,
+      "sha256": "514d66763753e70a3f769e12d0e728fecb1b12bf23f863ac3cbf98dc0429ac8a"
+    },
+    "ecclesiastes/1.json": {
+      "bytes": 549,
+      "gzipBytes": 313,
+      "sha256": "1d04d4d86dbaa61bd506b5f1f18ba13c2e153c7d51b4966dc4ee48a91e1e8246"
+    },
+    "ecclesiastes/3.json": {
+      "bytes": 3237,
+      "gzipBytes": 1268,
+      "sha256": "c3592f6b4ed1ea8b2781776bb0570c2c8cdbad9e21ec23bfad64216a2c22d8f7"
+    },
+    "ecclesiastes/5.json": {
+      "bytes": 634,
+      "gzipBytes": 401,
+      "sha256": "75b73e572b4d2ecdffb4d9bf9d07f95999763855e4fb67a54346a3a6bcb3497b"
+    },
+    "ecclesiastes/7.json": {
+      "bytes": 621,
+      "gzipBytes": 396,
+      "sha256": "6657956a84b1700882c44c12316ff6e02120021e50582952f6009c000e5b9a08"
+    },
+    "ecclesiastes/8.json": {
+      "bytes": 1296,
+      "gzipBytes": 689,
+      "sha256": "89d669d37a309b47429be6444783a7edcee4e99ddb41f5e7dca0a21c459176f3"
+    },
+    "ecclesiastes/11.json": {
+      "bytes": 1084,
+      "gzipBytes": 577,
+      "sha256": "85a5d9b379e45a42ec7ffaf2f2b2cdacb500874fd40a723b6b8a162f76b16226"
+    },
+    "ecclesiastes/12.json": {
+      "bytes": 449,
+      "gzipBytes": 302,
+      "sha256": "aadcabaf40e6a6d9febcecc0587d4e46a16c5a8740825e50662036e0a452ab7e"
+    },
+    "song-of-solomon/2.json": {
+      "bytes": 753,
+      "gzipBytes": 471,
+      "sha256": "3bdb256f2b5b854450779ac65ea4ef2157216bf1e0fdc56ba5a118f46d478ec3"
+    },
+    "lamentations/5.json": {
+      "bytes": 1002,
+      "gzipBytes": 573,
+      "sha256": "2e2c70756529c3dc448c5901cc6f5b49fd0895bcaa02c71f315dd8f4565356c3"
+    },
+    "daniel/2.json": {
+      "bytes": 3945,
+      "gzipBytes": 1535,
+      "sha256": "9b418ef3eee1de7ea9943bb224fc889fe00afac956a141d49218bc6f89c6d8dd"
+    },
+    "daniel/3.json": {
+      "bytes": 1058,
+      "gzipBytes": 597,
+      "sha256": "0fd04f72c355da3549ab2b203497f331f8c406c207e69a2c5702ca7687fb6245"
+    },
+    "daniel/4.json": {
+      "bytes": 937,
+      "gzipBytes": 513,
+      "sha256": "684b096ec99ff8cb1139737022fa5b38d978b9a00ff3d9879d8af2299ca6597d"
+    },
+    "daniel/5.json": {
+      "bytes": 623,
+      "gzipBytes": 418,
+      "sha256": "26126d2ae47b6cc0717fcc7a239b5b90b5fa28afc49ea432e3730eea0af67685"
+    },
+    "daniel/7.json": {
+      "bytes": 2326,
+      "gzipBytes": 1050,
+      "sha256": "690b354b534acb4428a61321b9055376c8d8fa29d77c5795804aaa02eb416529"
+    },
+    "daniel/10.json": {
+      "bytes": 2214,
+      "gzipBytes": 912,
+      "sha256": "189cd0e60af1b38b8665599fbd66ba2ec721e92839e6132d8ebdea836cc47e96"
+    },
+    "hosea/3.json": {
+      "bytes": 1074,
+      "gzipBytes": 522,
+      "sha256": "ac708af999258439043d06b0e2391f512c65a0e662ec5990b58949b4c7082bb6"
+    },
+    "hosea/8.json": {
+      "bytes": 873,
+      "gzipBytes": 512,
+      "sha256": "bff383fa05ab58f522eb4feff9dc55ce4bb6d6ff3bf326b5ffab63366d43a7de"
+    },
+    "hosea/11.json": {
+      "bytes": 1527,
+      "gzipBytes": 736,
+      "sha256": "0be23079ebfcbb91abf4d92d8d6990ca10b684f62ad554766155850309d11bfd"
+    },
+    "hosea/14.json": {
+      "bytes": 1021,
+      "gzipBytes": 587,
+      "sha256": "e1770c2d8dd9e6a130891a95097d2800d60d1cc8292142c41fa073e8eae4a65b"
+    },
+    "joel/2.json": {
+      "bytes": 776,
+      "gzipBytes": 466,
+      "sha256": "b7a74dfb1360f20c24bb5e36d07dc09b5f58ff83500d2a4d5cdf6a038fc9fe4a"
+    },
+    "joel/3.json": {
+      "bytes": 1826,
+      "gzipBytes": 872,
+      "sha256": "8ed1b5238fac1f1b79408e33c3fe24ab6a03b4a967d5f04d49663a3a4572cfa3"
+    },
+    "amos/4.json": {
+      "bytes": 930,
+      "gzipBytes": 532,
+      "sha256": "2667c5b848a773fb1e315a09cbcf0432406c4c5409493e5352519e6bfa9de364"
+    },
+    "amos/5.json": {
+      "bytes": 689,
+      "gzipBytes": 476,
+      "sha256": "0a6a659b6a29c5f515456b84731a572892de47f5b10692b2493500f6f540b3d7"
+    },
+    "amos/6.json": {
+      "bytes": 1138,
+      "gzipBytes": 653,
+      "sha256": "e6c9666d609a8150f23c8e748173b6811f9b1f3dfd6481354fa96e6a73eac502"
+    },
+    "amos/7.json": {
+      "bytes": 2583,
+      "gzipBytes": 1129,
+      "sha256": "47c1ef9d025889859784aad1841f5a4bfe5f3ae6f8891ffdae928b5288d38d8d"
+    },
+    "amos/9.json": {
+      "bytes": 922,
+      "gzipBytes": 550,
+      "sha256": "4eea239216fc72a3b71f526592c4b32cee46af91161a69d02d0be19ea24b3e80"
+    },
+    "obadiah/1.json": {
+      "bytes": 1952,
+      "gzipBytes": 959,
+      "sha256": "f48b15ace1387abcce2e8230910c5c0f4e71692e25a5ff0065d81503cc2978c8"
+    },
+    "jonah/2.json": {
+      "bytes": 886,
+      "gzipBytes": 546,
+      "sha256": "c38ff3ff1a0ffd1bd3bc4cd4a184cb0432ec05ff02ca6aa8324da66586a5f173"
+    },
+    "micah/2.json": {
+      "bytes": 823,
+      "gzipBytes": 465,
+      "sha256": "0ebc6a12a057a51b7b211adf38e5c96669b7e2a6329cbc7ac72eaa41db8d7bc1"
+    },
+    "micah/4.json": {
+      "bytes": 1550,
+      "gzipBytes": 762,
+      "sha256": "b88b70f9326eb9233d8c8ebb5986c5691ad527f279e6c4ea3331ecafaafdcd49"
+    },
+    "micah/5.json": {
+      "bytes": 1164,
+      "gzipBytes": 609,
+      "sha256": "4c0d06ec70e61a4d98f456d06ef5aa646dc35cc47e0bfc43ccff4e0528879b66"
+    },
+    "micah/6.json": {
+      "bytes": 2019,
+      "gzipBytes": 932,
+      "sha256": "fb91e548d418b97277af8755dbd550ce6c3bf83b03c421620c03c86c7011b01c"
+    },
+    "micah/7.json": {
+      "bytes": 1573,
+      "gzipBytes": 794,
+      "sha256": "74bb2ed15b072db1dfdb940870f3c5902607d44526bef4d8f5a0fad7eb999578"
+    },
+    "nahum/1.json": {
+      "bytes": 930,
+      "gzipBytes": 539,
+      "sha256": "a5d0e5eac9bf2b141f80a833045805698f7b13818046d4f6f0008558bd92d884"
+    },
+    "zephaniah/1.json": {
+      "bytes": 1705,
+      "gzipBytes": 697,
+      "sha256": "a6485309430a7271afa87090d6661354265680f93b99c4339cb8a56bc1d6b126"
+    },
+    "haggai/2.json": {
+      "bytes": 3370,
+      "gzipBytes": 1304,
+      "sha256": "b381c908cf25833d142a945eec68584a6126c6c5a340df5fd0103edb74cfcf4a"
+    },
+    "zechariah/2.json": {
+      "bytes": 2270,
+      "gzipBytes": 1065,
+      "sha256": "6e569a41955f18fb194848161709e28496ad31f74fa87fe05f59d1259ad787d2"
+    },
+    "zechariah/4.json": {
+      "bytes": 930,
+      "gzipBytes": 562,
+      "sha256": "9e5e042b83b40fe9f47600e724e4d719731e459ea30290352f275182b1655bda"
+    },
+    "zechariah/6.json": {
+      "bytes": 1924,
+      "gzipBytes": 879,
+      "sha256": "6955264eda65251445f0d09c133c578ead57893209e7cd7c58b31f97e6eb0e8b"
+    },
+    "zechariah/7.json": {
+      "bytes": 1506,
+      "gzipBytes": 785,
+      "sha256": "9a04f2193054303f36a38739cceb91875d5853a39ad9e72808412b8ef2bf1e93"
+    },
+    "zechariah/11.json": {
+      "bytes": 515,
+      "gzipBytes": 361,
+      "sha256": "3b16c70e80468c4515b67dccaa0090b6319ad2e14b0660e5c6b60f73fcc73dbb"
+    },
+    "zechariah/13.json": {
+      "bytes": 1602,
+      "gzipBytes": 736,
+      "sha256": "c83a6040271fde0118059f762194903b0bb9e9e7dc864c738d240e9efaefe738"
+    },
+    "malachi/1.json": {
+      "bytes": 1383,
+      "gzipBytes": 702,
+      "sha256": "e15680bfae7c09bc252cf8660706167c21ae5df88f4a5c0bc25ee6c997b0b416"
+    },
+    "malachi/3.json": {
+      "bytes": 1490,
+      "gzipBytes": 749,
+      "sha256": "05d8823ee8eaae15455ab2c6e75b35f92467f3935ac82f127842c036d2961324"
+    },
+    "mark/2.json": {
+      "bytes": 1177,
+      "gzipBytes": 596,
+      "sha256": "25f5e2168897fcb672aa1f0b75a67a4c32b2398234e8229c156843ca207592aa"
+    },
+    "mark/11.json": {
+      "bytes": 1361,
+      "gzipBytes": 656,
+      "sha256": "d6ff59f93f9c379fe8ebc619ffcd8bac6cfa6d4467b6356a6727220c2d471639"
+    },
+    "mark/12.json": {
+      "bytes": 1091,
+      "gzipBytes": 529,
+      "sha256": "701905b9108c88908f3599785ed3bde1f8d405f497bcb15440e14467765a92fd"
+    },
+    "mark/13.json": {
+      "bytes": 1085,
+      "gzipBytes": 514,
+      "sha256": "8366cd08ecdc1aca9eb029e3c618e5389d40a0707df12955b85eed8609ae5330"
+    },
+    "luke/1.json": {
+      "bytes": 924,
+      "gzipBytes": 491,
+      "sha256": "bcd62ea38b894e9a7cbe2a2c658aedb30e8500ca916c5a2d39b310566b052ae0"
+    },
+    "luke/19.json": {
+      "bytes": 946,
+      "gzipBytes": 502,
+      "sha256": "ff29dfccdfb0c4ed1369e51434cdbf03d355b6015de12c20db656f1bda7087cf"
+    },
+    "luke/20.json": {
+      "bytes": 881,
+      "gzipBytes": 474,
+      "sha256": "bc76c77745915a8212e49430acc51c9bde619f847fcd281d219338bd6a6f937a"
+    },
+    "luke/24.json": {
+      "bytes": 1375,
+      "gzipBytes": 614,
+      "sha256": "4392e5416015b1c87d38235449c4be8e2e9a99f844af6d9e8421a50a25f9b4f7"
+    },
+    "acts/2.json": {
+      "bytes": 1681,
+      "gzipBytes": 728,
+      "sha256": "45fb7eb08f85af1f3b3a0c985690c203e3ab229ac8c4c683638b0ec02359acc5"
+    },
+    "acts/4.json": {
+      "bytes": 810,
+      "gzipBytes": 474,
+      "sha256": "6b9876785364c79271242bab847911cefd8070410aad9dca34eea40331d9cc71"
+    },
+    "acts/7.json": {
+      "bytes": 1425,
+      "gzipBytes": 615,
+      "sha256": "a9770ae7a79dfd56193c8a69953f1387c7a6611d02a1fdbfabf5d4d76647ee8b"
+    },
+    "acts/8.json": {
+      "bytes": 1343,
+      "gzipBytes": 641,
+      "sha256": "65711c8a6e60e39702808f9882b70cc08d8f7435222bd521ad32b6187b106960"
+    },
+    "romans/4.json": {
+      "bytes": 1225,
+      "gzipBytes": 620,
+      "sha256": "9005fd5cc5b45d98b9a6b6c1276f76045c0e38aa1a7ac5b20d9150c1afe1e693"
+    },
+    "2-thessalonians/1.json": {
+      "bytes": 2309,
+      "gzipBytes": 967,
+      "sha256": "8c000f4e220c93a743d2cfefae6d17ee583e4957bfe50356e57c6991cbe92735"
+    },
+    "2-thessalonians/3.json": {
+      "bytes": 1507,
+      "gzipBytes": 747,
+      "sha256": "d1d430620f30e7849f9711f5fb77d70dc2811c0245b4a12dce7675286a915d88"
+    },
+    "1-john/2.json": {
+      "bytes": 1284,
+      "gzipBytes": 500,
+      "sha256": "8de6747937cf5bcc25ea840dee9beb897268351aeec523b2ad17de5d007cb917"
+    },
+    "1-john/4.json": {
+      "bytes": 1017,
+      "gzipBytes": 514,
+      "sha256": "39c8d8d6711cc8285a9de3eb043af30517786b735d896566fc3b8c76425facee"
+    },
+    "1-john/5.json": {
+      "bytes": 1149,
+      "gzipBytes": 492,
+      "sha256": "6cf8468c259922c91c0a71f167f121410ab56953ae8a37cf2f76eb9ac84d6c4e"
+    },
+    "3-john/1.json": {
+      "bytes": 2734,
+      "gzipBytes": 1139,
+      "sha256": "98773bd09af606f52ebe2cd57904ad21edf74953e1ab8fb42af424c22245ac78"
+    },
+    "index.json": {
+      "bytes": 3410,
+      "gzipBytes": 1276,
+      "sha256": "56663b0c41b285ee9e9cbec93f4b7ca83dd5432f23184db3b8f3f412c0ce3e62"
+    }
+  },
+  "priorityBooks": {
+    "ephesians": {
+      "verses": 153,
+      "fullyAligned": 153,
+      "remaining": {}
+    },
+    "2-thessalonians": {
+      "verses": 47,
+      "fullyAligned": 45,
+      "remaining": {
+        "3:2": [
+          "have"
+        ],
+        "3:12": [
+          "and"
+        ]
+      }
+    },
+    "titus": {
+      "verses": 46,
+      "fullyAligned": 45,
+      "remaining": {
+        "1:1": [
+          "is"
+        ]
+      }
+    },
+    "philemon": {
+      "verses": 25,
+      "fullyAligned": 24,
+      "remaining": {
+        "1:9": [
+          "Yet"
+        ]
+      }
+    },
+    "1-john": {
+      "verses": 105,
+      "fullyAligned": 104,
+      "remaining": {
+        "2:5": [
+          "him",
+          "of"
+        ]
+      }
+    },
+    "3-john": {
+      "verses": 14,
+      "fullyAligned": 14,
+      "remaining": {}
+    }
+  },
+  "kjvConvergence": {
+    "syntax": {
+      "2-thessalonians:1:10": {
+        "english": "e7fb973d0442a43a7c335caa15b5b4051a713265e42828558400be1747b33390",
+        "witness": "145b0def78d7a0b455ba021b98880fc836e5db772095200fddb5b28f19f84569",
+        "groups": [
+          [
+            "them that believe",
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "because",
+            [
+              13
+            ],
+            "(because our testimony among you was believed)"
+          ]
+        ]
+      },
+      "1-john:2:24": {
+        "english": "e2725c4f6f5cc2ec0130bbb1b9b155f36ed252365636687892fea28e99684ec6",
+        "witness": "db2e0353c52ec5942bb3b0a201ee91ca135cc36a366ac604da301a5acf2589a2",
+        "groups": [
+          [
+            "Let",
+            [
+              8
+            ],
+            "Let that therefore abide",
+            "abide"
+          ]
+        ]
+      },
+      "1-john:4:2": {
+        "english": "e912118fa7eb1116e3d2836bb08690576b4b12d641e00c7a6ba913428a010c79",
+        "witness": "0e695dfeb29f805c7ac5b5c819b1694bf1525f452e1786bbafdd25b8bb373de0",
+        "groups": [
+          [
+            "know ye",
+            [
+              2
+            ],
+            "Hereby know ye the Spirit of God"
+          ]
+        ]
+      },
+      "1-john:5:8": {
+        "english": "37647428c6fb30c2784660fab3f02355c61be1924aeaea2aac920b43b52209da",
+        "witness": "008f1f86b9ac4046310a030d63e1745f2e320e59fea4472ba6afbbdb983f9143",
+        "groups": [
+          [
+            "earth",
+            [
+              6,
+              7
+            ],
+            "in earth, the Spirit"
+          ],
+          [
+            "the Spirit",
+            [
+              8,
+              9
+            ]
+          ],
+          [
+            "and",
+            [
+              10
+            ],
+            "the Spirit, and the water"
+          ],
+          [
+            "the water",
+            [
+              11,
+              12
+            ]
+          ]
+        ]
+      },
+      "3-john:1:3": {
+        "english": "1d59e3a97bbb2e41fa6aaa32985dd3f30bc85e04b9ae57ccaa2ca547df0907e8",
+        "witness": "d2484f2d899159032f31589de8eb46891dabd9ef1913e60f86c5e6d51fe09bad",
+        "groups": [
+          [
+            "that is in",
+            [
+              7
+            ],
+            "the truth that is in thee",
+            "thee"
+          ]
+        ]
+      },
+      "3-john:1:6": {
+        "english": "d34f15cef0e899e2fd00fb9bc90cc08d87d8fbf03e30add2351ba6b8de4ede01",
+        "witness": "69b370ac4a379b8690eb3854984fe87178d4ffa21124d0a435314c9631048b88",
+        "groups": [
+          [
+            "if thou",
+            [
+              10
+            ],
+            "whom if thou bring forward on their journey",
+            "bring forward on their journey"
+          ]
+        ]
+      }
+    },
+    "variants": {
+      "2-thessalonians:1:8": {
+        "english": "b81b9212edeedb4c6e00ede36b2a222d8a1a8400d828cc674d3ca97af054a18c",
+        "witness": "976674fe6628639cf48a6a35b8f79f03f7c9ddee8e518a78bbe6f53d9613d7af",
+        "alternate": "4519b97022890431b7528af202fede84494a221f5f06c6922d5e4db8ad2f91a7",
+        "newPositions": [
+          19
+        ],
+        "groups": [
+          [
+            "Jesus",
+            [
+              18
+            ],
+            "Lord Jesus Christ"
+          ],
+          [
+            "Christ",
+            [
+              19
+            ],
+            "Lord Jesus Christ"
+          ]
+        ]
+      },
+      "2-thessalonians:3:6": {
+        "english": "33f03627bf36785716659f268bc4cabbe107fd5e195d74c6ccc21d6e565fdc99",
+        "witness": "12649ab8f77e8364fb22f8279957edd9175eb3d2452b35eefa4865e2fc829f42",
+        "alternate": "f37e1eedf2beaf0d28387b6343f7a2da6d302929c8849f19ab9019449a2a26eb",
+        "newPositions": [
+          24
+        ],
+        "groups": [
+          [
+            "he received",
+            [
+              27
+            ],
+            "which he received of us"
+          ]
+        ]
+      },
+      "3-john:1:11": {
+        "english": "13460477d9112c9634aa5481c4d36c4aac2ccfbe3623e916d7aa41c2d56831e4",
+        "witness": "6ea1dc4c182330725be450f705a07618b14210304e164e9acfddf4f0a06de392",
+        "alternate": "ee67148de1cbc545c3e98fb35c17438c366004aa54c5533fec95fdf773ab96f7",
+        "newPositions": [
+          15
+        ],
+        "groups": [
+          [
+            "but",
+            [
+              20
+            ],
+            "but he that doeth evil"
+          ],
+          [
+            "he",
+            [
+              14
+            ],
+            "but he that doeth evil"
+          ],
+          [
+            "that doeth evil",
+            [
+              15
+            ],
+            "but he that doeth evil"
+          ]
+        ]
+      }
+    }
+  },
+  "kjvSyntax": {
+    "1-john:2:13": {
+      "english": "ee6ee6123518af605ad6fb54cc8ab1084ed669b459f6e18528efb25d9ad711a4",
+      "witness": "486b53ea7f60aa09cf98be4f967332ebdea52ef1b1956e05517a598cfb548323",
+      "groups": [
+        [
+          "him",
+          [
+            5
+          ],
+          "known him [that is] from the beginning"
+        ]
+      ]
+    },
+    "1-john:2:14": {
+      "english": "ec997d8a6699f2b76f617c00e84d8798ada3dc13937bd519ce464a2cf69a3365",
+      "witness": "8c86842cca1a2edd6c0b505b6a68f664e630fdd13006637c156b419dae04b9ed",
+      "groups": [
+        [
+          "him",
+          [
+            5
+          ],
+          "known him [that is] from the beginning"
+        ]
+      ]
+    },
+    "2-thessalonians:3:6": {
+      "english": "33f03627bf36785716659f268bc4cabbe107fd5e195d74c6ccc21d6e565fdc99",
+      "witness": "12649ab8f77e8364fb22f8279957edd9175eb3d2452b35eefa4865e2fc829f42",
+      "groups": [
+        [
+          "which",
+          [
+            23
+          ],
+          "which he received of us"
+        ],
+        [
+          "of",
+          [
+            25
+          ],
+          "which he received of us"
+        ]
+      ]
+    },
+    "3-john:1:3": {
+      "english": "1d59e3a97bbb2e41fa6aaa32985dd3f30bc85e04b9ae57ccaa2ca547df0907e8",
+      "witness": "d2484f2d899159032f31589de8eb46891dabd9ef1913e60f86c5e6d51fe09bad",
+      "groups": [
+        [
+          "when",
+          [
+            3
+          ],
+          "when the brethren came",
+          "came"
+        ]
+      ]
+    },
+    "3-john:1:4": {
+      "english": "7325dc70c63e424b739d0d9ef711ea079cbcca1f74e95357d32cfead72e4948a",
+      "witness": "66597e946cba39adc437b2aded3cf0b2d4d27896e60b494736165d0293d5753e",
+      "groups": [
+        [
+          "that",
+          [
+            12
+          ],
+          "that my children walk in truth",
+          "walk"
+        ]
+      ]
+    },
+    "3-john:1:8": {
+      "english": "43913475ce4e64528f93a235f387387c5c2942ce37da92406e60bdbb4085b9c0",
+      "witness": "4ae0598d2a058fc97e7857185f534dc56ef9fc3850c16027f929ffdc5d46877f",
+      "groups": [
+        [
+          "to",
+          [
+            9,
+            10
+          ],
+          "fellowhelpers to the truth",
+          "the truth"
+        ]
+      ]
+    },
+    "3-john:1:10": {
+      "english": "7bbda0f5b7d78b116628c72e0f4d389b3a5e38ae88ffbaf167d974dd7898a393",
+      "witness": "0cc74555676baf9e467952ae2d5f199724531fcf02003846fe4bd8a7d6235a9f",
+      "groups": [
+        [
+          "therewith",
+          [
+            17,
+            18
+          ],
+          "not content therewith"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "runtime": "953a8a24c9bb1e06a77915facf520f5b5bf769c0",
+  "acceptedRuntime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+  "acceptedDocumentation": "407147c112f740328d6bc760f7d2fea8d628cc4b",
+  "resumedCheckpoint": "2d131d1bb1278b56c03b8d04905981ad3bc863b9",
+  "unit": {
+    "pass": 619,
+    "fail": 0,
+    "skipped": 0,
+    "exitCode": 0
+  },
+  "sourceAndCorpus": {
+    "publicationFiles": 489,
+    "replayExitCode": 0,
+    "rankedInventoryReplayExitCode": 0,
+    "chapterReviewPackets": 101,
+    "priorCompletedChapterShardsPreserved": 386,
+    "newBooks": 3,
+    "newChapters": 101,
+    "newVerses": 2591,
+    "newEligibleOccurrences": 76787,
+    "resumedSourceBackedResearchCases": 3941,
+    "remainingResearchCases": 0,
+    "unresolvedEligibleOccurrences": 0
+  },
+  "chromium": {
+    "initialTargeted": {
+      "passed": 13,
+      "failed": 2,
+      "reason": "The accessibility labels correctly put token number before source reference; the first test expected the reverse order. Only the expectation order was corrected."
+    },
+    "correctedTargeted": {
+      "startTime": "2026-12-07T16:29:13.806Z",
+      "duration": 23130.928,
+      "expected": 15,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "selectedRegressionMatrix": {
+      "startTime": "2026-12-07T16:29:01.304Z",
+      "duration": 1273661.3,
+      "expected": 829,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "initialFailures": [
+      {
+        "title": "Escape and disconnected activating words remain safe",
+        "suite": "mobile",
+        "project": "reader-and-word-study",
+        "file": "word-study-sticky-close.spec.js",
+        "error": "Error: expect(locator).not.toHaveAttribute(expected) failed\n\nLocator:  locator('#wordStudyPanel')\nExpected: not \"loading\"\nReceived: \"loading\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveAttribute\" with timeout 5000ms\n  - waiting for locator('#wordStudyPanel')\n    2 × locator resolved to <section id=\"wordStudyPanel\" class=\"word-study-panel\" data-word-study-state=\"loading\" aria-labelledby=\"wordStudyHeading\">…</section>\n      - unexpected value \"loading\"\n"
+      }
+    ],
+    "unchangedCloseCaseFollowup": {
+      "startTime": "2026-12-07T16:47:39.798Z",
+      "duration": 9431.380000000001,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "followupDisposition": "The mobile Escape/disconnected-word case timed out waiting to leave loading. It and the other five viewport variants pass unchanged in the six-case follow-up. The initial timeout is retained; its cause is unconfirmed. No assertion timeout, functionality or performance budget was relaxed.",
+    "finalTargeted": {
+      "startTime": "2026-12-07T16:41:17.546Z",
+      "duration": 23645.797000000002,
+      "expected": 17,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "scope": "Selected Word Study, Reader/Ethiopian controls, nine translations, offline retention/quota, PWA and service-worker upgrades, narration/TTS and accessibility/focus. The owner-modified scopes diagnostic is preserved and excluded. Final three source-note clarifications are covered by the 17-case follow-up and 46 hosted cases. This is not a claim of a clean repository-wide suite."
+  },
+  "releaseRequirements": {
+    "independentQualifiedHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+    "historicalRegressionFailures": 73
+  },
+  "physicalAcceptance": {
+    "shell115": "Both checks passed; not repeated",
+    "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7485319637",
+    "shell116": "Exactly two new physical Android checks outstanding"
+  },
+  "limitations": "Engineering and Chromium laboratory verification do not establish qualified independent linguistic approval, physical Android acceptance or field Core Web Vitals."
+}

@@ -1,0 +1,3498 @@
+{
+  "baseline": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "books": {
+    "obadiah": {
+      "verses": {
+        "1:1": {
+          "eligible": 38,
+          "literal": 33,
+          "implicit": 5,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 13,
+          "literal": 12,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 33,
+          "literal": 26,
+          "implicit": 7,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 24,
+          "literal": 23,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 34,
+          "literal": 31,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 12,
+          "literal": 11,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 38,
+          "literal": 32,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 24,
+          "literal": 21,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 25,
+          "literal": 24,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 18,
+          "literal": 18,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 38,
+          "literal": 32,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 47,
+          "literal": 43,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 44,
+          "literal": 44,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 34,
+          "literal": 34,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:15": {
+          "eligible": 29,
+          "literal": 27,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:16": {
+          "eligible": 34,
+          "literal": 34,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:17": {
+          "eligible": 21,
+          "literal": 20,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:18": {
+          "eligible": 48,
+          "literal": 42,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "1:19": {
+          "eligible": 30,
+          "literal": 27,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:20": {
+          "eligible": 32,
+          "literal": 28,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:21": {
+          "eligible": 21,
+          "literal": 19,
+          "implicit": 2,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "d44b4ea42e8f6af97ee7d68959fe336aae2e88786011b73128ead16557516b69",
+        "1:2": "9358020f507bf3984ec6598f24d463057910283d0546255387c9923195823ab6",
+        "1:3": "b5a2d4c4c3eab1cd7ca4f45571a96aababf12e4e45fa9dfb437392bf38aec9ae",
+        "1:4": "cd5b11d28fa59d7df0f22a927dfa5db4bb3a08a001984941c6b96e67c1ef262e",
+        "1:5": "cca4c49442b8339984f59c099dc53f3768ff406a9ef9c0c709e7198bb426ba3f",
+        "1:6": "2231239311ff703f69780827f977ae5dcc09af0d74776addc1ed4edd96a911e5",
+        "1:7": "cc4c0dd7417e3cd8eb7b3806fddde1c65504e0146d30db9ea4261aa0d4838611",
+        "1:8": "e554f8231456f312703802d7b1fd21f53b0d1cd26c89e61cb5b6dbc552bf157a",
+        "1:9": "d5cf3a0efb8a270832622f3da209221150b148614bd4a89563d843e64c134b8a",
+        "1:10": "cd8c46abadf06b2553208ce228edeee33586d86eb11af0a1d35b04e9c8a55fb1",
+        "1:11": "7c898e195edb26d46f0e4de5b4ed1b5e6d26f9506e208fa33a03a4468926764a",
+        "1:12": "1740b1cba508522c0a9cc8d87b49b406995f9f79fdcebf47188a0793555aa150",
+        "1:13": "3dee57deae43aa29300526fa7b9d676073433c2f951120994a406dc484ea6c66",
+        "1:14": "62483ee4998228487ed50ddd11b8f6604bd0627827e86f52e6c62b63b05f96e7",
+        "1:15": "f0071f5e0cdd77a9d7244f7c51d6c3767904d0051d95dcc4d88964d04aa782d5",
+        "1:16": "fde2a48c7274bbe8c6b7c10e2b221f8ea9daa63a9e6a9c572b77f756ab4ce8ef",
+        "1:17": "26295d12b9ccae3e4cc7dd5c227d49f0f8960ed67345dbefeec047828a80fa1f",
+        "1:18": "8c216fe5dc15bcdb8099ddd08694045e0d9905dfecc8e0552a241129920386ae",
+        "1:19": "765d9728bf3e92a68366777ed8bbee1a1cdf88372047706dd1f6bda9215ad70c",
+        "1:20": "03ac28abd17741449611b89013ccf35a6246abea287414ff66b25754d626b25d",
+        "1:21": "111e9940a7e1d4ce00b3ab4477b4bc48c4840bfd3e1f364ed10c5f9bc7b13e13"
+      },
+      "chapters": {
+        "1": {
+          "verses": 21,
+          "eligible": 637,
+          "literal": 581,
+          "implicit": 56,
+          "unresolved": 0
+        }
+      },
+      "added": 334,
+      "newImplicit": 49,
+      "explanations": 517,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 11,
+          "original": [
+            [
+              151,
+              159
+            ]
+          ],
+          "retained": [
+            [
+              155,
+              159
+            ]
+          ],
+          "from": [
+            12
+          ],
+          "to": [
+            12
+          ],
+          "evidence": "The conjunction precedes the preposition on at position 10. The casting verb at position 12 bears no conjunction."
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "original": [
+            [
+              71,
+              84
+            ]
+          ],
+          "retained": [
+            [
+              75,
+              78
+            ],
+            [
+              79,
+              84
+            ]
+          ],
+          "from": [
+            7
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "The conjunction is on the possession verb at position 6. House at position 7 has no prefixed conjunction."
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "original": [
+            [
+              148,
+              158
+            ]
+          ],
+          "retained": [
+            [
+              148,
+              151
+            ],
+            [
+              152,
+              158
+            ]
+          ],
+          "from": [
+            10
+          ],
+          "to": [
+            13
+          ],
+          "evidence": "The field of Ephraim is at position 10. The second field is at 13 and immediately precedes Samaria at 14."
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "original": [
+            [
+              69,
+              84
+            ]
+          ],
+          "retained": [
+            [
+              73,
+              76
+            ],
+            [
+              77,
+              84
+            ]
+          ],
+          "from": [
+            10
+          ],
+          "to": [
+            10
+          ],
+          "evidence": "The conjunction is on the verb of belonging at position 8. Kingdom at 10 has the article, with no conjunction."
+        }
+      ],
+      "unresolved": []
+    },
+    "jonah": {
+      "verses": {
+        "1:1": {
+          "eligible": 14,
+          "literal": 12,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 50,
+          "literal": 46,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 29,
+          "literal": 26,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 46,
+          "literal": 45,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 33,
+          "literal": 31,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 35,
+          "literal": 35,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 32,
+          "literal": 32,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 25,
+          "literal": 24,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 33,
+          "literal": 31,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 26,
+          "literal": 26,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 35,
+          "literal": 35,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 23,
+          "literal": 23,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 41,
+          "literal": 37,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:15": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:16": {
+          "eligible": 17,
+          "literal": 15,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:17": {
+          "eligible": 26,
+          "literal": 25,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:1": {
+          "eligible": 13,
+          "literal": 12,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:2": {
+          "eligible": 28,
+          "literal": 26,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:3": {
+          "eligible": 29,
+          "literal": 26,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:4": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:5": {
+          "eligible": 21,
+          "literal": 18,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:6": {
+          "eligible": 31,
+          "literal": 28,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:7": {
+          "eligible": 21,
+          "literal": 21,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:8": {
+          "eligible": 9,
+          "literal": 8,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:9": {
+          "eligible": 22,
+          "literal": 20,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:10": {
+          "eligible": 15,
+          "literal": 14,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:1": {
+          "eligible": 13,
+          "literal": 12,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:2": {
+          "eligible": 17,
+          "literal": 17,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:3": {
+          "eligible": 25,
+          "literal": 23,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:4": {
+          "eligible": 24,
+          "literal": 24,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:5": {
+          "eligible": 26,
+          "literal": 25,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:6": {
+          "eligible": 29,
+          "literal": 29,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:7": {
+          "eligible": 38,
+          "literal": 38,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:8": {
+          "eligible": 32,
+          "literal": 32,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:9": {
+          "eligible": 19,
+          "literal": 18,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:10": {
+          "eligible": 32,
+          "literal": 30,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "4:1": {
+          "eligible": 10,
+          "literal": 10,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "4:2": {
+          "eligible": 53,
+          "literal": 49,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "4:3": {
+          "eligible": 21,
+          "literal": 19,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "4:4": {
+          "eligible": 10,
+          "literal": 9,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:5": {
+          "eligible": 39,
+          "literal": 38,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:6": {
+          "eligible": 37,
+          "literal": 34,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "4:7": {
+          "eligible": 20,
+          "literal": 20,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "4:8": {
+          "eligible": 45,
+          "literal": 43,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "4:9": {
+          "eligible": 25,
+          "literal": 25,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "4:10": {
+          "eligible": 33,
+          "literal": 32,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:11": {
+          "eligible": 30,
+          "literal": 30,
+          "implicit": 0,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "543bab29680c5482faae63ee82128b2a7b12b6385da52f6b6be0b2f31cd18f5d",
+        "1:2": "d446b34f517786473981586a6b48ee9309a974936d749f01e4420b3875b57ce0",
+        "1:3": "0d40c96ee9cbfd0ca916bb9460dfd8ae5d9731fc03d7b8ce7dbcd4090bb95163",
+        "1:4": "5d52df4714b33ae41a95e958c9ed006a40f4773697ed73f5924b47e5ef39304c",
+        "1:5": "b5ce73408cc1990098ab693b77abeed59ea9118080fa321c2bd50dadc55760d7",
+        "1:6": "c90693f0eea668ef5b69426f92829d4f00a799f28b7cc2632e9475ac2e594848",
+        "1:7": "3251f45f3a661519ddaedad0c493367fc42e2bd6860f9b2587202f61da709a7a",
+        "1:8": "9fe1254aae17c9b6453425c06afb5678fb3f23b85f102563a3cb68d966685e6d",
+        "1:9": "d1baf84148cea3b617b2e9dba0ff0b1daeab9608f2c30a8a5e2bfedeae03ddbf",
+        "1:10": "c16ce44a79586108f485dcb39f964bb0aa16687c93a2640bf653f6675b641d5d",
+        "1:11": "0e710106a4c514683dc05d326f7a9f5291ed40a396ed5f70d4511dab8f37976d",
+        "1:12": "fe564b3317ad487183ccf4796c0de24980980381bb3a32f314f8ad8d036ef326",
+        "1:13": "af588b62c6078d8dfd314c833d1b7d3dd36c39edef89dbe27867dd9a6dfa249f",
+        "1:14": "8242a28055f89728d7eb764ce23868ec6fca3b44c5060695dec16e9eb52e3f43",
+        "1:15": "c50c34bb15455398a675ed6c3422c21681254643a4d8de7246d6f5df7239d27c",
+        "1:16": "9dc93138df0be7826f2af19e25345682ac1d592147ebf754fa98c53bd8d3a47c",
+        "1:17": "b7ddfb25431477fcf535e196f70851da0e0af516174ab9abba4d84e64739a8ee",
+        "2:1": "80e18f5f5ef8af93e9d9733bf05d5d0dc28ad3d9db8170aa1e0ec3fb11e7f5ca",
+        "2:2": "c78ff58280b42f44ea5f8d353819960ba1e56382e14ad584e4d2713629f57307",
+        "2:3": "e07e06d2b4b6b6a70e8b81cf99be9782235dc4db4304d27424e4d933813f4b07",
+        "2:4": "14b332ac2dba2e8bff0810ff8574f89b91ad07ed837c46531b86e758adeb7120",
+        "2:5": "612164b769eaa74c44a2f2cb3317c471fedd55159e92337abc97b635d685dbc3",
+        "2:6": "2b33b24654faea65c465e2d4b2d40ef81707dee35328c06f261401b9437818d6",
+        "2:7": "07e3affb2091098c63f7a42189d24935530e3f7e3a03665548e7db0840ee7b49",
+        "2:8": "8386a6969aed1eb75f5c8a7a3e8975d122d32afab3f4a7eff6d8b9bebc65d592",
+        "2:9": "e4e76f49c931aad4972e1611831ccac73e341a7b8107c2ecc18fb77418527a49",
+        "2:10": "49c3e56cd88c73ebe13f96a707f6bd47dbf41bbd8920dba3615cc27c6b18da83",
+        "3:1": "12a1ba1bf7a76650d6e4d13c4d84249c5ee137a43150559cc4759a9b2b0c59fd",
+        "3:2": "b7df0c031b68deb3529334b6cee9e8386959c9af72ed9024fb88ecbdfe16cb68",
+        "3:3": "1fef5bf54a484e2837c5e5dd533c02b23e4d86b85fb413d53656d9ac5d88b038",
+        "3:4": "509da070f5504643293ae4d20edf3763fbbf1dd27dd9e18ddb882882ef9700de",
+        "3:5": "08a03dc2575c6fde55804ef21da7d1ee8b3b9616dcfbeb32f19fa81376c6443b",
+        "3:6": "5d0d4e9c30595b6b42ee94474071674fb7b536eb6b5d51d9c90bebf9d3d7b98a",
+        "3:7": "82f41cf5fec24ad3d4b09eaf48ea0d4197ea55eb4275079c303ac440977daa79",
+        "3:8": "01409e27910b48a9e9de46f393bd6011b06a3141c43c287ca4b432982c9d9fd3",
+        "3:9": "5fe610ab2ba1810a093a41ce87941bef04a76b61be533ac4834d5b2d865b56ce",
+        "3:10": "f2a2f2b0a1e5c44f6c4db1ac17629120e351e9243057ffa4b6b360d0fb6dcd40",
+        "4:1": "45ce452a969389d90603c65797df3da5ebfbea844c2e6cfc4734e64518f3b0ca",
+        "4:2": "82d206fee149851025542346e43c771641e764bf6166459c5a5438bb59c398bf",
+        "4:3": "846be8ad6392f84f3a1addd4eee55a0608d9568e25884fec294ff4bd3ec7f0fc",
+        "4:4": "5c3ed5673878373f5413ac5ae6128e17965fa136dce09f3dc54fdfa5a71c08b5",
+        "4:5": "58301e4938429ab6f0cb6d49b68954d1680fd1cb237dfe014ea8f40bd3f0a7d3",
+        "4:6": "084835c50c9144cd101226292e4f99939bf2ce33d7e7b75e5d1bfe499fc46124",
+        "4:7": "5d3b5cb39eea2bf51821571c5300d27ac9309bf3f32093fc03bf8ca7f7574347",
+        "4:8": "5b845f28af256bc22c98a144039ebdd590c56c1e8a8a334b8d60d3aac46b35a2",
+        "4:9": "91a3898869eae53725cb3642323538bb790ec0cd1700cfd28b319902ad62c0ae",
+        "4:10": "d7823673d21af46b7e026bbbc4d987a0c9cda3d1e23bbd1e7386800b833d2d66",
+        "4:11": "4c6697bc022b7b1023c12b5bcbc03544e07ffbe383093e47d3a2df36b5835ba2"
+      },
+      "chapters": {
+        "1": {
+          "verses": 17,
+          "eligible": 503,
+          "literal": 481,
+          "implicit": 22,
+          "unresolved": 0
+        },
+        "2": {
+          "verses": 10,
+          "eligible": 208,
+          "literal": 192,
+          "implicit": 16,
+          "unresolved": 0
+        },
+        "3": {
+          "verses": 10,
+          "eligible": 255,
+          "literal": 248,
+          "implicit": 7,
+          "unresolved": 0
+        },
+        "4": {
+          "verses": 11,
+          "eligible": 323,
+          "literal": 309,
+          "implicit": 14,
+          "unresolved": 0
+        }
+      },
+      "added": 701,
+      "newImplicit": 49,
+      "explanations": 1098,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "original": [
+            [
+              0,
+              12
+            ]
+          ],
+          "retained": [
+            [
+              4,
+              7
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "The opening narrative connective belongs to the finite verb at 0. Word at 1 is the construct noun."
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "original": [
+            [
+              143,
+              154
+            ]
+          ],
+          "retained": [
+            [
+              147,
+              150
+            ],
+            [
+              151,
+              154
+            ]
+          ],
+          "from": [
+            15
+          ],
+          "to": [
+            15
+          ],
+          "evidence": "The conjunction is on the verb fell at 14. Lot at 15 carries the definite article."
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "original": [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "retained": [
+            [
+              4,
+              7
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "The first narrative conjunction is on the verb of appointing at 0. The divine name stays at 1."
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "original": [
+            [
+              60,
+              69
+            ]
+          ],
+          "retained": [
+            [
+              64,
+              69
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "The second narrative conjunction is on the verb of being at 7. Jonah at 8 carries no conjunction."
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "original": [
+            [
+              124,
+              145
+            ]
+          ],
+          "retained": [
+            [
+              133,
+              136
+            ],
+            [
+              137,
+              145
+            ]
+          ],
+          "from": [
+            13
+          ],
+          "to": [
+            13
+          ],
+          "evidence": "The conjunction and preposition are on position 12. Violence at 13 carries the article."
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "original": [
+            [
+              110,
+              118
+            ]
+          ],
+          "retained": [
+            [
+              114,
+              118
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "The possessive suffix is on the word for way at 10. The adjective at 11 describes it."
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "original": [
+            [
+              58,
+              73
+            ]
+          ],
+          "retained": [
+            [
+              58,
+              62
+            ],
+            [
+              67,
+              73
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "The possessive suffix belongs to the noun anger at 7. The preceding construct names the burning intensity."
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "original": [
+            [
+              141,
+              153
+            ]
+          ],
+          "retained": [
+            [
+              145,
+              153
+            ]
+          ],
+          "from": [
+            17
+          ],
+          "to": [
+            17
+          ],
+          "evidence": "The conjunction is on the second expression for a night at 15. Perished at 17 bears no conjunction."
+        }
+      ],
+      "unresolved": []
+    },
+    "nahum": {
+      "verses": {
+        "1:1": {
+          "eligible": 13,
+          "literal": 13,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 25,
+          "literal": 22,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 35,
+          "literal": 29,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 24,
+          "literal": 24,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 25,
+          "literal": 24,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 31,
+          "literal": 31,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 19,
+          "literal": 17,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 21,
+          "literal": 17,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 21,
+          "literal": 17,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 15,
+          "literal": 10,
+          "implicit": 5,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 32,
+          "literal": 32,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 17,
+          "literal": 17,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 43,
+          "literal": 40,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:15": {
+          "eligible": 38,
+          "literal": 37,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:1": {
+          "eligible": 23,
+          "literal": 21,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:2": {
+          "eligible": 27,
+          "literal": 24,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:3": {
+          "eligible": 33,
+          "literal": 32,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:4": {
+          "eligible": 28,
+          "literal": 28,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:5": {
+          "eligible": 25,
+          "literal": 23,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:6": {
+          "eligible": 14,
+          "literal": 13,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:7": {
+          "eligible": 27,
+          "literal": 27,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:8": {
+          "eligible": 21,
+          "literal": 21,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:9": {
+          "eligible": 24,
+          "literal": 23,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:10": {
+          "eligible": 30,
+          "literal": 27,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:11": {
+          "eligible": 27,
+          "literal": 23,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:12": {
+          "eligible": 26,
+          "literal": 25,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:13": {
+          "eligible": 47,
+          "literal": 47,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:1": {
+          "eligible": 15,
+          "literal": 13,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:2": {
+          "eligible": 24,
+          "literal": 16,
+          "implicit": 8,
+          "unresolved": 0
+        },
+        "3:3": {
+          "eligible": 33,
+          "literal": 30,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "3:4": {
+          "eligible": 26,
+          "literal": 25,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:5": {
+          "eligible": 31,
+          "literal": 31,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:6": {
+          "eligible": 19,
+          "literal": 18,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:7": {
+          "eligible": 33,
+          "literal": 33,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:8": {
+          "eligible": 26,
+          "literal": 24,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:9": {
+          "eligible": 13,
+          "literal": 13,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:10": {
+          "eligible": 40,
+          "literal": 39,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:11": {
+          "eligible": 18,
+          "literal": 18,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:12": {
+          "eligible": 24,
+          "literal": 22,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:13": {
+          "eligible": 28,
+          "literal": 26,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:14": {
+          "eligible": 21,
+          "literal": 20,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:15": {
+          "eligible": 32,
+          "literal": 30,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:16": {
+          "eligible": 16,
+          "literal": 15,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:17": {
+          "eligible": 36,
+          "literal": 35,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:18": {
+          "eligible": 22,
+          "literal": 22,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:19": {
+          "eligible": 31,
+          "literal": 29,
+          "implicit": 2,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "515004ea3626c2b77f5505a55df25344fd71fab96432b30810bd4ea81771a3bf",
+        "1:2": "f59c89697392aedf0f20738802c7eeefae7a07a120f5a1d122d1f05b605da82a",
+        "1:3": "a93ecaad92ac0762bfd3456a320e6d7a5407c56fba7b893b4f0d4732ba9c5aa5",
+        "1:4": "1f59a30a30aa9da28a544eced08e95c7a92177678185541bd5797960ba8fdd2d",
+        "1:5": "ebab0568a84f9118d3d87438ce1311a49b53cd6195fd3451b09b09cbf7e33fb0",
+        "1:6": "89e63e8d1b85bb5bca3715d74e3b717acb9888d9b09295498ad9822ac5bdb6b5",
+        "1:7": "9e98bf99443aa302958d41a528efbdf7719afa3a9947daefd36e2efb486108d1",
+        "1:8": "4cfa51b6a4e519fcc055bc3e4d4b726c669c5d94aa0cdb604d7594558a9b141d",
+        "1:9": "f803ca9d767e887ec27d3e436ccd27c82243d4194223ed06b0d6176f64dbebea",
+        "1:10": "606a6ebb5b64c1295c597d29c15b8d78c76a88966e6d974491762498b62dc13b",
+        "1:11": "2c0f722a477552f80bd33b2301f6ff845d4cced7eb8130038d67e9da3fb5a48c",
+        "1:12": "887fcdd781e6a0a7f7e04e0e5d1466085ea78912268f051cd60a83dbfc7bf1b6",
+        "1:13": "c5dfb194a68112d1c2917d62816f1bd16d7fc92694b94a868c4d62c763b72cd7",
+        "1:14": "a75e2d8dbe8c9ecb05d6735702c233b225d10317be94a45fb88dc64ec5d12472",
+        "1:15": "b9fae29cf6a9642f1b6b6e019d543ac4b5b13b11ada70b197e1bd35b86736c5e",
+        "2:1": "ad51368b73dc57862be58a3f70fc6f0dd3fefa1a3c2e34d20ea770fc3700bd27",
+        "2:2": "5fc7ebcca09316557cd84a70c65cf72a21747d6d56431cf4d9fbee70c3562770",
+        "2:3": "91f36c3e440876d21e8239c499bb2753fbbedcbfa223b40824578eb0f957212a",
+        "2:4": "e8fe516be57dbb4cd2efcd354ce9c6b5ae8af3a0d0b380c9a45f2b4093942f2c",
+        "2:5": "ac4dfee980985e9301876d03036ea103b26609568861a764cf54a99b72ec0e7e",
+        "2:6": "88adc82e5a946684aa165d9722e5324bc4a69741c7c6101b59f4cd0c2da45636",
+        "2:7": "72422b7a2a7098b393e397aec3960e1b224bc7752f3c544230584f648270cc3c",
+        "2:8": "e5181fc1b37e161c7185c879fe187fd960d0fa3ff47de31e6770ec0d9428bd4e",
+        "2:9": "af9f5155c625a7fd49c738f31e5512beb07f5d0c83d4153bd21e9f57a2417d95",
+        "2:10": "06949677ced451d16b7e147c5426f93bc008958a1a691d72a4898e362f2bb108",
+        "2:11": "763d147ebbab57d3c7675860a3ef71cc6fa936215d70d47ce624ee84db26c4c1",
+        "2:12": "dbd3703f131eb706f0b5f11ff625f578d5a45f778a7b389e10cf63bc0428e19f",
+        "2:13": "eabb61dd70a719d08b4d380986321b0dc1cca66d6bd31668195f49d87cea57cd",
+        "3:1": "61cb0bbf179ec0e058430133cb452397f37509bf66e7b199809133f4d1b6ad09",
+        "3:2": "ce2ac9420bc8019303503e78ff88fea804ef02c1b0adfe934b5fa9545fd4b4f0",
+        "3:3": "ae4f3aa2e02c731120d0b141e150054761740a5fe36011467a00b89e46b22822",
+        "3:4": "4d992a062b480cc3af613b6aa38480a32b5833bd56ac9555116bc3203ebe8586",
+        "3:5": "e8a6e81bfbe3bbf8e51153e188b43c5b6df8b04858e8862089a72040756470dd",
+        "3:6": "e845004054c4f69037271bdd4d2b70396bd4989e57e97982e7bf0b029e73200f",
+        "3:7": "c6df922ad799180f511e9e4a8e6452b7e552ae4771088b31d963f2ab47e0295b",
+        "3:8": "c293b513c3a71da655e588410fbadb73a31d1e14def6f5fcc7db4efe357e4d22",
+        "3:9": "ae99612ea4c269edcd55de7a1885d3c296bf8ad39d20e4c9485065a5f9dc972d",
+        "3:10": "1a35cfbb7de858fcde308b1f2281b4b312b222a8f578a49709c6acd91c22264d",
+        "3:11": "8d16ea1ad144bf15b4c38f55cd9e67072b7f0dd79f85cd4846f86b1f1693fb86",
+        "3:12": "49c34d6a4af5e75dfa1629a5a1cf71df68275bf74f300c3a74d72e0151f3c31d",
+        "3:13": "3f0a997a38a49b18efc3c72f207701850000f05a6bd687f2d4d0b1ed7aaea7cf",
+        "3:14": "e26a24eb462239ca9c492b697217bdf07b0db27c9596a54cffcffa57a78f6f78",
+        "3:15": "c8727ca791e535b48acfb398bb9a91ea410f27b23cad50ce990a23b67812d87e",
+        "3:16": "5c41f5cb214f810f4289be5095b3bc93265c40345218a4c0d58608c6636d2433",
+        "3:17": "060ee23843bea881185aae3e76e1092987dcb9010bbec23fb024989c3a2427e3",
+        "3:18": "958680c046359cb33f441fd1130b7b41f99576deac6cff81ab9937bf9600a92d",
+        "3:19": "ffcf6684fb93578e4cb7160a021aa7d5c7b6f99d0281099390ce1cc383436dc3"
+      },
+      "chapters": {
+        "1": {
+          "verses": 15,
+          "eligible": 378,
+          "literal": 349,
+          "implicit": 29,
+          "unresolved": 0
+        },
+        "2": {
+          "verses": 13,
+          "eligible": 352,
+          "literal": 334,
+          "implicit": 18,
+          "unresolved": 0
+        },
+        "3": {
+          "verses": 19,
+          "eligible": 488,
+          "literal": 459,
+          "implicit": 29,
+          "unresolved": 0
+        }
+      },
+      "added": 727,
+      "newImplicit": 71,
+      "explanations": 1098,
+      "corrections": [
+        {
+          "chapter": 2,
+          "verse": 13,
+          "original": [
+            [
+              97,
+              110
+            ]
+          ],
+          "retained": [
+            [
+              101,
+              104
+            ],
+            [
+              105,
+              110
+            ]
+          ],
+          "from": [
+            10
+          ],
+          "to": [
+            10
+          ],
+          "evidence": "The coordinating conjunction is on the word for the young lions at 8. Sword at 10 does not carry a conjunction."
+        }
+      ],
+      "unresolved": []
+    },
+    "habakkuk": {
+      "verses": {
+        "1:1": {
+          "eligible": 8,
+          "literal": 8,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 22,
+          "literal": 21,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 25,
+          "literal": 24,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 23,
+          "literal": 22,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 26,
+          "literal": 26,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 26,
+          "literal": 24,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 13,
+          "literal": 13,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 38,
+          "literal": 35,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 23,
+          "literal": 20,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 30,
+          "literal": 27,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 17,
+          "literal": 17,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 33,
+          "literal": 30,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 32,
+          "literal": 31,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 17,
+          "literal": 16,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:15": {
+          "eligible": 27,
+          "literal": 26,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:16": {
+          "eligible": 22,
+          "literal": 22,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:17": {
+          "eligible": 14,
+          "literal": 13,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:1": {
+          "eligible": 32,
+          "literal": 31,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:2": {
+          "eligible": 22,
+          "literal": 20,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:3": {
+          "eligible": 33,
+          "literal": 33,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:4": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:5": {
+          "eligible": 39,
+          "literal": 37,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:6": {
+          "eligible": 36,
+          "literal": 34,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:7": {
+          "eligible": 24,
+          "literal": 24,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:8": {
+          "eligible": 34,
+          "literal": 32,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:9": {
+          "eligible": 29,
+          "literal": 28,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:10": {
+          "eligible": 17,
+          "literal": 17,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:11": {
+          "eligible": 19,
+          "literal": 17,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:12": {
+          "eligible": 15,
+          "literal": 13,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:13": {
+          "eligible": 25,
+          "literal": 22,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:14": {
+          "eligible": 21,
+          "literal": 18,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:15": {
+          "eligible": 24,
+          "literal": 24,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:16": {
+          "eligible": 34,
+          "literal": 33,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:17": {
+          "eligible": 36,
+          "literal": 31,
+          "implicit": 5,
+          "unresolved": 0
+        },
+        "2:18": {
+          "eligible": 32,
+          "literal": 30,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:19": {
+          "eligible": 35,
+          "literal": 33,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:20": {
+          "eligible": 15,
+          "literal": 14,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:1": {
+          "eligible": 8,
+          "literal": 8,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:2": {
+          "eligible": 32,
+          "literal": 28,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "3:3": {
+          "eligible": 25,
+          "literal": 24,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:4": {
+          "eligible": 20,
+          "literal": 20,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:5": {
+          "eligible": 13,
+          "literal": 12,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:6": {
+          "eligible": 27,
+          "literal": 25,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:7": {
+          "eligible": 17,
+          "literal": 17,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:8": {
+          "eligible": 28,
+          "literal": 25,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "3:9": {
+          "eligible": 21,
+          "literal": 17,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "3:10": {
+          "eligible": 24,
+          "literal": 22,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:11": {
+          "eligible": 23,
+          "literal": 21,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:12": {
+          "eligible": 15,
+          "literal": 12,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "3:13": {
+          "eligible": 33,
+          "literal": 31,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:14": {
+          "eligible": 29,
+          "literal": 28,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:15": {
+          "eligible": 14,
+          "literal": 13,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:16": {
+          "eligible": 45,
+          "literal": 40,
+          "implicit": 5,
+          "unresolved": 0
+        },
+        "3:17": {
+          "eligible": 41,
+          "literal": 37,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "3:18": {
+          "eligible": 16,
+          "literal": 15,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:19": {
+          "eligible": 32,
+          "literal": 31,
+          "implicit": 1,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "8cef3d2932c4c5777c8edd8615e6e9695f911ea94103ee6c367f038ae570c300",
+        "1:2": "11ea71a9370ac27b78a7aee3e2bb7efd6ad51fd733f3d5ea311d53ab0801c23d",
+        "1:3": "bbac83bb4b5bf630c2f4844e0d1b9d3e38f6b493b0db48c6dd3d3e3ef134452f",
+        "1:4": "62d219679c4f986a26fad37c094111054521addff39599a3de839bc9e7c4c31d",
+        "1:5": "f4b45927f0d99f7afc9ef00eb15b069d4c8e9b86098558b37d695d0270a5677d",
+        "1:6": "4e3ac56a914a391f3ee377b81e2d96eb971bac5cdcf410eb898b7f6cbbf2e450",
+        "1:7": "fd8b2c92f1edf11236355c32f55ccf41eba4ba122d5e851b3ef5d1b4f55db16d",
+        "1:8": "81ab0ae57ac3034c005b1e7e4ed7cf32338dd5713802cb6a5c8c17d0069bef52",
+        "1:9": "58a8c4cdfa944ed3e5d998efdb51be0a87e1e21377d2d9080721bed09f2eefc4",
+        "1:10": "88f1b357ffc3e485e56230376f23e6a5bd7abb056d6264321223060e83ee6a09",
+        "1:11": "ccb2c9bc9c1ed05a3bab84d2dfb64136815c3fd1cb1e244d8326a581c2f275d2",
+        "1:12": "d883d6851c83a9d16989ff42ed672c98d3d8bbbe5a605dce47f9d369332055ca",
+        "1:13": "7ae39c7f11d21712876dce12eb408b14270567311573937ebaf1724eeab213fe",
+        "1:14": "ce964ba743e5621be16b3b8b28794599a9afd48f931bcfa1469da7d5d9d8a6db",
+        "1:15": "d024b8339fe5de5255d7e0f27f7d71931d6c53ce2d450f84249f63abd94936d1",
+        "1:16": "84be946d139a7e0de7f981a171831ef720dd148ba7afe201023d1d11e19a43c9",
+        "1:17": "ea9f7e4dcdee17c39aba44fdd522285f70b52a5dd8961876cf2016ca631c0a6d",
+        "2:1": "9ae9adbb0d33d752364bb85fcec639d7020019e52408a1d27cce962a1f513156",
+        "2:2": "b4309e926d2c0355508256ede95de1af68b2bb74766bb94a82cc8b0774a12e13",
+        "2:3": "ffcdded0263147159acf82443b03a31998748412f44c26be26ee91a2844ecbbb",
+        "2:4": "452406028830fc787225de5f13db62b5350b2dc56c17255455332bcf0ce74e49",
+        "2:5": "5660668d87b23f083cc85df0b37e0fb88887720c85de2b5c60ffd3e61931b10b",
+        "2:6": "1395c4603db6f009b01714ba4eb23f844eb6f174a02a3e8f279bbaa8f7c4777a",
+        "2:7": "f41edafcf9f62283e83d416b79fc4b47cf65b2b70b0e7648fb548c7935b2d489",
+        "2:8": "a7118bc2a14a3461bc48d0e227f5e8aa8bb2d8be2e4f0fa1502d90ec76629230",
+        "2:9": "c8313859bab313c012c7feae24c4a8d4ade5cc386190798ab50b8add4cc52835",
+        "2:10": "fc9ad43d4b1b8d91fe0b50f85a62cdbdb2a2abbcdc0331e6b36598313d4b6fad",
+        "2:11": "248065e421f34f8b6124b2113718b52a6ba4aea306998c099582e571c3e4a739",
+        "2:12": "5dd0a662d38aa69932ef6181c3a92f88ccbafb59a10b1aec0ad2a0260817ae2f",
+        "2:13": "72808721b68bca0ef8849792d9ede74f1db14c39e748ba79bb0d1cbc8bcd0dd4",
+        "2:14": "b9bf4aa4a0ff709c332ae42bb3ec7431c89ca50f8d301f432b468361a36e186f",
+        "2:15": "8f2a6aeda309afcb6c3858fdedf7fb60359e9a1d629b3bd4ecbc74ad3337bc21",
+        "2:16": "05c8c8ac4387bfd3cc93f117ab5920a1419628e940982f1cf723443b7f37dd59",
+        "2:17": "66259240ed46a6c4d647f288fb37d08d86dca01118ccbf8e687531dcaa961272",
+        "2:18": "943acf7beb2ec92f73989880efdb7999a8960449b8c8d5614ce22fed3db27640",
+        "2:19": "9c04c1967fb035ceee80de5408fd3c5a12cb51c3277853135e9fe89b5f64b3b0",
+        "2:20": "58d8a311754a33cae328afee90645e8f3921278507b0dca2bd076b0563cc5f58",
+        "3:1": "efe8fe04d10f3497d6dd9a28b61326c8fd0b0c1765fd34962189d4e98d3a9c05",
+        "3:2": "178b4ce7b5bbfee5abef68d7645aa47b291d72c72743e45a98fb1a3b20813fa8",
+        "3:3": "f8ac9de204c39be78f32d984ed71e5e7a65ab744863d712a9c87370fb99d20b1",
+        "3:4": "77d5e996756f84c39dd6b498aa0fd06817d076960a355f35946543e605e2757b",
+        "3:5": "b0efd30badd637ee2a54dc918a0501426745707ad920354d67c92aae281294b3",
+        "3:6": "a21cd3499c6612570001a9fc81e1dbc55fc790980f6df3bfe85e080b6e304119",
+        "3:7": "f57afb699fdaa9c5725a1536c0e055fd8b74dab9c19505d5520f29226189b62e",
+        "3:8": "63873e44d4d4390b57ab6646a2dcfd14f54f796014594c81d10f2fe187e9a144",
+        "3:9": "8b18e0567864fae5e4a8170720a5ad60462659fe9cbcaebab231f128e6a378dd",
+        "3:10": "7f3fbe96070a22ca8fe6cb78c74418f24c569f86ce18b2d3946e1ddf394b15a3",
+        "3:11": "bcbceee5bf87d9148746dca05a757ebce7a81e1ed8529308cc724d901ac22d75",
+        "3:12": "45866ed39ffb44d7de0d000e64339fbbfb3a3f5cc101923166c01ac37ea80b6f",
+        "3:13": "faef459dfd7c43ca7768596c9d6c2f270a295cf44256624002629a8954e9f711",
+        "3:14": "4a3373d4dcff660deac0bb54dc27c2cbcfdd84a7315e03c1c5281f20a01dc7c1",
+        "3:15": "37887b8b8249ec5bd47b5c785b94b5ef67514c52038982a4c85308532efbbede",
+        "3:16": "497350920cf76ae430e01d19f34ce37dc239f18434b01517bffdc1de7aa2d5c3",
+        "3:17": "c7ba9dfdaa548066efcaa1cf6a7e08a1915cc67feef36b652dfd257266d80b2f",
+        "3:18": "2baa9decd2bb7778bba8238b5ceb01633fa877df4b2951da10f33016a5cc3f5d",
+        "3:19": "82d4246a10543ece420e3dea0faecd225f8ed7fed44df97609cb05806e3ff159"
+      },
+      "chapters": {
+        "1": {
+          "verses": 17,
+          "eligible": 396,
+          "literal": 375,
+          "implicit": 21,
+          "unresolved": 0
+        },
+        "2": {
+          "verses": 20,
+          "eligible": 541,
+          "literal": 510,
+          "implicit": 31,
+          "unresolved": 0
+        },
+        "3": {
+          "verses": 19,
+          "eligible": 463,
+          "literal": 426,
+          "implicit": 37,
+          "unresolved": 0
+        }
+      },
+      "added": 776,
+      "newImplicit": 83,
+      "explanations": 1216,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 4,
+          "original": [
+            [
+              30,
+              42
+            ]
+          ],
+          "retained": [
+            [
+              34,
+              42
+            ]
+          ],
+          "from": [
+            7
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "The conjunction is on the negative particle at 4. Justice at 7 has no conjunction."
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "original": [
+            [
+              72,
+              75
+            ],
+            [
+              76,
+              79
+            ]
+          ],
+          "retained": [
+            [
+              76,
+              79
+            ]
+          ],
+          "from": [
+            7
+          ],
+          "to": [
+            7
+          ],
+          "evidence": "The separate negative particle at 6 negates the verb die at 7 in the installed Masoretic form."
+        }
+      ],
+      "unresolved": []
+    },
+    "zephaniah": {
+      "verses": {
+        "1:1": {
+          "eligible": 37,
+          "literal": 31,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 12,
+          "literal": 12,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 39,
+          "literal": 38,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 36,
+          "literal": 33,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 25,
+          "literal": 24,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 20,
+          "literal": 18,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 30,
+          "literal": 26,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 32,
+          "literal": 30,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 24,
+          "literal": 23,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 34,
+          "literal": 31,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 21,
+          "literal": 20,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 41,
+          "literal": 40,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 31,
+          "literal": 29,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 26,
+          "literal": 22,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:15": {
+          "eligible": 31,
+          "literal": 29,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:16": {
+          "eligible": 16,
+          "literal": 15,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:17": {
+          "eligible": 36,
+          "literal": 35,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:18": {
+          "eligible": 48,
+          "literal": 46,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:1": {
+          "eligible": 10,
+          "literal": 10,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:2": {
+          "eligible": 31,
+          "literal": 24,
+          "implicit": 7,
+          "unresolved": 0
+        },
+        "2:3": {
+          "eligible": 33,
+          "literal": 31,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:4": {
+          "eligible": 24,
+          "literal": 24,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:5": {
+          "eligible": 38,
+          "literal": 32,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "2:6": {
+          "eligible": 14,
+          "literal": 14,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:7": {
+          "eligible": 42,
+          "literal": 38,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:8": {
+          "eligible": 26,
+          "literal": 24,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:9": {
+          "eligible": 52,
+          "literal": 48,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:10": {
+          "eligible": 21,
+          "literal": 19,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:11": {
+          "eligible": 30,
+          "literal": 27,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:12": {
+          "eligible": 8,
+          "literal": 7,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:13": {
+          "eligible": 23,
+          "literal": 23,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:14": {
+          "eligible": 47,
+          "literal": 41,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "2:15": {
+          "eligible": 42,
+          "literal": 42,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:1": {
+          "eligible": 12,
+          "literal": 11,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:2": {
+          "eligible": 22,
+          "literal": 21,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:3": {
+          "eligible": 18,
+          "literal": 17,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:4": {
+          "eligible": 18,
+          "literal": 17,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:5": {
+          "eligible": 30,
+          "literal": 28,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:6": {
+          "eligible": 34,
+          "literal": 34,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:7": {
+          "eligible": 31,
+          "literal": 31,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:8": {
+          "eligible": 54,
+          "literal": 52,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:9": {
+          "eligible": 28,
+          "literal": 25,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "3:10": {
+          "eligible": 17,
+          "literal": 17,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:11": {
+          "eligible": 48,
+          "literal": 46,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:12": {
+          "eligible": 24,
+          "literal": 21,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "3:13": {
+          "eligible": 33,
+          "literal": 33,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:14": {
+          "eligible": 20,
+          "literal": 19,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:15": {
+          "eligible": 31,
+          "literal": 28,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "3:16": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:17": {
+          "eligible": 33,
+          "literal": 31,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:18": {
+          "eligible": 17,
+          "literal": 16,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:19": {
+          "eligible": 43,
+          "literal": 43,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:20": {
+          "eligible": 43,
+          "literal": 42,
+          "implicit": 1,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "995170d968e0f5b197433aff429256b92d48cfb6fe7c915ebfbfa1570f3d767c",
+        "1:2": "9d20ba99d2eb5fd0e8a043d94f0a13e65699709a0515efa26117742045f07864",
+        "1:3": "44a6bc7e34c7c4f553250219ef545f56459c240f765b651bd4e396a5c024eb2f",
+        "1:4": "64cd6407273f52045e2f5b2746a7f18cd8666fbd987afdc9571a6b98dd9ca7c8",
+        "1:5": "42b84fa096c238df39a768e91e00e7ecd5264fece184a8ae2339b5f56c62144c",
+        "1:6": "62f35703014e49cb1a701425c0006788a8cf4b5b86693e86c95c8ad995a5a11b",
+        "1:7": "0e3dd3289fae4a9c42dc4bf7c924f77670b762dc7965ddec2e6f1f5e7640ac49",
+        "1:8": "2cd1c57f70df98fa96f3d7be3bf1a07807dec0b697b62ccd61bdee64eac2d5b0",
+        "1:9": "fc213fe54f3cef6df4984a8fccc6879e7bbb75139f3a3758c1bacf0de205f8e7",
+        "1:10": "f04bb0af59639a14c95a70370f669b8fd7b196eb782be7a5db3391e1759bda3a",
+        "1:11": "316692f8c299b31b7e37bf43027d873d3e73106483a041f475365b66ee29d083",
+        "1:12": "f13ca744457cf45945d29fa9b23a7b176b9fa03f8ec64e211e4b7d3f7a1e3c2d",
+        "1:13": "eced72301afd0e2f13e925295123279bfa14e02449d60ff6cb1d730e875a9f51",
+        "1:14": "a3aeb6b227cdafb230b57ab8349265b3115edee03e269a1d4caf1ca293b17d1f",
+        "1:15": "d35f7acbb60fadcff88d622ce15f28b369f1d29d3b0d6265cd899c1169944c71",
+        "1:16": "7a95c9b86e5014a4e65d5a1bafe1332bb63de4facfb8e304f75dd0f165bf594b",
+        "1:17": "ea81c110a818b14a8de39c65d54bdb812ac4c1b5052b2e55941ac0ae57843b0d",
+        "1:18": "48d64771531563965b1d9564937ee5860625546c4e834e6998f045f262e012ea",
+        "2:1": "513062bba3678cd5b9848e6214025b7a21518b14e7d982d34d2996916810efd0",
+        "2:2": "40830c1530bc08f4e0f81ae72b811a854eeec4dbf64022fa49358e247e19fe3b",
+        "2:3": "0713e5324a10f8be359862507eace87c57b3b60bdda913cbc7c186283fd4a874",
+        "2:4": "a5aa10c6c8f35eb11ced5b7dd010288b7ded36e1acf5609a5b9ec6b7e3348169",
+        "2:5": "f80599905678db09f10d81e6f9db55e3b23fd2800a470851690abf142ee282a7",
+        "2:6": "68d33bb13db46b6edd1157ea38999e4a5c079e67902076da7cd8de3c7a181aa9",
+        "2:7": "0e3a931b46332bc8bc0cc5a053f60f040a8ee5f8f535afb52b2e118d9b4b655e",
+        "2:8": "854c3fefa9bd1216f7847b8856172bf89451e5d650ceafb859decfd3a841324b",
+        "2:9": "2422ef5d15ef7e4855af42e1958acc9d3077464050ce6110167ab16b305415c6",
+        "2:10": "5ffa6ff3869a9dbf864cc6a236b8900d90bcadc9cc8f919479e739a211e3cf90",
+        "2:11": "fb54545001e5ed0467c6a317823f9a42e30359f12037e36b45cf8f49c68ef856",
+        "2:12": "9e894de0834e40025202a9e702f21448a0804244c0d5212147f224eadf3df927",
+        "2:13": "3a4f74aeb38fc7a5eba9ccde7935eb3cb6cec2933c6e09a382152479dde0c872",
+        "2:14": "a7ff8c4880f73970f4aadc74ed998e5732713ccd1957f1281648b20469a9bbd0",
+        "2:15": "8fe545aab4bf0c3de7aef3ed114ed66a96f909dda11988130b328bf58e9eb733",
+        "3:1": "ae73f1f91eedd0f71c49ffdb8430eb63a4b5ca692cd9559e250f30f3cb541524",
+        "3:2": "7517816516ad54678c1bf569c353262eca13054696a91f47df5c4b49fc2c99e7",
+        "3:3": "d0a89830da845c2b4e08e6d0cecfd513015c17ec58b293e3941851617d0e721f",
+        "3:4": "75df7197965066582b94edd442e06d2ba5780b1f3c81aa8fb78fa64f737b521a",
+        "3:5": "883920ac164fe7a5b992feb0c1d2a2ce50ac6577d5525f911a441fb0128c73c1",
+        "3:6": "e4feadb00fecfb63f65bf1903e6db8867b1df74234224297c40491a983c306e0",
+        "3:7": "64a72e988a0528bcfe933a8ce1d9384eef0e63fffdae7970a5d3852eb07f126f",
+        "3:8": "874d6e41fb86fcbdf65fdf44f1a83022797772db29c805af09984e2dcc08f82d",
+        "3:9": "7ee03c27153aee00b8068e88a498c31d629b10c3b92aee87b49d20c8bc58e589",
+        "3:10": "259137cf8e6c6adfeab1d4eb07fa7d0dcba929d8cd2984c13785d8333d6711cf",
+        "3:11": "933cd75a2dc5fee1c9b26a305f0e4e0db9c510497a92874a4fe6cae698b1af21",
+        "3:12": "9a1760b983659a4893c32366e6e0ecb37c1f763a0018e32f68c074f767b650de",
+        "3:13": "8fcce08ca376030a38b5cc233e4c4a7d494b50369a6e1dd5914bc2ed6fa1c5f1",
+        "3:14": "740bb22797e56070ab87b81f0966f043505fbcc347e76b73647979b593460ff5",
+        "3:15": "357c79253595d7bc96b1dbbd5acb0c2ed8dc5ece88701e57e3c77aae02a749e7",
+        "3:16": "d14647e67b05eac4af1b2d2bffff87f281ca78ee9b1ec54ed780149c96243c86",
+        "3:17": "326d2411de156c7cf54dac4918be0f1fecdf75dfb7a48c9e65bb6c490e04f5d8",
+        "3:18": "a25a1dda5072c31ac307427eac31b30dea39a67377e60f72fe7b528f35a0c733",
+        "3:19": "94ddd65e4ca39d3a5c9df2c2f7e8f8c3d5e746d09346c6607190d6e0cb3439e8",
+        "3:20": "49d85f9ed1ea7aa82927ae6b9bfb3a7a91f6dd6f69d93e5afc56409146704f8a"
+      },
+      "chapters": {
+        "1": {
+          "verses": 18,
+          "eligible": 539,
+          "literal": 502,
+          "implicit": 37,
+          "unresolved": 0
+        },
+        "2": {
+          "verses": 15,
+          "eligible": 441,
+          "literal": 404,
+          "implicit": 37,
+          "unresolved": 0
+        },
+        "3": {
+          "verses": 20,
+          "eligible": 575,
+          "literal": 551,
+          "implicit": 24,
+          "unresolved": 0
+        }
+      },
+      "added": 771,
+      "newImplicit": 83,
+      "explanations": 1313,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 15,
+          "original": [
+            [
+              5,
+              8
+            ]
+          ],
+          "retained": [
+            [
+              5,
+              8
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            2
+          ],
+          "evidence": "The day introduced by that is the definite day at 2, followed by the demonstrative at 3."
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "original": [
+            [
+              14,
+              15
+            ],
+            [
+              16,
+              19
+            ]
+          ],
+          "retained": [
+            [
+              16,
+              19
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            0
+          ],
+          "evidence": "The predicated day of wrath is the initial construct noun at 0, followed by wrath at 1. The indefinite English article has no separate owner."
+        }
+      ],
+      "unresolved": []
+    },
+    "haggai": {
+      "verses": {
+        "1:1": {
+          "eligible": 49,
+          "literal": 45,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 24,
+          "literal": 19,
+          "implicit": 5,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 12,
+          "literal": 10,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 15,
+          "literal": 14,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 11,
+          "literal": 11,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 44,
+          "literal": 39,
+          "implicit": 5,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 9,
+          "literal": 9,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 27,
+          "literal": 26,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 39,
+          "literal": 39,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 16,
+          "literal": 15,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 47,
+          "literal": 45,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 53,
+          "literal": 47,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 20,
+          "literal": 17,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 54,
+          "literal": 47,
+          "implicit": 7,
+          "unresolved": 0
+        },
+        "1:15": {
+          "eligible": 18,
+          "literal": 17,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:1": {
+          "eligible": 22,
+          "literal": 20,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:2": {
+          "eligible": 29,
+          "literal": 27,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:3": {
+          "eligible": 29,
+          "literal": 28,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:4": {
+          "eligible": 43,
+          "literal": 39,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:5": {
+          "eligible": 22,
+          "literal": 22,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:6": {
+          "eligible": 28,
+          "literal": 26,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:7": {
+          "eligible": 27,
+          "literal": 25,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:8": {
+          "eligible": 12,
+          "literal": 11,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:9": {
+          "eligible": 31,
+          "literal": 27,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:10": {
+          "eligible": 25,
+          "literal": 23,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:11": {
+          "eligible": 13,
+          "literal": 12,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:12": {
+          "eligible": 38,
+          "literal": 37,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:13": {
+          "eligible": 27,
+          "literal": 26,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:14": {
+          "eligible": 31,
+          "literal": 31,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:15": {
+          "eligible": 26,
+          "literal": 23,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:16": {
+          "eligible": 30,
+          "literal": 24,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "2:17": {
+          "eligible": 26,
+          "literal": 24,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:18": {
+          "eligible": 29,
+          "literal": 26,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:19": {
+          "eligible": 33,
+          "literal": 33,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:20": {
+          "eligible": 19,
+          "literal": 17,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:21": {
+          "eligible": 15,
+          "literal": 15,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:22": {
+          "eligible": 49,
+          "literal": 45,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:23": {
+          "eligible": 40,
+          "literal": 34,
+          "implicit": 6,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "9d77f98856d8e2f10aaa05e9053e8e272b6822ffa8bcf801a0ff6358c5ea5963",
+        "1:2": "44fe299b5a573aa7ae68467fdb789b33243059c0c2218f454d62a44167bca3b2",
+        "1:3": "1771a775fd3eb0de80a3339ce260cc2c256f560ae05d858e37972acd766fcbe0",
+        "1:4": "b262a14b895358cf65fcfc92013e3b221f3ea097b6b6edf6a1e6d87dadf19a55",
+        "1:5": "5cef3bb91adf7245295ceee4e0df02d7bdff2563f4a994e87e0c77be99eec81a",
+        "1:6": "3183533397631cfd42ff5b55011166861fc1eded926ca749aece2cd467f8f8f5",
+        "1:7": "d7e423edbfad6003f7c63e6e0cc91498728126ba8fd1ba0fc38a759882e77261",
+        "1:8": "a430be42c20004892a53cf166fca8a6f99388151404412dfcf57bcbfb5210610",
+        "1:9": "9176b4e50d4e1c3f922ee92ee0d72e6c9b84c33c489876aba685bd608445591d",
+        "1:10": "d0ae221c74decaefde234fd162066df6dea15a5f299381305a931988a46cf9aa",
+        "1:11": "9e4bccff626ba9a995e82d4e026be07dce68025d7d0d893f528926105dae8234",
+        "1:12": "b8494f59a16bafe71de9cc09a085be276ef045e7746b8c49bcc4a6a606d1865c",
+        "1:13": "21cfb8cb471ff0b408926990310316d481c796a04484fc46c47696938de7c011",
+        "1:14": "8b0ed47b2d7a57176a987918dabedd894b16575cfb2adb4be3f55b2a8431f638",
+        "1:15": "db652745120a8133c1c12d36d1208db89fc84418b01ad4022a6b0a5a82116684",
+        "2:1": "8b881e3984059166e35764389f95edf217a605ccbcac3f7201bc794bd26bc620",
+        "2:2": "52df933b9674f048aa0303dd131bfeff684d16453df9319db4c0f15f982935d1",
+        "2:3": "727b16f9be0d3852ffc71d2cbeaecf2b5590f96cff4dba71e78d8eca9f554a6a",
+        "2:4": "e28947f449f1da7062a49c835b2b79963f727b66c8d74243f3fde52fa61a6489",
+        "2:5": "80139983171a607a298afdd8653b1bd97e42edc0a172abc6b6b947dbbbae42e2",
+        "2:6": "b0ef4cb84b590343dfe650756efff9312c404ae9ca45c6ec76f9a6f8ce85bad0",
+        "2:7": "09c4fb90144c78b601172c39a21e31340b2a8b97d8dca97d64d0d46adbef395b",
+        "2:8": "e501da90a8e125f4242efe679b608f762c6f93efe8aadd2656135ef95384bea3",
+        "2:9": "2deec46fb733f9b2e8f4260b4680e49e362408bedb96bec22b213f174682786b",
+        "2:10": "1cdec6b0aea8be46ead9c0d1d8e0049065d8f6813e1fd14cbc3570e3db3a69bf",
+        "2:11": "0f314d71a16884414978e9f2abed1fe4797768c71ce76dbde39f2acbfedf7ba3",
+        "2:12": "7dd4df469b8257d393dc9573f0f8f11cd105d7fe3bac4a0938521ff10eebc430",
+        "2:13": "17ce28eb62d83540f7e358af800d8372ffd47e85555984fc1cba3fac3fb43ea1",
+        "2:14": "021dce8303cfe67bfd4f7ebceaff75e5e0fb3ceb61b62b87e234b859b81d7213",
+        "2:15": "e97f0cdb025447922d4675849ec11a443e2ed6ce99ca2f3b73f6bbcc19528e29",
+        "2:16": "1bad5bafb67c74225c703ba5fb980fac4f91780b1d786fce91ad14d685afafaf",
+        "2:17": "fb4d2fa7db306f7c21300c868a26851bd1cd9a413abd3d99ceb919b302cb0450",
+        "2:18": "631994b3ef06aca3ea2141e8582078de56ad426bea47af8f41261219d38a1f60",
+        "2:19": "5ae0a2d67565fa221cb20488853bb399405244288b93aec9a2ac3a44d8acce29",
+        "2:20": "4a35a70e5e6b4c2daa536196113cf29c94e8c4101de56e85d9c64ffe64ae41b6",
+        "2:21": "9082a357187801f1a465ee7f6440b2d8526778e43803b5dd99d030eecf112330",
+        "2:22": "82808d559411895b1d1dae06a2686f452a33cd249e0226e0adf802306c16f42d",
+        "2:23": "baf990aec2fe91df535ac6bc48a3c3ae10e654fa62a52b11e53fb8195f44c279"
+      },
+      "chapters": {
+        "1": {
+          "verses": 15,
+          "eligible": 438,
+          "literal": 400,
+          "implicit": 38,
+          "unresolved": 0
+        },
+        "2": {
+          "verses": 23,
+          "eligible": 644,
+          "literal": 595,
+          "implicit": 49,
+          "unresolved": 0
+        }
+      },
+      "added": 429,
+      "newImplicit": 67,
+      "explanations": 826,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "original": [
+            [
+              0,
+              13
+            ]
+          ],
+          "retained": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              13
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "The first in is the prefix on year, not on the number two."
+        },
+        {
+          "chapter": 1,
+          "verse": 1,
+          "original": [
+            [
+              52,
+              57
+            ]
+          ],
+          "retained": [
+            [
+              52,
+              57
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "The month immediately before the sixth ordinal is the first month noun."
+        },
+        {
+          "chapter": 1,
+          "verse": 1,
+          "original": [
+            [
+              79,
+              82
+            ]
+          ],
+          "retained": [
+            [
+              79,
+              82
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "This article belongs with the second month noun."
+        },
+        {
+          "chapter": 1,
+          "verse": 1,
+          "original": [
+            [
+              83,
+              88
+            ]
+          ],
+          "retained": [
+            [
+              83,
+              88
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "The month of the first day is the second month noun."
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "original": [
+            [
+              0,
+              15
+            ]
+          ],
+          "retained": [
+            [
+              5,
+              15
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "Then introduces the obedience verb with narrative conjunction, not the name Zerubbabel."
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "original": [
+            [
+              163,
+              176
+            ]
+          ],
+          "retained": [
+            [
+              167,
+              170
+            ],
+            [
+              171,
+              176
+            ]
+          ],
+          "from": [
+            16
+          ],
+          "to": [
+            16
+          ],
+          "evidence": "The conjunction introduces the preposition at 15. Words at 16 has no conjunction."
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "original": [
+            [
+              113,
+              117
+            ]
+          ],
+          "retained": [
+            [
+              113,
+              117
+            ]
+          ],
+          "from": [
+            5
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "The last divine name completes the final oracle formula. Position 5 belongs to the message."
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "original": [
+            [
+              50,
+              63
+            ]
+          ],
+          "retained": [
+            [
+              53,
+              56
+            ],
+            [
+              57,
+              63
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "In is the prefix on year, not on the number two."
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "original": [
+            [
+              68,
+              73
+            ]
+          ],
+          "retained": [
+            [
+              68,
+              73
+            ]
+          ],
+          "from": [
+            15
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "The first saith comes before the promise of peace and belongs with the first divine name."
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "original": [
+            [
+              130,
+              135
+            ]
+          ],
+          "retained": [
+            [
+              130,
+              135
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            15
+          ],
+          "evidence": "The second saith is the final oracle formula at the end of the verse."
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "original": [
+            [
+              54,
+              67
+            ]
+          ],
+          "retained": [
+            [
+              57,
+              60
+            ],
+            [
+              61,
+              67
+            ]
+          ],
+          "from": [
+            4
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "In is the prefix on year, not on the number two."
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "original": [
+            [
+              147,
+              162
+            ]
+          ],
+          "retained": [
+            [
+              151,
+              154
+            ],
+            [
+              155,
+              162
+            ]
+          ],
+          "from": [
+            22
+          ],
+          "to": [
+            22
+          ],
+          "evidence": "The coordinating conjunction is prefixed to answered at position 21. The priests at 22 has the article."
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "original": [
+            [
+              90,
+              103
+            ]
+          ],
+          "retained": [
+            [
+              94,
+              97
+            ],
+            [
+              98,
+              103
+            ]
+          ],
+          "from": [
+            8
+          ],
+          "to": [
+            8
+          ],
+          "evidence": "The conjunction is prefixed to tree at 7, while olive at 8 carries the article."
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "original": [
+            [
+              73,
+              86
+            ]
+          ],
+          "retained": [
+            [
+              77,
+              80
+            ],
+            [
+              81,
+              86
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "The conjunction is prefixed to the object marker at 10. Earth at 11 has the article."
+        }
+      ],
+      "unresolved": []
+    },
+    "malachi": {
+      "verses": {
+        "1:1": {
+          "eligible": 12,
+          "literal": 11,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:2": {
+          "eligible": 26,
+          "literal": 24,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:3": {
+          "eligible": 18,
+          "literal": 18,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:4": {
+          "eligible": 49,
+          "literal": 45,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "1:5": {
+          "eligible": 19,
+          "literal": 18,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:6": {
+          "eligible": 47,
+          "literal": 45,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:7": {
+          "eligible": 25,
+          "literal": 23,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:8": {
+          "eligible": 41,
+          "literal": 41,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:9": {
+          "eligible": 30,
+          "literal": 30,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:10": {
+          "eligible": 38,
+          "literal": 36,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "1:11": {
+          "eligible": 46,
+          "literal": 46,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "1:12": {
+          "eligible": 22,
+          "literal": 21,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "1:13": {
+          "eligible": 43,
+          "literal": 40,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "1:14": {
+          "eligible": 38,
+          "literal": 37,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:1": {
+          "eligible": 9,
+          "literal": 9,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:2": {
+          "eligible": 51,
+          "literal": 51,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:3": {
+          "eligible": 25,
+          "literal": 25,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:4": {
+          "eligible": 24,
+          "literal": 24,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:5": {
+          "eligible": 27,
+          "literal": 24,
+          "implicit": 3,
+          "unresolved": 0
+        },
+        "2:6": {
+          "eligible": 31,
+          "literal": 30,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:7": {
+          "eligible": 25,
+          "literal": 21,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:8": {
+          "eligible": 29,
+          "literal": 29,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:9": {
+          "eligible": 28,
+          "literal": 28,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "2:10": {
+          "eligible": 29,
+          "literal": 28,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:11": {
+          "eligible": 35,
+          "literal": 34,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:12": {
+          "eligible": 32,
+          "literal": 30,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "2:13": {
+          "eligible": 37,
+          "literal": 31,
+          "implicit": 6,
+          "unresolved": 0
+        },
+        "2:14": {
+          "eligible": 34,
+          "literal": 33,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:15": {
+          "eligible": 41,
+          "literal": 40,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "2:16": {
+          "eligible": 35,
+          "literal": 31,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "2:17": {
+          "eligible": 41,
+          "literal": 39,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:1": {
+          "eligible": 45,
+          "literal": 44,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:2": {
+          "eligible": 26,
+          "literal": 26,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:3": {
+          "eligible": 36,
+          "literal": 34,
+          "implicit": 2,
+          "unresolved": 0
+        },
+        "3:4": {
+          "eligible": 24,
+          "literal": 23,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:5": {
+          "eligible": 56,
+          "literal": 56,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:6": {
+          "eligible": 15,
+          "literal": 15,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:7": {
+          "eligible": 39,
+          "literal": 39,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:8": {
+          "eligible": 22,
+          "literal": 21,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:9": {
+          "eligible": 13,
+          "literal": 12,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:10": {
+          "eligible": 45,
+          "literal": 45,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:11": {
+          "eligible": 37,
+          "literal": 37,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:12": {
+          "eligible": 19,
+          "literal": 18,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:13": {
+          "eligible": 19,
+          "literal": 19,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:14": {
+          "eligible": 28,
+          "literal": 27,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:15": {
+          "eligible": 21,
+          "literal": 21,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "3:16": {
+          "eligible": 38,
+          "literal": 34,
+          "implicit": 4,
+          "unresolved": 0
+        },
+        "3:17": {
+          "eligible": 34,
+          "literal": 33,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "3:18": {
+          "eligible": 23,
+          "literal": 23,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "4:1": {
+          "eligible": 47,
+          "literal": 46,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:2": {
+          "eligible": 31,
+          "literal": 31,
+          "implicit": 0,
+          "unresolved": 0
+        },
+        "4:3": {
+          "eligible": 30,
+          "literal": 29,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:4": {
+          "eligible": 22,
+          "literal": 21,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:5": {
+          "eligible": 20,
+          "literal": 19,
+          "implicit": 1,
+          "unresolved": 0
+        },
+        "4:6": {
+          "eligible": 31,
+          "literal": 31,
+          "implicit": 0,
+          "unresolved": 0
+        }
+      },
+      "ownership": {
+        "1:1": "6ec9717893c2f2d47d8ce61f49c7fda8c20492cc39fd97fde50c21de7d6be50c",
+        "1:2": "23937368a907858b33fc88b6d67766fbf292ae4287bfbcd5783ec8ebc8e82b28",
+        "1:3": "a22c4b99ce05aa062a3a7d106b7f96a1b22d48c80b896858e36ba30e9955617e",
+        "1:4": "9ed828556c6b98a2da9b8a92c9fbc442241fbb700bb5d6b11da0fb1d649a8fc7",
+        "1:5": "17df052d0c38d4a9b55df96fd9fef90070d9bae05ff9d2d4dba9bba881bde477",
+        "1:6": "a38ee16521938e9bf93aed7bd1208328cc45835eb32fe83fd27cc0b2d20b411e",
+        "1:7": "d4839b77f75e8b59a483e681180f4e7ab58d90edcab4716a92f06c7fda2edc84",
+        "1:8": "830b4daf8e1c996e4991fb897c7f2d1fe6812f84b70122030d8211cf57ca56e7",
+        "1:9": "2fb851eac1c4adf3e1c05432bcd1080ca91612043f4d996a2a08ffad9fbc28e0",
+        "1:10": "23ca139c207cf1eaecf5b4c6dd72cb952146f35aca6aa2939845305efe9b9c9f",
+        "1:11": "66299eaecb53b202109a6fda779140102125dd524e99453b79f7dccebbfdd3a0",
+        "1:12": "6b35879ef595e162638c6775c5407c5d34ba59643a201575bfcf30361a8bd0f6",
+        "1:13": "10f7360e37566ba3690023d266b4abc11ef29a849d76bf15be6c5631e7116c70",
+        "1:14": "1bf714e8e1b6d4011fd0860ee2176c4c3e47f3b0d9587847d59a0314c714eb95",
+        "2:1": "fed751757dc4e292a7e7926e01cb9e50959247c1d21c43088cfb05ff65e1746e",
+        "2:2": "48362fc4f90bc5c3fdeccd811e43ed162ea4ffba3eb97d3435ba318346ca9f61",
+        "2:3": "60ff46f38416a84a7802e007a07b687164899c0c4f4e0773314fb3d2d8ec6b2c",
+        "2:4": "e88ab542a34affc4b5cd96c87bb831908e9b7621eecc768720c306caadde75bc",
+        "2:5": "439da8f0e29ecac9b2feba6b55fbceb81c9be837824d69fe4e59adc095457067",
+        "2:6": "3e026f16ea31b429e4c22900d1f8aefdd3e4499e0d0eb71ff25a34d25bd2d64a",
+        "2:7": "804cdf930db5aa5981e97ff76f611f435b098dcd6d2fb2747b370d793f9c2a58",
+        "2:8": "5be307a436f86347955d9681dfa117484a614ab76dae37ffb1951cec343a285d",
+        "2:9": "8d11e5e771b319a1cbd92907c896e631b074fac80156ae2f8a36ebadc7e1325b",
+        "2:10": "1d3e68413eaff8c9713be701ea300d17808745c3cb42c03beadd93532e42ccb7",
+        "2:11": "6bb9045217941bb383ff3ced778267b2b5d189451a0bb42b97eb2153a7194c3d",
+        "2:12": "980e6d13efb091698d9b7a1c58d9d78a6e1b4152394637d4c2d45589de6613df",
+        "2:13": "d30d9809205a91535c838f72e40d30e8b4803ff30e8686e1301070ad045fa924",
+        "2:14": "030b9c71c53c766c9116113403473c3574699644a126d92e737e5a740a66b18d",
+        "2:15": "22d68e99fabd274a0916f25dd8d38bfea2f613c1072bf2e1a391fd33cdfe715f",
+        "2:16": "7f4fafc7b71a447dfa05305653eca7bcc4ed504dd902ecdcea7f05a820187339",
+        "2:17": "a5d58468a30e0d8df50622277af0cec5eb43b080f4dbf76f7c7f96098fa3c1e7",
+        "3:1": "82619962d21325b775eb46f806b291eed8c00f77101079e8fc839f2cc4eea381",
+        "3:2": "227a5aa4de3c7fc5774763e2bfd1da71b50a6353a0790224cf91210ac7c00b77",
+        "3:3": "0b738ae17b090a1b577c67d127816f03b0604b3ffd41fbcc70240213c84a1297",
+        "3:4": "3a6a698e2edb327649e0baa0ec4c2eed06d6e52bce6fa51d41c6b6702db5cd7f",
+        "3:5": "68bbf34feebb7a38c3292ab39b24c370e23e6a7d20f025f789de281eb463b5d2",
+        "3:6": "63f83d590488860d9b5ddaa19f4b2945ba9a639365422a5e75a2bbc979520c30",
+        "3:7": "669426b9871f4f035f92c13eab6e1ba2039c718ea20340d218cf208effe388c2",
+        "3:8": "767ede1750f9c4ce3ee2b5f664dd29c8fbd2b7157b05074b33a8d0856a581c17",
+        "3:9": "32998a8b607c04192108e676d1ec25c11feb2f46b46a612357384889e5ca7e70",
+        "3:10": "89e0246f9b68d46f70c88672152cec8a33d47885655ed608def6c70d8c0ada50",
+        "3:11": "b76646d3005b548f13316f653a3533e3f0f0f89383e35a930011e79f1d196f88",
+        "3:12": "96fdaf82654fdb8471d569d73a908e65a7c8ae78bd29c76d9ea1e58f7a5a53a9",
+        "3:13": "536099f3fcd38bd3b801ea059f16946d50a81e07a3b77c0bdbb30addc4b1df37",
+        "3:14": "c107598dfff8d197e7cbc0d04902b85e417b4627182e6ed3cb11c09085b7ac6a",
+        "3:15": "f2d71b555f8d4646652e1973a7a80cd2742cf5f64d030118d0835d28dc706be0",
+        "3:16": "11d446a728ec262fdd5b6dd72689ce0885afee3aee6b118ea6fb60a611436a57",
+        "3:17": "f514e0a2ac70ed60c76428201b682138829a846c95c43a336b136593757dbe14",
+        "3:18": "5b10f11e6826371fff5169511de3a0aacfe27a71bf515a079a4869faaa023f97",
+        "4:1": "b3a751ad6eef7564e6c0f71bb9dc37f494a9ba1a46818648c5f5552d1f93924d",
+        "4:2": "1e77904b2cc7cb3555ccf2e7fa4cc506a44d3193c65ba5032bfd2c931d3ce1b5",
+        "4:3": "efb973c61a46c295cecb29564639ef5e5cded5f58e420578df0783a60f2f8178",
+        "4:4": "5e8a1b0919098086a33199fde18d93447640091377b63a5c59463afffddf15df",
+        "4:5": "a1ba8e950c802002f2f673f4e235e2ee2989ae5c1e862140af25f18d48ead2f1",
+        "4:6": "60ca22bc54922e770ab4b6d427ddbd4b3b55f0b352eb71f1f4bf4871a437771b"
+      },
+      "chapters": {
+        "1": {
+          "verses": 14,
+          "eligible": 454,
+          "literal": 435,
+          "implicit": 19,
+          "unresolved": 0
+        },
+        "2": {
+          "verses": 17,
+          "eligible": 533,
+          "literal": 507,
+          "implicit": 26,
+          "unresolved": 0
+        },
+        "3": {
+          "verses": 18,
+          "eligible": 540,
+          "literal": 527,
+          "implicit": 13,
+          "unresolved": 0
+        },
+        "4": {
+          "verses": 6,
+          "eligible": 181,
+          "literal": 177,
+          "implicit": 4,
+          "unresolved": 0
+        }
+      },
+      "added": 887,
+      "newImplicit": 43,
+      "explanations": 1485,
+      "corrections": [
+        {
+          "chapter": 1,
+          "verse": 2,
+          "original": [
+            [
+              41,
+              44
+            ]
+          ],
+          "retained": [
+            [
+              41,
+              44
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            4
+          ],
+          "evidence": "The LORD’s singular speech verb at 2 introduces the first divine statement, while the priests’ plural reply is the separate conjunction and second-person plural verb at 4."
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "original": [
+            [
+              73,
+              79
+            ]
+          ],
+          "retained": [
+            [
+              73,
+              79
+            ]
+          ],
+          "from": [
+            2
+          ],
+          "to": [
+            6
+          ],
+          "evidence": "The second father is the conditional predicate at 6 before the independent pronoun I. Position 2 names the father in the son’s example."
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "original": [
+            [
+              78,
+              82
+            ]
+          ],
+          "retained": [
+            [
+              78,
+              82
+            ]
+          ],
+          "from": [
+            6
+          ],
+          "to": [
+            9
+          ],
+          "evidence": "The second dung is the construct at 9 before the festival sacrifices at 10. Position 6 names the dung in the first reference."
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "original": [
+            [
+              44,
+              50
+            ],
+            [
+              51,
+              55
+            ]
+          ],
+          "retained": [
+            [
+              51,
+              55
+            ]
+          ],
+          "from": [
+            5
+          ],
+          "to": [
+            5
+          ],
+          "evidence": "Position 5 is the adjective many used substantivally. The causative verb at 4 supplies have caused to stumble, including caused."
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "original": [
+            [
+              92,
+              108
+            ]
+          ],
+          "retained": [
+            [
+              97,
+              98
+            ],
+            [
+              99,
+              108
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "The comparison prefix is attached to fire at 10. Position 11 is the indefinite participle of the metalworker, expressed as a refiner in the KJV."
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "original": [
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "retained": [
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "from": [
+            1
+          ],
+          "to": [
+            1
+          ],
+          "evidence": "The noun at 1 is a man. The question marker and imperfect verb at 0 carry will rob."
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "original": [
+            [
+              22,
+              38
+            ]
+          ],
+          "retained": [
+            [
+              22,
+              26
+            ],
+            [
+              31,
+              38
+            ]
+          ],
+          "from": [
+            0
+          ],
+          "to": [
+            0
+          ],
+          "evidence": "The Hebrew verb at 0 expresses calling someone blessed, and the separate direct object at 1 carries you."
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "original": [
+            [
+              61,
+              73
+            ]
+          ],
+          "retained": [
+            [
+              64,
+              67
+            ],
+            [
+              68,
+              73
+            ]
+          ],
+          "from": [
+            11
+          ],
+          "to": [
+            11
+          ],
+          "evidence": "Of links the coming to the construct noun day at 9. The distinct adjective at 11 is the great and does not govern the coming."
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "checksums": {
+    "kjv-reviewed/obadiah/1.json": "7b67d4c815a453858bf56060bac910a69c83386b2e5956903b5fadf3fbd679ab",
+    "kjv-reviewed/jonah/1.json": "a910c873a1eb4f93a77d644b4971cc9034efc9bdbd4ed9301dcddeb789860d4a",
+    "kjv-reviewed/jonah/2.json": "fcc36dcfd26b25a4b5f6be08a506091f77c54931b2c4f01746a3d28fd4c23727",
+    "kjv-reviewed/jonah/3.json": "e540282dab2298166f58cf3fb8ee1b2e1e984de6c600eeedcee8f11ad0ae02a1",
+    "kjv-reviewed/jonah/4.json": "e9463ef67a0b36ba88b0fe1f4f464f786b8b0e5823459e5cde2916da2e35a02b",
+    "kjv-reviewed/nahum/1.json": "ecd28c7d4b932b614e6842100cde7cb21aee1fdce94ba75ff304496a46632a29",
+    "kjv-reviewed/nahum/2.json": "d353cec182568b3b203ef75886f3ceb74857cf75ad90f235661bf78a00e51dbd",
+    "kjv-reviewed/nahum/3.json": "5362a62e01327a9c19204d0bea81bc29bb0eeb8ddb37614ba0460a4e8773335d",
+    "kjv-reviewed/habakkuk/1.json": "ed79a3fc613bb0c0fde501055beb6ff098e5082bf0a64c1bb8c2479385774b63",
+    "kjv-reviewed/habakkuk/2.json": "b20e597ffa16738153766c7805d4b88a7f8f176517b74f9cf48bd3e782ac7555",
+    "kjv-reviewed/habakkuk/3.json": "3ae3b41caa85319350346fca414348ef10c632fcc977cff80a4c8db49c5f3a74",
+    "kjv-reviewed/zephaniah/1.json": "58b52469deaced49fa48a0af724f718eef1e0bf8eaa2629b583eabcc98808694",
+    "kjv-reviewed/zephaniah/2.json": "f52d922879ed70d03bc9e35f5d69cc67f03a4ae90fad0228d9f70e907a2786d7",
+    "kjv-reviewed/zephaniah/3.json": "f2b70b028b7558bcce2e645928f15eab4d3531ef9c69bdf77748836b08f88b33",
+    "kjv-reviewed/haggai/1.json": "cc605a1c9b027361b7126c170446425ffeea61512490f8feae62d5fcb977f052",
+    "kjv-reviewed/haggai/2.json": "8010bbc9292aa770fa9796c2d5c4d166cc94af7d815935293ebfc393d7cc1a01",
+    "kjv-reviewed/malachi/1.json": "d04262eff33cb890644ab3a127541fe3646cf7b0bc052cb70a5db6de5b501a25",
+    "kjv-reviewed/malachi/2.json": "003ce914c14fa98ba3ff6e4c854ea38a32fef4dd219b440ad7519ed6ad5c2a08",
+    "kjv-reviewed/malachi/3.json": "d9da34a29587599be3bc9d9f2a9bea37828f30ccd0b6e53b8373d41a22f71f2f",
+    "kjv-reviewed/malachi/4.json": "7216c7faf1793a62ba7891937cfb101a4e39c88c35b5a1b1686e59be6a99ae92",
+    "kjv-reviewed/index.json": "9eb0d2950ec04be2d41e186b3b51eca8864f9949d70694c1b6daf4ce36294a9c",
+    "kjv-catalog-route/index.json": "3fc4e7ef74469e8b7d61c93163e33f534bbc9b518e4fe4beea133eed620db51e"
+  }
+}

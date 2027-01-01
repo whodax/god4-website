@@ -1,0 +1,22 @@
+{
+  "acceptedRuntime": "c33a8dabae3035fe1568878e746552010c7bd2fd",
+  "acceptedDocumentation": "62af4924c3ec0a684aca6409f9d916ef05f3b619",
+  "acceptance": "Both Shell 120 Android checks owner-confirmed passed in PR #131; do not repeat.",
+  "scope": {
+    "books": [
+      "psalms"
+    ],
+    "chapters": 150,
+    "verses": 2461,
+    "eligible": 41453,
+    "previouslyUnresolved": 24698
+  },
+  "localDiagnostic": {
+    "file": "tests/word-study-kjv-scopes.spec.js",
+    "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+  },
+  "releaseRequirements": {
+    "independentHumanLinguisticReview": "Outstanding production-release requirement, not a development blocker",
+    "historicalRegressionFailures": 73
+  }
+}

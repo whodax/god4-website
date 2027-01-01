@@ -1,0 +1,4278 @@
+{
+  "acceptedBaseline": {
+    "acceptedRuntime": "a4145bba91d1a523126dcfc7582f20a3d99fbe33",
+    "acceptedDocumentation": "1a7742e2f670b7cd7a8c9058d193f1aac74a3607",
+    "acceptance": "Both Shell 121 Android checks owner-confirmed passed in PR #131; do not repeat.",
+    "scope": {
+      "books": [
+        "jeremiah"
+      ],
+      "chapters": 52,
+      "verses": 1364,
+      "eligible": 41456,
+      "previouslyUnresolved": 23020
+    },
+    "localDiagnostic": {
+      "file": "tests/word-study-kjv-scopes.spec.js",
+      "sha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e"
+    },
+    "releaseRequirements": {
+      "independentHumanLinguisticReview": "Outstanding production-release requirement, not a development blocker",
+      "historicalRegressionFailures": 73
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Jer.xml": "d3a0d521ba7811a036286d6ddc19aa86fd356540a192b7e07ef94f8fb72d6885"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "jeremiah.json": "0f40510be57961a091d6caa27394b610cf73a7b6dd5a235fd4f054e5f5139958"
+  },
+  "versification": {
+    "jeremiah": "All 1,364 installed full tuple sequences match the pinned source. KJV Jeremiah 9:1 corresponds to Hebrew 8:23; KJV 9:2–26 to Hebrew 9:1–25. All other references match directly. Primary Scripture and source tuples are unchanged.",
+    "audit": {
+      "book": "jeremiah",
+      "checked": 1364,
+      "sameReferenceExact": 1338,
+      "otherReferenceExact": [
+        {
+          "reader": "9:1",
+          "sourceCandidates": [
+            "8:23"
+          ]
+        },
+        {
+          "reader": "9:2",
+          "sourceCandidates": [
+            "9:1"
+          ]
+        },
+        {
+          "reader": "9:3",
+          "sourceCandidates": [
+            "9:2"
+          ]
+        },
+        {
+          "reader": "9:4",
+          "sourceCandidates": [
+            "9:3"
+          ]
+        },
+        {
+          "reader": "9:5",
+          "sourceCandidates": [
+            "9:4"
+          ]
+        },
+        {
+          "reader": "9:6",
+          "sourceCandidates": [
+            "9:5"
+          ]
+        },
+        {
+          "reader": "9:7",
+          "sourceCandidates": [
+            "9:6"
+          ]
+        },
+        {
+          "reader": "9:8",
+          "sourceCandidates": [
+            "9:7"
+          ]
+        },
+        {
+          "reader": "9:9",
+          "sourceCandidates": [
+            "9:8"
+          ]
+        },
+        {
+          "reader": "9:10",
+          "sourceCandidates": [
+            "9:9"
+          ]
+        },
+        {
+          "reader": "9:11",
+          "sourceCandidates": [
+            "9:10"
+          ]
+        },
+        {
+          "reader": "9:12",
+          "sourceCandidates": [
+            "9:11"
+          ]
+        },
+        {
+          "reader": "9:13",
+          "sourceCandidates": [
+            "9:12"
+          ]
+        },
+        {
+          "reader": "9:14",
+          "sourceCandidates": [
+            "9:13"
+          ]
+        },
+        {
+          "reader": "9:15",
+          "sourceCandidates": [
+            "9:14"
+          ]
+        },
+        {
+          "reader": "9:16",
+          "sourceCandidates": [
+            "9:15"
+          ]
+        },
+        {
+          "reader": "9:17",
+          "sourceCandidates": [
+            "9:16"
+          ]
+        },
+        {
+          "reader": "9:18",
+          "sourceCandidates": [
+            "9:17"
+          ]
+        },
+        {
+          "reader": "9:19",
+          "sourceCandidates": [
+            "9:18"
+          ]
+        },
+        {
+          "reader": "9:20",
+          "sourceCandidates": [
+            "9:19"
+          ]
+        },
+        {
+          "reader": "9:21",
+          "sourceCandidates": [
+            "9:20"
+          ]
+        },
+        {
+          "reader": "9:22",
+          "sourceCandidates": [
+            "9:21"
+          ]
+        },
+        {
+          "reader": "9:23",
+          "sourceCandidates": [
+            "9:22"
+          ]
+        },
+        {
+          "reader": "9:24",
+          "sourceCandidates": [
+            "9:23"
+          ]
+        },
+        {
+          "reader": "9:25",
+          "sourceCandidates": [
+            "9:24"
+          ]
+        },
+        {
+          "reader": "9:26",
+          "sourceCandidates": [
+            "9:25"
+          ]
+        }
+      ],
+      "unmatched": [],
+      "status": "Research source audit; no runtime correction applied"
+    }
+  },
+  "comparisonCoverage": {
+    "jeremiah": {
+      "verses": 1364,
+      "withPositionedOetEvidence": 1363,
+      "withPositionedMaculaEvidence": 1218,
+      "note": "Positioned comparison availability is engineering evidence, not independent human linguistic approval."
+    }
+  },
+  "aramaic": {
+    "reference": "10:11",
+    "primaryWords": 15,
+    "languages": [
+      "aramaic"
+    ],
+    "eligible": 28,
+    "policy": "Aramaic tuples and Strong identifiers remain isolated from Hebrew homonyms; repeated earth and heavens keep their distinct positions."
+  },
+  "alternateReadings": {
+    "count": 62,
+    "sourceCases": 138,
+    "selectedEnglishOccurrences": 170,
+    "architecture": "Selected English spans, complete primary tuple and witness-length guards; original tuples unchanged. Read-but-unwritten come (31:38) and thereof (50:29) are additions anchored after unchanged tokens, not replacements.",
+    "records": {
+      "jeremiah:2:15": [
+        {
+          "id": "wlc-jeremiah-2-15-9-0-qere",
+          "position": 9,
+          "length": 12,
+          "installed": [
+            "נצתה",
+            "H3341",
+            "HVNp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "נִצְּת֖וּ",
+            "H3341",
+            "HVNp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              88,
+              91,
+              "are"
+            ],
+            [
+              92,
+              98,
+              "burned"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L802",
+            "revision": "2:15; source Jer.2.15, Masoretic qere, MorphHB 24Z4D",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:2:20": [
+        {
+          "id": "wlc-jeremiah-2-20-8-0-qere",
+          "position": 8,
+          "length": 21,
+          "installed": [
+            "אעבד",
+            "H5647",
+            "HVqi1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֶעֱב֑וֹר",
+            "H5674",
+            "HVqi1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              80,
+              81,
+              "I"
+            ],
+            [
+              82,
+              86,
+              "will"
+            ],
+            [
+              91,
+              101,
+              "transgress"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L866",
+            "revision": "2:20; source Jer.2.20, Masoretic qere, MorphHB 24x72",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:2:24": [
+        {
+          "id": "wlc-jeremiah-2-24-4-0-qere",
+          "position": 4,
+          "length": 16,
+          "installed": [
+            "נפש/ו",
+            "H5315",
+            "HNcbsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "נַפְשָׁ/הּ֙",
+            "H5315",
+            "HNcbsc/Sp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              66,
+              69,
+              "her"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L933",
+            "revision": "2:24; source Jer.2.24, Masoretic qere, MorphHB 24Cpt",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:2:25": [
+        {
+          "id": "wlc-jeremiah-2-25-3-0-qere",
+          "position": 3,
+          "length": 13,
+          "installed": [
+            "ו/גורנ/ך",
+            "H1637",
+            "HC/Ncbsc/Sp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/גְרוֹנֵ֖/ךְ",
+            "H1627",
+            "HC/Ncmsc/Sp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              37,
+              40,
+              "and"
+            ],
+            [
+              41,
+              44,
+              "thy"
+            ],
+            [
+              45,
+              51,
+              "throat"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L951",
+            "revision": "2:25; source Jer.2.25, Masoretic qere, MorphHB 24LZU",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:2:33": [
+        {
+          "id": "wlc-jeremiah-2-33-9-0-qere",
+          "position": 9,
+          "length": 12,
+          "installed": [
+            "למדתי",
+            "H3925",
+            "HVpp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "לִמַּ֖דְתְּ",
+            "H3925",
+            "HVpp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              50,
+              54,
+              "hast"
+            ],
+            [
+              55,
+              59,
+              "thou"
+            ],
+            [
+              65,
+              71,
+              "taught"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L1070",
+            "revision": "2:33; source Jer.2.33, Masoretic qere, MorphHB 24WMK",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:3:2": [
+        {
+          "id": "wlc-jeremiah-3-2-7-0-qere",
+          "position": 7,
+          "length": 18,
+          "installed": [
+            "שגלת",
+            "H7693",
+            "HVPp2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "שֻׁכַּ֔בְתְּ",
+            "H7901",
+            "HVPp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              55,
+              59,
+              "thou"
+            ],
+            [
+              60,
+              64,
+              "hast"
+            ],
+            [
+              69,
+              73,
+              "been"
+            ],
+            [
+              74,
+              78,
+              "lien"
+            ],
+            [
+              79,
+              83,
+              "with"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L1162",
+            "revision": "3:2; source Jer.3.2, Masoretic qere, MorphHB 24YfW",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:3:5": [
+        {
+          "id": "wlc-jeremiah-3-5-6-0-qere",
+          "position": 6,
+          "length": 10,
+          "installed": [
+            "דברתי",
+            "H1696",
+            "HVpp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "דִבַּ֛רְתְּ",
+            "H1696",
+            "HVpp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              76,
+              80,
+              "thou"
+            ],
+            [
+              81,
+              85,
+              "hast"
+            ],
+            [
+              86,
+              92,
+              "spoken"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L1203",
+            "revision": "3:5; source Jer.3.5, Masoretic qere, MorphHB 24wtX",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:3:19": [
+        {
+          "id": "wlc-jeremiah-3-19-15-0-qere",
+          "position": 15,
+          "length": 20,
+          "installed": [
+            "תקראו",
+            "H7121",
+            "HVqi2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תִּקְרְאִי",
+            "H7121",
+            "HVqi2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              139,
+              143,
+              "Thou"
+            ],
+            [
+              144,
+              149,
+              "shalt"
+            ],
+            [
+              150,
+              154,
+              "call"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L1435",
+            "revision": "3:19; source Jer.3.19, Masoretic qere, MorphHB 24e5T",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-3-19-19-0-qere",
+          "position": 19,
+          "length": 20,
+          "installed": [
+            "תשובו",
+            "H7725",
+            "HVqi2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תָשֽׁוּבִי",
+            "H7725",
+            "HVqi2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              174,
+              179,
+              "shalt"
+            ],
+            [
+              184,
+              188,
+              "turn"
+            ],
+            [
+              189,
+              193,
+              "away"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L1435",
+            "revision": "3:19; source Jer.3.19, Masoretic qere, MorphHB 24jGt",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:4:19": [
+        {
+          "id": "wlc-jeremiah-4-19-13-0-qere",
+          "position": 13,
+          "length": 17,
+          "installed": [
+            "שמעתי",
+            "H8085",
+            "HVqp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָׁמַ֣עַתְּ",
+            "H8085",
+            "HVqp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              115,
+              119,
+              "thou"
+            ],
+            [
+              120,
+              124,
+              "hast"
+            ],
+            [
+              125,
+              130,
+              "heard"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L1802",
+            "revision": "4:19; source Jer.4.19, Masoretic qere, MorphHB 249XH",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:6:29": [
+        {
+          "id": "wlc-jeremiah-6-29-2-0-qere",
+          "position": 2,
+          "length": 10,
+          "installed": [
+            "מ/אשת/ם",
+            "H800",
+            "HR/Ncfsc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מֵ/אֵ֖שׁ",
+            "H784",
+            "HR/Ncbsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              45,
+              47,
+              "of"
+            ],
+            [
+              48,
+              51,
+              "the"
+            ],
+            [
+              52,
+              56,
+              "fire"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L2850",
+            "revision": "6:29; source Jer.6.29, Masoretic qere, MorphHB 243Hf",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-6-29-2-1-qere",
+          "position": 2,
+          "length": 10,
+          "installed": [
+            "מ/אשת/ם",
+            "H800",
+            "HR/Ncfsc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "תַּ֣ם",
+            "H8552",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              33,
+              35,
+              "is"
+            ],
+            [
+              36,
+              44,
+              "consumed"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L2850",
+            "revision": "6:29; source Jer.6.29, Masoretic qere, MorphHB 247G6",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:7:22": [
+        {
+          "id": "wlc-jeremiah-7-22-8-0-qere",
+          "position": 8,
+          "length": 16,
+          "installed": [
+            "הוציא",
+            "H3318",
+            "HVhc",
+            "hebrew"
+          ],
+          "alternate": [
+            "הוֹצִיאִ֥/י",
+            "H3318",
+            "HVhc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              70,
+              71,
+              "I"
+            ],
+            [
+              72,
+              79,
+              "brought"
+            ],
+            [
+              85,
+              88,
+              "out"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L3201",
+            "revision": "7:22; source Jer.7.22, Masoretic qere, MorphHB 24mn4",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:8:6": [
+        {
+          "id": "wlc-jeremiah-8-6-15-0-qere",
+          "position": 15,
+          "length": 19,
+          "installed": [
+            "ב/מרצות/ם",
+            "H4794",
+            "HR/Ncfpc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "בִּ/מְר֣וּצָתָ֔/ם",
+            "H4794",
+            "HR/Ncfsc/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              137,
+              140,
+              "his"
+            ],
+            [
+              141,
+              147,
+              "course"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L3510",
+            "revision": "8:6; source Jer.8.6, Masoretic qere, MorphHB 24Sgi",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:9:8": [
+        {
+          "id": "wlc-jeremiah-9-8-1-0-qere",
+          "position": 1,
+          "length": 13,
+          "installed": [
+            "שוחט",
+            "H7819",
+            "HVqrmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "שָׁח֛וּט",
+            "H7819",
+            "HVqsmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              30,
+              34,
+              "shot"
+            ],
+            [
+              35,
+              38,
+              "out"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L3871",
+            "revision": "9:8; source Jer.9.7, Masoretic qere, MorphHB 24hgx",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:10:13": [
+        {
+          "id": "wlc-jeremiah-10-13-8-0-qere",
+          "position": 8,
+          "length": 15,
+          "installed": [
+            "ארץ",
+            "H776",
+            "HNcbsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הָ/אָ֑רֶץ",
+            "H776",
+            "HTd/Ncbsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              131,
+              134,
+              "the"
+            ],
+            [
+              135,
+              140,
+              "earth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L4342",
+            "revision": "10:13; source Jer.10.13, Masoretic qere, MorphHB 24fZb",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:13:20": [
+        {
+          "id": "wlc-jeremiah-13-20-0-0-qere",
+          "position": 0,
+          "length": 11,
+          "installed": [
+            "שאי",
+            "H5375",
+            "HVqv2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "שְׂא֤וּ",
+            "H5375",
+            "HVqv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              4,
+              "Lift"
+            ],
+            [
+              5,
+              7,
+              "up"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L5467",
+            "revision": "13:20; source Jer.13.20, Masoretic qere, MorphHB 246ev",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-13-20-2-0-qere",
+          "position": 2,
+          "length": 11,
+          "installed": [
+            "ו/ראי",
+            "H7200",
+            "HC/Vqv2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/רְא֔וּ",
+            "H7200",
+            "HC/Vqv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              19,
+              22,
+              "and"
+            ],
+            [
+              23,
+              29,
+              "behold"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L5467",
+            "revision": "13:20; source Jer.13.20, Masoretic qere, MorphHB 24dmq",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:14:14": [
+        {
+          "id": "wlc-jeremiah-14-14-17-0-qere",
+          "position": 17,
+          "length": 23,
+          "installed": [
+            "ו/אלול",
+            "H434",
+            "HC/Np",
+            "hebrew"
+          ],
+          "alternate": [
+            "וֶֽ/אֱלִיל֙",
+            "H457",
+            "HC/Ncmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              194,
+              197,
+              "and"
+            ],
+            [
+              198,
+              199,
+              "a"
+            ],
+            [
+              200,
+              205,
+              "thing"
+            ],
+            [
+              206,
+              208,
+              "of"
+            ],
+            [
+              209,
+              215,
+              "nought"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L5758",
+            "revision": "14:14; source Jer.14.14, Masoretic qere, MorphHB 249Yo",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:15:16": [
+        {
+          "id": "wlc-jeremiah-15-16-4-0-qere",
+          "position": 4,
+          "length": 16,
+          "installed": [
+            "דברי/ך",
+            "H1697",
+            "HNcmpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "דְבָֽרְ/ךָ֙",
+            "H1697",
+            "HNcmsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              46,
+              49,
+              "thy"
+            ],
+            [
+              50,
+              54,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L6162",
+            "revision": "15:16; source Jer.15.16, Masoretic qere, MorphHB 24Wom",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:17:8": [
+        {
+          "id": "wlc-jeremiah-17-8-10-0-qere",
+          "position": 10,
+          "length": 25,
+          "installed": [
+            "ירא",
+            "H3372",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִרְאֶה֙",
+            "H7200",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              102,
+              107,
+              "shall"
+            ],
+            [
+              112,
+              115,
+              "see"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L6712",
+            "revision": "17:8; source Jer.17.8, Masoretic qere, MorphHB 24agE",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:17:13": [
+        {
+          "id": "wlc-jeremiah-17-13-6-0-qere",
+          "position": 6,
+          "length": 16,
+          "installed": [
+            "יסור/י",
+            "H3249",
+            "HNcmpc/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/סוּרַ/י֙",
+            "H5493",
+            "HC/Vqrmpc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              74,
+              78,
+              "they"
+            ],
+            [
+              79,
+              83,
+              "that"
+            ],
+            [
+              84,
+              90,
+              "depart"
+            ],
+            [
+              91,
+              95,
+              "from"
+            ],
+            [
+              96,
+              98,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L6784",
+            "revision": "17:13; source Jer.17.13, Masoretic qere, MorphHB 24q5z",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:17:19": [
+        {
+          "id": "wlc-jeremiah-17-19-8-0-qere",
+          "position": 8,
+          "length": 20,
+          "installed": [
+            "עם",
+            "H5971",
+            "HNcmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הָ/עָ֔ם",
+            "H5971",
+            "HTd/Ncmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              72,
+              75,
+              "the"
+            ],
+            [
+              76,
+              82,
+              "people"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L6862",
+            "revision": "17:19; source Jer.17.19, Masoretic qere, MorphHB 24Ddt",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:17:23": [
+        {
+          "id": "wlc-jeremiah-17-23-10-0-qere",
+          "position": 10,
+          "length": 14,
+          "installed": [
+            "שומע",
+            "H8085",
+            "HVqrmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "שְׁמ֔וֹעַ",
+            "H8085",
+            "HVqc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              96,
+              100,
+              "hear"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L6928",
+            "revision": "17:23; source Jer.17.23, Masoretic qere, MorphHB 244aE",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:17:24": [
+        {
+          "id": "wlc-jeremiah-17-24-21-0-qere",
+          "position": 21,
+          "length": 24,
+          "installed": [
+            "ב/ה",
+            null,
+            "HR/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "בּ֖/וֹ",
+            null,
+            "HR/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              192,
+              199,
+              "therein"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L6942",
+            "revision": "17:24; source Jer.17.24, Masoretic qere, MorphHB 248MU",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:18:23": [
+        {
+          "id": "wlc-jeremiah-18-23-16-0-qere",
+          "position": 16,
+          "length": 23,
+          "installed": [
+            "ו/היו",
+            "H1961",
+            "HC/Vqq3cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/יִהְי֤וּ",
+            "H1961",
+            "HC/Vqi3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              138,
+              141,
+              "but"
+            ],
+            [
+              142,
+              145,
+              "let"
+            ],
+            [
+              146,
+              150,
+              "them"
+            ],
+            [
+              151,
+              153,
+              "be"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L7346",
+            "revision": "18:23; source Jer.18.23, Masoretic qere, MorphHB 24CbA",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:21:12": [
+        {
+          "id": "wlc-jeremiah-21-12-21-0-qere",
+          "position": 21,
+          "length": 22,
+          "installed": [
+            "מעללי/הם",
+            "H4611",
+            "HNcmpc/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מַעַלְלֵי/כֶֽם",
+            "H4611",
+            "HNcmpc/Sp2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              230,
+              234,
+              "your"
+            ],
+            [
+              235,
+              241,
+              "doings"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L8126",
+            "revision": "21:12; source Jer.21.12, Masoretic qere, MorphHB 24ytA",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:22:4": [
+        {
+          "id": "wlc-jeremiah-22-4-20-0-qere",
+          "position": 20,
+          "length": 22,
+          "installed": [
+            "ו/עבד/ו",
+            "H5650",
+            "HC/Ncmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וַ/עֲבָדָ֖י/ו",
+            "H5650",
+            "HC/Ncmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              163,
+              166,
+              "and"
+            ],
+            [
+              167,
+              170,
+              "his"
+            ],
+            [
+              171,
+              179,
+              "servants"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L8231",
+            "revision": "22:4; source Jer.22.4, Masoretic qere, MorphHB 24Xge",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:22:6": [
+        {
+          "id": "wlc-jeremiah-22-6-19-0-qere",
+          "position": 19,
+          "length": 20,
+          "installed": [
+            "נושבה",
+            "H3427",
+            "HVNsfsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "נוֹשָֽׁבוּ",
+            "H3427",
+            "HVNp3cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              175,
+              178,
+              "are"
+            ],
+            [
+              183,
+              192,
+              "inhabited"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L8267",
+            "revision": "22:6; source Jer.22.6, Masoretic qere, MorphHB 24yT7",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:22:23": [
+        {
+          "id": "wlc-jeremiah-22-23-0-0-qere",
+          "position": 0,
+          "length": 11,
+          "installed": [
+            "ישבתי",
+            "H3427",
+            "HVqrfsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "יֹשַׁבְתְּ֙",
+            "H3427",
+            "HVqrfsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              2,
+              12,
+              "inhabitant"
+            ],
+            [
+              13,
+              15,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L8527",
+            "revision": "22:23; source Jer.22.23, Masoretic qere, MorphHB 24zeo",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:23:18": [
+        {
+          "id": "wlc-jeremiah-23-18-11-0-qere",
+          "position": 11,
+          "length": 13,
+          "installed": [
+            "דבר/י",
+            "H1697",
+            "HNcmsc/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "דְּבָר֖/וֹ",
+            "H1697",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              102,
+              105,
+              "his"
+            ],
+            [
+              106,
+              110,
+              "word"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L8933",
+            "revision": "23:18; source Jer.23.18, Masoretic qere, MorphHB 24ght",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:25:7": [
+        {
+          "id": "wlc-jeremiah-25-7-6-0-qere",
+          "position": 6,
+          "length": 11,
+          "installed": [
+            "הכעסו/ני",
+            "H3707",
+            "HVhp3cp/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַכְעִיסֵ֛/נִי",
+            "H3707",
+            "HVhc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              59,
+              64,
+              "might"
+            ],
+            [
+              65,
+              72,
+              "provoke"
+            ],
+            [
+              73,
+              75,
+              "me"
+            ],
+            [
+              76,
+              78,
+              "to"
+            ],
+            [
+              79,
+              84,
+              "anger"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L9534",
+            "revision": "25:7; source Jer.25.7, Masoretic qere, MorphHB 24nu8",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:26:18": [
+        {
+          "id": "wlc-jeremiah-26-18-0-0-qere",
+          "position": 0,
+          "length": 28,
+          "installed": [
+            "מיכיה",
+            "H4320",
+            "HNp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מִיכָה֙",
+            "H4318",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              5,
+              "Micah"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L10300",
+            "revision": "26:18; source Jer.26.18, Masoretic qere, MorphHB 24CTb",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:31:38": [
+        {
+          "id": "wlc-jeremiah-31-38-1-0-qere",
+          "position": 1,
+          "length": 11,
+          "installed": [
+            "יָמִ֥ים",
+            "H3117",
+            "HNcmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "בָּאִ֖ים",
+            "H935",
+            "HVqrmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              17,
+              21,
+              "come"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L12573",
+            "revision": "31:38; source Jer.31.38, Masoretic qere, MorphHB 24hu2",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:31:40": [
+        {
+          "id": "wlc-jeremiah-31-40-5-0-qere",
+          "position": 5,
+          "length": 22,
+          "installed": [
+            "ה/שרמות",
+            "H8309",
+            "HTd/Ncfpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/שְּׁדֵמוֹת֩",
+            "H7709",
+            "HTd/Ncfpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              67,
+              70,
+              "the"
+            ],
+            [
+              71,
+              77,
+              "fields"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L12599",
+            "revision": "31:40; source Jer.31.40, Masoretic qere, MorphHB 24s5d",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:32:23": [
+        {
+          "id": "wlc-jeremiah-32-23-6-0-qere",
+          "position": 6,
+          "length": 23,
+          "installed": [
+            "ו/ב/תרות/ך",
+            "H8451",
+            "HC/R/Ncfpc/Sp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/בְ/תוֹרָתְ/ךָ֣",
+            "H8451",
+            "HC/R/Ncfsc/Sp2ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              82,
+              84,
+              "in"
+            ],
+            [
+              85,
+              88,
+              "thy"
+            ],
+            [
+              89,
+              92,
+              "law"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L12980",
+            "revision": "32:23; source Jer.32.23, Masoretic qere, MorphHB 24qeu",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:33:26": [
+        {
+          "id": "wlc-jeremiah-33-26-15-0-qere",
+          "position": 15,
+          "length": 19,
+          "installed": [
+            "אשוב",
+            "H7725",
+            "HVqi1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "אָשִׁ֥יב",
+            "H7725",
+            "HVhi1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              170,
+              171,
+              "I"
+            ],
+            [
+              172,
+              176,
+              "will"
+            ],
+            [
+              177,
+              182,
+              "cause"
+            ],
+            [
+              199,
+              201,
+              "to"
+            ],
+            [
+              202,
+              208,
+              "return"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L13755",
+            "revision": "33:26; source Jer.33.26, Masoretic qere, MorphHB 24K5U",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:37:19": [
+        {
+          "id": "wlc-jeremiah-37-19-0-0-qere",
+          "position": 0,
+          "length": 14,
+          "installed": [
+            "ו/אי/ו",
+            "H335",
+            "HC/Ti/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אַיֵּה֙",
+            "H346",
+            "HC/Ti",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              5,
+              "Where"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L15372",
+            "revision": "37:19; source Jer.37.19, Masoretic qere, MorphHB 24sQJ",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:41:17": [
+        {
+          "id": "wlc-jeremiah-41-17-3-0-qere",
+          "position": 3,
+          "length": 11,
+          "installed": [
+            "כמו/הם",
+            "H3643",
+            "HR/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "כִּמְהָ֔ם",
+            "H3643",
+            "HNp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              50,
+              57,
+              "Chimham"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L16862",
+            "revision": "41:17; source Jer.41.17, Masoretic qere, MorphHB 24aMS",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:42:20": [
+        {
+          "id": "wlc-jeremiah-42-20-1-0-qere",
+          "position": 1,
+          "length": 25,
+          "installed": [
+            "התעתי/ם",
+            "H8582",
+            "HVhp1cs/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הִתְעֵיתֶם֮",
+            "H8582",
+            "HVhp2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              4,
+              6,
+              "ye"
+            ],
+            [
+              7,
+              17,
+              "dissembled"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L17235",
+            "revision": "42:20; source Jer.42.20, Masoretic qere, MorphHB 24NKg",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:46:11": [
+        {
+          "id": "wlc-jeremiah-46-11-8-0-qere",
+          "position": 8,
+          "length": 13,
+          "installed": [
+            "הרביתי",
+            "H7235",
+            "HVhp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "הִרְבֵּ֣ית",
+            "H7235",
+            "HVhp2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              75,
+              80,
+              "shalt"
+            ],
+            [
+              81,
+              85,
+              "thou"
+            ],
+            [
+              86,
+              89,
+              "use"
+            ],
+            [
+              90,
+              94,
+              "many"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L18352",
+            "revision": "46:11; source Jer.46.11, Masoretic qere, MorphHB 24RTA",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:48:18": [
+        {
+          "id": "wlc-jeremiah-48-18-2-0-qere",
+          "position": 2,
+          "length": 14,
+          "installed": [
+            "ישבי",
+            "H3427",
+            "HVqrmpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/שְׁבִ֣י",
+            "H3427",
+            "HC/Vqv2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              67,
+              70,
+              "and"
+            ],
+            [
+              71,
+              74,
+              "sit"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L18947",
+            "revision": "48:18; source Jer.48.18, Masoretic qere, MorphHB 24MLT",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:48:20": [
+        {
+          "id": "wlc-jeremiah-48-20-4-0-qere",
+          "position": 4,
+          "length": 11,
+          "installed": [
+            "הילילי",
+            "H3213",
+            "HVhv2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֵילִ֣ילוּ",
+            "H3213",
+            "HVhv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              43,
+              47,
+              "howl"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L18972",
+            "revision": "48:20; source Jer.48.20, Masoretic qere, MorphHB 247z2",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-48-20-5-0-qere",
+          "position": 5,
+          "length": 11,
+          "installed": [
+            "ו/זעקי",
+            "H2199",
+            "HC/Vqv2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּֽ/זְעָ֑קוּ",
+            "H2199",
+            "HC/Vqv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              48,
+              51,
+              "and"
+            ],
+            [
+              52,
+              55,
+              "cry"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L18972",
+            "revision": "48:20; source Jer.48.20, Masoretic qere, MorphHB 24cLh",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:48:27": [
+        {
+          "id": "wlc-jeremiah-48-27-8-0-qere",
+          "position": 8,
+          "length": 14,
+          "installed": [
+            "נמצאה",
+            "H4672",
+            "HVNp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "נִמְצָ֑א",
+            "H4672",
+            "HVNp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              41,
+              44,
+              "was"
+            ],
+            [
+              45,
+              47,
+              "he"
+            ],
+            [
+              48,
+              53,
+              "found"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L19039",
+            "revision": "48:27; source Jer.48.27, Masoretic qere, MorphHB 24teg",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:48:44": [
+        {
+          "id": "wlc-jeremiah-48-44-0-0-qere",
+          "position": 0,
+          "length": 20,
+          "installed": [
+            "ה/ניס",
+            "H5211",
+            "HTd/Vqrmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/נָּ֞ס",
+            "H5127",
+            "HTd/Vqrmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              2,
+              "He"
+            ],
+            [
+              3,
+              7,
+              "that"
+            ],
+            [
+              8,
+              14,
+              "fleeth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L19261",
+            "revision": "48:44; source Jer.48.44, Masoretic qere, MorphHB 24Rwm",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:49:30": [
+        {
+          "id": "wlc-jeremiah-49-30-17-0-qere",
+          "position": 17,
+          "length": 19,
+          "installed": [
+            "עלי/הם",
+            "H5921",
+            "HR/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֲלֵי/כֶ֖ם",
+            "H5921",
+            "HR/Sp2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              174,
+              181,
+              "against"
+            ],
+            [
+              182,
+              185,
+              "you"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L19770",
+            "revision": "49:30; source Jer.49.30, Masoretic qere, MorphHB 24e1F",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:49:39": [
+        {
+          "id": "wlc-jeremiah-49-39-3-0-qere",
+          "position": 3,
+          "length": 9,
+          "installed": [
+            "אשוב",
+            "H7725",
+            "HVqi1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "אָשִׁ֛יב",
+            "H7725",
+            "HVhi1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              53,
+              54,
+              "I"
+            ],
+            [
+              55,
+              59,
+              "will"
+            ],
+            [
+              60,
+              65,
+              "bring"
+            ],
+            [
+              66,
+              71,
+              "again"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L19911",
+            "revision": "49:39; source Jer.49.39, Masoretic qere, MorphHB 249Jg",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:50:6": [
+        {
+          "id": "wlc-jeremiah-50-6-7-0-qere",
+          "position": 7,
+          "length": 14,
+          "installed": [
+            "שובבים",
+            "H7726",
+            "HAampa",
+            "hebrew"
+          ],
+          "alternate": [
+            "שֽׁוֹבְב֑וּ/ם",
+            "H7725",
+            "HVop3cp/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              79,
+              83,
+              "they"
+            ],
+            [
+              84,
+              88,
+              "have"
+            ],
+            [
+              89,
+              95,
+              "turned"
+            ],
+            [
+              96,
+              100,
+              "them"
+            ],
+            [
+              101,
+              105,
+              "away"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20005",
+            "revision": "50:6; source Jer.50.6, Masoretic qere, MorphHB 24sjy",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:50:8": [
+        {
+          "id": "wlc-jeremiah-50-8-5-0-qere",
+          "position": 5,
+          "length": 10,
+          "installed": [
+            "יצאו",
+            "H3318",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "צֵ֑אוּ",
+            "H3318",
+            "HVqv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              40,
+              42,
+              "go"
+            ],
+            [
+              43,
+              48,
+              "forth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20037",
+            "revision": "50:8; source Jer.50.8, Masoretic qere, MorphHB 24BBy",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:50:11": [
+        {
+          "id": "wlc-jeremiah-50-11-1-0-qere",
+          "position": 1,
+          "length": 12,
+          "installed": [
+            "תשמחי",
+            "H8055",
+            "HVqi2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "תִשְׂמְחוּ֙",
+            "H8055",
+            "HVqi2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              8,
+              10,
+              "ye"
+            ],
+            [
+              11,
+              15,
+              "were"
+            ],
+            [
+              16,
+              20,
+              "glad"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20078",
+            "revision": "50:11; source Jer.50.11, Masoretic qere, MorphHB 24Pdb",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-50-11-3-0-qere",
+          "position": 3,
+          "length": 12,
+          "installed": [
+            "תעלזי",
+            "H5937",
+            "HVqi2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "תַֽעֲלְז֔וּ",
+            "H5937",
+            "HVqi2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              30,
+              32,
+              "ye"
+            ],
+            [
+              33,
+              41,
+              "rejoiced"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20078",
+            "revision": "50:11; source Jer.50.11, Masoretic qere, MorphHB 24Tum",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-50-11-7-0-qere",
+          "position": 7,
+          "length": 12,
+          "installed": [
+            "תפושי",
+            "H6335",
+            "HVqi2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "תָפ֨וּשׁוּ֙",
+            "H6335",
+            "HVqi2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              85,
+              87,
+              "ye"
+            ],
+            [
+              88,
+              91,
+              "are"
+            ],
+            [
+              92,
+              97,
+              "grown"
+            ],
+            [
+              98,
+              101,
+              "fat"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20078",
+            "revision": "50:11; source Jer.50.11, Masoretic qere, MorphHB 24zT5",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-50-11-10-0-qere",
+          "position": 10,
+          "length": 12,
+          "installed": [
+            "ו/תצהלי",
+            "H6670",
+            "HC/Vqi2fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/תִצְהֲל֖וּ",
+            "H6670",
+            "HC/Vqi2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              126,
+              129,
+              "and"
+            ],
+            [
+              130,
+              136,
+              "bellow"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20078",
+            "revision": "50:11; source Jer.50.11, Masoretic qere, MorphHB 24EJj",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:50:29": [
+        {
+          "id": "wlc-jeremiah-50-29-11-0-qere",
+          "position": 11,
+          "length": 28,
+          "installed": [
+            "יְהִי",
+            "H1961",
+            "HVqj3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "לָ/הּ֙",
+            null,
+            "HR/Sp3fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              107,
+              114,
+              "thereof"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20345",
+            "revision": "50:29; source Jer.50.29, Masoretic qere, MorphHB 24CRs",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:50:44": [
+        {
+          "id": "wlc-jeremiah-50-44-10-0-qere",
+          "position": 10,
+          "length": 27,
+          "installed": [
+            "ארוצ/ם",
+            "H7323",
+            "HVqi1cs/Sp3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֲרִיצֵ/ם֙",
+            "H7323",
+            "HVhi1cs/Sp3mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              104,
+              105,
+              "I"
+            ],
+            [
+              106,
+              110,
+              "will"
+            ],
+            [
+              111,
+              115,
+              "make"
+            ],
+            [
+              116,
+              120,
+              "them"
+            ],
+            [
+              130,
+              133,
+              "run"
+            ],
+            [
+              134,
+              138,
+              "away"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L20556",
+            "revision": "50:44; source Jer.50.44, Masoretic qere, MorphHB 24eYS",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:51:34": [
+        {
+          "id": "wlc-jeremiah-51-34-0-0-qere",
+          "position": 0,
+          "length": 14,
+          "installed": [
+            "אכל/נו",
+            "H398",
+            "HVqp3ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֲכָלַ֣/נִי",
+            "H398",
+            "HVqp3ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              35,
+              39,
+              "hath"
+            ],
+            [
+              40,
+              48,
+              "devoured"
+            ],
+            [
+              49,
+              51,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L21080",
+            "revision": "51:34; source Jer.51.34, Masoretic qere, MorphHB 24fqc",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-51-34-1-0-qere",
+          "position": 1,
+          "length": 14,
+          "installed": [
+            "הממ/נו",
+            "H2000",
+            "HVqp3ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֲמָמַ֗/נִי",
+            "H2000",
+            "HVqp3ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              53,
+              55,
+              "he"
+            ],
+            [
+              56,
+              60,
+              "hath"
+            ],
+            [
+              61,
+              68,
+              "crushed"
+            ],
+            [
+              69,
+              71,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L21080",
+            "revision": "51:34; source Jer.51.34, Masoretic qere, MorphHB 24QAy",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-51-34-5-0-qere",
+          "position": 5,
+          "length": 14,
+          "installed": [
+            "הציג/נו",
+            "H3322",
+            "HVhp3ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הִצִּיגַ֨/נִי֙",
+            "H3322",
+            "HVhp3ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              73,
+              75,
+              "he"
+            ],
+            [
+              76,
+              80,
+              "hath"
+            ],
+            [
+              81,
+              85,
+              "made"
+            ],
+            [
+              86,
+              88,
+              "me"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L21080",
+            "revision": "51:34; source Jer.51.34, Masoretic qere, MorphHB 24BMJ",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-51-34-8-0-qere",
+          "position": 8,
+          "length": 14,
+          "installed": [
+            "בלע/נו",
+            "H1104",
+            "HVqp3ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּלָעַ֨/נִי֙",
+            "H1104",
+            "HVqp3ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              106,
+              108,
+              "he"
+            ],
+            [
+              109,
+              113,
+              "hath"
+            ],
+            [
+              114,
+              123,
+              "swallowed"
+            ],
+            [
+              124,
+              126,
+              "me"
+            ],
+            [
+              127,
+              129,
+              "up"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L21080",
+            "revision": "51:34; source Jer.51.34, Masoretic qere, MorphHB 24GLM",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        },
+        {
+          "id": "wlc-jeremiah-51-34-13-0-qere",
+          "position": 13,
+          "length": 14,
+          "installed": [
+            "הדיח/נו",
+            "H1740",
+            "HVhp3ms/Sp1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֱדִיחָֽ/נִי",
+            "H1740",
+            "HVhp3ms/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              189,
+              191,
+              "he"
+            ],
+            [
+              192,
+              196,
+              "hath"
+            ],
+            [
+              197,
+              201,
+              "cast"
+            ],
+            [
+              202,
+              204,
+              "me"
+            ],
+            [
+              205,
+              208,
+              "out"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L21080",
+            "revision": "51:34; source Jer.51.34, Masoretic qere, MorphHB 2464g",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ],
+      "jeremiah:52:32": [
+        {
+          "id": "wlc-jeremiah-52-32-8-0-qere",
+          "position": 8,
+          "length": 12,
+          "installed": [
+            "מלכים",
+            "H4428",
+            "HNcmpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "הַ/מְּלָכִ֛ים",
+            "H4428",
+            "HTd/Ncmpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              66,
+              69,
+              "the"
+            ],
+            [
+              70,
+              75,
+              "kings"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Jer.xml#L22009",
+            "revision": "52:32; source Jer.52.32, Masoretic qere, MorphHB 24chJ",
+            "reviewedBy": "GOD4.us KJV source-backed engineering review"
+          }
+        }
+      ]
+    }
+  },
+  "traditionalReadingDispositions": [
+    {
+      "index": 0,
+      "ref": "1:5",
+      "pos": 1,
+      "source": "Jer.1.5",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "The written and traditional forms have the same form/shape root and first-person verb with your suffix; retain the installed correspondence for I formed thee.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 1,
+      "ref": "2:15",
+      "pos": 9,
+      "source": "Jer.2.15",
+      "sourcePosition": 9,
+      "disposition": "Traditional reading selected",
+      "reason": "Are burned describes the ruined cities. The traditional passive verb is plural, agreeing with cities; the written passive form is feminine singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 2,
+      "ref": "2:16",
+      "pos": 3,
+      "source": "Jer.2.16",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings identify the same place Tahapanes; retain the installed proper-name witness and record the spelling variation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 3,
+      "ref": "2:20",
+      "pos": 8,
+      "source": "Jer.2.20",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "I will transgress represents the traditional cross-over/transgress root in the quoted promise, governed by the separate not. The written verb instead means I will serve and is not silently relabeled.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 4,
+      "ref": "2:24",
+      "pos": 4,
+      "source": "Jer.2.24",
+      "sourcePosition": 4,
+      "disposition": "Traditional reading selected",
+      "reason": "Her is the feminine singular suffix on soul in the expression at the desire of her soul, rendered at her pleasure. The written suffix is masculine; the traditional feminine suffix agrees with the wild-ass image.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 5,
+      "ref": "2:25",
+      "pos": 3,
+      "source": "Jer.2.25",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "And thy throat follows the traditional throat noun with its conjunction and second-person feminine singular suffix. The written record has a different consonantal order and lexical annotation; it is retained separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 6,
+      "ref": "2:27",
+      "pos": 6,
+      "source": "Jer.2.27",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "The KJV me agrees with the written first-person singular object. The traditional us suffix is not substituted.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 7,
+      "ref": "2:33",
+      "pos": 9,
+      "source": "Jer.2.33",
+      "sourcePosition": 9,
+      "disposition": "Traditional reading selected",
+      "reason": "Hast thou taught addresses the personified woman: you have taught even the wicked your ways. The traditional vocalized form is read as second-person feminine singular. The pinned source annotates this alternative as first-person singular, an annotation discrepancy retained for human review rather than treated as proof of the English person.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 8,
+      "ref": "3:2",
+      "pos": 7,
+      "source": "Jer.3.2",
+      "sourcePosition": 7,
+      "disposition": "Traditional reading selected",
+      "reason": "Thou hast been lien with is the traditional euphemistic passive lie-with expression for sexual intercourse, addressing the personified unfaithful woman. The written form uses a more explicit sexual root. With completes the English rendering of this passive verb; it is not a separate source preposition.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 9,
+      "ref": "3:4",
+      "pos": 2,
+      "source": "Jer.3.4",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same second-person feminine singular cry verb; retain the written correspondence while documenting the spelling difference.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 10,
+      "ref": "3:5",
+      "pos": 6,
+      "source": "Jer.3.5",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "Thou hast spoken follows the traditional second-person feminine singular speak verb, addressing the personified woman. The written annotation is first-person singular and is preserved separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 11,
+      "ref": "3:7",
+      "pos": 10,
+      "source": "Jer.3.7",
+      "sourcePosition": 10,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same third-person feminine singular see verb. Retain the written form for Judah saw.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 12,
+      "ref": "3:19",
+      "pos": 15,
+      "source": "Jer.3.19",
+      "sourcePosition": 15,
+      "disposition": "Traditional reading selected",
+      "reason": "Thou shalt call follows the traditional second-person feminine singular verb addressed to the personified nation. The written form addresses a plural you. The following me has its own source expression.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 13,
+      "ref": "3:19",
+      "pos": 19,
+      "source": "Jer.3.19",
+      "sourcePosition": 19,
+      "disposition": "Traditional reading selected",
+      "reason": "Shalt turn away follows the traditional second-person feminine singular return verb, addressed to the personified nation and governed by the separately written negative. The written verb addresses a plural you.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 14,
+      "ref": "4:5",
+      "pos": 5,
+      "source": "Jer.4.5",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "Both forms have the same plural blow command. The traditional form omits a conjunction; no change to the primary command is necessary.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 15,
+      "ref": "4:19",
+      "pos": 2,
+      "source": "Jer.4.19",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "The KJV pained follows the written writhe/in-pain root H2342. The traditional H3176 wait/hope root is distinct and is not substituted to force agreement.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 16,
+      "ref": "4:19",
+      "pos": 13,
+      "source": "Jer.4.19",
+      "sourcePosition": 13,
+      "disposition": "Traditional reading selected",
+      "reason": "Thou hast heard addresses my soul in the traditional second-person feminine singular hear verb. The written form says I have heard and is recorded separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 17,
+      "ref": "4:30",
+      "pos": 0,
+      "source": "Jer.4.30",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same second-person feminine singular pronoun. Retain the written witness for the addressed woman.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 18,
+      "ref": "5:6",
+      "pos": 20,
+      "source": "Jer.5.6",
+      "sourcePosition": 20,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same plural backslidings noun with their suffix; retain the written spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 19,
+      "ref": "5:7",
+      "pos": 2,
+      "source": "Jer.5.7",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same pardon/forgive first-person singular imperfect; retain the written spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 20,
+      "ref": "5:24",
+      "pos": 10,
+      "source": "Jer.5.24",
+      "sourcePosition": 10,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the former-rain noun; the conjunction difference does not require an alternate lexical owner for former rain.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 21,
+      "ref": "6:7",
+      "pos": 1,
+      "source": "Jer.6.7",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same cistern/well noun used in the fountain image. Retain the installed spelling, with the image explained contextually.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 22,
+      "ref": "6:21",
+      "pos": 17,
+      "source": "Jer.6.21",
+      "sourcePosition": 17,
+      "disposition": "Written reading retained",
+      "reason": "The written perish imperfect supports shall perish. The traditional coordinated completed form is documented without rewriting the primary tense annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 23,
+      "ref": "6:25",
+      "pos": 1,
+      "source": "Jer.6.25",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "Go forth is an English command without an explicit number. The written feminine singular command remains defensible for the personified community; the traditional plural is recorded separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 24,
+      "ref": "6:25",
+      "pos": 5,
+      "source": "Jer.6.25",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "Walk likewise has no explicit English number. Preserve the written feminine singular walk verb; record the traditional plural walk form and its different lexical annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 25,
+      "ref": "6:29",
+      "pos": 2,
+      "source": "Jer.6.29",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "Of the fire represents the traditional from/fire expression in the refining image. This is one of two traditional words corresponding to a single written source record, not a second primary token. Is consumed represents the traditional completed verb is exhausted or used up, with the lead as its subject. It is the second word in the traditional fire/consumed reading of a single written record.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 26,
+      "ref": "7:22",
+      "pos": 8,
+      "source": "Jer.7.22",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "I brought out expresses the causative bring-out infinitive with the traditional first-person singular suffix, describing the LORD bringing the ancestors out of Egypt. The written infinitive lacks that suffix.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 27,
+      "ref": "8:1",
+      "pos": 4,
+      "source": "Jer.8.1",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "Both forms have the same causative bring-out verb and third-person plural subject; the conjunction difference does not require replacing the primary witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 28,
+      "ref": "8:6",
+      "pos": 15,
+      "source": "Jer.8.6",
+      "sourcePosition": 15,
+      "disposition": "Traditional reading selected",
+      "reason": "His course is the KJV distributive description of each person returning to the same headlong way. The traditional course noun is singular, while its suffix remains plural their; English his follows every one and is not proof of a singular Hebrew suffix.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 29,
+      "ref": "8:7",
+      "pos": 6,
+      "source": "Jer.8.7",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings annotate the same bird noun H5483. The KJV crane belongs to a difficult traditional identification of the birds, not proof of a modern species identification; retain the primary witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 30,
+      "ref": "9:8",
+      "pos": 1,
+      "source": "Jer.9.7",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "Shot out is the KJV rendering of the arrow description in this image of a deceitful tongue. The traditional passive slaughter/beat form is also understood as sharpened or deadly, while the written form is active slaughtering. It is not the ordinary Hebrew verb for shooting, and the interpretation of this unusual expression remains qualified.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 31,
+      "ref": "10:13",
+      "pos": 8,
+      "source": "Jer.10.13",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "The earth follows the traditional noun with an explicit definite article in the description of vapors rising from the ends of the earth. The primary written noun lacks this article.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 32,
+      "ref": "10:17",
+      "pos": 3,
+      "source": "Jer.10.17",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same feminine singular inhabitant participle. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 33,
+      "ref": "13:16",
+      "pos": 16,
+      "source": "Jer.13.16",
+      "sourcePosition": 16,
+      "disposition": "Written reading retained",
+      "reason": "Both forms use the same place/set root. The KJV make can be understood with the written finite verb; the traditional conjunction/infinitive is documented without replacing the witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 34,
+      "ref": "13:20",
+      "pos": 0,
+      "source": "Jer.13.20",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Lift up follows the traditional plural command, directed to the audience told to look north. The written command is feminine singular, addressing the personified community.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 35,
+      "ref": "13:20",
+      "pos": 2,
+      "source": "Jer.13.20",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "And behold follows the traditional conjunction and plural look/see command. The written command is feminine singular; its separate form remains available as the primary witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 36,
+      "ref": "14:3",
+      "pos": 2,
+      "source": "Jer.14.3",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same plural adjective for the young or lesser people with their suffix. Preserve the primary spelling in little ones.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 37,
+      "ref": "14:14",
+      "pos": 17,
+      "source": "Jer.14.14",
+      "sourcePosition": 17,
+      "disposition": "Traditional reading selected",
+      "reason": "And a thing of nought means a worthless or empty thing in the list of false prophetic claims. It follows the traditional common noun for worthlessness, not the differently annotated written proper-name record. The full English nominal phrase expresses this one traditional noun and conjunction.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 38,
+      "ref": "14:14",
+      "pos": 18,
+      "source": "Jer.14.14",
+      "sourcePosition": 18,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same deceit noun in the same construct relation. Retain the installed spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 39,
+      "ref": "15:4",
+      "pos": 1,
+      "source": "Jer.15.4",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "The written shaking/agitation noun is retained in the KJV interpretation of removal among kingdoms. The traditional horror noun is recorded; this is not an ordinary Hebrew remove verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 40,
+      "ref": "15:9",
+      "pos": 5,
+      "source": "Jer.15.9",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "Both forms use the same come/go verb for the sun going down. The grammatical gender differs, but the English sun has no such distinction; retain the primary feminine annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 41,
+      "ref": "15:11",
+      "pos": 4,
+      "source": "Jer.15.11",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "The KJV thy remnant is a disputed nominal interpretation. Neither the installed written verbal annotation nor the traditional free/release verb supplies an independently verified remnant noun here. Explain the KJV interpretation without fabricating a noun token or gold correspondence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 42,
+      "ref": "15:16",
+      "pos": 4,
+      "source": "Jer.15.16",
+      "sourcePosition": 4,
+      "disposition": "Traditional reading selected",
+      "reason": "Thy word is the second word expression in the verse and follows the traditional singular noun with your suffix. The earlier thy words remains a separate plural occurrence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 43,
+      "ref": "16:16",
+      "pos": 2,
+      "source": "Jer.16.16",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both lexical annotations denote fishermen in this hunting-and-fishing image. Retain the primary spelling and its separately recorded lexical number.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 44,
+      "ref": "17:8",
+      "pos": 10,
+      "source": "Jer.17.8",
+      "sourcePosition": 10,
+      "disposition": "Traditional reading selected",
+      "reason": "Shall see follows the traditional see verb in the image of a well-watered tree that does not experience harm when heat comes. The written root is fear; the separate not governs the predicate and is not part of this alternative token.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 45,
+      "ref": "17:10",
+      "pos": 8,
+      "source": "Jer.17.10",
+      "sourcePosition": 8,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same plural ways noun with his suffix. Retain the defective written spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 46,
+      "ref": "17:11",
+      "pos": 9,
+      "source": "Jer.17.11",
+      "sourcePosition": 9,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same plural days noun with his suffix. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 47,
+      "ref": "17:13",
+      "pos": 6,
+      "source": "Jer.17.13",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "They that depart from me follows the traditional coordinated plural participle with my/me as its suffix. It describes those turning away from the speaker, rather than treating the written differently annotated noun as a new primary participle.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 48,
+      "ref": "17:19",
+      "pos": 8,
+      "source": "Jer.17.19",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "The people follows the traditional people noun with an explicit definite article in the name of the gate. The primary written noun lacks this article.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 49,
+      "ref": "17:23",
+      "pos": 10,
+      "source": "Jer.17.23",
+      "sourcePosition": 10,
+      "disposition": "Traditional reading selected",
+      "reason": "Hear follows the traditional infinitive in the purpose expression that they might not hear. The written form is a participle; neither alternative itself supplies a separate plural subject pronoun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 50,
+      "ref": "17:24",
+      "pos": 21,
+      "source": "Jer.17.24",
+      "sourcePosition": 21,
+      "disposition": "Traditional reading selected",
+      "reason": "Therein means in it, referring to the Sabbath day on which no work is to be done. The traditional suffix is masculine singular; the written suffix is feminine and is documented separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 51,
+      "ref": "18:3",
+      "pos": 3,
+      "source": "Jer.18.3",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "The primary written record already contains the conjunction, behold particle and his/he suffix. The traditional two-word segmentation is recorded without inventing an extra primary pronoun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 52,
+      "ref": "18:10",
+      "pos": 1,
+      "source": "Jer.18.10",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "The written evil noun can stand as the object of do in do evil. The traditional adjective is recorded without unnecessarily replacing the primary noun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 53,
+      "ref": "18:16",
+      "pos": 3,
+      "source": "Jer.18.16",
+      "sourcePosition": 3,
+      "disposition": "Written reading retained",
+      "reason": "The written singular hissing noun is compatible with the English collective hissing. Record the traditional plural hissings separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 54,
+      "ref": "18:22",
+      "pos": 10,
+      "source": "Jer.18.22",
+      "sourcePosition": 10,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify a pit or trap in the opponents digging image. Retain the primary spelling and lexical annotation while recording the traditional alternative.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 55,
+      "ref": "18:23",
+      "pos": 16,
+      "source": "Jer.18.23",
+      "sourcePosition": 16,
+      "disposition": "Traditional reading selected",
+      "reason": "But let them be forms the request that the opponents be overthrown. The traditional coordinated be verb is an imperfect with a plural subject, used in a wish; the written coordinated form is completed. Overthrown belongs to the following source expression.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 56,
+      "ref": "19:2",
+      "pos": 8,
+      "source": "Jer.19.2",
+      "sourcePosition": 8,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same gate designation H2777. The KJV east is a traditional interpretation connected with sun/sunrise, while Potsherd Gate is another explanation; do not claim an unambiguous modern direction from this spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 57,
+      "ref": "19:15",
+      "pos": 7,
+      "source": "Jer.19.15",
+      "sourcePosition": 7,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings annotate the same causative bring participle. Retain the primary witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 58,
+      "ref": "21:9",
+      "pos": 13,
+      "source": "Jer.21.9",
+      "sourcePosition": 13,
+      "disposition": "Written reading retained",
+      "reason": "The written live imperfect supports shall live. The traditional coordinated completed form is recorded without replacing the primary verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 59,
+      "ref": "21:12",
+      "pos": 21,
+      "source": "Jer.21.12",
+      "sourcePosition": 21,
+      "disposition": "Traditional reading selected",
+      "reason": "Your doings follows the traditional second-person plural possessive suffix on the deeds noun. The written suffix is their, and is not relabeled as your.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 60,
+      "ref": "22:4",
+      "pos": 20,
+      "source": "Jer.22.4",
+      "sourcePosition": 20,
+      "disposition": "Traditional reading selected",
+      "reason": "And his servants follows the traditional plural servant noun, with conjunction and his suffix. The written noun is singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 61,
+      "ref": "22:6",
+      "pos": 19,
+      "source": "Jer.22.6",
+      "sourcePosition": 19,
+      "disposition": "Traditional reading selected",
+      "reason": "Are inhabited follows the traditional plural passive settle/live verb agreeing with cities. The separate negative makes these uninhabited cities; the written form is a feminine singular passive participle.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 62,
+      "ref": "22:23",
+      "pos": 0,
+      "source": "Jer.22.23",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Inhabitant of follows the traditional feminine singular construct participle, linking the addressed inhabitant directly to Lebanon. The written participle is annotated absolute.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 63,
+      "ref": "22:23",
+      "pos": 2,
+      "source": "Jer.22.23",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same feminine singular passive nest participle. Retain the primary spelling while explaining the KJV active-looking English idiom.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 64,
+      "ref": "23:18",
+      "pos": 11,
+      "source": "Jer.23.18",
+      "sourcePosition": 11,
+      "disposition": "Traditional reading selected",
+      "reason": "His word is the second word expression in the verse, following the traditional his suffix. The written suffix is my; the earlier his word remains a distinct occurrence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 65,
+      "ref": "24:9",
+      "pos": 1,
+      "source": "Jer.24.9",
+      "sourcePosition": 1,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same shaking/terror noun. Retain the primary spelling; removed is the KJV contextual interpretation, not a separate remove verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 66,
+      "ref": "25:7",
+      "pos": 6,
+      "source": "Jer.25.7",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "Might provoke me to anger expresses the traditional causative anger infinitive with me as its object suffix. The English might frames the purpose or result clause rather than a separate Hebrew modal word. The written form is a completed third-person plural verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 67,
+      "ref": "25:13",
+      "pos": 0,
+      "source": "Jer.25.13",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same first-person causative bring verb. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 68,
+      "ref": "26:6",
+      "pos": 7,
+      "source": "Jer.26.6",
+      "sourcePosition": 7,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same feminine singular this demonstrative and article. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 69,
+      "ref": "26:18",
+      "pos": 0,
+      "source": "Jer.26.18",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Micah names the Morasthite prophet whose warning about Zion is quoted. This selects the traditional Micah name rather than silently replacing the written Micaiah spelling and lexical record.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 70,
+      "ref": "28:1",
+      "pos": 8,
+      "source": "Jer.28.1",
+      "sourcePosition": 8,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same in-the-year expression. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 71,
+      "ref": "29:14",
+      "pos": 6,
+      "source": "Jer.29.14",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same captivity/restoration noun and your plural suffix. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 72,
+      "ref": "29:18",
+      "pos": 6,
+      "source": "Jer.29.18",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "The written shaking noun is retained in the KJV removed interpretation, as at 15:4 and 24:9. The traditional horror noun is recorded separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 73,
+      "ref": "29:23",
+      "pos": 18,
+      "source": "Jer.29.23",
+      "sourcePosition": 18,
+      "disposition": "Written reading retained",
+      "reason": "The primary knowing participle supports I know without the article added in the traditional reading. Retain it and its predicate role.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 74,
+      "ref": "31:21",
+      "pos": 10,
+      "source": "Jer.31.21",
+      "sourcePosition": 10,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same second-person feminine singular go verb addressing personified Israel. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 75,
+      "ref": "31:38",
+      "pos": 1,
+      "source": "Jer.31.38",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "Come is traditionally read here even though no come verb is written in the primary sequence between days and the LORD declaration. This separately identified reading is anchored after the unchanged written days token; it does not replace that noun or invent a primary come token.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 76,
+      "ref": "31:39",
+      "pos": 2,
+      "source": "Jer.31.39",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the measuring-line/cord noun in the same construct relation. Retain the primary spelling and annotation.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 77,
+      "ref": "31:40",
+      "pos": 5,
+      "source": "Jer.31.40",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "The fields follows the traditional fields/cultivated-lands noun with the definite article, referring to the area reaching toward the Kidron brook. The differently spelled and annotated written record remains separate.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 78,
+      "ref": "32:1",
+      "pos": 7,
+      "source": "Jer.32.1",
+      "sourcePosition": 7,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same in-the-year expression. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 79,
+      "ref": "32:4",
+      "pos": 19,
+      "source": "Jer.32.4",
+      "sourcePosition": 19,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same dual eyes noun with his suffix. Preserve the primary defective spelling and distinguish the repeated eye expressions by position.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 80,
+      "ref": "32:23",
+      "pos": 6,
+      "source": "Jer.32.23",
+      "sourcePosition": 6,
+      "disposition": "Traditional reading selected",
+      "reason": "Neither in thy law follows the traditional coordinated in preposition, singular instruction/law noun and your suffix. Neither continues the preceding negative in English; the traditional token has a conjunction rather than a second negative particle. The written noun is plural.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 81,
+      "ref": "32:35",
+      "pos": 25,
+      "source": "Jer.32.35",
+      "sourcePosition": 25,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings identify the same causative sin infinitive. Retain the primary spelling for cause Judah to sin.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 82,
+      "ref": "33:8",
+      "pos": 7,
+      "source": "Jer.33.8",
+      "sourcePosition": 7,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same all/whole noun with the to preposition. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 83,
+      "ref": "33:26",
+      "pos": 15,
+      "source": "Jer.33.26",
+      "sourcePosition": 15,
+      "disposition": "Traditional reading selected",
+      "reason": "I will cause to return follows the traditional causative return verb, with the LORD as first-person subject and captivity/restoration as its separate object. The written verb is noncausative return.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 84,
+      "ref": "34:11",
+      "pos": 11,
+      "source": "Jer.34.11",
+      "sourcePosition": 11,
+      "disposition": "Written reading retained",
+      "reason": "The primary causative subdue form supports brought into subjection. The traditional noncausative subdue form is recorded without changing the source witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 85,
+      "ref": "34:17",
+      "pos": 28,
+      "source": "Jer.34.17",
+      "sourcePosition": 28,
+      "disposition": "Written reading retained",
+      "reason": "The primary shaking noun is retained for the KJV removal interpretation. The traditional horror noun is recorded, as in the earlier recurring phrase.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 86,
+      "ref": "37:4",
+      "pos": 9,
+      "source": "Jer.37.4",
+      "sourcePosition": 9,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same definite prison noun. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 87,
+      "ref": "37:19",
+      "pos": 0,
+      "source": "Jer.37.19",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Where asks what has become of the prophets who denied that Babylon would come. This selects the traditional interrogative where, rather than treating the written singular suffix as an English plural pronoun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 88,
+      "ref": "38:2",
+      "pos": 13,
+      "source": "Jer.38.2",
+      "sourcePosition": 13,
+      "disposition": "Written reading retained",
+      "reason": "The primary live imperfect supports shall live; the traditional coordinated completed form is recorded separately, as at 21:9.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 89,
+      "ref": "38:11",
+      "pos": 15,
+      "source": "Jer.38.11",
+      "sourcePosition": 15,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same rags noun. The traditional reading omits the article, which does not require replacing the primary lexical correspondence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 90,
+      "ref": "39:16",
+      "pos": 13,
+      "source": "Jer.39.16",
+      "sourcePosition": 13,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same causative bring participle. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 91,
+      "ref": "40:3",
+      "pos": 13,
+      "source": "Jer.40.3",
+      "sourcePosition": 13,
+      "disposition": "Written reading retained",
+      "reason": "The primary thing noun supports this thing with the following demonstrative. Record the traditional added article without replacing the primary noun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 92,
+      "ref": "40:8",
+      "pos": 15,
+      "source": "Jer.40.8",
+      "sourcePosition": 15,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same person Ephai. Retain the primary spelling and record the pronunciation/spelling alternative.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 93,
+      "ref": "40:16",
+      "pos": 9,
+      "source": "Jer.40.16",
+      "sourcePosition": 9,
+      "disposition": "Written reading retained",
+      "reason": "Both spellings annotate the same second-person masculine singular do jussive. Retain the primary form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 94,
+      "ref": "41:17",
+      "pos": 3,
+      "source": "Jer.41.17",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "Chimham names the person associated with the lodging place near Bethlehem. The traditional proper-name reading is distinguished from the primary record annotated as a preposition with a plural suffix.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 95,
+      "ref": "42:6",
+      "pos": 8,
+      "source": "Jer.42.6",
+      "sourcePosition": 8,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same first-person plural we pronoun. Retain the primary shorter form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 96,
+      "ref": "42:20",
+      "pos": 1,
+      "source": "Jer.42.20",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "Ye dissembled follows the traditional second-person plural causative err/deceive verb: the people acted deceitfully or led themselves astray in asking for guidance they would not follow. The written annotation has I as subject and them as object; that is not relabeled as ye.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 97,
+      "ref": "43:10",
+      "pos": 25,
+      "source": "Jer.43.10",
+      "sourcePosition": 25,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same rare canopy/pavilion noun with his suffix. Retain the primary spelling and qualify the precise kind of royal shelter.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 98,
+      "ref": "43:11",
+      "pos": 0,
+      "source": "Jer.43.11",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "The primary coming participle can express when he cometh. Record the traditional finite come verb without replacing the primary participial correspondence.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 99,
+      "ref": "46:11",
+      "pos": 8,
+      "source": "Jer.46.11",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "Shalt thou use many expresses the traditional second-person feminine singular multiply verb, addressed to personified Egypt. The Hebrew speaks of multiplying remedies; use many is the KJV phrase for that action, not two separate Hebrew verbs. The written annotation is first-person singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 100,
+      "ref": "48:4",
+      "pos": 4,
+      "source": "Jer.48.4",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same plural young/little adjective with her suffix. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 101,
+      "ref": "48:5",
+      "pos": 2,
+      "source": "Jer.48.5",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify Luhith. Retain the primary proper-name spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 102,
+      "ref": "48:7",
+      "pos": 9,
+      "source": "Jer.48.7",
+      "sourcePosition": 9,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the deity Chemosh. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 103,
+      "ref": "48:7",
+      "pos": 13,
+      "source": "Jer.48.7",
+      "sourcePosition": 13,
+      "disposition": "Written reading retained",
+      "reason": "Both forms express together. Retain the primary adverb while recording the traditional longer form.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 104,
+      "ref": "48:18",
+      "pos": 2,
+      "source": "Jer.48.18",
+      "sourcePosition": 2,
+      "disposition": "Traditional reading selected",
+      "reason": "And sit follows the traditional feminine singular command, addressed to the daughter of Dibon. The written form is a masculine plural inhabitant participle and is retained separately.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 105,
+      "ref": "48:20",
+      "pos": 4,
+      "source": "Jer.48.20",
+      "sourcePosition": 4,
+      "disposition": "Traditional reading selected",
+      "reason": "Howl follows the traditional plural command, coordinated with cry and the following tell ye. The written command is feminine singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 106,
+      "ref": "48:20",
+      "pos": 5,
+      "source": "Jer.48.20",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "And cry follows the traditional conjunction and plural cry-out command, coordinated with howl and tell ye. The written command is feminine singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 107,
+      "ref": "48:21",
+      "pos": 10,
+      "source": "Jer.48.21",
+      "sourcePosition": 10,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the place Mephaath. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 108,
+      "ref": "48:27",
+      "pos": 8,
+      "source": "Jer.48.27",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "Was he found follows the traditional masculine singular passive find verb, with Israel as the personified subject. The written passive form is feminine singular.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 109,
+      "ref": "48:44",
+      "pos": 0,
+      "source": "Jer.48.44",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "He that fleeth is the nominalized active fleeing participle with its article in the traditional reading. It begins the sequence from fear to pit to snare. The differently spelled and lexically annotated written record remains separate.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 110,
+      "ref": "49:25",
+      "pos": 4,
+      "source": "Jer.49.25",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "The primary absolute praise noun is compatible with city of praise. Record the traditional construct annotation without forcing it onto a different English phrase.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 111,
+      "ref": "49:28",
+      "pos": 5,
+      "source": "Jer.49.28",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify Nebuchadrezzar. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 112,
+      "ref": "49:30",
+      "pos": 17,
+      "source": "Jer.49.30",
+      "sourcePosition": 17,
+      "disposition": "Traditional reading selected",
+      "reason": "Against you is the second against-expression in the verse, following the traditional second-person plural suffix. The written suffix is against them. The first against you has its own earlier source position.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 113,
+      "ref": "49:36",
+      "pos": 20,
+      "source": "Jer.49.36",
+      "sourcePosition": 20,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify Elam in the outcasts-of-Elam expression despite the pinned common-noun annotation. Preserve the spelling and annotation, and explain the contextual proper-name use.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 114,
+      "ref": "49:39",
+      "pos": 3,
+      "source": "Jer.49.39",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "I will bring again follows the traditional first-person causative return verb, promising restoration of Elam. The written verb is noncausative return.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 115,
+      "ref": "49:39",
+      "pos": 5,
+      "source": "Jer.49.39",
+      "sourcePosition": 5,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same captivity/restoration noun in a construct relation. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 116,
+      "ref": "50:6",
+      "pos": 2,
+      "source": "Jer.50.6",
+      "sourcePosition": 2,
+      "disposition": "Written reading retained",
+      "reason": "The primary singular be verb can agree with the collective my people, reflected in the KJV hath been. Record the traditional plural form without replacing the primary verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 117,
+      "ref": "50:6",
+      "pos": 7,
+      "source": "Jer.50.6",
+      "sourcePosition": 7,
+      "disposition": "Traditional reading selected",
+      "reason": "They have turned them away follows the traditional plural turning verb with them as object. The shepherds have misdirected the people in the mountain image. The written form is an adjective rather than this finite verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 118,
+      "ref": "50:8",
+      "pos": 5,
+      "source": "Jer.50.8",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "Go forth follows the traditional plural command to leave the land of the Chaldeans. The written form is a third-person plural completed go-out verb.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 119,
+      "ref": "50:11",
+      "pos": 1,
+      "source": "Jer.50.11",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "Ye were glad follows the traditional second-person plural rejoice verb, addressing the plunderers of the LORD’s heritage. The source annotates an imperfect; the KJV uses past English in this accusation. The written verb addresses a feminine singular subject.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 120,
+      "ref": "50:11",
+      "pos": 3,
+      "source": "Jer.50.11",
+      "sourcePosition": 3,
+      "disposition": "Traditional reading selected",
+      "reason": "Ye rejoiced is the second rejoicing expression and follows the traditional second-person plural exult verb. The written form is feminine singular; the separate occurrence of were glad has its own root and position.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 121,
+      "ref": "50:11",
+      "pos": 7,
+      "source": "Jer.50.11",
+      "sourcePosition": 7,
+      "disposition": "Traditional reading selected",
+      "reason": "Ye are grown fat follows the traditional plural verb in the thriving-heifer comparison. The rare verb is also understood as frisking or springing about; grown fat is the KJV contextual interpretation, not an ordinary fat adjective. The written verb addresses a feminine singular subject.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 122,
+      "ref": "50:11",
+      "pos": 10,
+      "source": "Jer.50.11",
+      "sourcePosition": 10,
+      "disposition": "Traditional reading selected",
+      "reason": "And bellow follows the traditional coordinated plural cry/neigh verb. The KJV uses bellow because the comparison is to bulls; the root denotes a loud animal cry and is often used of horses. The written form addresses a feminine singular subject.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 123,
+      "ref": "50:15",
+      "pos": 6,
+      "source": "Jer.50.15",
+      "sourcePosition": 6,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same plural foundations noun with her suffix. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 124,
+      "ref": "50:29",
+      "pos": 11,
+      "source": "Jer.50.29",
+      "sourcePosition": 11,
+      "disposition": "Traditional reading selected",
+      "reason": "Thereof refers to Babylon in let none thereof escape. The traditional to/for her expression is read at this location although no corresponding primary word is written. It is shown separately after the unchanged written be verb, not as a fabricated primary pronoun.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 125,
+      "ref": "50:44",
+      "pos": 10,
+      "source": "Jer.50.44",
+      "sourcePosition": 10,
+      "disposition": "Traditional reading selected",
+      "reason": "I will make them run away follows the traditional causative run verb, with the LORD as subject and them as object. Suddenly has a separate source expression. The written annotation is noncausative and is preserved.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 126,
+      "ref": "51:9",
+      "pos": 0,
+      "source": "Jer.51.9",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same first-person plural heal verb. Retain the primary spelling while explaining the KJV attempted/desired healing in context.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 127,
+      "ref": "51:13",
+      "pos": 0,
+      "source": "Jer.51.13",
+      "sourcePosition": 0,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same feminine singular dwelling construct participle. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 128,
+      "ref": "51:34",
+      "pos": 0,
+      "source": "Jer.51.34",
+      "sourcePosition": 0,
+      "disposition": "Traditional reading selected",
+      "reason": "Hath devoured me follows the first traditional singular me suffix in the complaint against Babylon’s king. The written suffix is us. Devour is the eating image for the king’s destructive actions.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 129,
+      "ref": "51:34",
+      "pos": 1,
+      "source": "Jer.51.34",
+      "sourcePosition": 1,
+      "disposition": "Traditional reading selected",
+      "reason": "He hath crushed me follows the second traditional singular me suffix in the complaint. This is the separate crush/confound verb; the written object is us.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 130,
+      "ref": "51:34",
+      "pos": 5,
+      "source": "Jer.51.34",
+      "sourcePosition": 5,
+      "disposition": "Traditional reading selected",
+      "reason": "He hath made me follows the traditional singular me suffix on the causative set/place verb: the king has left the speaker like an empty vessel. The written object suffix is us.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 131,
+      "ref": "51:34",
+      "pos": 8,
+      "source": "Jer.51.34",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "He hath swallowed me up follows the traditional singular me suffix in the monster image. This is the swallowing verb, separate from the earlier devouring and crushing verbs; the written object is us.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 132,
+      "ref": "51:34",
+      "pos": 13,
+      "source": "Jer.51.34",
+      "sourcePosition": 13,
+      "disposition": "Traditional reading selected",
+      "reason": "He hath cast me out follows the traditional singular me suffix on the expel/drive-out verb at the end of the complaint. The written object is us.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 133,
+      "ref": "52:1",
+      "pos": 13,
+      "source": "Jer.52.1",
+      "sourcePosition": 13,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify Hamutal. Retain the primary proper-name spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 134,
+      "ref": "52:11",
+      "pos": 11,
+      "source": "Jer.52.11",
+      "sourcePosition": 11,
+      "disposition": "Written reading retained",
+      "reason": "The primary in/house expression supports the KJV in prison with the following custody noun. The traditional house form omits the in prefix; preserve the primary witness.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 135,
+      "ref": "52:21",
+      "pos": 4,
+      "source": "Jer.52.21",
+      "sourcePosition": 4,
+      "disposition": "Written reading retained",
+      "reason": "Both forms annotate the same height noun in a construct relation. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 136,
+      "ref": "52:31",
+      "pos": 29,
+      "source": "Jer.52.31",
+      "sourcePosition": 29,
+      "disposition": "Written reading retained",
+      "reason": "Both forms identify the same definite prison noun. Retain the primary spelling.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    },
+    {
+      "index": 137,
+      "ref": "52:32",
+      "pos": 8,
+      "source": "Jer.52.32",
+      "sourcePosition": 8,
+      "disposition": "Traditional reading selected",
+      "reason": "The kings follows the traditional plural king noun with an explicit article. It identifies the other captive kings with Jehoiachin in Babylon; the written noun lacks this article.",
+      "method": "Source-backed engineering editorial adjudication; qualified independent human review outstanding"
+    }
+  ],
+  "supplementalComparisons": {
+    "status": "Supplemental published comparisons consulted during engineering adjudication; not independent human approval",
+    "checked": "2026-12-15",
+    "sources": [
+      {
+        "reference": "10:11",
+        "url": "https://biblehub.com/text/jeremiah/10-11.htm",
+        "use": "Compare the complete Aramaic clause, plural verb subjects, determined nouns, relative particle and ordered repeated earth/heavens forms with the pinned MorphHB/OET/MACULA witnesses."
+      },
+      {
+        "reference": "9:8",
+        "url": "https://biblehub.com/text/jeremiah/9-8.htm",
+        "use": "Written/traditional arrow-description contrast; distinguish slaughtering/deadly/passive forms from an ordinary shoot verb."
+      },
+      {
+        "reference": "9:8",
+        "url": "https://biblehub.com/hebrew/7819.htm",
+        "use": "Consult public-domain BDB/Strong lexical discussion of slaughter/beat and historical KJV shoot out. Retain qualified interpretation."
+      },
+      {
+        "reference": "15:11",
+        "url": "https://biblehub.com/text/jeremiah/15-11.htm",
+        "use": "The difficult verbal expression and its you object are not a separately verified remnant noun."
+      },
+      {
+        "reference": "15:11",
+        "url": "https://biblehub.com/hebrew/8281.htm",
+        "use": "Public-domain BDB discusses free/release, disputed strengthening/vexing and the nominal remnant interpretation. The page's generated lexical headline is inconsistent with its detailed lexicon; the underlying lexical discussion, not that headline, is used."
+      },
+      {
+        "reference": "5:8",
+        "url": "https://biblehub.com/text/jeremiah/5-8.htm",
+        "use": "Early-rising/morning versus lustful/eager interpretations of the difficult horse participle; no ordinary morning noun is inserted."
+      },
+      {
+        "reference": "5:10",
+        "url": "https://biblehub.com/text/jeremiah/5-10.htm",
+        "use": "Architectural walls/battlements versus vine rows/branches imagery; keep uncertainty explicit."
+      },
+      {
+        "reference": "6:2",
+        "url": "https://biblehub.com/text/jeremiah/6-2.htm",
+        "use": "KJV comparison reading versus cut-off/destroy interpretation of the difficult verb."
+      },
+      {
+        "reference": "6:7",
+        "url": "https://biblehub.com/text/jeremiah/6-7.htm",
+        "use": "KJV continual outflow versus welling/keeping-fresh/cool interpretations of the repeated water-source verb."
+      },
+      {
+        "reference": "6:9",
+        "url": "https://biblehub.com/text/jeremiah/6-9.htm",
+        "use": "Gleaning infinitive emphasis, grape-gatherer, over/upon preposition and baskets/branches interpretation."
+      },
+      {
+        "reference": "6:27",
+        "url": "https://biblehub.com/text/jeremiah/6-27.htm",
+        "use": "Watch-tower/fortress versus assayer/testing imagery before the refining verses."
+      },
+      {
+        "reference": "23:33–39",
+        "url": "https://biblehub.com/text/jeremiah/23-39.htm",
+        "use": "Compare written forget and carry-away wordplay; no source lemma substitution."
+      },
+      {
+        "reference": "23:33",
+        "url": "https://biblehub.com/text/jeremiah/23-33.htm",
+        "use": "Distinguish what burden from the alternate segmentation you are the burden."
+      },
+      {
+        "reference": "23:39",
+        "url": "https://biblehub.com/hebrew/5377.htm",
+        "use": "Compare lift/carry lexeme with the annotated infinitive."
+      },
+      {
+        "reference": "23:39",
+        "url": "https://biblehub.com/hebrew/5382.htm",
+        "use": "Consult public-domain BDB forget discussion including this infinitive and the carry-away alternative."
+      },
+      {
+        "reference": "43:12",
+        "url": "https://biblehub.com/hebrew/5844.htm",
+        "use": "Public-domain BDB wrap-oneself sense in the Egypt-as-garment image; preserve alternate stripping interpretation."
+      },
+      {
+        "reference": "43:12",
+        "url": "https://biblehub.com/text/jeremiah/43-12.htm",
+        "use": "Compare the two separately positioned wrap verbs."
+      },
+      {
+        "reference": "31:12",
+        "url": "https://biblehub.com/text/jeremiah/31-12.htm",
+        "use": "Distinguish KJV flow from the radiant interpretation of the same source form."
+      },
+      {
+        "reference": "46:20",
+        "url": "https://biblehub.com/hebrew/7171.htm",
+        "use": "Public-domain BDB marks the rare nipping/gadfly noun as dubious; retain qualified KJV destruction."
+      },
+      {
+        "reference": "46:25",
+        "url": "https://biblehub.com/text/jeremiah/46-25.htm",
+        "use": "Primary Amon proper name and No/Thebes, not a fabricated multitude noun or an English negative."
+      },
+      {
+        "reference": "44:19",
+        "url": "https://biblehub.com/hebrew/6087.htm",
+        "use": "Distinguish the form/fashion image sense from ordinary grief and from an ordinary worship verb."
+      },
+      {
+        "reference": "47:6",
+        "url": "https://biblehub.com/text/jeremiah/47-6.htm",
+        "use": "Compare directional translation of written al with the preserved negative primary annotation."
+      },
+      {
+        "reference": "48:9",
+        "url": "https://biblehub.com/hebrew/6731.htm",
+        "use": "Public-domain BDB explicitly marks wings interpretation of the rare noun as uncertain."
+      }
+    ],
+    "unavailable": [
+      {
+        "url": "https://netbible.org/bible/Jeremiah+10",
+        "reason": "Returned generic unrelated sample text; not used as Jeremiah evidence."
+      },
+      {
+        "url": "https://classic.net.bible.org/verse.php?book=Jer&chapter=10&verse=11",
+        "reason": "Database connection error; not used as source evidence."
+      }
+    ]
+  },
+  "reviewStatus": "Source-backed engineering adjudication; qualified independent human linguistic review remains outstanding before production and does not block continued development.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Disputed prophetic images and lexical senses retain passage-specific qualifications.",
+    "15:11 remnant and 46:25 multitude do not receive fabricated noun correspondences.",
+    "Primary morphology discrepancies are explicit; annotations and original tuples are not silently rewritten.",
+    "Literal correspondence is an engineering ownership classification; it does not mean every English word is a word-for-word translation.",
+    "Implicit grammatical words and interpretive or different-reading explanations remain distinct from unresolved occurrences, without fabricated gold."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded."
+}

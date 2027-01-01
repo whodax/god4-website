@@ -1,0 +1,3071 @@
+{
+  "acceptedBaseline": {
+    "runtime": "800a7b59a8e6d298534050b18b6cda078fc3284c",
+    "documentation": "495cfd7493c7fb116f1309f4f9f0e10da543d874",
+    "physicalAcceptance": {
+      "status": "Both Shell 117 Android checks passed, owner-confirmed in the Shell 118 instruction; do not repeat.",
+      "record": "https://github.com/whodax/god4-website/pull/131"
+    }
+  },
+  "reproducibleCompilerBase": "67ac6e4907069a02a2204a27614042b2c2cf8090",
+  "installedWitness": {
+    "name": "Westminster Leningrad Codex and Open Scriptures Hebrew Bible morphology",
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f",
+    "license": "Public-domain Masoretic text and CC BY 4.0 morphology",
+    "filesSha256": {
+      "Isa.xml": "ce039243b56e4de55b85a635f17343fe9cac7176123fbde5f72af623f9c8f0a5"
+    }
+  },
+  "positionedInputs": [
+    {
+      "name": "Open English Translation Literal Version v0.2.0",
+      "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+      "license": "https://openenglishtranslation.bible/About/Licence/",
+      "pins": "shell-105-kjv-oet-sources.json"
+    },
+    {
+      "name": "MACULA Hebrew and Cherith glosses",
+      "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+      "license": "https://github.com/Clear-Bible/macula-hebrew/blob/47db250bd55d0d8577f2a94fba114ef16c35b23c/LICENSE.md",
+      "pins": "shell-103-kjv-syntax-sources.json"
+    }
+  ],
+  "independentEnglishComparison": {
+    "name": "The Holy Scriptures: A New Translation (JPS 1917)",
+    "url": "https://jps.org/wp-content/uploads/2015/10/Tanakh1917.pdf",
+    "license": "Public domain",
+    "archivedExport": {
+      "url": "https://ebible.org/Scriptures/engjps_usfm.zip",
+      "sha256": "b4034f7ed8ade5c256431d286bb03d651d8a3690040c30c5fb011dd1f8ada807"
+    }
+  },
+  "jpsComparisonExportsSha256": {
+    "isaiah.json": "fc4df001744c3bc4991e680da13e3705ae832b500431d21a28b6593c49656cba"
+  },
+  "versification": {
+    "isaiah": [
+      "KJV 9:1 = Hebrew 8:23; KJV 9:2–21 = Hebrew 9:1–20.",
+      "KJV 63:19 is the first nine tokens of Hebrew 63:19; KJV 64:1 is its remaining seven tokens.",
+      "KJV 64:2–12 = Hebrew 64:1–11. Full source tuples and exact source slices verified for all 1,292 Reader verses."
+    ]
+  },
+  "comparisonCoverage": {
+    "isaiah": {
+      "verses": 1292,
+      "positionedOet": 1291,
+      "positionedMacula": 1228,
+      "missingOet": [
+        "44:14"
+      ],
+      "reason": "Exact OET witness comparison is not relaxed for the annotated tree word; MACULA and the complete pinned WLC sequence remain available."
+    }
+  },
+  "alternateReadings": {
+    "count": 32,
+    "sourceCases": 28,
+    "registry": "js/word-study/alignment.js",
+    "guards": "KJV edition, book/Reader reference, exact selected English text and offsets, installed token tuple and verse length; publication additionally guards the complete verse fingerprint.",
+    "records": {
+      "isaiah:3:15": [
+        {
+          "id": "wlc-isaiah-3-15-0-0-qere",
+          "position": 0,
+          "length": 10,
+          "installed": [
+            "מ/ל/כם",
+            null,
+            "HR/R/Sp2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "מַה",
+            "H4100",
+            "HTi",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              4,
+              "What"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L1173",
+            "revision": "3:15; source 3:15, Masoretic qere, MorphHB 23UCh",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-isaiah-3-15-0-1-qere",
+          "position": 0,
+          "length": 10,
+          "installed": [
+            "מ/ל/כם",
+            null,
+            "HR/R/Sp2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "לָּ/כֶם֙",
+            null,
+            "HR/Sp2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              5,
+              9,
+              "mean"
+            ],
+            [
+              10,
+              12,
+              "ye"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L1173",
+            "revision": "3:15; source 3:15, Masoretic qere, MorphHB 23jZZ",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:3:16": [
+        {
+          "id": "wlc-isaiah-3-16-8-0-qere",
+          "position": 8,
+          "length": 17,
+          "installed": [
+            "נטוות",
+            "H5186",
+            "HVqsfpa",
+            "hebrew"
+          ],
+          "alternate": [
+            "נְטוּי֣וֹת",
+            "H5186",
+            "HVqsfpa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              82,
+              91,
+              "stretched"
+            ],
+            [
+              92,
+              97,
+              "forth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L1186",
+            "revision": "3:16; source 3:16, Masoretic qere, MorphHB 234dp",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:5:29": [
+        {
+          "id": "wlc-isaiah-5-29-3-0-qere",
+          "position": 3,
+          "length": 11,
+          "installed": [
+            "ו/שאג",
+            "H7580",
+            "HC/Vqq3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יִשְׁאַ֨ג",
+            "H7580",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              38,
+              42,
+              "they"
+            ],
+            [
+              43,
+              48,
+              "shall"
+            ],
+            [
+              49,
+              53,
+              "roar"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L1794",
+            "revision": "5:29; source 5:29, Masoretic qere, MorphHB 23cpd",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:10:32": [
+        {
+          "id": "wlc-isaiah-10-32-7-0-qere",
+          "position": 7,
+          "length": 11,
+          "installed": [
+            "בית",
+            "H1004",
+            "HNcmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "בַּת",
+            "H1323",
+            "HNcfsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              91,
+              99,
+              "daughter"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L3398",
+            "revision": "10:32; source 10:32, Masoretic qere, MorphHB 231AV",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:16:3": [
+        {
+          "id": "wlc-isaiah-16-3-0-0-qere",
+          "position": 0,
+          "length": 14,
+          "installed": [
+            "הביאו",
+            "H935",
+            "HVhv2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הָבִ֤יאִי",
+            "H935",
+            "HVhv2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              4,
+              "Take"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L4564",
+            "revision": "16:3; source 16:3, Masoretic qere, MorphHB 23YrG",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:25:10": [
+        {
+          "id": "wlc-isaiah-25-10-11-0-qere",
+          "position": 11,
+          "length": 13,
+          "installed": [
+            "ב/מי",
+            "H1119",
+            "HR/Ncmpc",
+            "hebrew"
+          ],
+          "alternate": [
+            "בְּמ֥וֹ",
+            "H1119",
+            "HR",
+            "hebrew"
+          ],
+          "words": [
+            [
+              126,
+              129,
+              "for"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L6735",
+            "revision": "25:10; source 25:10, Masoretic qere, MorphHB 23E6M",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:28:15": [
+        {
+          "id": "wlc-isaiah-28-15-10-0-qere",
+          "position": 10,
+          "length": 22,
+          "installed": [
+            "שיט",
+            "H7885",
+            "HNcmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "שׁ֣וֹט",
+            "H7752",
+            "HNcmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              114,
+              121,
+              "scourge"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L7429",
+            "revision": "28:15; source 28:15, Masoretic qere, MorphHB 23VHs",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-isaiah-28-15-13-0-qere",
+          "position": 13,
+          "length": 22,
+          "installed": [
+            "עבר",
+            "H5674",
+            "HVqp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "יַֽעֲבֹר֙",
+            "H5674",
+            "HVqi3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              122,
+              127,
+              "shall"
+            ],
+            [
+              128,
+              132,
+              "pass"
+            ],
+            [
+              133,
+              140,
+              "through"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L7429",
+            "revision": "28:15; source 28:15, Masoretic qere, MorphHB 236WH",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:30:5": [
+        {
+          "id": "wlc-isaiah-30-5-1-0-qere",
+          "position": 1,
+          "length": 15,
+          "installed": [
+            "הבאיש",
+            "H887",
+            "HVhp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "הֹבִ֔ישׁ",
+            "H954",
+            "HVhp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              4,
+              "They"
+            ],
+            [
+              5,
+              9,
+              "were"
+            ],
+            [
+              14,
+              21,
+              "ashamed"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L8037",
+            "revision": "30:5; source 30:5, Masoretic qere, MorphHB 23ozE",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:32:7": [
+        {
+          "id": "wlc-isaiah-32-7-7-0-qere",
+          "position": 7,
+          "length": 13,
+          "installed": [
+            "ענוים",
+            "H6035",
+            "HAampa",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֲנִיִּים֙",
+            "H6041",
+            "HAampa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              88,
+              92,
+              "poor"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L8724",
+            "revision": "32:7; source 32:7, Masoretic qere, MorphHB 237qo",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:32:15": [
+        {
+          "id": "wlc-isaiah-32-15-8-0-qere",
+          "position": 8,
+          "length": 11,
+          "installed": [
+            "ו/כרמל",
+            "H3759",
+            "HC/Ncmsa",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/הַ/כַּרְמֶ֖ל",
+            "H3759",
+            "HC/Td/Ncmsa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              89,
+              92,
+              "and"
+            ],
+            [
+              93,
+              96,
+              "the"
+            ],
+            [
+              97,
+              105,
+              "fruitful"
+            ],
+            [
+              106,
+              111,
+              "field"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L8817",
+            "revision": "32:15; source 32:15, Masoretic qere, MorphHB 23N8o",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:37:30": [
+        {
+          "id": "wlc-isaiah-37-30-15-0-qere",
+          "position": 15,
+          "length": 17,
+          "installed": [
+            "ו/אכול",
+            "H398",
+            "HC/Vqa",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/אִכְל֥וּ",
+            "H398",
+            "HC/Vqv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              205,
+              208,
+              "and"
+            ],
+            [
+              209,
+              212,
+              "eat"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L10369",
+            "revision": "37:30; source 37:30, Masoretic qere, MorphHB 23SPW",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:39:2": [
+        {
+          "id": "wlc-isaiah-39-2-6-0-qere",
+          "position": 6,
+          "length": 35,
+          "installed": [
+            "נכת/ה",
+            "H5238",
+            "HNcfsc/Sp3fs",
+            "hebrew"
+          ],
+          "alternate": [
+            "נְכֹת֡/וֹ",
+            "H5238",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              60,
+              63,
+              "his"
+            ],
+            [
+              64,
+              72,
+              "precious"
+            ],
+            [
+              73,
+              79,
+              "things"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L10813",
+            "revision": "39:2; source 39:2, Masoretic qere, MorphHB 23X3B",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:41:23": [
+        {
+          "id": "wlc-isaiah-41-23-11-0-qere",
+          "position": 11,
+          "length": 13,
+          "installed": [
+            "ו/נרא",
+            "H7200",
+            "HC/Vqi1cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/נִרְאֶ֥ה",
+            "H7200",
+            "HC/Vqh1cp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              132,
+              135,
+              "and"
+            ],
+            [
+              136,
+              142,
+              "behold"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L11646",
+            "revision": "41:23; source 41:23, Masoretic qere, MorphHB 23BYD",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:42:20": [
+        {
+          "id": "wlc-isaiah-42-20-0-0-qere",
+          "position": 0,
+          "length": 8,
+          "installed": [
+            "ראית",
+            "H7200",
+            "HVqp2ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "רָא֥וֹת",
+            "H7200",
+            "HVqa",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              6,
+              "Seeing"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L11979",
+            "revision": "42:20; source 42:20, Masoretic qere, MorphHB 23yvx",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:45:2": [
+        {
+          "id": "wlc-isaiah-45-2-4-0-qere",
+          "position": 4,
+          "length": 11,
+          "installed": [
+            "אושר",
+            "H3474",
+            "HVhi1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֲיַשֵּׁ֑ר",
+            "H3474",
+            "HVpi1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              27,
+              31,
+              "make"
+            ],
+            [
+              51,
+              59,
+              "straight"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L12831",
+            "revision": "45:2; source 45:2, Masoretic qere, MorphHB 23woV",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:46:11": [
+        {
+          "id": "wlc-isaiah-46-11-6-0-qere",
+          "position": 6,
+          "length": 14,
+          "installed": [
+            "עצת/ו",
+            "H6098",
+            "HNcfsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "עֲצָתִ֑/י",
+            "H6098",
+            "HNcfsc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              62,
+              64,
+              "my"
+            ],
+            [
+              65,
+              72,
+              "counsel"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L13324",
+            "revision": "46:11; source 46:11, Masoretic qere, MorphHB 23a1F",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:49:6": [
+        {
+          "id": "wlc-isaiah-49-6-9-0-qere",
+          "position": 9,
+          "length": 20,
+          "installed": [
+            "ו/נצירי",
+            "H5336",
+            "HC/Aampc",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/נְצוּרֵ֥י",
+            "H5341",
+            "HC/Vqsmpc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              119,
+              128,
+              "preserved"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L13958",
+            "revision": "49:6; source 49:6, Masoretic qere, MorphHB 23PiS",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:49:13": [
+        {
+          "id": "wlc-isaiah-49-13-4-0-qere",
+          "position": 4,
+          "length": 13,
+          "installed": [
+            "יפצחו",
+            "H6476",
+            "HVqj3mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/פִצְח֥וּ",
+            "H6476",
+            "HC/Vqv2mp",
+            "hebrew"
+          ],
+          "words": [
+            [
+              41,
+              44,
+              "and"
+            ],
+            [
+              45,
+              50,
+              "break"
+            ],
+            [
+              51,
+              56,
+              "forth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L14069",
+            "revision": "49:13; source 49:13, Masoretic qere, MorphHB 23ruf",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:52:2": [
+        {
+          "id": "wlc-isaiah-52-2-5-0-qere",
+          "position": 5,
+          "length": 11,
+          "installed": [
+            "התפתחו",
+            "H6605",
+            "HVtv2mp",
+            "hebrew"
+          ],
+          "alternate": [
+            "הִֽתְפַּתְּחִי֙",
+            "H6605",
+            "HVtv2fs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              65,
+              70,
+              "loose"
+            ],
+            [
+              71,
+              78,
+              "thyself"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L14835",
+            "revision": "52:2; source 52:2, Masoretic qere, MorphHB 238eG",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:52:5": [
+        {
+          "id": "wlc-isaiah-52-5-2-0-qere",
+          "position": 2,
+          "length": 19,
+          "installed": [
+            "ל/י",
+            null,
+            "HR/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "מַה",
+            "H4100",
+            "HTi",
+            "hebrew"
+          ],
+          "words": [
+            [
+              15,
+              19,
+              "what"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L14873",
+            "revision": "52:5; source 52:5, Masoretic qere, MorphHB 23VCc",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-isaiah-52-5-2-1-qere",
+          "position": 2,
+          "length": 19,
+          "installed": [
+            "ל/י",
+            null,
+            "HR/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "לִּ/י",
+            null,
+            "HR/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              20,
+              24,
+              "have"
+            ],
+            [
+              25,
+              26,
+              "I"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L14873",
+            "revision": "52:5; source 52:5, Masoretic qere, MorphHB 23aeF",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        },
+        {
+          "id": "wlc-isaiah-52-5-10-0-qere",
+          "position": 10,
+          "length": 19,
+          "installed": [
+            "משל/ו",
+            "H4910",
+            "HVqrmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מֹשְׁלָ֤י/ו",
+            "H4910",
+            "HVqrmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              90,
+              94,
+              "they"
+            ],
+            [
+              95,
+              99,
+              "that"
+            ],
+            [
+              100,
+              104,
+              "rule"
+            ],
+            [
+              105,
+              109,
+              "over"
+            ],
+            [
+              110,
+              114,
+              "them"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L14873",
+            "revision": "52:5; source 52:5, Masoretic qere, MorphHB 23MNk",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:55:13": [
+        {
+          "id": "wlc-isaiah-55-13-4-0-qere",
+          "position": 4,
+          "length": 15,
+          "installed": [
+            "תחת",
+            "H8478",
+            "HR",
+            "hebrew"
+          ],
+          "alternate": [
+            "וְ/תַ֥חַת",
+            "H8478",
+            "HC/R",
+            "hebrew"
+          ],
+          "words": [
+            [
+              49,
+              52,
+              "and"
+            ],
+            [
+              53,
+              60,
+              "instead"
+            ],
+            [
+              61,
+              63,
+              "of"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L15616",
+            "revision": "55:13; source 55:13, Masoretic qere, MorphHB 23tZn",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:56:10": [
+        {
+          "id": "wlc-isaiah-56-10-0-0-qere",
+          "position": 0,
+          "length": 15,
+          "installed": [
+            "צפו",
+            "H6822",
+            "HVqp3cp",
+            "hebrew"
+          ],
+          "alternate": [
+            "צֹפָ֞י/ו",
+            "H6822",
+            "HVqrmpc/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              0,
+              3,
+              "His"
+            ],
+            [
+              4,
+              12,
+              "watchmen"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L15775",
+            "revision": "56:10; source 56:10, Masoretic qere, MorphHB 237Pb",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:60:21": [
+        {
+          "id": "wlc-isaiah-60-21-7-0-qere",
+          "position": 7,
+          "length": 11,
+          "installed": [
+            "מטע/ו",
+            "H4302",
+            "HNcmsc/Sp3ms",
+            "hebrew"
+          ],
+          "alternate": [
+            "מַטָּעַ֛/י",
+            "H4302",
+            "HNcmpc/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              94,
+              96,
+              "my"
+            ],
+            [
+              97,
+              105,
+              "planting"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L16933",
+            "revision": "60:21; source 60:21, Masoretic qere, MorphHB 23ML6",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:62:3": [
+        {
+          "id": "wlc-isaiah-62-3-5-0-qere",
+          "position": 5,
+          "length": 9,
+          "installed": [
+            "ו/צנוף",
+            "H6797",
+            "HC/Vqa",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/צְנִ֥יף",
+            "H6797",
+            "HC/Ncbsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              61,
+              64,
+              "and"
+            ],
+            [
+              73,
+              79,
+              "diadem"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L17177",
+            "revision": "62:3; source 62:3, Masoretic qere, MorphHB 23xrM",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:63:9": [
+        {
+          "id": "wlc-isaiah-63-9-2-0-qere",
+          "position": 2,
+          "length": 16,
+          "installed": [
+            "לא",
+            "H3808",
+            "HTn",
+            "hebrew"
+          ],
+          "alternate": [
+            "ל֣/וֹ",
+            null,
+            "HR/Sp3ms",
+            "hebrew"
+          ],
+          "words": [
+            [
+              24,
+              26,
+              "he"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L17435",
+            "revision": "63:9; source 63:9, Masoretic qere, MorphHB 23vWE",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:65:4": [
+        {
+          "id": "wlc-isaiah-65-4-7-0-qere",
+          "position": 7,
+          "length": 10,
+          "installed": [
+            "ו/פרק",
+            "H6564",
+            "HC/Ncmsc",
+            "hebrew"
+          ],
+          "alternate": [
+            "וּ/מְרַ֥ק",
+            "H4839",
+            "HC/Ncmsc",
+            "hebrew"
+          ],
+          "words": [
+            [
+              84,
+              87,
+              "and"
+            ],
+            [
+              88,
+              93,
+              "broth"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L17776",
+            "revision": "65:4; source 65:4, Masoretic qere, MorphHB 23b3J",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:65:7": [
+        {
+          "id": "wlc-isaiah-65-7-16-0-qere",
+          "position": 16,
+          "length": 18,
+          "installed": [
+            "על",
+            "H5921",
+            "HR",
+            "hebrew"
+          ],
+          "alternate": [
+            "אֶל",
+            "H413",
+            "HR",
+            "hebrew"
+          ],
+          "words": [
+            [
+              201,
+              205,
+              "into"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L17813",
+            "revision": "65:7; source 65:7, Masoretic qere, MorphHB 23WZc",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ],
+      "isaiah:44:24": [
+        {
+          "id": "wlc-isaiah-44-24-16-0-qere",
+          "position": 16,
+          "length": 17,
+          "installed": [
+            "את/י",
+            "H854",
+            "HR/Sp1cs",
+            "hebrew"
+          ],
+          "alternate": [
+            "מֵ/אִתִּֽ/י",
+            "H854",
+            "HR/R/Sp1cs",
+            "hebrew"
+          ],
+          "words": [
+            [
+              189,
+              191,
+              "by"
+            ],
+            [
+              192,
+              198,
+              "myself"
+            ]
+          ],
+          "source": {
+            "title": "Westminster Leningrad Codex (traditional reading)",
+            "reference": "https://github.com/openscriptures/morphhb/blob/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Isa.xml#L12744",
+            "revision": "44:24; source 44:24, Masoretic qere, MorphHB 23BvR",
+            "reviewedBy": "GOD4.us KJV book review"
+          }
+        }
+      ]
+    }
+  },
+  "reviewStatus": "Engineering source verification and occurrence adjudication; qualified independent human linguistic review outstanding as a production-release requirement, not a development blocker. No independent human approval is claimed.",
+  "historicalRegressionFailures": 73,
+  "uncertainties": [
+    "Isaiah 44:14 retains its exact small-letter XML segment and fingerprint; display alone removes recognized x-small markup, as for existing x-large markup.",
+    "Isaiah 44:24 retains the preceding written mi token with its installed H4325 metadata even though the written phrase can mean who was with me; traditional by myself uses a separately guarded reading. No water correspondence is fabricated.",
+    "Isaiah 38:20 retains the written first-person music ending and documents its missing suffix tag in the installed morphology.",
+    "Isaiah 53:3, 53:8, 53:10 and 66:5 explicitly distinguish grammatical or pronominal alternatives from the installed annotations.",
+    "Difficult poetry, technical vocabulary, animal/plant/gem identification, implied constructions and traditional readings retain passage-specific uncertainty notes.",
+    "OET, MACULA and JPS are source evidence, not independent human approval."
+  ],
+  "licensing": "Required runtime source attribution and public licensing notices remain served. Supplemental lexical senses use only the public-domain explanation field of the pinned Strong OSIS artifact; TWOT metadata is excluded.",
+  "traditionalReadingDispositions": [
+    {
+      "ref": "3:15",
+      "pos": 0,
+      "source": "Isa.3.15",
+      "installed": {
+        "surface": "מ/ל/כם",
+        "strongsNumber": null,
+        "morphology": "HR/R/Sp2mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "m/l",
+        "morph": "HR/R/Sp2mp",
+        "id": "231pD",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מַה",
+          "strongsNumber": "H4100",
+          "morphology": "HTi",
+          "language": "hebrew",
+          "lemma": "4100",
+          "morph": "HTi",
+          "id": "23UCh"
+        },
+        {
+          "surface": "לָּ/כֶם֙",
+          "strongsNumber": null,
+          "morphology": "HR/Sp2mp",
+          "language": "hebrew",
+          "lemma": "l",
+          "n": "1.1.0",
+          "morph": "HR/Sp2mp",
+          "id": "23jZZ"
+        }
+      ],
+      "english": "0:What 1:mean 2:ye 3:that 4:ye 5:beat 6:my 7:people 8:to 9:pieces 10:and 11:grind 12:the 13:faces 14:of 15:the 16:poor 17:saith 18:the 19:Lord 20:GOD 21:of 22:hosts",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "What is the interrogative in the traditional reading, which separates what from to you where the written form joins the elements. Mean ye expresses the traditional to you element of the Hebrew idiom what is it to you, here asking why the leaders crush the people. No separate Hebrew mean verb is asserted.",
+      "selectedIds": [
+        "wlc-isaiah-3-15-0-0-qere",
+        "wlc-isaiah-3-15-0-1-qere"
+      ]
+    },
+    {
+      "ref": "3:16",
+      "pos": 8,
+      "source": "Isa.3.16",
+      "installed": {
+        "surface": "נטוות",
+        "strongsNumber": "H5186",
+        "morphology": "HVqsfpa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5186",
+        "morph": "HVqsfpa",
+        "id": "23MVx",
+        "tokenIndex": 8,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "נְטוּי֣וֹת",
+          "strongsNumber": "H5186",
+          "morphology": "HVqsfpa",
+          "language": "hebrew",
+          "lemma": "5186",
+          "morph": "HVqsfpa",
+          "id": "234dp"
+        }
+      ],
+      "english": "0:Moreover 1:the 2:LORD 3:saith 4:Because 5:the 6:daughters 7:of 8:Zion 9:are 10:haughty 11:and 12:walk 13:with 14:stretched 15:forth 16:necks 17:and 18:wanton 19:eyes 20:walking 21:and 22:mincing 23:as 24:they 25:go 26:and 27:making 28:a 29:tinkling 30:with 31:their 32:feet",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Stretched forth describes the women’s outstretched necks; the traditional spelling preserves the same feminine plural participial form.",
+      "selectedIds": [
+        "wlc-isaiah-3-16-8-0-qere"
+      ]
+    },
+    {
+      "ref": "5:29",
+      "pos": 3,
+      "source": "Isa.5.29",
+      "installed": {
+        "surface": "ו/שאג",
+        "strongsNumber": "H7580",
+        "morphology": "HC/Vqq3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/7580",
+        "morph": "HC/Vqq3ms",
+        "id": "23yrZ",
+        "tokenIndex": 3,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "יִשְׁאַ֨ג",
+          "strongsNumber": "H7580",
+          "morphology": "HVqi3ms",
+          "language": "hebrew",
+          "lemma": "7580",
+          "morph": "HVqi3ms",
+          "id": "23cpd"
+        }
+      ],
+      "english": "0:Their 1:roaring 2:shall 3:be 4:like 5:a 6:lion 7:they 8:shall 9:roar 10:like 11:young 12:lions 13:yea 14:they 15:shall 16:roar 17:and 18:lay 19:hold 20:of 21:the 22:prey 23:and 24:shall 25:carry 26:it 27:away 28:safe 29:and 30:none 31:shall 32:deliver 33:it",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "They shall roar uses collective English for the advancing force. The traditional Hebrew predicate is singular imperfect, whereas the written form is perfect with a conjunction.",
+      "selectedIds": [
+        "wlc-isaiah-5-29-3-0-qere"
+      ]
+    },
+    {
+      "ref": "9:3",
+      "pos": 2,
+      "source": "Isa.9.2",
+      "installed": {
+        "surface": "לא",
+        "strongsNumber": "H3808",
+        "morphology": "HTn",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3808",
+        "morph": "HTn",
+        "id": "23qch",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "ל֖/וֹ",
+          "strongsNumber": null,
+          "morphology": "HR/Sp3ms",
+          "language": "hebrew",
+          "lemma": "l",
+          "n": "1.0",
+          "morph": "HR/Sp3ms",
+          "id": "23VmY"
+        }
+      ],
+      "english": "0:Thou 1:hast 2:multiplied 3:the 4:nation 5:and 6:not 7:increased 8:the 9:joy 10:they 11:joy 12:before 13:thee 14:according 15:to 16:the 17:joy 18:in 19:harvest 20:and 21:as 22:men 23:rejoice 24:when 25:they 26:divide 27:the 28:spoil",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Retain the written negative reflected by KJV not. The traditional to him reading is documented, not substituted.",
+      "selectedIds": []
+    },
+    {
+      "ref": "9:7",
+      "pos": 0,
+      "source": "Isa.9.6",
+      "installed": {
+        "surface": "ל/םרבה",
+        "strongsNumber": "H4766",
+        "morphology": "HR/Ncmsc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "l/4766",
+        "morph": "HR/Ncmsc",
+        "id": "23ssX",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "לְ/מַרְבֵּ֨ה",
+          "strongsNumber": "H4766",
+          "morphology": "HR/Ncmsc",
+          "language": "hebrew",
+          "lemma": "l/4766",
+          "morph": "HR/Ncmsc",
+          "id": "237TK"
+        }
+      ],
+      "english": "0:Of 1:the 2:increase 3:of 4:his 5:government 6:and 7:peace 8:there 9:shall 10:be 11:no 12:end 13:upon 14:the 15:throne 16:of 17:David 18:and 19:upon 20:his 21:kingdom 22:to 23:order 24:it 25:and 26:to 27:establish 28:it 29:with 30:judgment 31:and 32:with 33:justice 34:from 35:henceforth 36:even 37:for 38:ever 39:The 40:zeal 41:of 42:the 43:LORD 44:of 45:hosts 46:will 47:perform 48:this",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "10:6",
+      "pos": 11,
+      "source": "Isa.10.6",
+      "installed": {
+        "surface": "ו/ל/שימ/ו",
+        "strongsNumber": "H7760",
+        "morphology": "HC/R/Vqc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/l/7760 a",
+        "morph": "HC/R/Vqc/Sp3ms",
+        "id": "23e9Z",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וּ/לְ/שׂוּמ֥/וֹ",
+          "strongsNumber": "H7760",
+          "morphology": "HC/R/Vqc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "c/l/7760 a",
+          "morph": "HC/R/Vqc/Sp3ms",
+          "id": "23fc3"
+        }
+      ],
+      "english": "0:I 1:will 2:send 3:him 4:against 5:an 6:hypocritical 7:nation 8:and 9:against 10:the 11:people 12:of 13:my 14:wrath 15:will 16:I 17:give 18:him 19:a 20:charge 21:to 22:take 23:the 24:spoil 25:and 26:to 27:take 28:the 29:prey 30:and 31:to 32:tread 33:them 34:down 35:like 36:the 37:mire 38:of 39:the 40:streets",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "10:13",
+      "pos": 11,
+      "source": "Isa.10.13",
+      "installed": {
+        "surface": "ו/עתידתי/הם",
+        "strongsNumber": "H6264",
+        "morphology": "HC/Aampc/Sp3mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/6264",
+        "morph": "HC/Aampc/Sp3mp",
+        "id": "23H5x",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וַ/עֲתוּדֽוֹתֵי/הֶם֙",
+          "strongsNumber": "H6264",
+          "morphology": "HC/Aampc/Sp3mp",
+          "language": "hebrew",
+          "lemma": "c/6264",
+          "n": "0.1.0",
+          "morph": "HC/Aampc/Sp3mp",
+          "id": "23Lft"
+        }
+      ],
+      "english": "0:For 1:he 2:saith 3:By 4:the 5:strength 6:of 7:my 8:hand 9:I 10:have 11:done 12:it 13:and 14:by 15:my 16:wisdom 17:for 18:I 19:am 20:prudent 21:and 22:I 23:have 24:removed 25:the 26:bounds 27:of 28:the 29:people 30:and 31:have 32:robbed 33:their 34:treasures 35:and 36:I 37:have 38:put 39:down 40:the 41:inhabitants 42:like 43:a 44:valiant 45:man",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "10:32",
+      "pos": 7,
+      "source": "Isa.10.32",
+      "installed": {
+        "surface": "בית",
+        "strongsNumber": "H1004",
+        "morphology": "HNcmsc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "1004 b",
+        "morph": "HNcmsc",
+        "id": "23RAc",
+        "tokenIndex": 7,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "בַּת",
+          "strongsNumber": "H1323",
+          "morphology": "HNcfsc",
+          "language": "hebrew",
+          "lemma": "1323",
+          "morph": "HNcfsc",
+          "id": "231AV"
+        }
+      ],
+      "english": "0:As 1:yet 2:shall 3:he 4:remain 5:at 6:Nob 7:that 8:day 9:he 10:shall 11:shake 12:his 13:hand 14:against 15:the 16:mount 17:of 18:the 19:daughter 20:of 21:Zion 22:the 23:hill 24:of 25:Jerusalem",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Daughter is the traditional bat reading in daughter of Zion; the written noun is house.",
+      "selectedIds": [
+        "wlc-isaiah-10-32-7-0-qere"
+      ]
+    },
+    {
+      "ref": "12:5",
+      "pos": 5,
+      "source": "Isa.12.5",
+      "installed": {
+        "surface": "מידעת",
+        "strongsNumber": "H3045",
+        "morphology": "HVPsfsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3045",
+        "morph": "HVPsfsa",
+        "id": "23ESF",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מוּדַ֥עַת",
+          "strongsNumber": "H3045",
+          "morphology": "HVHsfsa",
+          "language": "hebrew",
+          "lemma": "3045",
+          "morph": "HVHsfsa",
+          "id": "234Rb"
+        }
+      ],
+      "english": "0:Sing 1:unto 2:the 3:LORD 4:for 5:he 6:hath 7:done 8:excellent 9:things 10:this 11:is 12:known 13:in 14:all 15:the 16:earth",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Known is compatible with both passive stems; retain the primary written Pual and document the traditional Hophal.",
+      "selectedIds": []
+    },
+    {
+      "ref": "13:16",
+      "pos": 6,
+      "source": "Isa.13.16",
+      "installed": {
+        "surface": "תשגלנה",
+        "strongsNumber": "H7693",
+        "morphology": "HVNi3fp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "7693",
+        "morph": "HVNi3fp",
+        "id": "231pu",
+        "tokenIndex": 6,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "תִּשָּׁכַֽבְנָה",
+          "strongsNumber": "H7901",
+          "morphology": "HVNi3fp",
+          "language": "hebrew",
+          "lemma": "7901",
+          "n": "0",
+          "morph": "HVNi3fp",
+          "id": "23fNB"
+        }
+      ],
+      "english": "0:Their 1:children 2:also 3:shall 4:be 5:dashed 6:to 7:pieces 8:before 9:their 10:eyes 11:their 12:houses 13:shall 14:be 15:spoiled 16:and 17:their 18:wives 19:ravished",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "KJV ravished is supported by the written sexual-violence verb; the traditional reading uses the euphemistic lie with verb.",
+      "selectedIds": []
+    },
+    {
+      "ref": "16:3",
+      "pos": 0,
+      "source": "Isa.16.3",
+      "installed": {
+        "surface": "הביאו",
+        "strongsNumber": "H935",
+        "morphology": "HVhv2mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "935",
+        "morph": "HVhv2mp",
+        "id": "23LXv",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הָבִ֤יאִי",
+          "strongsNumber": "H935",
+          "morphology": "HVhv2fs",
+          "language": "hebrew",
+          "lemma": "935",
+          "morph": "HVhv2fs",
+          "id": "23YrG"
+        }
+      ],
+      "english": "0:Take 1:counsel 2:execute 3:judgment 4:make 5:thy 6:shadow 7:as 8:the 9:night 10:in 11:the 12:midst 13:of 14:the 15:noonday 16:hide 17:the 18:outcasts 19:bewray 20:not 21:him 22:that 23:wandereth",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Take addresses personified Moab in the traditional feminine singular imperative; the written imperative is plural.",
+      "selectedIds": [
+        "wlc-isaiah-16-3-0-0-qere"
+      ]
+    },
+    {
+      "ref": "18:4",
+      "pos": 5,
+      "source": "Isa.18.4",
+      "installed": {
+        "surface": "אשקוטה",
+        "strongsNumber": "H8252",
+        "morphology": "HVqh1cs",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "8252",
+        "morph": "HVqh1cs",
+        "id": "23ywr",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "אֶשְׁקֳטָ֖ה",
+          "strongsNumber": "H8252",
+          "morphology": "HVqh1cs",
+          "language": "hebrew",
+          "lemma": "8252",
+          "n": "1.0",
+          "morph": "HVqh1cs",
+          "id": "23oym"
+        }
+      ],
+      "english": "0:For 1:so 2:the 3:LORD 4:said 5:unto 6:me 7:I 8:will 9:take 10:my 11:rest 12:and 13:I 14:will 15:consider 16:in 17:my 18:dwelling 19:place 20:like 21:a 22:clear 23:heat 24:upon 25:herbs 26:and 27:like 28:a 29:cloud 30:of 31:dew 32:in 33:the 34:heat 35:of 36:harvest",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "23:12",
+      "pos": 9,
+      "source": "Isa.23.12",
+      "installed": {
+        "surface": "כתיים",
+        "strongsNumber": "H3794",
+        "morphology": "HNp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3794",
+        "morph": "HNp",
+        "id": "23Qpi",
+        "tokenIndex": 9,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "כִּתִּים֙",
+          "strongsNumber": "H3794",
+          "morphology": "HNp",
+          "language": "hebrew",
+          "lemma": "3794",
+          "n": "0.1.0",
+          "morph": "HNp",
+          "id": "23p6Q"
+        }
+      ],
+      "english": "0:And 1:he 2:said 3:Thou 4:shalt 5:no 6:more 7:rejoice 8:O 9:thou 10:oppressed 11:virgin 12:daughter 13:of 14:Zidon 15:arise 16:pass 17:over 18:to 19:Chittim 20:there 21:also 22:shalt 23:thou 24:have 25:no 26:rest",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "23:13",
+      "pos": 11,
+      "source": "Isa.23.13",
+      "installed": {
+        "surface": "בחיני/ו",
+        "strongsNumber": "H971",
+        "morphology": "HNcmpc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "971",
+        "morph": "HNcmpc/Sp3ms",
+        "id": "239MH",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "בַחוּנָ֗י/ו",
+          "strongsNumber": "H971",
+          "morphology": "HNcmpc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "971",
+          "n": "0.1.1",
+          "morph": "HNcmpc/Sp3ms",
+          "id": "23k2Q"
+        }
+      ],
+      "english": "0:Behold 1:the 2:land 3:of 4:the 5:Chaldeans 6:this 7:people 8:was 9:not 10:till 11:the 12:Assyrian 13:founded 14:it 15:for 16:them 17:that 18:dwell 19:in 20:the 21:wilderness 22:they 23:set 24:up 25:the 26:towers 27:thereof 28:they 29:raised 30:up 31:the 32:palaces 33:thereof 34:and 35:he 36:brought 37:it 38:to 39:ruin",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "25:10",
+      "pos": 11,
+      "source": "Isa.25.10",
+      "installed": {
+        "surface": "ב/מי",
+        "strongsNumber": "H1119",
+        "morphology": "HR/Ncmpc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "b/1119",
+        "morph": "HR/Ncmpc",
+        "id": "23gMf",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "בְּמ֥וֹ",
+          "strongsNumber": "H1119",
+          "morphology": "HR",
+          "language": "hebrew",
+          "lemma": "1119",
+          "morph": "HR",
+          "id": "23E6M"
+        }
+      ],
+      "english": "0:For 1:in 2:this 3:mountain 4:shall 5:the 6:hand 7:of 8:the 9:LORD 10:rest 11:and 12:Moab 13:shall 14:be 15:trodden 16:down 17:under 18:him 19:even 20:as 21:straw 22:is 23:trodden 24:down 25:for 26:the 27:dunghill",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "For renders the traditional preposition bemo, in or at, before the dung-heap image. The written form is divided differently.",
+      "selectedIds": [
+        "wlc-isaiah-25-10-11-0-qere"
+      ]
+    },
+    {
+      "ref": "26:20",
+      "pos": 5,
+      "source": "Isa.26.20",
+      "installed": {
+        "surface": "דלתי/ך",
+        "strongsNumber": "H1817",
+        "morphology": "HNcfpc/Sp2ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "1817 b",
+        "morph": "HNcfpc/Sp2ms",
+        "id": "23s1q",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "דְּלָתְ/ךָ֖",
+          "strongsNumber": "H1817",
+          "morphology": "HNcfsc/Sp2ms",
+          "language": "hebrew",
+          "lemma": "1817 b",
+          "n": "1.0",
+          "morph": "HNcfsc/Sp2ms",
+          "id": "23L75"
+        }
+      ],
+      "english": "0:Come 1:my 2:people 3:enter 4:thou 5:into 6:thy 7:chambers 8:and 9:shut 10:thy 11:doors 12:about 13:thee 14:hide 15:thyself 16:as 17:it 18:were 19:for 20:a 21:little 22:moment 23:until 24:the 25:indignation 26:be 27:overpast",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "KJV plural doors agrees with the written plural; the traditional reading is singular.",
+      "selectedIds": []
+    },
+    {
+      "ref": "26:20",
+      "pos": 11,
+      "source": "Isa.26.20",
+      "installed": {
+        "surface": "יעבור",
+        "strongsNumber": "H5674",
+        "morphology": "HVqi3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5674 a",
+        "morph": "HVqi3ms",
+        "id": "23bm3",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "יַעֲבָר",
+          "strongsNumber": "H5674",
+          "morphology": "HVqi3ms",
+          "language": "hebrew",
+          "lemma": "5674 a",
+          "morph": "HVqi3ms",
+          "id": "23X1G"
+        }
+      ],
+      "english": "0:Come 1:my 2:people 3:enter 4:thou 5:into 6:thy 7:chambers 8:and 9:shut 10:thy 11:doors 12:about 13:thee 14:hide 15:thyself 16:as 17:it 18:were 19:for 20:a 21:little 22:moment 23:until 24:the 25:indignation 26:be 27:overpast",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "28:15",
+      "pos": 10,
+      "source": "Isa.28.15",
+      "installed": {
+        "surface": "שיט",
+        "strongsNumber": "H7885",
+        "morphology": "HNcmsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "7885",
+        "morph": "HNcmsa",
+        "id": "23q9y",
+        "tokenIndex": 10,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "שׁ֣וֹט",
+          "strongsNumber": "H7752",
+          "morphology": "HNcmsa",
+          "language": "hebrew",
+          "lemma": "7752",
+          "morph": "HNcmsa",
+          "id": "23VHs"
+        }
+      ],
+      "english": "0:Because 1:ye 2:have 3:said 4:We 5:have 6:made 7:a 8:covenant 9:with 10:death 11:and 12:with 13:hell 14:are 15:we 16:at 17:agreement 18:when 19:the 20:overflowing 21:scourge 22:shall 23:pass 24:through 25:it 26:shall 27:not 28:come 29:unto 30:us 31:for 32:we 33:have 34:made 35:lies 36:our 37:refuge 38:and 39:under 40:falsehood 41:have 42:we 43:hid 44:ourselves",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Scourge follows the traditional noun shot in the overflowing-scourge image; the written noun differs in spelling and lexical annotation.",
+      "selectedIds": [
+        "wlc-isaiah-28-15-10-0-qere"
+      ]
+    },
+    {
+      "ref": "28:15",
+      "pos": 13,
+      "source": "Isa.28.15",
+      "installed": {
+        "surface": "עבר",
+        "strongsNumber": "H5674",
+        "morphology": "HVqp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5674 a",
+        "morph": "HVqp3ms",
+        "id": "23BF8",
+        "tokenIndex": 13,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "יַֽעֲבֹר֙",
+          "strongsNumber": "H5674",
+          "morphology": "HVqi3ms",
+          "language": "hebrew",
+          "lemma": "5674 a",
+          "n": "0.1.0",
+          "morph": "HVqi3ms",
+          "id": "236WH"
+        }
+      ],
+      "english": "0:Because 1:ye 2:have 3:said 4:We 5:have 6:made 7:a 8:covenant 9:with 10:death 11:and 12:with 13:hell 14:are 15:we 16:at 17:agreement 18:when 19:the 20:overflowing 21:scourge 22:shall 23:pass 24:through 25:it 26:shall 27:not 28:come 29:unto 30:us 31:for 32:we 33:have 34:made 35:lies 36:our 37:refuge 38:and 39:under 40:falsehood 41:have 42:we 43:hid 44:ourselves",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Shall pass through follows the traditional imperfect passing predicate rather than the written perfect form.",
+      "selectedIds": [
+        "wlc-isaiah-28-15-13-0-qere"
+      ]
+    },
+    {
+      "ref": "29:11",
+      "pos": 12,
+      "source": "Isa.29.11",
+      "installed": {
+        "surface": "ה/ספר",
+        "strongsNumber": "H5612",
+        "morphology": "HTd/Ncmsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "d/5612 a",
+        "morph": "HTd/Ncmsa",
+        "id": "23o7T",
+        "tokenIndex": 12,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "סֵ֛פֶר",
+          "strongsNumber": "H5612",
+          "morphology": "HNcmsa",
+          "language": "hebrew",
+          "lemma": "5612 a",
+          "n": "1.0.0",
+          "morph": "HNcmsa",
+          "id": "238B7"
+        }
+      ],
+      "english": "0:And 1:the 2:vision 3:of 4:all 5:is 6:become 7:unto 8:you 9:as 10:the 11:words 12:of 13:a 14:book 15:that 16:is 17:sealed 18:which 19:men 20:deliver 21:to 22:one 23:that 24:is 25:learned 26:saying 27:Read 28:this 29:I 30:pray 31:thee 32:and 33:he 34:saith 35:I 36:cannot 37:for 38:it 39:is 40:sealed",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "KJV learned renders knowing writing/book as a complete phrase. The traditional omission of the article does not require a new correspondence.",
+      "selectedIds": []
+    },
+    {
+      "ref": "30:5",
+      "pos": 1,
+      "source": "Isa.30.5",
+      "installed": {
+        "surface": "הבאיש",
+        "strongsNumber": "H887",
+        "morphology": "HVhp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "887",
+        "morph": "HVhp3ms",
+        "id": "239CS",
+        "tokenIndex": 1,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הֹבִ֔ישׁ",
+          "strongsNumber": "H954",
+          "morphology": "HVhp3ms",
+          "language": "hebrew",
+          "lemma": "954",
+          "n": "1.1",
+          "morph": "HVhp3ms",
+          "id": "23ozE"
+        }
+      ],
+      "english": "0:They 1:were 2:all 3:ashamed 4:of 5:a 6:people 7:that 8:could 9:not 10:profit 11:them 12:nor 13:be 14:an 15:help 16:nor 17:profit 18:but 19:a 20:shame 21:and 22:also 23:a 24:reproach",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "They were ashamed follows the traditional shame root. English uses a collective plural; the written source has the different stench or disgrace root.",
+      "selectedIds": [
+        "wlc-isaiah-30-5-1-0-qere"
+      ]
+    },
+    {
+      "ref": "30:32",
+      "pos": 14,
+      "source": "Isa.30.32",
+      "installed": {
+        "surface": "ב/ה",
+        "strongsNumber": null,
+        "morphology": "HR/Sp3fs",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "b",
+        "morph": "HR/Sp3fs",
+        "id": "23VTn",
+        "tokenIndex": 14,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "בָּֽ/ם",
+          "strongsNumber": null,
+          "morphology": "HR/Sp3mp",
+          "language": "hebrew",
+          "lemma": "b",
+          "n": "0",
+          "morph": "HR/Sp3mp",
+          "id": "231Ff"
+        }
+      ],
+      "english": "0:And 1:in 2:every 3:place 4:where 5:the 6:grounded 7:staff 8:shall 9:pass 10:which 11:the 12:LORD 13:shall 14:lay 15:upon 16:him 17:it 18:shall 19:be 20:with 21:tabrets 22:and 23:harps 24:and 25:in 26:battles 27:of 28:shaking 29:will 30:he 31:fight 32:with 33:it",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "KJV it agrees with the written singular suffix; the traditional suffix is plural them.",
+      "selectedIds": []
+    },
+    {
+      "ref": "30:33",
+      "pos": 5,
+      "source": "Isa.30.33",
+      "installed": {
+        "surface": "הוא",
+        "strongsNumber": "H1931",
+        "morphology": "HPp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "1931",
+        "morph": "HPp3ms",
+        "id": "23ShE",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הִ֛יא",
+          "strongsNumber": "H1931",
+          "morphology": "HPp3fs",
+          "language": "hebrew",
+          "lemma": "1931",
+          "n": "1.0.0",
+          "morph": "HPp3fs",
+          "id": "23xk4"
+        }
+      ],
+      "english": "0:For 1:Tophet 2:is 3:ordained 4:of 5:old 6:yea 7:for 8:the 9:king 10:it 11:is 12:prepared 13:he 14:hath 15:made 16:it 17:deep 18:and 19:large 20:the 21:pile 22:thereof 23:is 24:fire 25:and 26:much 27:wood 28:the 29:breath 30:of 31:the 32:LORD 33:like 34:a 35:stream 36:of 37:brimstone 38:doth 39:kindle 40:it",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "English it does not distinguish the written masculine and traditional feminine pronouns.",
+      "selectedIds": []
+    },
+    {
+      "ref": "32:7",
+      "pos": 7,
+      "source": "Isa.32.7",
+      "installed": {
+        "surface": "ענוים",
+        "strongsNumber": "H6035",
+        "morphology": "HAampa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6035",
+        "morph": "HAampa",
+        "id": "23Nac",
+        "tokenIndex": 7,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "עֲנִיִּים֙",
+          "strongsNumber": "H6041",
+          "morphology": "HAampa",
+          "language": "hebrew",
+          "lemma": "6041",
+          "n": "0.1.0",
+          "morph": "HAampa",
+          "id": "237qo"
+        }
+      ],
+      "english": "0:The 1:instruments 2:also 3:of 4:the 5:churl 6:are 7:evil 8:he 9:deviseth 10:wicked 11:devices 12:to 13:destroy 14:the 15:poor 16:with 17:lying 18:words 19:even 20:when 21:the 22:needy 23:speaketh 24:right",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Poor follows the traditional adjective for materially afflicted or poor people; the written adjective is commonly rendered humble or meek.",
+      "selectedIds": [
+        "wlc-isaiah-32-7-7-0-qere"
+      ]
+    },
+    {
+      "ref": "32:15",
+      "pos": 8,
+      "source": "Isa.32.15",
+      "installed": {
+        "surface": "ו/כרמל",
+        "strongsNumber": "H3759",
+        "morphology": "HC/Ncmsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/3759",
+        "morph": "HC/Ncmsa",
+        "id": "23X8a",
+        "tokenIndex": 8,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וְ/הַ/כַּרְמֶ֖ל",
+          "strongsNumber": "H3759",
+          "morphology": "HC/Td/Ncmsa",
+          "language": "hebrew",
+          "lemma": "c/d/3759",
+          "n": "0.0",
+          "morph": "HC/Td/Ncmsa",
+          "id": "23N8o"
+        }
+      ],
+      "english": "0:Until 1:the 2:spirit 3:be 4:poured 5:upon 6:us 7:from 8:on 9:high 10:and 11:the 12:wilderness 13:be 14:a 15:fruitful 16:field 17:and 18:the 19:fruitful 20:field 21:be 22:counted 23:for 24:a 25:forest",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And the fruitful field includes the conjunction and definite article explicitly present in the traditional reading; the written noun lacks that article.",
+      "selectedIds": [
+        "wlc-isaiah-32-15-8-0-qere"
+      ]
+    },
+    {
+      "ref": "36:12",
+      "pos": 20,
+      "source": "Isa.36.12",
+      "installed": {
+        "surface": "חראי/הם",
+        "strongsNumber": "H2716",
+        "morphology": "HNcmpc/Sp3mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "2716",
+        "morph": "HNcmpc/Sp3mp",
+        "id": "23r46",
+        "tokenIndex": 20,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "צוֹאָתָ֗/ם",
+          "strongsNumber": "H6675",
+          "morphology": "HNcfsc/Sp3mp",
+          "language": "hebrew",
+          "lemma": "6675",
+          "n": "0.0.1",
+          "morph": "HNcfsc/Sp3mp",
+          "id": "233dV"
+        }
+      ],
+      "english": "0:But 1:Rabshakeh 2:said 3:Hath 4:my 5:master 6:sent 7:me 8:to 9:thy 10:master 11:and 12:to 13:thee 14:to 15:speak 16:these 17:words 18:hath 19:he 20:not 21:sent 22:me 23:to 24:the 25:men 26:that 27:sit 28:upon 29:the 30:wall 31:that 32:they 33:may 34:eat 35:their 36:own 37:dung 38:and 39:drink 40:their 41:own 42:piss 43:with 44:you",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Retain the written excrement noun; KJV dung does not require substituting the traditional alternate noun.",
+      "selectedIds": []
+    },
+    {
+      "ref": "36:12",
+      "pos": 23,
+      "source": "Isa.36.12",
+      "installed": {
+        "surface": "שיני/הם",
+        "strongsNumber": "H7890",
+        "morphology": "HNcmpc/Sp3mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "7890",
+        "morph": "HNcmpc/Sp3mp",
+        "id": "23AnP",
+        "tokenIndex": 23,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מֵימֵ֥י",
+          "strongsNumber": "H4325",
+          "morphology": "HNcmpc",
+          "language": "hebrew",
+          "lemma": "4325",
+          "morph": "HNcmpc",
+          "id": "23Qsw"
+        },
+        {
+          "surface": "רַגְלֵי/הֶ֖ם",
+          "strongsNumber": "H7272",
+          "morphology": "HNcfdc/Sp3mp",
+          "language": "hebrew",
+          "lemma": "7272",
+          "n": "0.0",
+          "morph": "HNcfdc/Sp3mp",
+          "id": "23CF2"
+        }
+      ],
+      "english": "0:But 1:Rabshakeh 2:said 3:Hath 4:my 5:master 6:sent 7:me 8:to 9:thy 10:master 11:and 12:to 13:thee 14:to 15:speak 16:these 17:words 18:hath 19:he 20:not 21:sent 22:me 23:to 24:the 25:men 26:that 27:sit 28:upon 29:the 30:wall 31:that 32:they 33:may 34:eat 35:their 36:own 37:dung 38:and 39:drink 40:their 41:own 42:piss 43:with 44:you",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Retain the written direct urine noun. The traditional two-word waters of their feet is recorded without collapsing it into a fabricated single source token.",
+      "selectedIds": []
+    },
+    {
+      "ref": "37:30",
+      "pos": 15,
+      "source": "Isa.37.30",
+      "installed": {
+        "surface": "ו/אכול",
+        "strongsNumber": "H398",
+        "morphology": "HC/Vqa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/398",
+        "morph": "HC/Vqa",
+        "id": "23vVb",
+        "tokenIndex": 15,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וְ/אִכְל֥וּ",
+          "strongsNumber": "H398",
+          "morphology": "HC/Vqv2mp",
+          "language": "hebrew",
+          "lemma": "c/398",
+          "morph": "HC/Vqv2mp",
+          "id": "23SPW"
+        }
+      ],
+      "english": "0:And 1:this 2:shall 3:be 4:a 5:sign 6:unto 7:thee 8:Ye 9:shall 10:eat 11:this 12:year 13:such 14:as 15:groweth 16:of 17:itself 18:and 19:the 20:second 21:year 22:that 23:which 24:springeth 25:of 26:the 27:same 28:and 29:in 30:the 31:third 32:year 33:sow 34:ye 35:and 36:reap 37:and 38:plant 39:vineyards 40:and 41:eat 42:the 43:fruit 44:thereof",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And eat is explicitly a plural imperative in the traditional reading. The written infinitive can also carry command force.",
+      "selectedIds": [
+        "wlc-isaiah-37-30-15-0-qere"
+      ]
+    },
+    {
+      "ref": "39:2",
+      "pos": 6,
+      "source": "Isa.39.2",
+      "installed": {
+        "surface": "נכת/ה",
+        "strongsNumber": "H5238",
+        "morphology": "HNcfsc/Sp3fs",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5238",
+        "morph": "HNcfsc/Sp3fs",
+        "id": "23Dza",
+        "tokenIndex": 6,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "נְכֹת֡/וֹ",
+          "strongsNumber": "H5238",
+          "morphology": "HNcfsc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "5238",
+          "n": "1.1.1.2",
+          "morph": "HNcfsc/Sp3ms",
+          "id": "23X3B"
+        }
+      ],
+      "english": "0:And 1:Hezekiah 2:was 3:glad 4:of 5:them 6:and 7:shewed 8:them 9:the 10:house 11:of 12:his 13:precious 14:things 15:the 16:silver 17:and 18:the 19:gold 20:and 21:the 22:spices 23:and 24:the 25:precious 26:ointment 27:and 28:all 29:the 30:house 31:of 32:his 33:armour 34:and 35:all 36:that 37:was 38:found 39:in 40:his 41:treasures 42:there 43:was 44:nothing 45:in 46:his 47:house 48:nor 49:in 50:all 51:his 52:dominion 53:that 54:Hezekiah 55:shewed 56:them 57:not",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "His precious things renders the noun for treasured spices or valuables with the traditional masculine possessive suffix; the written suffix is feminine.",
+      "selectedIds": [
+        "wlc-isaiah-39-2-6-0-qere"
+      ]
+    },
+    {
+      "ref": "41:23",
+      "pos": 11,
+      "source": "Isa.41.23",
+      "installed": {
+        "surface": "ו/נרא",
+        "strongsNumber": "H7200",
+        "morphology": "HC/Vqi1cp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/7200",
+        "morph": "HC/Vqi1cp",
+        "id": "23M1s",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וְ/נִרְאֶ֥ה",
+          "strongsNumber": "H7200",
+          "morphology": "HC/Vqh1cp",
+          "language": "hebrew",
+          "lemma": "c/7200",
+          "morph": "HC/Vqh1cp",
+          "id": "23BYD"
+        }
+      ],
+      "english": "0:Shew 1:the 2:things 3:that 4:are 5:to 6:come 7:hereafter 8:that 9:we 10:may 11:know 12:that 13:ye 14:are 15:gods 16:yea 17:do 18:good 19:or 20:do 21:evil 22:that 23:we 24:may 25:be 26:dismayed 27:and 28:behold 29:it 30:together",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And behold continues the first-person seeing clause, with the traditional cohortative form expressing let us see.",
+      "selectedIds": [
+        "wlc-isaiah-41-23-11-0-qere"
+      ]
+    },
+    {
+      "ref": "42:20",
+      "pos": 0,
+      "source": "Isa.42.20",
+      "installed": {
+        "surface": "ראית",
+        "strongsNumber": "H7200",
+        "morphology": "HVqp2ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "7200",
+        "morph": "HVqp2ms",
+        "id": "23YHd",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "רָא֥וֹת",
+          "strongsNumber": "H7200",
+          "morphology": "HVqa",
+          "language": "hebrew",
+          "lemma": "7200",
+          "morph": "HVqa",
+          "id": "23yvx"
+        }
+      ],
+      "english": "0:Seeing 1:many 2:things 3:but 4:thou 5:observest 6:not 7:opening 8:the 9:ears 10:but 11:he 12:heareth 13:not",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Seeing follows the traditional infinitive; the written form is a second-person perfect you have seen.",
+      "selectedIds": [
+        "wlc-isaiah-42-20-0-0-qere"
+      ]
+    },
+    {
+      "ref": "42:24",
+      "pos": 2,
+      "source": "Isa.42.24",
+      "installed": {
+        "surface": "ל/משוסה",
+        "strongsNumber": "H4882",
+        "morphology": "HR/Ncfsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "l/4882",
+        "morph": "HR/Ncfsa",
+        "id": "23aQ8",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "לִ/מְשִׁסָּ֧ה",
+          "strongsNumber": "H4933",
+          "morphology": "HR/Ncfsa",
+          "language": "hebrew",
+          "lemma": "l/4933",
+          "morph": "HR/Ncfsa",
+          "id": "23oUN"
+        }
+      ],
+      "english": "0:Who 1:gave 2:Jacob 3:for 4:a 5:spoil 6:and 7:Israel 8:to 9:the 10:robbers 11:did 12:not 13:the 14:LORD 15:he 16:against 17:whom 18:we 19:have 20:sinned 21:for 22:they 23:would 24:not 25:walk 26:in 27:his 28:ways 29:neither 30:were 31:they 32:obedient 33:unto 34:his 35:law",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Both written and traditional noun forms denote spoil or plunder; retain the written noun.",
+      "selectedIds": []
+    },
+    {
+      "ref": "44:17",
+      "pos": 4,
+      "source": "Isa.44.17",
+      "installed": {
+        "surface": "יסגוד",
+        "strongsNumber": "H5456",
+        "morphology": "HVqi3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5456",
+        "morph": "HVqi3ms",
+        "id": "23mdJ",
+        "tokenIndex": 4,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "יִסְגָּד",
+          "strongsNumber": "H5456",
+          "morphology": "HVqi3ms",
+          "language": "hebrew",
+          "lemma": "5456",
+          "morph": "HVqi3ms",
+          "id": "23ZkF"
+        }
+      ],
+      "english": "0:And 1:the 2:residue 3:thereof 4:he 5:maketh 6:a 7:god 8:even 9:his 10:graven 11:image 12:he 13:falleth 14:down 15:unto 16:it 17:and 18:worshippeth 19:it 20:and 21:prayeth 22:unto 23:it 24:and 25:saith 26:Deliver 27:me 28:for 29:thou 30:art 31:my 32:god",
+      "disposition": "Orthographic traditional variant; written lexical and grammatical correspondence retained",
+      "explanation": "Written and traditional records have the same lemma and grammatical analysis; English does not distinguish the orthography.",
+      "selectedIds": []
+    },
+    {
+      "ref": "44:24",
+      "pos": 16,
+      "source": "Isa.44.24",
+      "installed": {
+        "surface": "את/י",
+        "strongsNumber": "H854",
+        "morphology": "HR/Sp1cs",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "854",
+        "morph": "HR/Sp1cs",
+        "id": "23yH3",
+        "tokenIndex": 16,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מֵ/אִתִּֽ/י",
+          "strongsNumber": "H854",
+          "morphology": "HR/R/Sp1cs",
+          "language": "hebrew",
+          "lemma": "m/854",
+          "n": "0",
+          "morph": "HR/R/Sp1cs",
+          "id": "23BvR"
+        }
+      ],
+      "english": "0:Thus 1:saith 2:the 3:LORD 4:thy 5:redeemer 6:and 7:he 8:that 9:formed 10:thee 11:from 12:the 13:womb 14:I 15:am 16:the 17:LORD 18:that 19:maketh 20:all 21:things 22:that 23:stretcheth 24:forth 25:the 26:heavens 27:alone 28:that 29:spreadeth 30:abroad 31:the 32:earth 33:by 34:myself",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "By myself follows the traditional reading from or with me, expressing the LORD acting without another creator. The written sequence can be read as who was with me; its preceding mi word is retained unchanged, including the installed annotation discrepancy, and is not fabricated into a water correspondence.",
+      "selectedIds": [
+        "wlc-isaiah-44-24-16-0-qere"
+      ]
+    },
+    {
+      "ref": "45:2",
+      "pos": 4,
+      "source": "Isa.45.2",
+      "installed": {
+        "surface": "אושר",
+        "strongsNumber": "H3474",
+        "morphology": "HVhi1cs",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3474",
+        "morph": "HVhi1cs",
+        "id": "23xi7",
+        "tokenIndex": 4,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "אֲיַשֵּׁ֑ר",
+          "strongsNumber": "H3474",
+          "morphology": "HVpi1cs",
+          "language": "hebrew",
+          "lemma": "3474",
+          "n": "1",
+          "morph": "HVpi1cs",
+          "id": "23woV"
+        }
+      ],
+      "english": "0:I 1:will 2:go 3:before 4:thee 5:and 6:make 7:the 8:crooked 9:places 10:straight 11:I 12:will 13:break 14:in 15:pieces 16:the 17:gates 18:of 19:brass 20:and 21:cut 22:in 23:sunder 24:the 25:bars 26:of 27:iron",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Make straight follows the traditional intensive-stem predicate for leveling or straightening; the written form uses the causative stem.",
+      "selectedIds": [
+        "wlc-isaiah-45-2-4-0-qere"
+      ]
+    },
+    {
+      "ref": "46:11",
+      "pos": 6,
+      "source": "Isa.46.11",
+      "installed": {
+        "surface": "עצת/ו",
+        "strongsNumber": "H6098",
+        "morphology": "HNcfsc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6098",
+        "morph": "HNcfsc/Sp3ms",
+        "id": "23Vtp",
+        "tokenIndex": 6,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "עֲצָתִ֑/י",
+          "strongsNumber": "H6098",
+          "morphology": "HNcfsc/Sp1cs",
+          "language": "hebrew",
+          "lemma": "6098",
+          "n": "1",
+          "morph": "HNcfsc/Sp1cs",
+          "id": "23a1F"
+        }
+      ],
+      "english": "0:Calling 1:a 2:ravenous 3:bird 4:from 5:the 6:east 7:the 8:man 9:that 10:executeth 11:my 12:counsel 13:from 14:a 15:far 16:country 17:yea 18:I 19:have 20:spoken 21:it 22:I 23:will 24:also 25:bring 26:it 27:to 28:pass 29:I 30:have 31:purposed 32:it 33:I 34:will 35:also 36:do 37:it",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "My counsel follows the traditional first-person possessive suffix, rather than the written his counsel.",
+      "selectedIds": [
+        "wlc-isaiah-46-11-6-0-qere"
+      ]
+    },
+    {
+      "ref": "47:13",
+      "pos": 6,
+      "source": "Isa.47.13",
+      "installed": {
+        "surface": "הברו",
+        "strongsNumber": "H1895",
+        "morphology": "HVqp3cp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "1895",
+        "morph": "HVqp3cp",
+        "id": "23C6x",
+        "tokenIndex": 6,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הֹבְרֵ֣י",
+          "strongsNumber": "H1895",
+          "morphology": "HVqrmpc",
+          "language": "hebrew",
+          "lemma": "1895",
+          "morph": "HVqrmpc",
+          "id": "23p2N"
+        }
+      ],
+      "english": "0:Thou 1:art 2:wearied 3:in 4:the 5:multitude 6:of 7:thy 8:counsels 9:Let 10:now 11:the 12:astrologers 13:the 14:stargazers 15:the 16:monthly 17:prognosticators 18:stand 19:up 20:and 21:save 22:thee 23:from 24:these 25:things 26:that 27:shall 28:come 29:upon 30:thee",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "KJV astrologers renders the whole dividers-of-heavens expression. The written finite form and traditional participle are distinguished in the contextual note; the primary two-word source is linked without silently changing morphology.",
+      "selectedIds": []
+    },
+    {
+      "ref": "49:5",
+      "pos": 11,
+      "source": "Isa.49.5",
+      "installed": {
+        "surface": "לא",
+        "strongsNumber": "H3808",
+        "morphology": "HTn",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3808",
+        "morph": "HTn",
+        "id": "234WA",
+        "tokenIndex": 11,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "ל֣/וֹ",
+          "strongsNumber": null,
+          "morphology": "HR/Sp3ms",
+          "language": "hebrew",
+          "lemma": "l",
+          "morph": "HR/Sp3ms",
+          "id": "23Xmm"
+        }
+      ],
+      "english": "0:And 1:now 2:saith 3:the 4:LORD 5:that 6:formed 7:me 8:from 9:the 10:womb 11:to 12:be 13:his 14:servant 15:to 16:bring 17:Jacob 18:again 19:to 20:him 21:Though 22:Israel 23:be 24:not 25:gathered 26:yet 27:shall 28:I 29:be 30:glorious 31:in 32:the 33:eyes 34:of 35:the 36:LORD 37:and 38:my 39:God 40:shall 41:be 42:my 43:strength",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Retain the written negative reflected by KJV not. The traditional to him reading remains a documented alternative.",
+      "selectedIds": []
+    },
+    {
+      "ref": "49:6",
+      "pos": 9,
+      "source": "Isa.49.6",
+      "installed": {
+        "surface": "ו/נצירי",
+        "strongsNumber": "H5336",
+        "morphology": "HC/Aampc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/5336",
+        "morph": "HC/Aampc",
+        "id": "23k88",
+        "tokenIndex": 9,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וּ/נְצוּרֵ֥י",
+          "strongsNumber": "H5341",
+          "morphology": "HC/Vqsmpc",
+          "language": "hebrew",
+          "lemma": "c/5341",
+          "morph": "HC/Vqsmpc",
+          "id": "23PiS"
+        }
+      ],
+      "english": "0:And 1:he 2:said 3:It 4:is 5:a 6:light 7:thing 8:that 9:thou 10:shouldest 11:be 12:my 13:servant 14:to 15:raise 16:up 17:the 18:tribes 19:of 20:Jacob 21:and 22:to 23:restore 24:the 25:preserved 26:of 27:Israel 28:I 29:will 30:also 31:give 32:thee 33:for 34:a 35:light 36:to 37:the 38:Gentiles 39:that 40:thou 41:mayest 42:be 43:my 44:salvation 45:unto 46:the 47:end 48:of 49:the 50:earth",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Preserved identifies those kept or guarded in the traditional passive participle; the written form has a different lexical annotation.",
+      "selectedIds": [
+        "wlc-isaiah-49-6-9-0-qere"
+      ]
+    },
+    {
+      "ref": "49:13",
+      "pos": 4,
+      "source": "Isa.49.13",
+      "installed": {
+        "surface": "יפצחו",
+        "strongsNumber": "H6476",
+        "morphology": "HVqj3mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6476",
+        "morph": "HVqj3mp",
+        "id": "23VKZ",
+        "tokenIndex": 4,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וּ/פִצְח֥וּ",
+          "strongsNumber": "H6476",
+          "morphology": "HC/Vqv2mp",
+          "language": "hebrew",
+          "lemma": "c/6476",
+          "morph": "HC/Vqv2mp",
+          "id": "23ruf"
+        }
+      ],
+      "english": "0:Sing 1:O 2:heavens 3:and 4:be 5:joyful 6:O 7:earth 8:and 9:break 10:forth 11:into 12:singing 13:O 14:mountains 15:for 16:the 17:LORD 18:hath 19:comforted 20:his 21:people 22:and 23:will 24:have 25:mercy 26:upon 27:his 28:afflicted",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And break forth follows the traditional plural imperative, addressed to the mountains, rather than the written third-person jussive.",
+      "selectedIds": [
+        "wlc-isaiah-49-13-4-0-qere"
+      ]
+    },
+    {
+      "ref": "52:2",
+      "pos": 5,
+      "source": "Isa.52.2",
+      "installed": {
+        "surface": "התפתחו",
+        "strongsNumber": "H6605",
+        "morphology": "HVtv2mp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6605 a",
+        "morph": "HVtv2mp",
+        "id": "23125",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הִֽתְפַּתְּחִי֙",
+          "strongsNumber": "H6605",
+          "morphology": "HVtv2fs",
+          "language": "hebrew",
+          "lemma": "6605 a",
+          "n": "0.1.0",
+          "morph": "HVtv2fs",
+          "id": "238eG"
+        }
+      ],
+      "english": "0:Shake 1:thyself 2:from 3:the 4:dust 5:arise 6:and 7:sit 8:down 9:O 10:Jerusalem 11:loose 12:thyself 13:from 14:the 15:bands 16:of 17:thy 18:neck 19:O 20:captive 21:daughter 22:of 23:Zion",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Loose thyself follows the traditional feminine singular reflexive imperative addressed to Jerusalem; the written command is plural.",
+      "selectedIds": [
+        "wlc-isaiah-52-2-5-0-qere"
+      ]
+    },
+    {
+      "ref": "52:5",
+      "pos": 2,
+      "source": "Isa.52.5",
+      "installed": {
+        "surface": "ל/י",
+        "strongsNumber": null,
+        "morphology": "HR/Sp1cs",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "l",
+        "morph": "HR/Sp1cs",
+        "id": "23JfN",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מַה",
+          "strongsNumber": "H4100",
+          "morphology": "HTi",
+          "language": "hebrew",
+          "lemma": "4100",
+          "morph": "HTi",
+          "id": "23VCc"
+        },
+        {
+          "surface": "לִּ/י",
+          "strongsNumber": null,
+          "morphology": "HR/Sp1cs",
+          "language": "hebrew",
+          "lemma": "l",
+          "morph": "HR/Sp1cs",
+          "id": "23aeF"
+        }
+      ],
+      "english": "0:Now 1:therefore 2:what 3:have 4:I 5:here 6:saith 7:the 8:LORD 9:that 10:my 11:people 12:is 13:taken 14:away 15:for 16:nought 17:they 18:that 19:rule 20:over 21:them 22:make 23:them 24:to 25:howl 26:saith 27:the 28:LORD 29:and 30:my 31:name 32:continually 33:every 34:day 35:is 36:blasphemed",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "What is the interrogative explicitly supplied in the traditional reading alongside to me; the written form has only the prepositional element. Have I expresses the to me element of the traditional what is to me question; no separate Hebrew have verb is asserted.",
+      "selectedIds": [
+        "wlc-isaiah-52-5-2-0-qere",
+        "wlc-isaiah-52-5-2-1-qere"
+      ]
+    },
+    {
+      "ref": "52:5",
+      "pos": 10,
+      "source": "Isa.52.5",
+      "installed": {
+        "surface": "משל/ו",
+        "strongsNumber": "H4910",
+        "morphology": "HVqrmsc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "4910",
+        "morph": "HVqrmsc/Sp3ms",
+        "id": "23PsQ",
+        "tokenIndex": 10,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מֹשְׁלָ֤י/ו",
+          "strongsNumber": "H4910",
+          "morphology": "HVqrmpc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "4910",
+          "morph": "HVqrmpc/Sp3ms",
+          "id": "23MNk"
+        }
+      ],
+      "english": "0:Now 1:therefore 2:what 3:have 4:I 5:here 6:saith 7:the 8:LORD 9:that 10:my 11:people 12:is 13:taken 14:away 15:for 16:nought 17:they 18:that 19:rule 20:over 21:them 22:make 23:them 24:to 25:howl 26:saith 27:the 28:LORD 29:and 30:my 31:name 32:continually 33:every 34:day 35:is 36:blasphemed",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "They that rule over them expands the traditional plural ruling participle and its singular suffix referring collectively to my people. The written participle is singular.",
+      "selectedIds": [
+        "wlc-isaiah-52-5-10-0-qere"
+      ]
+    },
+    {
+      "ref": "54:16",
+      "pos": 0,
+      "source": "Isa.54.16",
+      "installed": {
+        "surface": "הן",
+        "strongsNumber": "H2005",
+        "morphology": "HTj",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "2005",
+        "morph": "HTj",
+        "id": "23MaM",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "הִנֵּ֤ה",
+          "strongsNumber": "H2005",
+          "morphology": "HTm",
+          "language": "hebrew",
+          "lemma": "2005",
+          "morph": "HTm",
+          "id": "23HEm"
+        }
+      ],
+      "english": "0:Behold 1:I 2:have 3:created 4:the 5:smith 6:that 7:bloweth 8:the 9:coals 10:in 11:the 12:fire 13:and 14:that 15:bringeth 16:forth 17:an 18:instrument 19:for 20:his 21:work 22:and 23:I 24:have 25:created 26:the 27:waster 28:to 29:destroy",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Both particle annotations support Behold; retain the written interjection, documenting the traditional demonstrative classification.",
+      "selectedIds": []
+    },
+    {
+      "ref": "55:13",
+      "pos": 4,
+      "source": "Isa.55.13",
+      "installed": {
+        "surface": "תחת",
+        "strongsNumber": "H8478",
+        "morphology": "HR",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "8478",
+        "morph": "HR",
+        "id": "23wFK",
+        "tokenIndex": 4,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וְ/תַ֥חַת",
+          "strongsNumber": "H8478",
+          "morphology": "HC/R",
+          "language": "hebrew",
+          "lemma": "c/8478",
+          "morph": "HC/R",
+          "id": "23tZn"
+        }
+      ],
+      "english": "0:Instead 1:of 2:the 3:thorn 4:shall 5:come 6:up 7:the 8:fir 9:tree 10:and 11:instead 12:of 13:the 14:brier 15:shall 16:come 17:up 18:the 19:myrtle 20:tree 21:and 22:it 23:shall 24:be 25:to 26:the 27:LORD 28:for 29:a 30:name 31:for 32:an 33:everlasting 34:sign 35:that 36:shall 37:not 38:be 39:cut 40:off",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And instead of includes the conjunction explicitly present on the traditional preposition; the written form lacks the conjunction.",
+      "selectedIds": [
+        "wlc-isaiah-55-13-4-0-qere"
+      ]
+    },
+    {
+      "ref": "56:10",
+      "pos": 0,
+      "source": "Isa.56.10",
+      "installed": {
+        "surface": "צפו",
+        "strongsNumber": "H6822",
+        "morphology": "HVqp3cp",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "6822",
+        "morph": "HVqp3cp",
+        "id": "23va8",
+        "tokenIndex": 0,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "צֹפָ֞י/ו",
+          "strongsNumber": "H6822",
+          "morphology": "HVqrmpc/Sp3ms",
+          "language": "hebrew",
+          "lemma": "6822",
+          "n": "1.2.0.0",
+          "morph": "HVqrmpc/Sp3ms",
+          "id": "237Pb"
+        }
+      ],
+      "english": "0:His 1:watchmen 2:are 3:blind 4:they 5:are 6:all 7:ignorant 8:they 9:are 10:all 11:dumb 12:dogs 13:they 14:cannot 15:bark 16:sleeping 17:lying 18:down 19:loving 20:to 21:slumber",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "His watchmen follows the traditional plural watching participle with its possessive suffix; the written form is a finite they watched predicate.",
+      "selectedIds": [
+        "wlc-isaiah-56-10-0-0-qere"
+      ]
+    },
+    {
+      "ref": "57:19",
+      "pos": 1,
+      "source": "Isa.57.19",
+      "installed": {
+        "surface": "נוב",
+        "strongsNumber": "H5108",
+        "morphology": "HNcmsc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5108 a",
+        "morph": "HNcmsc",
+        "id": "23MQX",
+        "tokenIndex": 1,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "נִ֣יב",
+          "strongsNumber": "H5108",
+          "morphology": "HNcmsc",
+          "language": "hebrew",
+          "lemma": "5108 b",
+          "morph": "HNcmsc",
+          "id": "23UMC"
+        }
+      ],
+      "english": "0:I 1:create 2:the 3:fruit 4:of 5:the 6:lips 7:Peace 8:peace 9:to 10:him 11:that 12:is 13:far 14:off 15:and 16:to 17:him 18:that 19:is 20:near 21:saith 22:the 23:LORD 24:and 25:I 26:will 27:heal 28:him",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "Both noun variants denote fruit; English fruit does not require choosing the traditional lexical suffix classification.",
+      "selectedIds": []
+    },
+    {
+      "ref": "60:21",
+      "pos": 7,
+      "source": "Isa.60.21",
+      "installed": {
+        "surface": "מטע/ו",
+        "strongsNumber": "H4302",
+        "morphology": "HNcmsc/Sp3ms",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "4302",
+        "morph": "HNcmsc/Sp3ms",
+        "id": "23eDf",
+        "tokenIndex": 7,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "מַטָּעַ֛/י",
+          "strongsNumber": "H4302",
+          "morphology": "HNcmpc/Sp1cs",
+          "language": "hebrew",
+          "lemma": "4302",
+          "n": "0.0.0",
+          "morph": "HNcmpc/Sp1cs",
+          "id": "23ML6"
+        }
+      ],
+      "english": "0:Thy 1:people 2:also 3:shall 4:be 5:all 6:righteous 7:they 8:shall 9:inherit 10:the 11:land 12:for 13:ever 14:the 15:branch 16:of 17:my 18:planting 19:the 20:work 21:of 22:my 23:hands 24:that 25:I 26:may 27:be 28:glorified",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "My planting follows the traditional plural plantation noun with a first-person suffix, rather than the written singular planting with his suffix.",
+      "selectedIds": [
+        "wlc-isaiah-60-21-7-0-qere"
+      ]
+    },
+    {
+      "ref": "62:3",
+      "pos": 5,
+      "source": "Isa.62.3",
+      "installed": {
+        "surface": "ו/צנוף",
+        "strongsNumber": "H6797",
+        "morphology": "HC/Vqa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/6797",
+        "morph": "HC/Vqa",
+        "id": "232Hk",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וּ/צְנִ֥יף",
+          "strongsNumber": "H6797",
+          "morphology": "HC/Ncbsc",
+          "language": "hebrew",
+          "lemma": "c/6797",
+          "morph": "HC/Ncbsc",
+          "id": "23xrM"
+        }
+      ],
+      "english": "0:Thou 1:shalt 2:also 3:be 4:a 5:crown 6:of 7:glory 8:in 9:the 10:hand 11:of 12:the 13:LORD 14:and 15:a 16:royal 17:diadem 18:in 19:the 20:hand 21:of 22:thy 23:God",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And diadem follows the traditional noun for an enclosing headpiece; the written form is an infinitive of winding or wrapping.",
+      "selectedIds": [
+        "wlc-isaiah-62-3-5-0-qere"
+      ]
+    },
+    {
+      "ref": "63:9",
+      "pos": 2,
+      "source": "Isa.63.9",
+      "installed": {
+        "surface": "לא",
+        "strongsNumber": "H3808",
+        "morphology": "HTn",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "3808",
+        "morph": "HTn",
+        "id": "23jyx",
+        "tokenIndex": 2,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "ל֣/וֹ",
+          "strongsNumber": null,
+          "morphology": "HR/Sp3ms",
+          "language": "hebrew",
+          "lemma": "l",
+          "morph": "HR/Sp3ms",
+          "id": "23vWE"
+        }
+      ],
+      "english": "0:In 1:all 2:their 3:affliction 4:he 5:was 6:afflicted 7:and 8:the 9:angel 10:of 11:his 12:presence 13:saved 14:them 15:in 16:his 17:love 18:and 19:in 20:his 21:pity 22:he 23:redeemed 24:them 25:and 26:he 27:bare 28:them 29:and 30:carried 31:them 32:all 33:the 34:days 35:of 36:old",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "He reflects the traditional to him reading in the affliction clause. The written form is the negative not; the alternate pronoun has no inherited negative Strong number.",
+      "selectedIds": [
+        "wlc-isaiah-63-9-2-0-qere"
+      ]
+    },
+    {
+      "ref": "65:4",
+      "pos": 7,
+      "source": "Isa.65.4",
+      "installed": {
+        "surface": "ו/פרק",
+        "strongsNumber": "H6564",
+        "morphology": "HC/Ncmsc",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "c/6564",
+        "morph": "HC/Ncmsc",
+        "id": "238Zw",
+        "tokenIndex": 7,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "וּ/מְרַ֥ק",
+          "strongsNumber": "H4839",
+          "morphology": "HC/Ncmsc",
+          "language": "hebrew",
+          "lemma": "c/4839",
+          "morph": "HC/Ncmsc",
+          "id": "23b3J"
+        }
+      ],
+      "english": "0:Which 1:remain 2:among 3:the 4:graves 5:and 6:lodge 7:in 8:the 9:monuments 10:which 11:eat 12:swine’s 13:flesh 14:and 15:broth 16:of 17:abominable 18:things 19:is 20:in 21:their 22:vessels",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "And broth follows the traditional liquid-food noun, whereas the written noun denotes pieces or fragments.",
+      "selectedIds": [
+        "wlc-isaiah-65-4-7-0-qere"
+      ]
+    },
+    {
+      "ref": "65:7",
+      "pos": 16,
+      "source": "Isa.65.7",
+      "installed": {
+        "surface": "על",
+        "strongsNumber": "H5921",
+        "morphology": "HR",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "5921 a",
+        "morph": "HR",
+        "id": "23S1J",
+        "tokenIndex": 16,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "אֶל",
+          "strongsNumber": "H413",
+          "morphology": "HR",
+          "language": "hebrew",
+          "lemma": "413",
+          "morph": "HR",
+          "id": "23WZc"
+        }
+      ],
+      "english": "0:Your 1:iniquities 2:and 3:the 4:iniquities 5:of 6:your 7:fathers 8:together 9:saith 10:the 11:LORD 12:which 13:have 14:burned 15:incense 16:upon 17:the 18:mountains 19:and 20:blasphemed 21:me 22:upon 23:the 24:hills 25:therefore 26:will 27:I 28:measure 29:their 30:former 31:work 32:into 33:their 34:bosom",
+      "disposition": "Selected separately guarded traditional reading",
+      "explanation": "Into renders the traditional preposition to or toward in the recompense-into-their-bosom image; the written preposition is on or over.",
+      "selectedIds": [
+        "wlc-isaiah-65-7-16-0-qere"
+      ]
+    },
+    {
+      "ref": "66:17",
+      "pos": 5,
+      "source": "Isa.66.17",
+      "installed": {
+        "surface": "אחד",
+        "strongsNumber": "H259",
+        "morphology": "HAcmsa",
+        "language": "hebrew",
+        "type": "x-ketiv",
+        "lemma": "259",
+        "morph": "HAcmsa",
+        "id": "232Tq",
+        "tokenIndex": 5,
+        "status": "authoritative"
+      },
+      "alternate": [
+        {
+          "surface": "אַחַת֙",
+          "strongsNumber": "H259",
+          "morphology": "HAcfsa",
+          "language": "hebrew",
+          "lemma": "259",
+          "n": "1.2.0",
+          "morph": "HAcfsa",
+          "id": "23RUH"
+        }
+      ],
+      "english": "0:They 1:that 2:sanctify 3:themselves 4:and 5:purify 6:themselves 7:in 8:the 9:gardens 10:behind 11:one 12:tree 13:in 14:the 15:midst 16:eating 17:swine’s 18:flesh 19:and 20:the 21:abomination 22:and 23:the 24:mouse 25:shall 26:be 27:consumed 28:together 29:saith 30:the 31:LORD",
+      "disposition": "Written/compatible reading retained",
+      "explanation": "English one does not distinguish written masculine and traditional feminine number. The supplied English tree receives no fabricated source alignment.",
+      "selectedIds": []
+    }
+  ]
+}

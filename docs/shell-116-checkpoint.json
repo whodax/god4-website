@@ -1,0 +1,74 @@
+{
+  "status": "INCOMPLETE — unpublished research checkpoint, not completed book coverage",
+  "acceptedRuntime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+  "acceptedDocumentation": "407147c112f740328d6bc760f7d2fea8d628cc4b",
+  "books": {
+    "1-samuel": {
+      "baseline": {
+        "verses": 810,
+        "eligible": 24173,
+        "literal": 10825,
+        "implicit": 237,
+        "unresolved": 13111
+      },
+      "unpublishedCandidateDecisions": 22903,
+      "remainingUnadjudicatedProposals": 1270,
+      "positionedOetVerses": 810,
+      "positionedMaculaVerses": 699
+    },
+    "2-chronicles": {
+      "baseline": {
+        "verses": 822,
+        "eligible": 25194,
+        "literal": 12964,
+        "implicit": 326,
+        "unresolved": 11904
+      },
+      "unpublishedCandidateDecisions": 24137,
+      "remainingUnadjudicatedProposals": 1057,
+      "positionedOetVerses": 822,
+      "positionedMaculaVerses": 750
+    },
+    "deuteronomy": {
+      "baseline": {
+        "verses": 959,
+        "eligible": 27420,
+        "literal": 11683,
+        "implicit": 415,
+        "unresolved": 15322
+      },
+      "unpublishedCandidateDecisions": 25806,
+      "remainingUnadjudicatedProposals": 1614,
+      "positionedOetVerses": 958,
+      "positionedMaculaVerses": 923
+    }
+  },
+  "sourcePins": {
+    "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "hashes": {
+      "1Sam": "960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb",
+      "2Chr": "507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb",
+      "Deut": "04f8087442a1e67a631cd70f2ac4e42fe0a780ae132edb165a3a29f3f290358f"
+    }
+  },
+  "candidateReadingCount": 42,
+  "sourceReadingCount": 133,
+  "publication": {
+    "written": false,
+    "deployed": false,
+    "zeroUnresolvedClaim": false
+  },
+  "verification": {
+    "boundaryUnitTests": {
+      "pass": 10,
+      "fail": 0,
+      "skipped": 0
+    },
+    "localDiagnosticSha256": "22b971c99df353e129950476e93f34f2389b56a30dc1e586361926f16257e85e",
+    "alignmentRestoredToAcceptedSha256": "55e7b56c7a7601e7569542b30c43c073bacb2c906bd473b34980892e51b9bb87"
+  },
+  "productionReleaseRequirements": {
+    "independentQualifiedHumanLinguisticReview": "Outstanding; continued development permitted",
+    "historicalRegressionFailures": 73
+  }
+}

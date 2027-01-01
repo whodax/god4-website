@@ -1,0 +1,77 @@
+{
+  "runtime": "2713fc4b68e45dc693cbd6ff71ef46a0bb012949",
+  "acceptedRuntime": "0ca5a0d80a5b44f83b7ef540ab25e862713ea662",
+  "acceptedDocumentation": "ad2faecdd332352b7cadaea95b74988f7de08eed",
+  "unit": {
+    "pass": 616,
+    "fail": 0,
+    "skipped": 0,
+    "exitCode": 0
+  },
+  "finalContractUnits": {
+    "pass": 12,
+    "fail": 0,
+    "skipped": 0,
+    "exitCode": 0
+  },
+  "sourceAndCorpus": {
+    "reproducedPublicationFiles": 388,
+    "publicationReplayExitCode": 0,
+    "rankedInventoryCheckExitCode": 0,
+    "chapterReviewPackets": 74,
+    "previousCompletedChapterShardsPreserved": 312,
+    "newBooks": 3,
+    "newChapters": 74,
+    "newVerses": 2394,
+    "newEligibleOccurrences": 69936,
+    "unresolvedNewEligibleOccurrences": 0
+  },
+  "chromium": {
+    "initialSelectedMatrix": {
+      "startTime": "2026-12-07T02:13:37.929Z",
+      "duration": 1252524.662,
+      "expected": 812,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0,
+      "exitCode": 1
+    },
+    "initialTargetedBooks": {
+      "startTime": "2026-12-07T02:21:33.555Z",
+      "duration": 27078.016,
+      "expected": 14,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "exitCode": 1
+    },
+    "correctedTargetedBooks": {
+      "startTime": "2026-12-07T02:24:51.943Z",
+      "duration": 21853.155,
+      "expected": 15,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "exitCode": 0
+    },
+    "finalFollowup": {
+      "startTime": "2026-12-07T02:35:38.882Z",
+      "duration": 83755.87700000001,
+      "expected": 27,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "exitCode": 0
+    },
+    "resolution": "The targeted run caught one repeated-altar assignment in 1 Kings 13:2; its exact source positions were corrected and all 15 new-book cases passed. The broader matrix passed 812 of 814. Its new Shell 114 fixture compared compacted narration bytes with readable source bytes; fixtures before 114 still check readable pins, while 114 checks the exact accepted compact output. The unchanged WEB desktop-fullscreen visibility check passed on isolated replay; the original failure is retained without claiming a proven cause. All 27 follow-up cases pass, including the full Shell 114 upgrade lifecycle, the Shell 113 exact asset contract, the WEB case and all 15 final new-book cases. No timeout, assertion meaning or performance budget was relaxed.",
+    "scope": "Selected Word Study, Reader/Ethiopian controls, translation/cache/retention/quota, PWA, hardening, narration/TTS, accessibility/focus and historical exact-asset contracts. The locally modified KJV scopes diagnostic is preserved and excluded. This is not a claim of a clean repository-wide suite."
+  },
+  "historicalRegressionFailures": 73,
+  "independentHumanLinguisticReview": "Outstanding production-release requirement; continued development permitted",
+  "physicalAcceptance": {
+    "shell114": "Both checks passed; not repeated",
+    "record": "https://github.com/whodax/god4-website/pull/131#issuecomment-7466929411",
+    "shell115": "Two new physical Android checks outstanding"
+  },
+  "limitations": "Engineering and Chromium laboratory verification do not establish qualified independent linguistic approval, physical Android acceptance or field Core Web Vitals."
+}

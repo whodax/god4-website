@@ -1,0 +1,259 @@
+{
+  "repository": "Freely-Given-org/OpenEnglishTranslation--OET",
+  "revision": "dcf767e9aee5167d927b6565bf42972579e02def",
+  "license": "CC BY-SA 4.0",
+  "files": {
+    "LICENSE": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/LICENSE",
+      "bytes": 20139,
+      "gitBlob": "795087c264ddd3059b2ab3945a74d11930e7c10e",
+      "sha256": "2003829cf643d61b00a76088dd31bb11b8029546f24c56b39fd492adb9281483"
+    },
+    "OET-LV_AMO.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_AMO.ESFM",
+      "bytes": 68458,
+      "gitBlob": "62cf96276797fdfb287a8d59b6a8cd0b3a2dac5a",
+      "sha256": "fc282e0c0bd576a559259565c2f0328a34d24dbb9c39255f0c915e4256cece76"
+    },
+    "OET-LV_CH1.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_CH1.ESFM",
+      "bytes": 360290,
+      "gitBlob": "6883deb6b8dfff54def87ec39974f56b61faa2a7",
+      "sha256": "d74eb7abb3cdca19963aaa54882e5365afca39778a035fff62a20173ddcc43a9"
+    },
+    "OET-LV_CH2.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_CH2.ESFM",
+      "bytes": 444145,
+      "gitBlob": "46ea155bac1be098f5e0a09d3dd48c108abd4c61",
+      "sha256": "9217d3fc2fa8ccead39b93bbcffa1351eb4e7795929ad3707077f4933b7a88ea"
+    },
+    "OET-LV_DAN.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_DAN.ESFM",
+      "bytes": 214910,
+      "gitBlob": "17f586f14944c21701d4199767b286d2e51bfde6",
+      "sha256": "acf5efb93aee8193a8b9bd76db942c75b1441e77c5d08c59e6fefdf561312215"
+    },
+    "OET-LV_DEU.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_DEU.ESFM",
+      "bytes": 463901,
+      "gitBlob": "ccccf7920216698c904d6392fd349a881ad88c49",
+      "sha256": "8aec64da96b14430d8137823ecd3c076451ac4c4da86a0eebf0c0d9bb388804e"
+    },
+    "OET-LV_ECC.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ECC.ESFM",
+      "bytes": 95974,
+      "gitBlob": "33bf0d932299954f6748fb2e58ea60cf821c2098",
+      "sha256": "0a98e75fbeeacb14aff75c8d92f2ca2b6ba270f07ce90d64cf2c5556a1755b06"
+    },
+    "OET-LV_EST.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EST.ESFM",
+      "bytes": 98271,
+      "gitBlob": "0dfcdb33c4315a73f6f9856826d2f2dcb8f49927",
+      "sha256": "e529cfece2bff749040c57d3bc6aeb24754e58ebde56cbf8b80fca0c69485635"
+    },
+    "OET-LV_EXO.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EXO.ESFM",
+      "bytes": 515365,
+      "gitBlob": "8daaa08251ca6a9e53f878c03d98ad00ec07c2f3",
+      "sha256": "7dc60c0af15a769ebe1a86b623cc44246e69e216861cb0f27e6d93c351320cbc"
+    },
+    "OET-LV_EZE.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EZE.ESFM",
+      "bytes": 652280,
+      "gitBlob": "d711c859827ffc849dd8bdf716ddee0742eb6aa3",
+      "sha256": "c0c3be62d5da11a922ab9a5cf6e471ef7385269d6f69e12acda413d90b751365"
+    },
+    "OET-LV_EZR.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_EZR.ESFM",
+      "bytes": 128617,
+      "gitBlob": "6512b3e76ac7df573b0775811698d1ad9d14875f",
+      "sha256": "03b012a5a61e3c33419e490ad015570ebb2ec7aa55db824246ed8eb3d8f9029c"
+    },
+    "OET-LV_GEN.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_GEN.ESFM",
+      "bytes": 593929,
+      "gitBlob": "006ed9f2a6a0bc5c14253b34f2b9f58be5f33a10",
+      "sha256": "a2e32e50d7322324be2fadeae52cdbfa42aca17f4a0fb33fa0f0c9638111867d"
+    },
+    "OET-LV_HAB.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HAB.ESFM",
+      "bytes": 24423,
+      "gitBlob": "02231e02eb0f571013b358a9425c78d44960e90e",
+      "sha256": "7150e199837cfa5d9725f81519272fb77100346139f80825da4b6e8576637faf"
+    },
+    "OET-LV_HAG.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HAG.ESFM",
+      "bytes": 19282,
+      "gitBlob": "81534b7e6c4ef77b05756423aba66f1f7f403521",
+      "sha256": "126bd2308c36bef39fadb8287293bccbc747edfe7b23c07020182d409bb29758"
+    },
+    "OET-LV_HOS.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_HOS.ESFM",
+      "bytes": 86575,
+      "gitBlob": "d308ce067c8cd0f61a524e4fb0ad5efe1a6d50d6",
+      "sha256": "a9cbf42280c311d00de1eec2d5ae5348347ac041623a66ebfd07bcc8195e073f"
+    },
+    "OET-LV_ISA.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ISA.ESFM",
+      "bytes": 599409,
+      "gitBlob": "ae5b7215fadd49f5b8d6f49d6a123012e9dc25c7",
+      "sha256": "c55f378daccc79bbf06512fcec6f68c5925b26d47be963089b5785d9f4f7c7a0"
+    },
+    "OET-LV_JDG.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JDG.ESFM",
+      "bytes": 323619,
+      "gitBlob": "1b896df8851208afc60e41768ae3841632837eb4",
+      "sha256": "f83fd5a28cb2cf1142691e355c73ab76185fd92501e846a01030e55d37f06710"
+    },
+    "OET-LV_JER.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JER.ESFM",
+      "bytes": 731912,
+      "gitBlob": "45db50f3a7c86bd4fa5a83e1a3ce5c1407074f2b",
+      "sha256": "22d974e903d32e74acd6a271a7e54b42af5069e9827d061ed398b1961859bb97"
+    },
+    "OET-LV_JNA.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JNA.ESFM",
+      "bytes": 22403,
+      "gitBlob": "ba8fe5f36916e1260726535f03d97e044447d664",
+      "sha256": "97feb85859a547ddc9795a7f8cce8de1aff266da074cdda4845561131e265e13"
+    },
+    "OET-LV_JOB.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOB.ESFM",
+      "bytes": 300827,
+      "gitBlob": "3d87668909d799cb29a12f2c45b6acbac2680711",
+      "sha256": "d019df470fc7d9ef8e2ac9270f2b8116f92f7f27da14d25cc6ba02895f0c1b67"
+    },
+    "OET-LV_JOL.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOL.ESFM",
+      "bytes": 34820,
+      "gitBlob": "d1e7e688d5eaabe17cc3a17de2fc176b54d1144f",
+      "sha256": "8402f01c71326ad4af345ccc27346c35c8cc144c2ffaab84f7df383ab0ff2eea"
+    },
+    "OET-LV_JOS.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_JOS.ESFM",
+      "bytes": 326487,
+      "gitBlob": "b3c890ec313ddb17d8a40d2b0fb396739b630a42",
+      "sha256": "8f3b7c1b4243c51770e123a739ce578f8bc968e811918249795127fa6c98787a"
+    },
+    "OET-LV_KI1.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_KI1.ESFM",
+      "bytes": 419101,
+      "gitBlob": "b1e20c993539cc13a6d54540379fa8d1e6977640",
+      "sha256": "920de46e8c3a75696e072ebebeee52a41cc64f9c99ba6136d24fa73b57deca0d"
+    },
+    "OET-LV_KI2.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_KI2.ESFM",
+      "bytes": 402850,
+      "gitBlob": "4fcffc3099d07d4d73d0ca2ecf43fd1abea1de24",
+      "sha256": "da502939cf35eef3f712ebaf8638681dd40e19fa60fa5b97885d3d7db11420b2"
+    },
+    "OET-LV_LAM.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_LAM.ESFM",
+      "bytes": 60143,
+      "gitBlob": "7b61956bce443987eee19c4edca961393b83a2ad",
+      "sha256": "3f051db99ae9d0cf129e5f759ecc13adb1ca22e8392943b3f2fde2de8b3ba1c0"
+    },
+    "OET-LV_LEV.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_LEV.ESFM",
+      "bytes": 385995,
+      "gitBlob": "4a91b529f48e6bb5cc1f647dd7d22cd2f8330776",
+      "sha256": "60f1e624de368bdd13844fc8e62a722091fa49c1ce842f890da9981e8bed6f21"
+    },
+    "OET-LV_MAL.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_MAL.ESFM",
+      "bytes": 30175,
+      "gitBlob": "7d812888dd4f46d34e0d2a6dafe4488da685d83d",
+      "sha256": "3e7e0db2e82ed0e604b4de3c8febde9f0a329f062f5c545cf12655a12493ff2f"
+    },
+    "OET-LV_MIC.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_MIC.ESFM",
+      "bytes": 51023,
+      "gitBlob": "775882deb62c8a1014b277aa76cd500d56c7b0bc",
+      "sha256": "ece834788c70a78ad6dc2402c791639677f320beab353ad00bb0739059367d24"
+    },
+    "OET-LV_NAH.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NAH.ESFM",
+      "bytes": 21060,
+      "gitBlob": "0b170fbe27d9b18b149c9a961b5ffe9163c6705f",
+      "sha256": "b0a59a48ab228482b5718529860d8b87dbe2e67dc325390a4a46789501b40a50"
+    },
+    "OET-LV_NEH.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NEH.ESFM",
+      "bytes": 181478,
+      "gitBlob": "088f65ab79a57fa171897d97023c37ff966ab64f",
+      "sha256": "cf16221c50086d2cb21ebf9f7eebaa62e6321a4e2492eb2156fdf76e25d8a910"
+    },
+    "OET-LV_NUM.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_NUM.ESFM",
+      "bytes": 510439,
+      "gitBlob": "5eb2b7fc1c3e06570256e0247c4606243600195b",
+      "sha256": "a41352cab2313f44d4a14f463de6c81558b1e3e25c14cbc2872f09b39c1cab57"
+    },
+    "OET-LV_OBA.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_OBA.ESFM",
+      "bytes": 11282,
+      "gitBlob": "ad1b5ba3b7264f580b0322c4b494a60de410ab8d",
+      "sha256": "2f3e414baa2de50d488ac4f1a773df1837bdee067d6b4eb1b9f71253b55777ae"
+    },
+    "OET-LV_OT_word_table.tsv": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_OT_word_table.tsv",
+      "bytes": 53811648,
+      "gitBlob": "3b9e365167bf16e3b14a7feeba6cdcd3998eb19e",
+      "sha256": "b49cd0d890552494d99447e56d355b576c1f2279fc60b6c35703be09b910dce3"
+    },
+    "OET-LV_PRO.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_PRO.ESFM",
+      "bytes": 257870,
+      "gitBlob": "04839d8b6ac05fde9551fbc336ad589d5bfbdfd6",
+      "sha256": "88e3e2fb09018cc25386bfa5710eee4d15b0bbf7fc9a895a79e5a01e4b82cc16"
+    },
+    "OET-LV_PSA.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_PSA.ESFM",
+      "bytes": 749675,
+      "gitBlob": "262a4035ecfdc3703d090301a0c0fe52f9f126d1",
+      "sha256": "812f49de1284e19345eea6d99482d0c662afbcf3d2d7f24d3b576bdf54fa3867"
+    },
+    "OET-LV_RUT.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_RUT.ESFM",
+      "bytes": 45366,
+      "gitBlob": "e35218907efcab58546e273e1c3fde09406656a2",
+      "sha256": "cb7592e06fb7d7d8f3ad5bc5e56d97148c2a1e36b39c42eb241783baa46850ab"
+    },
+    "OET-LV_SA1.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SA1.ESFM",
+      "bytes": 437500,
+      "gitBlob": "e3f7a619083a7bfdaddbb66e0f6d1bc00575dfeb",
+      "sha256": "ad6d2e04cb019b57abee74baa2fde8df39dbf6a5b97cc9046f2274774e0482c9"
+    },
+    "OET-LV_SA2.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SA2.ESFM",
+      "bytes": 362176,
+      "gitBlob": "15d47a63a4d5db45fb327c338de36cbaa37ec529",
+      "sha256": "7cb5918425896ac3c66685331b08e373377a570a9369d2952ee4c344ea96235c"
+    },
+    "OET-LV_SNG.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_SNG.ESFM",
+      "bytes": 47380,
+      "gitBlob": "a8b956901f9380b664a014ea88e8d874b8ec5d2f",
+      "sha256": "a3048ea458d1acdea96b6fc5835f61650b0c0d074cb264287470763541be3573"
+    },
+    "OET-LV_ZEC.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ZEC.ESFM",
+      "bytes": 106417,
+      "gitBlob": "9d285f2bec45dda59f94bc9e4b951c3b41884fee",
+      "sha256": "0e30df048a0542d811b1164070fdf02ada0e5afe37ee57ab8325f0f9b427cdf4"
+    },
+    "OET-LV_ZEP.ESFM": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/OET-LV_ZEP.ESFM",
+      "bytes": 27673,
+      "gitBlob": "d1d551dc7089c2616d638a853c767fbdb94c7c61",
+      "sha256": "9fc696de2a1cad83727e96fabf30f2091a61d6c3aa5f423a99e83c569031c915"
+    },
+    "version.json": {
+      "path": "derivedTexts/auto_edited_OT_ESFM/version.json",
+      "bytes": 9404,
+      "gitBlob": "47152a66cee8665955ab4d699aaf76fb64ac3b6c",
+      "sha256": "52f24583bb665500623bf476dd6622393ddb3ed67686cef55e3554ee520d2890"
+    }
+  }
+}

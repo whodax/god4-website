@@ -111,3 +111,26 @@ test('local DRA chapter-bound differences stay excluded from original-language l
   assert.deepEqual(differences,[['genesis',49,32,33],['genesis',50,25,26],['isaiah',45,26,25],['isaiah',46,12,13],['john',6,72,71]]);
   assert.deepEqual(requests,[]);
 });
+
+test('Nehemiah 7:68 uses the labeled Hebrew witness only for the KJV', async () => {
+  const {api, requests} = provider();
+  const context = {bookId:'nehemiah', chapter:7, verse:68};
+  const kjv = await api.lookupVerse({...context, translationId:'kjv'});
+  assert.equal(kjv.status, 'available');
+  assert.deepEqual(plain(kjv.records.map(({tokenIndex}) => tokenIndex)), [0,1,2,3,4,5,6,7,8]);
+  assert.equal(kjv.records[0].surface, 'סֽוּסֵי/הֶ֕ם');
+  assert.equal(kjv.records[5].surface, 'פִּרְדֵי/הֶ֕ם');
+  assert.ok(kjv.records.every(record => record.hebrewAlternate && record.language === 'hebrew' &&
+    record.verse === 68 && record.source.includes('Chabad.org')));
+  const web = await api.lookupVerse({...context, translationId:'web'});
+  assert.equal(web.status, 'unavailable');
+  assert.deepEqual(plain(web.records), []);
+  const following = await api.lookupVerse({...context, verse:69, translationId:'kjv'});
+  assert.equal(following.status, 'available');
+  assert.equal(following.records[0].strongsNumber, 'H1581');
+  assert.ok(following.records.every(record => !record.hebrewAlternate && record.verse === 69));
+  assert.deepEqual(requests, [
+    'data/word-study/original-language-variants/nehemiah-7-68.json',
+    'data/word-study/original-language/nehemiah/7.json'
+  ]);
+});

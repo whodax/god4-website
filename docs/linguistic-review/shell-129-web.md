@@ -1,0 +1,11 @@
+# Shell 129 WEB linguistic review packet
+
+The [review index](shell-129-web/index.json) lists the files, occurrence counts and SHA-256 digests. Each book CSV includes exact WEB spans, original-language positions, installed witness and morphology, contextual explanation, source proof and proposal ID. English offsets and native positions are zero-based. The packet covers the complete Shell 129 increment. Independent qualified approval remains outstanding.
+
+Review the English in its surrounding passage, then independently locate the original-language phrase. Check competing readings and supplied words before judging an alignment. For bracketed repeats, verify each English occurrence separately and follow the two shared native anchors in both sources. For Greek articles, verify the preceding article, noun case, gender and number, and both explicit English renderings. Check every use of an ASV identity against the actual installed Greek witness. ASV is a computed comparison source and shares ancestry with other datasets.
+
+Prioritize the distinction between Saul's address to David and a biological parent-child relationship, the region and place names in Judges 11:29, the two uses of “unrighteousness” in Romans 1:18, figurative stumbling in 1 Peter 2:8 and the article beside “leper” in Matthew 26:6. Matthew 26:6 is an accepted comparison with a differing raw proposal from an ineligible source pair. The accepted ownership was retained.
+
+Record the reviewer and qualifications, date, edition and passage, exact English span, native witness and positions, source evidence and interpretation. Classify each finding as correct, an ownership or scope error, a witness or variant difference, a contextual or grammatical error, or unresolved. Keep the original and corrected proposal IDs and cite the eventual correction commit. Refer disagreements for a second independent review. Engineering tests, physical acceptance and earlier accepted comparison labels are separate from qualified approval.
+
+[Rule-family evidence](../shell-129-positional-evaluation.json) · [Source pins and reproduction](../shell-129-authoring-provenance.json) · [Production requirements](../shell-129-production-gates.json)

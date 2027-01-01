@@ -1,0 +1,14 @@
+{
+  "deploymentId": "8a0cd4b4-8fc6-44b8-96bc-c8da4f94f61b",
+  "environment": "preview",
+  "url": "https://8a0cd4b4.god4-us.pages.dev",
+  "createdOn": "2026-12-18T19:49:48.758114Z",
+  "trigger": "ad_hoc",
+  "metadata": {
+    "branch": "feature/word-study-genesis-alignment",
+    "commit_dirty": true,
+    "commit_hash": "8ad5012028683ae8c843757dcff162ec10e15371",
+    "commit_message": "Shell 124 bounded WEB Philemon and compact recovery"
+  },
+  "retrieval": "Existing Wrangler OAuth session; GET deployment metadata and result.files; no raw credentials/environment saved"
+}

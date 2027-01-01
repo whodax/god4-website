@@ -1,0 +1,145 @@
+{
+  "baselineRuntime": "bc12206e26635fe15088b9aad6198722d5d028a6",
+  "finding": "Performance interaction output exposed duplicated possessive source-gloss wording and an overly broad passive-verb definition in Jeremiah 52:34.",
+  "action": "Nine passage-specific wording improvements; original-language ownership and full primary tuples unchanged.",
+  "evidence": "Existing pinned MorphHB, OET and MACULA 52:34 and the local 52:31–34 narrative context.",
+  "coverageCountsUnchanged": true,
+  "changes": [
+    {
+      "reference": "52:34",
+      "ordinal": "7",
+      "originalPositions": "2",
+      "before": {
+        "type": "whole expression",
+        "definition": "continual renders of continuity in the expression “continual”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "Continual describes a regular, continuing food allowance for Jehoiachin, supplied day by day."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "9",
+      "originalPositions": "3",
+      "before": {
+        "type": "verb",
+        "definition": "To transfer objects in their possession to other humans as a free gift or in exchange for something else."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "The allowance was provided to Jehoiachin by the king of Babylon. The Hebrew verb is passive: it was given."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "13",
+      "originalPositions": "6",
+      "before": {
+        "type": "noun",
+        "definition": "The ruler of the kingdom named next."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "The king of Babylon, who provided Jehoiachin with his regular allowance."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "19",
+      "originalPositions": "8",
+      "before": {
+        "type": "whole expression",
+        "definition": "portion renders a matter in the expression “a portion”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "The allotted daily ration. The Hebrew expression literally speaks of the matter of a day in its day, meaning the provision due each day."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "20",
+      "originalPositions": "11",
+      "before": {
+        "type": "whole expression",
+        "definition": "until renders until in the expression “until”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "Marks the endpoint of the continuing provision: the day of Jehoiachin’s death."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "22",
+      "originalPositions": "12",
+      "before": {
+        "type": "whole expression",
+        "definition": "day renders the day in the expression “the day”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "The time of Jehoiachin’s death, which ends the period of the allowance."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "25",
+      "originalPositions": "13",
+      "before": {
+        "type": "whole expression",
+        "definition": "death renders his death his in the expression “of his death”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "Jehoiachin’s death. The suffix on the Hebrew noun means his, referring to the released Judean king."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "28",
+      "originalPositions": "15",
+      "before": {
+        "type": "whole expression",
+        "definition": "days renders the days in the expression “days”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "The days of Jehoiachin’s remaining lifetime, during which the allowance continued."
+      }
+    },
+    {
+      "reference": "52:34",
+      "ordinal": "31",
+      "originalPositions": "16",
+      "before": {
+        "type": "whole expression",
+        "definition": "life renders his life his in the expression “of his life”."
+      },
+      "after": {
+        "type": "whole expression",
+        "definition": "Jehoiachin’s life. The suffix means his; the provision lasted throughout his remaining lifetime."
+      }
+    }
+  ],
+  "compiledDelta": {
+    "file": "data/word-study/alignment/kjv-reviewed/jeremiah/52.json",
+    "meaningRecords": 9,
+    "replacedScopedMeanings": 7,
+    "newExplicitOverridesOfExistingMeanings": 2,
+    "allOtherRuntimeFieldsIdentical": true,
+    "sourcePositionsUnchanged": true,
+    "coverageCountsUnchanged": true
+  },
+  "finalRuntime": "190971d4d720aca8c71c72c3ea8300082255c348",
+  "counterVerification": {
+    "eligible": 41456,
+    "literal": 40350,
+    "implicitOrInterpretive": 1106,
+    "contextualDefinitions": 20527,
+    "unresolved": 0,
+    "definitionCountChange": 0,
+    "evidenceSha256": "f99d41c8883b5eeca6a3b9a956cca0f9cd6c18f25473534c76f13a9cd6799636"
+  }
+}

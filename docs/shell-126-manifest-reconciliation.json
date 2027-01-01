@@ -1,0 +1,35 @@
+{
+  "runtime": "3a0b3a807d18797a046f634904f4d596e79383c1",
+  "deploymentId": "f7014d47-89b6-431b-a419-b7432ce7081e",
+  "environment": "preview",
+  "branch": "feature/word-study-genesis-alignment",
+  "commitDirty": true,
+  "explicitDirtyFlag": true,
+  "manifest": "shell-126-manifest.json",
+  "hostedAssets": 18269,
+  "cloudflareHashMatches": 18269,
+  "sha256ArtifactMatches": 18269,
+  "missingOrExtraPaths": [],
+  "hashMismatches": [],
+  "committedRuntimeOrBuildInputDifferences": [],
+  "buildManifestSha256": "1f322f7771796eef3b09b29038e8ded1a8aa58af468a850cfbb2df4fc141581e",
+  "buildEnvironment": {
+    "platform": "win32",
+    "nodeVersion": "v24.18.0",
+    "gitCoreAutocrlf": "true",
+    "gitCoreEol": null,
+    "wranglerVersion": "4.113.0",
+    "wranglerCliSha256": "0c3133c06298d0d056c3c93b251eb5ee7e37069ac934721cf81d50bda64eb21d"
+  },
+  "provenance": "All deployed static bytes match the versioned dist artifact and pinned runtime/build inputs. LF normalization and public-notice Git links use the runtime commit. Whole-checkout commit_dirty is truthful: owner diagnostic changes, local instructions and documentation closeout are excluded from the runtime allowlist. Static manifest does not attest the remote Functions bundle hash.",
+  "controls": {
+    "count": 2,
+    "paths": [
+      "_headers",
+      "_routes.json"
+    ],
+    "qualification": "Build control files are counted by the conservative 20000-file guard, separately from the remote static asset map."
+  },
+  "historicalReconciliation": "Shell 123 discrepancy remains documented in shell-124-manifest-reconciliation.json: historical verifier omitted /404.html; no asset was missing. Shell 125 full body verification includes its canonical /404 route.",
+  "retrieval": "Read-only deployment GET with existing Wrangler OAuth; result.files. No new credentials or expanded permissions."
+}

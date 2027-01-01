@@ -1,0 +1,94 @@
+{
+  "runtime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+  "uniqueUnitCasesVerified": 686,
+  "initialFullUnit": {
+    "cases": 684,
+    "passed": 682,
+    "failed": 2,
+    "durationMs": 123734.4996,
+    "reason": "Existing private loadChapter test instrumentation matched the original export prefix. Restored createProvider as the first exported key; no assertions/timeouts weakened.",
+    "sha256": "9e372b39c0f28ee233fb77e0717df8a4bf50c70bf75585cd7b1778951da82320"
+  },
+  "focusedUnits": {
+    "cases": 50,
+    "passed": 50,
+    "failed": 0,
+    "durationMs": 672.2222,
+    "sha256": "d6c0623b6befab556bf03358322bd6ef95e867b0541226538564c2054f6fca37"
+  },
+  "browserSupportedUniqueCases": 58,
+  "finalMatrix": {
+    "startTime": "2026-12-16T22:14:40.319Z",
+    "duration": 327418.10500000004,
+    "expected": 57,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "sha256": "8f57e9df5097f5b02ea8d858c52cfbb52cbad4091d09df4af9ca712a55ad5716",
+    "qualification": "57 passed; unprepared package-only rollback failed. Prepared online rollback passed its explicit focused scenario. No single 58/58 invocation or transparent offline format downgrade is claimed."
+  },
+  "preparedRollback": {
+    "startTime": "2026-12-16T22:23:46.399Z",
+    "duration": 22345.279,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "packageParity": {
+    "verses": 335,
+    "words": 8647,
+    "eligible": 8520,
+    "literal": 3427,
+    "implicitOrInterpretive": 82,
+    "unresolved": 5011,
+    "supplied": 127
+  },
+  "kjvParity": "shell-123-kjv-resolver-parity.json",
+  "deterministicCompiler": true,
+  "pendingRequestRace": {
+    "beforeDownloads": 3,
+    "afterDownloads": 2,
+    "status": "reproduced and fixed; older failed promise no longer deletes a newer cached promise",
+    "beforeTraceSha256": "22d0ff485b1ecd578852ec35463f5ad9affa995fe0b31d2d34ce414e64de7992"
+  },
+  "productionGates": "shell-123-production-gates.json",
+  "physicalAndroidChecksPending": 2,
+  "hostedBrowser": {
+    "runtime": "48046121ce75d259111c9a6f803b1bb2c1603b00",
+    "preview": "https://bb5d475f.god4-us.pages.dev/?study-packages=123",
+    "stats": {
+      "startTime": "2026-12-16T22:37:33.280Z",
+      "duration": 81405.45599999999,
+      "expected": 17,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "errorCount": 0,
+    "reportSha256": "ca0b1d23e60d98ad13fb391351b05ef49f146cb006a24d16e8c637d2939fb8d5",
+    "retries": 0,
+    "physicalAndroidAcceptance": "pending; two new checks only; accepted Shell 122 checks not repeated"
+  },
+  "hostedAssetBodies": {
+    "checked": 15903,
+    "matched": 15903,
+    "failures": 0,
+    "exposureAndApiProbes": 32,
+    "evidence": "shell-123-hosted-verification.json"
+  },
+  "hostedPerformance": "shell-123-hosted-performance.json",
+  "cloudflareState": "shell-123-cloudflare-state.json",
+  "pilotAcceptance": {
+    "disposition": "Qualified bounded pilot only",
+    "rollbackRequirement": "Online legacy preparation required before downgrade; package-only unprepared offline format downgrade unsupported",
+    "fullWebRolloutRecommended": false,
+    "linguisticProductionGatesSatisfied": false
+  },
+  "reproductionConfiguration": {
+    "file": "../playwright.shell-123.config.cjs",
+    "listedCases": 58,
+    "files": 9,
+    "qualification": "Public configuration parsed and listed all 58 cases. Execution evidence above refers to the equivalent recorded configurations, not a new full invocation of this final file."
+  }
+}
