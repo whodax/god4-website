@@ -90,7 +90,9 @@ async function audit({catholic=true}={}){
 }
 if(require.main===module)audit({catholic:!process.argv.includes('--legacy-only')}).then(report=>{
  assert.ok(process.argv[2],'Provide an output filename');
- fs.writeFileSync(process.argv[2],JSON.stringify(report,null,2)+'\n');
+ // Pretty printing the full selection inventory exceeds V8's string limit
+ // at 71 books. Keep the same JSON schema readable by existing consumers.
+ fs.writeFileSync(process.argv[2],JSON.stringify(report)+'\n');
  console.log({total:report.total,completeBooks:report.completeBooks,packagedControls:report.packagedControls,
   acceptedSelections:report.acceptedSelections.length,elapsedMs:report.elapsedMs});
 }).catch(error=>{console.error(error);process.exitCode=1;});

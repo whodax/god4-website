@@ -1,0 +1,39 @@
+{
+  "baseline": 18293,
+  "guard": 20000,
+  "assumption": "One additional static file for each remaining Catholic chapter. No changes to other assets or controls.",
+  "books": [
+    {
+      "id": "isaiah",
+      "chapters": 66,
+      "verses": 1292,
+      "unresolved": 37525,
+      "projectedFiles": 18359,
+      "headroom": 1641
+    },
+    {
+      "id": "ezekiel",
+      "chapters": 48,
+      "verses": 1272,
+      "unresolved": 39806,
+      "projectedFiles": 18407,
+      "headroom": 1593
+    },
+    {
+      "id": "jeremiah",
+      "chapters": 52,
+      "verses": 1363,
+      "unresolved": 43111,
+      "projectedFiles": 18459,
+      "headroom": 1541
+    },
+    {
+      "id": "psalms",
+      "chapters": 150,
+      "verses": 2530,
+      "unresolved": 44771,
+      "projectedFiles": 18609,
+      "headroom": 1391
+    }
+  ]
+}

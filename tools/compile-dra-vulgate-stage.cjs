@@ -54,6 +54,28 @@ function mapWitnessRows(rows){
  const targets=rows.flatMap(row=>{
   const key=row.bookId+':'+row.chapter+':'+row.verse;
   const next=row.bookId+':'+row.chapter+':'+(row.verse+1);
+  // A split earlier in the chapter can shift the final complete verse
+  // into a Reader-only address. Require an unbroken, exhaustive chain.
+  const start=referenceOverrides[next]?.shiftedAfterSplit;
+  if(start!==undefined){
+   assert.ok(!coordinates.has(next)&&Number.isInteger(start)&&start>0&&start<row.verse,next);
+   const prefix=row.bookId+':'+row.chapter+':';
+   for(let n=start;n<=row.verse;n++){
+    const source=coordinates.get(prefix+n);
+    assert.ok(source?.matchingReaderAddress,prefix+n);
+    const address=row.chapter+':'+n;
+    const moved=referenceOverrides[prefix+(n+1)]?.parts;
+    let offset=0;
+    if(n===start){
+     const first=referenceOverrides[prefix+n]?.parts;
+     offset=first?.[0]?.[2];
+     assert.ok(Number.isInteger(offset)&&offset>0&&offset<source.tokens.length,next);
+     assert.deepEqual(first,[[address,0,offset]]);
+    }
+    assert.deepEqual(moved,[[address,offset,source.tokens.length]]);
+   }
+   return [row,{...row,verse:row.verse+1,matchingReaderAddress:true}];
+  }
   if(!referenceOverrides[next]?.splitFromPrevious)return [row];
   assert.ok(!coordinates.has(next)&&referenceOverrides[key],next);
   const parts=referenceOverrides[next].parts;

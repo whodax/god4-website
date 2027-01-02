@@ -34,7 +34,7 @@ Asset validation and all 964 unit tests passed. The first Chromium run passed 83
 
 [Single Wrangler preview](https://502e9884.god4-us.pages.dev/) from runtime `06215fdcde910b03237d72e87609c6ee7275371d`. Cloudflare skipped the Git trigger. The shared build output was restored to its empty default and production stayed unchanged.
 
-- [Verification](shell-143-verification.json) records 19 hosted browser passes. Startup measured 282,532 bytes at 300px and 284,340 at 844px with no eager alignment requests. Physical TalkBack and device acceptance remain pending.
+- [Verification](shell-143-verification.json) records 19 hosted browser passes. Startup measured 282,532 bytes at 300px and 284,340 at 844px with no eager alignment requests. The owner subsequently confirmed both physical checks.
 - [Hosted checks](shell-143-hosted-verification.json) matched all 18,290 static assets and confirmed noindex. Three controls bring the file count to 18,293, leaving 1,707 under the guard. All [1,023 redirects](shell-143-redirect-verification.json) passed. The extra exclusion check initially ran without its URL argument. With the preview URL supplied, all eight additional paths returned the custom 404.
 - [Notice links](shell-143-notice-links.json) matched 89 targets across 24 notices at the runtime revision. [Deployment metadata](shell-143-deployment-provenance.json) records the explicit Wrangler dirty flag. [Manifest reconciliation](shell-143-manifest-reconciliation.json) confirmed all static hashes and committed build inputs. It does not independently attest the Functions bundle hash.
 
@@ -42,7 +42,11 @@ Asset validation and all 964 unit tests passed. The first Chromium run passed 83
 
 PR #131 remains open and draft. Independent qualified linguistic approvals remain at zero. Preserve all 73 historical regression cases, five unexplained Shell 122 first-run failures, separate Shell 123 and 126 diagnostics, outstanding physical acceptance and every engineering and deployment integrity gate.
 
-## Android acceptance pending
+## Android acceptance passed
 
-1. **TalkBack, Douay–Rheims, Numbers 4:5.** Open “tabernacle” and focus *tabernaculum*. Confirm TalkBack announces “Latin — Translation Witness · Clementine Vulgate” before the token and identifies NUM 4:4. Only *tabernaculum fœderis* should be gold in Latin. Select *tabernaculum* to highlight the English phrase, then close and confirm focus returns to “tabernacle”.
-2. **Offline, Douay–Rheims, Genesis 5:32.** Retain the edition and open “Sem” online. Enable airplane mode, reload and reopen “Sem”. Confirm only *Sem* is gold in Latin at GEN 5:31, with Hebrew separately labeled as original language and displayed right to left. Select Latin *Sem* to highlight English “Sem” alone, then close and confirm focus returns.
+[Owner confirmation](https://github.com/whodax/god4-website/pull/131#issuecomment-8284828202) records both passes on the verified preview.
+
+1. Numbers 4:5 passed TalkBack Latin witness identification, exclusive *tabernaculum fœderis* highlighting, reverse selection and focus return.
+2. Genesis 5:32 passed retained offline reload, exclusive Latin *Sem* highlighting, separate right-to-left Hebrew labeling, reverse selection and focus return.
+
+The original Job 37:22 timeout remains an unresolved diagnostic.
