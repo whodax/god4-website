@@ -31,6 +31,17 @@ The first resolver export exceeded the V8 string limit while formatting the sele
 
 The first full local browser run passed 85 of 87. The Judges 7:18 offline test timed out. Its trace showed 23.49 seconds creating the page before navigation within a 30-second budget. The underlying delay remains unexplained. The new Isaiah 45:26 test incorrectly expected Hebrew at a documented provider gap. It now verifies absence of unsupported Hebrew while checking the exact Latin address. Both Ezekiel cases verify independently labeled Hebrew. All four focused cases passed with unchanged timeouts, covering all 87 cases across runs. Six startup samples at 300 and 844 pixels measured 287,208 and 289,016 decoded JavaScript bytes respectively, with zero eager alignment requests.
 
+## Verified development preview
+
+[Open the single Wrangler preview](https://0b14267a.god4-us.pages.dev/) for [runtime 8c239d1d](https://github.com/whodax/god4-website/commit/8c239d1d7f8bb68c7a20fcf63df94961a1c8c28b). The Git push was skipped by Pages. Wrangler used the explicit dirty flag. The [manifest reconciliation](shell-144-manifest-reconciliation.json) confirmed zero runtime or build input changes and matched all 18,404 static assets. Three control files bring the conservative total to 18,407, leaving 1,593 under 20,000. The shared build output was restored to its empty default. Production remained unchanged.
+
+All 19 [hosted browser checks](shell-144-verification.json) passed, including offline reload, witness separation, reverse selection and focus return. Startup measured 282,532 and 284,340 decoded bytes at 300 and 844 pixels, below 290,914 with zero eager alignment requests. [Hosted responses](shell-144-hosted-verification.json) matched the build with preview indexing disabled. All 1,023 [redirects](shell-144-redirect-verification.json) passed. Eight additional private or development paths returned the custom 404. [Notice checks](shell-144-notice-links.json) matched 24 files and 89 targets to the pushed tree.
+
+## Android acceptance pending
+
+1. **TalkBack, Douay–Rheims, Ezekiel 36:26.** Open “stony” and focus *lapideum*. Confirm TalkBack announces “Latin — Translation Witness · Clementine Vulgate” before the token at EZK 36:26. Only *cor lapideum* should be gold in Latin. Confirm Hebrew appears separately, right to left, with “Hebrew — Original Language” and its witness announced before its text. Select *lapideum* to highlight “the stony heart”, then close and confirm focus returns to “stony”.
+2. **Offline, Douay–Rheims, Isaiah 45:26.** Retain the edition and open “justified” online. Enable airplane mode, reload and reopen the word. Confirm only *justificabitur* is gold at Latin ISA 45:25, with no inferred Hebrew. Select it to highlight “shall be justified”, then close and confirm focus returns to “justified”.
+
 ## Release gates
 
 Independent qualified linguistic review remains outstanding. Retain all 73 historical regression cases, five unexplained Shell 122 first-run failures, the separate Shell 123 and Shell 126 diagnostics, the unexplained Shell 143 Job 37:22 and Shell 144 Judges 7:18 timeouts and all outstanding physical acceptance and deployment integrity requirements. PR #131 stays draft. Production release remains blocked.

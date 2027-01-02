@@ -1,0 +1,205 @@
+{
+  "runtime": "8c239d1d7f8bb68c7a20fcf63df94961a1c8c28b",
+  "preview": "https://0b14267a.god4-us.pages.dev",
+  "local": {
+    "tests": [
+      "Word Study original-language constructor is normalized unavailable without network",
+      "Word Study original-language toString is normalized unavailable without network",
+      "Word Study original-language valueOf is normalized unavailable without network",
+      "Word Study original-language __proto__ is normalized unavailable without network",
+      "Word Study original-language notaword is normalized unavailable without network",
+      "Word Study original-language beginning retains its complete demo contract without network",
+      "Word Study original-language god retains its complete demo contract without network",
+      "Word Study original-language word retains its complete demo contract without network",
+      "Word Study original-language ignores inherited fixture-shaped entries rather than special-casing names",
+      "Word Study real Genesis Aramaic metadata uses RTL and arc at 390px",
+      "Word Study real Genesis Aramaic metadata uses RTL and arc at 1280px",
+      "Catholic Latin source is labeled, separately accessible and bidirectional",
+      "implicit articles and interpretive greetings explain the passage without Latin gold",
+      "Catholic chapter stays usable after retaining the translation and reloading offline",
+      "changed Catholic package fails closed while other Reader editions request no Latin data",
+      "mixed Hebrew and Latin proper-name witnesses keep independent reverse gold",
+      "Catholic boundary explanations and distinct Latin witness survive normal chapter navigation",
+      "Catholic chapter is lazy and reused on the second Word Study interaction",
+      "Catholic-enabled build stays within startup budget at 300px",
+      "Catholic-enabled build stays within startup budget at 844px",
+      "remapped Catholic spans identify source verses and reverse to the Reader selection",
+      "Daniel Catholic additions retain bidirectional gold offline",
+      "Tobit explains the hand difference without highlighting the other reading",
+      "Judith uses the source-only Clementine address and keeps differing dimensions unlinked",
+      "Wisdom distinguishes the variant rendering and retains nearby Latin gold offline",
+      "2 Maccabees lazily loads and reuses the Latin chapter package",
+      "1 Maccabees retains the split Ptolemais witness and reverse selection offline",
+      "Sirach preserves remapped gold and explains a Reader omission without gold",
+      "Thessalonian verse shift keeps accessible reverse selection after offline reload",
+      "Ephesians repeated clause leaves the second occurrence without Latin gold",
+      "Corinthian split witness keeps accessible reverse selection after offline reload",
+      "Hosea separates Bethaven from the unsupported royal reading",
+      "Mark execution across a verse break keeps accessible reverse selection after offline reload",
+      "Revelation distinguishes the altar from its disputed adjective",
+      "Shell 139 retained Judges chapter preserves witness boundaries after offline reload",
+      "Shell 139 book proverbs 6:20 keeps disputed readings outside gold",
+      "Shell 139 book joshua 24:29 keeps disputed readings outside gold",
+      "Shell 139 book judges 7:18 keeps disputed readings outside gold",
+      "Shell 139 book job 12:3 keeps disputed readings outside gold",
+      "Shell 139 book job 31:40 keeps disputed readings outside gold",
+      "Shell 139 book job 37:22 keeps disputed readings outside gold",
+      "Shell 139 book job 42:11 keeps disputed readings outside gold",
+      "web identifies Hebrew and Greek before each source word",
+      "asv identifies Hebrew and Greek before each source word",
+      "kjv identifies Hebrew and Greek before each source word",
+      "ylt identifies Hebrew and Greek before each source word",
+      "dby identifies Hebrew and Greek before each source word",
+      "webster identifies Hebrew and Greek before each source word",
+      "rv identifies Hebrew and Greek before each source word",
+      "gnv identifies Hebrew and Greek before each source word",
+      "dra identifies Hebrew and Greek before each source word",
+      "separate Greek witnesses retain explicit roles without inferring gold",
+      "Catholic context retains its witness when the Hebrew entry is inspected",
+      "Shell 140 retained John chapter preserves witness boundaries after offline reload",
+      "Shell 140 book john 15:6 keeps disputed readings outside gold",
+      "Shell 140 book 1-chronicles 15:28 keeps disputed readings outside gold",
+      "Shell 140 book 2-samuel 8:18 keeps disputed readings outside gold",
+      "Shell 140 book leviticus 23:11 keeps disputed readings outside gold",
+      "Shell 141 retained Matthew chapter preserves witness boundaries after offline reload",
+      "Shell 141 book matthew 25:42 keeps disputed readings outside gold",
+      "Shell 141 book 2-kings 4:42 keeps disputed readings outside gold",
+      "Shell 141 book acts 8:28 keeps disputed readings outside gold",
+      "Shell 141 book 1-kings 7:38 keeps disputed readings outside gold",
+      "Shell 141 book 1-kings 8:42 keeps disputed readings outside gold",
+      "Shell 142 retained Luke chapter preserves witness boundaries after offline reload",
+      "Shell 142 Samuel distinguishes the royal address from the pursuit question",
+      "Shell 142 2-chronicles isolates the Latin phrase and restores focus",
+      "Shell 142 deuteronomy isolates the Latin phrase and restores focus",
+      "Shell 143 retained Genesis chapter preserves witness boundaries after offline reload",
+      "Shell 143 numbers isolates the Latin phrase and restores focus",
+      "Shell 143 exodus isolates the Latin phrase and restores focus",
+      "Shell 144 retained Isaiah chapter preserves witness boundaries after offline reload",
+      "Shell 144 ezekiel 36:26 isolates the Latin phrase and restores focus",
+      "Shell 144 ezekiel 37:9 isolates the Latin phrase and restores focus",
+      "going offline keeps the cloud preference and resumes the interrupted verse with the installed voice",
+      "Catholic-only original-language data stays explicitly unavailable",
+      "startup does not request DRA; retain/offline Reader/remove use existing protocol",
+      "Ethiopian Read Aloud starts at the selected verse, advances chapters, and stops",
+      "startup JavaScript and lazy alignment at 300px",
+      "startup JavaScript and lazy alignment at 844px",
+      "WEB Hebrew and Greek additions provide definitions, exact gold and accessible reverse selection",
+      "retained WEB compact packages provide both new explanations after an offline reload",
+      "Shell 129 startup stays within budget at 300px",
+      "Shell 129 startup stays within budget at 844px",
+      "positional WEB additions bind only the selected repeated occurrence with accessible reverse selection",
+      "retained positional WEB additions retain exact definitions, keyboard focus and reverse gold offline",
+      "installed shell 125 waits for acceptance and preserves offline data across tabs at 390px"
+    ],
+    "samples": [
+      {
+        "test": "Catholic-enabled build stays within startup budget at 300px",
+        "decoded": 287208,
+        "eager": 0
+      },
+      {
+        "test": "Catholic-enabled build stays within startup budget at 844px",
+        "decoded": 289016,
+        "eager": 0
+      },
+      {
+        "test": "startup JavaScript and lazy alignment at 300px",
+        "decodedJavaScript": 287208,
+        "eager": 0,
+        "decoded": 287208
+      },
+      {
+        "test": "startup JavaScript and lazy alignment at 844px",
+        "decodedJavaScript": 289016,
+        "eager": 0,
+        "decoded": 289016
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 300px",
+        "decoded": 287208,
+        "eager": 0
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 844px",
+        "decoded": 289016,
+        "eager": 0
+      }
+    ],
+    "firstRun": {
+      "passed": 85,
+      "timeout": "Judges 7:18",
+      "incorrectProviderExpectation": "Isaiah 45:26",
+      "focusedPasses": [
+        "Shell 139 retained Judges chapter preserves witness boundaries after offline reload",
+        "Shell 144 retained Isaiah chapter preserves witness boundaries after offline reload",
+        "Shell 144 ezekiel 36:26 isolates the Latin phrase and restores focus",
+        "Shell 144 ezekiel 37:9 isolates the Latin phrase and restores focus"
+      ]
+    }
+  },
+  "hosted": {
+    "tests": [
+      "Word Study real Genesis Aramaic metadata uses RTL and arc at 390px",
+      "Word Study real Genesis Aramaic metadata uses RTL and arc at 1280px",
+      "Catholic chapter is lazy and reused on the second Word Study interaction",
+      "web identifies Hebrew and Greek before each source word",
+      "asv identifies Hebrew and Greek before each source word",
+      "kjv identifies Hebrew and Greek before each source word",
+      "ylt identifies Hebrew and Greek before each source word",
+      "dby identifies Hebrew and Greek before each source word",
+      "webster identifies Hebrew and Greek before each source word",
+      "rv identifies Hebrew and Greek before each source word",
+      "gnv identifies Hebrew and Greek before each source word",
+      "dra identifies Hebrew and Greek before each source word",
+      "separate Greek witnesses retain explicit roles without inferring gold",
+      "Catholic context retains its witness when the Hebrew entry is inspected",
+      "Shell 144 retained Isaiah chapter preserves witness boundaries after offline reload",
+      "Shell 144 ezekiel 36:26 isolates the Latin phrase and restores focus",
+      "Shell 144 ezekiel 37:9 isolates the Latin phrase and restores focus",
+      "Shell 129 startup stays within budget at 300px",
+      "Shell 129 startup stays within budget at 844px"
+    ],
+    "samples": [
+      {
+        "test": "Shell 129 startup stays within budget at 300px",
+        "decoded": 282532,
+        "eager": 0
+      },
+      {
+        "test": "Shell 129 startup stays within budget at 844px",
+        "decoded": 284340,
+        "eager": 0
+      }
+    ]
+  },
+  "assets": 18404,
+  "controls": [
+    "_headers",
+    "_routes.json",
+    "_redirects"
+  ],
+  "remainingCapacity": 1593,
+  "redirects": 1023,
+  "additionalCustom404": 8,
+  "productionUnchanged": true,
+  "independentQualifiedApprovals": 0,
+  "physicalAcceptance": "pending",
+  "units": {
+    "passed": 969,
+    "failed": 0
+  },
+  "retention": {
+    "existingPackages": 1018,
+    "existingVerseRows": 29354,
+    "acceptedSelections": 724574,
+    "updatedWithinAssignment": 0,
+    "changedOutsideAssignment": 0
+  },
+  "witness": {
+    "matchedSourceTokens": 51564,
+    "unlinkedSourceTokens": 329,
+    "duplicates": 0,
+    "implicit": 43,
+    "interpretive": 543
+  }
+}
